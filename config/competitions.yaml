@@ -1,0 +1,157 @@
+# Competitions footdash follows (CLAUDE.md §1).
+#
+# providers: candidate ids per provider. Every id here is a candidate until
+# `pnpm probe` confirms it for the CURRENT season; docs/sources.md records which
+# provider wins per competition. apiFootball ids are left null on purpose: the
+# probe looks them up (league search) instead of trusting a guessed number.
+#   footballData: football-data.org v4 competition code
+#   apiFootball:  api-sports.io league id
+#   espn:         ESPN site-API league slug
+
+# A Tier C/N competition counts as "active" while it has a match in this window.
+active_window_days: { past: 14, future: 14 }
+
+competitions:
+  # ── Tier A: table + trends + week view + scorers/assists + TV + highlights ──
+  - id: premier-league
+    name: Premier League
+    tier: A
+    type: league
+    providers: { footballData: PL, espn: eng.1 }
+  - id: la-liga
+    name: La Liga
+    tier: A
+    type: league
+    providers: { footballData: PD, espn: esp.1 }
+  - id: serie-a
+    name: Serie A
+    tier: A
+    type: league
+    providers: { footballData: SA, espn: ita.1 }
+  - id: bundesliga
+    name: Bundesliga
+    tier: A
+    type: league
+    providers: { footballData: BL1, espn: ger.1 }
+  - id: ligue-1
+    name: Ligue 1
+    tier: A
+    type: league
+    providers: { footballData: FL1, espn: fra.1 }
+  - id: liga-portugal
+    name: Liga Portugal
+    tier: A
+    type: league
+    providers: { footballData: PPL, espn: por.1 }
+  - id: champions-league
+    name: UEFA Champions League
+    tier: A
+    type: tournament
+    providers: { footballData: CL, espn: uefa.champions }
+
+  # ── Tier B: table + last/next round ──
+  - id: eredivisie
+    name: Eredivisie
+    tier: B
+    type: league
+    providers: { footballData: DED, espn: ned.1 }
+  - id: scottish-premiership
+    name: Scottish Premiership
+    tier: B
+    type: league
+    providers: { apiFootball: null, espn: sco.1 }
+  - id: brasileirao
+    name: Brasileirão Série A
+    tier: B
+    type: league
+    providers: { footballData: BSA, espn: bra.1 }
+  - id: championship
+    name: EFL Championship
+    tier: B
+    type: league
+    providers: { footballData: ELC, espn: eng.2 }
+
+  # ── Tier C: week view when active ──
+  - id: europa-league
+    name: UEFA Europa League
+    tier: C
+    type: tournament
+    providers: { apiFootball: null, espn: uefa.europa }
+  - id: conference-league
+    name: UEFA Conference League
+    tier: C
+    type: tournament
+    providers: { apiFootball: null, espn: uefa.europa.conf }
+  - id: fa-cup
+    name: FA Cup
+    tier: C
+    type: cup
+    providers: { apiFootball: null, espn: eng.fa }
+  - id: copa-del-rey
+    name: Copa del Rey
+    tier: C
+    type: cup
+    providers: { apiFootball: null, espn: esp.copa_del_rey }
+  - id: coppa-italia
+    name: Coppa Italia
+    tier: C
+    type: cup
+    providers: { apiFootball: null, espn: ita.coppa_italia }
+  - id: dfb-pokal
+    name: DFB-Pokal
+    tier: C
+    type: cup
+    providers: { apiFootball: null, espn: ger.dfb_pokal }
+  - id: coupe-de-france
+    name: Coupe de France
+    tier: C
+    type: cup
+    providers: { apiFootball: null, espn: fra.coupe_de_france }
+  - id: taca-de-portugal
+    name: Taça de Portugal
+    tier: C
+    type: cup
+    providers: { apiFootball: null, espn: por.taca.portugal }
+  - id: libertadores
+    name: Copa Libertadores
+    tier: C
+    type: tournament
+    providers: { apiFootball: null, espn: conmebol.libertadores }
+  # Optional per CLAUDE.md: League Cup, Taça da Liga. Add here when wanted.
+
+  # ── Tier N: national teams, shown only within ±14 days of a match ──
+  - id: world-cup
+    name: FIFA World Cup
+    tier: N
+    type: tournament
+    providers: { footballData: WC, espn: fifa.world } # espn slug: verify
+  - id: euros
+    name: UEFA European Championship
+    tier: N
+    type: tournament
+    providers: { footballData: EC, espn: uefa.euro } # espn slug: verify
+  - id: nations-league
+    name: UEFA Nations League
+    tier: N
+    type: tournament
+    providers: { apiFootball: null, espn: uefa.nations }
+  - id: wc-qualifiers-uefa
+    name: World Cup qualifiers (UEFA)
+    tier: N
+    type: tournament
+    providers: { apiFootball: null, espn: fifa.worldq.uefa }
+  - id: euro-qualifiers
+    name: Euro qualifiers
+    tier: N
+    type: tournament
+    providers: { apiFootball: null, espn: uefa.euroq } # espn slug: verify
+  - id: copa-america
+    name: Copa América
+    tier: N
+    type: tournament
+    providers: { apiFootball: null, espn: conmebol.america }
+  - id: afcon
+    name: Africa Cup of Nations
+    tier: N
+    type: tournament
+    providers: { apiFootball: null, espn: caf.nations }

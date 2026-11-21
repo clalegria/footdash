@@ -1,0 +1,46 @@
+# Priorities and team identity (CLAUDE.md §5.2, §8). Edit freely, even from
+# GitHub's web editor on a phone: a commit rebuilds the site.
+
+favourites: # always surfaced and highlighted, in every competition
+  - fc-porto
+  - fc-barcelona
+  - portugal # national team
+follow: # boosted in sorting
+  - cs-maritimo # example: edit me
+hidden_competitions: []
+derbies:
+  - [fc-porto, sl-benfica]
+  - [sl-benfica, sporting-cp]
+  - [fc-porto, sporting-cp]
+week_window_days: { past: 7, future: 7 }
+
+# Canonical slug → provider ids, aliases (names the providers and highlight
+# titles use) and outbound link ids. Teams not listed get a slug generated from
+# their normalized name; unresolved names are logged to docs/unmatched-teams.md.
+# Provider ids, zerozero and transfermarkt ids: verify (the probe can confirm
+# football-data ids from the standings it fetches).
+teams:
+  fc-porto:
+    name: FC Porto
+    aliases: [Porto, FC Porto, Futebol Clube do Porto]
+    providers: { footballData: 503 } # verify
+  fc-barcelona:
+    name: FC Barcelona
+    aliases: [Barcelona, FC Barcelona, Barça]
+    providers: { footballData: 81 } # verify
+  sl-benfica:
+    name: SL Benfica
+    aliases: [Benfica, SL Benfica, Sport Lisboa e Benfica]
+    providers: { footballData: 1903 } # verify
+  sporting-cp:
+    name: Sporting CP
+    aliases: [Sporting, Sporting CP, Sporting Clube de Portugal, Sporting Lisbon]
+    providers: { footballData: 498 } # verify
+  cs-maritimo:
+    name: CS Marítimo
+    aliases: [Marítimo, Maritimo, CS Marítimo]
+    providers: {} # not in Liga Portugal this season (verify): no football-data coverage
+  portugal:
+    name: Portugal
+    aliases: [Portugal]
+    providers: {}

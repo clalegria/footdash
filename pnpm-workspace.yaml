@@ -1,0 +1,5 @@
+# A single package: this file only holds pnpm settings.
+# esbuild ships a platform-specific binary and needs its install script to run.
+# It arrives via tsx, which runs the ingestion and probe scripts.
+allowBuilds:
+  esbuild: true

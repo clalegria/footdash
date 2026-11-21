@@ -1,0 +1,30 @@
+# YouTube channels polled for highlights via RSS (CLAUDE.md §3.5).
+# channel_id (UC...) is resolved by `pnpm probe`; null until then. Many official
+# highlights are geo-blocked: what matters is whether they play in Portugal.
+
+channels:
+  - name: DAZN Portugal
+    channel_id: null
+    competitions: [premier-league, la-liga, europa-league, conference-league]
+  - name: Sport TV
+    channel_id: null
+    competitions: [liga-portugal, champions-league, serie-a, ligue-1]
+  - name: Liga Portugal
+    channel_id: null
+    competitions: [liga-portugal]
+  - name: LaLiga
+    channel_id: null
+    competitions: [la-liga]
+  - name: Bundesliga
+    channel_id: null
+    competitions: [bundesliga]
+  - name: Serie A
+    channel_id: null
+    competitions: [serie-a]
+  - name: Ligue 1
+    channel_id: null
+    competitions: [ligue-1]
+  - name: UEFA
+    channel_id: null
+    competitions: [champions-league, europa-league, conference-league, nations-league]
+  # Premier League / Championship sources available in PT: to find in the probe.

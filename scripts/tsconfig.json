@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json.schemastore.org/tsconfig",
+  // Node-side code: probe and ingestion, run with tsx. No DOM types here, so a
+  // browser API used by mistake fails the typecheck. The canonical model in
+  // src/model.ts is shared with the web app.
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "lib": ["ES2023"],
+    "jsx": "preserve",
+    "types": ["node"]
+  },
+  "include": ["**/*.ts", "../src/model.ts"]
+}

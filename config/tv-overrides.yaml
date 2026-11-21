@@ -1,0 +1,7 @@
+# Manual, confirmed PT channel per match (CLAUDE.md §7). Wins over the rights
+# map and shows as confirmed. Key: the canonical match id from public/data.
+#
+# Example:
+# overrides:
+#   "football-data:123456": [Sport TV 1]
+overrides: {}

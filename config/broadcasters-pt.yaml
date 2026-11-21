@@ -1,0 +1,35 @@
+# Portuguese TV rights map (CLAUDE.md §7). Shown in the UI as "likely" (italic):
+# a rights map cannot know every match's exact channel. Exact per-match fixes go
+# in tv-overrides.yaml. Rights move: VERIFY EVERY SEASON. Everything below is a
+# seed from CLAUDE.md, not checked yet.
+season: 2026-27 # verify
+
+competitions:
+  premier-league:
+    channels: [DAZN] # verify; deal runs 2025-26 → 2027-28
+  la-liga:
+    channels: [DAZN] # verify
+  liga-portugal:
+    channels: [Sport TV] # verify
+    exceptions:
+      - team: sl-benfica
+        home: true
+        channels: [BTV] # verify; other clubs' home games may also differ
+  champions-league:
+    channels: [Sport TV, DAZN] # verify; split per match, needs overrides for accuracy
+  europa-league:
+    channels: [DAZN, Sport TV] # verify; DAZN most, Sport TV first pick
+  conference-league:
+    channels: [DAZN, Sport TV] # verify
+  serie-a:
+    channels: [Sport TV] # verify
+  ligue-1:
+    channels: [Sport TV] # verify
+  bundesliga:
+    channels: [] # TODO verify
+  dfb-pokal:
+    channels: [] # TODO verify
+
+national_teams:
+  portugal:
+    channels: [RTP, SIC, TVI, Sport TV] # verify; free-to-air for major tournaments

@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+/*
+ * Design tokens in the shadcn/ui shape, as in alt-hist-race-sim: every colour is
+ * a CSS variable, so a component says `bg-card` rather than a literal, and a
+ * theme change touches only this block. Dark is the default and, for now, the
+ * only theme; a light override would go on `:root[data-theme="light"]`.
+ * Graphite neutrals (hue 250) with a pitch-green primary.
+ */
+@theme {
+  --font-sans: "Archivo Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --color-background: oklch(19% 0.012 250);
+  --color-foreground: oklch(97% 0.004 250);
+  --color-card: oklch(23.5% 0.013 250);
+  --color-card-foreground: oklch(97% 0.004 250);
+  /* The band at the top of a card, a table or the page: darker than `card`. */
+  --color-card-header: oklch(16% 0.011 250);
+  --color-muted: oklch(28.5% 0.014 250);
+  --color-muted-foreground: oklch(78% 0.015 250);
+  --color-border: oklch(33% 0.015 250);
+  --color-primary: oklch(72% 0.15 150);
+  --color-primary-foreground: oklch(19% 0.012 250);
+  /* Results: win / draw / loss dots, always paired with a letter, never colour alone. */
+  --color-win: oklch(72% 0.15 150);
+  --color-draw: oklch(70% 0.02 250);
+  --color-loss: oklch(65% 0.18 25);
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+}

@@ -1,0 +1,24 @@
+/*
+ * Self-hosted fonts, as in alt-hist-race-sim: a static build makes no external
+ * request for its type. Latin subsets only; importing a package root would ship
+ * every script's cut. Plex Mono is not variable, so each weight needs its file.
+ */
+import "@fontsource-variable/archivo/standard.css";
+import "@fontsource/ibm-plex-mono/latin-400.css";
+import "@fontsource/ibm-plex-mono/latin-600.css";
+import { RouterProvider } from "@tanstack/react-router";
+import { StrictMode } from "react";
+import { createRoot } from "react-dom/client";
+import "./index.css";
+import { createAppRouter } from "./router.js";
+
+const root = document.getElementById("root");
+if (root === null) {
+  throw new Error("index.html is missing its #root element");
+}
+
+createRoot(root).render(
+  <StrictMode>
+    <RouterProvider router={createAppRouter()} />
+  </StrictMode>,
+);
