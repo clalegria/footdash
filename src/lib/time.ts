@@ -3,18 +3,61 @@
  * Madeira local time only here, at the edge of the UI.
  */
 import { TZDate } from "@date-fns/tz";
-import { format } from "date-fns";
-import { pt } from "date-fns/locale";
+import { addDays, format } from "date-fns";
+import { enGB, pt } from "date-fns/locale";
 
 /** The owner's zone. Always the same offset as Lisbon (UTC+0 winter, UTC+1 summer). */
 export const DISPLAY_TIME_ZONE = "Atlantic/Madeira";
 
-/** "sáb 21 nov": Portuguese short weekday, day, short month, in Madeira time. */
-export function formatMatchDay(kickoffUtc: string): string {
-  return format(new TZDate(kickoffUtc, DISPLAY_TIME_ZONE), "EEE d MMM", { locale: pt });
+/** The two display languages. Kept here so this file needs nothing from the UI. */
+export type TimeLang = "pt" | "en";
+
+function localeFor(lang: TimeLang) {
+  return lang === "pt" ? pt : enGB;
+}
+
+/** "sáb 21 nov" (pt) or "Sat 21 Nov" (en): short weekday, day, short month, Madeira time. */
+export function formatMatchDay(kickoffUtc: string, lang: TimeLang = "pt"): string {
+  return format(new TZDate(kickoffUtc, DISPLAY_TIME_ZONE), "EEE d MMM", {
+    locale: localeFor(lang),
+  });
 }
 
 /** "20:45": 24-hour kick-off time in Madeira time. */
 export function formatKickoffTime(kickoffUtc: string): string {
   return format(new TZDate(kickoffUtc, DISPLAY_TIME_ZONE), "HH:mm");
+}
+
+/** "2026-11-21": the Madeira calendar day a UTC instant falls on. */
+export function madeiraDayKey(utc: string | Date): string {
+  return format(new TZDate(new Date(utc).getTime(), DISPLAY_TIME_ZONE), "yyyy-MM-dd");
+}
+
+/** One day column of the calendar. */
+export type CalendarDay = {
+  /** Madeira calendar day, "yyyy-MM-dd". */
+  key: string;
+  /** -3 for three days ago, 0 for today, +3 for three days ahead. */
+  offset: number;
+};
+
+/**
+ * The calendar's day list around `now`: `before` days ago up to `after` days ahead,
+ * by Madeira calendar day (so a day is never 23 or 25 hours wide at a DST change).
+ */
+export function calendarDays(now: string | Date, before = 3, after = 3): CalendarDay[] {
+  const today = new TZDate(new Date(now).getTime(), DISPLAY_TIME_ZONE);
+  const days: CalendarDay[] = [];
+  for (let offset = -before; offset <= after; offset++) {
+    days.push({ key: format(addDays(today, offset), "yyyy-MM-dd"), offset });
+  }
+  return days;
+}
+
+/** "sáb 21 nov" / "Sat 21 Nov" for a day key from `calendarDays`. */
+export function formatDayKey(key: string, lang: TimeLang = "pt"): string {
+  const [year, month, day] = key.split("-").map(Number);
+  // Built at noon in the machine's own zone: the date parts then print back unchanged.
+  const date = new Date(year ?? 1970, (month ?? 1) - 1, day ?? 1, 12);
+  return format(date, "EEE d MMM", { locale: localeFor(lang) });
 }

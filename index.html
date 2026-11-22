@@ -12,6 +12,18 @@
       rel="icon"
       href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='8' cy='8' r='7' fill='%23f5f3f0'/><path fill='%2316191d' d='M8 5l2.4 1.7-.9 2.8H6.5l-.9-2.8z'/></svg>"
     />
+    <script>
+      // Runs before first paint so a reader who chose light never sees a flash of
+      // dark first. Dark is the default and needs no attribute, so this only ever
+      // has to act on the stored choice (key shared with src/lib/theme.ts).
+      try {
+        if (localStorage.getItem("footdash-theme") === "light") {
+          document.documentElement.setAttribute("data-theme", "light");
+        }
+      } catch {
+        // Storage can throw outright; the default theme is a fine answer.
+      }
+    </script>
   </head>
   <body>
     <div id="root"></div>

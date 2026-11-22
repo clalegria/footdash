@@ -1,9 +1,19 @@
 import { describe, expect, it } from "vitest";
-import { formatKickoffTime, formatMatchDay } from "./time.js";
+import {
+  calendarDays,
+  formatDayKey,
+  formatKickoffTime,
+  formatMatchDay,
+  madeiraDayKey,
+} from "./time.js";
 
 describe("formatMatchDay", () => {
   it("formats a winter date Portuguese-style", () => {
     expect(formatMatchDay("2026-11-21T20:00:00Z")).toBe("sáb 21 nov");
+  });
+
+  it("formats the same date English-style when asked", () => {
+    expect(formatMatchDay("2026-11-21T20:00:00Z", "en")).toBe("Sat 21 Nov");
   });
 
   it("uses Madeira's date, not UTC's, around midnight in summer", () => {
@@ -19,5 +29,80 @@ describe("formatKickoffTime", () => {
 
   it("adds an hour in summer (UTC+1), 24-hour clock", () => {
     expect(formatKickoffTime("2026-08-22T19:45:00Z")).toBe("20:45");
+  });
+
+  it("changes offset across the March DST change (Sunday 29 Mar 2026, 01:00 UTC)", () => {
+    expect(formatKickoffTime("2026-03-29T00:30:00Z")).toBe("00:30");
+    expect(formatKickoffTime("2026-03-29T01:30:00Z")).toBe("02:30");
+  });
+
+  it("changes offset across the October DST change (Sunday 25 Oct 2026, 01:00 UTC)", () => {
+    expect(formatKickoffTime("2026-10-25T00:30:00Z")).toBe("01:30");
+    expect(formatKickoffTime("2026-10-25T01:30:00Z")).toBe("01:30");
+  });
+});
+
+describe("madeiraDayKey", () => {
+  it("gives the Madeira day, not the UTC day, in summer", () => {
+    expect(madeiraDayKey("2026-08-22T23:30:00Z")).toBe("2026-08-23");
+  });
+
+  it("matches the UTC day in winter", () => {
+    expect(madeiraDayKey("2026-11-21T23:30:00Z")).toBe("2026-11-21");
+  });
+});
+
+describe("calendarDays", () => {
+  it("lists today minus 3 to today plus 3, today in the middle", () => {
+    const days = calendarDays("2026-11-22T09:00:00Z");
+    expect(days.map((d) => d.key)).toEqual([
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-21",
+      "2026-11-22",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+    ]);
+    expect(days.map((d) => d.offset)).toEqual([-3, -2, -1, 0, 1, 2, 3]);
+  });
+
+  it("takes today from Madeira's clock", () => {
+    // 23:30 UTC in August is already the next day in Madeira.
+    const days = calendarDays("2026-08-22T23:30:00Z");
+    expect(days.find((d) => d.offset === 0)?.key).toBe("2026-08-23");
+  });
+
+  it("has one entry per calendar day across the March DST change", () => {
+    const days = calendarDays("2026-03-29T12:00:00Z");
+    expect(days.map((d) => d.key)).toEqual([
+      "2026-03-26",
+      "2026-03-27",
+      "2026-03-28",
+      "2026-03-29",
+      "2026-03-30",
+      "2026-03-31",
+      "2026-04-01",
+    ]);
+  });
+
+  it("has one entry per calendar day across the October DST change", () => {
+    const days = calendarDays("2026-10-25T12:00:00Z");
+    expect(days.map((d) => d.key)).toEqual([
+      "2026-10-22",
+      "2026-10-23",
+      "2026-10-24",
+      "2026-10-25",
+      "2026-10-26",
+      "2026-10-27",
+      "2026-10-28",
+    ]);
+  });
+});
+
+describe("formatDayKey", () => {
+  it("follows the language", () => {
+    expect(formatDayKey("2026-11-21", "pt")).toBe("sáb 21 nov");
+    expect(formatDayKey("2026-11-21", "en")).toBe("Sat 21 Nov");
   });
 });

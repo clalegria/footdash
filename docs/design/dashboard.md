@@ -19,29 +19,18 @@ https://claude.ai/artifact/5Jwv5ouwc2r1HKWSTwM1At (sample data, frozen at Sun 22
   bold, Tier B dimmed.
 - **Right sidebar** beside the calendar: Tier B (Eredivisie, Scottish Prem, Brasileirão,
   Championship), top 3 each.
-- OPEN: calendar team names are cut off at ~160px per day: TLAs, two lines, or accept.
 
 ## Phone
 - DECIDED: different from desktop; it can't show all this at once. OPEN: how. Propose
   and agree before building. Note `.claude/rules/ui.md` says mobile-first: the desktop
   dashboard comes first here by the owner's choice; the phone layout follows.
 
-## Next session (handoff 2026-11-22): start building the dashboard
-The owner said "start building this". Read `docs/ROADMAP.md` phase 1, `product.md`,
-`trends.md`, `docs/sources.md`, `src/model.ts` and the rules in `.claude/rules/`. Nothing
-is ingested yet: `public/data/` is empty and there is no `pnpm ingest`.
-1. DECIDED (2026-11-22), the MVP cut: phase 1 builds the desktop dashboard from ESPN
-   with the 7 tables, form computed from matches, top-3 goals and assists (ESPN
-   `/statistics`, pulled forward from phase 2) and the calendar with scores and
-   kick-offs. TV channels, highlights and Tier B stay out until their phases, and the
-   layout leaves their slots empty.
-2. **Plan it** (Opus): the snapshot JSON shapes in `public/data/` (settle them against
-   `src/model.ts` before any parallel work), the ingest steps, and the UI components.
-   The v2 mockup's script has the render logic to port: it's sample-only, don't copy
-   its simulator.
-3. **Build with implementers** per `AGENTS.md`: ingest (`scripts/ingest/`, ESPN
-   provider, fixtures, `pnpm ingest`) and UI (`src/`) own disjoint files, so they can
-   run in parallel once the shapes are fixed. The `implementer` agent type wasn't
-   registered last session; if so again, use `general-purpose` with `model: "sonnet"`
-   and paste the rules from `.claude/agents/implementer.md` into the brief.
-4. Deploy and Cloudflare Access stay with the main agent (keys, Access).
+## Phase 1 status (2026-11-22)
+- DECIDED, the MVP cut: 7 tables with form computed from matches, top-3 goals and
+  assists, the calendar with scores and kick-offs. TV, highlights and Tier B slots stay
+  empty until their phases.
+- BUILT: `pnpm ingest` and the dashboard; it fits 1440×900 with real data.
+- OPEN: long names truncate (calendar teams, leader players: surname only?), and
+  "UEFA Champions League" wraps in its header.
+- NEXT: GitHub repo (private), the Actions ingest cron, Cloudflare Git deploy and
+  Access. These stay with the main agent (keys, Access); ask before creating anything.

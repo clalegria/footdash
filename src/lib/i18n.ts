@@ -1,0 +1,159 @@
+/**
+ * Every visible word, in Portuguese (the default) and English. Components never
+ * hold a literal label: they read `DICTIONARY[lang]`. Dates and times follow the
+ * language through src/lib/time.ts.
+ */
+import type { MatchStatus, ResultLetter } from "../model.js";
+
+export type Lang = "pt" | "en";
+
+export const DEFAULT_LANG: Lang = "pt";
+
+/** Where the choice is remembered between visits. */
+const STORAGE_KEY = "footdash-lang";
+
+export type Dictionary = {
+  htmlLang: string;
+  loading: string;
+  loadFailed: string;
+  loadFailedHint: string;
+  themeToLight: string;
+  themeToDark: string;
+  langGroup: string;
+  colPosition: string;
+  colPlayed: string;
+  colPoints: string;
+  colForm: string;
+  goals: string;
+  assists: string;
+  form: Record<ResultLetter, string>;
+  calendar: string;
+  today: string;
+  now: string;
+  noMatches: string;
+  matchCount: (n: number) => string;
+  /** Short label that replaces the score or kick-off for a match that is off. */
+  statusShort: Record<"POSTPONED" | "CANCELLED", string>;
+  statusLong: Record<MatchStatus, string>;
+  otherLeagues: string;
+  otherLeaguesSoon: string;
+  /** "há 3 h" / "3 h ago". */
+  ago: (age: string) => string;
+  updated: string;
+  staleLead: string;
+  age: {
+    minutes: (n: number) => string;
+    hours: (n: number) => string;
+    days: (n: number) => string;
+  };
+};
+
+export const DICTIONARY: Record<Lang, Dictionary> = {
+  pt: {
+    htmlLang: "pt-PT",
+    loading: "A carregar…",
+    loadFailed: "Não foi possível carregar os dados.",
+    loadFailedHint: "Corre pnpm ingest para gerar public/data/dashboard.json.",
+    themeToLight: "Mudar para tema claro",
+    themeToDark: "Mudar para tema escuro",
+    langGroup: "Idioma",
+    colPosition: "#",
+    colPlayed: "J",
+    colPoints: "Pts",
+    colForm: "Forma",
+    goals: "Golos",
+    assists: "Assist.",
+    form: { W: "V", D: "E", L: "D" },
+    calendar: "Calendário, últimos 3 e próximos 3 dias",
+    today: "hoje",
+    now: "agora",
+    noMatches: "sem jogos",
+    matchCount: (n) => (n === 1 ? "1 jogo" : `${n} jogos`),
+    statusShort: { POSTPONED: "ADI", CANCELLED: "ANU" },
+    statusLong: {
+      SCHEDULED: "Agendado",
+      LIVE: "Em jogo",
+      FINISHED: "Terminado",
+      POSTPONED: "Adiado",
+      CANCELLED: "Cancelado",
+    },
+    otherLeagues: "Outras ligas",
+    otherLeaguesSoon: "Em breve",
+    ago: (age) => `há ${age}`,
+    updated: "atualizado",
+    staleLead: "dados de",
+    age: {
+      minutes: (n) => `${n} min`,
+      hours: (n) => `${n} h`,
+      days: (n) => `${n} d`,
+    },
+  },
+  en: {
+    htmlLang: "en",
+    loading: "Loading…",
+    loadFailed: "Could not load the data.",
+    loadFailedHint: "Run pnpm ingest to generate public/data/dashboard.json.",
+    themeToLight: "Switch to light theme",
+    themeToDark: "Switch to dark theme",
+    langGroup: "Language",
+    colPosition: "#",
+    colPlayed: "P",
+    colPoints: "Pts",
+    colForm: "Form",
+    goals: "Goals",
+    assists: "Assists",
+    form: { W: "W", D: "D", L: "L" },
+    calendar: "Calendar, last 3 and next 3 days",
+    today: "today",
+    now: "now",
+    noMatches: "no matches",
+    matchCount: (n) => (n === 1 ? "1 match" : `${n} matches`),
+    statusShort: { POSTPONED: "PPD", CANCELLED: "CXL" },
+    statusLong: {
+      SCHEDULED: "Scheduled",
+      LIVE: "Live",
+      FINISHED: "Finished",
+      POSTPONED: "Postponed",
+      CANCELLED: "Cancelled",
+    },
+    otherLeagues: "Other leagues",
+    otherLeaguesSoon: "Coming soon",
+    ago: (age) => `${age} ago`,
+    updated: "updated",
+    staleLead: "data from",
+    age: {
+      minutes: (n) => `${n} min`,
+      hours: (n) => `${n} h`,
+      days: (n) => `${n} d`,
+    },
+  },
+};
+
+/** Reads a stored value, falling back for anything that is not a known language. */
+export function parseLang(raw: string | null): Lang {
+  return raw === "pt" || raw === "en" ? raw : DEFAULT_LANG;
+}
+
+/** The language to start in; storage can throw (private mode), so it is wrapped. */
+export function readLang(): Lang {
+  if (typeof localStorage === "undefined") {
+    return DEFAULT_LANG;
+  }
+  try {
+    return parseLang(localStorage.getItem(STORAGE_KEY));
+  } catch {
+    return DEFAULT_LANG;
+  }
+}
+
+/** Remembers the choice. Failing to is not worth surfacing. */
+export function saveLang(lang: Lang): void {
+  if (typeof localStorage === "undefined") {
+    return;
+  }
+  try {
+    localStorage.setItem(STORAGE_KEY, lang);
+  } catch {
+    // Remembering is a convenience.
+  }
+}
