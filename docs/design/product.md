@@ -37,7 +37,8 @@ Mobile-first. Top-right toggles, both remembered per browser:
 - DECIDED: **language**, Portuguese (default) or English; dates follow it (`sáb 21 nov` /
   `Sat 21 Nov`). Team and competition names stay as the provider gives them, except
   national teams (`Polónia` / `Poland`).
-- **Home**: *Last 7 days* (results, ▶ highlight) and *Next 7 days* (fixtures, PT
+- **Home**: being redesigned as a one-screen desktop dashboard: `dashboard.md`. v1 was
+  *Last 7 days* (results, ▶ highlight) and *Next 7 days* (fixtures, PT
   channel), grouped by day, sorted by importance; chips per tier and "favourites only".
 - **Calendar**: Mon–Sun grid with prev/next week; each cell a chip (time, teams, channel).
 - **Competition**: table with form dots, trend arrow, Δpos; goals and assists bar charts

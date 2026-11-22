@@ -56,7 +56,8 @@ its 12; API-Football only for a real gap. Findings, quirks and limits: `docs/sou
 ## Docs
 - `docs/ROADMAP.md` is what to build next; `docs/DECISIONS.md` is what to ask the owner
   about, not assume. Read both when picking up a roadmap item.
-- `docs/design/` holds designs not yet built: product and UI, trends and importance, TV,
+- `docs/design/` holds designs not yet built: product and UI, the dashboard (with the
+  current handoff), trends and importance, TV,
   highlights, calendar feed.
 - `.claude/rules/*.md` hold subsystem rules, loaded by path. How to write any doc:
   `.claude/rules/docs.md`.

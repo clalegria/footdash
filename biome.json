@@ -13,6 +13,7 @@
       "!public/data",
       "!data/history",
       "!tests/fixtures",
+      "!docs/design/mockups",
       "!**/*.md"
     ]
   },

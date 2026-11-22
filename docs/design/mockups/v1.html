@@ -1,0 +1,761 @@
+<title>footdash</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<style>
+/* Layout: a phone-first column of match rows; on wide screens results and fixtures sit side by side.
+   Tokens follow footdash's src/index.css (graphite hue 250, pitch-green primary); light mirrors alt-hist-race-sim. */
+:root {
+  --font-sans: "Archivo", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+
+  --background: oklch(19% 0.012 250);
+  --foreground: oklch(97% 0.004 250);
+  --card: oklch(23.5% 0.013 250);
+  --card-header: oklch(16% 0.011 250);
+  --muted: oklch(28.5% 0.014 250);
+  --muted-foreground: oklch(78% 0.015 250);
+  --subtle: oklch(64% 0.014 250);
+  --row-alt: oklch(25.5% 0.014 250);
+  --border: oklch(33% 0.015 250);
+  --accent: oklch(30.5% 0.015 250);
+  --primary: oklch(72% 0.15 150);
+  --primary-foreground: oklch(19% 0.012 250);
+  --primary-soft: oklch(72% 0.15 150 / 0.14);
+  --win: oklch(72% 0.15 150);
+  --draw: oklch(70% 0.02 250);
+  --loss: oklch(65% 0.18 25);
+  --warn: oklch(80% 0.13 80);
+  --on-dot: oklch(19% 0.012 250);
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    --background: oklch(95.5% 0.005 250);
+    --foreground: oklch(18% 0.015 250);
+    --card: oklch(99.5% 0.002 250);
+    --card-header: oklch(91.5% 0.007 250);
+    --muted: oklch(95% 0.006 250);
+    --muted-foreground: oklch(44% 0.015 250);
+    --subtle: oklch(50% 0.014 250);
+    --row-alt: oklch(97.2% 0.004 250);
+    --border: oklch(87% 0.008 250);
+    --accent: oklch(89% 0.009 250);
+    --primary: oklch(50% 0.14 150);
+    --primary-foreground: oklch(98% 0.01 150);
+    --primary-soft: oklch(50% 0.14 150 / 0.1);
+    --win: oklch(54% 0.15 150);
+    --draw: oklch(58% 0.015 250);
+    --loss: oklch(52% 0.19 25);
+    --warn: oklch(58% 0.14 70);
+    --on-dot: oklch(98% 0.01 250);
+    color-scheme: light;
+  }
+}
+:root[data-theme="light"] {
+  --background: oklch(95.5% 0.005 250);
+  --foreground: oklch(18% 0.015 250);
+  --card: oklch(99.5% 0.002 250);
+  --card-header: oklch(91.5% 0.007 250);
+  --muted: oklch(95% 0.006 250);
+  --muted-foreground: oklch(44% 0.015 250);
+  --subtle: oklch(50% 0.014 250);
+  --row-alt: oklch(97.2% 0.004 250);
+  --border: oklch(87% 0.008 250);
+  --accent: oklch(89% 0.009 250);
+  --primary: oklch(50% 0.14 150);
+  --primary-foreground: oklch(98% 0.01 150);
+  --primary-soft: oklch(50% 0.14 150 / 0.1);
+  --win: oklch(54% 0.15 150);
+  --draw: oklch(58% 0.015 250);
+  --loss: oklch(52% 0.19 25);
+  --warn: oklch(58% 0.14 70);
+  --on-dot: oklch(98% 0.01 250);
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+button { font: inherit; color: inherit; }
+a { color: inherit; }
+.mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+
+/* ── Header ── */
+.topbar {
+  position: sticky;
+  top: env(safe-area-inset-top, 0px);
+  z-index: 5;
+  background: var(--card-header);
+  border-bottom: 1px solid var(--border);
+}
+.topbar-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding-inline: 16px;
+  padding-block: 10px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.brand { display: flex; align-items: center; gap: 8px; font-weight: 800; letter-spacing: -0.02em; font-size: 18px; }
+.brand svg { width: 22px; height: 22px; color: var(--primary); }
+.nav { display: flex; gap: 2px; order: 3; width: 100%; overflow-x: auto; }
+.nav button {
+  background: none; border: 0; cursor: pointer;
+  padding: 6px 10px; color: var(--muted-foreground); font-weight: 600; font-size: 14px;
+  border-bottom: 2px solid transparent; white-space: nowrap;
+}
+.nav button:hover { color: var(--foreground); }
+.nav button[aria-current="page"] { color: var(--foreground); border-bottom-color: var(--primary); }
+.toggles { margin-left: auto; display: flex; gap: 6px; align-items: center; }
+.icon-btn {
+  width: 32px; height: 32px; display: inline-flex; align-items: center; justify-content: center;
+  border: 1px solid var(--border); background: transparent; color: var(--muted-foreground); cursor: pointer;
+}
+.icon-btn:hover { color: var(--foreground); background: var(--accent); }
+.icon-btn svg { width: 16px; height: 16px; }
+.lang { display: inline-flex; border: 1px solid var(--border); height: 32px; }
+.lang button {
+  border: 0; background: transparent; cursor: pointer; padding: 0 9px;
+  font-family: var(--font-mono); font-size: 12px; font-weight: 600; letter-spacing: 0.06em; color: var(--muted-foreground);
+}
+.lang button:hover { color: var(--foreground); background: var(--accent); }
+.lang button[aria-pressed="true"] { background: var(--primary); color: var(--primary-foreground); }
+:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+@media (min-width: 760px) {
+  .nav { order: 0; width: auto; margin-left: 12px; }
+}
+
+/* ── Page ── */
+.page { max-width: 1120px; margin: 0 auto; padding-inline: 16px; padding-block: 16px 40px; display: grid; gap: 16px; }
+.sample-note { font-size: 12px; color: var(--subtle); display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.sample-note .pill { border: 1px dashed var(--border); padding: 1px 7px; color: var(--muted-foreground); }
+
+.chips { display: flex; gap: 6px; flex-wrap: wrap; }
+.chip {
+  border: 1px solid var(--border); background: var(--card); cursor: pointer;
+  padding: 4px 10px; font-size: 13px; font-weight: 600; color: var(--muted-foreground);
+}
+.chip:hover { color: var(--foreground); }
+.chip[aria-pressed="true"] { border-color: var(--primary); color: var(--foreground); background: var(--primary-soft); }
+
+.columns { display: grid; gap: 16px; }
+.columns > * { min-width: 0; }
+@media (min-width: 900px) { .columns { grid-template-columns: 1fr 1fr; align-items: start; } }
+
+.panel { background: var(--card); border: 1px solid var(--border); min-width: 0; }
+.panel-head {
+  background: var(--card-header); border-bottom: 1px solid var(--border);
+  padding: 9px 12px; display: flex; align-items: baseline; justify-content: space-between; gap: 8px;
+}
+.panel-head h2 { margin: 0; font-size: 15px; font-weight: 700; letter-spacing: -0.01em; }
+.panel-head .meta { font-size: 12px; color: var(--subtle); }
+
+.day { padding: 6px 12px; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--subtle); background: var(--row-alt); border-bottom: 1px solid var(--border); }
+.day .today { color: var(--primary); }
+
+/* ── Match row ── */
+.match {
+  display: grid;
+  grid-template-columns: 46px 1fr auto;
+  gap: 10px;
+  align-items: center;
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--border);
+  position: relative;
+}
+.match:last-child { border-bottom: 0; }
+.match.fav::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--primary); }
+.when { display: grid; gap: 2px; justify-items: start; }
+.when .time { font-size: 14px; font-weight: 600; }
+.comp {
+  font-family: var(--font-mono); font-size: 10px; font-weight: 600; letter-spacing: 0.04em;
+  padding: 0 4px; border: 1px solid var(--border); color: var(--muted-foreground);
+}
+.teams { display: grid; gap: 1px; min-width: 0; }
+.team { display: flex; align-items: center; gap: 8px; justify-content: space-between; min-width: 0; }
+.team .name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.team.is-fav .name { font-weight: 700; }
+.team.is-follow .name { font-weight: 600; }
+.team .star { color: var(--primary); font-size: 11px; margin-left: 4px; }
+.score { font-family: var(--font-mono); font-weight: 600; min-width: 1.2ch; text-align: right; }
+.team.lost .name, .team.lost .score { color: var(--muted-foreground); }
+.sub { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; font-size: 12px; color: var(--subtle); margin-top: 3px; }
+.tv { color: var(--muted-foreground); font-weight: 600; }
+.tv.likely { font-style: italic; font-weight: 500; }
+.tag { font-size: 11px; font-weight: 700; padding: 0 5px; background: var(--primary-soft); color: var(--primary); }
+.actions { display: flex; gap: 4px; }
+.act {
+  width: 30px; height: 30px; display: inline-flex; align-items: center; justify-content: center;
+  border: 1px solid var(--border); color: var(--muted-foreground); text-decoration: none;
+}
+.act:hover { color: var(--foreground); background: var(--accent); }
+.act.hl { color: var(--primary); border-color: var(--primary); }
+.act svg { width: 14px; height: 14px; }
+.empty { padding: 20px 12px; color: var(--subtle); font-size: 14px; }
+
+/* ── Calendar ── */
+.weekbar { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.weekbar h2 { margin: 0; font-size: 18px; letter-spacing: -0.01em; flex: 1; min-width: 12ch; }
+.grid7 { display: grid; gap: 8px; }
+@media (min-width: 900px) { .grid7 { grid-template-columns: repeat(7, minmax(0, 1fr)); } }
+.cell { background: var(--card); border: 1px solid var(--border); min-height: 70px; min-width: 0; }
+.cell-head { padding: 5px 8px; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; background: var(--card-header); border-bottom: 1px solid var(--border); color: var(--muted-foreground); }
+.cell-head.today { color: var(--primary); }
+.cell-body { padding: 6px; display: grid; gap: 6px; }
+.mchip { border: 1px solid var(--border); background: var(--row-alt); padding: 5px 6px; font-size: 12px; line-height: 1.3; position: relative; }
+.mchip.fav { border-color: var(--primary); }
+.mchip .t { font-family: var(--font-mono); font-weight: 600; }
+.mchip .v { font-weight: 600; display: block; }
+.mchip .c { color: var(--subtle); display: block; }
+.mchip .c.likely { font-style: italic; }
+
+/* ── Competition ── */
+.comp-title { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.comp-title h2 { margin: 0; font-size: 22px; letter-spacing: -0.02em; }
+.comp-title .meta { color: var(--subtle); font-size: 13px; }
+.scroll-x { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th { text-align: left; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--subtle); background: var(--card-header); padding: 7px 8px; border-bottom: 1px solid var(--border); white-space: nowrap; }
+td { padding: 6px 8px; border-bottom: 1px solid var(--border); white-space: nowrap; }
+tbody tr:nth-child(even) td { background: var(--row-alt); }
+td.num, th.num { text-align: right; font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+td.pos { font-family: var(--font-mono); color: var(--subtle); width: 2.5em; }
+tr.fav td.team-cell { font-weight: 700; }
+tr.fav td.pos { box-shadow: inset 3px 0 0 var(--primary); color: var(--primary); }
+tr.follow td.team-cell { font-weight: 600; }
+tr.cut td { border-bottom: 2px solid var(--subtle); }
+.form { display: inline-flex; gap: 3px; }
+.dot { width: 17px; height: 17px; display: inline-flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 10px; font-weight: 600; color: var(--on-dot); }
+.dot.W { background: var(--win); }
+.dot.D { background: var(--draw); }
+.dot.L { background: var(--loss); }
+.trend { font-weight: 700; }
+.trend.up { color: var(--win); }
+.trend.down { color: var(--loss); }
+.trend.flat { color: var(--subtle); }
+.delta.up { color: var(--win); }
+.delta.down { color: var(--loss); }
+.delta.flat { color: var(--subtle); }
+.spark { display: block; }
+.spark path { fill: none; stroke: var(--muted-foreground); stroke-width: 1.4; }
+.spark circle { fill: var(--primary); }
+.legend { font-size: 12px; color: var(--subtle); padding: 8px 12px; display: flex; gap: 14px; flex-wrap: wrap; }
+.hide-sm { display: none; }
+@media (min-width: 640px) { .hide-sm { display: table-cell; } }
+
+.bars { padding: 10px 12px; display: grid; gap: 7px; }
+.bar-row { display: grid; grid-template-columns: minmax(0, 11rem) 1fr 2.2ch; gap: 8px; align-items: center; font-size: 13px; }
+.bar-row .who { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bar-row .who small { color: var(--subtle); font-size: 11px; margin-left: 4px; }
+.bar-track { height: 10px; background: var(--muted); }
+.bar-fill { height: 100%; background: var(--primary); }
+.bar-fill.assist { background: var(--muted-foreground); }
+.bar-row .n { font-family: var(--font-mono); font-weight: 600; text-align: right; }
+
+/* ── Footer ── */
+.foot { border-top: 1px solid var(--border); padding-top: 12px; display: flex; gap: 14px; flex-wrap: wrap; font-size: 12px; color: var(--subtle); }
+.foot .src { display: inline-flex; gap: 6px; align-items: center; }
+.foot .ok { width: 7px; height: 7px; background: var(--win); display: inline-block; }
+.foot .stale { width: 7px; height: 7px; background: var(--warn); display: inline-block; }
+.foot .off { width: 7px; height: 7px; border: 1px solid var(--subtle); display: inline-block; }
+.foot .warn-text { color: var(--warn); font-weight: 600; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .chip, .nav button, .act, .icon-btn { transition: background-color .12s, color .12s, border-color .12s; }
+}
+</style>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+        <rect x="2.5" y="5" width="19" height="14" />
+        <path d="M12 5v14" /><circle cx="12" cy="12" r="2.8" />
+        <path d="M2.5 9.5h2.5v5H2.5M21.5 9.5H19v5h2.5" />
+      </svg>
+      footdash
+    </div>
+    <nav class="nav" id="nav" aria-label="Main"></nav>
+    <div class="toggles">
+      <div class="lang" role="group" id="lang" aria-label="Language">
+        <button type="button" id="lang-pt" data-lang="pt">PT</button>
+        <button type="button" id="lang-en" data-lang="en">EN</button>
+      </div>
+      <button type="button" class="icon-btn" id="theme-toggle"></button>
+    </div>
+  </div>
+</header>
+
+<main class="page" id="app"></main>
+
+<script>
+(function () {
+  "use strict";
+
+  // ── The moment this mockup is frozen at: the 06:00 UTC ingest of Sunday 22 Nov 2026. ──
+  var NOW = Date.parse("2026-11-22T09:00:00Z");
+  var TZ = "Atlantic/Madeira";
+
+  // ── Words ──
+  var T = {
+    pt: {
+      week: "Esta semana", calendar: "Calendário", competition: "Liga Portugal",
+      last7: "Últimos 7 dias", next7: "Próximos 7 dias",
+      all: "Todas", favs: "Só favoritos", tier: "Nível",
+      today: "hoje", tomorrow: "amanhã",
+      likely: "provável", noTv: "—",
+      derby: "Clássico", highlight: "Ver resumo", moreTv: "TV noutros países", zz: "Abrir no zerozero",
+      sample: "Maquete com dados de exemplo", updated: "Dados de dom 22 nov, 09:00",
+      matches: function (n) { return n === 1 ? "1 jogo" : n + " jogos"; },
+      noMatches: "Nenhum jogo com este filtro.",
+      prevWeek: "Semana anterior", nextWeek: "Semana seguinte",
+      emptyWeek: "Sem jogos nesta semana nos dados de exemplo.",
+      round: "Jornada", season: "Época 2026-27",
+      thPos: "#", thTeam: "Equipa", thP: "J", thW: "V", thD: "E", thL: "D", thGD: "DG", thPts: "Pts",
+      thForm: "Forma", thTrend: "Tend.", thDelta: "Δ28d", thSeason: "Época",
+      legendTrend: "▲ a subir  ▼ a descer  ▬ estável (pontos por jogo nos últimos 5 vs. época, ou posição há 28 dias)",
+      legendCut: "Linha: lugares europeus",
+      scorers: "Melhores marcadores", assists: "Assistências", top: "Top 8",
+      srcOk: "atualizado há 3 h", srcStale: "dados de há 9 h", srcOff: "reserva, não usado",
+      themeTo: { light: "Mudar para tema claro", dark: "Mudar para tema escuro" },
+      form: { W: "V", D: "E", L: "D" },
+      days: ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"],
+      months: ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"],
+      stage: { "Liga A · J5": "Liga A · J5", "Liga A · J6": "Liga A · J6", "Fase de liga · J5": "Fase de liga · J5" },
+    },
+    en: {
+      week: "This week", calendar: "Calendar", competition: "Liga Portugal",
+      last7: "Last 7 days", next7: "Next 7 days",
+      all: "All", favs: "Favourites only", tier: "Tier",
+      today: "today", tomorrow: "tomorrow",
+      likely: "likely", noTv: "—",
+      derby: "Derby", highlight: "Watch highlights", moreTv: "TV in other countries", zz: "Open on zerozero",
+      sample: "Mockup with sample data", updated: "Data from Sun 22 Nov, 09:00",
+      matches: function (n) { return n === 1 ? "1 match" : n + " matches"; },
+      noMatches: "No matches for this filter.",
+      prevWeek: "Previous week", nextWeek: "Next week",
+      emptyWeek: "No matches this week in the sample data.",
+      round: "Matchday", season: "Season 2026-27",
+      thPos: "#", thTeam: "Team", thP: "P", thW: "W", thD: "D", thL: "L", thGD: "GD", thPts: "Pts",
+      thForm: "Form", thTrend: "Trend", thDelta: "Δ28d", thSeason: "Season",
+      legendTrend: "▲ improving  ▼ getting worse  ▬ steady (points per game over the last 5 vs. season, or position 28 days ago)",
+      legendCut: "Line: European places",
+      scorers: "Top scorers", assists: "Assists", top: "Top 8",
+      srcOk: "updated 3 h ago", srcStale: "data from 9 h ago", srcOff: "fallback, not used",
+      themeTo: { light: "Switch to light theme", dark: "Switch to dark theme" },
+      form: { W: "W", D: "D", L: "L" },
+      days: ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
+      months: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+      stage: { "Liga A · J5": "League A · MD5", "Liga A · J6": "League A · MD6", "Fase de liga · J5": "League phase · MD5" },
+    },
+  };
+
+  // ── Sample data: what public/data/*.json could hold. Every number is invented. ──
+  var COMPS = {
+    lp: { name: "Liga Portugal", code: "LP", tier: "A" },
+    pl: { name: "Premier League", code: "PL", tier: "A" },
+    ll: { name: "La Liga", code: "LL", tier: "A" },
+    sa: { name: "Serie A", code: "SA", tier: "A" },
+    bl: { name: "Bundesliga", code: "BL", tier: "A" },
+    ucl: { name: "Champions League", code: "UCL", tier: "A" },
+    uel: { name: "Europa League", code: "UEL", tier: "C" },
+    unl: { name: "Nations League", code: "UNL", tier: "N" },
+  };
+
+  var FAVS = { "fc-porto": 1, "fc-barcelona": 1, portugal: 1 };
+  var FOLLOW = { "cs-maritimo": 1 };
+  var DERBIES = [["fc-porto", "sl-benfica"], ["sl-benfica", "sporting-cp"], ["fc-porto", "sporting-cp"]];
+  // Top-4 sides per league, as the standings would say.
+  var TOP = { "fc-porto": 1, "sporting-cp": 1, "sl-benfica": 1, "sc-braga": 1, arsenal: 1, "man-city": 1, liverpool: 1, chelsea: 1,
+    "real-madrid": 1, "fc-barcelona": 1, atletico: 1, inter: 1, napoli: 1, juventus: 1, milan: 1, bayern: 1 };
+
+  var TEAMS = {
+    "fc-porto": ["FC Porto", "POR"], "sl-benfica": ["Benfica", "BEN"], "sporting-cp": ["Sporting CP", "SCP"],
+    "sc-braga": ["SC Braga", "BRA"], "vitoria-sc": ["Vitória SC", "VSC"], "cs-maritimo": ["Marítimo", "MAR"],
+    "gil-vicente": ["Gil Vicente", "GIL"], famalicao: ["Famalicão", "FAM"], estoril: ["Estoril", "EST"],
+    "casa-pia": ["Casa Pia", "CPA"], arsenal: ["Arsenal", "ARS"], chelsea: ["Chelsea", "CHE"],
+    "aston-villa": ["Aston Villa", "AVL"], sunderland: ["Sunderland", "SUN"], "man-city": ["Manchester City", "MCI"],
+    tottenham: ["Tottenham", "TOT"], liverpool: ["Liverpool", "LIV"], "man-united": ["Manchester United", "MUN"],
+    "fc-barcelona": ["FC Barcelona", "BAR"], sevilla: ["Sevilla", "SEV"], "real-madrid": ["Real Madrid", "RMA"],
+    "real-sociedad": ["Real Sociedad", "RSO"], rayo: ["Rayo Vallecano", "RAY"], valencia: ["Valencia", "VAL"],
+    atletico: ["Atlético Madrid", "ATM"], lazio: ["Lazio", "LAZ"], lecce: ["Lecce", "LEC"], juventus: ["Juventus", "JUV"],
+    inter: ["Inter", "INT"], milan: ["Milan", "MIL"], napoli: ["Napoli", "NAP"], atalanta: ["Atalanta", "ATA"],
+    bayern: ["Bayern München", "BAY"], freiburg: ["Freiburg", "SCF"], dortmund: ["Dortmund", "BVB"], leipzig: ["RB Leipzig", "RBL"],
+    psg: ["Paris Saint-Germain", "PSG"], roma: ["Roma", "ROM"], lyon: ["Lyon", "OL"],
+    portugal: [{ pt: "Portugal", en: "Portugal" }, "POR"], poland: [{ pt: "Polónia", en: "Poland" }, "POL"],
+    croatia: [{ pt: "Croácia", en: "Croatia" }, "CRO"],
+  };
+
+  var YT = {
+    dazn: "https://www.youtube.com/@DAZNPortugal",
+    sporttv: "https://www.youtube.com/@sporttvportugal",
+    seriea: "https://www.youtube.com/@seriea",
+  };
+
+  // [competition, kick-off UTC, home, away, score or null, TV, "c"onfirmed / "l"ikely, highlight channel, round/stage]
+  var MATCHES = [
+    ["unl", "2026-11-15T19:45:00Z", "portugal", "poland", [3, 1], "RTP1", "c", "sporttv", "Liga A · J5"],
+    ["unl", "2026-11-18T19:45:00Z", "croatia", "portugal", [1, 1], "RTP1", "c", null, "Liga A · J6"],
+    ["lp", "2026-11-21T15:30:00Z", "cs-maritimo", "estoril", [1, 0], "Sport TV 2", "l", null, 11],
+    ["lp", "2026-11-21T18:00:00Z", "sporting-cp", "sc-braga", [2, 1], "Sport TV 1", "l", "sporttv", 11],
+    ["lp", "2026-11-21T20:30:00Z", "sl-benfica", "casa-pia", [4, 0], "BTV", "l", null, 11],
+    ["pl", "2026-11-21T15:00:00Z", "aston-villa", "sunderland", [0, 0], "DAZN 1", "l", "dazn", 12],
+    ["pl", "2026-11-21T17:30:00Z", "man-city", "tottenham", [2, 2], "DAZN 2", "l", "dazn", 12],
+    ["ll", "2026-11-21T20:00:00Z", "fc-barcelona", "sevilla", [3, 1], "DAZN 1", "l", "dazn", 14],
+    ["ll", "2026-11-21T13:00:00Z", "rayo", "valencia", [0, 1], "DAZN 3", "l", null, 14],
+    ["sa", "2026-11-21T14:00:00Z", "lazio", "lecce", [2, 0], "Sport TV 3", "l", "seriea", 13],
+    ["bl", "2026-11-21T14:30:00Z", "bayern", "freiburg", [4, 1], null, "l", null, 11],
+
+    ["lp", "2026-11-22T18:00:00Z", "fc-porto", "vitoria-sc", null, "Sport TV 1", "l", null, 11],
+    ["lp", "2026-11-22T15:30:00Z", "gil-vicente", "famalicao", null, "Sport TV 2", "l", null, 11],
+    ["pl", "2026-11-22T16:30:00Z", "arsenal", "chelsea", null, "DAZN 1", "l", null, 12],
+    ["ll", "2026-11-22T13:00:00Z", "real-madrid", "real-sociedad", null, "DAZN 1", "l", null, 14],
+    ["sa", "2026-11-22T19:45:00Z", "juventus", "inter", null, "Sport TV 2", "l", null, 13],
+    ["bl", "2026-11-22T16:30:00Z", "dortmund", "leipzig", null, null, "l", null, 11],
+    ["ucl", "2026-11-24T20:00:00Z", "fc-barcelona", "bayern", null, "Sport TV 1", "l", null, "Fase de liga · J5"],
+    ["ucl", "2026-11-24T20:00:00Z", "liverpool", "real-madrid", null, "DAZN 1", "l", null, "Fase de liga · J5"],
+    ["ucl", "2026-11-24T17:45:00Z", "sporting-cp", "atalanta", null, "Sport TV 2", "l", null, "Fase de liga · J5"],
+    ["ucl", "2026-11-25T20:00:00Z", "sl-benfica", "psg", null, "Sport TV 1", "c", null, "Fase de liga · J5"],
+    ["ucl", "2026-11-25T20:00:00Z", "inter", "man-city", null, "DAZN 1", "l", null, "Fase de liga · J5"],
+    ["uel", "2026-11-26T20:00:00Z", "fc-porto", "roma", null, "DAZN 1", "l", null, "Fase de liga · J5"],
+    ["uel", "2026-11-26T17:45:00Z", "sc-braga", "lyon", null, "Sport TV 2", "l", null, "Fase de liga · J5"],
+    ["lp", "2026-11-28T18:00:00Z", "cs-maritimo", "fc-porto", null, "Sport TV 1", "l", null, 12],
+    ["ll", "2026-11-28T20:00:00Z", "atletico", "fc-barcelona", null, "DAZN 1", "l", null, 15],
+    ["lp", "2026-11-29T20:30:00Z", "sl-benfica", "sporting-cp", null, "BTV", "l", null, 12],
+    ["pl", "2026-11-29T16:30:00Z", "liverpool", "man-united", null, "DAZN 1", "l", null, 13],
+    ["sa", "2026-11-29T19:45:00Z", "milan", "napoli", null, "Sport TV 1", "l", null, 14],
+  ].map(function (r, i) {
+    return { id: i, comp: r[0], ko: r[1], home: r[2], away: r[3], score: r[4], tv: r[5], tvConf: r[6], hl: r[7], round: r[8] };
+  });
+
+  // Liga Portugal after matchday 11: [id, name, W, D, L, GF, GA, last-5 form oldest→newest, position after each round]
+  var TABLE_RAW = [
+    ["fc-porto", "FC Porto", 9, 2, 0, 26, 6, "WWDWW", [2, 1, 1, 1, 2, 1, 1, 2, 1, 1, 1]],
+    ["sporting-cp", "Sporting CP", 9, 1, 1, 28, 9, "WDWWW", [1, 2, 2, 3, 1, 2, 2, 1, 2, 2, 2]],
+    ["sl-benfica", "Benfica", 8, 2, 1, 25, 8, "WLWWW", [3, 3, 3, 2, 3, 3, 3, 3, 3, 3, 3]],
+    ["sc-braga", "SC Braga", 6, 3, 2, 19, 11, "WWDWL", [6, 4, 5, 4, 4, 4, 5, 4, 4, 4, 4]],
+    ["gil-vicente", "Gil Vicente", 5, 4, 2, 14, 10, "DWWWD", [9, 7, 8, 7, 6, 6, 6, 6, 5, 5, 5]],
+    ["famalicao", "Famalicão", 5, 3, 3, 13, 11, "LLDLW", [4, 5, 4, 5, 5, 5, 4, 5, 6, 6, 6]],
+    ["vitoria-sc", "Vitória SC", 5, 2, 4, 15, 14, "WLWLD", [5, 6, 6, 6, 7, 7, 7, 7, 7, 7, 7]],
+    ["cs-maritimo", "Marítimo", 4, 4, 3, 12, 12, "WWDWW", [14, 16, 15, 13, 13, 12, 11, 10, 9, 9, 8]],
+    ["moreirense", "Moreirense", 4, 3, 4, 13, 15, "DLWLD", [8, 8, 7, 8, 8, 8, 8, 8, 8, 8, 9]],
+    ["estoril", "Estoril", 4, 2, 5, 16, 17, "LWLWL", [7, 9, 9, 9, 9, 9, 10, 9, 10, 10, 10]],
+    ["santa-clara", "Santa Clara", 3, 4, 4, 9, 12, "DDLWD", [10, 10, 10, 10, 10, 11, 9, 11, 11, 11, 11]],
+    ["rio-ave", "Rio Ave", 2, 5, 4, 11, 15, "DLDDW", [12, 12, 13, 14, 14, 14, 13, 13, 12, 13, 12]],
+    ["arouca", "Arouca", 2, 4, 5, 12, 18, "LDLWD", [11, 11, 11, 11, 11, 10, 12, 12, 13, 12, 13]],
+    ["nacional", "Nacional", 2, 3, 6, 9, 15, "LLDLL", [13, 13, 12, 12, 12, 13, 14, 14, 14, 14, 14]],
+    ["casa-pia", "Casa Pia", 2, 2, 7, 10, 20, "LLWLL", [16, 14, 14, 15, 15, 15, 15, 15, 15, 15, 15]],
+    ["alverca", "Alverca", 2, 1, 8, 9, 22, "LLLWL", [15, 15, 16, 16, 17, 17, 17, 16, 16, 17, 16]],
+    ["estrela", "Estrela Amadora", 1, 3, 7, 8, 16, "DLLDL", [17, 17, 17, 17, 16, 16, 16, 17, 17, 16, 17]],
+    ["tondela", "Tondela", 1, 2, 8, 7, 25, "LWLDL", [18, 18, 18, 18, 18, 18, 18, 18, 18, 18, 18]],
+  ];
+
+  var SCORERS = [
+    ["Samu", "fc-porto", 10], ["Luis Suárez", "sporting-cp", 9], ["Vangelis Pavlidis", "sl-benfica", 8],
+    ["Ricardo Horta", "sc-braga", 6], ["Francisco Trincão", "sporting-cp", 5], ["Rodrigo Mora", "fc-porto", 5],
+    ["Fábio Blanco", "cs-maritimo", 5], ["Gustavo Sá", "famalicao", 4],
+  ];
+  var ASSISTS = [
+    ["Francisco Trincão", "sporting-cp", 7], ["Rodrigo Mora", "fc-porto", 6], ["Fredrik Aursnes", "sl-benfica", 5],
+    ["Pepê", "fc-porto", 5], ["Geny Catamo", "sporting-cp", 4], ["Ricardo Horta", "sc-braga", 4],
+    ["Rodrigo Zalazar", "sc-braga", 3], ["Fábio Blanco", "cs-maritimo", 3],
+  ];
+
+  // Trend thresholds: config in the real app (docs/design/trends.md).
+  var TREND = { ppg: 0.4, pos: 3 };
+
+  // ── State ──
+  var state = { view: "week", lang: "pt", tier: "all", favOnly: false, weekOffset: 0 };
+
+  function store(key, value) {
+    try { if (value === undefined) return localStorage.getItem(key); localStorage.setItem(key, value); } catch (e) { return null; }
+    return null;
+  }
+  var savedLang = store("footdash-lang");
+  if (savedLang === "pt" || savedLang === "en") state.lang = savedLang;
+  var savedView = store("footdash-view");
+  if (savedView === "week" || savedView === "calendar" || savedView === "competition") state.view = savedView;
+  var savedTheme = store("footdash-theme");
+  if (savedTheme === "light" || savedTheme === "dark") document.documentElement.setAttribute("data-theme", savedTheme);
+
+  function t() { return T[state.lang]; }
+
+  // ── Time: UTC in, Madeira out ──
+  var fmt = new Intl.DateTimeFormat("en-GB", { timeZone: TZ, year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23" });
+  function local(iso) {
+    var p = {};
+    fmt.formatToParts(new Date(iso)).forEach(function (x) { p[x.type] = x.value; });
+    var y = +p.year, m = +p.month, d = +p.day;
+    var dow = new Date(Date.UTC(y, m - 1, d)).getUTCDay();
+    return { key: p.year + "-" + p.month + "-" + p.day, y: y, m: m, d: d, dow: dow, time: p.hour + ":" + p.minute };
+  }
+  function dayLabel(l) {
+    var w = t();
+    return w.days[l.dow] + " " + l.d + " " + w.months[l.m - 1];
+  }
+  var todayKey = local(new Date(NOW).toISOString()).key;
+  var tomorrowKey = local(new Date(NOW + 864e5).toISOString()).key;
+
+  // ── Derived: importance (docs/design/trends.md, simplified) ──
+  function isDerby(m) {
+    return DERBIES.some(function (p) { return (p[0] === m.home && p[1] === m.away) || (p[1] === m.home && p[0] === m.away); });
+  }
+  function importance(m) {
+    var s = 0;
+    if (FAVS[m.home] || FAVS[m.away]) s += 50;
+    if (FOLLOW[m.home] || FOLLOW[m.away]) s += 20;
+    if (TOP[m.home] && TOP[m.away]) s += 15;
+    if (COMPS[m.comp].tier === "A") s += 10;
+    if (isDerby(m)) s += 10;
+    return s;
+  }
+  MATCHES.forEach(function (m) { m.importance = importance(m); m.local = local(m.ko); });
+
+  function teamName(id) {
+    var n = TEAMS[id][0];
+    return typeof n === "string" ? n : n[state.lang];
+  }
+
+  // ── Icons (hand-drawn, as in alt-hist-race-sim's ThemeToggle) ──
+  var ICON = {
+    sun: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path stroke-linecap="round" d="M12 2.5v2.2M12 19.3v2.2M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6"/></svg>',
+    moon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.4 8.4 0 1 0 10.2 10.2Z"/></svg>',
+    play: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>',
+    tv: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="6" width="18" height="12"/><path d="M8 21h8M9 2.5l3 3.5 3-3.5"/></svg>',
+    out: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg>',
+    left: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>',
+    right: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>',
+  };
+
+  // ── Header: nav and toggles ──
+  function effectiveTheme() {
+    var set = document.documentElement.getAttribute("data-theme");
+    if (set === "light" || set === "dark") return set;
+    return window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+  }
+  function renderHeader() {
+    var w = t();
+    document.documentElement.lang = state.lang === "pt" ? "pt-PT" : "en";
+    var views = [["week", w.week], ["calendar", w.calendar], ["competition", w.competition]];
+    document.getElementById("nav").innerHTML = views.map(function (v) {
+      return '<button type="button" id="nav-' + v[0] + '" data-view="' + v[0] + '"' + (state.view === v[0] ? ' aria-current="page"' : "") + ">" + v[1] + "</button>";
+    }).join("");
+    ["pt", "en"].forEach(function (l) {
+      document.getElementById("lang-" + l).setAttribute("aria-pressed", String(state.lang === l));
+    });
+    var next = effectiveTheme() === "dark" ? "light" : "dark";
+    var btn = document.getElementById("theme-toggle");
+    btn.innerHTML = next === "light" ? ICON.sun : ICON.moon;
+    btn.title = w.themeTo[next];
+    btn.setAttribute("aria-label", w.themeTo[next]);
+  }
+
+  // ── Week view ──
+  function passesFilter(m) {
+    if (state.favOnly && !(FAVS[m.home] || FAVS[m.away] || FOLLOW[m.home] || FOLLOW[m.away])) return false;
+    if (state.tier !== "all" && COMPS[m.comp].tier !== state.tier) return false;
+    return true;
+  }
+
+  function roundLabel(m) {
+    var w = t();
+    if (typeof m.round === "number") return w.round + " " + m.round;
+    return w.stage[m.round] || m.round;
+  }
+
+  function matchRow(m) {
+    var w = t();
+    var done = m.score !== null;
+    var fav = FAVS[m.home] || FAVS[m.away];
+    function side(id, goals, other) {
+      var cls = "team" + (FAVS[id] ? " is-fav" : FOLLOW[id] ? " is-follow" : "") + (done && goals < other ? " lost" : "");
+      return '<div class="' + cls + '"><span class="name">' + teamName(id) + (FAVS[id] ? '<span class="star" aria-hidden="true">★</span>' : "") + "</span>" +
+        (done ? '<span class="score">' + goals + "</span>" : "") + "</div>";
+    }
+    var tv = m.tv
+      ? '<span class="tv' + (m.tvConf === "l" ? " likely" : "") + '" title="' + (m.tvConf === "l" ? w.likely : "") + '">' + m.tv + (m.tvConf === "l" ? " · " + w.likely : "") + "</span>"
+      : '<span class="tv">' + w.noTv + "</span>";
+    var q = encodeURIComponent(teamName(m.home) + " vs " + teamName(m.away));
+    var actions = "";
+    if (done && m.hl) actions += '<a class="act hl" href="' + YT[m.hl] + '" target="_blank" rel="noopener" title="' + w.highlight + '" aria-label="' + w.highlight + '">' + ICON.play + "</a>";
+    if (!done) actions += '<a class="act" href="https://www.livesoccertv.com/search/?q=' + q + '" target="_blank" rel="noopener" title="' + w.moreTv + '" aria-label="' + w.moreTv + '">' + ICON.tv + "</a>";
+    actions += '<a class="act" href="https://www.zerozero.pt/search.php?search_string=' + encodeURIComponent(teamName(m.home)) + '" target="_blank" rel="noopener" title="' + w.zz + '" aria-label="' + w.zz + '">' + ICON.out + "</a>";
+    return '<div class="match' + (fav ? " fav" : "") + '">' +
+      '<div class="when"><span class="time mono">' + (done ? "FT" : m.local.time) + '</span><span class="comp" title="' + COMPS[m.comp].name + '">' + COMPS[m.comp].code + "</span></div>" +
+      '<div class="teams">' + side(m.home, done ? m.score[0] : 0, done ? m.score[1] : 0) + side(m.away, done ? m.score[1] : 0, done ? m.score[0] : 0) +
+      '<div class="sub"><span>' + COMPS[m.comp].name + " · " + roundLabel(m) + "</span>" + (done ? "" : tv) + (isDerby(m) ? '<span class="tag">' + w.derby + "</span>" : "") + "</div></div>" +
+      '<div class="actions">' + actions + "</div></div>";
+  }
+
+  function dayGroups(list, newestFirst) {
+    var groups = {};
+    list.forEach(function (m) { (groups[m.local.key] = groups[m.local.key] || []).push(m); });
+    var keys = Object.keys(groups).sort();
+    if (newestFirst) keys.reverse();
+    var w = t();
+    return keys.map(function (k) {
+      var ms = groups[k].sort(function (a, b) { return b.importance - a.importance || a.ko.localeCompare(b.ko); });
+      var rel = k === todayKey ? '<span class="today">' + w.today + "</span> · " : k === tomorrowKey ? w.tomorrow + " · " : "";
+      return '<div class="day">' + rel + dayLabel(ms[0].local) + "</div>" + ms.map(matchRow).join("");
+    }).join("");
+  }
+
+  function renderWeek() {
+    var w = t();
+    var weekAgo = NOW - 7 * 864e5, weekAhead = NOW + 7 * 864e5 + 864e5;
+    var shown = MATCHES.filter(passesFilter);
+    var past = shown.filter(function (m) { var k = Date.parse(m.ko); return m.score !== null && k >= weekAgo && k < NOW; });
+    var next = shown.filter(function (m) { var k = Date.parse(m.ko); return m.score === null && k >= NOW && k < weekAhead; });
+    var tiers = [["all", w.all], ["A", w.tier + " A"], ["C", w.tier + " C"], ["N", w.tier + " N"]];
+    var chips = tiers.map(function (c) {
+      return '<button type="button" class="chip" id="tier-' + c[0] + '" data-tier="' + c[0] + '" aria-pressed="' + (state.tier === c[0]) + '">' + c[1] + "</button>";
+    }).join("") + '<button type="button" class="chip" id="fav-only" data-fav aria-pressed="' + state.favOnly + '">★ ' + w.favs + "</button>";
+
+    function panel(title, list, newestFirst) {
+      return '<section class="panel"><div class="panel-head"><h2>' + title + '</h2><span class="meta">' + w.matches(list.length) + "</span></div>" +
+        (list.length ? dayGroups(list, newestFirst) : '<div class="empty">' + w.noMatches + "</div>") + "</section>";
+    }
+    return '<div class="chips" role="group">' + chips + "</div>" +
+      '<div class="columns">' + panel(w.last7, past, true) + panel(w.next7, next, false) + "</div>";
+  }
+
+  // ── Calendar view ──
+  function renderCalendar() {
+    var w = t();
+    // Monday of the week holding NOW (Madeira), shifted by the offset.
+    var nowL = local(new Date(NOW).toISOString());
+    var mondayUtc = Date.UTC(nowL.y, nowL.m - 1, nowL.d) - ((nowL.dow + 6) % 7) * 864e5 + state.weekOffset * 7 * 864e5;
+    var days = [];
+    for (var i = 0; i < 7; i++) days.push(local(new Date(mondayUtc + i * 864e5 + 12 * 36e5).toISOString()));
+    var any = false;
+    var cells = days.map(function (d) {
+      var ms = MATCHES.filter(function (m) { return m.local.key === d.key && passesFilter(m); })
+        .sort(function (a, b) { return a.ko.localeCompare(b.ko); });
+      if (ms.length) any = true;
+      var body = ms.map(function (m) {
+        var fav = FAVS[m.home] || FAVS[m.away];
+        var mid = m.score ? " " + m.score[0] + "–" + m.score[1] + " " : "–";
+        var ch = m.score ? COMPS[m.comp].code : m.tv ? m.tv : w.noTv;
+        return '<div class="mchip' + (fav ? " fav" : "") + '" title="' + teamName(m.home) + " – " + teamName(m.away) + " · " + COMPS[m.comp].name + '">' +
+          '<span class="t">' + (m.score ? "FT" : m.local.time) + "</span> " + '<span class="v">' + TEAMS[m.home][1] + mid + TEAMS[m.away][1] + "</span>" +
+          '<span class="c' + (!m.score && m.tvConf === "l" && m.tv ? " likely" : "") + '">' + ch + "</span></div>";
+      }).join("");
+      return '<div class="cell"><div class="cell-head' + (d.key === todayKey ? " today" : "") + '">' + dayLabel(d) + "</div>" +
+        '<div class="cell-body">' + body + "</div></div>";
+    }).join("");
+    var title = dayLabel(days[0]) + " – " + dayLabel(days[6]);
+    return '<div class="weekbar"><h2>' + title + "</h2>" +
+      '<button type="button" class="icon-btn" id="week-prev" data-week="-1" title="' + w.prevWeek + '" aria-label="' + w.prevWeek + '">' + ICON.left + "</button>" +
+      '<button type="button" class="icon-btn" id="week-next" data-week="1" title="' + w.nextWeek + '" aria-label="' + w.nextWeek + '">' + ICON.right + "</button></div>" +
+      (any ? "" : '<div class="empty">' + w.emptyWeek + "</div>") +
+      '<div class="grid7">' + cells + "</div>";
+  }
+
+  // ── Competition view ──
+  function standings() {
+    var rows = TABLE_RAW.map(function (r) {
+      var pts = r[2] * 3 + r[3];
+      var form = r[7].split("");
+      var recent = form.reduce(function (s, x) { return s + (x === "W" ? 3 : x === "D" ? 1 : 0); }, 0) / form.length;
+      var hist = r[8];
+      var now = hist[hist.length - 1];
+      var d28 = hist[hist.length - 5] - now;
+      var dppg = recent - pts / 11;
+      var trend = dppg >= TREND.ppg || d28 >= TREND.pos ? "up" : dppg <= -TREND.ppg || d28 <= -TREND.pos ? "down" : "flat";
+      return { id: r[0], name: r[1], w: r[2], d: r[3], l: r[4], gf: r[5], ga: r[6], p: r[2] + r[3] + r[4], pts: pts, form: form, hist: hist, d28: d28, trend: trend };
+    });
+    rows.sort(function (a, b) { return b.pts - a.pts || (b.gf - b.ga) - (a.gf - a.ga) || b.gf - a.gf; });
+    return rows;
+  }
+  function spark(hist) {
+    var W = 84, H = 22, n = hist.length;
+    var pts = hist.map(function (p, i) { return [2 + (i * (W - 4)) / (n - 1), 2 + ((p - 1) * (H - 4)) / 17]; });
+    var d = pts.map(function (p, i) { return (i ? "L" : "M") + p[0].toFixed(1) + " " + p[1].toFixed(1); }).join(" ");
+    var last = pts[n - 1];
+    return '<svg class="spark" width="' + W + '" height="' + H + '" viewBox="0 0 ' + W + " " + H + '" aria-hidden="true"><path d="' + d + '"/><circle cx="' + last[0].toFixed(1) + '" cy="' + last[1].toFixed(1) + '" r="2.4"/></svg>';
+  }
+  function bars(list, kind) {
+    var max = list[0][2];
+    return '<div class="bars">' + list.map(function (r) {
+      return '<div class="bar-row"><span class="who">' + r[0] + "<small>" + TEAMS[r[1]] [1] + '</small></span><div class="bar-track"><div class="bar-fill' + (kind === "a" ? " assist" : "") + '" style="width:' + (100 * r[2] / max) + '%"></div></div><span class="n">' + r[2] + "</span></div>";
+    }).join("") + "</div>";
+  }
+  function renderCompetition() {
+    var w = t();
+    var arrow = { up: "▲", down: "▼", flat: "▬" };
+    var rows = standings().map(function (r, i) {
+      var cls = (FAVS[r.id] ? "fav" : FOLLOW[r.id] ? "follow" : "") + (i === 3 ? " cut" : "");
+      var gd = r.gf - r.ga;
+      var dcls = r.d28 > 0 ? "up" : r.d28 < 0 ? "down" : "flat";
+      return '<tr class="' + cls + '"><td class="pos">' + (i + 1) + '</td><td class="team-cell">' + r.name + (FAVS[r.id] ? ' <span class="star" aria-hidden="true" style="color:var(--primary)">★</span>' : "") + "</td>" +
+        '<td class="num">' + r.p + '</td><td class="num hide-sm">' + r.w + '</td><td class="num hide-sm">' + r.d + '</td><td class="num hide-sm">' + r.l + "</td>" +
+        '<td class="num">' + (gd > 0 ? "+" : "") + gd + '</td><td class="num"><b>' + r.pts + "</b></td>" +
+        '<td><span class="form">' + r.form.map(function (x) { return '<span class="dot ' + x + '">' + w.form[x] + "</span>"; }).join("") + "</span></td>" +
+        '<td class="trend ' + r.trend + '">' + arrow[r.trend] + "</td>" +
+        '<td class="num delta ' + dcls + '">' + (r.d28 > 0 ? "+" : "") + r.d28 + "</td>" +
+        '<td class="hide-sm">' + spark(r.hist) + "</td></tr>";
+    }).join("");
+    return '<div class="comp-title"><h2>Liga Portugal</h2><span class="meta">' + w.season + " · " + w.round + " 11</span></div>" +
+      '<section class="panel"><div class="scroll-x"><table><thead><tr>' +
+      "<th>" + w.thPos + "</th><th>" + w.thTeam + '</th><th class="num">' + w.thP + '</th><th class="num hide-sm">' + w.thW + '</th><th class="num hide-sm">' + w.thD + '</th><th class="num hide-sm">' + w.thL + "</th>" +
+      '<th class="num">' + w.thGD + '</th><th class="num">' + w.thPts + "</th><th>" + w.thForm + "</th><th>" + w.thTrend + '</th><th class="num">' + w.thDelta + '</th><th class="hide-sm">' + w.thSeason + "</th>" +
+      "</tr></thead><tbody>" + rows + "</tbody></table></div>" +
+      '<div class="legend"><span>' + w.legendTrend + "</span><span>" + w.legendCut + "</span></div></section>" +
+      '<div class="columns">' +
+      '<section class="panel"><div class="panel-head"><h2>' + w.scorers + '</h2><span class="meta">' + w.top + "</span></div>" + bars(SCORERS, "g") + "</section>" +
+      '<section class="panel"><div class="panel-head"><h2>' + w.assists + '</h2><span class="meta">' + w.top + "</span></div>" + bars(ASSISTS, "a") + "</section>" +
+      "</div>";
+  }
+
+  // ── Footer: provider freshness ──
+  function renderFoot() {
+    var w = t();
+    return '<footer class="foot">' +
+      '<span class="src"><span class="ok"></span>ESPN · ' + w.srcOk + "</span>" +
+      '<span class="src"><span class="stale"></span>YouTube RSS · <span class="warn-text">' + w.srcStale + "</span></span>" +
+      '<span class="src"><span class="off"></span>football-data.org · ' + w.srcOff + "</span></footer>";
+  }
+
+  function render() {
+    var w = t();
+    renderHeader();
+    var body = state.view === "calendar" ? renderCalendar() : state.view === "competition" ? renderCompetition() : renderWeek();
+    document.getElementById("app").innerHTML =
+      '<div class="sample-note"><span class="pill">' + w.sample + "</span><span>" + w.updated + " (Madeira)</span></div>" + body + renderFoot();
+  }
+
+  // ── Events ──
+  document.addEventListener("click", function (e) {
+    var el = e.target.closest("button");
+    if (!el) return;
+    if (el.dataset.view) { state.view = el.dataset.view; store("footdash-view", state.view); }
+    else if (el.dataset.lang) { state.lang = el.dataset.lang; store("footdash-lang", state.lang); }
+    else if (el.id === "theme-toggle") {
+      var next = effectiveTheme() === "dark" ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", next);
+      store("footdash-theme", next);
+    }
+    else if (el.dataset.tier) { state.tier = el.dataset.tier; }
+    else if (el.hasAttribute("data-fav")) { state.favOnly = !state.favOnly; }
+    else if (el.dataset.week) { state.weekOffset += +el.dataset.week; }
+    else return;
+    render();
+  });
+  if (window.matchMedia) {
+    var mq = window.matchMedia("(prefers-color-scheme: light)");
+    if (mq.addEventListener) mq.addEventListener("change", renderHeader);
+  }
+
+  render();
+})();
+</script>
