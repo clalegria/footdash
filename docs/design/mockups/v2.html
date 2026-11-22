@@ -152,7 +152,6 @@ a { color: inherit; }
 .c-j { width: 20px; }
 .c-pts { width: 24px; }
 .c-form { width: 32px; }
-.c-spark { width: 34px; }
 .tbl tbody tr:nth-child(even) td { background: var(--row-alt); }
 .tbl tbody tr.follow td { font-weight: 500; }
 .tbl tbody tr.follow td:first-child { box-shadow: inset 2px 0 0 var(--subtle); }
@@ -166,10 +165,6 @@ a { color: inherit; }
 .fd { fill: var(--draw); }
 .fl { fill: var(--loss); }
 .fb { stroke: var(--subtle); stroke-width: 0.6; }
-.sp-line { fill: none; stroke: var(--subtle); stroke-width: 1.5; stroke-linejoin: round; stroke-linecap: round; }
-.sp-dot { fill: var(--foreground); }
-.sp-dot.up { fill: var(--win); }
-.sp-dot.down { fill: var(--loss); }
 
 .sc { margin-top: auto; display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--border); }
 .sc > div { padding: 3px 6px 4px; min-width: 0; }
@@ -294,9 +289,8 @@ a { color: inherit; }
       },
       round: function (n) { return "J" + n; },
       uclRound: function (n) { return "Fase de liga · J" + n; },
-      thPos: "#", thP: "J", thPts: "Pts", thForm: "Forma", thSeason: "Época",
+      thPos: "#", thP: "J", thPts: "Pts", thForm: "Forma",
       goals: "Golos", assists: "Assist.",
-      sparkTitle: "Posição após cada jornada", improving: "a subir", worsening: "a descer",
       form: { W: "V", D: "E", L: "D" },
       calendar: "Calendário, últimos 3 e próximos 3 dias", otherLeagues: "Outras ligas",
       today: "hoje", now: "agora", noTv: "—", likely: "provável", tv: "TV", derby: "Clássico", highlight: "Ver resumo",
@@ -315,9 +309,8 @@ a { color: inherit; }
       },
       round: function (n) { return "MD" + n; },
       uclRound: function (n) { return "League phase · MD" + n; },
-      thPos: "#", thP: "P", thPts: "Pts", thForm: "Form", thSeason: "Season",
+      thPos: "#", thP: "P", thPts: "Pts", thForm: "Form",
       goals: "Goals", assists: "Assists",
-      sparkTitle: "Position after each round", improving: "improving", worsening: "getting worse",
       form: { W: "W", D: "D", L: "L" },
       calendar: "Calendar, last 3 and next 3 days", otherLeagues: "Other leagues",
       today: "today", now: "now", noTv: "—", likely: "likely", tv: "TV", derby: "Derby", highlight: "Watch highlights",
@@ -351,7 +344,6 @@ a { color: inherit; }
   var FAVS = { "fc-porto": 1, "fc-barcelona": 1 };
   var FOLLOW = { "cs-maritimo": 1 };
   var DERBIES = [["fc-porto", "sl-benfica"], ["sl-benfica", "sporting-cp"], ["fc-porto", "sporting-cp"]];
-  var TREND = { ppg: 0.4, pos: 3 };   // trend thresholds: config in the real app (docs/design/trends.md)
   var HIGH = 35;                      // importance from which a calendar line is bold
 
   // ── Sample: zone hairlines. Real values come from config/ (# verify). A number = hairline under that position. ──
@@ -653,18 +645,14 @@ a { color: inherit; }
       });
     }
     addRound(L.cur, L.slots, true);
-    if (played > 0) snapshot();   // the position after this week's played matches is the sparkline's endpoint
+    if (played > 0) snapshot();   // the position after this week's played matches
     if (L.next) addRound(L.cur + 1, L.next, false);
 
     var rows = L.teams.map(function (id) { return rec[id]; }).sort(byTable);
     rows.forEach(function (r, i) {
       r.pos = i + 1;
       var last5 = r.form.slice(-5);
-      var recent = last5.reduce(function (s, x) { return s + (x === "W" ? 3 : x === "D" ? 1 : 0); }, 0) / last5.length;
-      var d28 = r.hist[Math.max(0, r.hist.length - 5)] - r.pos;
-      var dppg = recent - r.pts / r.p;
       r.last5 = last5;
-      r.trend = dppg >= TREND.ppg || d28 >= TREND.pos ? "up" : dppg <= -TREND.ppg || d28 <= -TREND.pos ? "down" : "flat";
     });
     return { key: key, rows: rows, shown: played > 0 ? L.cur : L.cur - 1, matches: matches };
   }
@@ -757,43 +745,28 @@ a { color: inherit; }
     return '<svg width="25" height="13" viewBox="0 0 25 13" role="img"><title>' + w.thForm + ": " + words + "</title>" +
       '<line class="fb" x1="0" x2="25" y1="6.5" y2="6.5"/>' + shapes + "</svg>";
   }
-  // Sparkline: league position after each round, 1st at the top, scaled to the number of teams.
-  function sparkSvg(hist, teamCount, trend) {
-    var w = t();
-    var n = hist.length;
-    var pts = hist.map(function (p, i) {
-      return [2 + (i * 26) / Math.max(1, n - 1), 2.5 + ((p - 1) * 8) / (teamCount - 1)];
-    });
-    var d = pts.map(function (p, i) { return (i ? "L" : "M") + p[0].toFixed(1) + " " + p[1].toFixed(1); }).join(" ");
-    var last = pts[n - 1];
-    var words = trend === "up" ? " · " + w.improving : trend === "down" ? " · " + w.worsening : "";
-    return '<svg width="30" height="13" viewBox="0 0 30 13" role="img"><title>' + w.sparkTitle + ": " + hist.join(", ") + words + "</title>" +
-      '<path class="sp-line" d="' + d + '"/><circle class="sp-dot' + (trend === "flat" ? "" : " " + trend) + '" cx="' + last[0].toFixed(1) + '" cy="' + last[1].toFixed(1) + '" r="2"/></svg>';
-  }
-
-  // One league table. full = form + sparkline columns; otherwise the 4-column mini table. Champions League hides ranks 13-21.
+  // One league table. full = with the form column; otherwise the 4-column mini table. Champions League hides ranks 13-21.
   function tableHtml(key, full, limit) {
     var w = t();
     var rows = SIM[key].rows;
     var cuts = ZONES[key] || [];
-    var teamCount = rows.length;
     var collapse = full && key === "ucl";
     if (limit) rows = rows.slice(0, limit);
     var body = "";
     rows.forEach(function (r) {
       if (collapse && r.pos > 12 && (r.pos < 22 || r.pos > 27)) {
-        if (r.pos === 13) body += '<tr class="gap"><td colspan="6" title="13–21">⋯ 13–21</td></tr>';
+        if (r.pos === 13) body += '<tr class="gap"><td colspan="5" title="13–21">⋯ 13–21</td></tr>';
         return;
       }
       var tm = TEAMS[r.id];
       var cls = (FAVS[r.id] ? "fav" : FOLLOW[r.id] ? "follow" : "") + (full && cuts.indexOf(r.pos) >= 0 ? " cut" : "");
       body += '<tr class="' + cls + '"><td class="num pos">' + r.pos + '</td><td title="' + esc(tm.name) + '">' + esc(tm.short) + "</td>" +
         '<td class="num">' + r.p + '</td><td class="num pts">' + r.pts + "</td>" +
-        (full ? "<td>" + formSvg(r.last5) + "</td><td>" + sparkSvg(r.hist, teamCount, r.trend) + "</td>" : "") + "</tr>";
+        (full ? "<td>" + formSvg(r.last5) + "</td>" : "") + "</tr>";
     });
-    var cols = '<col class="c-pos"><col><col class="c-j"><col class="c-pts">' + (full ? '<col class="c-form"><col class="c-spark">' : "");
+    var cols = '<col class="c-pos"><col><col class="c-j"><col class="c-pts">' + (full ? '<col class="c-form">' : "");
     var head = '<th class="num">' + w.thPos + "</th><th></th>" + '<th class="num">' + w.thP + '</th><th class="num">' + w.thPts + "</th>" +
-      (full ? "<th>" + w.thForm + "</th><th>" + w.thSeason + "</th>" : "");
+      (full ? "<th>" + w.thForm + "</th>" : "");
     return '<table class="tbl"><colgroup>' + cols + "</colgroup>" + (full ? "<thead><tr>" + head + "</tr></thead>" : "") + "<tbody>" + body + "</tbody></table>";
   }
 

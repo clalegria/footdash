@@ -9,8 +9,8 @@ Deterministic, unit-tested; every threshold and weight lives in config, not code
   `data/history`.
 - DECIDED: ▲ if `ppgRecent − ppgSeason ≥ +0.4` or `posDelta28 ≥ +3`; ▼ if `≤ −0.4` or
   `≤ −3`; otherwise ▬.
-- DECIDED: Tier A gets a position sparkline over the season from history; empty until
-  history accumulates.
+- DECIDED: no position sparkline on the dashboard (owner, 2026-11-22). OPEN: whether the
+  competition page gets one from history.
 - PROPOSED: backfill history by replaying the season's results, removing the cold start.
 
 ## Importance score (week view sort)
