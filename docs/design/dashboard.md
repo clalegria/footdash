@@ -34,5 +34,12 @@ https://claude.ai/artifact/5Jwv5ouwc2r1HKWSTwM1At (sample data, frozen at Sun 22
   shows "a decorrer" / "in progress", never a score; team names are ESPN's.
 - OPEN: calendar team names truncate; "UEFA Champions League" wraps in its header;
   `hidden_competitions` (teams.yaml) is not applied by ingest yet.
-- NEXT: GitHub repo (private), the Actions ingest cron, Cloudflare Git deploy and
-  Access. These stay with the main agent (keys, Access); ask before creating anything.
+- DONE: private repo `clalegria/footdash`, `main` pushed (2026-11-22). No `gh` CLI on
+  the owner's PC; the repo was created through the GitHub API.
+- NEXT (handoff), main agent only, ask before creating anything outside the repo:
+  1. `.github/workflows/ingest.yml`: the cron in `product.md`, `pnpm ingest`, commit
+     `data:` if `dashboard.json` changed (`contents: write`). Check ESPN answers from a
+     GitHub runner on the first manual run.
+  2. `wrangler.jsonc` like alt-hist-race-sim's (assets `./dist`, SPA fallback).
+  3. Owner, in Cloudflare: connect the repo (Git integration), add the custom domain
+     `footdash.clalegria.dev`, then an Access app allowing only their email.
