@@ -16,7 +16,3 @@ alt-hist-race-sim deploys through Cloudflare's Git integration: every push to `m
 builds and goes live, CI or not. Here that includes each `data:` commit (~4/day), which
 is what we want. The alternative is `wrangler deploy` from Actions after the checks pass.
 
-## API keys
-
-No football-data.org token or API-Football key yet. Until then the probe covers only
-the keyless sources (ESPN site API, YouTube RSS).

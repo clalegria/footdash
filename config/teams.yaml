@@ -17,25 +17,26 @@ week_window_days: { past: 7, future: 7 }
 # Canonical slug → provider ids, aliases (names the providers and highlight
 # titles use) and outbound link ids. Teams not listed get a slug generated from
 # their normalized name; unresolved names are logged to docs/unmatched-teams.md.
-# Provider ids, zerozero and transfermarkt ids: verify (the probe can confirm
+# espn ids were checked by the probe (same id in every ESPN competition).
+# football-data, zerozero and transfermarkt ids: verify (the probe can confirm
 # football-data ids from the standings it fetches).
 teams:
   fc-porto:
     name: FC Porto
     aliases: [Porto, FC Porto, Futebol Clube do Porto]
-    providers: { footballData: 503 } # verify
+    providers: { footballData: 503, espn: 437 } # footballData: verify
   fc-barcelona:
     name: FC Barcelona
     aliases: [Barcelona, FC Barcelona, Barça]
-    providers: { footballData: 81 } # verify
+    providers: { footballData: 81, espn: 83 } # footballData: verify
   sl-benfica:
     name: SL Benfica
     aliases: [Benfica, SL Benfica, Sport Lisboa e Benfica]
-    providers: { footballData: 1903 } # verify
+    providers: { footballData: 1903, espn: 1929 } # footballData: verify
   sporting-cp:
     name: Sporting CP
     aliases: [Sporting, Sporting CP, Sporting Clube de Portugal, Sporting Lisbon]
-    providers: { footballData: 498 } # verify
+    providers: { footballData: 498, espn: 2250 } # footballData: verify
   cs-maritimo:
     name: CS Marítimo
     aliases: [Marítimo, Maritimo, CS Marítimo]

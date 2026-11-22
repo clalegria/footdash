@@ -1,30 +1,45 @@
 # YouTube channels polled for highlights via RSS (CLAUDE.md §3.5).
-# channel_id (UC...) is resolved by `pnpm probe`; null until then. Many official
-# highlights are geo-blocked: what matters is whether they play in Portugal.
+# channel_id (UC...) is filled from `pnpm probe`; while it is null the probe
+# tries to resolve it from `handle`. Many official highlights are geo-blocked:
+# what matters is whether they play in Portugal. Findings: docs/sources.md.
 
 channels:
   - name: DAZN Portugal
-    channel_id: null
-    competitions: [premier-league, la-liga, europa-league, conference-league]
+    handle: DAZNPortugal
+    channel_id: UC1pS02BkdhdCAlzKjcZTksQ
+    competitions: [premier-league, la-liga, champions-league, europa-league, conference-league]
   - name: Sport TV
-    channel_id: null
-    competitions: [liga-portugal, champions-league, serie-a, ligue-1]
-  - name: Liga Portugal
-    channel_id: null
+    handle: sporttvportugal
+    channel_id: UCINrlkmrXi4a-kOl6unb51A
+    competitions: [liga-portugal, champions-league, serie-a, ligue-1, taca-de-portugal]
+  # Liga Portugal's media channel. Its per-match "Resumo:" videos drown in flash
+  # interviews, so the channel feed misses them: needs a playlist feed (sources.md).
+  # The official @LigaPortugalOfficial channel posts magazines only, so it is not listed.
+  - name: VSPORTS - Liga Portugal
+    handle: VSPORTSPORTUGAL
+    channel_id: UCuIlu5oGIj1RzHOYmeSV5Eg
     competitions: [liga-portugal]
   - name: LaLiga
-    channel_id: null
+    handle: LaLiga
+    channel_id: UCTv-XvfzLX3i4IGWAm4sbmA
     competitions: [la-liga]
   - name: Bundesliga
-    channel_id: null
+    handle: bundesliga
+    channel_id: UC6UL29enLNe4mqwTfAyeNuw
     competitions: [bundesliga]
   - name: Serie A
-    channel_id: null
+    handle: seriea
+    channel_id: UCBJeMCIeLQos7wacox4hmLQ
     competitions: [serie-a]
   - name: Ligue 1
-    channel_id: null
+    handle: Ligue1
+    channel_id: UCQsH5XtIc9hONE1BQjucM0g
     competitions: [ligue-1]
   - name: UEFA
-    channel_id: null
+    handle: UEFA
+    channel_id: UCyGa1YEx9ST66rYrJTGIKOw
     competitions: [champions-league, europa-league, conference-league, nations-league]
-  # Premier League / Championship sources available in PT: to find in the probe.
+  - name: Premier League
+    handle: premierleague
+    channel_id: UCG5qGWdu8nIRZqJ_GgDwQ-w
+    competitions: [premier-league]

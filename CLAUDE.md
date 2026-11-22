@@ -92,6 +92,8 @@ Put the **whole subdomain behind Cloudflare Access** rather than only a settings
 
 ## 3. Data sources (as researched Nov 2026; verify with the probe)
 
+> **Decided 2026-11-22 after the probe:** ESPN (§3.3) is the **primary** source for all competitions (fixtures, standings, goals + assists leaderboards; one team id across competitions). football-data.org (§3.1) is the **fallback** for its 12. API-Football (§3.2) only if a gap appears. Details: `docs/sources.md`.
+
 ### 3.1 Primary: football-data.org (free tier, permanent)
 - Free tier: **12 competitions**: Champions League (`CL`), Premier League (`PL`), Championship (`ELC`), Bundesliga (`BL1`), Serie A (`SA`), La Liga (`PD`), Ligue 1 (`FL1`), Eredivisie (`DED`), Primeira Liga (`PPL`), Brasileirão Série A (`BSA`), World Cup (`WC`), Euros (`EC`).
 - Rate limit **10 requests/minute**. Scores are delayed on the free tier, which is fine here.

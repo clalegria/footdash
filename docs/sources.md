@@ -1,0 +1,69 @@
+# Data sources: findings and choices
+
+Conclusions from `pnpm probe`; the raw coverage matrix it generates is
+[probe/latest.md](probe/latest.md). Rerun the probe when a provider is added, a key
+arrives, or a season turns over, then update this file.
+
+**Status (2026-11-21):** ESPN and YouTube probed. football-data.org and API-Football
+**not probed yet** (no keys).
+
+**Decided (2026-11-22): ESPN is the primary source for every competition.** football-data.org
+is the fallback for its 12 competitions when ESPN fails; API-Football only if a gap appears.
+
+## ESPN site API (unofficial, no key)
+
+- **All 27 slugs in `competitions.yaml` work** and report the current season where one
+  is running (`2026-27 …`, Brasileirão and Libertadores `2026`).
+- **Fixtures**: scoreboard by **month** (`?dates=202611`). The documented day range
+  (`?dates=20261114-20261128`) now returns HTTP 400, even for two days; single days
+  work. A ±14-day window costs 2 calls per competition.
+- **Standings**: leagues; the UCL/UEL/UECL league phase (36 rows); groups for
+  Libertadores, Nations League and tournaments. Cups have none (expected).
+- **Goals and assists**: `/statistics` returns **top-50 goals and top-50 assists**
+  leaderboards. This is the real assists list football-data lacks (CLAUDE.md §3.1).
+  Empty for Coupe de France, Taça de Portugal and Euro qualifiers.
+- **Team ids are shared across competitions**: FC Porto is `437` in Liga Portugal,
+  Taça de Portugal and the Champions League, with the same display name. One id space
+  for every competition removes most of the cross-provider mapping work (§5.2).
+- **Idle competitions** return their last edition (Euros 2024, Copa América 2024,
+  AFCON 2025, World Cup 2026) with 0 fixtures in the window. "Active" must be decided
+  from fixtures in the window, never from the season label.
+- `broadcasts` lists US channels (NBCSN, Peacock), as expected: not usable for PT TV.
+- **Risk**: unofficial and undocumented; the range format already broke. Validate with
+  zod and keep the last good snapshot on failure (§5.3).
+
+## football-data.org (needs `FOOTBALL_DATA_TOKEN`)
+
+Not probed. The probe will check, per competition: current season, standings and
+whether `form` is filled, fixtures in the window, top-15 scorers and whether
+`assists` is filled, plus the longest range the cross-competition `/matches` accepts.
+
+## API-Football (needs `API_FOOTBALL_KEY`)
+
+Not probed. The probe will use ~17 of the 100 daily requests: one `/leagues?current=true`
+to resolve every `apiFootballSearch` hint to a league id, then one `/fixtures` per gap
+competition to answer whether the free plan can read the **current** season. If ESPN
+becomes the primary source, API-Football may not be needed at all.
+
+## YouTube highlights (channel RSS, no key)
+
+| Channel | Verdict |
+|---|---|
+| DAZN Portugal | **Best source.** `Resumo \| Aston Villa 0-0 Sunderland \| Premier League 26/27`, 9 of 15 entries. Covers PL and more. Titles have typos ("Ipwitch"), so aliases matter. |
+| Serie A | Good: `… \| LAZIO-LECCE \| HIGHLIGHTS \| SERIE A ENILIVE 2026/27`, 10 of 15. |
+| LaLiga | Good format (`RAYO VALLECANO 0 - 1 VALENCIA CF \| RESUMEN LALIGA EA SPORTS`), but only 2 of 15: Shorts and press conferences crowd the feed. |
+| Sport TV | Has `Resumo: FC Porto 1-1 Paredes (3-1 após G.P.) - Taça de Portugal`, but 1 of 15 among Shorts and interviews. |
+| VSPORTS (Liga Portugal) | Posts per-match `Resumo: FC Porto 3-1 Benfica (Liga 26/27 #7)`, but 5+ flash interviews per match push it out of the feed: 0 of 15. |
+| Bundesliga, UEFA | 1 of 15; mostly Shorts. |
+| Premier League, Ligue 1 | 0 of 15. PL highlights come from DAZN Portugal instead. |
+| Liga Portugal official | Magazines only; dropped from config. |
+
+- **A channel feed holds only the latest 15 uploads**, which on a matchday can span
+  less than a day (DAZN Portugal: 2026-11-20 → 21). Busy channels lose highlights
+  between ingest runs.
+- **Fix to verify in phase 4**: the same keyless RSS exists per playlist
+  (`feeds/videos.xml?playlist_id=PL…`). Pointing at each channel's highlights playlist
+  gives a feed of highlights only. Fallback: YouTube Data API `playlistItems.list`
+  (1 quota unit, 50 items).
+- **Geo-blocking is not checked** (the probe runs on this PC, not a phone in Portugal).
+  Check a few links by hand on the phone.
