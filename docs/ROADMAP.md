@@ -11,5 +11,8 @@ deleted; git keeps the history.
 4. **Highlights**: YouTube RSS accumulation and matching. [highlights](design/highlights.md)
 5. **Gaps**: Tier B, Tier C (UEL/UECL, cups, Libertadores) and Tier N (national teams,
    qualifiers); football-data.org as ESPN fallback; API-Football only for a real gap.
-6. **Calendar view and ICS feed**. [calendar-feed](design/calendar-feed.md)
-7. *(Optional)* settings UI, season backfill for trends, extra leagues.
+6. **Cut lines**: replace the `# verify` guesses in `competitions.yaml` `cut_lines` with
+   real European and relegation places per season (ESPN standings entries may carry a
+   zone note to derive them from). [dashboard](design/dashboard.md)
+7. **Calendar view and ICS feed**. [calendar-feed](design/calendar-feed.md)
+8. *(Optional)* settings UI, season backfill for trends, extra leagues.

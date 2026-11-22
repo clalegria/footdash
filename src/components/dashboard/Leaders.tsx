@@ -1,3 +1,4 @@
+import { surname } from "../../lib/dashboard.js";
 import type { CompetitionLeaders, Leader, Team } from "../../model.js";
 import { useLang } from "../LangProvider.js";
 
@@ -21,7 +22,7 @@ function LeaderList({
         return (
           <div className="row" key={`${leader.playerName}-${leader.teamId}`}>
             <span className="who" title={leader.playerName}>
-              {leader.playerName}
+              {surname(leader.playerName)}
             </span>
             {/* The abbreviation fits the narrow column; the full short name is the tooltip. */}
             <span className="tla" title={team?.shortName ?? leader.teamId}>

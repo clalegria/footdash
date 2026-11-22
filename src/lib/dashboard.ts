@@ -52,6 +52,50 @@ export function pickTableLines(rows: StandingRow[], cutLines: number[]): TableLi
   return lines;
 }
 
+// ── Leaders ──
+
+/** Lower-case words that belong to the surname after them: "De Bruyne", "van Dijk". */
+const SURNAME_PARTICLES = [
+  "da",
+  "das",
+  "de",
+  "del",
+  "della",
+  "di",
+  "do",
+  "dos",
+  "van",
+  "von",
+  "der",
+  "den",
+  "ten",
+  "ter",
+  "le",
+  "la",
+];
+
+/** Words that never stand alone as a surname: "Cristian Cásseres Jr." gives "Cásseres Jr.". */
+const SURNAME_SUFFIXES = ["jr", "jr.", "júnior", "junior", "filho", "neto", "ii", "iii"];
+
+/**
+ * The surname to show for a player: "Vangelis Pavlidis" gives "Pavlidis",
+ * "Kevin De Bruyne" gives "De Bruyne", and a one-word name ("Pepê") stays whole.
+ */
+export function surname(playerName: string): string {
+  const words = playerName.trim().split(/\s+/);
+  if (words.length <= 1) {
+    return playerName.trim();
+  }
+  let start = words.length - 1;
+  if (SURNAME_SUFFIXES.includes(words[start]?.toLowerCase() ?? "")) {
+    start -= 1;
+  }
+  while (start > 1 && SURNAME_PARTICLES.includes(words[start - 1]?.toLowerCase() ?? "")) {
+    start -= 1;
+  }
+  return words.slice(start).join(" ");
+}
+
 // ── Calendar ──
 
 export type DayBucket = {

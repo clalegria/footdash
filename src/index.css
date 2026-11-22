@@ -456,6 +456,10 @@ button {
 .m.done .t {
   font-weight: 700;
 }
+/* "a decorrer" replaces the score, so the first column grows to fit it. */
+.m.live {
+  grid-template-columns: auto 18px minmax(0, 1fr) 20px;
+}
 .m .c {
   font-family: var(--font-mono);
   font-size: 8.5px;

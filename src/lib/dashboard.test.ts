@@ -8,6 +8,7 @@ import {
   LONG_TABLE_ROWS,
   pickTableLines,
   providerFreshness,
+  surname,
 } from "./dashboard.js";
 
 function makeRows(count: number): StandingRow[] {
@@ -215,5 +216,31 @@ describe("providerFreshness", () => {
       stale: true,
       ageMinutes: ageMinutes(oldest, now),
     });
+  });
+});
+
+describe("surname", () => {
+  it("keeps the last word of a full name", () => {
+    expect(surname("Vangelis Pavlidis")).toBe("Pavlidis");
+    expect(surname("Jens Petter Hauge")).toBe("Hauge");
+  });
+
+  it("keeps the particles that belong to the surname", () => {
+    expect(surname("Kevin De Bruyne")).toBe("De Bruyne");
+    expect(surname("Virgil van Dijk")).toBe("van Dijk");
+  });
+
+  it("keeps a suffix with the surname before it", () => {
+    expect(surname("Cristian Cásseres Jr.")).toBe("Cásseres Jr.");
+    expect(surname("Vinícius Júnior")).toBe("Vinícius Júnior");
+  });
+
+  it("leaves a one-word name whole", () => {
+    expect(surname("Pepê")).toBe("Pepê");
+    expect(surname(" Rodrygo ")).toBe("Rodrygo");
+  });
+
+  it("treats the first word as a given name", () => {
+    expect(surname("De Jong")).toBe("Jong");
   });
 });

@@ -72,7 +72,7 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     statusShort: { POSTPONED: "ADI", CANCELLED: "ANU" },
     statusLong: {
       SCHEDULED: "Agendado",
-      LIVE: "Em jogo",
+      LIVE: "a decorrer",
       FINISHED: "Terminado",
       POSTPONED: "Adiado",
       CANCELLED: "Cancelado",
@@ -111,7 +111,7 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     statusShort: { POSTPONED: "PPD", CANCELLED: "CXL" },
     statusLong: {
       SCHEDULED: "Scheduled",
-      LIVE: "Live",
+      LIVE: "in progress",
       FINISHED: "Finished",
       POSTPONED: "Postponed",
       CANCELLED: "Cancelled",

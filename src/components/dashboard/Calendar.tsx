@@ -19,11 +19,13 @@ function MatchLine({ match, lookups }: { match: Match; lookups: Lookups }) {
   const awayShort = awayTeam?.shortName ?? match.away.name;
 
   const isOff = match.status === "POSTPONED" || match.status === "CANCELLED";
-  const hasScore = match.status === "FINISHED" || match.status === "LIVE";
   let left: string;
   if (match.status === "POSTPONED" || match.status === "CANCELLED") {
     left = t.statusShort[match.status];
-  } else if (match.score !== undefined && hasScore) {
+  } else if (match.status === "LIVE") {
+    // Live scores are out of scope: a snapshot's score would be hours old.
+    left = t.statusLong.LIVE;
+  } else if (match.score !== undefined && match.status === "FINISHED") {
     left = `${match.score.home}–${match.score.away}`;
   } else {
     left = formatKickoffTime(match.kickoffUtc);

@@ -30,7 +30,9 @@ https://claude.ai/artifact/5Jwv5ouwc2r1HKWSTwM1At (sample data, frozen at Sun 22
   assists, the calendar with scores and kick-offs. TV, highlights and Tier B slots stay
   empty until their phases.
 - BUILT: `pnpm ingest` and the dashboard; it fits 1440×900 with real data.
-- OPEN: long names truncate (calendar teams, leader players: surname only?), and
-  "UEFA Champions League" wraps in its header.
+- DECIDED: leaders show surnames (`surname()` in `src/lib/dashboard.ts`); a live match
+  shows "a decorrer" / "in progress", never a score; team names are ESPN's.
+- OPEN: calendar team names truncate; "UEFA Champions League" wraps in its header;
+  `hidden_competitions` (teams.yaml) is not applied by ingest yet.
 - NEXT: GitHub repo (private), the Actions ingest cron, Cloudflare Git deploy and
   Access. These stay with the main agent (keys, Access); ask before creating anything.
