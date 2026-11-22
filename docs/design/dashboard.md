@@ -30,12 +30,11 @@ https://claude.ai/artifact/5Jwv5ouwc2r1HKWSTwM1At (sample data, frozen at Sun 22
 The owner said "start building this". Read `docs/ROADMAP.md` phase 1, `product.md`,
 `trends.md`, `docs/sources.md`, `src/model.ts` and the rules in `.claude/rules/`. Nothing
 is ingested yet: `public/data/` is empty and there is no `pnpm ingest`.
-1. **Confirm the MVP cut with the owner** (one AskUserQuestion). PROPOSED: phase 1 builds
-   the desktop dashboard from ESPN with the 7 tables, form computed from matches,
-   top-3 goals and assists (ESPN `/statistics`, pulled forward from phase 2) and the
-   calendar with scores and kick-offs. TV channels, highlights and Tier B stay out until
-   their phases, and the layout leaves their slots empty. Also ask for the GitHub repo
-   visibility and deploy trigger (`docs/DECISIONS.md`), which phase 1 needs.
+1. DECIDED (2026-11-22), the MVP cut: phase 1 builds the desktop dashboard from ESPN
+   with the 7 tables, form computed from matches, top-3 goals and assists (ESPN
+   `/statistics`, pulled forward from phase 2) and the calendar with scores and
+   kick-offs. TV channels, highlights and Tier B stay out until their phases, and the
+   layout leaves their slots empty.
 2. **Plan it** (Opus): the snapshot JSON shapes in `public/data/` (settle them against
    `src/model.ts` before any parallel work), the ingest steps, and the UI components.
    The v2 mockup's script has the render logic to port: it's sample-only, don't copy

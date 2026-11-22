@@ -26,6 +26,8 @@ Tiers live in `config/competitions.yaml`; this is what each tier shows.
   `pnpm ingest` → `public/data/*.json` + `data/history/YYYY-MM-DD/*.json`, commits with
   `data:`, and Cloudflare deploys it. Git is the database; a failed run leaves the last
   good snapshot live.
+- DECIDED: the GitHub repo is private (snapshots republish third-party data). Deploys go
+  through Cloudflare's Git integration: every push to `main` goes live, `data:` included.
 - DECIDED: the whole subdomain sits behind Cloudflare Access (owner's email only): free
   API tiers are personal-use, and republishing TV listings is legally grey.
 - DECIDED: settings are `config/teams.yaml`, edited in GitHub's web editor (commit →
