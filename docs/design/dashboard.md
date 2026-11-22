@@ -11,33 +11,27 @@ The home page. Supersedes the "Home" list layout in `product.md` for desktop.
 - DECIDED: the **phone version is different**: it can't show all this at once. OPEN: how.
 - DECIDED (earlier): theme and PT/EN toggles stay top right.
 
-## Readings to confirm with the owner first
-- PROPOSED: "the 6 leagues" = Tier A's domestic leagues (PL, La Liga, Serie A, Bundesliga,
-  Ligue 1, Liga Portugal). OPEN: where the Champions League goes (a 7th table, or only in
-  the calendar).
-- PROPOSED: scorers and assists are per league, under each league's table.
-- PROPOSED: "vague interest" leagues = Tier B (Eredivisie, Scottish Prem, Brasileirão,
-  Championship).
-- OPEN: "a few days" = how many each way (e.g. −3…+4 so one week fits one row of 7 days)?
-- OPEN: "recent trend chart" = position sparkline over the season, last-5 form, or both?
+## Readings confirmed (2026-11-22)
+- DECIDED: "the 6 leagues" = Tier A's domestic leagues (PL, La Liga, Serie A, Bundesliga,
+  Ligue 1, Liga Portugal), plus the **Champions League as a 7th table, same size**: its
+  league-phase top rows with the qualification cut lines.
+- DECIDED: top-3 scorers and top-3 assists are **per league**, under each league's table.
+- DECIDED: "vague interest" leagues = Tier B (Eredivisie, Scottish Prem, Brasileirão,
+  Championship), top 3 each.
+- DECIDED: the calendar shows **−3 … +3 days**: today in the middle of one row of 7.
+- DECIDED: the "recent trend chart" is **both** last-5 form dots and a position sparkline
+  over the season.
 
 ## Next session (handoff 2026-11-22)
-**Last session**: CLAUDE.md trimmed to the fun-football-careers doc rules, with AGENTS.md
-and the subagents set up (`3277c43`); theme + PT/EN toggles recorded (`4bcb638`). Mockup v1
-published at https://claude.ai/artifact/5Jwv5ouwc2r1HKWSTwM1At. Its source is
-`docs/design/mockups/v1.html`, a single HTML page in plain JS with invented data frozen at
-Sun 22 Nov 2026 09:00. It has three tabs (this-week lists, calendar grid, Liga Portugal
-table). The owner said it is **not what they expected**: it was list-first, one view at a
-time.
+**Mockup v2** is live at https://claude.ai/artifact/5Jwv5ouwc2r1HKWSTwM1At (same link as
+v1); source `docs/design/mockups/v2.html`, sample data from a seeded simulation, frozen at
+Sun 22 Nov 2026 09:00. It fits 1440×900 with no page scroll: 7 table columns (form as
+up/down ticks, position sparkline), top-3 scorers and assists side by side, a −3…+3 day
+calendar whose busy days scroll inside their cells, and Tier B top 3s in a right sidebar.
+- OPEN: calendar team names are cut off at ~160px per day: TLAs, two-line rows, or accept.
+- OPEN: many sparkline endpoints show as rising or falling under the current trend
+  thresholds; check against `trends.md` when building the real thing.
 **Do, in order**:
-1. Confirm the readings above with the owner (one AskUserQuestion), then record the
-   answers here as DECIDED.
-2. Build mockup v2 as a new file `docs/design/mockups/v2.html` from v1: keep its tokens,
-   fonts, toggles, i18n dictionary, Madeira time helpers and the importance and trend logic.
-   Replace the layout with the desktop dashboard above (laid out for ~1440×900, with no
-   page scroll if it fits). Invent plausible sample data for all 6 leagues and Tier B, and
-   label it as sample data.
-3. Publish it to the **same artifact URL** (Artifact `url` = the link above, read it first)
-   so the owner keeps one link. Load the `dataviz` skill before drawing the trend charts.
-4. Propose a phone layout (OPEN above) and agree it before building it.
-5. When agreed, move the decided layout into `product.md` UI and delete what is settled here.
+1. Get the owner's feedback on v2 and fix it on the same file and link.
+2. Propose a phone layout (OPEN above) and agree it before building it.
+3. When agreed, move the decided layout into `product.md` UI and delete what is settled here.
