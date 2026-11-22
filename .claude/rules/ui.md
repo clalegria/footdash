@@ -8,8 +8,13 @@ paths:
 The Vite React app that reads `public/data/*.json`. Page design: `docs/design/product.md`.
 
 - **Read only the canonical model** (`src/model.ts`), never a provider's shape.
-- **Times**: convert UTC to `Atlantic/Madeira` only through `src/lib/time.ts`; 24h clock,
-  Portuguese-style dates (`sáb 21 nov`). Labels are English.
+- **Times**: convert UTC to `Atlantic/Madeira` only through `src/lib/time.ts`; 24h clock.
+- **Every label comes from the PT/EN dictionary**, never a literal in a component; dates
+  follow the language too. PT is the default.
+- **Theme**: dark is plain `:root`, light overrides on `:root[data-theme="light"]` (never a
+  nested `@theme`); a blocking script in `index.html` applies the stored choice before
+  first paint. Copy alt-hist-race-sim's `lib/theme.ts` and `ThemeToggle`.
+- Remembered choices go in `localStorage`, every access in try/catch.
 - **Mobile-first, dark by default.** Check a layout at phone width before desktop.
 - **Never fetch a provider from the browser**: no keys, no third-party APIs at runtime.
 - A "likely" PT channel (rights map) renders differently from a confirmed one.

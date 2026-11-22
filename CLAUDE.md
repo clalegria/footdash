@@ -32,8 +32,8 @@ pnpm build         # vite build
 - **The UI reads only the canonical model** (`src/model.ts`); provider quirks never leave
   `providers/`.
 - **A failed provider never loses data**: keep the last good snapshot, mark it stale.
-- **Stored times are UTC ISO strings**; shown in `Atlantic/Madeira`, 24h, Portuguese-style
-  dates (`sáb 21 nov`), English labels.
+- **Stored times are UTC ISO strings**; shown in `Atlantic/Madeira`, 24h. Labels and
+  dates follow the PT/EN toggle (`sáb 21 nov` / `Sat 21 Nov`).
 - **Never hardcode a season or an uncertain football fact** (rights, formats, ids): put it
   in `config/` with `# verify` and tell the owner.
 - **Keys** live in `.env` (gitignored) and Actions secrets; never logged, never under
