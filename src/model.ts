@@ -19,6 +19,10 @@ export type Competition = {
   /** As the provider names it, e.g. "2026-27" or "2026". Never hardcoded. */
   season: string;
   active: boolean;
+  /** Short label for calendar lines, e.g. "LP"; from config. */
+  code: string;
+  /** A hairline is drawn under each of these table positions; from config (# verify). */
+  cutLines: number[];
 };
 
 export type TeamLinks = {
@@ -31,6 +35,8 @@ export type Team = {
   id: string;
   name: string;
   shortName: string;
+  /** Three-ish letters, e.g. "FCP", as the provider gives it. */
+  abbreviation: string;
   crestUrl?: string;
   links: TeamLinks;
 };
@@ -101,16 +107,48 @@ export type StandingRow = {
   ga: number;
   gd: number;
   points: number;
-  /** Most recent last. */
+  /** Last 5 league results, computed from matches, most recent last. */
   form: ResultLetter[];
-  trend: Trend;
+  /** Needs data/history; absent until roadmap phase 2. */
+  trend?: Trend;
 };
 
-export type ScorerRow = {
-  competitionId: string;
+/** One line of a goals or assists leaderboard. */
+export type Leader = {
   playerName: string;
   teamId: string;
-  goals: number;
-  assists?: number;
-  penalties?: number;
+  value: number;
+};
+
+/** Separate lists: the top assisters are not the top scorers. */
+export type CompetitionLeaders = {
+  competitionId: string;
+  goals: Leader[];
+  assists: Leader[];
+};
+
+/** Freshness of one competition's data from one provider. */
+export type SourceStatus = {
+  competitionId: string;
+  provider: string;
+  /** The last run that fetched this competition successfully. */
+  lastSuccessUtc: string;
+  /** True when the latest run failed and the data is carried over from lastSuccessUtc. */
+  stale: boolean;
+};
+
+/** The whole of public/data/dashboard.json: everything the dashboard reads. */
+export type Snapshot = {
+  generatedUtc: string;
+  /** In config order, which is the dashboard's left-to-right order. */
+  competitions: Competition[];
+  teams: Team[];
+  standings: StandingRow[];
+  /** Matches inside week_window_days around generatedUtc. */
+  matches: Match[];
+  leaders: CompetitionLeaders[];
+  sources: SourceStatus[];
+  /** Team ids from config/teams.yaml, so the UI can tint them. */
+  favourites: string[];
+  follow: string[];
 };

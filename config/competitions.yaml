@@ -12,63 +12,85 @@
 # A Tier C/N competition counts as "active" while it has a match in this window.
 active_window_days: { past: 14, future: 14 }
 
+#   code:      short label on calendar lines
+#   cut_lines: a line is drawn under each of these table positions (the last
+#              European place, the last safe place)
+# The dashboard shows Tier A left to right in the order listed here.
 competitions:
   # ── Tier A: table + trends + week view + scorers/assists + TV + highlights ──
-  - id: premier-league
-    name: Premier League
+  - id: liga-portugal
+    name: Liga Portugal
+    code: LP
     tier: A
     type: league
+    cut_lines: [4, 15] # verify
+    providers: { footballData: PPL, espn: por.1 }
+  - id: premier-league
+    name: Premier League
+    code: PL
+    tier: A
+    type: league
+    cut_lines: [7, 17] # verify
     providers: { footballData: PL, espn: eng.1 }
   - id: la-liga
     name: La Liga
+    code: LL
     tier: A
     type: league
+    cut_lines: [7, 17] # verify
     providers: { footballData: PD, espn: esp.1 }
   - id: serie-a
     name: Serie A
+    code: SA
     tier: A
     type: league
+    cut_lines: [6, 17] # verify
     providers: { footballData: SA, espn: ita.1 }
   - id: bundesliga
     name: Bundesliga
+    code: BL
     tier: A
     type: league
+    cut_lines: [6, 15] # verify
     providers: { footballData: BL1, espn: ger.1 }
   - id: ligue-1
     name: Ligue 1
+    code: L1
     tier: A
     type: league
+    cut_lines: [6, 15] # verify
     providers: { footballData: FL1, espn: fra.1 }
-  - id: liga-portugal
-    name: Liga Portugal
-    tier: A
-    type: league
-    providers: { footballData: PPL, espn: por.1 }
   - id: champions-league
     name: UEFA Champions League
+    code: UCL
     tier: A
     type: tournament
+    cut_lines: [8, 24] # top 8 to the last 16, 9-24 to the play-offs
     providers: { footballData: CL, espn: uefa.champions }
 
   # ── Tier B: table + last/next round ──
   - id: eredivisie
     name: Eredivisie
+    code: ERE
     tier: B
     type: league
     providers: { footballData: DED, espn: ned.1 }
   - id: scottish-premiership
     name: Scottish Premiership
+    code: SPL
     tier: B
     type: league
     providers: { apiFootball: null, espn: sco.1 }
     apiFootballSearch: { name: "Premiership", country: Scotland } # verify
   - id: brasileirao
     name: Brasileirão Série A
+    code: BRA
     tier: B
     type: league
     providers: { footballData: BSA, espn: bra.1 }
   - id: championship
     name: EFL Championship
+    code: ELC
     tier: B
     type: league
     providers: { footballData: ELC, espn: eng.2 }
@@ -76,54 +98,63 @@ competitions:
   # ── Tier C: week view when active ──
   - id: europa-league
     name: UEFA Europa League
+    code: UEL
     tier: C
     type: tournament
     providers: { apiFootball: null, espn: uefa.europa }
     apiFootballSearch: { name: "UEFA Europa League", country: World } # verify
   - id: conference-league
     name: UEFA Conference League
+    code: UECL
     tier: C
     type: tournament
     providers: { apiFootball: null, espn: uefa.europa.conf }
     apiFootballSearch: { name: "Conference League", country: World } # verify
   - id: fa-cup
     name: FA Cup
+    code: FAC
     tier: C
     type: cup
     providers: { apiFootball: null, espn: eng.fa }
     apiFootballSearch: { name: "FA Cup", country: England } # verify
   - id: copa-del-rey
     name: Copa del Rey
+    code: CDR
     tier: C
     type: cup
     providers: { apiFootball: null, espn: esp.copa_del_rey }
     apiFootballSearch: { name: "Copa del Rey", country: Spain } # verify
   - id: coppa-italia
     name: Coppa Italia
+    code: CI
     tier: C
     type: cup
     providers: { apiFootball: null, espn: ita.coppa_italia }
     apiFootballSearch: { name: "Coppa Italia", country: Italy } # verify
   - id: dfb-pokal
     name: DFB-Pokal
+    code: DFB
     tier: C
     type: cup
     providers: { apiFootball: null, espn: ger.dfb_pokal }
     apiFootballSearch: { name: "DFB Pokal", country: Germany } # verify
   - id: coupe-de-france
     name: Coupe de France
+    code: CDF
     tier: C
     type: cup
     providers: { apiFootball: null, espn: fra.coupe_de_france }
     apiFootballSearch: { name: "Coupe de France", country: France } # verify
   - id: taca-de-portugal
     name: Taça de Portugal
+    code: TP
     tier: C
     type: cup
     providers: { apiFootball: null, espn: por.taca.portugal }
     apiFootballSearch: { name: "Taça de Portugal", country: Portugal } # verify
   - id: libertadores
     name: Copa Libertadores
+    code: LIB
     tier: C
     type: tournament
     providers: { apiFootball: null, espn: conmebol.libertadores }
@@ -133,40 +164,47 @@ competitions:
   # ── Tier N: national teams, shown only within ±14 days of a match ──
   - id: world-cup
     name: FIFA World Cup
+    code: WC
     tier: N
     type: tournament
     providers: { footballData: WC, espn: fifa.world } # espn slug: verify
   - id: euros
     name: UEFA European Championship
+    code: EURO
     tier: N
     type: tournament
     providers: { footballData: EC, espn: uefa.euro } # espn slug: verify
   - id: nations-league
     name: UEFA Nations League
+    code: UNL
     tier: N
     type: tournament
     providers: { apiFootball: null, espn: uefa.nations }
     apiFootballSearch: { name: "UEFA Nations League", country: World } # verify
   - id: wc-qualifiers-uefa
     name: World Cup qualifiers (UEFA)
+    code: WCQ
     tier: N
     type: tournament
     providers: { apiFootball: null, espn: fifa.worldq.uefa }
     apiFootballSearch: { name: "World Cup - Qualification Europe", country: World } # verify
   - id: euro-qualifiers
     name: Euro qualifiers
+    code: ECQ
     tier: N
     type: tournament
     providers: { apiFootball: null, espn: uefa.euroq } # espn slug: verify
     apiFootballSearch: { name: "Euro Championship - Qualification", country: World } # verify
   - id: copa-america
     name: Copa América
+    code: CA
     tier: N
     type: tournament
     providers: { apiFootball: null, espn: conmebol.america }
     apiFootballSearch: { name: "Copa America", country: World } # verify
   - id: afcon
     name: Africa Cup of Nations
+    code: AFCON
     tier: N
     type: tournament
     providers: { apiFootball: null, espn: caf.nations }
