@@ -23,6 +23,8 @@ Node scripts (run with `tsx`) that fetch providers and write the snapshot the UI
 - **Team identity**: canonical id is a slug (`fc-porto`). Priority teams map provider ids
   and aliases in `config/teams.yaml`; others get a slug from the normalized name. Log every
   unresolved or ambiguous name to `docs/unmatched-teams.md`; never fuzzy-match silently.
+- **Form is computed from matches** (`form.ts`), so ESPN is fetched month by month from the
+  season start; never read a provider's `form` field.
 - **Idempotent**: a rerun the same day overwrites that day's `data/history/` snapshot.
 - **Timestamps are UTC ISO strings**; local time exists only in the UI.
 - **Keys** come from the environment (`.env` locally, Actions secrets in CI). Never log

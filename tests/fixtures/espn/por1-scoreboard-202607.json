@@ -1,0 +1,19 @@
+{
+  "leagues": [
+    {
+      "slug": "por.1",
+      "season": {
+        "year": 2026,
+        "startDate": "2026-07-01T04:00Z",
+        "endDate": "2027-07-01T03:59Z",
+        "displayName": "2026-27 Portuguese Primeira Liga",
+        "type": {
+          "id": "1",
+          "name": "2026-27 Portuguese Primeira Liga",
+          "abbreviation": "2026-27"
+        }
+      }
+    }
+  ],
+  "events": []
+}

@@ -1,0 +1,691 @@
+{
+  "children": [
+    {
+      "name": "League Phase",
+      "standings": {
+        "entries": [
+          {
+            "team": {
+              "id": "160",
+              "displayName": "Paris Saint-Germain",
+              "shortDisplayName": "PSG",
+              "name": "Paris Saint-Germain",
+              "abbreviation": "PSG",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png"
+                }
+              ]
+            },
+            "stats": [
+              {
+                "name": "gamesPlayed",
+                "value": 4,
+                "displayValue": "4"
+              },
+              {
+                "name": "losses",
+                "value": 0,
+                "displayValue": "0"
+              },
+              {
+                "name": "pointDifferential",
+                "value": 15,
+                "displayValue": "+15"
+              },
+              {
+                "name": "points",
+                "value": 12,
+                "displayValue": "12"
+              },
+              {
+                "name": "pointsAgainst",
+                "value": 5,
+                "displayValue": "5"
+              },
+              {
+                "name": "pointsFor",
+                "value": 20,
+                "displayValue": "20"
+              },
+              {
+                "name": "ties",
+                "value": 0,
+                "displayValue": "0"
+              },
+              {
+                "name": "wins",
+                "value": 4,
+                "displayValue": "4"
+              },
+              {
+                "name": "advanced",
+                "value": 0,
+                "displayValue": "0"
+              },
+              {
+                "name": "deductions",
+                "value": 0,
+                "displayValue": ""
+              },
+              {
+                "name": "ppg",
+                "value": 0,
+                "displayValue": "0"
+              },
+              {
+                "name": "rank",
+                "value": 1,
+                "displayValue": "1"
+              },
+              {
+                "name": "rankChange",
+                "value": 0,
+                "displayValue": "0"
+              },
+              {
+                "name": "overall",
+                "displayValue": "4-0-0"
+              }
+            ]
+          },
+          {
+            "team": {
+              "id": "86",
+              "displayName": "Real Madrid",
+              "shortDisplayName": "Real Madrid",
+              "name": "Real Madrid",
+              "abbreviation": "RMA",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
+                }
+              ]
+            },
+            "stats": [
+              {
+                "name": "gamesPlayed",
+                "value": 4,
+                "displayValue": "4"
+              },
+              {
+                "name": "losses",
+                "value": 0,
+                "displayValue": "0"
+              },
+              {
+                "name": "pointDifferential",
+                "value": 6,
+                "displayValue": "+6"
+              },
+              {
+                "name": "points",
+                "value": 12,
+                "displayValue": "12"
+              },
+              {
+                "name": "pointsAgainst",
+                "value": 7,
+                "displayValue": "7"
+              },
+              {
+                "name": "pointsFor",
+                "value": 13,
+                "displayValue": "13"
+              },
+              {
+                "name": "ties",
+                "value": 0,
+                "displayValue": "0"
+              },
+              {
+                "name": "wins",
+                "value": 4,
+                "displayValue": "4"
+              },
+              {
+                "name": "advanced",
+                "value": 0,
+                "displayValue": "0"
+              },
+              {
+                "name": "deductions",
+                "value": 0,
+                "displayValue": ""
+              },
+              {
+                "name": "ppg",
+                "value": 0,
+                "displayValue": "0"
+              },
+              {
+                "name": "rank",
+                "value": 2,
+                "displayValue": "2"
+              },
+              {
+                "name": "rankChange",
+                "value": 0,
+                "displayValue": "0"
+              },
+              {
+                "name": "overall",
+                "displayValue": "4-0-0"
+              }
+            ]
+          },
+          {
+            "team": {
+              "id": "359",
+              "displayName": "Arsenal",
+              "shortDisplayName": "Arsenal",
+              "name": "Arsenal",
+              "abbreviation": "ARS",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png"
+                }
+              ]
+            },
+            "stats": [
+              {
+                "name": "gamesPlayed",
+                "value": 4,
+                "displayValue": "4"
+              },
+              {
+                "name": "losses",
+                "value": 0,
+                "displayValue": "0"
+              },
+              {
+                "name": "pointDifferential",
+                "value": 5,
+                "displayValue": "+5"
+              },
+              {
+                "name": "points",
+                "value": 10,
+                "displayValue": "10"
+              },
+              {
+                "name": "pointsAgainst",
+                "value": 3,
+                "displayValue": "3"
+              },
+              {
+                "name": "pointsFor",
+                "value": 8,
+                "displayValue": "8"
+              },
+              {
+                "name": "ties",
+                "value": 1,
+                "displayValue": "1"
+              },
+              {
+                "name": "wins",
+                "value": 3,
+                "displayValue": "3"
+              },
+              {
+                "name": "advanced",
+                "value": 0,
+                "displayValue": "0"
+              },
+              {
+                "name": "deductions",
+                "value": 0,
+                "displayValue": ""
+              },
+              {
+                "name": "ppg",
+                "value": 0,
+                "displayValue": "0"
+              },
+              {
+                "name": "rank",
+                "value": 3,
+                "displayValue": "3"
+              },
+              {
+                "name": "rankChange",
+                "value": 0,
+                "displayValue": "0"
+              },
+              {
+                "name": "overall",
+                "displayValue": "3-1-0"
+              }
+            ]
+          },
+          {
+            "team": {
+              "id": "2572",
+              "displayName": "Como",
+              "shortDisplayName": "Como",
+              "name": "Como",
+              "abbreviation": "COMO",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png"
+                }
+              ]
+            },
+            "stats": [
+              {
+                "name": "gamesPlayed",
+                "value": 4,
+                "displayValue": "4"
+              },
+              {
+                "name": "losses",
+                "value": 1,
+                "displayValue": "1"
+              },
+              {
+                "name": "pointDifferential",
+                "value": 13,
+                "displayValue": "+13"
+              },
+              {
+                "name": "points",
+                "value": 9,
+                "displayValue": "9"
+              },
+              {
+                "name": "pointsAgainst",
+                "value": 6,
+                "displayValue": "6"
+              },
+              {
+                "name": "pointsFor",
+                "value": 19,
+                "displayValue": "19"
+              },
+              {
+                "name": "ties",
+                "value": 0,
+                "displayValue": "0"
+              },
+              {
+                "name": "wins",
+                "value": 3,
+                "displayValue": "3"
+              },
+              {
+                "name": "advanced",
+                "value": 0,
+                "displayValue": "0"
+              },
+              {
+                "name": "deductions",
+                "value": 0,
+                "displayValue": ""
+              },
+              {
+                "name": "ppg",
+                "value": 0,
+                "displayValue": "0"
+              },
+              {
+                "name": "rank",
+                "value": 4,
+                "displayValue": "4"
+              },
+              {
+                "name": "rankChange",
+                "value": 0,
+                "displayValue": "0"
+              },
+              {
+                "name": "overall",
+                "displayValue": "3-0-1"
+              }
+            ]
+          },
+          {
+            "team": {
+              "id": "83",
+              "displayName": "Barcelona",
+              "shortDisplayName": "Barcelona",
+              "name": "Barcelona",
+              "abbreviation": "BAR",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
+                }
+              ]
+            },
+            "stats": [
+              {
+                "name": "gamesPlayed",
+                "value": 4,
+                "displayValue": "4"
+              },
+              {
+                "name": "losses",
+                "value": 1,
+                "displayValue": "1"
+              },
+              {
+                "name": "pointDifferential",
+                "value": 8,
+                "displayValue": "+8"
+              },
+              {
+                "name": "points",
+                "value": 9,
+                "displayValue": "9"
+              },
+              {
+                "name": "pointsAgainst",
+                "value": 6,
+                "displayValue": "6"
+              },
+              {
+                "name": "pointsFor",
+                "value": 14,
+                "displayValue": "14"
+              },
+              {
+                "name": "ties",
+                "value": 0,
+                "displayValue": "0"
+              },
+              {
+                "name": "wins",
+                "value": 3,
+                "displayValue": "3"
+              },
+              {
+                "name": "advanced",
+                "value": 0,
+                "displayValue": "0"
+              },
+              {
+                "name": "deductions",
+                "value": 0,
+                "displayValue": ""
+              },
+              {
+                "name": "ppg",
+                "value": 0,
+                "displayValue": "0"
+              },
+              {
+                "name": "rank",
+                "value": 5,
+                "displayValue": "5"
+              },
+              {
+                "name": "rankChange",
+                "value": 0,
+                "displayValue": "0"
+              },
+              {
+                "name": "overall",
+                "displayValue": "3-0-1"
+              }
+            ]
+          },
+          {
+            "team": {
+              "id": "362",
+              "displayName": "Aston Villa",
+              "shortDisplayName": "Aston Villa",
+              "name": "Aston Villa",
+              "abbreviation": "AVL",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
+                }
+              ]
+            },
+            "stats": [
+              {
+                "name": "gamesPlayed",
+                "value": 4,
+                "displayValue": "4"
+              },
+              {
+                "name": "losses",
+                "value": 1,
+                "displayValue": "1"
+              },
+              {
+                "name": "pointDifferential",
+                "value": 6,
+                "displayValue": "+6"
+              },
+              {
+                "name": "points",
+                "value": 9,
+                "displayValue": "9"
+              },
+              {
+                "name": "pointsAgainst",
+                "value": 6,
+                "displayValue": "6"
+              },
+              {
+                "name": "pointsFor",
+                "value": 12,
+                "displayValue": "12"
+              },
+              {
+                "name": "ties",
+                "value": 0,
+                "displayValue": "0"
+              },
+              {
+                "name": "wins",
+                "value": 3,
+                "displayValue": "3"
+              },
+              {
+                "name": "advanced",
+                "value": 0,
+                "displayValue": "0"
+              },
+              {
+                "name": "deductions",
+                "value": 0,
+                "displayValue": ""
+              },
+              {
+                "name": "ppg",
+                "value": 0,
+                "displayValue": "0"
+              },
+              {
+                "name": "rank",
+                "value": 6,
+                "displayValue": "6"
+              },
+              {
+                "name": "rankChange",
+                "value": 0,
+                "displayValue": "0"
+              },
+              {
+                "name": "overall",
+                "displayValue": "3-0-1"
+              }
+            ]
+          },
+          {
+            "team": {
+              "id": "382",
+              "displayName": "Manchester City",
+              "shortDisplayName": "Man City",
+              "name": "Manchester City",
+              "abbreviation": "MNC",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
+                }
+              ]
+            },
+            "stats": [
+              {
+                "name": "gamesPlayed",
+                "value": 4,
+                "displayValue": "4"
+              },
+              {
+                "name": "losses",
+                "value": 1,
+                "displayValue": "1"
+              },
+              {
+                "name": "pointDifferential",
+                "value": 5,
+                "displayValue": "+5"
+              },
+              {
+                "name": "points",
+                "value": 9,
+                "displayValue": "9"
+              },
+              {
+                "name": "pointsAgainst",
+                "value": 7,
+                "displayValue": "7"
+              },
+              {
+                "name": "pointsFor",
+                "value": 12,
+                "displayValue": "12"
+              },
+              {
+                "name": "ties",
+                "value": 0,
+                "displayValue": "0"
+              },
+              {
+                "name": "wins",
+                "value": 3,
+                "displayValue": "3"
+              },
+              {
+                "name": "advanced",
+                "value": 0,
+                "displayValue": "0"
+              },
+              {
+                "name": "deductions",
+                "value": 0,
+                "displayValue": ""
+              },
+              {
+                "name": "ppg",
+                "value": 0,
+                "displayValue": "0"
+              },
+              {
+                "name": "rank",
+                "value": 7,
+                "displayValue": "7"
+              },
+              {
+                "name": "rankChange",
+                "value": 0,
+                "displayValue": "0"
+              },
+              {
+                "name": "overall",
+                "displayValue": "3-0-1"
+              }
+            ]
+          },
+          {
+            "team": {
+              "id": "364",
+              "displayName": "Liverpool",
+              "shortDisplayName": "Liverpool",
+              "name": "Liverpool",
+              "abbreviation": "LIV",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png"
+                }
+              ]
+            },
+            "stats": [
+              {
+                "name": "gamesPlayed",
+                "value": 4,
+                "displayValue": "4"
+              },
+              {
+                "name": "losses",
+                "value": 1,
+                "displayValue": "1"
+              },
+              {
+                "name": "pointDifferential",
+                "value": 4,
+                "displayValue": "+4"
+              },
+              {
+                "name": "points",
+                "value": 9,
+                "displayValue": "9"
+              },
+              {
+                "name": "pointsAgainst",
+                "value": 10,
+                "displayValue": "10"
+              },
+              {
+                "name": "pointsFor",
+                "value": 14,
+                "displayValue": "14"
+              },
+              {
+                "name": "ties",
+                "value": 0,
+                "displayValue": "0"
+              },
+              {
+                "name": "wins",
+                "value": 3,
+                "displayValue": "3"
+              },
+              {
+                "name": "advanced",
+                "value": 0,
+                "displayValue": "0"
+              },
+              {
+                "name": "deductions",
+                "value": 0,
+                "displayValue": ""
+              },
+              {
+                "name": "ppg",
+                "value": 0,
+                "displayValue": "0"
+              },
+              {
+                "name": "rank",
+                "value": 8,
+                "displayValue": "8"
+              },
+              {
+                "name": "rankChange",
+                "value": 0,
+                "displayValue": "0"
+              },
+              {
+                "name": "overall",
+                "displayValue": "3-0-1"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

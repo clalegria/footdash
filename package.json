@@ -18,7 +18,8 @@
     "typecheck": "tsc --noEmit && tsc --noEmit -p scripts",
     "lint": "biome check .",
     "format": "biome check --write .",
-    "probe": "tsx scripts/probe/index.ts"
+    "probe": "tsx scripts/probe/index.ts",
+    "ingest": "tsx scripts/ingest/index.ts"
   },
   "dependencies": {
     "@date-fns/tz": "^1.5.0",

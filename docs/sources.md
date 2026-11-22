@@ -28,6 +28,14 @@ is the fallback for its 12 competitions when ESPN fails; API-Football only if a 
 - **Idle competitions** return their last edition (Euros 2024, Copa América 2024,
   AFCON 2025, World Cup 2026) with 0 fixtures in the window. "Active" must be decided
   from fixtures in the window, never from the season label.
+- **Season**: `leagues[0].season.startDate` differs per league (por.1 1 Jul, esp.1 1 Jun);
+  take the label from `season.displayName` ("2026-27 Spanish LALIGA"): `type.abbreviation`
+  can read "League Phase". Event dates have no seconds (`2026-11-01T15:30Z`).
+- **Status** is `status.type` {name, state pre/in/post, completed}. `STATUS_SUSPENDED` is
+  `post` with `completed: false` and a fake 0-0. `score` is "0" before kick-off. No
+  round or matchday on events.
+- **Standings stats**: `gamesPlayed wins ties losses pointsFor pointsAgainst
+  pointDifferential points rank`. **Leaders**: the team is on `athlete.team` (no short name).
 - `broadcasts` lists US channels (NBCSN, Peacock), as expected: not usable for PT TV.
 - **Risk**: unofficial and undocumented; the range format already broke. Validate with
   zod and keep the last good snapshot on failure.

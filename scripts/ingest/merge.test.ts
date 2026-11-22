@@ -1,0 +1,175 @@
+import { describe, expect, it } from "vitest";
+import { loadCompetitions, loadTeams } from "../lib/config.js";
+import { buildCompetitionData } from "./build.js";
+import { type MergeOptions, mergeWithPrevious } from "./merge.js";
+import { createTeamResolver } from "./teamIdentity.js";
+import { providerCompetitionFromFixtures } from "./testFixtures.js";
+import type { CompetitionData, CompetitionResult } from "./types.js";
+
+const competitionsFile = loadCompetitions();
+const teamsFile = loadTeams();
+const windows = { week: teamsFile.week_window_days, active: competitionsFile.active_window_days };
+
+const T1 = new Date("2026-11-21T12:00:00Z"); // an earlier run
+const T2 = new Date("2026-11-22T12:00:00Z"); // this run
+const T3 = new Date("2026-11-23T12:00:00Z"); // a later run
+
+/** How the snapshot writes a time: seconds, no milliseconds. */
+function utc(date: Date): string {
+  return date.toISOString().replace(".000Z", "Z");
+}
+
+function options(now: Date): MergeOptions {
+  return { now, provider: "espn", favourites: teamsFile.favourites, follow: teamsFile.follow };
+}
+
+function dataFor(id: "liga-portugal" | "champions-league", now: Date): CompetitionData {
+  const config = competitionsFile.competitions.find((c) => c.id === id);
+  if (config === undefined) throw new Error(`no ${id} in config`);
+  const provider = providerCompetitionFromFixtures(
+    id,
+    id === "liga-portugal" ? "por1" : "ucl",
+    createTeamResolver(teamsFile.teams),
+  );
+  return buildCompetitionData(config, provider, now, windows);
+}
+
+function ok(data: CompetitionData): CompetitionResult {
+  return { ok: true, competitionId: data.competition.id, data };
+}
+
+function failed(competitionId: string): CompetitionResult {
+  return { ok: false, competitionId, error: "HTTP 500: boom" };
+}
+
+describe("mergeWithPrevious", () => {
+  it("writes fresh data with fresh source entries, in the order given", () => {
+    const { snapshot, outcomes } = mergeWithPrevious(
+      null,
+      [ok(dataFor("liga-portugal", T2)), ok(dataFor("champions-league", T2))],
+      options(T2),
+    );
+    expect(snapshot.generatedUtc).toBe(utc(T2));
+    expect(snapshot.competitions.map((c) => c.id)).toEqual(["liga-portugal", "champions-league"]);
+    expect(snapshot.sources).toEqual([
+      {
+        competitionId: "liga-portugal",
+        provider: "espn",
+        lastSuccessUtc: utc(T2),
+        stale: false,
+      },
+      {
+        competitionId: "champions-league",
+        provider: "espn",
+        lastSuccessUtc: utc(T2),
+        stale: false,
+      },
+    ]);
+    expect(outcomes.map((o) => o.kind)).toEqual(["ok", "ok"]);
+    expect(snapshot.favourites).toEqual(teamsFile.favourites);
+    expect(snapshot.follow).toEqual(teamsFile.follow);
+    // Every team is listed once.
+    const ids = snapshot.teams.map((t) => t.id);
+    expect(new Set(ids).size).toBe(ids.length);
+  });
+
+  it("writes the run time without milliseconds", () => {
+    const withMillis = new Date("2026-11-22T12:00:00.547Z");
+    const { snapshot } = mergeWithPrevious(
+      null,
+      [ok(dataFor("liga-portugal", T2))],
+      options(withMillis),
+    );
+    expect(snapshot.generatedUtc).toBe("2026-11-22T12:00:00Z");
+    expect(snapshot.sources[0]?.lastSuccessUtc).toBe("2026-11-22T12:00:00Z");
+  });
+
+  it("keeps a failed competition's previous data, stale, with its old success time", () => {
+    const first = mergeWithPrevious(
+      null,
+      [ok(dataFor("liga-portugal", T1)), ok(dataFor("champions-league", T1))],
+      options(T1),
+    ).snapshot;
+
+    const { snapshot, outcomes } = mergeWithPrevious(
+      first,
+      [failed("liga-portugal"), ok(dataFor("champions-league", T2))],
+      options(T2),
+    );
+
+    // Same data as before for the failed one...
+    expect(snapshot.competitions.find((c) => c.id === "liga-portugal")).toEqual(
+      first.competitions.find((c) => c.id === "liga-portugal"),
+    );
+    const standingsOf = (s: typeof snapshot, id: string) =>
+      s.standings.filter((row) => row.competitionId === id);
+    const matchesOf = (s: typeof snapshot, id: string) =>
+      s.matches.filter((m) => m.competitionId === id);
+    expect(standingsOf(snapshot, "liga-portugal")).toEqual(standingsOf(first, "liga-portugal"));
+    expect(matchesOf(snapshot, "liga-portugal")).toEqual(matchesOf(first, "liga-portugal"));
+    expect(snapshot.leaders.find((l) => l.competitionId === "liga-portugal")).toEqual(
+      first.leaders.find((l) => l.competitionId === "liga-portugal"),
+    );
+    // ...flagged stale with the old time; the other one is fresh.
+    expect(snapshot.sources).toEqual([
+      {
+        competitionId: "liga-portugal",
+        provider: "espn",
+        lastSuccessUtc: utc(T1),
+        stale: true,
+      },
+      {
+        competitionId: "champions-league",
+        provider: "espn",
+        lastSuccessUtc: utc(T2),
+        stale: false,
+      },
+    ]);
+    expect(outcomes[0]).toMatchObject({ kind: "stale", lastSuccessUtc: utc(T1) });
+    // Every table row of the stale competition still has its team.
+    const teamIds = new Set(snapshot.teams.map((t) => t.id));
+    for (const row of standingsOf(snapshot, "liga-portugal")) expect(teamIds).toContain(row.teamId);
+  });
+
+  it("keeps the original success time through a second failure", () => {
+    const first = mergeWithPrevious(null, [ok(dataFor("liga-portugal", T1))], options(T1)).snapshot;
+    const second = mergeWithPrevious(first, [failed("liga-portugal")], options(T2)).snapshot;
+    const third = mergeWithPrevious(second, [failed("liga-portugal")], options(T3)).snapshot;
+    expect(third.sources[0]).toMatchObject({ lastSuccessUtc: utc(T1), stale: true });
+    expect(third.generatedUtc).toBe(utc(T3));
+    expect(third.matches).toEqual(first.matches);
+  });
+
+  it("replaces a stale competition with fresh data once it succeeds again", () => {
+    const first = mergeWithPrevious(null, [ok(dataFor("liga-portugal", T1))], options(T1)).snapshot;
+    const stale = mergeWithPrevious(first, [failed("liga-portugal")], options(T2)).snapshot;
+    const fresh = mergeWithPrevious(
+      stale,
+      [ok(dataFor("liga-portugal", T3))],
+      options(T3),
+    ).snapshot;
+    expect(fresh.sources[0]).toMatchObject({ lastSuccessUtc: utc(T3), stale: false });
+  });
+
+  it("leaves a failed competition out when there is no previous data", () => {
+    const { snapshot, outcomes } = mergeWithPrevious(
+      null,
+      [failed("liga-portugal"), ok(dataFor("champions-league", T2))],
+      options(T2),
+    );
+    expect(snapshot.competitions.map((c) => c.id)).toEqual(["champions-league"]);
+    expect(snapshot.sources.map((s) => s.competitionId)).toEqual(["champions-league"]);
+    expect(outcomes[0]).toMatchObject({ kind: "missing" });
+  });
+
+  it("ends up empty when every competition fails with no previous data", () => {
+    const { snapshot } = mergeWithPrevious(null, [failed("liga-portugal")], options(T2));
+    expect(snapshot.competitions).toEqual([]);
+  });
+
+  it("does not carry over a competition the previous snapshot never had", () => {
+    const first = mergeWithPrevious(null, [ok(dataFor("liga-portugal", T1))], options(T1)).snapshot;
+    const { snapshot } = mergeWithPrevious(first, [failed("champions-league")], options(T2));
+    expect(snapshot.competitions).toEqual([]);
+  });
+});

@@ -1,0 +1,396 @@
+{
+  "leagues": [
+    {
+      "slug": "uefa.champions",
+      "season": {
+        "year": 2026,
+        "startDate": "2026-07-01T04:00Z",
+        "endDate": "2027-07-01T03:59Z",
+        "displayName": "2026-27 UEFA Champions League",
+        "type": {
+          "id": "1",
+          "name": "League Phase",
+          "abbreviation": "League Phase"
+        }
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "401915311",
+      "date": "2026-11-03T17:45Z",
+      "name": "VfB Stuttgart at Galatasaray",
+      "status": {
+        "type": {
+          "name": "STATUS_FULL_TIME",
+          "state": "post",
+          "completed": true,
+          "detail": "FT"
+        }
+      },
+      "competitions": [
+        {
+          "altGameNote": "UEFA Champions League, League Phase",
+          "notes": [],
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "2",
+              "winner": true,
+              "team": {
+                "id": "432",
+                "displayName": "Galatasaray",
+                "shortDisplayName": "Galatasaray",
+                "name": "Galatasaray",
+                "abbreviation": "GAL",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png"
+              }
+            },
+            {
+              "homeAway": "away",
+              "score": "0",
+              "winner": false,
+              "team": {
+                "id": "134",
+                "displayName": "VfB Stuttgart",
+                "shortDisplayName": "Stuttgart",
+                "name": "VfB Stuttgart",
+                "abbreviation": "VFB",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401915310",
+      "date": "2026-11-03T17:45Z",
+      "name": "Sporting CP at Shakhtar Donetsk",
+      "status": {
+        "type": {
+          "name": "STATUS_FULL_TIME",
+          "state": "post",
+          "completed": true,
+          "detail": "FT"
+        }
+      },
+      "competitions": [
+        {
+          "altGameNote": "UEFA Champions League, League Phase",
+          "notes": [],
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "0",
+              "winner": false,
+              "team": {
+                "id": "493",
+                "displayName": "Shakhtar Donetsk",
+                "shortDisplayName": "Shakhtar",
+                "name": "Shakhtar Donetsk",
+                "abbreviation": "SHK",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png"
+              }
+            },
+            {
+              "homeAway": "away",
+              "score": "1",
+              "winner": true,
+              "team": {
+                "id": "2250",
+                "displayName": "Sporting CP",
+                "shortDisplayName": "Sporting",
+                "name": "Sporting CP",
+                "abbreviation": "SCP",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401915386",
+      "date": "2026-11-03T20:00Z",
+      "name": "Bayern Munich at Atlético Madrid",
+      "status": {
+        "type": {
+          "name": "STATUS_FULL_TIME",
+          "state": "post",
+          "completed": true,
+          "detail": "FT"
+        }
+      },
+      "competitions": [
+        {
+          "altGameNote": "UEFA Champions League, League Phase",
+          "notes": [],
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "0",
+              "winner": false,
+              "team": {
+                "id": "1068",
+                "displayName": "Atlético Madrid",
+                "shortDisplayName": "Atlético",
+                "name": "Atlético Madrid",
+                "abbreviation": "ATM",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png"
+              }
+            },
+            {
+              "homeAway": "away",
+              "score": "2",
+              "winner": true,
+              "team": {
+                "id": "132",
+                "displayName": "Bayern Munich",
+                "shortDisplayName": "Bayern",
+                "name": "Bayern Munich",
+                "abbreviation": "MUN",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401915387",
+      "date": "2026-11-03T20:00Z",
+      "name": "Aston Villa at Barcelona",
+      "status": {
+        "type": {
+          "name": "STATUS_FULL_TIME",
+          "state": "post",
+          "completed": true,
+          "detail": "FT"
+        }
+      },
+      "competitions": [
+        {
+          "altGameNote": "UEFA Champions League, League Phase",
+          "notes": [],
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "3",
+              "winner": true,
+              "team": {
+                "id": "83",
+                "displayName": "Barcelona",
+                "shortDisplayName": "Barcelona",
+                "name": "Barcelona",
+                "abbreviation": "BAR",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
+              }
+            },
+            {
+              "homeAway": "away",
+              "score": "0",
+              "winner": false,
+              "team": {
+                "id": "362",
+                "displayName": "Aston Villa",
+                "shortDisplayName": "Aston Villa",
+                "name": "Aston Villa",
+                "abbreviation": "AVL",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401915384",
+      "date": "2026-11-03T20:00Z",
+      "name": "Lille at Bodo/Glimt",
+      "status": {
+        "type": {
+          "name": "STATUS_FULL_TIME",
+          "state": "post",
+          "completed": true,
+          "detail": "FT"
+        }
+      },
+      "competitions": [
+        {
+          "altGameNote": "UEFA Champions League, League Phase",
+          "notes": [],
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "0",
+              "winner": false,
+              "team": {
+                "id": "2980",
+                "displayName": "Bodo/Glimt",
+                "shortDisplayName": "Bodo/Glimt",
+                "name": "Bodo/Glimt",
+                "abbreviation": "BODO",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png"
+              }
+            },
+            {
+              "homeAway": "away",
+              "score": "0",
+              "winner": false,
+              "team": {
+                "id": "166",
+                "displayName": "Lille",
+                "shortDisplayName": "Lille",
+                "name": "Lille",
+                "abbreviation": "LILL",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401915307",
+      "date": "2026-11-03T20:00Z",
+      "name": "Internazionale at Feyenoord Rotterdam",
+      "status": {
+        "type": {
+          "name": "STATUS_FULL_TIME",
+          "state": "post",
+          "completed": true,
+          "detail": "FT"
+        }
+      },
+      "competitions": [
+        {
+          "altGameNote": "UEFA Champions League, League Phase",
+          "notes": [],
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "0",
+              "winner": false,
+              "team": {
+                "id": "142",
+                "displayName": "Feyenoord Rotterdam",
+                "shortDisplayName": "Feyenoord",
+                "name": "Feyenoord Rotterdam",
+                "abbreviation": "FEY",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png"
+              }
+            },
+            {
+              "homeAway": "away",
+              "score": "3",
+              "winner": true,
+              "team": {
+                "id": "110",
+                "displayName": "Internazionale",
+                "shortDisplayName": "Inter Milan",
+                "name": "Internazionale",
+                "abbreviation": "INT",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401915385",
+      "date": "2026-11-03T20:00Z",
+      "name": "Slovan Bratislava at LASK Linz",
+      "status": {
+        "type": {
+          "name": "STATUS_FULL_TIME",
+          "state": "post",
+          "completed": true,
+          "detail": "FT"
+        }
+      },
+      "competitions": [
+        {
+          "altGameNote": "UEFA Champions League, League Phase",
+          "notes": [],
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "4",
+              "winner": true,
+              "team": {
+                "id": "4411",
+                "displayName": "LASK Linz",
+                "shortDisplayName": "LASK Linz",
+                "name": "LASK Linz",
+                "abbreviation": "LAS",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png"
+              }
+            },
+            {
+              "homeAway": "away",
+              "score": "0",
+              "winner": false,
+              "team": {
+                "id": "521",
+                "displayName": "Slovan Bratislava",
+                "shortDisplayName": "S Bratislava",
+                "name": "Slovan Bratislava",
+                "abbreviation": "SLB",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/521.png"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401915308",
+      "date": "2026-11-03T20:00Z",
+      "name": "AS Roma at Manchester United",
+      "status": {
+        "type": {
+          "name": "STATUS_FULL_TIME",
+          "state": "post",
+          "completed": true,
+          "detail": "FT"
+        }
+      },
+      "competitions": [
+        {
+          "altGameNote": "UEFA Champions League, League Phase",
+          "notes": [],
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "3",
+              "winner": true,
+              "team": {
+                "id": "360",
+                "displayName": "Manchester United",
+                "shortDisplayName": "Man Utd",
+                "name": "Manchester United",
+                "abbreviation": "MAN",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png"
+              }
+            },
+            {
+              "homeAway": "away",
+              "score": "2",
+              "winner": false,
+              "team": {
+                "id": "104",
+                "displayName": "AS Roma",
+                "shortDisplayName": "AS Roma",
+                "name": "AS Roma",
+                "abbreviation": "ROMA",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

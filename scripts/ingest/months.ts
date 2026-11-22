@@ -1,0 +1,28 @@
+/**
+ * Which ESPN scoreboard months to fetch. The scoreboard only takes whole months
+ * (`?dates=YYYYMM`), and the "form" column needs the last five results, so we go
+ * back to the start of the season. Pure: "now" is always passed in.
+ */
+import { monthsCovering } from "../probe/window.js";
+
+const DAY_MS = 24 * 60 * 60 * 1000;
+
+/** Never go back more than a year, even if ESPN reports an old season (an idle league). */
+export const MAX_MONTHS = 12;
+
+/** "YYYYMM" (UTC) of a moment, the format ESPN's scoreboard takes. */
+export function monthOf(date: Date): string {
+  return `${date.getUTCFullYear()}${String(date.getUTCMonth() + 1).padStart(2, "0")}`;
+}
+
+/**
+ * Every month from the season's start up to the month containing now + futureDays,
+ * oldest first, at most MAX_MONTHS of them (the latest ones).
+ */
+export function monthsToFetch(seasonStartUtc: string, now: Date, futureDays: number): string[] {
+  const end = new Date(now.getTime() + futureDays * DAY_MS);
+  const months = monthsCovering({ from: new Date(seasonStartUtc), to: end });
+  // A season that starts after the end of the window: just the last month.
+  if (months.length === 0) return [monthOf(end)];
+  return months.slice(-MAX_MONTHS);
+}

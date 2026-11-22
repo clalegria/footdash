@@ -1,0 +1,470 @@
+{
+  "stats": [
+    {
+      "name": "goalsLeaders",
+      "leaders": [
+        {
+          "displayValue": "Matches: 4, Goals: 6",
+          "value": 6,
+          "athlete": {
+            "id": "262071",
+            "displayName": "Tasos Douvikas",
+            "team": {
+              "id": "2572",
+              "displayName": "Como",
+              "name": "Como",
+              "abbreviation": "COMO",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 4, Goals: 5",
+          "value": 5,
+          "athlete": {
+            "id": "335201",
+            "displayName": "Nicolo Tresoldi",
+            "team": {
+              "id": "570",
+              "displayName": "Club Brugge",
+              "name": "Club Brugge",
+              "abbreviation": "BRU",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 3, Goals: 5",
+          "value": 5,
+          "athlete": {
+            "id": "253989",
+            "displayName": "Erling Haaland",
+            "team": {
+              "id": "382",
+              "displayName": "Manchester City",
+              "name": "Manchester City",
+              "abbreviation": "MNC",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 4, Goals: 4",
+          "value": 4,
+          "athlete": {
+            "id": "142200",
+            "displayName": "Harry Kane",
+            "team": {
+              "id": "132",
+              "displayName": "Bayern Munich",
+              "name": "Bayern Munich",
+              "abbreviation": "MUN",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 4, Goals: 4",
+          "value": 4,
+          "athlete": {
+            "id": "231388",
+            "displayName": "Kylian Mbappé",
+            "team": {
+              "id": "86",
+              "displayName": "Real Madrid",
+              "name": "Real Madrid",
+              "abbreviation": "RMA",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 4, Goals: 4",
+          "value": 4,
+          "athlete": {
+            "id": "214596",
+            "displayName": "Fabián Ruiz",
+            "team": {
+              "id": "160",
+              "displayName": "Paris Saint-Germain",
+              "name": "Paris Saint-Germain",
+              "abbreviation": "PSG",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 4, Goals: 4",
+          "value": 4,
+          "athlete": {
+            "id": "272722",
+            "displayName": "Luis Suárez",
+            "team": {
+              "id": "2250",
+              "displayName": "Sporting CP",
+              "name": "Sporting CP",
+              "abbreviation": "SCP",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 4, Goals: 4",
+          "value": 4,
+          "athlete": {
+            "id": "259481",
+            "displayName": "Donyell Malen",
+            "team": {
+              "id": "104",
+              "displayName": "AS Roma",
+              "name": "AS Roma",
+              "abbreviation": "ROMA",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 4, Goals: 4",
+          "value": 4,
+          "athlete": {
+            "id": "355113",
+            "displayName": "Alexey Batrakov",
+            "team": {
+              "id": "432",
+              "displayName": "Galatasaray",
+              "name": "Galatasaray",
+              "abbreviation": "GAL",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 4, Goals: 4",
+          "value": 4,
+          "athlete": {
+            "id": "186381",
+            "displayName": "Serhou Guirassy",
+            "team": {
+              "id": "124",
+              "displayName": "Borussia Dortmund",
+              "name": "Borussia Dortmund",
+              "abbreviation": "DOR",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 4, Goals: 4",
+          "value": 4,
+          "athlete": {
+            "id": "269136",
+            "displayName": "Ermedin Demirovic",
+            "team": {
+              "id": "134",
+              "displayName": "VfB Stuttgart",
+              "name": "VfB Stuttgart",
+              "abbreviation": "VFB",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 3, Goals: 4",
+          "value": 4,
+          "athlete": {
+            "id": "231050",
+            "displayName": "Raphinha",
+            "team": {
+              "id": "83",
+              "displayName": "Barcelona",
+              "name": "Barcelona",
+              "abbreviation": "BAR",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "assistsLeaders",
+      "leaders": [
+        {
+          "displayValue": "Matches: 4, Assists: 5",
+          "value": 5,
+          "athlete": {
+            "id": "337970",
+            "displayName": "Nico Paz",
+            "team": {
+              "id": "2572",
+              "displayName": "Como",
+              "name": "Como",
+              "abbreviation": "COMO",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 4, Assists: 4",
+          "value": 4,
+          "athlete": {
+            "id": "362150",
+            "displayName": "Lamine Yamal",
+            "team": {
+              "id": "83",
+              "displayName": "Barcelona",
+              "name": "Barcelona",
+              "abbreviation": "BAR",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 4, Assists: 3",
+          "value": 3,
+          "athlete": {
+            "id": "142200",
+            "displayName": "Harry Kane",
+            "team": {
+              "id": "132",
+              "displayName": "Bayern Munich",
+              "name": "Bayern Munich",
+              "abbreviation": "MUN",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 4, Assists: 3",
+          "value": 3,
+          "athlete": {
+            "id": "164279",
+            "displayName": "Zlatko Tripic",
+            "team": {
+              "id": "510",
+              "displayName": "Viking FK",
+              "name": "Viking FK",
+              "abbreviation": "VFK",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/510.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 4, Assists: 3",
+          "value": 3,
+          "athlete": {
+            "id": "226177",
+            "displayName": "Kostas Tsimikas",
+            "team": {
+              "id": "364",
+              "displayName": "Liverpool",
+              "name": "Liverpool",
+              "abbreviation": "LIV",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 4, Assists: 3",
+          "value": 3,
+          "athlete": {
+            "id": "329690",
+            "displayName": "Maghnes Akliouche",
+            "team": {
+              "id": "160",
+              "displayName": "Paris Saint-Germain",
+              "name": "Paris Saint-Germain",
+              "abbreviation": "PSG",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 3, Assists: 3",
+          "value": 3,
+          "athlete": {
+            "id": "365165",
+            "displayName": "Yvan Dibango",
+            "team": {
+              "id": "4411",
+              "displayName": "LASK Linz",
+              "name": "LASK Linz",
+              "abbreviation": "LAS",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 3, Assists: 3",
+          "value": 3,
+          "athlete": {
+            "id": "229744",
+            "displayName": "Ousmane Dembélé",
+            "team": {
+              "id": "160",
+              "displayName": "Paris Saint-Germain",
+              "name": "Paris Saint-Germain",
+              "abbreviation": "PSG",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 3, Assists: 3",
+          "value": 3,
+          "athlete": {
+            "id": "246532",
+            "displayName": "Brahim Díaz",
+            "team": {
+              "id": "86",
+              "displayName": "Real Madrid",
+              "name": "Real Madrid",
+              "abbreviation": "RMA",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 4, Assists: 2",
+          "value": 2,
+          "athlete": {
+            "id": "380318",
+            "displayName": "Jacobo Ramón",
+            "team": {
+              "id": "2572",
+              "displayName": "Como",
+              "name": "Como",
+              "abbreviation": "COMO",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 4, Assists: 2",
+          "value": 2,
+          "athlete": {
+            "id": "363068",
+            "displayName": "Joaquin Seys",
+            "team": {
+              "id": "570",
+              "displayName": "Club Brugge",
+              "name": "Club Brugge",
+              "abbreviation": "BRU",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 4, Assists: 2",
+          "value": 2,
+          "athlete": {
+            "id": "251100",
+            "displayName": "Pau Torres",
+            "team": {
+              "id": "362",
+              "displayName": "Aston Villa",
+              "name": "Aston Villa",
+              "abbreviation": "AVL",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

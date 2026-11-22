@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { loadCompetitions, loadHighlightChannels } from "./config.js";
+import { loadCompetitions, loadHighlightChannels, loadTeams } from "./config.js";
 
 // These read the real files in config/, so a bad edit there fails `pnpm test`
 // (and CI) before it can break an ingest run.
@@ -17,5 +17,34 @@ describe("config files", () => {
         expect(known, `${channel.name} → ${competitionId}`).toContain(competitionId);
       }
     }
+  });
+
+  it("every competition has a code, and cut_lines are positive and ascending", () => {
+    for (const competition of loadCompetitions().competitions) {
+      expect(competition.code, competition.id).not.toBe("");
+      const lines = competition.cut_lines;
+      expect(
+        lines.every((line) => line > 0),
+        competition.id,
+      ).toBe(true);
+      expect(lines, competition.id).toEqual([...lines].sort((a, b) => a - b));
+    }
+  });
+
+  it("teams.yaml is valid, and favourites, follow and derbies name known teams", () => {
+    const file = loadTeams();
+    const known = new Set(Object.keys(file.teams));
+    for (const id of [...file.favourites, ...file.follow, ...file.derbies.flat()]) {
+      expect(known, id).toContain(id);
+    }
+    expect(file.week_window_days.past).toBeGreaterThan(0);
+    expect(file.week_window_days.future).toBeGreaterThan(0);
+  });
+
+  it("no two teams share an ESPN id", () => {
+    const ids = Object.values(loadTeams().teams)
+      .map((team) => team.providers.espn)
+      .filter((id) => id !== undefined);
+    expect(new Set(ids).size).toBe(ids.length);
   });
 });

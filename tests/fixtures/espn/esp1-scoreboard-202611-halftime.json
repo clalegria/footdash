@@ -1,0 +1,67 @@
+{
+  "leagues": [
+    {
+      "slug": "esp.1",
+      "season": {
+        "year": 2026,
+        "startDate": "2026-06-01T04:00Z",
+        "endDate": "2027-06-01T03:59Z",
+        "displayName": "2026-27 Spanish LALIGA",
+        "type": {
+          "id": "1",
+          "name": "2026-27 LALIGA",
+          "abbreviation": "2026-27 LALIGA"
+        }
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "401882800",
+      "date": "2026-11-22T15:15Z",
+      "name": "Real Sociedad at Racing Santander",
+      "status": {
+        "type": {
+          "name": "STATUS_HALFTIME",
+          "state": "in",
+          "completed": false,
+          "detail": "HT"
+        }
+      },
+      "competitions": [
+        {
+          "altGameNote": "LALIGA",
+          "notes": [],
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "2",
+              "winner": false,
+              "team": {
+                "id": "87",
+                "displayName": "Racing Santander",
+                "shortDisplayName": "Racing",
+                "name": "Racing Santander",
+                "abbreviation": "RAC",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png"
+              }
+            },
+            {
+              "homeAway": "away",
+              "score": "1",
+              "winner": false,
+              "team": {
+                "id": "89",
+                "displayName": "Real Sociedad",
+                "shortDisplayName": "Real Sociedad",
+                "name": "Real Sociedad",
+                "abbreviation": "RSO",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

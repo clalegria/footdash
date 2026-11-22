@@ -1,0 +1,470 @@
+{
+  "stats": [
+    {
+      "name": "goalsLeaders",
+      "leaders": [
+        {
+          "displayValue": "Matches: 11, Goals: 11",
+          "value": 11,
+          "athlete": {
+            "id": "220819",
+            "displayName": "Vangelis Pavlidis",
+            "team": {
+              "id": "1929",
+              "displayName": "Benfica",
+              "name": "Benfica",
+              "abbreviation": "SLB",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 11, Goals: 9",
+          "value": 9,
+          "athlete": {
+            "id": "272722",
+            "displayName": "Luis Suárez",
+            "team": {
+              "id": "2250",
+              "displayName": "Sporting CP",
+              "name": "Sporting CP",
+              "abbreviation": "SCP",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 11, Goals: 7",
+          "value": 7,
+          "athlete": {
+            "id": "339191",
+            "displayName": "Gianluca Prestianni",
+            "team": {
+              "id": "1929",
+              "displayName": "Benfica",
+              "name": "Benfica",
+              "abbreviation": "SLB",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 11, Goals: 6",
+          "value": 6,
+          "athlete": {
+            "id": "292268",
+            "displayName": "Borja Sainz",
+            "team": {
+              "id": "437",
+              "displayName": "FC Porto",
+              "name": "FC Porto",
+              "abbreviation": "FCP",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 11, Goals: 5",
+          "value": 5,
+          "athlete": {
+            "id": "332252",
+            "displayName": "Leandro Antonetti",
+            "team": {
+              "id": "21610",
+              "displayName": "Estrela",
+              "name": "Estrela",
+              "abbreviation": "EST",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/21610.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 11, Goals: 5",
+          "value": 5,
+          "athlete": {
+            "id": "270648",
+            "displayName": "André Clóvis",
+            "team": {
+              "id": "21607",
+              "displayName": "Académico de Viseu",
+              "name": "Académico de Viseu",
+              "abbreviation": "ACV",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/21607.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 11, Goals: 5",
+          "value": 5,
+          "athlete": {
+            "id": "304317",
+            "displayName": "Georgios Koutsias",
+            "team": {
+              "id": "12698",
+              "displayName": "FC Famalicao",
+              "name": "FC Famalicao",
+              "abbreviation": "FCF",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/12698.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 11, Goals: 5",
+          "value": 5,
+          "athlete": {
+            "id": "303808",
+            "displayName": "Pau Víctor",
+            "team": {
+              "id": "2994",
+              "displayName": "Braga",
+              "name": "Braga",
+              "abbreviation": "SCB",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 11, Goals: 5",
+          "value": 5,
+          "athlete": {
+            "id": "178579",
+            "displayName": "Iván Martínez",
+            "team": {
+              "id": "15784",
+              "displayName": "Arouca",
+              "name": "Arouca",
+              "abbreviation": "FCA",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/15784.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 11, Goals: 5",
+          "value": 5,
+          "athlete": {
+            "id": "307381",
+            "displayName": "Gabri Veiga",
+            "team": {
+              "id": "437",
+              "displayName": "FC Porto",
+              "name": "FC Porto",
+              "abbreviation": "FCP",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 9, Goals: 5",
+          "value": 5,
+          "athlete": {
+            "id": "215726",
+            "displayName": "Gonçalo Paciência",
+            "team": {
+              "id": "12215",
+              "displayName": "Santa Clara",
+              "name": "Santa Clara",
+              "abbreviation": "CDSC",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/12215.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 11, Goals: 4",
+          "value": 4,
+          "athlete": {
+            "id": "319827",
+            "displayName": "Abraham Marcus",
+            "team": {
+              "id": "21610",
+              "displayName": "Estrela",
+              "name": "Estrela",
+              "abbreviation": "EST",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/21610.png"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "assistsLeaders",
+      "leaders": [
+        {
+          "displayValue": "Matches: 11, Assists: 6",
+          "value": 6,
+          "athlete": {
+            "id": "256909",
+            "displayName": "Pepê",
+            "team": {
+              "id": "437",
+              "displayName": "FC Porto",
+              "name": "FC Porto",
+              "abbreviation": "FCP",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 11, Assists: 6",
+          "value": 6,
+          "athlete": {
+            "id": "281113",
+            "displayName": "Näis Djouahra",
+            "team": {
+              "id": "15784",
+              "displayName": "Arouca",
+              "name": "Arouca",
+              "abbreviation": "FCA",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/15784.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 11, Assists: 4",
+          "value": 4,
+          "athlete": {
+            "id": "339191",
+            "displayName": "Gianluca Prestianni",
+            "team": {
+              "id": "1929",
+              "displayName": "Benfica",
+              "name": "Benfica",
+              "abbreviation": "SLB",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 11, Assists: 4",
+          "value": 4,
+          "athlete": {
+            "id": "333209",
+            "displayName": "Iván Fresneda",
+            "team": {
+              "id": "2250",
+              "displayName": "Sporting CP",
+              "name": "Sporting CP",
+              "abbreviation": "SCP",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 11, Assists: 4",
+          "value": 4,
+          "athlete": {
+            "id": "233987",
+            "displayName": "Cihan Kahraman",
+            "team": {
+              "id": "21607",
+              "displayName": "Académico de Viseu",
+              "name": "Académico de Viseu",
+              "abbreviation": "ACV",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/21607.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 11, Assists: 4",
+          "value": 4,
+          "athlete": {
+            "id": "307381",
+            "displayName": "Gabri Veiga",
+            "team": {
+              "id": "437",
+              "displayName": "FC Porto",
+              "name": "FC Porto",
+              "abbreviation": "FCP",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 11, Assists: 4",
+          "value": 4,
+          "athlete": {
+            "id": "296969",
+            "displayName": "Geny Catamo",
+            "team": {
+              "id": "2250",
+              "displayName": "Sporting CP",
+              "name": "Sporting CP",
+              "abbreviation": "SCP",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 11, Assists: 3",
+          "value": 3,
+          "athlete": {
+            "id": "368008",
+            "displayName": "Mathias De Amorim",
+            "team": {
+              "id": "12698",
+              "displayName": "FC Famalicao",
+              "name": "FC Famalicao",
+              "abbreviation": "FCF",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/12698.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 11, Assists: 3",
+          "value": 3,
+          "athlete": {
+            "id": "220819",
+            "displayName": "Vangelis Pavlidis",
+            "team": {
+              "id": "1929",
+              "displayName": "Benfica",
+              "name": "Benfica",
+              "abbreviation": "SLB",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 11, Assists: 3",
+          "value": 3,
+          "athlete": {
+            "id": "335153",
+            "displayName": "Diogo Bezerra",
+            "team": {
+              "id": "3822",
+              "displayName": "Rio Ave",
+              "name": "Rio Ave",
+              "abbreviation": "RAFC",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/3822.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 11, Assists: 3",
+          "value": 3,
+          "athlete": {
+            "id": "313415",
+            "displayName": "Andreas Schjelderup",
+            "team": {
+              "id": "1929",
+              "displayName": "Benfica",
+              "name": "Benfica",
+              "abbreviation": "SLB",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "displayValue": "Matches: 10, Assists: 3",
+          "value": 3,
+          "athlete": {
+            "id": "409828",
+            "displayName": "Miguel Nogueira",
+            "team": {
+              "id": "5309",
+              "displayName": "Vitória de Guimaraes",
+              "name": "Vitória de Guimaraes",
+              "abbreviation": "VSC",
+              "logos": [
+                {
+                  "href": "https://a.espncdn.com/i/teamlogos/soccer/500/5309.png"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

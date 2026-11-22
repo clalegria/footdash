@@ -24,7 +24,7 @@ pnpm lint          # biome check .
 pnpm format        # biome check --write .
 pnpm build         # vite build
 ```
-`pnpm ingest` comes with roadmap phase 1.
+`pnpm ingest` fetches ESPN into `public/data/dashboard.json` (the `Snapshot` in `src/model.ts`).
 
 ## Invariants
 - **Only providers touch the network** (`scripts/*/providers/`, `scripts/probe/`);

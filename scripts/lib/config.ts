@@ -14,8 +14,12 @@ const tierSchema = z.enum(["A", "B", "C", "N"]);
 const competitionSchema = z.object({
   id: z.string(),
   name: z.string(),
+  /** Short label for calendar lines, e.g. "LP". */
+  code: z.string(),
   tier: tierSchema,
   type: z.enum(["league", "cup", "tournament"]),
+  /** A line is drawn under each of these table positions; empty when none. */
+  cut_lines: z.array(z.number().int()).default([]),
   providers: z.object({
     /** football-data.org competition code, e.g. "PL". */
     footballData: z.string().optional(),
@@ -45,9 +49,31 @@ const highlightChannelsFileSchema = z.object({
   ),
 });
 
+const teamsFileSchema = z.object({
+  favourites: z.array(z.string()),
+  follow: z.array(z.string()),
+  hidden_competitions: z.array(z.string()),
+  derbies: z.array(z.array(z.string()).length(2)),
+  week_window_days: z.object({ past: z.number().int(), future: z.number().int() }),
+  /** Canonical slug → what we know about the team. */
+  teams: z.record(
+    z.string(),
+    z.object({
+      name: z.string(),
+      aliases: z.array(z.string()).default([]),
+      providers: z.object({
+        footballData: z.number().int().optional(),
+        /** ESPN team id (a number in YAML; compare as a string). */
+        espn: z.number().int().optional(),
+      }),
+    }),
+  ),
+});
+
 export type CompetitionConfig = z.infer<typeof competitionSchema>;
 export type CompetitionsFile = z.infer<typeof competitionsFileSchema>;
 export type HighlightChannelsFile = z.infer<typeof highlightChannelsFileSchema>;
+export type TeamsFile = z.infer<typeof teamsFileSchema>;
 
 function loadYaml<T>(fileName: string, schema: z.ZodType<T>): T {
   const text = readFileSync(join(CONFIG_DIR, fileName), "utf8");
@@ -64,4 +90,8 @@ export function loadCompetitions(): CompetitionsFile {
 
 export function loadHighlightChannels(): HighlightChannelsFile {
   return loadYaml("highlight-channels.yaml", highlightChannelsFileSchema);
+}
+
+export function loadTeams(): TeamsFile {
+  return loadYaml("teams.yaml", teamsFileSchema);
 }

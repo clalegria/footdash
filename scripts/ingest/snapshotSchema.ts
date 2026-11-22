@@ -1,0 +1,122 @@
+/**
+ * Validates a snapshot read back from disk (the previous run's output), so a
+ * hand-edited or half-written file is treated as "no previous snapshot" instead
+ * of crashing the run. Keep in step with Snapshot in src/model.ts.
+ */
+import { z } from "zod";
+import type { Snapshot } from "../../src/model.js";
+
+const resultLetterSchema = z.enum(["W", "D", "L"]);
+
+const teamRefSchema = z.object({ id: z.string(), name: z.string() });
+
+const scoreSchema = z.object({
+  home: z.number(),
+  away: z.number(),
+  pens: z.object({ home: z.number(), away: z.number() }).optional(),
+});
+
+const matchSchema = z.object({
+  id: z.string(),
+  competitionId: z.string(),
+  round: z.string().optional(),
+  stage: z.string().optional(),
+  kickoffUtc: z.string(),
+  status: z.enum(["SCHEDULED", "LIVE", "FINISHED", "POSTPONED", "CANCELLED"]),
+  home: teamRefSchema,
+  away: teamRefSchema,
+  score: scoreSchema.optional(),
+  tvPt: z
+    .object({ channels: z.array(z.string()), confidence: z.enum(["confirmed", "likely"]) })
+    .optional(),
+  highlight: z.object({ url: z.string(), title: z.string(), channel: z.string() }).optional(),
+  importance: z.number(),
+  source: z.string(),
+});
+
+const standingRowSchema = z.object({
+  competitionId: z.string(),
+  group: z.string().optional(),
+  position: z.number(),
+  teamId: z.string(),
+  played: z.number(),
+  won: z.number(),
+  drawn: z.number(),
+  lost: z.number(),
+  gf: z.number(),
+  ga: z.number(),
+  gd: z.number(),
+  points: z.number(),
+  form: z.array(resultLetterSchema),
+  trend: z
+    .object({
+      direction: z.enum(["up", "down", "flat"]),
+      ppgRecent: z.number(),
+      ppgSeason: z.number(),
+      posDelta7: z.number().nullable(),
+      posDelta28: z.number().nullable(),
+    })
+    .optional(),
+});
+
+const leaderSchema = z.object({ playerName: z.string(), teamId: z.string(), value: z.number() });
+
+export const snapshotSchema = z.object({
+  generatedUtc: z.string(),
+  competitions: z.array(
+    z.object({
+      id: z.string(),
+      name: z.string(),
+      tier: z.enum(["A", "B", "C", "N"]),
+      type: z.enum(["league", "cup", "tournament"]),
+      season: z.string(),
+      active: z.boolean(),
+      code: z.string(),
+      cutLines: z.array(z.number()),
+    }),
+  ),
+  teams: z.array(
+    z.object({
+      id: z.string(),
+      name: z.string(),
+      shortName: z.string(),
+      abbreviation: z.string(),
+      crestUrl: z.string().optional(),
+      links: z.object({ zerozero: z.string().optional(), transfermarkt: z.string().optional() }),
+    }),
+  ),
+  standings: z.array(standingRowSchema),
+  matches: z.array(matchSchema),
+  leaders: z.array(
+    z.object({
+      competitionId: z.string(),
+      goals: z.array(leaderSchema),
+      assists: z.array(leaderSchema),
+    }),
+  ),
+  sources: z.array(
+    z.object({
+      competitionId: z.string(),
+      provider: z.string(),
+      lastSuccessUtc: z.string(),
+      stale: z.boolean(),
+    }),
+  ),
+  favourites: z.array(z.string()),
+  follow: z.array(z.string()),
+});
+
+/** The previous snapshot, or null if the text is not valid JSON or not a snapshot. */
+export function parseSnapshot(text: string): Snapshot | null {
+  let json: unknown;
+  try {
+    json = JSON.parse(text);
+  } catch {
+    return null;
+  }
+  const result = snapshotSchema.safeParse(json);
+  if (!result.success) return null;
+  // The schema mirrors Snapshot; TypeScript cannot see through "optional" under
+  // exactOptionalPropertyTypes, hence the cast.
+  return result.data as Snapshot;
+}
