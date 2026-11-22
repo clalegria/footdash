@@ -1,0 +1,44 @@
+# Product and architecture
+What footdash shows and how it is put together. DECIDED unless marked.
+
+## Scope
+- DECIDED: one question, "what's going on this week?", for one user. A few refreshes a day.
+- DECIDED, out of scope: live scores, player databases, transfers, squads, xG, match stats,
+  lineups, betting odds, user accounts. Link out (Zerozero, Transfermarkt) instead.
+
+## Competition tiers
+Tiers live in `config/competitions.yaml`; this is what each tier shows.
+
+| Tier | Competitions | Shown |
+|---|---|---|
+| A | PL, La Liga, Serie A, Bundesliga, Ligue 1, Liga Portugal, Champions League | Table + trends + week view + goals/assists + TV + highlights |
+| B | Eredivisie, Scottish Prem, Brasileirão, Championship (+ config) | Table + last/next round |
+| C | UEL, UECL, domestic cups, Libertadores | Week view with round name; UEL/UECL also a league-phase table |
+| N | World Cup, Euros, Nations League, Copa América, AFCON, WC/Euro qualifiers | Only while active; tournament table/bracket |
+
+- DECIDED: "active" = a match inside `active_window_days` (±14). Inactive competitions
+  leave the home view but stay in the nav.
+- DECIDED: never hardcode a season; Europe is Aug–May, Brazil and Libertadores the
+  calendar year. Resolve the current season from the provider.
+
+## Architecture
+- DECIDED: static snapshot site. GitHub Actions cron (`0 6,12,18,23 * * *` UTC) runs
+  `pnpm ingest` → `public/data/*.json` + `data/history/YYYY-MM-DD/*.json`, commits with
+  `data:`, and Cloudflare deploys it. Git is the database; a failed run leaves the last
+  good snapshot live.
+- DECIDED: the whole subdomain sits behind Cloudflare Access (owner's email only): free
+  API tiers are personal-use, and republishing TV listings is legally grey.
+- DECIDED: settings are `config/teams.yaml`, edited in GitHub's web editor (commit →
+  rebuild). An in-app settings page needs a Worker + KV/D1: only if the owner asks.
+
+## UI
+Mobile-first, dark by default, English labels, Portuguese-style dates (`sáb 21 nov`).
+- **Home**: *Last 7 days* (results, ▶ highlight) and *Next 7 days* (fixtures, PT
+  channel), grouped by day, sorted by importance; chips per tier and "favourites only".
+- **Calendar**: Mon–Sun grid with prev/next week; each cell a chip (time, teams, channel).
+- **Competition**: table with form dots, trend arrow, Δpos; goals and assists bar charts
+  (Recharts, top 15); last/next round. Tier B: table and round only.
+- **Tournament** (C/N while active): group tables or bracket list, plus fixtures.
+- **Match actions**: ▶ highlight, 📺 more TV, ↗ Zerozero, ↗ Transfermarkt (ids from
+  `teams.yaml` for priority teams, search URLs otherwise; OPEN: verify URL patterns).
+- **Footer**: per-provider "updated X ago" and stale warnings.

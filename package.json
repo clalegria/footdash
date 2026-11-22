@@ -13,6 +13,7 @@
     "build": "vite build",
     "preview": "vite preview",
     "test": "vitest run",
+    "test:changed": "vitest run --changed --passWithNoTests",
     "test:watch": "vitest",
     "typecheck": "tsc --noEmit && tsc --noEmit -p scripts",
     "lint": "biome check .",

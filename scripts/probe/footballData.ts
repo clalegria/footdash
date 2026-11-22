@@ -11,7 +11,7 @@ import { fail, ok, type ProviderResult, type ProviderSection, skip } from "./rep
 import { type DateWindow, isoDay } from "./window.js";
 
 const BASE = "https://api.football-data.org/v4";
-/** CLAUDE.md §5.3: at least 6.5 s between calls keeps us under 10/min. */
+/** At least 6.5 s between calls keeps us under 10/min. */
 const GAP_MS = 6_500;
 
 const seasonSchema = z.object({ startDate: z.string(), endDate: z.string() });

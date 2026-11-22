@@ -1,12 +1,12 @@
 # Open decisions
 
 Questions waiting on the owner. Confirm before implementing; do not assume. When one is
-settled, delete it here and record the outcome where it now applies (CLAUDE.md, config,
+settled, delete it here and record the outcome where it now applies (a design doc, config,
 or a `.claude/rules/` file).
 
 ## GitHub repo: private or public?
 
-Recommended **private**: the committed snapshots republish third-party data (§2.2). Cost:
+Recommended **private**: the committed snapshots republish third-party data. Cost:
 Actions minutes count against the free 2,000/month; 4 ingest runs a day at ~3 min each
 is ~360. alt-hist-race-sim is public, so this differs from the house default.
 

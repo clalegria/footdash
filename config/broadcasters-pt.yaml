@@ -1,7 +1,7 @@
-# Portuguese TV rights map (CLAUDE.md §7). Shown in the UI as "likely" (italic):
+# Portuguese TV rights map (docs/design/tv.md). Shown in the UI as "likely" (italic):
 # a rights map cannot know every match's exact channel. Exact per-match fixes go
 # in tv-overrides.yaml. Rights move: VERIFY EVERY SEASON. Everything below is a
-# seed from CLAUDE.md, not checked yet.
+# seed, not checked yet.
 season: 2026-27 # verify
 
 competitions:

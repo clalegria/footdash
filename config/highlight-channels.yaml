@@ -1,4 +1,4 @@
-# YouTube channels polled for highlights via RSS (CLAUDE.md §3.5).
+# YouTube channels polled for highlights via RSS (docs/design/highlights.md).
 # channel_id (UC...) is filled from `pnpm probe`; while it is null the probe
 # tries to resolve it from `handle`. Many official highlights are geo-blocked:
 # what matters is whether they play in Portugal. Findings: docs/sources.md.

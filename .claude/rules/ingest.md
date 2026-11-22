@@ -1,0 +1,29 @@
+---
+paths:
+  - "scripts/**/*.ts"
+---
+
+# Ingestion and providers
+Node scripts (run with `tsx`) that fetch providers and write the snapshot the UI reads.
+
+- **Only `scripts/*/providers/` and `scripts/probe/` touch the network.** Everything else
+  is a pure function of its inputs and is tested.
+- **Provider quirks stay in `providers/`**: they return the canonical model in
+  `src/model.ts`; nothing downstream sees a provider's JSON shape.
+- **Validate every response with zod.** A failed validation is a provider failure, never
+  a crash.
+- **One provider failing never fails the run**: keep its previous output, mark it
+  `stale: true` with `lastSuccessUtc`, and carry on. Never overwrite last-good data with
+  an empty or partial result.
+- **Throttle**: football-data ≥ 6.5 s between calls; API-Football tracks
+  `x-ratelimit-requests-remaining` and hard-stops at 90 used per UTC day.
+- **ESPN scoreboard ranges are by month** (`?dates=YYYYMM`); a day range returns 400.
+- **"Active" comes from fixtures in the window**, never from the season label: idle
+  competitions report their last edition.
+- **Team identity**: canonical id is a slug (`fc-porto`). Priority teams map provider ids
+  and aliases in `config/teams.yaml`; others get a slug from the normalized name. Log every
+  unresolved or ambiguous name to `docs/unmatched-teams.md`; never fuzzy-match silently.
+- **Idempotent**: a rerun the same day overwrites that day's `data/history/` snapshot.
+- **Timestamps are UTC ISO strings**; local time exists only in the UI.
+- **Keys** come from the environment (`.env` locally, Actions secrets in CI). Never log
+  them or write them under `public/` or `src/`.

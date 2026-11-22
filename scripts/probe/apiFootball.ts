@@ -3,8 +3,7 @@
  *
  * Budget-aware: /status (free) shows the day's usage; one /leagues?current=true
  * call lists every league with its current season and coverage flags; then one
- * /fixtures call per gap competition answers the big question from CLAUDE.md
- * §3.2: can the free plan read the CURRENT season? Stops if the day's remaining
+ * /fixtures call per gap competition answers the big question: can the free plan read the CURRENT season? Stops if the day's remaining
  * requests drop below the reserve.
  */
 import { z } from "zod";
@@ -14,7 +13,7 @@ import { fail, ok, type ProviderResult, type ProviderSection, skip } from "./rep
 import { type DateWindow, isoDay } from "./window.js";
 
 const BASE = "https://v3.football.api-sports.io";
-/** CLAUDE.md §3.2: hard-stop at 90 used, i.e. keep 10 in reserve. */
+/** docs/sources.md: hard-stop at 90 used, i.e. keep 10 in reserve. */
 const RESERVE = 10;
 
 /** API-Football reports problems in `errors`: [] when fine, an object when not. */

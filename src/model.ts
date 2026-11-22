@@ -1,5 +1,5 @@
 /**
- * The canonical, provider-agnostic data model (CLAUDE.md §5.1).
+ * The canonical, provider-agnostic data model.
  *
  * Ingestion (scripts/ingest) turns each provider's JSON into these shapes and
  * writes them to public/data/*.json; the web app reads only these shapes.
@@ -27,7 +27,7 @@ export type TeamLinks = {
 };
 
 export type Team = {
-  /** Canonical slug, e.g. "fc-porto" (§5.2). */
+  /** Canonical slug, e.g. "fc-porto" (.claude/rules/ingest.md). */
   id: string;
   name: string;
   shortName: string;
@@ -44,7 +44,7 @@ export type MatchStatus = "SCHEDULED" | "LIVE" | "FINISHED" | "POSTPONED" | "CAN
 
 export type TvInfo = {
   channels: string[];
-  /** "confirmed" from tv-overrides.yaml; "likely" from the rights map (§7). */
+  /** "confirmed" from tv-overrides.yaml; "likely" from the rights map (docs/design/tv.md). */
   confidence: "confirmed" | "likely";
 };
 

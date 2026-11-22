@@ -20,25 +20,33 @@ is the fallback for its 12 competitions when ESPN fails; API-Football only if a 
 - **Standings**: leagues; the UCL/UEL/UECL league phase (36 rows); groups for
   Libertadores, Nations League and tournaments. Cups have none (expected).
 - **Goals and assists**: `/statistics` returns **top-50 goals and top-50 assists**
-  leaderboards. This is the real assists list football-data lacks (CLAUDE.md §3.1).
+  leaderboards. This is the real assists list football-data lacks.
   Empty for Coupe de France, Taça de Portugal and Euro qualifiers.
 - **Team ids are shared across competitions**: FC Porto is `437` in Liga Portugal,
   Taça de Portugal and the Champions League, with the same display name. One id space
-  for every competition removes most of the cross-provider mapping work (§5.2).
+  for every competition removes most of the cross-provider mapping work.
 - **Idle competitions** return their last edition (Euros 2024, Copa América 2024,
   AFCON 2025, World Cup 2026) with 0 fixtures in the window. "Active" must be decided
   from fixtures in the window, never from the season label.
 - `broadcasts` lists US channels (NBCSN, Peacock), as expected: not usable for PT TV.
 - **Risk**: unofficial and undocumented; the range format already broke. Validate with
-  zod and keep the last good snapshot on failure (§5.3).
+  zod and keep the last good snapshot on failure.
 
 ## football-data.org (needs `FOOTBALL_DATA_TOKEN`)
+
+Free tier, permanent: 12 competitions (`CL PL ELC BL1 SA PD FL1 DED PPL BSA WC EC`),
+10 requests/minute (keep ≥ 6.5 s between calls), delayed scores. REST v4, header
+`X-Auth-Token`. `/scorers` is sorted by goals, so its `assists` is not an assists
+leaderboard; `form` on standings may be null.
 
 Not probed. The probe will check, per competition: current season, standings and
 whether `form` is filled, fixtures in the window, top-15 scorers and whether
 `assists` is filled, plus the longest range the cross-competition `/matches` accepts.
 
 ## API-Football (needs `API_FOOTBALL_KEY`)
+
+Free plan: 100 requests/day, resets 00:00 UTC. Track `x-ratelimit-requests-remaining`
+and hard-stop at 90 used.
 
 Not probed. The probe will use ~17 of the 100 daily requests: one `/leagues?current=true`
 to resolve every `apiFootballSearch` hint to a league id, then one `/fixtures` per gap
@@ -67,3 +75,10 @@ becomes the primary source, API-Football may not be needed at all.
   (1 quota unit, 50 items).
 - **Geo-blocking is not checked** (the probe runs on this PC, not a phone in Portugal).
   Check a few links by hand on the phone.
+
+## Not used
+- **FotMob**: signed API behind Cloudflare, scraping is against its terms; `soccerdata`
+  dropped its scraper.
+- **Sportmonks free**: only Danish Superliga and Scottish Premiership.
+- **TheSportsDB free**: capped results; acceptable for crests only.
+- **FBref**: no API, lost its advanced stats in Jan 2026.

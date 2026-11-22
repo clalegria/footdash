@@ -1,6 +1,6 @@
 /**
  * `pnpm probe`: checks what each data source really returns for the current
- * season (CLAUDE.md §5.4) and writes the coverage matrix to docs/probe/latest.md.
+ * season and writes the coverage matrix to docs/probe/latest.md.
  *
  * That file is generated: rerun the probe rather than edit it. The conclusions
  * (which provider serves which competition) are written by hand in

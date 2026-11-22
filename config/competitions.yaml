@@ -1,4 +1,4 @@
-# Competitions footdash follows (CLAUDE.md §1).
+# Competitions footdash follows (tiers: docs/design/product.md).
 #
 # providers: candidate ids per provider. Every id here is a candidate until
 # `pnpm probe` confirms it for the CURRENT season; docs/sources.md records which
@@ -128,7 +128,7 @@ competitions:
     type: tournament
     providers: { apiFootball: null, espn: conmebol.libertadores }
     apiFootballSearch: { name: "Libertadores", country: World } # verify
-  # Optional per CLAUDE.md: League Cup, Taça da Liga. Add here when wanted.
+  # Optional: League Cup, Taça da Liga. Add here when wanted.
 
   # ── Tier N: national teams, shown only within ±14 days of a match ──
   - id: world-cup
