@@ -258,3 +258,7 @@ teams:
     name: Ipswich Town
     aliases: [Ipswich Town, Ipswich, Ipwitch]
     providers: { espn: 373 }
+  nottingham-forest:
+    name: Nottingham Forest
+    aliases: [Nottingham Forest, Nottm Forest, Nottm, Forest]
+    providers: { espn: 393 }
