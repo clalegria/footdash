@@ -71,6 +71,7 @@ describe("bucketMatches", () => {
     const buckets = bucketMatches([], now);
     expect(buckets.length).toBe(7);
     expect(buckets.map((b) => b.isToday)).toEqual([false, false, false, true, false, false, false]);
+    expect(buckets.map((b) => b.isPast)).toEqual([true, true, true, false, false, false, false]);
   });
 
   it("puts matches in their Madeira day, sorted by kick-off", () => {

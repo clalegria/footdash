@@ -23,7 +23,7 @@ https://claude.ai/artifact/5Jwv5ouwc2r1HKWSTwM1At (sample data, frozen at Sun 22
   "Kylian Mbappé (Real Madrid), 13 golos".
 - Under each table, **top-3 scorers and top-3 assists** side by side.
 - **Bottom half**: a calendar of **−3 … +3 days** (today in the middle, with a "now"
-  marker), one line per match: kick-off, competition flag (the code when it has none), teams (a finished match as "Liverpool 4–0 Man Utd"), PT channel or
+  marker), one line per match: kick-off (not on past days), competition flag (the code when it has none), teams (a finished match as "Liverpool 4–0 Man Utd"), PT channel or
   ▶ highlight. Busy days scroll inside their cell. Each line is shaded by the pair of teams: main-interest
   teams strongest, secondary quieter, the rest near-grey (five levels, main v main to
   neither); days before today list the highest level first; a three-way filter shows all, main only, or main + secondary. Tier B dimmed.

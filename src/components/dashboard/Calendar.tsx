@@ -20,7 +20,16 @@ type Lookups = {
   secondary: Set<string>;
 };
 
-function MatchLine({ match, lookups }: { match: Match; lookups: Lookups }) {
+function MatchLine({
+  match,
+  lookups,
+  pastDay,
+}: {
+  match: Match;
+  lookups: Lookups;
+  /** On a day before today the kick-off time is noise, so it is left out. */
+  pastDay: boolean;
+}) {
   const { t } = useLang();
   const competition = lookups.competitions.get(match.competitionId);
   const homeTeam = lookups.teams.get(match.home.id);
@@ -44,7 +53,11 @@ function MatchLine({ match, lookups }: { match: Match; lookups: Lookups }) {
       ? `${match.score.home}–${match.score.away}`
       : undefined;
 
+  // A postponed or cancelled match keeps its status in that column even on a past day.
+  const showLeft = !pastDay || isOff;
+
   const classes = ["m"];
+  if (!showLeft) classes.push("notime");
   if (match.status === "FINISHED") classes.push("done");
   if (match.status === "LIVE") classes.push("live");
   if (isOff) classes.push("off");
@@ -64,7 +77,7 @@ function MatchLine({ match, lookups }: { match: Match; lookups: Lookups }) {
 
   return (
     <div className={classes.join(" ")} title={title}>
-      <span className="t">{left}</span>
+      {showLeft ? <span className="t">{left}</span> : null}
       <span className="c">
         {competition !== undefined && hasFlag(competition.flag) ? (
           <Flag code={competition.flag} title={competition.name} />
@@ -105,7 +118,9 @@ function DayColumn({
     if (bucket.nowIndex === i) {
       lines.push(<NowMarker key="now" nowTime={nowTime} />);
     }
-    lines.push(<MatchLine key={match.id} match={match} lookups={lookups} />);
+    lines.push(
+      <MatchLine key={match.id} match={match} lookups={lookups} pastDay={bucket.isPast} />,
+    );
   });
   if (bucket.nowIndex !== null && bucket.nowIndex >= bucket.matches.length) {
     lines.push(<NowMarker key="now" nowTime={nowTime} />);

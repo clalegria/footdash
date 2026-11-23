@@ -70,6 +70,8 @@ export type DayBucket = {
   /** Madeira calendar day, "yyyy-MM-dd". */
   key: string;
   isToday: boolean;
+  /** A day before today. */
+  isPast: boolean;
   /** Sorted by kick-off, then higher importance first, then id. */
   matches: Match[];
   /** Today only: where the "now" marker goes, i.e. how many matches kicked off before now. */
@@ -100,6 +102,7 @@ export function bucketMatches(
   const buckets: DayBucket[] = calendarDays(now, before, after).map((day) => ({
     key: day.key,
     isToday: day.offset === 0,
+    isPast: day.offset < 0,
     matches: [],
     nowIndex: null,
   }));

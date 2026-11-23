@@ -568,6 +568,10 @@ button {
   font-weight: 700;
 }
 /* "a decorrer" replaces the score, so the first column grows to fit it. */
+/* A day before today: no kick-off column. */
+.m.notime {
+  grid-template-columns: 18px minmax(0, 1fr) 20px;
+}
 .m.live {
   grid-template-columns: auto 18px minmax(0, 1fr) 20px;
 }
