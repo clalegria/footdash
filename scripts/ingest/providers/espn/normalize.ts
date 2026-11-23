@@ -4,6 +4,7 @@
  */
 import type {
   CompetitionLeaders,
+  Goal,
   Leader,
   Match,
   MatchStatus,
@@ -15,11 +16,13 @@ import { resolveTeamId, type TeamResolver, uniqueTeams } from "../../teamIdentit
 import type { Parsed } from "../../types.js";
 import {
   describeZodError,
+  type EspnDetail,
   type EspnEvent,
   type EspnTeam,
   scoreboardSchema,
   standingsSchema,
   statisticsSchema,
+  summarySchema,
 } from "./schemas.js";
 
 /** How many goal scorers and assisters to keep per competition. */
@@ -92,6 +95,83 @@ function parseGoals(value: string | number | undefined): number | null {
   return Number.isNaN(goals) ? null : goals;
 }
 
+/** ESPN writes "45'+1'"; we show "45+1'". A plain "13'" stays. Null when there is no minute. */
+export function formatMinute(displayValue: string | undefined): string | null {
+  if (displayValue === undefined) return null;
+  const digits = displayValue.replaceAll("'", "").trim();
+  return digits === "" ? null : `${digits}'`;
+}
+
+/** What a scoreboard detail and a summary key event both say about one goal. */
+type RawGoal = {
+  clock: string | undefined;
+  teamId: string | undefined;
+  scorer: string | undefined;
+  assist?: string | undefined;
+  ownGoal: boolean;
+  penalty: boolean;
+};
+
+/**
+ * One goal in the canonical shape. `side` comes from the team ESPN credits the goal
+ * to, which is the benefiting team (for an own goal, not the scorer's own club).
+ * Null if the minute, team or scorer is missing or the team is not one of the two.
+ */
+function toGoal(raw: RawGoal, homeTeamId: string, awayTeamId: string): Goal | null {
+  const minute = formatMinute(raw.clock);
+  if (minute === null || raw.scorer === undefined) return null;
+  let side: "home" | "away";
+  if (raw.teamId === homeTeamId) side = "home";
+  else if (raw.teamId === awayTeamId) side = "away";
+  else return null;
+  const goal: Goal = {
+    minute,
+    side,
+    scorer: raw.scorer,
+    ownGoal: raw.ownGoal,
+    penalty: raw.penalty,
+  };
+  if (raw.assist !== undefined) goal.assist = raw.assist;
+  return goal;
+}
+
+/** Goals per side must equal the score, or the goals list cannot be trusted. */
+function goalsMatchScore(goals: Goal[], score: Score): boolean {
+  const home = goals.filter((goal) => goal.side === "home").length;
+  return home === score.home && goals.length - home === score.away;
+}
+
+/**
+ * The goals of a finished match from the scoreboard's `details` (scorers only, no
+ * assists). Null when an entry is unreadable or the goals do not add up to the score:
+ * better no goals than wrong ones.
+ */
+function goalsFromDetails(
+  details: EspnDetail[],
+  homeTeamId: string,
+  awayTeamId: string,
+  score: Score,
+): Goal[] | null {
+  const goals: Goal[] = [];
+  for (const detail of details) {
+    if (detail.scoringPlay !== true || detail.shootout === true) continue;
+    const goal = toGoal(
+      {
+        clock: detail.clock?.displayValue,
+        teamId: detail.team?.id,
+        scorer: detail.athletesInvolved?.[0]?.displayName,
+        ownGoal: detail.ownGoal === true || detail.type?.text === "Own Goal",
+        penalty: detail.penaltyKick === true,
+      },
+      homeTeamId,
+      awayTeamId,
+    );
+    if (goal === null) return null;
+    goals.push(goal);
+  }
+  return goalsMatchScore(goals, score) ? goals : null;
+}
+
 function normalizeEvent(
   event: EspnEvent,
   competitionId: string,
@@ -140,6 +220,16 @@ function normalizeEvent(
     const awayPens = parseGoals(away.shootoutScore);
     if (homePens !== null && awayPens !== null) score.pens = { home: homePens, away: awayPens };
     match.score = score;
+
+    // A finished match's goals from the scoreboard; the summary adds assists later.
+    if (status === "FINISHED") {
+      const details = event.competitions[0]?.details ?? [];
+      const goals = goalsFromDetails(details, home.team.id, away.team.id, score);
+      if (goals !== null) {
+        match.goals = goals;
+        match.goalDetail = "scorers";
+      }
+    }
   }
 
   return { ok: true, data: { match, teams: [homeTeam, awayTeam] } };
@@ -180,6 +270,53 @@ export function normalizeScoreboard(
       teams: uniqueTeams(teams),
     },
   };
+}
+
+/**
+ * The goals of one finished match from its summary: scorers and, where ESPN has them,
+ * assists. The summary has no own-goal or penalty flags, so they come from the event
+ * type ("Own Goal", "Penalty - Scored"). Fails if the match has no score or the goals
+ * do not add up to it, and the caller keeps what it had.
+ */
+export function normalizeSummaryGoals(json: unknown, match: Match): Parsed<Goal[]> {
+  const parsed = summarySchema.safeParse(json);
+  if (!parsed.success) {
+    return { ok: false, error: `summary: ${describeZodError(parsed.error)}` };
+  }
+  if (match.score === undefined) return { ok: false, error: "summary: match has no score" };
+
+  const competitors = parsed.data.header.competitions[0]?.competitors ?? [];
+  const homeTeamId = competitors.find((c) => c.homeAway === "home")?.id;
+  const awayTeamId = competitors.find((c) => c.homeAway === "away")?.id;
+  if (homeTeamId === undefined || awayTeamId === undefined) {
+    return { ok: false, error: "summary: no home or away team" };
+  }
+
+  const goals: Goal[] = [];
+  for (const event of parsed.data.keyEvents) {
+    if (event.scoringPlay !== true || event.shootout === true) continue;
+    const typeText = event.type?.text;
+    const ownGoal = typeText === "Own Goal";
+    const goal = toGoal(
+      {
+        clock: event.clock?.displayValue,
+        teamId: event.team?.id,
+        scorer: event.participants?.[0]?.athlete?.displayName,
+        // An own goal has no assist; the second participant is not one.
+        assist: ownGoal ? undefined : event.participants?.[1]?.athlete?.displayName,
+        ownGoal,
+        penalty: typeText === "Penalty - Scored",
+      },
+      homeTeamId,
+      awayTeamId,
+    );
+    if (goal === null) return { ok: false, error: "summary: an unreadable goal" };
+    goals.push(goal);
+  }
+  if (!goalsMatchScore(goals, match.score)) {
+    return { ok: false, error: "summary: goals do not add up to the score" };
+  }
+  return { ok: true, data: goals };
 }
 
 /**

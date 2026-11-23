@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-11-23T22:08:37Z",
+  "generatedUtc": "2026-11-23T22:42:32Z",
   "competitions": [
     {
       "id": "liga-portugal",
@@ -9752,7 +9752,25 @@
       "score": {
         "home": 1,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "16'",
+          "side": "away",
+          "scorer": "Rodrigo Muniz",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Oscar Bobb"
+        },
+        {
+          "minute": "57'",
+          "side": "home",
+          "scorer": "Elliot Anderson",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401879238",
@@ -9772,7 +9790,26 @@
       "score": {
         "home": 2,
         "away": 0
-      }
+      },
+      "goals": [
+        {
+          "minute": "19'",
+          "side": "home",
+          "scorer": "Evanilson",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "James Hill"
+        },
+        {
+          "minute": "45+3'",
+          "side": "home",
+          "scorer": "Justin Kluivert",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Marcus Tavernier"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401878756",
@@ -9792,7 +9829,9 @@
       "score": {
         "home": 0,
         "away": 0
-      }
+      },
+      "goals": [],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401879236",
@@ -9812,7 +9851,48 @@
       "score": {
         "home": 1,
         "away": 4
-      }
+      },
+      "goals": [
+        {
+          "minute": "25'",
+          "side": "home",
+          "scorer": "Emmanuel Emegha",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Morgan Rogers"
+        },
+        {
+          "minute": "28'",
+          "side": "away",
+          "scorer": "Noah Okafor",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Dominic Calvert-Lewin"
+        },
+        {
+          "minute": "53'",
+          "side": "away",
+          "scorer": "Dominic Calvert-Lewin",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "minute": "58'",
+          "side": "away",
+          "scorer": "Noah Okafor",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "90+1'",
+          "side": "away",
+          "scorer": "Brenden Aaronson",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Harry Wilson"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401879235",
@@ -9832,7 +9912,49 @@
       "score": {
         "home": 3,
         "away": 2
-      }
+      },
+      "goals": [
+        {
+          "minute": "5'",
+          "side": "home",
+          "scorer": "Taiwo Awoniyi",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Jack Rudoni"
+        },
+        {
+          "minute": "13'",
+          "side": "away",
+          "scorer": "Yéremy Pino",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Jørgen Strand Larsen"
+        },
+        {
+          "minute": "30'",
+          "side": "home",
+          "scorer": "Tatsuhiro Sakamoto",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Jack Rudoni"
+        },
+        {
+          "minute": "45+1'",
+          "side": "away",
+          "scorer": "Jørgen Strand Larsen",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Yéremy Pino"
+        },
+        {
+          "minute": "85'",
+          "side": "home",
+          "scorer": "Dwight McNeil",
+          "ownGoal": true,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401878754",
@@ -9852,7 +9974,25 @@
       "score": {
         "home": 2,
         "away": 0
-      }
+      },
+      "goals": [
+        {
+          "minute": "15'",
+          "side": "home",
+          "scorer": "Luca Williams-Barnett",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Pedro Porro"
+        },
+        {
+          "minute": "51'",
+          "side": "home",
+          "scorer": "Dominic Solanke",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401879232",
@@ -9872,7 +10012,42 @@
       "score": {
         "home": 2,
         "away": 2
-      }
+      },
+      "goals": [
+        {
+          "minute": "33'",
+          "side": "away",
+          "scorer": "Eberechi Eze",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Kai Havertz"
+        },
+        {
+          "minute": "49'",
+          "side": "home",
+          "scorer": "Harvey Barnes",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "William Osula"
+        },
+        {
+          "minute": "62'",
+          "side": "home",
+          "scorer": "Malick Thiaw",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Joe Willock"
+        },
+        {
+          "minute": "78'",
+          "side": "away",
+          "scorer": "Noni Madueke",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Martin Ødegaard"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401879234",
@@ -9892,7 +10067,26 @@
       "score": {
         "home": 2,
         "away": 0
-      }
+      },
+      "goals": [
+        {
+          "minute": "90+2'",
+          "side": "home",
+          "scorer": "Oliver McBurnie",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Lucas Gourna-Douath"
+        },
+        {
+          "minute": "90+5'",
+          "side": "home",
+          "scorer": "Oliver McBurnie",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Mohamed Belloumi"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401878755",
@@ -9912,7 +10106,41 @@
       "score": {
         "home": 4,
         "away": 0
-      }
+      },
+      "goals": [
+        {
+          "minute": "10'",
+          "side": "home",
+          "scorer": "Dominik Szoboszlai",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "13'",
+          "side": "home",
+          "scorer": "Florian Wirtz",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Rio Ngumoha"
+        },
+        {
+          "minute": "66'",
+          "side": "home",
+          "scorer": "Rio Ngumoha",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Bradley Barcola"
+        },
+        {
+          "minute": "82'",
+          "side": "home",
+          "scorer": "Víctor Muñoz",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Florian Wirtz"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401879237",
@@ -9932,7 +10160,41 @@
       "score": {
         "home": 4,
         "away": 0
-      }
+      },
+      "goals": [
+        {
+          "minute": "23'",
+          "side": "home",
+          "scorer": "Keane Lewis-Potter",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Jaidon Anthony"
+        },
+        {
+          "minute": "25'",
+          "side": "home",
+          "scorer": "Keane Lewis-Potter",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "67'",
+          "side": "home",
+          "scorer": "Vitaly Janelt",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Jaidon Anthony"
+        },
+        {
+          "minute": "90'",
+          "side": "home",
+          "scorer": "Fábio Carvalho",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Mathias Jensen"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401879225",
@@ -10112,7 +10374,18 @@
       "score": {
         "home": 0,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "66'",
+          "side": "away",
+          "scorer": "Roberto Fernández",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Tyrhys Dolan"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401882806",
@@ -10132,7 +10405,41 @@
       "score": {
         "home": 3,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "2'",
+          "side": "home",
+          "scorer": "Ángel Pérez",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Antonio Blanco"
+        },
+        {
+          "minute": "41'",
+          "side": "away",
+          "scorer": "Nahuel Tenaglia",
+          "ownGoal": true,
+          "penalty": false
+        },
+        {
+          "minute": "62'",
+          "side": "home",
+          "scorer": "Lucas Boyé",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Ángel Pérez"
+        },
+        {
+          "minute": "90'",
+          "side": "home",
+          "scorer": "Denis Suárez",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Lucas Boyé"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401882799",
@@ -10152,7 +10459,18 @@
       "score": {
         "home": 0,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "41'",
+          "side": "away",
+          "scorer": "Copete",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Javier Guerra"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401882797",
@@ -10172,7 +10490,26 @@
       "score": {
         "home": 1,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "50'",
+          "side": "away",
+          "scorer": "Antony",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Isco"
+        },
+        {
+          "minute": "90+1'",
+          "side": "home",
+          "scorer": "Enrique Salas",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Isaac Romero"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401882798",
@@ -10192,7 +10529,33 @@
       "score": {
         "home": 2,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "6'",
+          "side": "away",
+          "scorer": "Pablo Durán",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Williot Swedberg"
+        },
+        {
+          "minute": "66'",
+          "side": "home",
+          "scorer": "Jude Bellingham",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Kylian Mbappé"
+        },
+        {
+          "minute": "85'",
+          "side": "home",
+          "scorer": "Carlos Espí",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401882804",
@@ -10212,7 +10575,48 @@
       "score": {
         "home": 3,
         "away": 2
-      }
+      },
+      "goals": [
+        {
+          "minute": "5'",
+          "side": "away",
+          "scorer": "Tajon Buchanan",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "7'",
+          "side": "away",
+          "scorer": "Tani Oluwaseyi",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Alberto Moleiro"
+        },
+        {
+          "minute": "57'",
+          "side": "home",
+          "scorer": "Gerard Martín",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Pedri"
+        },
+        {
+          "minute": "61'",
+          "side": "home",
+          "scorer": "Fermín López",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Lamine Yamal"
+        },
+        {
+          "minute": "67'",
+          "side": "home",
+          "scorer": "Pau Navarro",
+          "ownGoal": true,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401882800",
@@ -10232,7 +10636,48 @@
       "score": {
         "home": 3,
         "away": 2
-      }
+      },
+      "goals": [
+        {
+          "minute": "6'",
+          "side": "home",
+          "scorer": "Yassir Zabiri",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Iker Luque"
+        },
+        {
+          "minute": "8'",
+          "side": "home",
+          "scorer": "Yassir Zabiri",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "45+1'",
+          "side": "away",
+          "scorer": "Mikel Oyarzabal",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Sergio Gómez"
+        },
+        {
+          "minute": "60'",
+          "side": "away",
+          "scorer": "Gonçalo Guedes",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Jon Gorrotxategi"
+        },
+        {
+          "minute": "68'",
+          "side": "home",
+          "scorer": "Sergio Canales",
+          "ownGoal": false,
+          "penalty": true
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401882801",
@@ -10252,7 +10697,18 @@
       "score": {
         "home": 1,
         "away": 0
-      }
+      },
+      "goals": [
+        {
+          "minute": "20'",
+          "side": "home",
+          "scorer": "Ante Budimir",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Valentin Rosier"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401882803",
@@ -10272,7 +10728,33 @@
       "score": {
         "home": 0,
         "away": 3
-      }
+      },
+      "goals": [
+        {
+          "minute": "10'",
+          "side": "away",
+          "scorer": "Álex Baena",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Julián Álvarez"
+        },
+        {
+          "minute": "30'",
+          "side": "away",
+          "scorer": "Johnny Cardoso",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Julián Álvarez"
+        },
+        {
+          "minute": "90+2'",
+          "side": "away",
+          "scorer": "Alejandro Grimaldo",
+          "ownGoal": false,
+          "penalty": true
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401882802",
@@ -10292,7 +10774,26 @@
       "score": {
         "home": 1,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "62'",
+          "side": "away",
+          "scorer": "Roy Revivo",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Germán Valera"
+        },
+        {
+          "minute": "88'",
+          "side": "home",
+          "scorer": "Dani Requena",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Jon Ander Olasagasti"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401882791",
@@ -10472,7 +10973,26 @@
       "score": {
         "home": 2,
         "away": 0
-      }
+      },
+      "goals": [
+        {
+          "minute": "24'",
+          "side": "home",
+          "scorer": "Jacobo Ramón",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Yan Couto"
+        },
+        {
+          "minute": "56'",
+          "side": "home",
+          "scorer": "Lucas Da Cunha",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Yan Couto"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401874981",
@@ -10492,7 +11012,34 @@
       "score": {
         "home": 3,
         "away": 0
-      }
+      },
+      "goals": [
+        {
+          "minute": "25'",
+          "side": "home",
+          "scorer": "Tijjani Noslin",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Gustav Isaksen"
+        },
+        {
+          "minute": "68'",
+          "side": "home",
+          "scorer": "Tijjani Noslin",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Kenneth Taylor"
+        },
+        {
+          "minute": "90'",
+          "side": "home",
+          "scorer": "Davide Frattesi",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Matteo Cancellieri"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401874967",
@@ -10512,7 +11059,56 @@
       "score": {
         "home": 1,
         "away": 5
-      }
+      },
+      "goals": [
+        {
+          "minute": "39'",
+          "side": "away",
+          "scorer": "Donyell Malen",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Emanuele Lulli"
+        },
+        {
+          "minute": "54'",
+          "side": "home",
+          "scorer": "Nesta Elphege",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Mariano Troilo"
+        },
+        {
+          "minute": "68'",
+          "side": "away",
+          "scorer": "Donyell Malen",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "71'",
+          "side": "away",
+          "scorer": "Rodrigo Mora",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "77'",
+          "side": "away",
+          "scorer": "Donyell Malen",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Wesley"
+        },
+        {
+          "minute": "90'",
+          "side": "away",
+          "scorer": "Donyell Malen",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Wesley"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401875067",
@@ -10532,7 +11128,18 @@
       "score": {
         "home": 1,
         "away": 0
-      }
+      },
+      "goals": [
+        {
+          "minute": "73'",
+          "side": "home",
+          "scorer": "Scott McTominay",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Noa Lang"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401875008",
@@ -10552,7 +11159,40 @@
       "score": {
         "home": 4,
         "away": 0
-      }
+      },
+      "goals": [
+        {
+          "minute": "53'",
+          "side": "home",
+          "scorer": "Nick Woltemade",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "59'",
+          "side": "home",
+          "scorer": "Teun Koopmeiners",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Nick Woltemade"
+        },
+        {
+          "minute": "65'",
+          "side": "home",
+          "scorer": "Juan Cabal",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Edon Zhegrova"
+        },
+        {
+          "minute": "71'",
+          "side": "home",
+          "scorer": "Randal Kolo Muani",
+          "ownGoal": false,
+          "penalty": true
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401875047",
@@ -10572,7 +11212,25 @@
       "score": {
         "home": 1,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "43'",
+          "side": "home",
+          "scorer": "Nadir Zortea",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Jens Odgaard"
+        },
+        {
+          "minute": "67'",
+          "side": "away",
+          "scorer": "Nicolò Zaniolo",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401874960",
@@ -10592,7 +11250,25 @@
       "score": {
         "home": 0,
         "away": 2
-      }
+      },
+      "goals": [
+        {
+          "minute": "26'",
+          "side": "away",
+          "scorer": "Milutin Osmajic",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Hamed Traoré"
+        },
+        {
+          "minute": "38'",
+          "side": "away",
+          "scorer": "Milutin Osmajic",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401874989",
@@ -10612,7 +11288,55 @@
       "score": {
         "home": 5,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "4'",
+          "side": "home",
+          "scorer": "Gabriele Calvani",
+          "ownGoal": true,
+          "penalty": false
+        },
+        {
+          "minute": "19'",
+          "side": "home",
+          "scorer": "Gonçalo Ramos",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Adrien Rabiot"
+        },
+        {
+          "minute": "25'",
+          "side": "away",
+          "scorer": "Patrizio Masini",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "48'",
+          "side": "home",
+          "scorer": "Ardon Jashari",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Adrien Rabiot"
+        },
+        {
+          "minute": "60'",
+          "side": "home",
+          "scorer": "Alphadjo Cissè",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Diego Moreira"
+        },
+        {
+          "minute": "68'",
+          "side": "home",
+          "scorer": "Christian Pulisic",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401875001",
@@ -10632,7 +11356,71 @@
       "score": {
         "home": 4,
         "away": 4
-      }
+      },
+      "goals": [
+        {
+          "minute": "16'",
+          "side": "away",
+          "scorer": "Pio Esposito",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "32'",
+          "side": "away",
+          "scorer": "Pio Esposito",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Federico Dimarco"
+        },
+        {
+          "minute": "35'",
+          "side": "home",
+          "scorer": "Eljif Elmas",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Nicola Zalewski"
+        },
+        {
+          "minute": "52'",
+          "side": "away",
+          "scorer": "Pio Esposito",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Marcus Thuram"
+        },
+        {
+          "minute": "72'",
+          "side": "home",
+          "scorer": "Charles De Ketelaere",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Nicola Zalewski"
+        },
+        {
+          "minute": "76'",
+          "side": "away",
+          "scorer": "Petar Sucic",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "minute": "80'",
+          "side": "home",
+          "scorer": "Charles De Ketelaere",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Jon Rowe"
+        },
+        {
+          "minute": "90+1'",
+          "side": "home",
+          "scorer": "Franck Kessié",
+          "ownGoal": false,
+          "penalty": true
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401875009",
@@ -10652,7 +11440,32 @@
       "score": {
         "home": 3,
         "away": 0
-      }
+      },
+      "goals": [
+        {
+          "minute": "45'",
+          "side": "home",
+          "scorer": "Gustavo Varela",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "minute": "51'",
+          "side": "home",
+          "scorer": "Gustavo Varela",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Matteo Pessina"
+        },
+        {
+          "minute": "59'",
+          "side": "home",
+          "scorer": "Jay Robinson",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401875004",
@@ -10832,7 +11645,26 @@
       "score": {
         "home": 1,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "12'",
+          "side": "away",
+          "scorer": "Mikey Moore",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Said El Mala"
+        },
+        {
+          "minute": "37'",
+          "side": "home",
+          "scorer": "Nathaniel Brown",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Tom Bischof"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401884732",
@@ -10852,7 +11684,56 @@
       "score": {
         "home": 1,
         "away": 5
-      }
+      },
+      "goals": [
+        {
+          "minute": "18'",
+          "side": "away",
+          "scorer": "Antonio Nusa",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "minute": "41'",
+          "side": "home",
+          "scorer": "Michel Aebischer",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "50'",
+          "side": "away",
+          "scorer": "Rômulo",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Brajan Gruda"
+        },
+        {
+          "minute": "72'",
+          "side": "away",
+          "scorer": "Brajan Gruda",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Christopher Nkunku"
+        },
+        {
+          "minute": "76'",
+          "side": "away",
+          "scorer": "Rocco Reitz",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "David Raum"
+        },
+        {
+          "minute": "89'",
+          "side": "away",
+          "scorer": "Ridle Baku",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Tidiam Gomis"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401884735",
@@ -10872,7 +11753,42 @@
       "score": {
         "home": 4,
         "away": 0
-      }
+      },
+      "goals": [
+        {
+          "minute": "14'",
+          "side": "home",
+          "scorer": "Afonso Moreira",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Malik Tillman"
+        },
+        {
+          "minute": "47'",
+          "side": "home",
+          "scorer": "Afonso Moreira",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Nathan Tella"
+        },
+        {
+          "minute": "51'",
+          "side": "home",
+          "scorer": "Patrik Schick",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Nathan Tella"
+        },
+        {
+          "minute": "59'",
+          "side": "home",
+          "scorer": "Ezequiel Fernández",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Afonso Moreira"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401884731",
@@ -10892,7 +11808,17 @@
       "score": {
         "home": 0,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "80'",
+          "side": "away",
+          "scorer": "Felix Nmecha",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401884734",
@@ -10912,7 +11838,18 @@
       "score": {
         "home": 1,
         "away": 0
-      }
+      },
+      "goals": [
+        {
+          "minute": "25'",
+          "side": "home",
+          "scorer": "Jonathan Burkardt",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Ansgar Knauff"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401884728",
@@ -10932,7 +11869,18 @@
       "score": {
         "home": 0,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "68'",
+          "side": "away",
+          "scorer": "Igor Matanovic",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Niklas Beste"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401884729",
@@ -10952,7 +11900,9 @@
       "score": {
         "home": 0,
         "away": 0
-      }
+      },
+      "goals": [],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401884733",
@@ -10972,7 +11922,39 @@
       "score": {
         "home": 3,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "19'",
+          "side": "home",
+          "scorer": "Michael Gregoritsch",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "36'",
+          "side": "home",
+          "scorer": "Juma Bah",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "48'",
+          "side": "home",
+          "scorer": "Michael Gregoritsch",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "51'",
+          "side": "away",
+          "scorer": "Ransford-Yeboah Königsdörffer",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Danny da Costa"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401884730",
@@ -10992,7 +11974,40 @@
       "score": {
         "home": 4,
         "away": 0
-      }
+      },
+      "goals": [
+        {
+          "minute": "55'",
+          "side": "home",
+          "scorer": "Marco Friedl",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "66'",
+          "side": "home",
+          "scorer": "Justin Njinmah",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Niclas Füllkrug"
+        },
+        {
+          "minute": "70'",
+          "side": "home",
+          "scorer": "Justin Njinmah",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Ludovit Reis"
+        },
+        {
+          "minute": "90+2'",
+          "side": "home",
+          "scorer": "Niclas Füllkrug",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401884720",
@@ -11156,7 +12171,40 @@
       "score": {
         "home": 3,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "3'",
+          "side": "away",
+          "scorer": "Josh Maja",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "19'",
+          "side": "home",
+          "scorer": "Antoine Mille",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Kandet Diawara"
+        },
+        {
+          "minute": "69'",
+          "side": "home",
+          "scorer": "Antoine Mille",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Anis Ouzenadji"
+        },
+        {
+          "minute": "90+8'",
+          "side": "home",
+          "scorer": "Renaud Ripart",
+          "ownGoal": false,
+          "penalty": true
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401876398",
@@ -11176,7 +12224,49 @@
       "score": {
         "home": 2,
         "away": 3
-      }
+      },
+      "goals": [
+        {
+          "minute": "8'",
+          "side": "home",
+          "scorer": "Mohamed Amoura",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Jonathan Clauss"
+        },
+        {
+          "minute": "31'",
+          "side": "away",
+          "scorer": "Senny Mayulu",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "minute": "32'",
+          "side": "away",
+          "scorer": "Désiré Doué",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Achraf Hakimi"
+        },
+        {
+          "minute": "85'",
+          "side": "away",
+          "scorer": "Ferran Torres",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Ousmane Dembélé"
+        },
+        {
+          "minute": "90+5'",
+          "side": "home",
+          "scorer": "Ali Abdi",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Jonathan Clauss"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401876399",
@@ -11196,7 +12286,26 @@
       "score": {
         "home": 1,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "29'",
+          "side": "away",
+          "scorer": "Romain Faivre",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Marvin Senaya"
+        },
+        {
+          "minute": "82'",
+          "side": "home",
+          "scorer": "Edan Diop",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Vanderson"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401876403",
@@ -11216,7 +12325,24 @@
       "score": {
         "home": 1,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "39'",
+          "side": "away",
+          "scorer": "Jacen Russell-Rowe",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "47'",
+          "side": "home",
+          "scorer": "Michaël Cuisance",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401876402",
@@ -11236,7 +12362,17 @@
       "score": {
         "home": 0,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "40'",
+          "side": "away",
+          "scorer": "Mads Bidstrup",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401876396",
@@ -11256,7 +12392,18 @@
       "score": {
         "home": 0,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "22'",
+          "side": "away",
+          "scorer": "Noah Edjouma",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Joseph Nonge"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401876397",
@@ -11276,7 +12423,40 @@
       "score": {
         "home": 4,
         "away": 0
-      }
+      },
+      "goals": [
+        {
+          "minute": "47'",
+          "side": "home",
+          "scorer": "Zabi Gueu",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Diego Coppola"
+        },
+        {
+          "minute": "55'",
+          "side": "home",
+          "scorer": "Luca Koleosho",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "65'",
+          "side": "home",
+          "scorer": "Maxime López",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "72'",
+          "side": "home",
+          "scorer": "Diego Coppola",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Pablo Pagis"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401876401",
@@ -11296,7 +12476,26 @@
       "score": {
         "home": 1,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "27'",
+          "side": "away",
+          "scorer": "Boulaye Dia",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Mousa Al-Tamari"
+        },
+        {
+          "minute": "45'",
+          "side": "home",
+          "scorer": "Montassar Talbi",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Arthur Avom"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401876400",
@@ -11316,7 +12515,48 @@
       "score": {
         "home": 2,
         "away": 3
-      }
+      },
+      "goals": [
+        {
+          "minute": "33'",
+          "side": "home",
+          "scorer": "Amine Gouiri",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "CJ Egan-Riley"
+        },
+        {
+          "minute": "40'",
+          "side": "home",
+          "scorer": "Igor Paixão",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Amine Gouiri"
+        },
+        {
+          "minute": "70'",
+          "side": "away",
+          "scorer": "Louis Mafouta",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "84'",
+          "side": "away",
+          "scorer": "Erwan Colas",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "90+5'",
+          "side": "away",
+          "scorer": "Jean Vercruysse",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Rayan Bamba"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401876392",
@@ -12344,7 +13584,47 @@
       "score": {
         "home": 1,
         "away": 4
-      }
+      },
+      "goals": [
+        {
+          "minute": "14'",
+          "side": "away",
+          "scorer": "Filip Kostic",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Sven Mijnans"
+        },
+        {
+          "minute": "24'",
+          "side": "away",
+          "scorer": "Ivan Perisic",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "minute": "42'",
+          "side": "away",
+          "scorer": "Ahmetcan Kaplan",
+          "ownGoal": true,
+          "penalty": false
+        },
+        {
+          "minute": "64'",
+          "side": "away",
+          "scorer": "Ruben Van Bommel",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Guus Til"
+        },
+        {
+          "minute": "73'",
+          "side": "home",
+          "scorer": "Bryan Linssen",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401875544",
@@ -12364,7 +13644,50 @@
       "score": {
         "home": 2,
         "away": 3
-      }
+      },
+      "goals": [
+        {
+          "minute": "25'",
+          "side": "away",
+          "scorer": "Nicolas Binder",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Jason Ceka"
+        },
+        {
+          "minute": "55'",
+          "side": "away",
+          "scorer": "Ilyes Hamache",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Rafik El Arguioui"
+        },
+        {
+          "minute": "60'",
+          "side": "home",
+          "scorer": "Artem Stepanov",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Joris van Overeem"
+        },
+        {
+          "minute": "81'",
+          "side": "home",
+          "scorer": "Sem van Duijn",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Adrian Blake"
+        },
+        {
+          "minute": "83'",
+          "side": "away",
+          "scorer": "Morgan Costarelli",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Sami Bouhoudane"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401875543",
@@ -12384,7 +13707,48 @@
       "score": {
         "home": 2,
         "away": 3
-      }
+      },
+      "goals": [
+        {
+          "minute": "2'",
+          "side": "home",
+          "scorer": "Givairo Read",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Jerayno Schaken"
+        },
+        {
+          "minute": "6'",
+          "side": "away",
+          "scorer": "Mario Dominguez",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Ágúst Þorsteinsson"
+        },
+        {
+          "minute": "40'",
+          "side": "away",
+          "scorer": "Irakli Yegoian",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "minute": "58'",
+          "side": "away",
+          "scorer": "Casper Widell",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Aymen Sliti"
+        },
+        {
+          "minute": "67'",
+          "side": "home",
+          "scorer": "Jan Plug",
+          "ownGoal": true,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401875546",
@@ -12404,7 +13768,41 @@
       "score": {
         "home": 1,
         "away": 3
-      }
+      },
+      "goals": [
+        {
+          "minute": "41'",
+          "side": "away",
+          "scorer": "Dylan Vente",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "57'",
+          "side": "home",
+          "scorer": "Thom Van Bergen",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Pelle Clement"
+        },
+        {
+          "minute": "73'",
+          "side": "away",
+          "scorer": "Dylan Vente",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Jacob Trenskow"
+        },
+        {
+          "minute": "80'",
+          "side": "away",
+          "scorer": "Dirk Proper",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Ringo Meerveld"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401875539",
@@ -12424,7 +13822,40 @@
       "score": {
         "home": 1,
         "away": 3
-      }
+      },
+      "goals": [
+        {
+          "minute": "16'",
+          "side": "home",
+          "scorer": "Simon Graves",
+          "ownGoal": true,
+          "penalty": false
+        },
+        {
+          "minute": "22'",
+          "side": "away",
+          "scorer": "Dylan Mbayo",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Simon Graves"
+        },
+        {
+          "minute": "31'",
+          "side": "away",
+          "scorer": "Dylan Mbayo",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Sydney van Hooijdonk"
+        },
+        {
+          "minute": "54'",
+          "side": "away",
+          "scorer": "Ibrahim Cissoko",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401875545",
@@ -12444,7 +13875,34 @@
       "score": {
         "home": 2,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "53'",
+          "side": "away",
+          "scorer": "Devin Haen",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Hidde ter Avest"
+        },
+        {
+          "minute": "59'",
+          "side": "home",
+          "scorer": "Ramiz Zerrouki",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Daouda Weidmann"
+        },
+        {
+          "minute": "82'",
+          "side": "home",
+          "scorer": "Marko Pjaca",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Kristian Hlynsson"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401875547",
@@ -12464,7 +13922,34 @@
       "score": {
         "home": 3,
         "away": 0
-      }
+      },
+      "goals": [
+        {
+          "minute": "3'",
+          "side": "home",
+          "scorer": "Davy Klaassen",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Oscar Gloukh"
+        },
+        {
+          "minute": "15'",
+          "side": "home",
+          "scorer": "Jorthy Mokio",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Davy Klaassen"
+        },
+        {
+          "minute": "43'",
+          "side": "home",
+          "scorer": "Davy Klaassen",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Lucas Rosa"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401875540",
@@ -12484,7 +13969,58 @@
       "score": {
         "home": 1,
         "away": 5
-      }
+      },
+      "goals": [
+        {
+          "minute": "15'",
+          "side": "home",
+          "scorer": "Isaac Babadi",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Shunsuke Mito"
+        },
+        {
+          "minute": "17'",
+          "side": "away",
+          "scorer": "Mateo Chávez",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Ro-Zangelo Daal"
+        },
+        {
+          "minute": "50'",
+          "side": "away",
+          "scorer": "Calvin Stengs",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Ro-Zangelo Daal"
+        },
+        {
+          "minute": "54'",
+          "side": "away",
+          "scorer": "Dave Kwakman",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Mateo Chávez"
+        },
+        {
+          "minute": "75'",
+          "side": "away",
+          "scorer": "Ro-Zangelo Daal",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Mateo Chávez"
+        },
+        {
+          "minute": "88'",
+          "side": "away",
+          "scorer": "Seiya Maikuma",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Wassim Bouziane"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401875542",
@@ -12504,7 +14040,18 @@
       "score": {
         "home": 0,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "50'",
+          "side": "away",
+          "scorer": "Anthony Descotte",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Kristoffer Peterson"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401875536",
@@ -12668,7 +14215,45 @@
       "score": {
         "home": 4,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "33'",
+          "side": "home",
+          "scorer": "Alex Oxlade-Chamberlain",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "40'",
+          "side": "home",
+          "scorer": "Camilo Durán",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "42'",
+          "side": "home",
+          "scorer": "Luke McCowan",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "63'",
+          "side": "home",
+          "scorer": "Callum McGregor",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "70'",
+          "side": "away",
+          "scorer": "Killian Phillips",
+          "ownGoal": false,
+          "penalty": true
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401878336",
@@ -12688,7 +14273,31 @@
       "score": {
         "home": 2,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "6'",
+          "side": "home",
+          "scorer": "Jacob Murrell",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "48'",
+          "side": "home",
+          "scorer": "Finley Barbrook",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "83'",
+          "side": "away",
+          "scorer": "Josh Campbell",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401878335",
@@ -12708,7 +14317,38 @@
       "score": {
         "home": 0,
         "away": 4
-      }
+      },
+      "goals": [
+        {
+          "minute": "8'",
+          "side": "away",
+          "scorer": "Zachary Sapsford",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "39'",
+          "side": "away",
+          "scorer": "Zachary Sapsford",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "51'",
+          "side": "away",
+          "scorer": "Lyall Cameron",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "60'",
+          "side": "away",
+          "scorer": "Jesse Randall",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401878334",
@@ -12728,7 +14368,52 @@
       "score": {
         "home": 2,
         "away": 4
-      }
+      },
+      "goals": [
+        {
+          "minute": "8'",
+          "side": "away",
+          "scorer": "Kevin Nisbet",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "12'",
+          "side": "away",
+          "scorer": "Kevin Nisbet",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "19'",
+          "side": "home",
+          "scorer": "Greg Kiltie",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "30'",
+          "side": "away",
+          "scorer": "Brad Lyons",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "57'",
+          "side": "home",
+          "scorer": "Tyreece John-Jules",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "86'",
+          "side": "away",
+          "scorer": "Findlay Marshall",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401878337",
@@ -12748,7 +14433,66 @@
       "score": {
         "home": 0,
         "away": 8
-      }
+      },
+      "goals": [
+        {
+          "minute": "23'",
+          "side": "away",
+          "scorer": "Sabah Kerjota",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "25'",
+          "side": "away",
+          "scorer": "Pierre Landry Kabore",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "32'",
+          "side": "away",
+          "scorer": "Pierre Landry Kabore",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "40'",
+          "side": "away",
+          "scorer": "Ryan Finnigan",
+          "ownGoal": true,
+          "penalty": false
+        },
+        {
+          "minute": "72'",
+          "side": "away",
+          "scorer": "Cláudio Braga",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "79'",
+          "side": "away",
+          "scorer": "Severin Sabri Guendouz",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "81'",
+          "side": "away",
+          "scorer": "Sabah Kerjota",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "89'",
+          "side": "away",
+          "scorer": "Stuart Findlay",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401878333",
@@ -12768,7 +14512,31 @@
       "score": {
         "home": 1,
         "away": 2
-      }
+      },
+      "goals": [
+        {
+          "minute": "8'",
+          "side": "away",
+          "scorer": "Emmanuel Fernandez",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "21'",
+          "side": "home",
+          "scorer": "Jake Girdwood-Reich",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "88'",
+          "side": "away",
+          "scorer": "Ryan Naderi",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401878348",
@@ -12916,7 +14684,17 @@
       "score": {
         "home": 1,
         "away": 0
-      }
+      },
+      "goals": [
+        {
+          "minute": "71'",
+          "side": "home",
+          "scorer": "Steve Ngoura",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401878940",
@@ -12936,7 +14714,38 @@
       "score": {
         "home": 2,
         "away": 2
-      }
+      },
+      "goals": [
+        {
+          "minute": "18'",
+          "side": "home",
+          "scorer": "Freddy Mbemba",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "27'",
+          "side": "away",
+          "scorer": "Ilias Sebaoui",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "54'",
+          "side": "home",
+          "scorer": "Aurelien Scheidler",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "89'",
+          "side": "away",
+          "scorer": "Joederik Pupe",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401878939",
@@ -12956,7 +14765,31 @@
       "score": {
         "home": 3,
         "away": 0
-      }
+      },
+      "goals": [
+        {
+          "minute": "10'",
+          "side": "home",
+          "scorer": "Bryan Heynen",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "22'",
+          "side": "home",
+          "scorer": "Christiaan Ravych",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "32'",
+          "side": "home",
+          "scorer": "Rafiu Durosinmi",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401878935",
@@ -12976,7 +14809,52 @@
       "score": {
         "home": 1,
         "away": 5
-      }
+      },
+      "goals": [
+        {
+          "minute": "31'",
+          "side": "away",
+          "scorer": "Felix Lemarechal",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "36'",
+          "side": "away",
+          "scorer": "Nicolo Tresoldi",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "61'",
+          "side": "away",
+          "scorer": "Nicolo Tresoldi",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "76'",
+          "side": "away",
+          "scorer": "Hugo Siquet",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "83'",
+          "side": "away",
+          "scorer": "Romeo Vermant",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "minute": "84'",
+          "side": "home",
+          "scorer": "Gora Diouf",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401878938",
@@ -12996,7 +14874,38 @@
       "score": {
         "home": 2,
         "away": 2
-      }
+      },
+      "goals": [
+        {
+          "minute": "8'",
+          "side": "away",
+          "scorer": "Arthur Vermeeren",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "45+1'",
+          "side": "away",
+          "scorer": "Modibo Fofana",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "54'",
+          "side": "home",
+          "scorer": "Tobias Hedl",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "64'",
+          "side": "home",
+          "scorer": "Malick Mbaye",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401878942",
@@ -13016,7 +14925,17 @@
       "score": {
         "home": 1,
         "away": 0
-      }
+      },
+      "goals": [
+        {
+          "minute": "72'",
+          "side": "home",
+          "scorer": "Jearl Margaritha",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401878936",
@@ -13036,7 +14955,17 @@
       "score": {
         "home": 0,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "84'",
+          "side": "away",
+          "scorer": "Louis Patris",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401878941",
@@ -13056,7 +14985,17 @@
       "score": {
         "home": 1,
         "away": 0
-      }
+      },
+      "goals": [
+        {
+          "minute": "86'",
+          "side": "home",
+          "scorer": "Adriano Bertaccini",
+          "ownGoal": false,
+          "penalty": true
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401878934",
@@ -13076,7 +15015,31 @@
       "score": {
         "home": 1,
         "away": 2
-      }
+      },
+      "goals": [
+        {
+          "minute": "5'",
+          "side": "away",
+          "scorer": "Dennis Dargahi",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "55'",
+          "side": "away",
+          "scorer": "Adnane Abid",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "90+3'",
+          "side": "home",
+          "scorer": "Don-Angelo Konadu",
+          "ownGoal": false,
+          "penalty": true
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401878930",
@@ -13240,7 +15203,17 @@
       "score": {
         "home": 0,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "90+2'",
+          "side": "away",
+          "scorer": "Gabriel Barbosa",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401841310",
@@ -13260,7 +15233,25 @@
       "score": {
         "home": 2,
         "away": 0
-      }
+      },
+      "goals": [
+        {
+          "minute": "3'",
+          "side": "home",
+          "scorer": "Jajá",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Patrick"
+        },
+        {
+          "minute": "20'",
+          "side": "home",
+          "scorer": "Patrick",
+          "ownGoal": false,
+          "penalty": true
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401841314",
@@ -13280,7 +15271,32 @@
       "score": {
         "home": 2,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "46'",
+          "side": "away",
+          "scorer": "Ramón Sosa",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Lucas Evangelista"
+        },
+        {
+          "minute": "74'",
+          "side": "home",
+          "scorer": "Matheus Pereira",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "77'",
+          "side": "home",
+          "scorer": "Khellven",
+          "ownGoal": true,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401841313",
@@ -13300,7 +15316,33 @@
       "score": {
         "home": 2,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "11'",
+          "side": "away",
+          "scorer": "Kerwin Vargas",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Bruno Zapelli"
+        },
+        {
+          "minute": "17'",
+          "side": "home",
+          "scorer": "Jorge Carrascal",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Guillermo Varela"
+        },
+        {
+          "minute": "27'",
+          "side": "home",
+          "scorer": "Jorginho",
+          "ownGoal": false,
+          "penalty": true
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401841316",
@@ -13320,7 +15362,42 @@
       "score": {
         "home": 4,
         "away": 0
-      }
+      },
+      "goals": [
+        {
+          "minute": "28'",
+          "side": "home",
+          "scorer": "Kaio",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Vitinho"
+        },
+        {
+          "minute": "34'",
+          "side": "home",
+          "scorer": "Memphis Depay",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Kaio"
+        },
+        {
+          "minute": "60'",
+          "side": "home",
+          "scorer": "Kaio",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Memphis Depay"
+        },
+        {
+          "minute": "67'",
+          "side": "home",
+          "scorer": "Kaio",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Vitinho"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401841312",
@@ -13340,7 +15417,9 @@
       "score": {
         "home": 0,
         "away": 0
-      }
+      },
+      "goals": [],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401841308",
@@ -13360,7 +15439,34 @@
       "score": {
         "home": 2,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "26'",
+          "side": "home",
+          "scorer": "Thiago Mendes",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Facundo Colidio"
+        },
+        {
+          "minute": "51'",
+          "side": "away",
+          "scorer": "Juninho",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Bruno Gomes"
+        },
+        {
+          "minute": "63'",
+          "side": "home",
+          "scorer": "Facundo Colidio",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Andrés Gómez"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401841317",
@@ -13380,7 +15486,33 @@
       "score": {
         "home": 2,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "4'",
+          "side": "home",
+          "scorer": "Emanuel Britez",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Erick"
+        },
+        {
+          "minute": "24'",
+          "side": "home",
+          "scorer": "Renê",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Matheusinho"
+        },
+        {
+          "minute": "73'",
+          "side": "away",
+          "scorer": "Henry Mosquera",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401841309",
@@ -13400,7 +15532,18 @@
       "score": {
         "home": 0,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "32'",
+          "side": "away",
+          "scorer": "Hércules",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Hulk"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401841322",
@@ -13420,7 +15563,26 @@
       "score": {
         "home": 1,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "12'",
+          "side": "home",
+          "scorer": "Jhon Arias",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Agustín Giay"
+        },
+        {
+          "minute": "76'",
+          "side": "away",
+          "scorer": "Samuel Lino",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Bruno Henrique"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401841327",
@@ -13440,7 +15602,18 @@
       "score": {
         "home": 0,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "74'",
+          "side": "away",
+          "scorer": "Breno",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Tinga"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401841325",
@@ -13460,7 +15633,33 @@
       "score": {
         "home": 1,
         "away": 2
-      }
+      },
+      "goals": [
+        {
+          "minute": "49'",
+          "side": "away",
+          "scorer": "Matheus Pereira",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "74'",
+          "side": "home",
+          "scorer": "Kauan",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Max"
+        },
+        {
+          "minute": "88'",
+          "side": "away",
+          "scorer": "Wesley Ribeiro",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Lucas Silva"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401841318",
@@ -13480,7 +15679,55 @@
       "score": {
         "home": 4,
         "away": 2
-      }
+      },
+      "goals": [
+        {
+          "minute": "9'",
+          "side": "home",
+          "scorer": "Stiven Mendoza",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "32'",
+          "side": "home",
+          "scorer": "Kerwin Vargas",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "62'",
+          "side": "away",
+          "scorer": "David Francisco",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Antonio Galeano"
+        },
+        {
+          "minute": "68'",
+          "side": "home",
+          "scorer": "Leozinho",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "João Cruz"
+        },
+        {
+          "minute": "84'",
+          "side": "home",
+          "scorer": "Jorge Rivaldo",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "João Cruz"
+        },
+        {
+          "minute": "90'",
+          "side": "away",
+          "scorer": "Antonio Galeano",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401841324",
@@ -13500,7 +15747,17 @@
       "score": {
         "home": 1,
         "away": 0
-      }
+      },
+      "goals": [
+        {
+          "minute": "90+1'",
+          "side": "home",
+          "scorer": "Riquelme",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401841321",
@@ -13520,13 +15777,23 @@
       "score": {
         "home": 1,
         "away": 0
-      }
+      },
+      "goals": [
+        {
+          "minute": "66'",
+          "side": "home",
+          "scorer": "Eduardo Sasha",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401841323",
       "competitionId": "brasileirao",
       "kickoffUtc": "2026-11-23T22:30:00Z",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "home": {
         "id": "internacional",
         "name": "Internacional"
@@ -13536,7 +15803,11 @@
         "name": "Vitória"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "score": {
+        "home": 0,
+        "away": 1
+      }
     },
     {
       "id": "espn-401841326",
@@ -13764,7 +16035,17 @@
       "score": {
         "home": 1,
         "away": 0
-      }
+      },
+      "goals": [
+        {
+          "minute": "9'",
+          "side": "home",
+          "scorer": "Adama Traoré",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401888369",
@@ -13784,7 +16065,24 @@
       "score": {
         "home": 0,
         "away": 2
-      }
+      },
+      "goals": [
+        {
+          "minute": "19'",
+          "side": "away",
+          "scorer": "Ali Sowe",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "54'",
+          "side": "away",
+          "scorer": "Ali Sowe",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401888245",
@@ -13804,7 +16102,31 @@
       "score": {
         "home": 2,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "4'",
+          "side": "home",
+          "scorer": "Lucas Torreira",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "53'",
+          "side": "home",
+          "scorer": "Yunus Akgün",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "57'",
+          "side": "away",
+          "scorer": "Mohamed Bayo",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401888244",
@@ -13824,7 +16146,38 @@
       "score": {
         "home": 2,
         "away": 2
-      }
+      },
+      "goals": [
+        {
+          "minute": "61'",
+          "side": "away",
+          "scorer": "Milan Skriniar",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "71'",
+          "side": "home",
+          "scorer": "Berkan Kutlu",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "minute": "76'",
+          "side": "home",
+          "scorer": "Matej Maglica",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "90+3'",
+          "side": "away",
+          "scorer": "Mason Greenwood",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401888243",
@@ -13844,7 +16197,17 @@
       "score": {
         "home": 0,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "70'",
+          "side": "away",
+          "scorer": "Efkan Bekiroglu",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401888248",
@@ -13864,7 +16227,31 @@
       "score": {
         "home": 2,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "29'",
+          "side": "home",
+          "scorer": "Adrian Benedyczak",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "minute": "45+4'",
+          "side": "away",
+          "scorer": "Florent Hadergjonaj",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "minute": "90+1'",
+          "side": "home",
+          "scorer": "Adrian Benedyczak",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401888246",
@@ -13884,7 +16271,52 @@
       "score": {
         "home": 2,
         "away": 4
-      }
+      },
+      "goals": [
+        {
+          "minute": "10'",
+          "side": "away",
+          "scorer": "Dusan Vlahovic",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "34'",
+          "side": "away",
+          "scorer": "Dusan Vlahovic",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "42'",
+          "side": "home",
+          "scorer": "Jean-Luc Dompé",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "63'",
+          "side": "home",
+          "scorer": "Enis Destan",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "79'",
+          "side": "away",
+          "scorer": "Leandro Trossard",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "90+2'",
+          "side": "away",
+          "scorer": "Václav Cerný",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401888249",
@@ -13904,7 +16336,17 @@
       "score": {
         "home": 1,
         "away": 0
-      }
+      },
+      "goals": [
+        {
+          "minute": "5'",
+          "side": "home",
+          "scorer": "Ozan Tufan",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401888370",
@@ -13924,7 +16366,52 @@
       "score": {
         "home": 4,
         "away": 2
-      }
+      },
+      "goals": [
+        {
+          "minute": "29'",
+          "side": "away",
+          "scorer": "Jesús Ramírez",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "68'",
+          "side": "away",
+          "scorer": "Ermin Mahmic",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "77'",
+          "side": "home",
+          "scorer": "Eldor Shomurodov",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "82'",
+          "side": "home",
+          "scorer": "Bertug Yildirim",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "86'",
+          "side": "home",
+          "scorer": "Bertug Yildirim",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "90+1'",
+          "side": "home",
+          "scorer": "Bertug Yildirim",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401888241",
@@ -14088,7 +16575,17 @@
       "score": {
         "home": 0,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "55'",
+          "side": "away",
+          "scorer": "Aboubakary Koita",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401896727",
@@ -14108,7 +16605,24 @@
       "score": {
         "home": 1,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "15'",
+          "side": "home",
+          "scorer": "Moses Cobnan",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "52'",
+          "side": "away",
+          "scorer": "Juan Perea",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401896725",
@@ -14128,7 +16642,17 @@
       "score": {
         "home": 1,
         "away": 0
-      }
+      },
+      "goals": [
+        {
+          "minute": "88'",
+          "side": "home",
+          "scorer": "Adriano Bregou",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401896726",
@@ -14148,7 +16672,24 @@
       "score": {
         "home": 2,
         "away": 0
-      }
+      },
+      "goals": [
+        {
+          "minute": "52'",
+          "side": "home",
+          "scorer": "Levi García",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "85'",
+          "side": "home",
+          "scorer": "Adriano Jagusic",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401896809",
@@ -14168,7 +16709,66 @@
       "score": {
         "home": 6,
         "away": 2
-      }
+      },
+      "goals": [
+        {
+          "minute": "23'",
+          "side": "away",
+          "scorer": "Adam Žulevič",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "26'",
+          "side": "home",
+          "scorer": "Lorenzo Scipioni",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "37'",
+          "side": "away",
+          "scorer": "Adam Žulevič",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "45+3'",
+          "side": "home",
+          "scorer": "Jota Silva",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "54'",
+          "side": "home",
+          "scorer": "Leon Bailey",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "58'",
+          "side": "home",
+          "scorer": "Marius Mouandilmadji",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "80'",
+          "side": "home",
+          "scorer": "Leon Bailey",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "minute": "83'",
+          "side": "home",
+          "scorer": "Armando González",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401896724",
@@ -14188,7 +16788,38 @@
       "score": {
         "home": 4,
         "away": 0
-      }
+      },
+      "goals": [
+        {
+          "minute": "4'",
+          "side": "home",
+          "scorer": "Andrija Zivkovic",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "51'",
+          "side": "home",
+          "scorer": "Cherif Ndiaye",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "55'",
+          "side": "home",
+          "scorer": "Andrija Zivkovic",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "73'",
+          "side": "home",
+          "scorer": "Andrija Zivkovic",
+          "ownGoal": false,
+          "penalty": true
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401896728",
@@ -14208,7 +16839,17 @@
       "score": {
         "home": 0,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "90+4'",
+          "side": "away",
+          "scorer": "Konstantinos Chrisopoulos",
+          "ownGoal": true,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401896807",
@@ -14340,7 +16981,31 @@
       "score": {
         "home": 2,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "27'",
+          "side": "home",
+          "scorer": "Xavier Mbuyamba",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "34'",
+          "side": "home",
+          "scorer": "Kasper Jørgensen",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "40'",
+          "side": "away",
+          "scorer": "Oliver Lukic",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401881744",
@@ -14360,7 +17025,17 @@
       "score": {
         "home": 0,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "44'",
+          "side": "away",
+          "scorer": "Seydou Diarra",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401881746",
@@ -14380,7 +17055,31 @@
       "score": {
         "home": 0,
         "away": 3
-      }
+      },
+      "goals": [
+        {
+          "minute": "3'",
+          "side": "away",
+          "scorer": "Ercan Kara",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "50'",
+          "side": "away",
+          "scorer": "Yusuf Demir",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "62'",
+          "side": "away",
+          "scorer": "Yusuf Demir",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401881745",
@@ -14400,7 +17099,17 @@
       "score": {
         "home": 1,
         "away": 0
-      }
+      },
+      "goals": [
+        {
+          "minute": "68'",
+          "side": "home",
+          "scorer": "Srdjan Hrstic",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401881748",
@@ -14420,7 +17129,31 @@
       "score": {
         "home": 1,
         "away": 2
-      }
+      },
+      "goals": [
+        {
+          "minute": "51'",
+          "side": "home",
+          "scorer": "Simon Piesinger",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "66'",
+          "side": "away",
+          "scorer": "Isaac Kiese Thelin",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "90+4'",
+          "side": "away",
+          "scorer": "Samuel Johansen Chukwudi",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401881747",
@@ -14440,7 +17173,17 @@
       "score": {
         "home": 1,
         "away": 0
-      }
+      },
+      "goals": [
+        {
+          "minute": "78'",
+          "side": "home",
+          "scorer": "Wilhelm Vorsager",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401881739",
@@ -14556,7 +17299,17 @@
       "score": {
         "home": 0,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "45+1'",
+          "side": "away",
+          "scorer": "Nicolas Madsen",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401880155",
@@ -14576,7 +17329,33 @@
       "score": {
         "home": 2,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "48'",
+          "side": "away",
+          "scorer": "Yousef Salech",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Alex Robertson"
+        },
+        {
+          "minute": "62'",
+          "side": "home",
+          "scorer": "Paris Maghoma",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Anthony Musaba"
+        },
+        {
+          "minute": "68'",
+          "side": "home",
+          "scorer": "Mathias Kvistgaarden",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401880153",
@@ -14596,7 +17375,26 @@
       "score": {
         "home": 2,
         "away": 0
-      }
+      },
+      "goals": [
+        {
+          "minute": "57'",
+          "side": "home",
+          "scorer": "Cyle Larin",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Finn Azaz"
+        },
+        {
+          "minute": "90+5'",
+          "side": "home",
+          "scorer": "Divin Mubama",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Lewis Dobbin"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401880160",
@@ -14616,7 +17414,26 @@
       "score": {
         "home": 1,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "7'",
+          "side": "away",
+          "scorer": "Josh Murphy",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Terry Devlin"
+        },
+        {
+          "minute": "12'",
+          "side": "home",
+          "scorer": "Sam Dalby",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Max Conway"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401880158",
@@ -14636,7 +17453,17 @@
       "score": {
         "home": 0,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "82'",
+          "side": "away",
+          "scorer": "George Thomason",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401880157",
@@ -14656,7 +17483,26 @@
       "score": {
         "home": 2,
         "away": 0
-      }
+      },
+      "goals": [
+        {
+          "minute": "40'",
+          "side": "home",
+          "scorer": "Adilson Malanda",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Sebastian Berhalter"
+        },
+        {
+          "minute": "54'",
+          "side": "home",
+          "scorer": "David Strelec",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Amario Cozier-Duberry"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401880154",
@@ -14676,7 +17522,41 @@
       "score": {
         "home": 4,
         "away": 0
-      }
+      },
+      "goals": [
+        {
+          "minute": "5'",
+          "side": "home",
+          "scorer": "Ben Brereton Díaz",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Romelle Donovan"
+        },
+        {
+          "minute": "8'",
+          "side": "home",
+          "scorer": "Ben Brereton Díaz",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "minute": "61'",
+          "side": "home",
+          "scorer": "Jordan Ayew",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Tahith Chong"
+        },
+        {
+          "minute": "84'",
+          "side": "home",
+          "scorer": "Sydie Peck",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Patrick Bamford"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401880152",
@@ -14696,7 +17576,18 @@
       "score": {
         "home": 1,
         "away": 0
-      }
+      },
+      "goals": [
+        {
+          "minute": "48'",
+          "side": "home",
+          "scorer": "George Hirst",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Djibril Soumaré"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401880151",
@@ -14716,7 +17607,41 @@
       "score": {
         "home": 2,
         "away": 2
-      }
+      },
+      "goals": [
+        {
+          "minute": "7'",
+          "side": "away",
+          "scorer": "Isaac Price",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Kareem Tunde"
+        },
+        {
+          "minute": "16'",
+          "side": "home",
+          "scorer": "Moussa Yeo",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Josh Tymon"
+        },
+        {
+          "minute": "38'",
+          "side": "away",
+          "scorer": "Rabby Nzingoula",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "45+4'",
+          "side": "home",
+          "scorer": "Elijah Just",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Eom Ji-Sung"
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401880150",
@@ -14736,7 +17661,24 @@
       "score": {
         "home": 1,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "18'",
+          "side": "away",
+          "scorer": "Liam Lindsay",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "60'",
+          "side": "home",
+          "scorer": "Konstantinos Mavropanos",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401880149",
@@ -14756,7 +17698,33 @@
       "score": {
         "home": 2,
         "away": 1
-      }
+      },
+      "goals": [
+        {
+          "minute": "51'",
+          "side": "home",
+          "scorer": "Adam Armstrong",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Mateus Mané"
+        },
+        {
+          "minute": "54'",
+          "side": "home",
+          "scorer": "Rafiki Said",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Mateus Mané"
+        },
+        {
+          "minute": "82'",
+          "side": "away",
+          "scorer": "Matthew Godden",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401880159",
@@ -14776,7 +17744,41 @@
       "score": {
         "home": 2,
         "away": 2
-      }
+      },
+      "goals": [
+        {
+          "minute": "27'",
+          "side": "home",
+          "scorer": "Largie Ramazani",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Kyle Walker"
+        },
+        {
+          "minute": "31'",
+          "side": "away",
+          "scorer": "Andri Gudjohnsen",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Sean McLoughlin"
+        },
+        {
+          "minute": "51'",
+          "side": "home",
+          "scorer": "Jaydon Banel",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Igor Julio"
+        },
+        {
+          "minute": "74'",
+          "side": "away",
+          "scorer": "Todd Cantwell",
+          "ownGoal": false,
+          "penalty": true
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401880148",
@@ -16988,103 +19990,103 @@
     {
       "competitionId": "liga-portugal",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:08:37Z",
+      "lastSuccessUtc": "2026-11-23T22:42:32Z",
       "stale": false
     },
     {
       "competitionId": "premier-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:08:37Z",
+      "lastSuccessUtc": "2026-11-23T22:42:32Z",
       "stale": false
     },
     {
       "competitionId": "la-liga",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:08:37Z",
+      "lastSuccessUtc": "2026-11-23T22:42:32Z",
       "stale": false
     },
     {
       "competitionId": "serie-a",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:08:37Z",
+      "lastSuccessUtc": "2026-11-23T22:42:32Z",
       "stale": false
     },
     {
       "competitionId": "bundesliga",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:08:37Z",
+      "lastSuccessUtc": "2026-11-23T22:42:32Z",
       "stale": false
     },
     {
       "competitionId": "ligue-1",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:08:37Z",
+      "lastSuccessUtc": "2026-11-23T22:42:32Z",
       "stale": false
     },
     {
       "competitionId": "champions-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:08:37Z",
+      "lastSuccessUtc": "2026-11-23T22:42:32Z",
       "stale": false
     },
     {
       "competitionId": "europa-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:08:37Z",
+      "lastSuccessUtc": "2026-11-23T22:42:32Z",
       "stale": false
     },
     {
       "competitionId": "conference-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:08:37Z",
+      "lastSuccessUtc": "2026-11-23T22:42:32Z",
       "stale": false
     },
     {
       "competitionId": "eredivisie",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:08:37Z",
+      "lastSuccessUtc": "2026-11-23T22:42:32Z",
       "stale": false
     },
     {
       "competitionId": "scottish-premiership",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:08:37Z",
+      "lastSuccessUtc": "2026-11-23T22:42:32Z",
       "stale": false
     },
     {
       "competitionId": "belgian-pro-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:08:37Z",
+      "lastSuccessUtc": "2026-11-23T22:42:32Z",
       "stale": false
     },
     {
       "competitionId": "brasileirao",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:08:37Z",
+      "lastSuccessUtc": "2026-11-23T22:42:32Z",
       "stale": false
     },
     {
       "competitionId": "super-lig",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:08:37Z",
+      "lastSuccessUtc": "2026-11-23T22:42:32Z",
       "stale": false
     },
     {
       "competitionId": "greek-super-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:08:37Z",
+      "lastSuccessUtc": "2026-11-23T22:42:32Z",
       "stale": false
     },
     {
       "competitionId": "austrian-bundesliga",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:08:37Z",
+      "lastSuccessUtc": "2026-11-23T22:42:32Z",
       "stale": false
     },
     {
       "competitionId": "championship",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:08:37Z",
+      "lastSuccessUtc": "2026-11-23T22:42:32Z",
       "stale": false
     }
   ],

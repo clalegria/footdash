@@ -6,6 +6,9 @@ import {
   canShiftWindow,
   formatAge,
   freshnessText,
+  goalLines,
+  hasGoalDetail,
+  isGoalDetailOpen,
   matchDayRange,
   pickTableLines,
   providerFreshness,
@@ -300,5 +303,60 @@ describe("teamMatches", () => {
 
   it("is empty for a team with no matches", () => {
     expect(teamMatches([between("1", "ajax", "psv")], "porto")).toEqual([]);
+  });
+});
+
+describe("goal detail", () => {
+  const finished: Match = {
+    ...makeMatch("g1", "2026-11-21T15:00:00Z"),
+    status: "FINISHED",
+    score: { home: 2, away: 1 },
+    goals: [
+      {
+        minute: "13'",
+        side: "home",
+        scorer: "Mohamed Salah",
+        assist: "Trent Alexander-Arnold",
+        ownGoal: false,
+        penalty: false,
+      },
+      { minute: "45+1'", side: "away", scorer: "Bruno Fernandes", ownGoal: false, penalty: true },
+      { minute: "80'", side: "home", scorer: "Harry Maguire", ownGoal: true, penalty: false },
+    ],
+  };
+
+  it("builds one line per goal with surnames, tags and assists", () => {
+    const lines = goalLines(finished, "en");
+    expect(lines).toEqual([
+      { minute: "13'", side: "home", scorer: "Salah", assist: "Alexander-Arnold" },
+      { minute: "45+1'", side: "away", scorer: "Fernandes (pen.)" },
+      { minute: "80'", side: "home", scorer: "Maguire (o.g.)" },
+    ]);
+  });
+
+  it("tags follow the language", () => {
+    const lines = goalLines(finished, "pt");
+    expect(lines[1]?.scorer).toBe("Fernandes (g.p.)");
+    expect(lines[2]?.scorer).toBe("Maguire (a.g.)");
+  });
+
+  it("has no lines without goals", () => {
+    expect(goalLines(makeMatch("g2", "2026-11-21T15:00:00Z"), "pt")).toEqual([]);
+  });
+
+  it("only a finished match with goals has detail", () => {
+    expect(hasGoalDetail(finished)).toBe(true);
+    expect(hasGoalDetail({ ...finished, goals: [] })).toBe(false);
+    const { goals: _goals, ...noGoals } = finished;
+    expect(hasGoalDetail(noGoals)).toBe(false);
+    expect(hasGoalDetail({ ...finished, status: "LIVE" })).toBe(false);
+  });
+
+  it("a flip inverts the global state for that match only", () => {
+    const flipped = new Set(["g1"]);
+    expect(isGoalDetailOpen("g1", false, flipped)).toBe(true);
+    expect(isGoalDetailOpen("g1", true, flipped)).toBe(false);
+    expect(isGoalDetailOpen("g2", false, flipped)).toBe(false);
+    expect(isGoalDetailOpen("g2", true, flipped)).toBe(true);
   });
 });

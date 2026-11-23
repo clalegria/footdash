@@ -58,6 +58,12 @@ export type Dictionary = {
   interestAll: string;
   interestMain: string;
   interestMainSecondary: string;
+  /** Rail toggle: open the goals of every finished match, and its pressed state. */
+  goalsShowAll: string;
+  goalsHideAll: string;
+  /** Tags after a scorer's name. */
+  ownGoalTag: string;
+  penaltyTag: string;
   settings: string;
   teamsSection: string;
   tierMain: string;
@@ -133,6 +139,10 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     interestAll: "Todos",
     interestMain: "Principais",
     interestMainSecondary: "Principais + secundárias",
+    goalsShowAll: "Mostrar golos de todos os jogos",
+    goalsHideAll: "Esconder golos",
+    ownGoalTag: "(a.g.)",
+    penaltyTag: "(g.p.)",
     settings: "Definições",
     teamsSection: "Equipas",
     tierMain: "Principal",
@@ -205,6 +215,10 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     interestAll: "All",
     interestMain: "Main",
     interestMainSecondary: "Main + secondary",
+    goalsShowAll: "Show goals for all matches",
+    goalsHideAll: "Hide goals",
+    ownGoalTag: "(o.g.)",
+    penaltyTag: "(pen.)",
     settings: "Settings",
     teamsSection: "Teams",
     tierMain: "Main",

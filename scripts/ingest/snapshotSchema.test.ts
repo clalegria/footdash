@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import type { Goal } from "../../src/model.js";
 import { loadCompetitions, loadTeams } from "../lib/config.js";
 import { buildCompetitionData } from "./build.js";
 import { mergeWithPrevious } from "./merge.js";
@@ -28,6 +29,31 @@ describe("parseSnapshot", () => {
   it("reads back exactly what the run wrote", () => {
     const text = `${JSON.stringify(snapshot, null, 2)}\n`;
     expect(parseSnapshot(text)).toEqual(snapshot);
+  });
+
+  it("reads goals and goal detail back, and a snapshot without them", () => {
+    const first = snapshot.matches[0];
+    if (first === undefined) throw new Error("no match in the fixture snapshot");
+    const goals: Goal[] = [
+      { minute: "45+1'", side: "home", scorer: "A", assist: "B", ownGoal: false, penalty: true },
+      { minute: "67'", side: "away", scorer: "C", ownGoal: true, penalty: false },
+    ];
+    const withGoals = {
+      ...snapshot,
+      matches: [{ ...first, goals, goalDetail: "full" as const }, ...snapshot.matches.slice(1)],
+    };
+    const parsed = parseSnapshot(JSON.stringify(withGoals));
+    expect(parsed?.matches[0]?.goals).toEqual(goals);
+    expect(parsed?.matches[0]?.goalDetail).toBe("full");
+    // Snapshots written before goals existed still parse.
+    expect(parseSnapshot(JSON.stringify(snapshot))).not.toBeNull();
+  });
+
+  it("is null when a goal is malformed", () => {
+    const first = snapshot.matches[0];
+    if (first === undefined) throw new Error("no match in the fixture snapshot");
+    const bad = { ...first, goals: [{ minute: "1'", side: "middle", scorer: "A" }] };
+    expect(parseSnapshot(JSON.stringify({ ...snapshot, matches: [bad] }))).toBeNull();
   });
 
   it("is null for text that is not JSON", () => {

@@ -1,0 +1,779 @@
+{
+  "leagues": [
+    {
+      "season": {
+        "startDate": "2026-06-01T04:00Z",
+        "displayName": "2026-27 English Premier League",
+        "type": {
+          "abbreviation": "2026-27 English Premier League"
+        }
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "401878755",
+      "date": "2026-11-22T16:30Z",
+      "status": {
+        "type": {
+          "name": "STATUS_FULL_TIME",
+          "state": "post",
+          "completed": true
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "4",
+              "team": {
+                "id": "364",
+                "displayName": "Liverpool",
+                "shortDisplayName": "Liverpool",
+                "abbreviation": "LIV",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png"
+              }
+            },
+            {
+              "homeAway": "away",
+              "score": "0",
+              "team": {
+                "id": "360",
+                "displayName": "Manchester United",
+                "shortDisplayName": "Man Utd",
+                "abbreviation": "MAN",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png"
+              }
+            }
+          ],
+          "details": [
+            {
+              "type": {
+                "text": "Red Card"
+              },
+              "clock": {
+                "displayValue": "8'"
+              },
+              "team": {
+                "id": "360"
+              },
+              "scoringPlay": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "Leny Yoro"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Goal - Free-kick"
+              },
+              "clock": {
+                "displayValue": "10'"
+              },
+              "team": {
+                "id": "364"
+              },
+              "scoringPlay": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "Dominik Szoboszlai"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Goal"
+              },
+              "clock": {
+                "displayValue": "13'"
+              },
+              "team": {
+                "id": "364"
+              },
+              "scoringPlay": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "Florian Wirtz"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "displayValue": "62'"
+              },
+              "team": {
+                "id": "364"
+              },
+              "scoringPlay": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "Bradley Barcola"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Goal"
+              },
+              "clock": {
+                "displayValue": "66'"
+              },
+              "team": {
+                "id": "364"
+              },
+              "scoringPlay": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "Rio Ngumoha"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Goal"
+              },
+              "clock": {
+                "displayValue": "82'"
+              },
+              "team": {
+                "id": "364"
+              },
+              "scoringPlay": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "Víctor Muñoz"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401878759",
+      "date": "2026-11-08T14:00Z",
+      "status": {
+        "type": {
+          "name": "STATUS_FULL_TIME",
+          "state": "post",
+          "completed": true
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "1",
+              "team": {
+                "id": "373",
+                "displayName": "Ipswich Town",
+                "shortDisplayName": "Ipswich",
+                "abbreviation": "IPS",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png"
+              }
+            },
+            {
+              "homeAway": "away",
+              "score": "2",
+              "team": {
+                "id": "349",
+                "displayName": "AFC Bournemouth",
+                "shortDisplayName": "Bournemouth",
+                "abbreviation": "BOU",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
+              }
+            }
+          ],
+          "details": [
+            {
+              "type": {
+                "text": "Goal"
+              },
+              "clock": {
+                "displayValue": "5'"
+              },
+              "team": {
+                "id": "349"
+              },
+              "scoringPlay": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "Evanilson"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "displayValue": "43'"
+              },
+              "team": {
+                "id": "349"
+              },
+              "scoringPlay": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "Adam Smith"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "displayValue": "43'"
+              },
+              "team": {
+                "id": "373"
+              },
+              "scoringPlay": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "Julio Enciso"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "displayValue": "43'"
+              },
+              "team": {
+                "id": "349"
+              },
+              "scoringPlay": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "Marcus Tavernier"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Own Goal"
+              },
+              "clock": {
+                "displayValue": "46'"
+              },
+              "team": {
+                "id": "349"
+              },
+              "scoringPlay": true,
+              "penaltyKick": false,
+              "ownGoal": true,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "Leif Davis"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Penalty - Scored"
+              },
+              "clock": {
+                "displayValue": "73'"
+              },
+              "team": {
+                "id": "373"
+              },
+              "scoringPlay": true,
+              "penaltyKick": true,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "Jack Clarke"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "displayValue": "90'+3'"
+              },
+              "team": {
+                "id": "349"
+              },
+              "scoringPlay": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "António Silva"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "displayValue": "90'+9'"
+              },
+              "team": {
+                "id": "373"
+              },
+              "scoringPlay": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "Zian Flemming"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401879243",
+      "date": "2026-11-08T14:00Z",
+      "status": {
+        "type": {
+          "name": "STATUS_FULL_TIME",
+          "state": "post",
+          "completed": true
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "1",
+              "team": {
+                "id": "384",
+                "displayName": "Crystal Palace",
+                "shortDisplayName": "C Palace",
+                "abbreviation": "CRY",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png"
+              }
+            },
+            {
+              "homeAway": "away",
+              "score": "3",
+              "team": {
+                "id": "364",
+                "displayName": "Liverpool",
+                "shortDisplayName": "Liverpool",
+                "abbreviation": "LIV",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png"
+              }
+            }
+          ],
+          "details": [
+            {
+              "type": {
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "displayValue": "24'"
+              },
+              "team": {
+                "id": "364"
+              },
+              "scoringPlay": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "Ronald Araujo"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Goal - Header"
+              },
+              "clock": {
+                "displayValue": "40'"
+              },
+              "team": {
+                "id": "364"
+              },
+              "scoringPlay": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "Alexis Mac Allister"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Goal"
+              },
+              "clock": {
+                "displayValue": "54'"
+              },
+              "team": {
+                "id": "364"
+              },
+              "scoringPlay": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "Florian Wirtz"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "displayValue": "59'"
+              },
+              "team": {
+                "id": "364"
+              },
+              "scoringPlay": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "Bradley Barcola"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "displayValue": "71'"
+              },
+              "team": {
+                "id": "384"
+              },
+              "scoringPlay": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "Yéremy Pino"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "displayValue": "82'"
+              },
+              "team": {
+                "id": "364"
+              },
+              "scoringPlay": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "Víctor Muñoz"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "displayValue": "82'"
+              },
+              "team": {
+                "id": "384"
+              },
+              "scoringPlay": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "Jefferson Lerma"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "displayValue": "83'"
+              },
+              "team": {
+                "id": "364"
+              },
+              "scoringPlay": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "Alexis Mac Allister"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Goal"
+              },
+              "clock": {
+                "displayValue": "89'"
+              },
+              "team": {
+                "id": "364"
+              },
+              "scoringPlay": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "Alexander Isak"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Penalty - Scored"
+              },
+              "clock": {
+                "displayValue": "90'+5'"
+              },
+              "team": {
+                "id": "384"
+              },
+              "scoringPlay": true,
+              "penaltyKick": true,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "Eddie Nketiah"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401878756",
+      "date": "2026-11-21T15:00Z",
+      "status": {
+        "type": {
+          "name": "STATUS_FULL_TIME",
+          "state": "post",
+          "completed": true
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "0",
+              "team": {
+                "id": "362",
+                "displayName": "Aston Villa",
+                "shortDisplayName": "Aston Villa",
+                "abbreviation": "AVL",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
+              }
+            },
+            {
+              "homeAway": "away",
+              "score": "0",
+              "team": {
+                "id": "366",
+                "displayName": "Sunderland",
+                "shortDisplayName": "Sunderland",
+                "abbreviation": "SUN",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
+              }
+            }
+          ],
+          "details": [
+            {
+              "type": {
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "displayValue": "38'"
+              },
+              "team": {
+                "id": "366"
+              },
+              "scoringPlay": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "Trai Hume"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "displayValue": "54'"
+              },
+              "team": {
+                "id": "362"
+              },
+              "scoringPlay": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "Leon Goretzka"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "displayValue": "66'"
+              },
+              "team": {
+                "id": "362"
+              },
+              "scoringPlay": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "Ian Maatsen"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "displayValue": "85'"
+              },
+              "team": {
+                "id": "366"
+              },
+              "scoringPlay": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "Nilson Angulo"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401879225",
+      "date": "2026-11-27T20:00Z",
+      "status": {
+        "type": {
+          "name": "STATUS_SCHEDULED",
+          "state": "pre",
+          "completed": false
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "0",
+              "team": {
+                "id": "393",
+                "displayName": "Nottingham Forest",
+                "shortDisplayName": "Nottm Forest",
+                "abbreviation": "NFO",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png"
+              }
+            },
+            {
+              "homeAway": "away",
+              "score": "0",
+              "team": {
+                "id": "363",
+                "displayName": "Chelsea",
+                "shortDisplayName": "Chelsea",
+                "abbreviation": "CHE",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png"
+              }
+            }
+          ],
+          "details": []
+        }
+      ]
+    }
+  ]
+}

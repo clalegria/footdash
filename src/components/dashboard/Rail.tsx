@@ -145,13 +145,34 @@ export function ViewRail({ value, onChange }: ViewRailProps) {
   );
 }
 
+/** A ball: a circle with a pentagon in the middle. */
+function BallIcon() {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.8"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <circle cx="12" cy="12" r="9" />
+      <path d="M12 8l3.5 2.5-1.3 4h-4.4l-1.3-4z" />
+    </svg>
+  );
+}
+
 type InterestRailProps = {
   value: InterestFilter;
   onChange: (value: InterestFilter) => void;
+  /** Whether every finished match's goals are open. */
+  goalsOpen: boolean;
+  onToggleGoals: () => void;
 };
 
 /** The left rail's bottom part: three icon buttons choosing which matches the calendar shows. */
-export function InterestRail({ value, onChange }: InterestRailProps) {
+export function InterestRail({ value, onChange, goalsOpen, onToggleGoals }: InterestRailProps) {
   const { t } = useLang();
   const options: Array<{ value: InterestFilter; label: string; icon: ReactNode }> = [
     { value: "all", label: t.interestAll, icon: <AllIcon /> },
@@ -173,6 +194,16 @@ export function InterestRail({ value, onChange }: InterestRailProps) {
           {option.icon}
         </button>
       ))}
+      <button
+        type="button"
+        className="icon-btn rail-btn rail-gap"
+        aria-pressed={goalsOpen}
+        aria-label={goalsOpen ? t.goalsHideAll : t.goalsShowAll}
+        title={goalsOpen ? t.goalsHideAll : t.goalsShowAll}
+        onClick={onToggleGoals}
+      >
+        <BallIcon />
+      </button>
     </fieldset>
   );
 }

@@ -9,11 +9,12 @@
  */
 import { appendFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
-import type { Snapshot } from "../../src/model.js";
+import type { Match, Snapshot } from "../../src/model.js";
 import { loadCompetitions, loadTeams } from "../lib/config.js";
 import { buildCompetitionData } from "./build.js";
+import { applyFetchedGoals, planGoalDetails } from "./goals.js";
 import { mergeWithPrevious, type Outcome } from "./merge.js";
-import { fetchEspnCompetition } from "./providers/espn/index.js";
+import { fetchEspnCompetition, fetchEspnGoalDetails } from "./providers/espn/index.js";
 import { parseSnapshot } from "./snapshotSchema.js";
 import { createTeamResolver } from "./teamIdentity.js";
 import type { CompetitionResult } from "./types.js";
@@ -29,6 +30,26 @@ function readPreviousSnapshot(): Snapshot | null {
   const previous = parseSnapshot(readFileSync(SNAPSHOT_PATH, "utf8"));
   if (previous === null) console.warn("previous dashboard.json is unreadable: ignoring it");
   return previous;
+}
+
+/**
+ * Goals and assists for the finished matches of one competition. Summaries already
+ * read in an earlier run are reused; a failed request leaves the scoreboard's scorers
+ * in place and is tried again next run.
+ */
+async function addGoalDetails(
+  slug: string,
+  competitionId: string,
+  matches: Match[],
+  previous: Snapshot | null,
+): Promise<Match[]> {
+  const previousMatches = previous?.matches.filter((m) => m.competitionId === competitionId) ?? [];
+  const plan = planGoalDetails(matches, previousMatches);
+  const details = await fetchEspnGoalDetails(slug, plan.toFetch);
+  console.log(
+    `${competitionId}: goals fetched ${details.goals.size}, reused ${plan.reused}, failed ${details.failed}`,
+  );
+  return applyFetchedGoals(plan.matches, details.goals);
 }
 
 /** Adds each clash as one line, once: a rerun must not repeat lines. */
@@ -79,6 +100,14 @@ async function main(): Promise<void> {
       const fetched = await fetchEspnCompetition(config, now, futureDays, resolver);
       if (fetched.ok) {
         const data = buildCompetitionData(config, fetched.data, now, windows);
+        if (config.providers.espn !== undefined) {
+          data.matches = await addGoalDetails(
+            config.providers.espn,
+            config.id,
+            data.matches,
+            previous,
+          );
+        }
         results.push({ ok: true, competitionId: config.id, data });
       } else {
         results.push({ ok: false, competitionId: config.id, error: fetched.error });

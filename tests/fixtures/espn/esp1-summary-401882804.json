@@ -1,0 +1,147 @@
+{
+  "header": {
+    "competitions": [
+      {
+        "competitors": [
+          {
+            "homeAway": "home",
+            "id": "83",
+            "score": "3"
+          },
+          {
+            "homeAway": "away",
+            "id": "102",
+            "score": "2"
+          }
+        ]
+      }
+    ]
+  },
+  "keyEvents": [
+    {
+      "id": "55532792",
+      "type": {
+        "text": "Goal"
+      },
+      "text": "Goal! Barcelona 0, Villarreal 1. Tajon Buchanan (Villarreal) right footed shot from outside the box to the bottom right corner.",
+      "clock": {
+        "displayValue": "5'"
+      },
+      "scoringPlay": true,
+      "shootout": false,
+      "team": {
+        "id": "102"
+      },
+      "participants": [
+        {
+          "athlete": {
+            "displayName": "Tajon Buchanan"
+          }
+        }
+      ]
+    },
+    {
+      "id": "55532958",
+      "type": {
+        "text": "Goal"
+      },
+      "text": "Goal! Barcelona 0, Villarreal 2. Tani Oluwaseyi (Villarreal) left footed shot from the left side of the box to the high centre of the goal. Assisted by Alberto Moleiro following a fast break.",
+      "clock": {
+        "displayValue": "7'"
+      },
+      "scoringPlay": true,
+      "shootout": false,
+      "team": {
+        "id": "102"
+      },
+      "participants": [
+        {
+          "athlete": {
+            "displayName": "Tani Oluwaseyi"
+          }
+        },
+        {
+          "athlete": {
+            "displayName": "Alberto Moleiro"
+          }
+        }
+      ]
+    },
+    {
+      "id": "55539394",
+      "type": {
+        "text": "Goal - Header"
+      },
+      "text": "Goal! Barcelona 1, Villarreal 2. Gerard Martín (Barcelona) header from the centre of the box to the top right corner. Assisted by Pedri with a cross following a corner.",
+      "clock": {
+        "displayValue": "57'"
+      },
+      "scoringPlay": true,
+      "shootout": false,
+      "team": {
+        "id": "83"
+      },
+      "participants": [
+        {
+          "athlete": {
+            "displayName": "Gerard Martín"
+          }
+        },
+        {
+          "athlete": {
+            "displayName": "Pedri"
+          }
+        }
+      ]
+    },
+    {
+      "id": "55539809",
+      "type": {
+        "text": "Goal"
+      },
+      "text": "Goal! Barcelona 2, Villarreal 2. Fermín López (Barcelona) left footed shot from the centre of the box to the bottom left corner. Assisted by Lamine Yamal.",
+      "clock": {
+        "displayValue": "61'"
+      },
+      "scoringPlay": true,
+      "shootout": false,
+      "team": {
+        "id": "83"
+      },
+      "participants": [
+        {
+          "athlete": {
+            "displayName": "Fermín López"
+          }
+        },
+        {
+          "athlete": {
+            "displayName": "Lamine Yamal"
+          }
+        }
+      ]
+    },
+    {
+      "id": "55540505",
+      "type": {
+        "text": "Own Goal"
+      },
+      "text": "Own Goal by Pau Navarro, Villarreal. Barcelona 3, Villarreal 2.",
+      "clock": {
+        "displayValue": "67'"
+      },
+      "scoringPlay": true,
+      "shootout": false,
+      "team": {
+        "id": "83"
+      },
+      "participants": [
+        {
+          "athlete": {
+            "displayName": "Pau Navarro"
+          }
+        }
+      ]
+    }
+  ]
+}

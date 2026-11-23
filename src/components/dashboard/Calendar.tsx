@@ -1,10 +1,13 @@
-import { type ReactNode, useState } from "react";
+import { type KeyboardEvent, type ReactNode, useState } from "react";
 import {
   bucketMatches,
   canShiftWindow,
   type DayBucket,
   type DayRange,
+  goalLines,
+  hasGoalDetail,
   type InterestFilter,
+  isGoalDetailOpen,
   matchInterest,
   passesInterestFilter,
   sortByInterest,
@@ -21,15 +24,39 @@ type Lookups = {
   secondary: Set<string>;
 };
 
+/** The goals under a finished match: minute, scorer and assist; away goals are indented. */
+function GoalDetail({ match, notime }: { match: Match; notime: boolean }) {
+  const { lang } = useLang();
+  return (
+    <div className={notime ? "goals notime" : "goals"}>
+      {goalLines(match, lang).map((line) => (
+        <div
+          key={`${line.minute}-${line.side}-${line.scorer}`}
+          className={line.side === "away" ? "g away" : "g"}
+        >
+          <span className="gm">{line.minute}</span>
+          <span className="gs">{line.scorer}</span>
+          {line.assist === undefined ? null : <span className="ga">{` · ${line.assist}`}</span>}
+        </div>
+      ))}
+    </div>
+  );
+}
+
 function MatchLine({
   match,
   lookups,
   pastDay,
+  open,
+  onFlip,
 }: {
   match: Match;
   lookups: Lookups;
   /** On a day before today the kick-off time is noise, so it is left out. */
   pastDay: boolean;
+  /** Whether the goal detail is showing. */
+  open: boolean;
+  onFlip: () => void;
 }) {
   const { t } = useLang();
   const competition = lookups.competitions.get(match.competitionId);
@@ -78,8 +105,24 @@ function MatchLine({
     .filter((part) => part !== undefined && part !== "")
     .join(" · ");
 
-  return (
-    <div className={classes.join(" ")} title={title}>
+  const expandable = hasGoalDetail(match);
+  if (expandable) classes.push("click");
+
+  function onKeyDown(event: KeyboardEvent<HTMLDivElement>) {
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      onFlip();
+    }
+  }
+
+  const line = (
+    <div
+      className={classes.join(" ")}
+      title={title}
+      {...(expandable
+        ? { role: "button", tabIndex: 0, "aria-expanded": open, onClick: onFlip, onKeyDown }
+        : {})}
+    >
       {showLeft ? <span className="t">{left}</span> : null}
       <span className="c">
         {competition !== undefined && hasFlag(competition.flag) ? (
@@ -98,6 +141,15 @@ function MatchLine({
       {/* Phase 3/4: PT channel or highlight link goes here. */}
       <span className="r" />
     </div>
+  );
+  if (!expandable || !open) {
+    return line;
+  }
+  return (
+    <>
+      {line}
+      <GoalDetail match={match} notime={!showLeft} />
+    </>
   );
 }
 
@@ -146,12 +198,18 @@ function DayColumn({
   bucket,
   nowTime,
   lookups,
+  goalsOpen,
+  flippedGoals,
+  onFlipGoals,
   before,
   after,
 }: {
   bucket: DayBucket;
   nowTime: string;
   lookups: Lookups;
+  goalsOpen: boolean;
+  flippedGoals: ReadonlySet<string>;
+  onFlipGoals: (matchId: string) => void;
   /** An arrow shown left of the date (first column). */
   before?: ReactNode;
   /** An arrow shown right of the count (last column). */
@@ -164,7 +222,14 @@ function DayColumn({
       lines.push(<NowMarker key="now" nowTime={nowTime} />);
     }
     lines.push(
-      <MatchLine key={match.id} match={match} lookups={lookups} pastDay={bucket.isPast} />,
+      <MatchLine
+        key={match.id}
+        match={match}
+        lookups={lookups}
+        pastDay={bucket.isPast}
+        open={isGoalDetailOpen(match.id, goalsOpen, flippedGoals)}
+        onFlip={() => onFlipGoals(match.id)}
+      />,
     );
   });
   if (bucket.nowIndex !== null && bucket.nowIndex >= bucket.matches.length) {
@@ -208,6 +273,10 @@ type Props = {
   interestFilter: InterestFilter;
   /** First and last day the snapshot has matches for (before any filter); bounds the arrows. */
   dayRange: DayRange | null;
+  /** Global state of the goal detail, and the matches flipped from it. */
+  goalsOpen: boolean;
+  flippedGoals: ReadonlySet<string>;
+  onFlipGoals: (matchId: string) => void;
 };
 
 /** Seven day columns, today in the middle at first, one line per match; arrows move the window. */
@@ -221,6 +290,9 @@ export function Calendar({
   competitionFilter,
   interestFilter,
   dayRange,
+  goalsOpen,
+  flippedGoals,
+  onFlipGoals,
 }: Props) {
   const { t } = useLang();
   // Days the window is moved from today in the middle; not remembered.
@@ -261,6 +333,9 @@ export function Calendar({
             bucket={bucket}
             nowTime={nowTime}
             lookups={lookups}
+            goalsOpen={goalsOpen}
+            flippedGoals={flippedGoals}
+            onFlipGoals={onFlipGoals}
             before={
               i === 0 ? (
                 <ShiftButton

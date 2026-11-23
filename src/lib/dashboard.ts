@@ -64,6 +64,50 @@ export function surname(playerName: string): string {
   return words.slice(start).join(" ");
 }
 
+// ── Goals ──
+
+/** One row of a match's goal detail, ready to show. */
+export type GoalLine = {
+  minute: string;
+  side: "home" | "away";
+  /** Scorer surname plus a tag for an own goal or a penalty, e.g. "Salah (g.p.)". */
+  scorer: string;
+  /** Assist surname, when the provider gave one. */
+  assist?: string;
+};
+
+/** The goal rows of a match, in match order; empty when there are no goals. */
+export function goalLines(match: Match, lang: Lang): GoalLine[] {
+  const t = DICTIONARY[lang];
+  return (match.goals ?? []).map((goal) => {
+    let scorer = surname(goal.scorer);
+    if (goal.ownGoal) {
+      scorer = `${scorer} ${t.ownGoalTag}`;
+    } else if (goal.penalty) {
+      scorer = `${scorer} ${t.penaltyTag}`;
+    }
+    const line: GoalLine = { minute: goal.minute, side: goal.side, scorer };
+    if (goal.assist !== undefined && goal.assist !== "") {
+      line.assist = surname(goal.assist);
+    }
+    return line;
+  });
+}
+
+/** A finished match with at least one goal has detail to open. */
+export function hasGoalDetail(match: Match): boolean {
+  return match.status === "FINISHED" && (match.goals?.length ?? 0) > 0;
+}
+
+/** Open when the global state says so, unless this match was flipped on its own. */
+export function isGoalDetailOpen(
+  matchId: string,
+  allOpen: boolean,
+  flipped: ReadonlySet<string>,
+): boolean {
+  return allOpen !== flipped.has(matchId);
+}
+
 // ── Calendar ──
 
 export type DayBucket = {

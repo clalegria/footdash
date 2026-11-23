@@ -23,6 +23,13 @@ is the fallback for its 12 competitions when ESPN fails; API-Football only if a 
 - **Goals and assists**: `/statistics` returns **top-50 goals and top-50 assists**
   leaderboards. This is the real assists list football-data lacks.
   Empty for Coupe de France, Taça de Portugal and Euro qualifiers.
+- **Goals of a match**: the scoreboard's `competitions[0].details[]` has every goal
+  (`scoringPlay`, scorer, minute `45'+1'`, `ownGoal`, `penaltyKick`, no assists; shoot-out
+  kicks have `shootout: true`). Assists are only in `/summary?event=<id>` (~450 KB)
+  `keyEvents[]`: `participants[0]` scorer, `[1]` assist, no own-goal/penalty flags (read
+  `type.text`). `team.id` is the side the goal **counts for**, so an own goal names the
+  benefiting team. bel.1, tur.1, gre.1, aut.1 and sco.1 give no assists. One summary request
+  per finished match, made once and reused from the previous snapshot (`goalDetail: "full"`).
 - **Team ids are shared across competitions**: FC Porto is `437` in Liga Portugal,
   Taça de Portugal and the Champions League, with the same display name. One id space
   for every competition removes most of the cross-provider mapping work.

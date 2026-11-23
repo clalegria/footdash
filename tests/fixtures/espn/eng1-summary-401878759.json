@@ -1,0 +1,88 @@
+{
+  "header": {
+    "competitions": [
+      {
+        "competitors": [
+          {
+            "homeAway": "home",
+            "id": "373",
+            "score": "1"
+          },
+          {
+            "homeAway": "away",
+            "id": "349",
+            "score": "2"
+          }
+        ]
+      }
+    ]
+  },
+  "keyEvents": [
+    {
+      "id": "55065278",
+      "type": {
+        "text": "Goal"
+      },
+      "text": "Goal! Ipswich Town 0, Bournemouth 1. Evanilson (Bournemouth) right footed shot from the right side of the six yard box to the bottom left corner.",
+      "clock": {
+        "displayValue": "5'"
+      },
+      "scoringPlay": true,
+      "shootout": false,
+      "team": {
+        "id": "349"
+      },
+      "participants": [
+        {
+          "athlete": {
+            "displayName": "Evanilson"
+          }
+        }
+      ]
+    },
+    {
+      "id": "55075121",
+      "type": {
+        "text": "Own Goal"
+      },
+      "text": "Own Goal by Leif Davis, Ipswich Town. Ipswich Town 0, Bournemouth 2.",
+      "clock": {
+        "displayValue": "46'"
+      },
+      "scoringPlay": true,
+      "shootout": false,
+      "team": {
+        "id": "349"
+      },
+      "participants": [
+        {
+          "athlete": {
+            "displayName": "Leif Davis"
+          }
+        }
+      ]
+    },
+    {
+      "id": "55079671",
+      "type": {
+        "text": "Penalty - Scored"
+      },
+      "text": "Goal! Ipswich Town 1, Bournemouth 2. Jack Clarke (Ipswich Town) converts the penalty with a right footed shot to the bottom right corner.",
+      "clock": {
+        "displayValue": "73'"
+      },
+      "scoringPlay": true,
+      "shootout": false,
+      "team": {
+        "id": "373"
+      },
+      "participants": [
+        {
+          "athlete": {
+            "displayName": "Jack Clarke"
+          }
+        }
+      ]
+    }
+  ]
+}

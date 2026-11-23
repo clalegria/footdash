@@ -1,13 +1,16 @@
 import { describe, expect, it } from "vitest";
+import type { Match } from "../../../../src/model.js";
 import { loadTeams } from "../../../lib/config.js";
 import { createTeamResolver, type TeamResolver } from "../../teamIdentity.js";
 import { loadEspnFixture } from "../../testFixtures.js";
 import {
+  formatMinute,
   LEADERS_TOP_N,
   mapStatus,
   normalizeLeaders,
   normalizeScoreboard,
   normalizeStandings,
+  normalizeSummaryGoals,
   seasonLabel,
   toUtcIso,
 } from "./normalize.js";
@@ -246,5 +249,172 @@ describe("normalizeLeaders", () => {
       ),
     };
     expect(normalizeLeaders(withoutAssists, "liga-portugal", newResolver()).ok).toBe(false);
+  });
+});
+
+describe("formatMinute", () => {
+  it("drops ESPN's apostrophe before the added time", () => {
+    expect(formatMinute("45'+1'")).toBe("45+1'");
+    expect(formatMinute("90'+5'")).toBe("90+5'");
+  });
+  it("leaves a plain minute as it is", () => {
+    expect(formatMinute("13'")).toBe("13'");
+  });
+  it("is null without a minute", () => {
+    expect(formatMinute(undefined)).toBeNull();
+    expect(formatMinute("")).toBeNull();
+  });
+});
+
+describe("goals from the scoreboard", () => {
+  const json = loadEspnFixture("eng1-scoreboard-202611-goals");
+  const result = normalizeScoreboard(json, "premier-league", newResolver());
+  if (!result.ok) throw new Error(result.error);
+  const byId = (id: string) => result.data.matches.find((m) => m.id === id);
+
+  it("gives every finished match goals that add up to its score, marked scorers-only", () => {
+    const finished = result.data.matches.filter((m) => m.status === "FINISHED");
+    expect(finished.length).toBeGreaterThan(0);
+    for (const match of finished) {
+      expect(match.goalDetail).toBe("scorers");
+      expect(match.goals?.filter((g) => g.side === "home")).toHaveLength(match.score?.home ?? -1);
+      expect(match.goals?.filter((g) => g.side === "away")).toHaveLength(match.score?.away ?? -1);
+      for (const goal of match.goals ?? []) expect(goal.assist).toBeUndefined();
+    }
+  });
+
+  it("gives a 0-0 an empty goal list, and a scheduled match none at all", () => {
+    const goalless = result.data.matches.filter(
+      (m) => m.status === "FINISHED" && m.score?.home === 0 && m.score.away === 0,
+    );
+    expect(goalless.length).toBeGreaterThan(0);
+    for (const match of goalless) expect(match.goals).toEqual([]);
+    for (const match of result.data.matches.filter((m) => m.status === "SCHEDULED")) {
+      expect(match.goals).toBeUndefined();
+      expect(match.goalDetail).toBeUndefined();
+    }
+  });
+
+  it("credits an own goal to the benefiting side and flags penalties", () => {
+    // Ipswich 1-2 Bournemouth: Leif Davis (Ipswich) own goal 46', Jack Clarke penalty 73'.
+    const goals = byId("espn-401878759")?.goals;
+    expect(goals?.map((g) => [g.minute, g.side, g.scorer, g.ownGoal, g.penalty])).toEqual([
+      ["5'", "away", "Evanilson", false, false],
+      ["46'", "away", "Leif Davis", true, false],
+      ["73'", "home", "Jack Clarke", false, true],
+    ]);
+  });
+
+  it("writes added time as 90+5'", () => {
+    const goals = byId("espn-401879243")?.goals ?? [];
+    expect(goals.map((g) => g.minute)).toContain("90+5'");
+  });
+
+  it("leaves a match without goals when a goal is not the score's (better none than wrong)", () => {
+    const broken = structuredClone(json) as {
+      events: { competitions: { details: unknown[] }[] }[];
+    };
+    // Drop the last detail of the first event: one goal short of its score.
+    broken.events[0]?.competitions[0]?.details.pop();
+    const board = normalizeScoreboard(broken, "premier-league", newResolver());
+    if (!board.ok) throw new Error(board.error);
+    expect(board.data.matches[0]?.goals).toBeUndefined();
+    expect(board.data.matches[0]?.goalDetail).toBeUndefined();
+  });
+
+  it("ignores penalty shoot-out kicks", () => {
+    const withShootout = structuredClone(json) as {
+      events: { competitions: { details: unknown[] }[] }[];
+    };
+    withShootout.events[0]?.competitions[0]?.details.push({
+      type: { text: "Penalty - Scored" },
+      clock: { displayValue: "120'" },
+      team: { id: "364" },
+      scoringPlay: true,
+      penaltyKick: true,
+      ownGoal: false,
+      shootout: true,
+      athletesInvolved: [{ displayName: "Somebody" }],
+    });
+    const board = normalizeScoreboard(withShootout, "premier-league", newResolver());
+    if (!board.ok) throw new Error(board.error);
+    expect(board.data.matches[0]?.goals).toEqual(result.data.matches[0]?.goals);
+  });
+});
+
+describe("normalizeSummaryGoals", () => {
+  const scoreboard = normalizeScoreboard(
+    loadEspnFixture("eng1-scoreboard-202611-goals"),
+    "premier-league",
+    newResolver(),
+  );
+  if (!scoreboard.ok) throw new Error(scoreboard.error);
+  const matchOf = (id: string): Match => {
+    const match = scoreboard.data.matches.find((m) => m.id === id);
+    if (match === undefined) throw new Error(`no ${id} in the fixture`);
+    return match;
+  };
+
+  it("reads scorers and assists", () => {
+    // Liverpool 4-0 Manchester United.
+    const result = normalizeSummaryGoals(
+      loadEspnFixture("eng1-summary-401878755"),
+      matchOf("espn-401878755"),
+    );
+    if (!result.ok) throw new Error(result.error);
+    expect(result.data.map((g) => [g.minute, g.side, g.scorer, g.assist])).toEqual([
+      ["10'", "home", "Dominik Szoboszlai", undefined],
+      ["13'", "home", "Florian Wirtz", "Rio Ngumoha"],
+      ["66'", "home", "Rio Ngumoha", "Bradley Barcola"],
+      ["82'", "home", "Víctor Muñoz", "Florian Wirtz"],
+    ]);
+  });
+
+  it("flags own goals and penalties from the event type, and gives an own goal no assist", () => {
+    const result = normalizeSummaryGoals(
+      loadEspnFixture("eng1-summary-401878759"),
+      matchOf("espn-401878759"),
+    );
+    if (!result.ok) throw new Error(result.error);
+    expect(result.data.map((g) => [g.scorer, g.side, g.ownGoal, g.penalty])).toEqual([
+      ["Evanilson", "away", false, false],
+      ["Leif Davis", "away", true, false],
+      ["Jack Clarke", "home", false, true],
+    ]);
+    for (const goal of result.data) expect(goal.assist).toBeUndefined();
+  });
+
+  it("credits La Liga's own goal to the benefiting side (Barcelona 3-2 Villarreal)", () => {
+    const match: Match = {
+      ...matchOf("espn-401878755"),
+      id: "espn-401882804",
+      score: { home: 3, away: 2 },
+    };
+    const result = normalizeSummaryGoals(loadEspnFixture("esp1-summary-401882804"), match);
+    if (!result.ok) throw new Error(result.error);
+    const own = result.data.find((g) => g.ownGoal);
+    expect(own).toMatchObject({ minute: "67'", side: "home", scorer: "Pau Navarro" });
+    expect(result.data.filter((g) => g.side === "home")).toHaveLength(3);
+  });
+
+  it("works without assists (leagues where ESPN gives only the scorer)", () => {
+    const json = structuredClone(loadEspnFixture("eng1-summary-401878755")) as {
+      keyEvents: { participants: unknown[] }[];
+    };
+    for (const event of json.keyEvents) event.participants = event.participants.slice(0, 1);
+    const result = normalizeSummaryGoals(json, matchOf("espn-401878755"));
+    if (!result.ok) throw new Error(result.error);
+    expect(result.data).toHaveLength(4);
+    for (const goal of result.data) expect(goal.assist).toBeUndefined();
+  });
+
+  it("fails when the goals do not add up to the score, so the caller keeps its own", () => {
+    const wrongScore: Match = { ...matchOf("espn-401878755"), score: { home: 5, away: 0 } };
+    const result = normalizeSummaryGoals(loadEspnFixture("eng1-summary-401878755"), wrongScore);
+    expect(result.ok).toBe(false);
+  });
+
+  it("fails on JSON that is not a summary", () => {
+    expect(normalizeSummaryGoals({}, matchOf("espn-401878755")).ok).toBe(false);
   });
 });

@@ -3,14 +3,20 @@
  * Per competition it fetches the scoreboard for every month from the season's
  * start (so form can be computed), the standings and the leaders, validates each
  * response and hands back the canonical model. Any failure comes back as a value.
+ * A second function reads match summaries for the goals and assists of finished matches.
  */
-import type { Match } from "../../../../src/model.js";
+import type { Goal, Match } from "../../../../src/model.js";
 import type { CompetitionConfig } from "../../../lib/config.js";
 import { httpGet, parseJson, sleep } from "../../../probe/http.js";
 import { monthOf, monthsToFetch } from "../../months.js";
 import { type TeamResolver, uniqueTeams } from "../../teamIdentity.js";
 import type { Parsed, ProviderCompetition } from "../../types.js";
-import { normalizeLeaders, normalizeScoreboard, normalizeStandings } from "./normalize.js";
+import {
+  normalizeLeaders,
+  normalizeScoreboard,
+  normalizeStandings,
+  normalizeSummaryGoals,
+} from "./normalize.js";
 
 const SITE = "https://site.api.espn.com/apis/site/v2/sports/soccer";
 const STANDINGS = "https://site.api.espn.com/apis/v2/sports/soccer";
@@ -90,4 +96,33 @@ export async function fetchEspnCompetition(
       teams: uniqueTeams([...standings.data.teams, ...matchTeams, ...leaders.data.teams]),
     },
   };
+}
+
+/** What `fetchEspnGoalDetails` brings back: goals by match id, and how many matches failed. */
+export type GoalDetails = { goals: Map<string, Goal[]>; failed: number };
+
+/**
+ * One summary request per match (~450 KB each) for goals with assists. A match whose
+ * request, JSON or goals fail is left out of `goals` and counted in `failed`: the
+ * caller keeps what it had and the next run tries again. Never throws.
+ */
+export async function fetchEspnGoalDetails(slug: string, matches: Match[]): Promise<GoalDetails> {
+  const goals = new Map<string, Goal[]>();
+  let failed = 0;
+  for (const match of matches) {
+    try {
+      const eventId = match.id.replace(/^espn-/, "");
+      const response = await getJson(`${SITE}/${slug}/summary?event=${eventId}`);
+      if (!response.ok) {
+        failed += 1;
+        continue;
+      }
+      const normalized = normalizeSummaryGoals(response.data, match);
+      if (normalized.ok) goals.set(match.id, normalized.data);
+      else failed += 1;
+    } catch {
+      failed += 1;
+    }
+  }
+  return { goals, failed };
 }

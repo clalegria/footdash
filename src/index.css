@@ -134,6 +134,9 @@ button {
 .rail-bottom {
   grid-area: rail-bottom;
 }
+.rail-gap {
+  margin-top: 6px;
+}
 .rail-btn[aria-pressed="true"] {
   color: var(--color-primary-foreground);
   background: var(--color-primary);
@@ -768,6 +771,47 @@ button {
   box-shadow: inset 2px 0 0 var(--color-muted-foreground);
 }
 .m.i0 .n {
+  color: var(--color-subtle);
+}
+/* A finished match with goals opens its detail on click. */
+.m.click {
+  cursor: pointer;
+}
+.m.click:hover {
+  background: var(--color-row-alt);
+}
+.m.click:focus-visible {
+  outline: 1px solid var(--color-primary);
+  outline-offset: -1px;
+}
+.goals {
+  margin: 1px 0 3px 4px;
+  padding: 1px 4px 1px 53px;
+  border-left: 2px solid var(--color-primary);
+  font-size: 9.5px;
+  line-height: 12px;
+  white-space: nowrap;
+}
+.goals.notime {
+  padding-left: 19px;
+}
+.goals .g {
+  display: flex;
+  gap: 4px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.goals .g.away {
+  padding-left: 24px;
+}
+.goals .gm {
+  flex: none;
+  width: 26px;
+  text-align: right;
+  font-family: var(--font-mono);
+  color: var(--color-subtle);
+}
+.goals .ga {
   color: var(--color-subtle);
 }
 .interest {

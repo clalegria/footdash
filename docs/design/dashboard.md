@@ -25,6 +25,10 @@ https://claude.ai/artifact/5Jwv5ouwc2r1HKWSTwM1At (sample data, frozen at Sun 22
   clears the other). A chosen team shows all its matches in the snapshot window, ignoring
   the all / main / main+secondary filter and the secondary-view rule; the arrows still stop
   at the snapshot's first and last day. The team's row is highlighted in every table it is in.
+- DECIDED (2026-11-23): a finished match with goals opens a block under it (minute, scorer
+  surname with a.g./g.p. tags, assist; away goals indented) on click, Enter or Space. The ball
+  button in the left rail opens or closes all of them (remembered); single clicks flip one
+  relative to that and are cleared by the button. 0-0 or no goals: not clickable.
 - DECIDED (2026-11-23): the tables area has three views, switched from the top of the left
   rail and remembered: **main clubs** (Tier A by default), **secondary clubs** (UEL and
   UECL as full columns, then Tier B as mini cards: top 5, one scorer, one assister,

@@ -27,6 +27,28 @@ const competitorSchema = z.object({
   team: espnTeamSchema,
 });
 
+/**
+ * One entry of a scoreboard event's `details` (goals and cards). Everything is
+ * optional so an odd card entry never fails the whole scoreboard.
+ */
+const detailSchema = z.object({
+  scoringPlay: z.boolean().optional(),
+  /** "Goal", "Goal - Header", "Penalty - Scored", "Own Goal", ... */
+  type: z.object({ text: z.string().optional() }).optional(),
+  /** "13'", "45'+1'" */
+  clock: z.object({ displayValue: z.string().optional() }).optional(),
+  /** The side the goal counts for: for an own goal, the team that benefited. */
+  team: z.object({ id: z.string().optional() }).optional(),
+  ownGoal: z.boolean().optional(),
+  penaltyKick: z.boolean().optional(),
+  /** True for a penalty shoot-out kick, which is not a goal of the match. */
+  shootout: z.boolean().optional(),
+  /** The scorer first; the scoreboard has no assists. */
+  athletesInvolved: z.array(z.object({ displayName: z.string().optional() })).optional(),
+});
+
+export type EspnDetail = z.infer<typeof detailSchema>;
+
 const eventSchema = z.object({
   id: z.string(),
   /** "2026-11-01T15:30Z": no seconds. */
@@ -34,7 +56,14 @@ const eventSchema = z.object({
   status: z.object({
     type: z.object({ name: z.string(), state: z.string(), completed: z.boolean() }),
   }),
-  competitions: z.array(z.object({ competitors: z.array(competitorSchema) })).min(1),
+  competitions: z
+    .array(
+      z.object({
+        competitors: z.array(competitorSchema),
+        details: z.array(detailSchema).optional(),
+      }),
+    )
+    .min(1),
 });
 
 export type EspnEvent = z.infer<typeof eventSchema>;
@@ -82,6 +111,37 @@ const leaderSchema = z.object({
 
 export const statisticsSchema = z.object({
   stats: z.array(z.object({ name: z.string(), leaders: z.array(leaderSchema) })),
+});
+
+/**
+ * The match summary, for a finished match's goals with assists. Same `scoringPlay`
+ * entries as the scoreboard's details, but in `keyEvents`, and with
+ * `participants` (scorer first, the assist second when ESPN has it).
+ */
+export const summarySchema = z.object({
+  header: z.object({
+    competitions: z
+      .array(
+        z.object({
+          competitors: z.array(z.object({ homeAway: z.enum(["home", "away"]), id: z.string() })),
+        }),
+      )
+      .min(1),
+  }),
+  keyEvents: z
+    .array(
+      z.object({
+        scoringPlay: z.boolean().optional(),
+        type: z.object({ text: z.string().optional() }).optional(),
+        clock: z.object({ displayValue: z.string().optional() }).optional(),
+        team: z.object({ id: z.string().optional() }).optional(),
+        shootout: z.boolean().optional(),
+        participants: z
+          .array(z.object({ athlete: z.object({ displayName: z.string().optional() }).optional() }))
+          .optional(),
+      }),
+    )
+    .default([]),
 });
 
 /** The first few problems of a failed parse, on one line, for the log. */

@@ -8,6 +8,7 @@ import { InterestRail, ViewRail } from "../components/dashboard/Rail.js";
 import { Header } from "../components/Header.js";
 import { useLang } from "../components/LangProvider.js";
 import { type InterestFilter, matchDayRange, teamMatches } from "../lib/dashboard.js";
+import { readGoalsOpen, saveGoalsOpen } from "../lib/goalsToggle.js";
 import { readInterestFilter, saveInterestFilter } from "../lib/interestFilter.js";
 import { loadSnapshot } from "../lib/snapshot.js";
 import { readCompact, saveCompact } from "../lib/tableMode.js";
@@ -55,6 +56,28 @@ function Dashboard() {
   function chooseInterest(value: InterestFilter) {
     setInterestFilter(value);
     saveInterestFilter(value);
+  }
+
+  // Goal detail of finished matches: all open or all closed (remembered), and the matches
+  // flipped from that on their own (not remembered; the rail button clears them).
+  const [goalsOpen, setGoalsOpen] = useState<boolean>(readGoalsOpen);
+  const [flippedGoals, setFlippedGoals] = useState<ReadonlySet<string>>(new Set());
+
+  function toggleGoals() {
+    const next = !goalsOpen;
+    setGoalsOpen(next);
+    saveGoalsOpen(next);
+    setFlippedGoals(new Set());
+  }
+
+  function flipGoals(matchId: string) {
+    const next = new Set(flippedGoals);
+    if (next.has(matchId)) {
+      next.delete(matchId);
+    } else {
+      next.add(matchId);
+    }
+    setFlippedGoals(next);
   }
 
   function toggleCompact() {
@@ -255,7 +278,12 @@ function Dashboard() {
           <span aria-hidden="true">{" ✕"}</span>
         </button>
       )}
-      <InterestRail value={interestFilter} onChange={chooseInterest} />
+      <InterestRail
+        value={interestFilter}
+        onChange={chooseInterest}
+        goalsOpen={goalsOpen}
+        onToggleGoals={toggleGoals}
+      />
       <div className="lower">
         <Calendar
           matches={shownMatches}
@@ -267,6 +295,9 @@ function Dashboard() {
           competitionFilter={teamId === null ? filterId : null}
           interestFilter={teamId === null ? interestFilter : "all"}
           dayRange={dayRange}
+          goalsOpen={goalsOpen}
+          flippedGoals={flippedGoals}
+          onFlipGoals={flipGoals}
         />
       </div>
       <Footer sources={snapshot.sources} generatedUtc={snapshot.generatedUtc} now={now} />

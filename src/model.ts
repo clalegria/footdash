@@ -88,6 +88,26 @@ export type Match = {
   importance: number;
   /** Which provider this match came from, e.g. "football-data". */
   source: string;
+  /** A finished match's goals, in match order; absent when the provider gave none. */
+  goals?: Goal[];
+  /**
+   * How far `goals` was filled: "scorers" from the scoreboard only (no assists yet),
+   * "full" once the match summary was read (assists where the provider has them).
+   */
+  goalDetail?: "scorers" | "full";
+};
+
+/** One goal of a finished match. */
+export type Goal = {
+  /** As shown, e.g. "13'" or "45+1'". */
+  minute: string;
+  /** The side the goal counts for (an own goal counts for the other team). */
+  side: "home" | "away";
+  /** Full name, as the provider gives it; the UI shortens it to a surname. */
+  scorer: string;
+  assist?: string;
+  ownGoal: boolean;
+  penalty: boolean;
 };
 
 export type ResultLetter = "W" | "D" | "L";

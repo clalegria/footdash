@@ -16,6 +16,15 @@ const scoreSchema = z.object({
   pens: z.object({ home: z.number(), away: z.number() }).optional(),
 });
 
+const goalSchema = z.object({
+  minute: z.string(),
+  side: z.enum(["home", "away"]),
+  scorer: z.string(),
+  assist: z.string().optional(),
+  ownGoal: z.boolean(),
+  penalty: z.boolean(),
+});
+
 const matchSchema = z.object({
   id: z.string(),
   competitionId: z.string(),
@@ -32,6 +41,8 @@ const matchSchema = z.object({
   highlight: z.object({ url: z.string(), title: z.string(), channel: z.string() }).optional(),
   importance: z.number(),
   source: z.string(),
+  goals: z.array(goalSchema).optional(),
+  goalDetail: z.enum(["scorers", "full"]).optional(),
 });
 
 const standingRowSchema = z.object({

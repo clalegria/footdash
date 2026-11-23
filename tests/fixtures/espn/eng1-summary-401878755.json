@@ -1,0 +1,125 @@
+{
+  "header": {
+    "competitions": [
+      {
+        "competitors": [
+          {
+            "homeAway": "home",
+            "id": "364",
+            "score": "4"
+          },
+          {
+            "homeAway": "away",
+            "id": "360",
+            "score": "0"
+          }
+        ]
+      }
+    ]
+  },
+  "keyEvents": [
+    {
+      "id": "55555679",
+      "type": {
+        "text": "Goal - Free-kick"
+      },
+      "text": "Goal! Liverpool 1, Manchester United 0. Dominik Szoboszlai (Liverpool) from a free kick with a right footed shot to the bottom left corner.",
+      "clock": {
+        "displayValue": "10'"
+      },
+      "scoringPlay": true,
+      "shootout": false,
+      "team": {
+        "id": "364"
+      },
+      "participants": [
+        {
+          "athlete": {
+            "displayName": "Dominik Szoboszlai"
+          }
+        }
+      ]
+    },
+    {
+      "id": "55555852",
+      "type": {
+        "text": "Goal"
+      },
+      "text": "Goal! Liverpool 2, Manchester United 0. Florian Wirtz (Liverpool) left footed shot from very close range to the high centre of the goal. Assisted by Rio Ngumoha.",
+      "clock": {
+        "displayValue": "13'"
+      },
+      "scoringPlay": true,
+      "shootout": false,
+      "team": {
+        "id": "364"
+      },
+      "participants": [
+        {
+          "athlete": {
+            "displayName": "Florian Wirtz"
+          }
+        },
+        {
+          "athlete": {
+            "displayName": "Rio Ngumoha"
+          }
+        }
+      ]
+    },
+    {
+      "id": "55561168",
+      "type": {
+        "text": "Goal"
+      },
+      "text": "Goal! Liverpool 3, Manchester United 0. Rio Ngumoha (Liverpool) right footed shot from the centre of the box to the centre of the goal. Assisted by Bradley Barcola following a fast break.",
+      "clock": {
+        "displayValue": "66'"
+      },
+      "scoringPlay": true,
+      "shootout": false,
+      "team": {
+        "id": "364"
+      },
+      "participants": [
+        {
+          "athlete": {
+            "displayName": "Rio Ngumoha"
+          }
+        },
+        {
+          "athlete": {
+            "displayName": "Bradley Barcola"
+          }
+        }
+      ]
+    },
+    {
+      "id": "55562205",
+      "type": {
+        "text": "Goal"
+      },
+      "text": "Goal! Liverpool 4, Manchester United 0. Víctor Muñoz (Liverpool) right footed shot from the centre of the box to the top right corner. Assisted by Florian Wirtz with a through ball.",
+      "clock": {
+        "displayValue": "82'"
+      },
+      "scoringPlay": true,
+      "shootout": false,
+      "team": {
+        "id": "364"
+      },
+      "participants": [
+        {
+          "athlete": {
+            "displayName": "Víctor Muñoz"
+          }
+        },
+        {
+          "athlete": {
+            "displayName": "Florian Wirtz"
+          }
+        }
+      ]
+    }
+  ]
+}

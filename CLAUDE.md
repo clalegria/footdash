@@ -10,7 +10,8 @@ competitions, at `footdash.clalegria.dev`. One user: Cláudio (`clalegria`).
 - **Static snapshot site**: a GitHub Actions cron ingests providers into committed JSON
   (`public/data/`, `data/history/`); Cloudflare serves it behind Cloudflare Access. No
   server, no database: git is the database. Design: `docs/design/product.md`.
-- **Out of scope**: live scores, player/squad/transfer data, match stats, betting, accounts.
+- **Out of scope**: live scores, player/squad/transfer data, match stats (beyond a finished
+  match's scorers and assists), betting, accounts.
   Link out to Zerozero or Transfermarkt instead.
 
 ## Commands
