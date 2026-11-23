@@ -1,5 +1,12 @@
 import { describe, expect, it } from "vitest";
-import { loadCompetitions, loadHighlightChannels, loadTeams } from "./config.js";
+import {
+  loadBroadcastersAbroad,
+  loadBroadcastersPt,
+  loadCompetitions,
+  loadHighlightChannels,
+  loadTeams,
+  loadTvOverrides,
+} from "./config.js";
 
 // These read the real files in config/, so a bad edit there fails `pnpm test`
 // (and CI) before it can break an ingest run.
@@ -55,6 +62,24 @@ describe("config files", () => {
     }
     expect(file.week_window_days.past).toBeGreaterThan(0);
     expect(file.week_window_days.future).toBeGreaterThan(0);
+  });
+
+  it("the TV files are valid and name only known competitions and teams", () => {
+    const competitions = new Set(loadCompetitions().competitions.map((c) => c.id));
+    const teams = new Set(Object.keys(loadTeams().teams));
+    const maps = [
+      loadBroadcastersPt().competitions,
+      ...Object.values(loadBroadcastersAbroad().countries),
+    ];
+    for (const map of maps) {
+      for (const [competitionId, entry] of Object.entries(map)) {
+        expect(competitions, competitionId).toContain(competitionId);
+        for (const exception of entry.exceptions) {
+          expect(teams, `${competitionId} → ${exception.team}`).toContain(exception.team);
+        }
+      }
+    }
+    expect(loadTvOverrides().overrides).toBeDefined();
   });
 
   it("no two teams share an ESPN id", () => {

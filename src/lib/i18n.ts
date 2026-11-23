@@ -3,7 +3,7 @@
  * hold a literal label: they read `DICTIONARY[lang]`. Dates and times follow the
  * language through src/lib/time.ts.
  */
-import type { MatchStatus, ResultLetter } from "../model.js";
+import type { MatchStatus, ResultLetter, TvCountry } from "../model.js";
 
 export type Lang = "pt" | "en";
 
@@ -64,6 +64,10 @@ export type Dictionary = {
   /** Tags after a scorer's name. */
   ownGoalTag: string;
   penaltyTag: string;
+  /** TV channels: country names, the mark for a rights-map guess, the opened panel. */
+  tvCountry: Record<"pt" | TvCountry, string>;
+  tvLikely: string;
+  tvPanel: string;
   settings: string;
   teamsSection: string;
   tierMain: string;
@@ -143,6 +147,9 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     goalsHideAll: "Esconder golos",
     ownGoalTag: "(a.g.)",
     penaltyTag: "(g.p.)",
+    tvCountry: { pt: "Portugal", gb: "Reino Unido", es: "Espanha", us: "EUA" },
+    tvLikely: "provável",
+    tvPanel: "Canais de televisão",
     settings: "Definições",
     teamsSection: "Equipas",
     tierMain: "Principal",
@@ -219,6 +226,9 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     goalsHideAll: "Hide goals",
     ownGoalTag: "(o.g.)",
     penaltyTag: "(pen.)",
+    tvCountry: { pt: "Portugal", gb: "UK", es: "Spain", us: "US" },
+    tvLikely: "likely",
+    tvPanel: "TV channels",
     settings: "Settings",
     teamsSection: "Teams",
     tierMain: "Main",

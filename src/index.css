@@ -678,7 +678,8 @@ button {
 
 .m {
   display: grid;
-  grid-template-columns: 31px 18px minmax(0, 1fr) 20px;
+  /* Last column: the TV channel, up to 30px, ellipsis beyond; the names give way first. */
+  grid-template-columns: 31px 18px minmax(0, 1fr) fit-content(30px);
   gap: 3px;
   align-items: center;
   height: 16px;
@@ -705,10 +706,10 @@ button {
 /* "a decorrer" replaces the score, so the first column grows to fit it. */
 /* A day before today: no kick-off column. */
 .m.notime {
-  grid-template-columns: 18px minmax(0, 1fr) 20px;
+  grid-template-columns: 18px minmax(0, 1fr) fit-content(30px);
 }
 .m.live {
-  grid-template-columns: auto 18px minmax(0, 1fr) 20px;
+  grid-template-columns: auto 18px minmax(0, 1fr) fit-content(30px);
 }
 .m .c {
   font-family: var(--font-mono);
@@ -720,6 +721,8 @@ button {
   text-overflow: ellipsis;
 }
 .m .r {
+  overflow: hidden;
+  text-overflow: ellipsis;
   text-align: right;
   font-family: var(--font-mono);
   font-size: 9.5px;
@@ -812,6 +815,33 @@ button {
   color: var(--color-subtle);
 }
 .goals .ga {
+  color: var(--color-subtle);
+}
+/* The TV panel of a match still to be played: one row per country. */
+.tv {
+  list-style: none;
+  margin: 1px 0 3px 4px;
+  padding: 1px 4px 1px 53px;
+  border-left: 2px solid var(--color-primary);
+  font-size: 9.5px;
+  line-height: 12px;
+  white-space: nowrap;
+}
+.tv.notime {
+  padding-left: 19px;
+}
+.tv .tv-row {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.tv .tv-row .flag {
+  flex: none;
+}
+.tv .tv-row.likely {
+  font-style: italic;
   color: var(--color-subtle);
 }
 .interest {

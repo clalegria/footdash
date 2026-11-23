@@ -25,6 +25,9 @@ Node scripts (run with `tsx`) that fetch providers and write the snapshot the UI
   unresolved or ambiguous name to `docs/unmatched-teams.md`; never fuzzy-match silently.
 - **Form is computed from matches** (`form.ts`), so ESPN is fetched month by month from the
   season start; never read a provider's `form` field.
+- **TV** (`tv.ts`, run on every match of the snapshot, carried-over ones too): PT is
+  `tv-overrides.yaml` (confirmed) → `broadcasters-pt.yaml` (likely) → none; UK/ES/US is the
+  provider's own listing (confirmed; ESPN's are US-only) → `broadcasters-abroad.yaml` (likely).
 - **Idempotent**: a rerun the same day overwrites that day's `data/history/` snapshot.
 - **Timestamps are UTC ISO strings**; local time exists only in the UI.
 - **Keys** come from the environment (`.env` locally, Actions secrets in CI). Never log

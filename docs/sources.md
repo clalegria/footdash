@@ -44,7 +44,8 @@ is the fallback for its 12 competitions when ESPN fails; API-Football only if a 
   round or matchday on events.
 - **Standings stats**: `gamesPlayed wins ties losses pointsFor pointsAgainst
   pointDifferential points rank`. **Leaders**: the team is on `athlete.team` (no short name).
-- `broadcasts` lists US channels (NBCSN, Peacock), as expected: not usable for PT TV.
+- `broadcasts` are US-only (`[{market, names}]`, e.g. "USA Net"); used as the US channel.
+  Another `region` returns none.
 - **Risk**: unofficial and undocumented; the range format already broke. Validate with
   zod and keep the last good snapshot on failure.
 

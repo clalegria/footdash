@@ -74,10 +74,55 @@ const teamsFileSchema = z.object({
   ),
 });
 
+/** A rights entry: the channels for a competition, with per-team exceptions. */
+const rightsEntrySchema = z.object({
+  channels: z.array(z.string()),
+  exceptions: z
+    .array(
+      z.object({
+        /** Canonical team slug. */
+        team: z.string(),
+        /** Only when this team is at home / away; neither flag = either side. */
+        home: z.boolean().optional(),
+        away: z.boolean().optional(),
+        channels: z.array(z.string()),
+      }),
+    )
+    .default([]),
+});
+
+const rightsMapSchema = z.record(z.string(), rightsEntrySchema);
+
+const broadcastersPtFileSchema = z.object({
+  season: z.string(),
+  competitions: rightsMapSchema,
+  /** Not used yet: national teams (tier N) are not ingested. */
+  national_teams: z.record(z.string(), z.object({ channels: z.array(z.string()) })).default({}),
+});
+
+const broadcastersAbroadFileSchema = z.object({
+  season: z.string(),
+  countries: z.object({
+    gb: rightsMapSchema.default({}),
+    es: rightsMapSchema.default({}),
+    us: rightsMapSchema.default({}),
+  }),
+});
+
+const tvOverridesFileSchema = z.object({
+  /** Canonical match id → the confirmed PT channels. */
+  overrides: z.record(z.string(), z.array(z.string())),
+});
+
 export type CompetitionConfig = z.infer<typeof competitionSchema>;
 export type CompetitionsFile = z.infer<typeof competitionsFileSchema>;
 export type HighlightChannelsFile = z.infer<typeof highlightChannelsFileSchema>;
 export type TeamsFile = z.infer<typeof teamsFileSchema>;
+export type RightsEntry = z.infer<typeof rightsEntrySchema>;
+export type RightsMap = z.infer<typeof rightsMapSchema>;
+export type BroadcastersPtFile = z.infer<typeof broadcastersPtFileSchema>;
+export type BroadcastersAbroadFile = z.infer<typeof broadcastersAbroadFileSchema>;
+export type TvOverridesFile = z.infer<typeof tvOverridesFileSchema>;
 
 function loadYaml<T>(fileName: string, schema: z.ZodType<T>): T {
   const text = readFileSync(join(CONFIG_DIR, fileName), "utf8");
@@ -98,4 +143,16 @@ export function loadHighlightChannels(): HighlightChannelsFile {
 
 export function loadTeams(): TeamsFile {
   return loadYaml("teams.yaml", teamsFileSchema);
+}
+
+export function loadBroadcastersPt(): BroadcastersPtFile {
+  return loadYaml("broadcasters-pt.yaml", broadcastersPtFileSchema);
+}
+
+export function loadBroadcastersAbroad(): BroadcastersAbroadFile {
+  return loadYaml("broadcasters-abroad.yaml", broadcastersAbroadFileSchema);
+}
+
+export function loadTvOverrides(): TvOverridesFile {
+  return loadYaml("tv-overrides.yaml", tvOverridesFileSchema);
 }

@@ -19,6 +19,17 @@ function newResolver(): TeamResolver {
   return createTeamResolver(loadTeams().teams);
 }
 
+/** The Primeira Liga fixture, with the given broadcasts set on its first event. */
+function scoreboardWithFirstEvent(broadcasts: unknown[]): { json: unknown } {
+  const json = structuredClone(loadEspnFixture("por1-scoreboard-202611")) as {
+    events: { competitions: { broadcasts?: unknown[] }[] }[];
+  };
+  const competition = json.events[0]?.competitions[0];
+  if (competition === undefined) throw new Error("fixture has no event");
+  competition.broadcasts = broadcasts;
+  return { json };
+}
+
 describe("toUtcIso", () => {
   it("adds the seconds ESPN leaves out", () => {
     expect(toUtcIso("2026-11-01T15:30Z")).toBe("2026-11-01T15:30:00Z");
@@ -152,6 +163,25 @@ describe("normalizeScoreboard", () => {
     const ucl = normalizeScoreboard(loadEspnFixture("ucl-scoreboard-202611"), "x", newResolver());
     if (!ucl.ok) throw new Error(ucl.error);
     expect(ucl.data.season).toBe("2026-27");
+  });
+
+  it("reads ESPN's US broadcasts as the confirmed US channel, once per name", () => {
+    const { json } = scoreboardWithFirstEvent([
+      { market: "national", names: ["USA Net", "Peacock"] },
+      { market: "national", names: ["USA Net"] },
+    ]);
+    const result = normalizeScoreboard(json, "x", newResolver());
+    if (!result.ok) throw new Error(result.error);
+    expect(result.data.matches[0]?.tvAbroad).toEqual([
+      { country: "us", channels: ["USA Net", "Peacock"], confidence: "confirmed" },
+    ]);
+  });
+
+  it("leaves tvAbroad out when ESPN lists no broadcast", () => {
+    const { json } = scoreboardWithFirstEvent([]);
+    const result = normalizeScoreboard(json, "x", newResolver());
+    if (!result.ok) throw new Error(result.error);
+    expect(result.data.matches[0]?.tvAbroad).toBeUndefined();
   });
 
   it("fails, without throwing, on a response of the wrong shape", () => {

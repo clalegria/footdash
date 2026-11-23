@@ -2,18 +2,23 @@ import { type KeyboardEvent, type ReactNode, useState } from "react";
 import {
   bucketMatches,
   canShiftWindow,
+  channelsText,
   type DayBucket,
   type DayRange,
   goalLines,
   hasGoalDetail,
+  hasTvDetail,
   type InterestFilter,
-  isGoalDetailOpen,
+  isMatchDetailOpen,
   matchInterest,
   passesInterestFilter,
+  shortChannels,
+  showsTvSlot,
   sortByInterest,
+  tvTitle,
 } from "../../lib/dashboard.js";
 import { formatDayKey, formatKickoffTime } from "../../lib/time.js";
-import type { Competition, Match, Team } from "../../model.js";
+import type { Competition, Match, Team, TvCountry, TvInfo } from "../../model.js";
 import { Flag, hasFlag } from "../Flag.js";
 import { useLang } from "../LangProvider.js";
 
@@ -43,6 +48,31 @@ function GoalDetail({ match, notime }: { match: Match; notime: boolean }) {
   );
 }
 
+/** The channels of a match still to be played, one row per country; likely ones are italic. */
+function TvPanel({ match, notime }: { match: Match; notime: boolean }) {
+  const { t } = useLang();
+  const rows: { code: "pt" | TvCountry; info: TvInfo }[] = [];
+  if (match.tvPt !== undefined) {
+    rows.push({ code: "pt", info: match.tvPt });
+  }
+  for (const abroad of match.tvAbroad ?? []) {
+    rows.push({ code: abroad.country, info: abroad });
+  }
+  return (
+    <ul className={notime ? "tv notime" : "tv"} aria-label={t.tvPanel}>
+      {rows.map((row) => (
+        <li
+          key={row.code}
+          className={row.info.confidence === "likely" ? "tv-row likely" : "tv-row"}
+        >
+          <Flag code={row.code} title={t.tvCountry[row.code]} />
+          <span>{channelsText(row.info)}</span>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
 function MatchLine({
   match,
   lookups,
@@ -58,7 +88,7 @@ function MatchLine({
   open: boolean;
   onFlip: () => void;
 }) {
-  const { t } = useLang();
+  const { lang, t } = useLang();
   const competition = lookups.competitions.get(match.competitionId);
   const homeTeam = lookups.teams.get(match.home.id);
   const awayTeam = lookups.teams.get(match.away.id);
@@ -105,7 +135,8 @@ function MatchLine({
     .filter((part) => part !== undefined && part !== "")
     .join(" · ");
 
-  const expandable = hasGoalDetail(match);
+  const tvExpandable = hasTvDetail(match);
+  const expandable = hasGoalDetail(match) || tvExpandable;
   if (expandable) classes.push("click");
 
   function onKeyDown(event: KeyboardEvent<HTMLDivElement>) {
@@ -138,8 +169,17 @@ function MatchLine({
           {homeShort} <b className="score">{score}</b> {awayShort}
         </span>
       )}
-      {/* Phase 3/4: PT channel or highlight link goes here. */}
-      <span className="r" />
+      {/* Highlight links for finished matches come in a later phase. */}
+      {showsTvSlot(match) ? (
+        <span
+          className={match.tvPt?.confidence === "likely" ? "r likely" : "r"}
+          title={tvTitle(match, lang)}
+        >
+          {match.tvPt === undefined ? "—" : shortChannels(match.tvPt)}
+        </span>
+      ) : (
+        <span className="r" />
+      )}
     </div>
   );
   if (!expandable || !open) {
@@ -148,7 +188,11 @@ function MatchLine({
   return (
     <>
       {line}
-      <GoalDetail match={match} notime={!showLeft} />
+      {tvExpandable ? (
+        <TvPanel match={match} notime={!showLeft} />
+      ) : (
+        <GoalDetail match={match} notime={!showLeft} />
+      )}
     </>
   );
 }
@@ -227,7 +271,7 @@ function DayColumn({
         match={match}
         lookups={lookups}
         pastDay={bucket.isPast}
-        open={isGoalDetailOpen(match.id, goalsOpen, flippedGoals)}
+        open={isMatchDetailOpen(match, goalsOpen, flippedGoals)}
         onFlip={() => onFlipGoals(match.id)}
       />,
     );

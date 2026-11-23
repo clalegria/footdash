@@ -61,6 +61,10 @@ const eventSchema = z.object({
       z.object({
         competitors: z.array(competitorSchema),
         details: z.array(detailSchema).optional(),
+        /** US channels only, whatever the league: [{ market: "national", names: ["USA Net"] }]. */
+        broadcasts: z
+          .array(z.object({ market: z.string().optional(), names: z.array(z.string()) }))
+          .optional(),
       }),
     )
     .min(1),

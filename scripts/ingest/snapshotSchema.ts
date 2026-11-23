@@ -38,6 +38,15 @@ const matchSchema = z.object({
   tvPt: z
     .object({ channels: z.array(z.string()), confidence: z.enum(["confirmed", "likely"]) })
     .optional(),
+  tvAbroad: z
+    .array(
+      z.object({
+        country: z.enum(["gb", "es", "us"]),
+        channels: z.array(z.string()),
+        confidence: z.enum(["confirmed", "likely"]),
+      }),
+    )
+    .optional(),
   highlight: z.object({ url: z.string(), title: z.string(), channel: z.string() }).optional(),
   importance: z.number(),
   source: z.string(),

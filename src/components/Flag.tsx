@@ -31,6 +31,29 @@ function shapes(code: string): ReactNode | undefined {
           <rect y="6" width="24" height="4" fill="#cf142b" />
         </>
       );
+    case "gb":
+      return (
+        <>
+          <rect width="24" height="16" fill="#012169" />
+          <path d="M0 0L24 16M24 0L0 16" stroke="#ffffff" strokeWidth="3" />
+          <path d="M0 0L24 16M24 0L0 16" stroke="#c8102e" strokeWidth="1" />
+          <rect x="9" width="6" height="16" fill="#ffffff" />
+          <rect y="5" width="24" height="6" fill="#ffffff" />
+          <rect x="10" width="4" height="16" fill="#c8102e" />
+          <rect y="6" width="24" height="4" fill="#c8102e" />
+        </>
+      );
+    case "us":
+      return (
+        <>
+          <rect width="24" height="16" fill="#ffffff" />
+          <rect width="24" height="2.3" fill="#b22234" />
+          <rect y="4.57" width="24" height="2.3" fill="#b22234" />
+          <rect y="9.14" width="24" height="2.3" fill="#b22234" />
+          <rect y="13.7" width="24" height="2.3" fill="#b22234" />
+          <rect width="10" height="9" fill="#3c3b6e" />
+        </>
+      );
     case "gb-sct":
       return (
         <>

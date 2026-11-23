@@ -1,0 +1,45 @@
+# TV rights in the UK (gb), Spain (es) and the US (us), shown as "likely" (italic)
+# when the provider gives no channel for the match (docs/design/tv.md). Same shape
+# as broadcasters-pt.yaml. A competition left out shows nothing for that country.
+# Rights move: VERIFY EVERY SEASON. Everything below is a seed, not checked yet.
+season: 2026-27 # verify
+
+countries:
+  gb:
+    premier-league:
+      channels: [Sky Sports, TNT Sports] # verify
+    championship:
+      channels: [Sky Sports] # verify
+    scottish-premiership:
+      channels: [Sky Sports] # verify; Premier Sports may have some
+    la-liga:
+      channels: [Premier Sports, Disney+] # verify; deal said to run 2025-26 → 2027-28
+    serie-a:
+      channels: [TNT Sports] # verify
+    bundesliga:
+      channels: [Sky Sports] # verify
+    champions-league:
+      channels: [TNT Sports, Prime Video] # verify; Prime Video one match a week
+    europa-league:
+      channels: [TNT Sports] # verify
+    conference-league:
+      channels: [TNT Sports] # verify
+  es:
+    la-liga:
+      channels: [Movistar Plus+, DAZN] # verify
+    premier-league:
+      channels: [DAZN] # verify
+    champions-league:
+      channels: [Movistar Plus+] # verify
+    europa-league:
+      channels: [Movistar Plus+] # verify
+    conference-league:
+      channels: [Movistar Plus+] # verify
+    serie-a:
+      channels: [DAZN] # verify
+    bundesliga:
+      channels: [Movistar Plus+] # verify
+    ligue-1:
+      channels: [Movistar Plus+] # verify
+  # ESPN lists US channels per match; add a competition here only to fill its gaps.
+  us: {}

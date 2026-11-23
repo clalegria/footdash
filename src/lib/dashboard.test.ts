@@ -4,16 +4,22 @@ import {
   ageMinutes,
   bucketMatches,
   canShiftWindow,
+  channelsText,
   formatAge,
   freshnessText,
   goalLines,
   hasGoalDetail,
+  hasTvDetail,
   isGoalDetailOpen,
+  isMatchDetailOpen,
   matchDayRange,
   pickTableLines,
   providerFreshness,
+  shortChannels,
+  showsTvSlot,
   surname,
   teamMatches,
+  tvTitle,
 } from "./dashboard.js";
 
 function makeRows(count: number): StandingRow[] {
@@ -358,5 +364,74 @@ describe("goal detail", () => {
     expect(isGoalDetailOpen("g1", true, flipped)).toBe(false);
     expect(isGoalDetailOpen("g2", false, flipped)).toBe(false);
     expect(isGoalDetailOpen("g2", true, flipped)).toBe(true);
+  });
+});
+
+describe("TV detail", () => {
+  const upcoming: Match = {
+    ...makeMatch("t1", "2026-11-25T20:00:00Z"),
+    status: "SCHEDULED",
+    tvPt: { channels: ["Sport TV"], confidence: "confirmed" },
+    tvAbroad: [
+      { country: "gb", channels: ["Sky Sports", "TNT Sports"], confidence: "likely" },
+      { country: "us", channels: ["USA Net"], confidence: "confirmed" },
+    ],
+  };
+
+  it("a match to be played with channels has a TV panel; a finished or cancelled one does not", () => {
+    expect(hasTvDetail(upcoming)).toBe(true);
+    expect(hasTvDetail({ ...upcoming, status: "LIVE" })).toBe(true);
+    expect(hasTvDetail({ ...upcoming, status: "POSTPONED" })).toBe(true);
+    expect(hasTvDetail({ ...upcoming, status: "FINISHED" })).toBe(false);
+    expect(hasTvDetail({ ...upcoming, status: "CANCELLED" })).toBe(false);
+    expect(showsTvSlot({ ...upcoming, status: "FINISHED" })).toBe(false);
+    expect(showsTvSlot({ ...upcoming, status: "SCHEDULED" })).toBe(true);
+  });
+
+  it("abroad channels alone are enough; none at all is not", () => {
+    const { tvPt: _tvPt, ...abroadOnly } = upcoming;
+    expect(hasTvDetail(abroadOnly)).toBe(true);
+    const { tvAbroad: _tvAbroad, ...ptOnly } = upcoming;
+    expect(hasTvDetail(ptOnly)).toBe(true);
+    expect(hasTvDetail(makeMatch("t2", "2026-11-25T20:00:00Z"))).toBe(false);
+  });
+
+  it("the all-goals toggle never opens a TV panel; only its own flip does", () => {
+    expect(isMatchDetailOpen(upcoming, true, new Set())).toBe(false);
+    expect(isMatchDetailOpen(upcoming, false, new Set(["t1"]))).toBe(true);
+    // A flip while the toggle is on still opens it (not an XOR).
+    expect(isMatchDetailOpen(upcoming, true, new Set(["t1"]))).toBe(true);
+  });
+
+  it("a match without a TV panel keeps the goal-detail logic", () => {
+    const plain = makeMatch("t3", "2026-11-25T20:00:00Z");
+    expect(isMatchDetailOpen(plain, true, new Set())).toBe(true);
+    expect(isMatchDetailOpen(plain, true, new Set(["t3"]))).toBe(false);
+  });
+
+  it("the hover text lists each country on its own line and marks likely ones", () => {
+    expect(tvTitle(upcoming, "en")).toBe(
+      "Portugal: Sport TV\nUK: Sky Sports / TNT Sports (likely)\nUS: USA Net",
+    );
+    expect(tvTitle(upcoming, "pt")).toBe(
+      "Portugal: Sport TV\nReino Unido: Sky Sports / TNT Sports (provável)\nEUA: USA Net",
+    );
+  });
+
+  it("the hover text shows a dash when there is no PT channel", () => {
+    const { tvPt: _tvPt, ...abroadOnly } = upcoming;
+    expect(tvTitle(abroadOnly, "pt").split("\n")[0]).toBe("Portugal: —");
+  });
+
+  it("the line shows the first channel short, with a plus when there are more", () => {
+    expect(shortChannels({ channels: ["Sport TV"], confidence: "confirmed" })).toBe("STV");
+    expect(shortChannels({ channels: ["Sky Sports"], confidence: "likely" })).toBe("SS");
+    expect(shortChannels({ channels: ["DAZN"], confidence: "confirmed" })).toBe("DAZN");
+    expect(shortChannels({ channels: ["Sport TV", "DAZN"], confidence: "confirmed" })).toBe("STV+");
+    expect(shortChannels({ channels: ["DAZN", "BTV"], confidence: "confirmed" })).toBe("DAZN+");
+  });
+
+  it("channels join with a slash", () => {
+    expect(channelsText({ channels: ["A", "B"], confidence: "likely" })).toBe("A / B");
   });
 });

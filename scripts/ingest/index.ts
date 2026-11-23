@@ -10,13 +10,20 @@
 import { appendFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import type { Match, Snapshot } from "../../src/model.js";
-import { loadCompetitions, loadTeams } from "../lib/config.js";
+import {
+  loadBroadcastersAbroad,
+  loadBroadcastersPt,
+  loadCompetitions,
+  loadTeams,
+  loadTvOverrides,
+} from "../lib/config.js";
 import { buildCompetitionData } from "./build.js";
 import { applyFetchedGoals, planGoalDetails } from "./goals.js";
 import { mergeWithPrevious, type Outcome } from "./merge.js";
 import { fetchEspnCompetition, fetchEspnGoalDetails } from "./providers/espn/index.js";
 import { parseSnapshot } from "./snapshotSchema.js";
 import { createTeamResolver } from "./teamIdentity.js";
+import { applyTv } from "./tv.js";
 import type { CompetitionResult } from "./types.js";
 
 const ROOT = join(import.meta.dirname, "..", "..");
@@ -91,6 +98,11 @@ async function main(): Promise<void> {
     (c) => c.tier === "A" || c.tier === "B",
   );
   const resolver = createTeamResolver(teamsFile.teams);
+  const tv = {
+    pt: loadBroadcastersPt(),
+    abroad: loadBroadcastersAbroad(),
+    overrides: loadTvOverrides(),
+  };
   const previous = readPreviousSnapshot();
 
   const results: CompetitionResult[] = [];
@@ -127,6 +139,9 @@ async function main(): Promise<void> {
   });
   for (const outcome of outcomes) logOutcome(outcome);
   recordCollisions(resolver.collisions);
+
+  // TV is resolved on every match, carried-over ones too, so a config edit shows next run.
+  snapshot.matches = snapshot.matches.map((match) => applyTv(match, tv));
 
   if (snapshot.competitions.length === 0) {
     console.error("every competition failed and there is no previous data: nothing written");

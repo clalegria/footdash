@@ -17,7 +17,9 @@ The Vite React app that reads `public/data/*.json`. Page design: `docs/design/pr
 - Remembered choices go in `localStorage`, every access in try/catch.
 - **Mobile-first, dark by default.** Check a layout at phone width before desktop.
 - **Never fetch a provider from the browser**: no keys, no third-party APIs at runtime.
-- A "likely" PT channel (rights map) renders differently from a confirmed one.
+- A "likely" channel (rights map) renders differently from a confirmed one. UK/ES/US
+  channels show on hovering the PT channel and in an opened fixture; the all-goals toggle
+  never opens a fixture's TV panel.
 - Show staleness: a provider marked `stale` gets a "data from X h ago" badge.
 - Charts stay minimal: load the `dataviz` skill before writing one.
 - Routes are TanStack Router file routes in `src/routes/`; `routeTree.gen.ts` is generated,

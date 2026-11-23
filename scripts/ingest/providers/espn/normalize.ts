@@ -208,6 +208,17 @@ function normalizeEvent(
     source: "espn",
   };
 
+  // ESPN's broadcasts are the US listing: the US channel, confirmed by the provider.
+  const usNames: string[] = [];
+  for (const broadcast of event.competitions[0]?.broadcasts ?? []) {
+    for (const channel of broadcast.names) {
+      if (!usNames.includes(channel)) usNames.push(channel);
+    }
+  }
+  if (usNames.length > 0) {
+    match.tvAbroad = [{ country: "us", channels: usNames, confidence: "confirmed" }];
+  }
+
   // The score is only real once the match has started.
   if (status === "LIVE" || status === "FINISHED") {
     const homeGoals = parseGoals(home.score);

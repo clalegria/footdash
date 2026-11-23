@@ -2,7 +2,7 @@
  * Pure layout logic for the dashboard: which table rows to show, how matches fall
  * into the calendar's days, and the wording of data freshness. No React here.
  */
-import type { Match, SourceStatus, StandingRow } from "../model.js";
+import type { Match, SourceStatus, StandingRow, TvInfo } from "../model.js";
 import { DICTIONARY, type Lang } from "./i18n.js";
 import { calendarDays, madeiraDayKey } from "./time.js";
 
@@ -106,6 +106,63 @@ export function isGoalDetailOpen(
   flipped: ReadonlySet<string>,
 ): boolean {
   return allOpen !== flipped.has(matchId);
+}
+
+// ── TV ──
+
+/** Channels are listed on a line for matches still to be played (or off), not for results. */
+export function showsTvSlot(match: Match): boolean {
+  return match.status !== "FINISHED" && match.status !== "CANCELLED";
+}
+
+/** A match still to be played with any channel known has a TV panel to open. */
+export function hasTvDetail(match: Match): boolean {
+  return showsTvSlot(match) && (match.tvPt !== undefined || (match.tvAbroad?.length ?? 0) > 0);
+}
+
+/**
+ * Whether a match's detail is open. A TV panel opens only by its own click, so the
+ * "all goals" toggle does not touch it; goal detail follows `isGoalDetailOpen`.
+ */
+export function isMatchDetailOpen(
+  match: Match,
+  allGoalsOpen: boolean,
+  flipped: ReadonlySet<string>,
+): boolean {
+  if (hasTvDetail(match)) {
+    return flipped.has(match.id);
+  }
+  return isGoalDetailOpen(match.id, allGoalsOpen, flipped);
+}
+
+/** "Sport TV / DAZN": the channels of one country on one line. */
+export function channelsText(info: TvInfo): string {
+  return info.channels.join(" / ");
+}
+
+/** An all-caps word ("TV") stays whole; any other gives its first letter, upper-cased. */
+function initial(word: string): string {
+  return word.length > 1 && word === word.toUpperCase() ? word : word.charAt(0).toUpperCase();
+}
+
+/** The line's short form: the first channel as initials ("Sport TV" gives "STV"), "+" if more. */
+export function shortChannels(info: TvInfo): string {
+  const first = info.channels[0] ?? "";
+  const words = first.trim().split(/\s+/);
+  const short = words.length > 1 ? words.map(initial).join("") : first;
+  return info.channels.length > 1 ? `${short}+` : short;
+}
+
+/** The hover text of the line's TV slot: one country per line, "likely" entries marked. */
+export function tvTitle(match: Match, lang: Lang): string {
+  const t = DICTIONARY[lang];
+  const mark = (info: TvInfo): string =>
+    info.confidence === "likely" ? `${channelsText(info)} (${t.tvLikely})` : channelsText(info);
+  const lines = [`${t.tvCountry.pt}: ${match.tvPt === undefined ? "—" : mark(match.tvPt)}`];
+  for (const abroad of match.tvAbroad ?? []) {
+    lines.push(`${t.tvCountry[abroad.country]}: ${mark(abroad)}`);
+  }
+  return lines.join("\n");
 }
 
 // ── Calendar ──

@@ -57,9 +57,17 @@ export type MatchStatus = "SCHEDULED" | "LIVE" | "FINISHED" | "POSTPONED" | "CAN
 
 export type TvInfo = {
   channels: string[];
-  /** "confirmed" from tv-overrides.yaml; "likely" from the rights map (docs/design/tv.md). */
+  /**
+   * "confirmed" when given for this match (tv-overrides.yaml, or the provider's own
+   * listing); "likely" from a rights map in config/broadcasters-*.yaml.
+   */
   confidence: "confirmed" | "likely";
 };
+
+/** The other countries whose channels are shown, in display order. */
+export type TvCountry = "gb" | "es" | "us";
+
+export type TvAbroad = TvInfo & { country: TvCountry };
 
 export type Highlight = {
   url: string;
@@ -84,6 +92,8 @@ export type Match = {
   away: TeamRef;
   score?: Score;
   tvPt?: TvInfo;
+  /** Channels in the UK, Spain and the US, in that order; a country with none is left out. */
+  tvAbroad?: TvAbroad[];
   highlight?: Highlight;
   importance: number;
   /** Which provider this match came from, e.g. "football-data". */
