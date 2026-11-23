@@ -1,4 +1,4 @@
-import type { Competition, TablesView } from "../model.js";
+import type { Competition, Match, TablesView } from "../model.js";
 
 /** The view the owner chose, remembered between visits. */
 const VIEW_KEY = "footdash.tablesView";
@@ -118,6 +118,38 @@ export function viewOf(competition: Competition, overrides: ViewOverrides): Tabl
     return "national";
   }
   return overrides[competition.id] ?? competition.defaultView;
+}
+
+/**
+ * The matches the calendar starts from. A match of a competition in the "secondary" view is
+ * left out, unless one of its teams is a chosen team (main or secondary tier) or the calendar
+ * is filtered to that competition. Main and national competitions are never left out.
+ */
+export function calendarMatches(
+  matches: Match[],
+  competitions: Competition[],
+  overrides: ViewOverrides,
+  chosenTeamIds: string[],
+  filterId: string | null,
+): Match[] {
+  const secondaryIds = new Set<string>();
+  for (const competition of competitions) {
+    if (viewOf(competition, overrides) === "secondary") {
+      secondaryIds.add(competition.id);
+    }
+  }
+  const kept: Match[] = [];
+  for (const match of matches) {
+    const hidden =
+      secondaryIds.has(match.competitionId) &&
+      match.competitionId !== filterId &&
+      !chosenTeamIds.includes(match.home.id) &&
+      !chosenTeamIds.includes(match.away.id);
+    if (!hidden) {
+      kept.push(match);
+    }
+  }
+  return kept;
 }
 
 /** What one view shows: Tier A competitions as full columns, the rest as mini cards. */

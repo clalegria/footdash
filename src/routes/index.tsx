@@ -12,6 +12,7 @@ import { readInterestFilter, saveInterestFilter } from "../lib/interestFilter.js
 import { loadSnapshot } from "../lib/snapshot.js";
 import { readCompact, saveCompact } from "../lib/tableMode.js";
 import {
+  calendarMatches,
   miniColumnCount,
   readOverrides,
   readView,
@@ -108,6 +109,14 @@ function Dashboard() {
 
   const snapshot = state.snapshot;
   const tiers = effectiveTiers(storedTiers, snapshot);
+  const chosenTeamIds = [...tiers.main, ...tiers.secondary];
+  const shownMatches = calendarMatches(
+    snapshot.matches,
+    snapshot.competitions,
+    overrides,
+    chosenTeamIds,
+    filterId,
+  );
   const teams = new Map(snapshot.teams.map((team) => [team.id, team]));
   const split = splitForView(snapshot.competitions, overrides, view);
   // The national view shows every competition as a full column (none have data yet).
@@ -212,7 +221,7 @@ function Dashboard() {
       <InterestRail value={interestFilter} onChange={chooseInterest} />
       <div className="lower">
         <Calendar
-          matches={snapshot.matches}
+          matches={shownMatches}
           competitions={snapshot.competitions}
           teams={snapshot.teams}
           favourites={tiers.main}

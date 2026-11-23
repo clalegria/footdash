@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
-import type { Competition, TablesView } from "../model.js";
+import type { Competition, Match, TablesView } from "../model.js";
 import {
+  calendarMatches,
   miniColumnCount,
   parseLegacyHidden,
   parseOverrides,
@@ -141,5 +142,67 @@ describe("stackMinis", () => {
 
   it("gives no columns for 0", () => {
     expect(stackMinis(minis, 0)).toEqual([]);
+  });
+});
+
+function match(id: string, competitionId: string, homeId: string, awayId: string): Match {
+  return {
+    id,
+    competitionId,
+    kickoffUtc: "2026-11-28T15:00:00Z",
+    status: "SCHEDULED",
+    home: { id: homeId, name: homeId },
+    away: { id: awayId, name: awayId },
+    importance: 0,
+    source: "test",
+  };
+}
+
+describe("calendarMatches", () => {
+  const all = [premier, uel, eredivisie, worldCup];
+  const inUel = match("m1", "uel", "x", "y");
+  const inPremier = match("m2", "premier-league", "x", "y");
+  const inEredivisie = match("m3", "eredivisie", "x", "y");
+  const inWorldCup = match("m4", "world-cup", "x", "y");
+  const ids = (list: Match[]) => list.map((m) => m.id);
+
+  it("hides a match of a secondary competition", () => {
+    expect(ids(calendarMatches([inUel], all, {}, [], null))).toEqual([]);
+  });
+
+  it("shows it when the home or away team is chosen", () => {
+    const home = match("h", "uel", "porto", "y");
+    const away = match("a", "uel", "x", "porto");
+    expect(ids(calendarMatches([home, away], all, {}, ["porto"], null))).toEqual(["h", "a"]);
+  });
+
+  it("shows it for a secondary-tier chosen team too", () => {
+    // The caller passes main and secondary tier ids together.
+    const m = match("s", "uel", "x", "benfica");
+    expect(ids(calendarMatches([m], all, {}, ["porto", "benfica"], null))).toEqual(["s"]);
+  });
+
+  it("shows it when the calendar is filtered to that competition", () => {
+    expect(ids(calendarMatches([inUel], all, {}, [], "uel"))).toEqual(["m1"]);
+  });
+
+  it("does not show it when filtered to another competition", () => {
+    expect(ids(calendarMatches([inUel], all, {}, [], "premier-league"))).toEqual([]);
+  });
+
+  it("keeps main and national matches", () => {
+    expect(ids(calendarMatches([inPremier, inWorldCup], all, {}, [], null))).toEqual(["m2", "m4"]);
+  });
+
+  it("shows a Tier B league moved to main", () => {
+    expect(ids(calendarMatches([inEredivisie], all, { eredivisie: "main" }, [], null))).toEqual([
+      "m3",
+    ]);
+  });
+
+  it("hides a Tier A league moved to secondary", () => {
+    expect(
+      ids(calendarMatches([inPremier], all, { "premier-league": "secondary" }, [], null)),
+    ).toEqual([]);
   });
 });
