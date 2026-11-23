@@ -1,0 +1,124 @@
+import type { ReactNode } from "react";
+import type { InterestFilter } from "../../lib/dashboard.js";
+import type { Competition } from "../../model.js";
+import { Flag } from "../Flag.js";
+import { useLang } from "../LangProvider.js";
+
+/** A 2x2 grid of squares: every match. */
+function AllIcon() {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.8"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <rect x="4" y="4" width="6" height="6" />
+      <rect x="14" y="4" width="6" height="6" />
+      <rect x="4" y="14" width="6" height="6" />
+      <rect x="14" y="14" width="6" height="6" />
+    </svg>
+  );
+}
+
+const STAR = "M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z";
+
+/** One filled star: the main teams. */
+function MainIcon() {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.8"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <path d={STAR} fill="currentColor" />
+    </svg>
+  );
+}
+
+/** Two smaller stars, one filled and one outline: main and secondary teams. */
+function MainSecondaryIcon() {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.8"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <path d={STAR} fill="currentColor" strokeWidth="3.4" transform="translate(1 2) scale(0.5)" />
+      <path d={STAR} strokeWidth="3.4" transform="translate(11 10) scale(0.5)" />
+    </svg>
+  );
+}
+
+type HiddenLeaguesRailProps = {
+  hiddenCompetitions: Competition[];
+  onRestore: (id: string) => void;
+};
+
+/** The left rail's top part: one flag button per hidden league, to bring it back. */
+export function HiddenLeaguesRail({ hiddenCompetitions, onRestore }: HiddenLeaguesRailProps) {
+  const { t } = useLang();
+  return (
+    <fieldset className="rail rail-top" aria-label={t.hiddenLeagues}>
+      {hiddenCompetitions.map((competition) => (
+        <button
+          type="button"
+          className="lg-btn restore-btn"
+          key={competition.id}
+          aria-label={t.showLeague(competition.name)}
+          title={t.showLeague(competition.name)}
+          onClick={() => onRestore(competition.id)}
+        >
+          {competition.flag === undefined ? (
+            competition.code
+          ) : (
+            <Flag code={competition.flag} title={competition.name} />
+          )}
+        </button>
+      ))}
+    </fieldset>
+  );
+}
+
+type InterestRailProps = {
+  value: InterestFilter;
+  onChange: (value: InterestFilter) => void;
+};
+
+/** The left rail's bottom part: three icon buttons choosing which matches the calendar shows. */
+export function InterestRail({ value, onChange }: InterestRailProps) {
+  const { t } = useLang();
+  const options: Array<{ value: InterestFilter; label: string; icon: ReactNode }> = [
+    { value: "all", label: t.interestAll, icon: <AllIcon /> },
+    { value: "main", label: t.interestMain, icon: <MainIcon /> },
+    { value: "mainSecondary", label: t.interestMainSecondary, icon: <MainSecondaryIcon /> },
+  ];
+  return (
+    <fieldset className="rail rail-bottom" aria-label={t.interestGroup}>
+      {options.map((option) => (
+        <button
+          key={option.value}
+          type="button"
+          className="icon-btn rail-btn"
+          aria-pressed={value === option.value}
+          aria-label={option.label}
+          title={option.label}
+          onClick={() => onChange(option.value)}
+        >
+          {option.icon}
+        </button>
+      ))}
+    </fieldset>
+  );
+}

@@ -1,7 +1,5 @@
 import { Link, useLocation } from "@tanstack/react-router";
 import { formatUpdated } from "../lib/time.js";
-import type { Competition } from "../model.js";
-import { Flag } from "./Flag.js";
 import { useLang } from "./LangProvider.js";
 import { LangToggle } from "./LangToggle.js";
 import { ThemeToggle } from "./ThemeToggle.js";
@@ -9,8 +7,6 @@ import { ThemeToggle } from "./ThemeToggle.js";
 type HeaderProps = {
   /** Set once the snapshot is loaded. */
   generatedUtc?: string;
-  hiddenCompetitions?: Competition[];
-  onRestore?: (id: string) => void;
 };
 
 /** The standard settings cog, drawn like the other icons. */
@@ -49,7 +45,7 @@ function BackIcon() {
 }
 
 /** The top bar of every page: brand (a link home), then the page's extras, then the toggles. */
-export function Header({ generatedUtc, hiddenCompetitions = [], onRestore }: HeaderProps) {
+export function Header({ generatedUtc }: HeaderProps) {
   const { lang, t } = useLang();
   // On the settings page the gear's place holds the way back to the dashboard.
   const onSettings = useLocation().pathname === "/settings";
@@ -70,26 +66,6 @@ export function Header({ generatedUtc, hiddenCompetitions = [], onRestore }: Hea
         </svg>
         footdash
       </Link>
-      {hiddenCompetitions.length === 0 ? null : (
-        <fieldset className="restore" aria-label={t.hiddenLeagues}>
-          {hiddenCompetitions.map((competition) => (
-            <button
-              type="button"
-              className="lg-btn restore-btn"
-              key={competition.id}
-              aria-label={t.showLeague(competition.name)}
-              title={t.showLeague(competition.name)}
-              onClick={() => onRestore?.(competition.id)}
-            >
-              {competition.flag === undefined ? (
-                competition.code
-              ) : (
-                <Flag code={competition.flag} title={competition.name} />
-              )}
-            </button>
-          ))}
-        </fieldset>
-      )}
       {generatedUtc === undefined ? null : (
         <span className="updated">{t.updatedAt(formatUpdated(generatedUtc, lang))}</span>
       )}

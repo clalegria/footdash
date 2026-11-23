@@ -5,9 +5,12 @@ import { Footer } from "../components/dashboard/Footer.js";
 import { Leaders } from "../components/dashboard/Leaders.js";
 import { LeagueTable } from "../components/dashboard/LeagueTable.js";
 import { OtherLeagues } from "../components/dashboard/OtherLeagues.js";
+import { HiddenLeaguesRail, InterestRail } from "../components/dashboard/Rail.js";
 import { Header } from "../components/Header.js";
 import { useLang } from "../components/LangProvider.js";
+import type { InterestFilter } from "../lib/dashboard.js";
 import { readHidden, saveHidden } from "../lib/hiddenCompetitions.js";
+import { readInterestFilter, saveInterestFilter } from "../lib/interestFilter.js";
 import { loadSnapshot } from "../lib/snapshot.js";
 import { readCompact, saveCompact } from "../lib/tableMode.js";
 import { effectiveTiers, readTeamTiers } from "../lib/teamTiers.js";
@@ -33,6 +36,14 @@ function Dashboard() {
   // Main/secondary teams chosen on /settings, if any; read once, on mount.
   const [storedTiers] = useState(readTeamTiers);
   const [compact, setCompact] = useState<boolean>(readCompact);
+
+  // Which matches the calendar shows by team interest. Remembered.
+  const [interestFilter, setInterestFilter] = useState<InterestFilter>(readInterestFilter);
+
+  function chooseInterest(value: InterestFilter) {
+    setInterestFilter(value);
+    saveInterestFilter(value);
+  }
 
   function toggleCompact() {
     const next = !compact;
@@ -97,12 +108,9 @@ function Dashboard() {
   const hidden = tierA.filter((c) => hiddenIds.includes(c.id));
 
   return (
-    <div className="app">
-      <Header
-        generatedUtc={snapshot.generatedUtc}
-        hiddenCompetitions={hidden}
-        onRestore={restoreCompetition}
-      />
+    <div className="app dash">
+      <Header generatedUtc={snapshot.generatedUtc} />
+      <HiddenLeaguesRail hiddenCompetitions={hidden} onRestore={restoreCompetition} />
       <main className="leagues" style={leaguesStyle}>
         {visible.map((competition) => (
           <section
@@ -146,6 +154,7 @@ function Dashboard() {
           {compact ? t.fullTables : t.moreRoomForMatches}
         </span>
       </button>
+      <InterestRail value={interestFilter} onChange={chooseInterest} />
       <div className="lower">
         <Calendar
           matches={snapshot.matches}
@@ -155,6 +164,7 @@ function Dashboard() {
           follow={tiers.secondary}
           now={now}
           competitionFilter={filterId}
+          interestFilter={interestFilter}
         />
         <OtherLeagues />
       </div>

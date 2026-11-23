@@ -17,7 +17,7 @@ https://claude.ai/artifact/5Jwv5ouwc2r1HKWSTwM1At (sample data, frozen at Sun 22
   and its name, with no season. A European competition has a blue-tinted header. Two
   small buttons in it: filter the calendar to that competition (one at a time, not
   remembered) and hide the league (remembered in `localStorage`; the others widen, and
-  a restore button with its flag appears in the top bar). Hiding does not touch the calendar.
+  a restore button with its flag appears in the left rail). Hiding does not touch the calendar.
 - The top bar shows "Atualizado sáb 21 nov, 14:05" (the snapshot's `generatedUtc`, Madeira
   time). No refresh button for now. A leader row's tooltip reads
   "Kylian Mbappé (Real Madrid), 13 golos".
@@ -26,7 +26,7 @@ https://claude.ai/artifact/5Jwv5ouwc2r1HKWSTwM1At (sample data, frozen at Sun 22
   marker), one line per match: kick-off (not on past days), competition flag (the code when it has none), teams (a finished match as "Liverpool 4–0 Man Utd"), PT channel or
   ▶ highlight. Busy days scroll inside their cell. Each line is shaded by the pair of teams: main-interest
   teams strongest, secondary quieter, the rest near-grey (five levels, main v main to
-  neither); days before today list the highest level first; a three-way filter shows all, main only, or main + secondary. Tier B dimmed.
+  neither); days before today list the highest level first; a three-way filter (three icon buttons in the left rail beside the calendar) shows all, main only, or main + secondary. Tier B dimmed.
 - **Right sidebar** beside the calendar: Tier B (Eredivisie, Scottish Prem, Brasileirão,
   Championship), top 3 each.
 

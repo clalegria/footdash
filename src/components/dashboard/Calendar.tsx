@@ -1,4 +1,3 @@
-import { useState } from "react";
 import {
   bucketMatches,
   type DayBucket,
@@ -7,7 +6,6 @@ import {
   passesInterestFilter,
   sortByInterest,
 } from "../../lib/dashboard.js";
-import { readInterestFilter, saveInterestFilter } from "../../lib/interestFilter.js";
 import { formatDayKey, formatKickoffTime } from "../../lib/time.js";
 import type { Competition, Match, Team } from "../../model.js";
 import { Flag, hasFlag } from "../Flag.js";
@@ -157,6 +155,8 @@ type Props = {
   now: Date;
   /** Competition id to show matches of; null shows all. */
   competitionFilter: string | null;
+  /** Which matches pass: all, main teams only, or main + secondary. */
+  interestFilter: InterestFilter;
 };
 
 /** Seven day columns, today in the middle, one line per match. */
@@ -168,6 +168,7 @@ export function Calendar({
   follow,
   now,
   competitionFilter,
+  interestFilter,
 }: Props) {
   const { t } = useLang();
   const lookups: Lookups = {
@@ -176,16 +177,6 @@ export function Calendar({
     main: new Set(favourites),
     secondary: new Set(follow),
   };
-  const [interestFilter, setInterestFilter] = useState<InterestFilter>(readInterestFilter);
-  const options: Array<{ value: InterestFilter; label: string }> = [
-    { value: "all", label: t.interestAll },
-    { value: "main", label: t.interestMain },
-    { value: "mainSecondary", label: t.interestMainSecondary },
-  ];
-  function chooseInterest(value: InterestFilter) {
-    setInterestFilter(value);
-    saveInterestFilter(value);
-  }
   const buckets = bucketMatches(
     matches.filter(
       (m) =>
@@ -206,19 +197,6 @@ export function Calendar({
 
   return (
     <section className="cal" aria-label={t.calendar}>
-      <fieldset className="interest" aria-label={t.interestGroup}>
-        {options.map((option) => (
-          <button
-            key={option.value}
-            type="button"
-            className="interest-btn"
-            aria-pressed={interestFilter === option.value}
-            onClick={() => chooseInterest(option.value)}
-          >
-            {option.label}
-          </button>
-        ))}
-      </fieldset>
       <div className="days">
         {days.map((bucket) => (
           <DayColumn key={bucket.key} bucket={bucket} nowTime={nowTime} lookups={lookups} />
