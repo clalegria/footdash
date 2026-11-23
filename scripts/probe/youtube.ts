@@ -1,54 +1,30 @@
 /**
  * Probes the YouTube highlight channels: resolves a missing channel id from the
- * @handle page, then reads the channel's RSS feed (no key, latest ~15 uploads)
+ * @handle page, then reads the channel's long-form uploads RSS feed (no key, latest ~15 videos)
  * and reports how many entries look like match highlights. A feed full of
  * Shorts pushes highlights out of its 15 entries between ingest runs.
  */
+
+import { isHighlightTitle } from "../ingest/highlights.js";
+import {
+  channelFeedUrl,
+  type FeedVideo,
+  parseFeed,
+  uulfFeedUrl,
+} from "../ingest/providers/youtube/parse.js";
 import type { HighlightChannelsFile } from "../lib/config.js";
 import { httpGet, sleep } from "./http.js";
 
 const GAP_MS = 300;
-
-export type FeedEntry = { title: string; published: string; isShort: boolean };
 
 export type ChannelResult = {
   name: string;
   channelId: string | null;
   /** How the id was obtained, or why it is missing. */
   idSource: string;
-  entries: FeedEntry[];
+  entries: FeedVideo[];
   error?: string;
 };
-
-/** Words highlight videos use in the titles seen so far (PT, ES, IT, EN, FR, DE). */
-const HIGHLIGHT_WORDS =
-  /\b(resumo|resumen|highlights|melhores momentos|sintesi|résumé|zusammenfassung)\b/i;
-
-export function looksLikeHighlight(title: string): boolean {
-  return HIGHLIGHT_WORDS.test(title);
-}
-
-function decodeXml(text: string): string {
-  return text
-    .replaceAll("&amp;", "&")
-    .replaceAll("&lt;", "<")
-    .replaceAll("&gt;", ">")
-    .replaceAll("&quot;", '"')
-    .replaceAll("&#39;", "'");
-}
-
-/** Pulls title, date and Shorts flag from each <entry> of a channel's RSS feed. */
-export function parseFeed(xml: string): FeedEntry[] {
-  const entries: FeedEntry[] = [];
-  for (const match of xml.matchAll(/<entry>([\s\S]*?)<\/entry>/g)) {
-    const block = match[1] ?? "";
-    const title = /<title>([^<]*)<\/title>/.exec(block)?.[1] ?? "";
-    const published = /<published>([^<]*)<\/published>/.exec(block)?.[1] ?? "";
-    const isShort = /<link rel="alternate" href="https:\/\/www\.youtube\.com\/shorts\//.test(block);
-    entries.push({ title: decodeXml(title), published, isShort });
-  }
-  return entries;
-}
 
 /** The canonical channel URL in a channel page's HTML holds its UC… id. */
 export function channelIdFromPage(html: string): string | null {
@@ -90,8 +66,13 @@ export async function probeYoutube(file: HighlightChannelsFile): Promise<Channel
       }
     }
 
-    const feed = await httpGet(`https://www.youtube.com/feeds/videos.xml?channel_id=${channelId}`);
+    // The long-form uploads feed is what ingest reads; the plain feed is its fallback.
+    let feed = await httpGet(uulfFeedUrl(channelId));
     await sleep(GAP_MS);
+    if (!feed.ok) {
+      feed = await httpGet(channelFeedUrl(channelId));
+      await sleep(GAP_MS);
+    }
     if (!feed.ok) {
       results.push({
         name: channel.name,
@@ -102,7 +83,12 @@ export async function probeYoutube(file: HighlightChannelsFile): Promise<Channel
       });
       continue;
     }
-    results.push({ name: channel.name, channelId, idSource, entries: parseFeed(feed.body) });
+    const parsed = parseFeed(feed.body);
+    if (!parsed.ok) {
+      results.push({ name: channel.name, channelId, idSource, entries: [], error: parsed.error });
+      continue;
+    }
+    results.push({ name: channel.name, channelId, idSource, entries: parsed.data });
   }
   return results;
 }
@@ -115,8 +101,8 @@ export function renderYoutube(results: ChannelResult[]): string {
     "|---|---|---|---|---|---|---|---|",
   ];
   for (const result of results) {
-    const dates = result.entries.map((e) => e.published.slice(0, 10)).sort();
-    const highlights = result.entries.filter((e) => looksLikeHighlight(e.title));
+    const dates = result.entries.map((e) => e.publishedUtc.slice(0, 10)).sort();
+    const highlights = result.entries.filter((e) => isHighlightTitle(e.title));
     const sample = (highlights[0]?.title ?? "").replaceAll("|", "\\|").slice(0, 70);
     const id = result.channelId === null ? `✗ ${result.idSource}` : `\`${result.channelId}\``;
     lines.push(

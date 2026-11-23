@@ -8,6 +8,7 @@ import {
   goalLines,
   hasGoalDetail,
   hasTvDetail,
+  highlightOf,
   type InterestFilter,
   isMatchDetailOpen,
   matchInterest,
@@ -135,6 +136,7 @@ function MatchLine({
     .filter((part) => part !== undefined && part !== "")
     .join(" · ");
 
+  const highlight = highlightOf(match);
   const tvExpandable = hasTvDetail(match);
   const expandable = hasGoalDetail(match) || tvExpandable;
   if (expandable) classes.push("click");
@@ -169,13 +171,29 @@ function MatchLine({
           {homeShort} <b className="score">{score}</b> {awayShort}
         </span>
       )}
-      {/* Highlight links for finished matches come in a later phase. */}
       {showsTvSlot(match) ? (
         <span
           className={match.tvPt?.confidence === "likely" ? "r likely" : "r"}
           title={tvTitle(match, lang)}
         >
           {match.tvPt === undefined ? "—" : shortChannels(match.tvPt)}
+        </span>
+      ) : highlight !== undefined ? (
+        <span className="r">
+          <a
+            href={highlight.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            title={`${t.watchHighlights}: ${highlight.title} · ${highlight.channel}`}
+            aria-label={`${t.watchHighlights}: ${match.home.name} – ${match.away.name}`}
+            onClick={(event) => event.stopPropagation()}
+            onKeyDown={(event) => event.stopPropagation()}
+          >
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <title>{t.watchHighlights}</title>
+              <path d="M7 4.5v15l13-7.5z" />
+            </svg>
+          </a>
         </span>
       ) : (
         <span className="r" />

@@ -54,6 +54,7 @@ function options(extra: Partial<ConfigOptions> = {}): ConfigOptions {
     favourites: teamsFile.favourites,
     follow: teamsFile.follow,
     tv: noTv,
+    highlights: null,
     reportMissing: true,
     ...extra,
   };
@@ -114,6 +115,30 @@ describe("applyConfig", () => {
     const liga = snapshot.matches.filter((m) => m.competitionId === "liga-portugal");
     expect(liga.length).toBeGreaterThan(0);
     for (const match of liga) expect(match.tvPt?.channels).toEqual(["Sport TV"]);
+  });
+
+  it("leaves highlights alone without a store, and clears them with an empty one", () => {
+    const before = snapshotOf();
+    const first = before.matches[0];
+    if (first === undefined) throw new Error("fixture has no matches");
+    const highlight = {
+      url: "https://www.youtube.com/watch?v=aaaaaaaaaaa",
+      title: "t",
+      channel: "c",
+    };
+    const withHighlight: Snapshot = {
+      ...before,
+      matches: [{ ...first, highlight }, ...before.matches.slice(1)],
+    };
+
+    const kept = applyConfig(withHighlight, options());
+    expect(kept.snapshot.matches[0]?.highlight).toEqual(highlight);
+    expect(kept.highlightReport).toBeNull();
+
+    const emptyStore = { videos: [], channels: [], aliases: {}, maxHours: 72 };
+    const cleared = applyConfig(withHighlight, options({ highlights: emptyStore }));
+    expect(cleared.snapshot.matches[0]?.highlight).toBeUndefined();
+    expect(cleared.highlightReport?.matched).toBe(0);
   });
 
   it("drops a competition no longer in config, with its data and unreferenced teams", () => {

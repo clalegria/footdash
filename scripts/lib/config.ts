@@ -42,6 +42,10 @@ const competitionsFileSchema = z.object({
 });
 
 const highlightChannelsFileSchema = z.object({
+  /** Videos older than this many days are dropped from data/highlights.json. */
+  keep_days: z.number().int().positive(),
+  /** A video counts as a match's highlight only within this many hours after kickoff. */
+  max_hours_after_kickoff: z.number().int().positive(),
   channels: z.array(
     z.object({
       name: z.string(),

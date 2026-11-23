@@ -83,13 +83,16 @@ becomes the primary source, API-Football may not be needed at all.
 | Premier League, Ligue 1 | 0 of 15. PL highlights come from DAZN Portugal instead. |
 | Liga Portugal official | Magazines only; dropped from config. |
 
-- **A channel feed holds only the latest 15 uploads**, which on a matchday can span
-  less than a day (DAZN Portugal: 2026-11-20 → 21). Busy channels lose highlights
-  between ingest runs.
-- **Fix to verify in phase 4**: the same keyless RSS exists per playlist
-  (`feeds/videos.xml?playlist_id=PL…`). Pointing at each channel's highlights playlist
-  gives a feed of highlights only. Fallback: YouTube Data API `playlistItems.list`
-  (1 quota unit, 50 items).
+- **A feed holds only the latest 15 uploads**, which on a matchday can span ~7 h (DAZN
+  Portugal, 2026-11-22). Ingest keeps what it saw in `data/highlights.json`.
+- **Ingest reads the long-form uploads feed** (`?playlist_id=UULF` + the channel id
+  without `UC`): same RSS, no Shorts. Checked 2026-11-23: LaLiga 11 of 15 highlights (2 on
+  the channel feed), Bundesliga 14 (1), Serie A 13, DAZN 8.
+- **Highlights playlists are per matchday** (LaLiga, Bundesliga, Ligue 1, VSPORTS), so a
+  fixed playlist id in config would go stale every week. Fallback if RSS fails: YouTube
+  Data API `playlistItems.list` (1 quota unit, 50 items).
+- **Ligue 1's per-match titles have no "highlights" word** (`OGC NICE - PARIS
+  SAINT-GERMAIN (2-3) | Week 11`); DAZN's carry goal clips (`Golo de …`) with both teams.
 - **Geo-blocking is not checked** (the probe runs on this PC, not a phone in Portugal).
   Check a few links by hand on the phone.
 

@@ -1,7 +1,14 @@
-# YouTube channels polled for highlights via RSS (docs/design/highlights.md).
+# YouTube channels polled for highlights via RSS (.claude/rules/ingest.md).
+# Ingest reads each channel's long-form uploads feed (UULF...), which leaves out Shorts.
 # channel_id (UC...) is filled from `pnpm probe`; while it is null the probe
-# tries to resolve it from `handle`. Many official highlights are geo-blocked:
-# what matters is whether they play in Portugal. Findings: docs/sources.md.
+# tries to resolve it from `handle`, and ingest skips the channel. Many official
+# highlights are geo-blocked: what matters is whether they play in Portugal.
+# Findings: docs/sources.md.
+
+# Videos older than this many days are forgotten.
+keep_days: 14
+# A video is a match's highlight only if posted within this many hours after kickoff.
+max_hours_after_kickoff: 72
 
 channels:
   - name: DAZN Portugal

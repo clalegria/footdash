@@ -63,8 +63,8 @@ https://claude.ai/artifact/5Jwv5ouwc2r1HKWSTwM1At (sample data, frozen at Sun 22
 
 ## Phase 1 status (2026-11-22)
 - DECIDED, the MVP cut: 7 tables with form computed from matches, top-3 goals and
-  assists, the calendar with scores and kick-offs. TV, highlights and Tier B slots stay
-  empty until their phases.
+  assists, the calendar with scores and kick-offs. Tier B slots stay empty until their
+  phase.
 - BUILT: `pnpm ingest` and the dashboard; it fits 1440×900 with real data.
 - DECIDED: leaders show surnames (`surname()` in `src/lib/dashboard.ts`); a live match
   shows "a decorrer" / "in progress", never a score; team names are ESPN's.
@@ -74,7 +74,7 @@ https://claude.ai/artifact/5Jwv5ouwc2r1HKWSTwM1At (sample data, frozen at Sun 22
   the owner's PC; the repo was created through the GitHub API.
 - NEXT (handoff), main agent only, ask before creating anything outside the repo:
   1. `.github/workflows/ingest.yml`: the cron in `product.md`, `pnpm ingest`, commit
-     `data:` if `dashboard.json` changed (`contents: write`). Check ESPN answers from a
+     `data:` if `dashboard.json` or `data/highlights.json` changed (`contents: write`). Check ESPN answers from a
      GitHub runner on the first manual run.
   2. `wrangler.jsonc` like alt-hist-race-sim's (assets `./dist`, SPA fallback).
   3. Owner, in Cloudflare: connect the repo (Git integration), add the custom domain

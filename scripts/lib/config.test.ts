@@ -26,6 +26,12 @@ describe("config files", () => {
     }
   });
 
+  it("highlight-channels.yaml has positive keep_days and max_hours_after_kickoff", () => {
+    const file = loadHighlightChannels();
+    expect(file.keep_days).toBeGreaterThan(0);
+    expect(file.max_hours_after_kickoff).toBeGreaterThan(0);
+  });
+
   it("every competition has a code, and cut_lines are positive and ascending", () => {
     for (const competition of loadCompetitions().competitions) {
       expect(competition.code, competition.id).not.toBe("");

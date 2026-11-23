@@ -4,11 +4,15 @@
  *
  * Modes (args.ts): no flags = full fetch; `--local` = no network, re-apply config to the
  * previous snapshot; `--competitions a,b` = fetch only those, carry the rest over;
- * `--only goals` = fetch one kind of data on the previous snapshot. Every mode ends in
- * applyConfig (local.ts), the one place that applies config.
+ * `--only goals` / `--only highlights` = fetch one kind of data on the previous snapshot.
+ * Every mode ends in applyConfig (local.ts), the one place that applies config.
+ *
+ * YouTube highlight videos go to data/highlights.json: a full fetch and `--only highlights`
+ * refresh it, other modes only read it. Every mode matches its videos to finished matches.
+ * A YouTube failure never fails the run or touches the ESPN data.
  *
  * This is the only ingest file that reads or writes files and reads the clock;
- * everything it calls is pure, except the ESPN provider, which does the fetching.
+ * everything it calls is pure, except the ESPN and YouTube providers, which do the fetching.
  * Each competition is fetched as a unit: if any call fails, its previous data is
  * kept and marked stale.
  */
@@ -17,18 +21,23 @@ import { dirname, join } from "node:path";
 import type { Match, Snapshot } from "../../src/model.js";
 import {
   type CompetitionConfig,
+  type HighlightChannelsFile,
   loadBroadcastersAbroad,
   loadBroadcastersPt,
   loadCompetitions,
+  loadHighlightChannels,
   loadTeams,
   loadTvOverrides,
 } from "../lib/config.js";
 import { type OnlyKind, parseArgs, unknownIds } from "./args.js";
 import { buildCompetitionData, type Windows } from "./build.js";
 import { applyFetchedGoals, planGoalDetails } from "./goals.js";
+import { type HighlightStore, mergeHighlights, parseHighlightStore } from "./highlightStore.js";
+import type { HighlightReport } from "./highlights.js";
 import { applyConfig } from "./local.js";
 import { mergeWithPrevious, type Outcome } from "./merge.js";
 import { fetchEspnCompetition, fetchEspnGoalDetails } from "./providers/espn/index.js";
+import { fetchChannelFeeds } from "./providers/youtube/index.js";
 import { parseSnapshot } from "./snapshotSchema.js";
 import { createTeamResolver, type TeamResolver } from "./teamIdentity.js";
 import type { TvConfig } from "./tv.js";
@@ -36,6 +45,7 @@ import type { CompetitionResult } from "./types.js";
 
 const ROOT = join(import.meta.dirname, "..", "..");
 const SNAPSHOT_PATH = join(ROOT, "public", "data", "dashboard.json");
+const HIGHLIGHTS_PATH = join(ROOT, "data", "highlights.json");
 const UNMATCHED_PATH = join(ROOT, "docs", "unmatched-teams.md");
 const UNMATCHED_HEADER =
   "# Unmatched teams\n\nTeams whose slug clashed with another team. Map them in config/teams.yaml.\n\n";
@@ -45,6 +55,62 @@ function readPreviousSnapshot(): Snapshot | null {
   const previous = parseSnapshot(readFileSync(SNAPSHOT_PATH, "utf8"));
   if (previous === null) console.warn("previous dashboard.json is unreadable: ignoring it");
   return previous;
+}
+
+/** The highlight store; null when the file is missing or unreadable. */
+function readHighlightStore(): HighlightStore | null {
+  if (!existsSync(HIGHLIGHTS_PATH)) return null;
+  const store = parseHighlightStore(readFileSync(HIGHLIGHTS_PATH, "utf8"));
+  if (store === null) console.warn("data/highlights.json is unreadable: ignoring it");
+  return store;
+}
+
+/**
+ * Fetches the YouTube channels (those covering `ids`, or all when null), merges the videos
+ * into data/highlights.json and logs one line per channel. Never throws: a failure leaves
+ * the store as it was.
+ */
+async function refreshHighlights(
+  file: HighlightChannelsFile,
+  ids: string[] | null,
+  now: Date,
+): Promise<void> {
+  try {
+    const channels = file.channels.filter(
+      (channel) => ids === null || channel.competitions.some((id) => ids.includes(id)),
+    );
+    const fetches = await fetchChannelFeeds(channels);
+    const store = mergeHighlights(readHighlightStore(), fetches, file.keep_days, now);
+    for (const fetched of fetches) {
+      if (fetched.status === "ok") {
+        console.log(`youtube ${fetched.channel}: ok, ${fetched.videos.length} videos`);
+      } else if (fetched.status === "failed") {
+        console.warn(`youtube ${fetched.channel}: STALE, kept old videos (${fetched.reason})`);
+      } else {
+        console.log(`youtube ${fetched.channel}: skipped (${fetched.reason})`);
+      }
+    }
+    mkdirSync(dirname(HIGHLIGHTS_PATH), { recursive: true });
+    writeFileSync(HIGHLIGHTS_PATH, `${JSON.stringify(store, null, 2)}\n`);
+    console.log(`wrote data/highlights.json: ${store.videos.length} videos`);
+  } catch (error) {
+    const message = error instanceof Error ? error.message : String(error);
+    console.warn(`youtube: failed, highlights not refreshed (${message})`);
+  }
+}
+
+const MAX_UNMATCHED_LINES = 20;
+
+function logHighlightReport(report: HighlightReport): void {
+  console.log(`highlights: matched ${report.matched} of ${report.finished} finished matches`);
+  if (report.unmatchedTitles.length > 0) {
+    console.log("highlight videos that matched no single match (add team aliases in teams.yaml?):");
+  }
+  for (const title of report.unmatchedTitles.slice(0, MAX_UNMATCHED_LINES)) {
+    console.log(`  ${title}`);
+  }
+  const more = report.unmatchedTitles.length - MAX_UNMATCHED_LINES;
+  if (more > 0) console.log(`  ... and ${more} more`);
 }
 
 /**
@@ -124,6 +190,8 @@ type OnlyContext = {
   configs: CompetitionConfig[];
   /** null = every competition in the snapshot. */
   ids: string[] | null;
+  now: Date;
+  highlightFile: HighlightChannelsFile;
 };
 
 /** `--only goals`: match summaries for the matches already in the snapshot. */
@@ -141,12 +209,19 @@ async function onlyGoals(context: OnlyContext): Promise<Snapshot> {
   return { ...previous, matches: previous.matches.map((m) => updated.get(m.id) ?? m) };
 }
 
+/** `--only highlights`: refreshes the video store; the snapshot is matched against it later. */
+async function onlyHighlights(context: OnlyContext): Promise<Snapshot> {
+  await refreshHighlights(context.highlightFile, context.ids, context.now);
+  return context.previous;
+}
+
 /**
  * One function per `--only` kind; the type makes the compiler ask for one when a kind is
  * added to ONLY_KINDS in args.ts.
  */
 const ONLY_RUNNERS: Record<OnlyKind, (context: OnlyContext) => Promise<Snapshot>> = {
   goals: onlyGoals,
+  highlights: onlyHighlights,
 };
 
 function fail(message: string): void {
@@ -185,6 +260,7 @@ async function main(): Promise<void> {
     abroad: loadBroadcastersAbroad(),
     overrides: loadTvOverrides(),
   };
+  const highlightFile = loadHighlightChannels();
   const previous = readPreviousSnapshot();
   let snapshot: Snapshot;
 
@@ -198,6 +274,8 @@ async function main(): Promise<void> {
             previous,
             configs: competitions,
             ids: args.competitions,
+            now,
+            highlightFile,
           });
   } else {
     const resolver = createTeamResolver(teamsFile.teams);
@@ -219,15 +297,31 @@ async function main(): Promise<void> {
     for (const outcome of merged.outcomes) logOutcome(outcome);
     recordCollisions(resolver.collisions);
     snapshot = merged.snapshot;
+    // Only a full fetch refreshes the videos; `--competitions` alone fetches ESPN only.
+    if (args.competitions === null) await refreshHighlights(highlightFile, null, now);
   }
+
+  const store = readHighlightStore();
+  const aliases: Record<string, string[]> = {};
+  for (const [slug, team] of Object.entries(teamsFile.teams)) aliases[slug] = team.aliases;
 
   const applied = applyConfig(snapshot, {
     competitions: competitionsFile.competitions,
     favourites: teamsFile.favourites,
     follow: teamsFile.follow,
     tv,
+    highlights:
+      store === null
+        ? null
+        : {
+            videos: store.videos,
+            channels: highlightFile.channels,
+            aliases,
+            maxHours: highlightFile.max_hours_after_kickoff,
+          },
     reportMissing: args.local,
   });
+  if (applied.highlightReport !== null) logHighlightReport(applied.highlightReport);
   for (const id of applied.dropped) console.log(`${id}: no longer in config, dropped`);
   for (const id of applied.notInSnapshot) {
     console.log(`${id}: not in the snapshot, fetch it with pnpm ingest --competitions ${id}`);

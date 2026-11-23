@@ -29,6 +29,7 @@ describe("parseArgs", () => {
 
   it("reads --only, alone or with --competitions", () => {
     expect(data(["--only", "goals"]).only).toBe("goals");
+    expect(data(["--only", "highlights"]).only).toBe("highlights");
     expect(data(["--only=goals", "--competitions", "a"])).toEqual({
       local: false,
       competitions: ["a"],

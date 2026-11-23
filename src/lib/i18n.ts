@@ -68,6 +68,8 @@ export type Dictionary = {
   tvCountry: Record<"pt" | TvCountry, string>;
   tvLikely: string;
   tvPanel: string;
+  /** The ▶ link on a finished match. */
+  watchHighlights: string;
   settings: string;
   teamsSection: string;
   tierMain: string;
@@ -150,6 +152,7 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     tvCountry: { pt: "Portugal", gb: "Reino Unido", es: "Espanha", us: "EUA" },
     tvLikely: "provável",
     tvPanel: "Canais de televisão",
+    watchHighlights: "Ver resumo",
     settings: "Definições",
     teamsSection: "Equipas",
     tierMain: "Principal",
@@ -229,6 +232,7 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     tvCountry: { pt: "Portugal", gb: "UK", es: "Spain", us: "US" },
     tvLikely: "likely",
     tvPanel: "TV channels",
+    watchHighlights: "Watch highlights",
     settings: "Settings",
     teamsSection: "Teams",
     tierMain: "Main",

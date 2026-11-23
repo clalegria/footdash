@@ -2,7 +2,7 @@
  * Pure layout logic for the dashboard: which table rows to show, how matches fall
  * into the calendar's days, and the wording of data freshness. No React here.
  */
-import type { Match, SourceStatus, StandingRow, TvInfo } from "../model.js";
+import type { Highlight, Match, SourceStatus, StandingRow, TvInfo } from "../model.js";
 import { DICTIONARY, type Lang } from "./i18n.js";
 import { calendarDays, madeiraDayKey } from "./time.js";
 
@@ -113,6 +113,11 @@ export function isGoalDetailOpen(
 /** Channels are listed on a line for matches still to be played (or off), not for results. */
 export function showsTvSlot(match: Match): boolean {
   return match.status !== "FINISHED" && match.status !== "CANCELLED";
+}
+
+/** The highlight to link on a result; none for a match that is not finished. */
+export function highlightOf(match: Match): Highlight | undefined {
+  return match.status === "FINISHED" ? match.highlight : undefined;
 }
 
 /** A match still to be played with any channel known has a TV panel to open. */

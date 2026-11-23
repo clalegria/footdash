@@ -1,12 +1,13 @@
 /**
  * Applies everything that comes from config to a snapshot, without fetching: favourites
- * and follow, competition metadata, TV channels, and which competitions are still wanted.
+ * and follow, competition metadata, TV channels, highlight videos, and which competitions are still wanted.
  * Pure. Every ingest mode ends here, so config is applied in one place; `--local` is
  * this and nothing else.
  */
 import type { Competition, Snapshot } from "../../src/model.js";
 import type { CompetitionConfig } from "../lib/config.js";
 import { defaultViewOf } from "./build.js";
+import { applyHighlights, type HighlightReport, type HighlightsInput } from "./highlights.js";
 import { referencedTeamIds } from "./merge.js";
 import { applyTv, type TvConfig } from "./tv.js";
 
@@ -16,6 +17,8 @@ export type ConfigOptions = {
   favourites: string[];
   follow: string[];
   tv: TvConfig;
+  /** The highlight store and its config; null (no readable store) leaves each match's highlight as it is. */
+  highlights: HighlightsInput | null;
   /** `--local`: list the configured competitions the snapshot does not have. */
   reportMissing: boolean;
 };
@@ -26,6 +29,8 @@ export type ConfigResult = {
   dropped: string[];
   /** Configured Tier A/B ids the snapshot has no data for (only with reportMissing). */
   notInSnapshot: string[];
+  /** How highlight matching went; null when options.highlights was null. */
+  highlightReport: HighlightReport | null;
 };
 
 /** The competition with config's fields refreshed; season and active are data, so they stay. */
@@ -77,14 +82,24 @@ export function applyConfig(snapshot: Snapshot, options: ConfigOptions): ConfigR
     ? wanted.filter((c) => !kept.some((k) => k.id === c.id)).map((c) => c.id)
     : [];
 
+  // TV is resolved on every match, carried-over ones too, so a config edit shows next run.
+  // Highlights likewise, from the store.
+  const withTv = matches.map((match) => applyTv(match, options.tv));
+  let finalMatches = withTv;
+  let highlightReport: HighlightReport | null = null;
+  if (options.highlights !== null) {
+    const applied = applyHighlights(withTv, teams, options.highlights);
+    finalMatches = applied.matches;
+    highlightReport = applied.report;
+  }
+
   return {
     snapshot: {
       ...snapshot,
       competitions: kept,
       teams,
       standings,
-      // TV is resolved on every match, carried-over ones too, so a config edit shows next run.
-      matches: matches.map((match) => applyTv(match, options.tv)),
+      matches: finalMatches,
       leaders,
       sources,
       favourites: options.favourites,
@@ -92,5 +107,6 @@ export function applyConfig(snapshot: Snapshot, options: ConfigOptions): ConfigR
     },
     dropped,
     notInSnapshot,
+    highlightReport,
   };
 }

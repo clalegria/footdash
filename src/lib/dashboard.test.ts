@@ -10,6 +10,7 @@ import {
   goalLines,
   hasGoalDetail,
   hasTvDetail,
+  highlightOf,
   isGoalDetailOpen,
   isMatchDetailOpen,
   matchDayRange,
@@ -386,6 +387,17 @@ describe("TV detail", () => {
     expect(hasTvDetail({ ...upcoming, status: "CANCELLED" })).toBe(false);
     expect(showsTvSlot({ ...upcoming, status: "FINISHED" })).toBe(false);
     expect(showsTvSlot({ ...upcoming, status: "SCHEDULED" })).toBe(true);
+  });
+
+  it("a highlight is offered only for a finished match", () => {
+    const highlight = {
+      url: "https://www.youtube.com/watch?v=abc",
+      title: "Resumo",
+      channel: "Canal",
+    };
+    expect(highlightOf({ ...upcoming, status: "FINISHED", highlight })).toEqual(highlight);
+    expect(highlightOf({ ...upcoming, status: "SCHEDULED", highlight })).toBeUndefined();
+    expect(highlightOf({ ...upcoming, status: "FINISHED" })).toBeUndefined();
   });
 
   it("abroad channels alone are enough; none at all is not", () => {

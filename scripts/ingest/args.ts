@@ -6,6 +6,8 @@
  *   pnpm ingest --competitions a,b       fetch only these; the rest is carried over untouched
  *   pnpm ingest --only goals             fetch only one kind of data, on the previous snapshot
  *   pnpm ingest --only goals --competitions a,b
+ *   pnpm ingest --only highlights        fetch only the YouTube channels, then match highlights
+ *   pnpm ingest --only highlights --competitions a,b   only channels that cover one of these
  */
 import type { Parsed } from "./types.js";
 
@@ -14,7 +16,7 @@ import type { Parsed } from "./types.js";
  * `--only <kind>` that runs on the previous snapshot: add its name here and its
  * function to ONLY_RUNNERS in index.ts (the compiler insists on both).
  */
-export const ONLY_KINDS = ["goals"] as const;
+export const ONLY_KINDS = ["goals", "highlights"] as const;
 
 export type OnlyKind = (typeof ONLY_KINDS)[number];
 
