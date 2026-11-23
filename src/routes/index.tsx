@@ -11,6 +11,7 @@ import { LangToggle } from "../components/LangToggle.js";
 import { ThemeToggle } from "../components/ThemeToggle.js";
 import { readHidden, saveHidden } from "../lib/hiddenCompetitions.js";
 import { loadSnapshot } from "../lib/snapshot.js";
+import { readCompact, saveCompact } from "../lib/tableMode.js";
 import { formatUpdated } from "../lib/time.js";
 import type { Competition, Snapshot } from "../model.js";
 
@@ -87,6 +88,14 @@ function Dashboard() {
   const [hiddenIds, setHiddenIds] = useState<string[]>(readHidden);
   // Competition id the calendar is filtered to; not remembered.
   const [filterId, setFilterId] = useState<string | null>(null);
+  // Matches mode: short tables, no Leaders, more room for the calendar. Remembered.
+  const [compact, setCompact] = useState<boolean>(readCompact);
+
+  function toggleCompact() {
+    const next = !compact;
+    setCompact(next);
+    saveCompact(next);
+  }
 
   function hideCompetition(id: string) {
     const next = [...hiddenIds, id];
@@ -162,18 +171,37 @@ function Dashboard() {
               rows={snapshot.standings.filter((s) => s.competitionId === competition.id)}
               teams={teams}
               filtered={filterId === competition.id}
+              compact={compact}
               onToggleFilter={() =>
                 setFilterId(filterId === competition.id ? null : competition.id)
               }
               onHide={() => hideCompetition(competition.id)}
             />
-            <Leaders
-              leaders={snapshot.leaders.find((l) => l.competitionId === competition.id)}
-              teams={teams}
-            />
+            {compact ? null : (
+              <Leaders
+                leaders={snapshot.leaders.find((l) => l.competitionId === competition.id)}
+                teams={teams}
+              />
+            )}
           </section>
         ))}
       </main>
+      <button type="button" className="split" onClick={toggleCompact}>
+        <span className="split-label">
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="2.5"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            aria-hidden="true"
+          >
+            <path d={compact ? "M6 9l6 6 6-6" : "M6 15l6-6 6 6"} />
+          </svg>
+          {compact ? t.fullTables : t.moreRoomForMatches}
+        </span>
+      </button>
       <div className="lower">
         <Calendar
           matches={snapshot.matches}

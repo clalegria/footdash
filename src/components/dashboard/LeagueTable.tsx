@@ -30,12 +30,17 @@ function FormMarks({ form }: { form: ResultLetter[] }) {
   );
 }
 
+/** Rows shown per table in matches mode. */
+const COMPACT_ROWS = 5;
+
 type Props = {
   competition: Competition;
   rows: StandingRow[];
   teams: Map<string, Team>;
   /** Whether the calendar is filtered to this competition. */
   filtered: boolean;
+  /** Matches mode: only the top rows, so the table needs no scrolling. */
+  compact: boolean;
   onToggleFilter: () => void;
   onHide: () => void;
 };
@@ -64,9 +69,18 @@ function HideIcon() {
 }
 
 /** One competition's header and full table: #, team, played, points, form. */
-export function LeagueTable({ competition, rows, teams, filtered, onToggleFilter, onHide }: Props) {
+export function LeagueTable({
+  competition,
+  rows,
+  teams,
+  filtered,
+  compact,
+  onToggleFilter,
+  onHide,
+}: Props) {
   const { t } = useLang();
-  const lines = pickTableLines(rows, competition.cutLines);
+  const allLines = pickTableLines(rows, competition.cutLines);
+  const lines = compact ? allLines.slice(0, COMPACT_ROWS) : allLines;
 
   return (
     <>

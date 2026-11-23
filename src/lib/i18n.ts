@@ -42,6 +42,10 @@ export type Dictionary = {
   filterLeague: (name: string) => string;
   clearFilter: string;
   hiddenLeagues: string;
+  /** The divider's action while tables are full: shrink them. */
+  moreRoomForMatches: string;
+  /** The divider's action while tables are short: restore them. */
+  fullTables: string;
   interestGroup: string;
   interestAll: string;
   interestMain: string;
@@ -96,6 +100,8 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     filterLeague: (name) => `Mostrar só os jogos de ${name}`,
     clearFilter: "Mostrar os jogos de todas as competições",
     hiddenLeagues: "Competições escondidas",
+    moreRoomForMatches: "Mais espaço para os jogos",
+    fullTables: "Classificações completas",
     interestGroup: "Filtrar jogos por interesse",
     interestAll: "Todos",
     interestMain: "Principais",
@@ -147,6 +153,8 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     filterLeague: (name) => `Show only ${name} matches`,
     clearFilter: "Show matches from all competitions",
     hiddenLeagues: "Hidden competitions",
+    moreRoomForMatches: "More room for matches",
+    fullTables: "Full tables",
     interestGroup: "Filter matches by interest",
     interestAll: "All",
     interestMain: "Main",
