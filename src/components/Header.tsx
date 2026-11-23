@@ -1,4 +1,4 @@
-import { Link } from "@tanstack/react-router";
+import { Link, useLocation } from "@tanstack/react-router";
 import { formatUpdated } from "../lib/time.js";
 import type { Competition } from "../model.js";
 import { Flag } from "./Flag.js";
@@ -31,9 +31,28 @@ function GearIcon() {
   );
 }
 
+/** A left arrow, for the way back to the dashboard. */
+function BackIcon() {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.8"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <path d="M19 12H5M11 6l-6 6 6 6" />
+    </svg>
+  );
+}
+
 /** The top bar of every page: brand (a link home), then the page's extras, then the toggles. */
 export function Header({ generatedUtc, hiddenCompetitions = [], onRestore }: HeaderProps) {
   const { lang, t } = useLang();
+  // On the settings page the gear's place holds the way back to the dashboard.
+  const onSettings = useLocation().pathname === "/settings";
   return (
     <header className="bar">
       <Link to="/" className="brand">
@@ -77,9 +96,15 @@ export function Header({ generatedUtc, hiddenCompetitions = [], onRestore }: Hea
       <div className="toggles">
         <LangToggle />
         <ThemeToggle />
-        <Link to="/settings" className="icon-btn" aria-label={t.settings} title={t.settings}>
-          <GearIcon />
-        </Link>
+        {onSettings ? (
+          <Link to="/" className="icon-btn" aria-label={t.back} title={t.back}>
+            <BackIcon />
+          </Link>
+        ) : (
+          <Link to="/settings" className="icon-btn" aria-label={t.settings} title={t.settings}>
+            <GearIcon />
+          </Link>
+        )}
       </div>
     </header>
   );

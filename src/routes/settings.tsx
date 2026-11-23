@@ -1,4 +1,4 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { Flag, hasFlag } from "../components/Flag.js";
 import { Header } from "../components/Header.js";
@@ -50,9 +50,6 @@ function Settings() {
       <Header />
       <main className="settings">
         <div className="settings-top">
-          <Link to="/" className="back-link">
-            ← {t.back}
-          </Link>
           <h1>{t.settings}</h1>
         </div>
         {state.status === "loading" ? <p>{t.loading}</p> : null}
