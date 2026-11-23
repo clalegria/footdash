@@ -5,15 +5,13 @@ import { Footer } from "../components/dashboard/Footer.js";
 import { Leaders } from "../components/dashboard/Leaders.js";
 import { LeagueTable } from "../components/dashboard/LeagueTable.js";
 import { OtherLeagues } from "../components/dashboard/OtherLeagues.js";
-import { Flag } from "../components/Flag.js";
+import { Header } from "../components/Header.js";
 import { useLang } from "../components/LangProvider.js";
-import { LangToggle } from "../components/LangToggle.js";
-import { ThemeToggle } from "../components/ThemeToggle.js";
 import { readHidden, saveHidden } from "../lib/hiddenCompetitions.js";
 import { loadSnapshot } from "../lib/snapshot.js";
 import { readCompact, saveCompact } from "../lib/tableMode.js";
-import { formatUpdated } from "../lib/time.js";
-import type { Competition, Snapshot } from "../model.js";
+import { effectiveTiers, readTeamTiers } from "../lib/teamTiers.js";
+import type { Snapshot } from "../model.js";
 
 /** Home: the desktop dashboard (tables on top, a 7-day calendar below). */
 export const Route = createFileRoute("/")({ component: Dashboard });
@@ -22,63 +20,6 @@ type LoadState =
   | { status: "loading" }
   | { status: "failed" }
   | { status: "ready"; snapshot: Snapshot };
-
-type HeaderProps = {
-  /** Set once the snapshot is loaded. */
-  generatedUtc?: string;
-  hiddenCompetitions?: Competition[];
-  onRestore?: (id: string) => void;
-};
-
-function Header({ generatedUtc, hiddenCompetitions = [], onRestore }: HeaderProps) {
-  const { lang, t } = useLang();
-  return (
-    <header className="bar">
-      <div className="brand">
-        <svg
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="1.8"
-          aria-hidden="true"
-        >
-          <rect x="2.5" y="5" width="19" height="14" />
-          <path d="M12 5v14" />
-          <circle cx="12" cy="12" r="2.8" />
-          <path d="M2.5 9.5h2.5v5H2.5M21.5 9.5H19v5h2.5" />
-        </svg>
-        footdash
-      </div>
-      {hiddenCompetitions.length === 0 ? null : (
-        <fieldset className="restore" aria-label={t.hiddenLeagues}>
-          {hiddenCompetitions.map((competition) => (
-            <button
-              type="button"
-              className="lg-btn restore-btn"
-              key={competition.id}
-              aria-label={t.showLeague(competition.name)}
-              title={t.showLeague(competition.name)}
-              onClick={() => onRestore?.(competition.id)}
-            >
-              {competition.flag === undefined ? (
-                competition.code
-              ) : (
-                <Flag code={competition.flag} title={competition.name} />
-              )}
-            </button>
-          ))}
-        </fieldset>
-      )}
-      {generatedUtc === undefined ? null : (
-        <span className="updated">{t.updatedAt(formatUpdated(generatedUtc, lang))}</span>
-      )}
-      <div className="toggles">
-        <LangToggle />
-        <ThemeToggle />
-      </div>
-    </header>
-  );
-}
 
 function Dashboard() {
   const { t } = useLang();
@@ -89,6 +30,8 @@ function Dashboard() {
   // Competition id the calendar is filtered to; not remembered.
   const [filterId, setFilterId] = useState<string | null>(null);
   // Matches mode: short tables, no Leaders, more room for the calendar. Remembered.
+  // Main/secondary teams chosen on /settings, if any; read once, on mount.
+  const [storedTiers] = useState(readTeamTiers);
   const [compact, setCompact] = useState<boolean>(readCompact);
 
   function toggleCompact() {
@@ -144,6 +87,7 @@ function Dashboard() {
   }
 
   const snapshot = state.snapshot;
+  const tiers = effectiveTiers(storedTiers, snapshot);
   const teams = new Map(snapshot.teams.map((team) => [team.id, team]));
   const tierA = snapshot.competitions.filter((c) => c.tier === "A");
   const visible = tierA.filter((c) => !hiddenIds.includes(c.id));
@@ -207,8 +151,8 @@ function Dashboard() {
           matches={snapshot.matches}
           competitions={snapshot.competitions}
           teams={snapshot.teams}
-          favourites={snapshot.favourites}
-          follow={snapshot.follow}
+          favourites={tiers.main}
+          follow={tiers.secondary}
           now={now}
           competitionFilter={filterId}
         />

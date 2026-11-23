@@ -30,8 +30,10 @@ Tiers live in `config/competitions.yaml`; this is what each tier shows.
   through Cloudflare's Git integration: every push to `main` goes live, `data:` included.
 - DECIDED: the whole subdomain sits behind Cloudflare Access (owner's email only): free
   API tiers are personal-use, and republishing TV listings is legally grey.
-- DECIDED: settings are `config/teams.yaml`, edited in GitHub's web editor (commit →
-  rebuild). An in-app settings page needs a Worker + KV/D1: only if the owner asks.
+- DECIDED: `config/teams.yaml` holds the defaults, edited in GitHub's web editor (commit →
+  rebuild). The gear at the top right opens `/settings`, which overrides the main and
+  secondary teams per browser (localStorage, like the toggles); "Repor predefinições" goes
+  back to the yaml. Syncing across devices would need a Worker + KV: not wanted for now.
 
 ## UI
 Mobile-first. Top-right toggles, both remembered per browser:

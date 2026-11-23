@@ -50,6 +50,19 @@ export type Dictionary = {
   interestAll: string;
   interestMain: string;
   interestMainSecondary: string;
+  settings: string;
+  teamsSection: string;
+  tierMain: string;
+  tierSecondary: string;
+  tierNone: string;
+  tierGroup: (team: string) => string;
+  searchTeam: string;
+  back: string;
+  resetDefaults: string;
+  otherTeams: string;
+  noTeamsFound: string;
+  mainCount: (n: number) => string;
+  secondaryCount: (n: number) => string;
   goalsCount: (n: number) => string;
   assistsCount: (n: number) => string;
   otherLeagues: string;
@@ -106,6 +119,19 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     interestAll: "Todos",
     interestMain: "Principais",
     interestMainSecondary: "Principais + secundárias",
+    settings: "Definições",
+    teamsSection: "Equipas",
+    tierMain: "Principal",
+    tierSecondary: "Secundária",
+    tierNone: "Nenhuma",
+    tierGroup: (team) => `Interesse em ${team}`,
+    searchTeam: "Procurar equipa",
+    back: "Voltar",
+    resetDefaults: "Repor predefinições",
+    otherTeams: "Outras",
+    noTeamsFound: "Nenhuma equipa encontrada.",
+    mainCount: (n) => (n === 1 ? "1 principal" : `${n} principais`),
+    secondaryCount: (n) => (n === 1 ? "1 secundária" : `${n} secundárias`),
     goalsCount: (n) => (n === 1 ? "1 golo" : `${n} golos`),
     assistsCount: (n) => (n === 1 ? "1 assistência" : `${n} assistências`),
     otherLeagues: "Outras ligas",
@@ -159,6 +185,19 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     interestAll: "All",
     interestMain: "Main",
     interestMainSecondary: "Main + secondary",
+    settings: "Settings",
+    teamsSection: "Teams",
+    tierMain: "Main",
+    tierSecondary: "Secondary",
+    tierNone: "None",
+    tierGroup: (team) => `Interest in ${team}`,
+    searchTeam: "Search team",
+    back: "Back",
+    resetDefaults: "Reset to defaults",
+    otherTeams: "Other",
+    noTeamsFound: "No teams found.",
+    mainCount: (n) => `${n} main`,
+    secondaryCount: (n) => `${n} secondary`,
     goalsCount: (n) => (n === 1 ? "1 goal" : `${n} goals`),
     assistsCount: (n) => (n === 1 ? "1 assist" : `${n} assists`),
     otherLeagues: "Other leagues",

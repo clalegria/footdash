@@ -15,4 +15,4 @@ deleted; git keeps the history.
    real European and relegation places per season (ESPN standings entries may carry a
    zone note to derive them from). [dashboard](design/dashboard.md)
 7. **Calendar view and ICS feed**. [calendar-feed](design/calendar-feed.md)
-8. *(Optional)* settings UI, season backfill for trends, extra leagues.
+8. *(Optional)* more settings on `/settings` (teams done), season backfill for trends, extra leagues.
