@@ -31,6 +31,22 @@ describe("config files", () => {
     }
   });
 
+  it("europa-league and conference-league are Tier A in the secondary view", () => {
+    const { competitions } = loadCompetitions();
+    for (const id of ["europa-league", "conference-league"]) {
+      const competition = competitions.find((c) => c.id === id);
+      expect(competition?.tier, id).toBe("A");
+      expect(competition?.view, id).toBe("secondary");
+    }
+  });
+
+  it("view, when given, is main, secondary or national", () => {
+    for (const competition of loadCompetitions().competitions) {
+      if (competition.view === undefined) continue;
+      expect(["main", "secondary", "national"], competition.id).toContain(competition.view);
+    }
+  });
+
   it("teams.yaml is valid, and favourites, follow and derbies name known teams", () => {
     const file = loadTeams();
     const known = new Set(Object.keys(file.teams));

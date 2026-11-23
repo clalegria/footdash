@@ -11,6 +11,9 @@
 
 export type Tier = "A" | "B" | "C" | "N";
 
+/** The dashboard's tables views: main clubs, secondary clubs, national teams. */
+export type TablesView = "main" | "secondary" | "national";
+
 export type Competition = {
   id: string;
   name: string;
@@ -25,6 +28,8 @@ export type Competition = {
   flag?: string;
   /** A hairline is drawn under each of these table positions; from config (# verify). */
   cutLines: number[];
+  /** Which tables view shows it by default: main clubs, secondary clubs or national teams; from config. The owner can move a club competition between main and secondary. */
+  defaultView: TablesView;
 };
 
 export type TeamLinks = {

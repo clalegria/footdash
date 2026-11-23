@@ -4,17 +4,24 @@ import { Calendar } from "../components/dashboard/Calendar.js";
 import { Footer } from "../components/dashboard/Footer.js";
 import { Leaders } from "../components/dashboard/Leaders.js";
 import { LeagueTable } from "../components/dashboard/LeagueTable.js";
-import { OtherLeagues } from "../components/dashboard/OtherLeagues.js";
-import { HiddenLeaguesRail, InterestRail } from "../components/dashboard/Rail.js";
+import { InterestRail, ViewRail } from "../components/dashboard/Rail.js";
 import { Header } from "../components/Header.js";
 import { useLang } from "../components/LangProvider.js";
 import type { InterestFilter } from "../lib/dashboard.js";
-import { readHidden, saveHidden } from "../lib/hiddenCompetitions.js";
 import { readInterestFilter, saveInterestFilter } from "../lib/interestFilter.js";
 import { loadSnapshot } from "../lib/snapshot.js";
 import { readCompact, saveCompact } from "../lib/tableMode.js";
+import {
+  miniColumnCount,
+  readOverrides,
+  readView,
+  saveOverrides,
+  saveView,
+  splitForView,
+  stackMinis,
+} from "../lib/tablesView.js";
 import { effectiveTiers, readTeamTiers } from "../lib/teamTiers.js";
-import type { Snapshot } from "../model.js";
+import type { Competition, Snapshot, TablesView } from "../model.js";
 
 /** Home: the desktop dashboard (tables on top, a 7-day calendar below). */
 export const Route = createFileRoute("/")({ component: Dashboard });
@@ -29,7 +36,9 @@ function Dashboard() {
   const [state, setState] = useState<LoadState>({ status: "loading" });
   // Fixed at load: the calendar and the freshness ages are measured from this moment.
   const [now] = useState(() => new Date());
-  const [hiddenIds, setHiddenIds] = useState<string[]>(readHidden);
+  // Which tables the top half shows, and which club competitions the owner moved. Remembered.
+  const [view, setView] = useState<TablesView>(readView);
+  const [overrides, setOverrides] = useState(readOverrides);
   // Competition id the calendar is filtered to; not remembered.
   const [filterId, setFilterId] = useState<string | null>(null);
   // Matches mode: short tables, no Leaders, more room for the calendar. Remembered.
@@ -51,17 +60,17 @@ function Dashboard() {
     saveCompact(next);
   }
 
-  function hideCompetition(id: string) {
-    const next = [...hiddenIds, id];
-    setHiddenIds(next);
-    saveHidden(next);
-    if (filterId === id) setFilterId(null);
+  function chooseView(next: TablesView) {
+    setView(next);
+    saveView(next);
   }
 
-  function restoreCompetition(id: string) {
-    const next = hiddenIds.filter((hidden) => hidden !== id);
-    setHiddenIds(next);
-    saveHidden(next);
+  function moveCompetition(id: string, to: "main" | "secondary") {
+    const next = { ...overrides, [id]: to };
+    setOverrides(next);
+    saveOverrides(next);
+    // Its filter button leaves this view, so a filter on it would be stuck on.
+    if (filterId === id) setFilterId(null);
   }
 
   useEffect(() => {
@@ -100,19 +109,37 @@ function Dashboard() {
   const snapshot = state.snapshot;
   const tiers = effectiveTiers(storedTiers, snapshot);
   const teams = new Map(snapshot.teams.map((team) => [team.id, team]));
-  const tierA = snapshot.competitions.filter((c) => c.tier === "A");
-  const visible = tierA.filter((c) => !hiddenIds.includes(c.id));
+  const split = splitForView(snapshot.competitions, overrides, view);
+  // The national view shows every competition as a full column (none have data yet).
+  const fullColumns = view === "national" ? [...split.full, ...split.minis] : split.full;
+  const miniColumns =
+    view === "national"
+      ? []
+      : stackMinis(split.minis, miniColumnCount(fullColumns.length, split.minis.length));
+  const columnCount = fullColumns.length + miniColumns.length;
   // A CSS variable rather than gridTemplateColumns itself, so the narrow-screen media
   // queries in index.css can still override the column count.
-  const leaguesStyle = { "--cols": Math.max(1, visible.length) } as CSSProperties;
-  const hidden = tierA.filter((c) => hiddenIds.includes(c.id));
+  const leaguesStyle = { "--cols": Math.max(1, columnCount) } as CSSProperties;
+  // The other view a competition can be moved to; national ones cannot be moved.
+  const moveTarget = view === "main" ? "secondary" : view === "secondary" ? "main" : undefined;
+
+  function standingsOf(competition: Competition) {
+    return snapshot.standings.filter((s) => s.competitionId === competition.id);
+  }
+
+  function toggleFilterOf(competition: Competition) {
+    setFilterId(filterId === competition.id ? null : competition.id);
+  }
 
   return (
     <div className="app dash">
       <Header generatedUtc={snapshot.generatedUtc} />
-      <HiddenLeaguesRail hiddenCompetitions={hidden} onRestore={restoreCompetition} />
+      <ViewRail value={view} onChange={chooseView} />
       <main className="leagues" style={leaguesStyle}>
-        {visible.map((competition) => (
+        {view === "national" && columnCount === 0 ? (
+          <p className="empty-view">{t.nationalSoon}</p>
+        ) : null}
+        {fullColumns.map((competition) => (
           <section
             className={competition.flag === "eu" ? "lg eu" : "lg"}
             key={competition.id}
@@ -120,14 +147,15 @@ function Dashboard() {
           >
             <LeagueTable
               competition={competition}
-              rows={snapshot.standings.filter((s) => s.competitionId === competition.id)}
+              rows={standingsOf(competition)}
               teams={teams}
               filtered={filterId === competition.id}
               compact={compact}
-              onToggleFilter={() =>
-                setFilterId(filterId === competition.id ? null : competition.id)
+              onToggleFilter={() => toggleFilterOf(competition)}
+              moveTo={moveTarget}
+              onMove={() =>
+                moveTarget === undefined ? undefined : moveCompetition(competition.id, moveTarget)
               }
-              onHide={() => hideCompetition(competition.id)}
             />
             {compact ? null : (
               <Leaders
@@ -136,6 +164,33 @@ function Dashboard() {
               />
             )}
           </section>
+        ))}
+        {miniColumns.map((stack) => (
+          <div className="lg-stack" key={stack.map((c) => c.id).join("+")}>
+            {stack.map((competition) => (
+              <section className="lg" key={competition.id} aria-label={competition.name}>
+                <LeagueTable
+                  competition={competition}
+                  rows={standingsOf(competition)}
+                  teams={teams}
+                  filtered={filterId === competition.id}
+                  compact={true}
+                  onToggleFilter={() => toggleFilterOf(competition)}
+                  moveTo={moveTarget}
+                  onMove={() =>
+                    moveTarget === undefined
+                      ? undefined
+                      : moveCompetition(competition.id, moveTarget)
+                  }
+                />
+                <Leaders
+                  leaders={snapshot.leaders.find((l) => l.competitionId === competition.id)}
+                  teams={teams}
+                  limit={1}
+                />
+              </section>
+            ))}
+          </div>
         ))}
       </main>
       <button type="button" className="split" onClick={toggleCompact}>
@@ -166,7 +221,6 @@ function Dashboard() {
           competitionFilter={filterId}
           interestFilter={interestFilter}
         />
-        <OtherLeagues />
       </div>
       <Footer sources={snapshot.sources} generatedUtc={snapshot.generatedUtc} now={now} />
     </div>

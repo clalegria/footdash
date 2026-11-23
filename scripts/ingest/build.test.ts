@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { loadCompetitions, loadTeams } from "../lib/config.js";
-import { buildCompetitionData, type Windows } from "./build.js";
+import { buildCompetitionData, defaultViewOf, type Windows } from "./build.js";
 import { createTeamResolver } from "./teamIdentity.js";
 import { providerCompetitionFromFixtures } from "./testFixtures.js";
 
@@ -42,6 +42,7 @@ describe("buildCompetitionData", () => {
       code: config.code,
       ...(config.flag !== undefined ? { flag: config.flag } : {}),
       cutLines: config.cut_lines,
+      defaultView: "main",
     });
   });
 
@@ -116,5 +117,21 @@ describe("buildCompetitionData", () => {
     expect(data.competition.season).toBe("2026-27");
     expect(data.competition.cutLines).toEqual(configOf("champions-league").cut_lines);
     expect(data.standings.length).toBe(provider.standings.length);
+  });
+});
+
+describe("defaultViewOf", () => {
+  const base = configOf("liga-portugal");
+
+  it("an explicit view wins over the tier", () => {
+    expect(defaultViewOf({ ...base, tier: "A", view: "secondary" })).toBe("secondary");
+    expect(defaultViewOf({ ...base, tier: "B", view: "main" })).toBe("main");
+  });
+
+  it("defaults to main for Tier A, secondary for B and C, national for N", () => {
+    expect(defaultViewOf({ ...base, tier: "A", view: undefined })).toBe("main");
+    expect(defaultViewOf({ ...base, tier: "B", view: undefined })).toBe("secondary");
+    expect(defaultViewOf({ ...base, tier: "C", view: undefined })).toBe("secondary");
+    expect(defaultViewOf({ ...base, tier: "N", view: undefined })).toBe("national");
   });
 });

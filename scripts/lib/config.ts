@@ -20,6 +20,8 @@ const competitionSchema = z.object({
   flag: z.string().optional(),
   tier: tierSchema,
   type: z.enum(["league", "cup", "tournament"]),
+  /** The tables view it starts in; omitted = main for Tier A, secondary for B, national for N. */
+  view: z.enum(["main", "secondary", "national"]).optional(),
   /** A line is drawn under each of these table positions; empty when none. */
   cut_lines: z.array(z.number().int()).default([]),
   providers: z.object({

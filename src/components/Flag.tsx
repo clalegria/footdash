@@ -85,6 +85,52 @@ function shapes(code: string): ReactNode | undefined {
           <circle cx="12" cy="8" r="3.2" fill="#002776" />
         </>
       );
+    case "be":
+      return (
+        <>
+          <rect width="24" height="16" fill="#fae042" />
+          <rect width="8" height="16" fill="#000000" />
+          <rect x="16" width="8" height="16" fill="#ed2939" />
+        </>
+      );
+    case "tr":
+      return (
+        <>
+          <rect width="24" height="16" fill="#e30a17" />
+          <circle cx="9" cy="8" r="4" fill="#ffffff" />
+          <circle cx="10.2" cy="8" r="3.2" fill="#e30a17" />
+          <circle cx="14" cy="8" r="1.4" fill="#ffffff" />
+        </>
+      );
+    case "gr":
+      return (
+        <>
+          <rect width="24" height="16" fill="#0d5eaf" />
+          <rect y="1.78" width="24" height="1.78" fill="#ffffff" />
+          <rect y="5.33" width="24" height="1.78" fill="#ffffff" />
+          <rect y="8.89" width="24" height="1.78" fill="#ffffff" />
+          <rect y="12.44" width="24" height="1.78" fill="#ffffff" />
+          <rect width="10" height="8.9" fill="#0d5eaf" />
+          <rect x="4" width="2" height="8.9" fill="#ffffff" />
+          <rect y="3.45" width="10" height="2" fill="#ffffff" />
+        </>
+      );
+    case "at":
+      return (
+        <>
+          <rect width="24" height="16" fill="#ffffff" />
+          <rect width="24" height="5.34" fill="#ed2939" />
+          <rect y="10.66" width="24" height="5.34" fill="#ed2939" />
+        </>
+      );
+    case "ch":
+      return (
+        <>
+          <rect width="24" height="16" fill="#d52b1e" />
+          <rect x="10.5" y="3" width="3" height="10" fill="#ffffff" />
+          <rect x="7" y="6.5" width="10" height="3" fill="#ffffff" />
+        </>
+      );
     case "eu":
       return (
         <>

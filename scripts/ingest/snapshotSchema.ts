@@ -74,6 +74,7 @@ export const snapshotSchema = z.object({
       code: z.string(),
       flag: z.string().optional(),
       cutLines: z.array(z.number()),
+      defaultView: z.enum(["main", "secondary", "national"]),
     }),
   ),
   teams: z.array(

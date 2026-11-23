@@ -12,8 +12,9 @@ is the fallback for its 12 competitions when ESPN fails; API-Football only if a 
 
 ## ESPN site API (unofficial, no key)
 
-- **All 27 slugs in `competitions.yaml` work** and report the current season where one
-  is running (`2026-27 …`, Brasileirão and Libertadores `2026`).
+- **The original 27 slugs work** and report the current season where one is running
+  (`2026-27 …`, Brasileirão and Libertadores `2026`). Of the five added 2026-11-23, bel.1,
+  tur.1, gre.1 and aut.1 have 2026-27 standings; **sui.1 is stuck on 2025-26** (a real gap).
 - **Fixtures**: scoreboard by **month** (`?dates=202611`). The documented day range
   (`?dates=20261114-20261128`) now returns HTTP 400, even for two days; single days
   work. A ±14-day window costs 2 calls per competition.

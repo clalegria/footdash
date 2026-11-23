@@ -1,7 +1,6 @@
 import type { ReactNode } from "react";
 import type { InterestFilter } from "../../lib/dashboard.js";
-import type { Competition } from "../../model.js";
-import { Flag } from "../Flag.js";
+import type { TablesView } from "../../model.js";
 import { useLang } from "../LangProvider.js";
 
 /** A 2x2 grid of squares: every match. */
@@ -61,30 +60,85 @@ function MainSecondaryIcon() {
   );
 }
 
-type HiddenLeaguesRailProps = {
-  hiddenCompetitions: Competition[];
-  onRestore: (id: string) => void;
+const SHIELD = "M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z";
+
+/** A filled shield: the main clubs. */
+function ClubsMainIcon() {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.8"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <path d={SHIELD} fill="currentColor" />
+    </svg>
+  );
+}
+
+/** An outline shield: the secondary clubs. */
+function ClubsSecondaryIcon() {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.8"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <path d={SHIELD} />
+    </svg>
+  );
+}
+
+/** A flag on a pole: the national teams. */
+function NationalIcon() {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.8"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <path d="M6 21V4M6 4h12l-2.5 4L18 12H6" />
+    </svg>
+  );
+}
+
+type ViewRailProps = {
+  value: TablesView;
+  onChange: (value: TablesView) => void;
 };
 
-/** The left rail's top part: one flag button per hidden league, to bring it back. */
-export function HiddenLeaguesRail({ hiddenCompetitions, onRestore }: HiddenLeaguesRailProps) {
+/** The top of the left rail: three icon buttons choosing what the tables area shows. */
+export function ViewRail({ value, onChange }: ViewRailProps) {
   const { t } = useLang();
+  const options: Array<{ value: TablesView; label: string; icon: ReactNode }> = [
+    { value: "main", label: t.viewMain, icon: <ClubsMainIcon /> },
+    { value: "secondary", label: t.viewSecondary, icon: <ClubsSecondaryIcon /> },
+    { value: "national", label: t.viewNational, icon: <NationalIcon /> },
+  ];
   return (
-    <fieldset className="rail rail-top" aria-label={t.hiddenLeagues}>
-      {hiddenCompetitions.map((competition) => (
+    <fieldset className="rail rail-top" aria-label={t.viewGroup}>
+      {options.map((option) => (
         <button
+          key={option.value}
           type="button"
-          className="lg-btn restore-btn"
-          key={competition.id}
-          aria-label={t.showLeague(competition.name)}
-          title={t.showLeague(competition.name)}
-          onClick={() => onRestore(competition.id)}
+          className="icon-btn rail-btn"
+          aria-pressed={value === option.value}
+          aria-label={option.label}
+          title={option.label}
+          onClick={() => onChange(option.value)}
         >
-          {competition.flag === undefined ? (
-            competition.code
-          ) : (
-            <Flag code={competition.flag} title={competition.name} />
-          )}
+          {option.icon}
         </button>
       ))}
     </fieldset>

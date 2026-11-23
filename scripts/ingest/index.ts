@@ -1,5 +1,5 @@
 /**
- * `pnpm ingest`: fetches the Tier A competitions from ESPN and writes
+ * `pnpm ingest`: fetches the Tier A and B competitions from ESPN and writes
  * public/data/dashboard.json (the Snapshot in src/model.ts).
  *
  * This is the only ingest file that reads or writes files and reads the clock;
@@ -66,7 +66,9 @@ async function main(): Promise<void> {
   // Fetch far enough ahead for both windows.
   const futureDays = Math.max(windows.week.future, windows.active.future);
 
-  const competitions = competitionsFile.competitions.filter((c) => c.tier === "A");
+  const competitions = competitionsFile.competitions.filter(
+    (c) => c.tier === "A" || c.tier === "B",
+  );
   const resolver = createTeamResolver(teamsFile.teams);
   const previous = readPreviousSnapshot();
 

@@ -37,11 +37,15 @@ export type Dictionary = {
   statusLong: Record<MatchStatus, string>;
   /** "Atualizado sáb 21 nov, 14:05". */
   updatedAt: (when: string) => string;
-  hideLeague: (name: string) => string;
-  showLeague: (name: string) => string;
+  moveToSecondary: string;
+  moveToMain: string;
   filterLeague: (name: string) => string;
   clearFilter: string;
-  hiddenLeagues: string;
+  viewGroup: string;
+  viewMain: string;
+  viewSecondary: string;
+  viewNational: string;
+  nationalSoon: string;
   /** The divider's action while tables are full: shrink them. */
   moreRoomForMatches: string;
   /** The divider's action while tables are short: restore them. */
@@ -65,8 +69,6 @@ export type Dictionary = {
   secondaryCount: (n: number) => string;
   goalsCount: (n: number) => string;
   assistsCount: (n: number) => string;
-  otherLeagues: string;
-  otherLeaguesSoon: string;
   /** "há 3 h" / "3 h ago". */
   ago: (age: string) => string;
   updated: string;
@@ -108,11 +110,15 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
       CANCELLED: "Cancelado",
     },
     updatedAt: (when) => `Atualizado ${when}`,
-    hideLeague: (name) => `Esconder ${name}`,
-    showLeague: (name) => `Mostrar ${name}`,
+    moveToSecondary: "Passar para a secundária",
+    moveToMain: "Passar para a principal",
     filterLeague: (name) => `Mostrar só os jogos de ${name}`,
     clearFilter: "Mostrar os jogos de todas as competições",
-    hiddenLeagues: "Competições escondidas",
+    viewGroup: "Vista das classificações",
+    viewMain: "Clubes (principal)",
+    viewSecondary: "Clubes (secundária)",
+    viewNational: "Seleções",
+    nationalSoon: "Seleções: em breve",
     moreRoomForMatches: "Mais espaço para os jogos",
     fullTables: "Classificações completas",
     interestGroup: "Filtrar jogos por interesse",
@@ -134,8 +140,6 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     secondaryCount: (n) => (n === 1 ? "1 secundária" : `${n} secundárias`),
     goalsCount: (n) => (n === 1 ? "1 golo" : `${n} golos`),
     assistsCount: (n) => (n === 1 ? "1 assistência" : `${n} assistências`),
-    otherLeagues: "Outras ligas",
-    otherLeaguesSoon: "Em breve",
     ago: (age) => `há ${age}`,
     updated: "atualizado",
     staleLead: "dados de",
@@ -174,11 +178,15 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
       CANCELLED: "Cancelled",
     },
     updatedAt: (when) => `Updated ${when}`,
-    hideLeague: (name) => `Hide ${name}`,
-    showLeague: (name) => `Show ${name}`,
+    moveToSecondary: "Move to secondary",
+    moveToMain: "Move to main",
     filterLeague: (name) => `Show only ${name} matches`,
     clearFilter: "Show matches from all competitions",
-    hiddenLeagues: "Hidden competitions",
+    viewGroup: "Tables view",
+    viewMain: "Clubs (main)",
+    viewSecondary: "Clubs (secondary)",
+    viewNational: "National teams",
+    nationalSoon: "National teams: coming soon",
     moreRoomForMatches: "More room for matches",
     fullTables: "Full tables",
     interestGroup: "Filter matches by interest",
@@ -200,8 +208,6 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     secondaryCount: (n) => `${n} secondary`,
     goalsCount: (n) => (n === 1 ? "1 goal" : `${n} goals`),
     assistsCount: (n) => (n === 1 ? "1 assist" : `${n} assists`),
-    otherLeagues: "Other leagues",
-    otherLeaguesSoon: "Coming soon",
     ago: (age) => `${age} ago`,
     updated: "updated",
     staleLead: "data from",

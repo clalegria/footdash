@@ -3,7 +3,7 @@
  * keeps the week window's matches, fills in form, decides whether the competition
  * is active. Pure: "now" is always passed in.
  */
-import type { Match, StandingRow, Team } from "../../src/model.js";
+import type { Match, StandingRow, TablesView, Team } from "../../src/model.js";
 import type { CompetitionConfig } from "../lib/config.js";
 import { isInWindow, windowAround } from "../probe/window.js";
 import { computeForm } from "./form.js";
@@ -21,6 +21,14 @@ export type Windows = {
 function matchesInWindow(matches: Match[], now: Date, days: DayWindow): Match[] {
   const window = windowAround(now, days.past, days.future);
   return matches.filter((match) => isInWindow(match.kickoffUtc, window));
+}
+
+/** The tables view a competition starts in: config's `view`, else by tier. */
+export function defaultViewOf(config: CompetitionConfig): TablesView {
+  if (config.view !== undefined) return config.view;
+  if (config.tier === "N") return "national";
+  if (config.tier === "A") return "main";
+  return "secondary";
 }
 
 export function buildCompetitionData(
@@ -62,6 +70,7 @@ export function buildCompetitionData(
       code: config.code,
       ...(config.flag !== undefined ? { flag: config.flag } : {}),
       cutLines: config.cut_lines,
+      defaultView: defaultViewOf(config),
     },
     teams,
     standings,

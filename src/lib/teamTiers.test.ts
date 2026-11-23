@@ -24,6 +24,7 @@ function competition(id: string, tier: Competition["tier"], flag: string): Compe
     code: id.slice(0, 2).toUpperCase(),
     flag,
     cutLines: [],
+    defaultView: "main",
   };
 }
 

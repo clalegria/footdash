@@ -9,7 +9,7 @@ deleted; git keeps the history.
    importance sort, goals and assists charts. [trends](design/trends.md)
 3. **PT TV**: rights map, overrides, "other countries" links. [tv](design/tv.md)
 4. **Highlights**: YouTube RSS accumulation and matching. [highlights](design/highlights.md)
-5. **Gaps**: Tier B, Tier C (UEL/UECL, cups, Libertadores) and Tier N (national teams,
+5. **Gaps**: Tier C (cups, Libertadores), Tier N (national teams,
    qualifiers); football-data.org as ESPN fallback; API-Football only for a real gap.
 6. **Cut lines**: replace the `# verify` guesses in `competitions.yaml` `cut_lines` with
    real European and relegation places per season (ESPN standings entries may carry a

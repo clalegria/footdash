@@ -11,9 +11,9 @@ Tiers live in `config/competitions.yaml`; this is what each tier shows.
 
 | Tier | Competitions | Shown |
 |---|---|---|
-| A | PL, La Liga, Serie A, Bundesliga, Ligue 1, Liga Portugal, Champions League | Table + trends + week view + goals/assists + TV + highlights |
-| B | Eredivisie, Scottish Prem, Brasileirão, Championship (+ config) | Table + last/next round |
-| C | UEL, UECL, domestic cups, Libertadores | Week view with round name; UEL/UECL also a league-phase table |
+| A | PL, La Liga, Serie A, Bundesliga, Ligue 1, Liga Portugal, UCL, UEL, UECL | Table + trends + week view + goals/assists + TV + highlights |
+| B | Eredivisie, Scottish Prem, Belgium, Brasileirão, Turkey, Greece, Austria, Switzerland, Championship (+ config) | Top 5 + top scorer and assister + last/next round |
+| C | Domestic cups, Libertadores | Week view with round name |
 | N | World Cup, Euros, Nations League, Copa América, AFCON, WC/Euro qualifiers | Only while active; tournament table/bracket |
 
 - DECIDED: "active" = a match inside `active_window_days` (±14). Inactive competitions

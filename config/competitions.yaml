@@ -16,6 +16,8 @@ active_window_days: { past: 14, future: 14 }
 #   flag:      the flag shown before the name and on calendar lines: a country
 #              code (pt, gb-eng, es...), or eu for a European competition, which
 #              also gets its own header colour; omitted means the code is shown
+#   view:      main | secondary | national, the tables view it starts in;
+#              omitted = main for Tier A, secondary for Tier B, national for Tier N
 #   cut_lines: a line is drawn under each of these table positions (the last
 #              European place, the last safe place)
 # The dashboard shows Tier A left to right in the order listed here.
@@ -77,6 +79,26 @@ competitions:
     type: tournament
     cut_lines: [8, 24] # top 8 to the last 16, 9-24 to the play-offs
     providers: { footballData: CL, espn: uefa.champions }
+  - id: europa-league
+    name: UEFA Europa League
+    code: UEL
+    flag: eu
+    tier: A
+    view: secondary
+    type: tournament
+    cut_lines: [8, 24] # verify
+    providers: { apiFootball: null, espn: uefa.europa }
+    apiFootballSearch: { name: "UEFA Europa League", country: World } # verify
+  - id: conference-league
+    name: UEFA Conference League
+    code: UECL
+    flag: eu
+    tier: A
+    view: secondary
+    type: tournament
+    cut_lines: [8, 24] # verify
+    providers: { apiFootball: null, espn: uefa.europa.conf }
+    apiFootballSearch: { name: "Conference League", country: World } # verify
 
   # ── Tier B: table + last/next round ──
   - id: eredivisie
@@ -94,6 +116,13 @@ competitions:
     type: league
     providers: { apiFootball: null, espn: sco.1 }
     apiFootballSearch: { name: "Premiership", country: Scotland } # verify
+  - id: belgian-pro-league
+    name: Belgian Pro League
+    code: BEL
+    flag: be
+    tier: B
+    type: league
+    providers: { apiFootball: null, espn: bel.1 } # espn slug: verify
   - id: brasileirao
     name: Brasileirão Série A
     code: BRA
@@ -101,6 +130,34 @@ competitions:
     tier: B
     type: league
     providers: { footballData: BSA, espn: bra.1 }
+  - id: super-lig
+    name: Süper Lig
+    code: TUR
+    flag: tr
+    tier: B
+    type: league
+    providers: { apiFootball: null, espn: tur.1 } # espn slug: verify
+  - id: greek-super-league
+    name: Greek Super League
+    code: GRE
+    flag: gr
+    tier: B
+    type: league
+    providers: { apiFootball: null, espn: gre.1 } # espn slug: verify
+  - id: austrian-bundesliga
+    name: Austrian Bundesliga
+    code: AUT
+    flag: at
+    tier: B
+    type: league
+    providers: { apiFootball: null, espn: aut.1 } # espn slug: verify
+  - id: swiss-super-league
+    name: Swiss Super League
+    code: SUI
+    flag: ch
+    tier: B
+    type: league
+    providers: { apiFootball: null, espn: sui.1 } # verify: ESPN had no 2026-27 standings on 2026-11-23
   - id: championship
     name: EFL Championship
     code: ELC
@@ -110,22 +167,6 @@ competitions:
     providers: { footballData: ELC, espn: eng.2 }
 
   # ── Tier C: week view when active ──
-  - id: europa-league
-    name: UEFA Europa League
-    code: UEL
-    flag: eu
-    tier: C
-    type: tournament
-    providers: { apiFootball: null, espn: uefa.europa }
-    apiFootballSearch: { name: "UEFA Europa League", country: World } # verify
-  - id: conference-league
-    name: UEFA Conference League
-    code: UECL
-    flag: eu
-    tier: C
-    type: tournament
-    providers: { apiFootball: null, espn: uefa.europa.conf }
-    apiFootballSearch: { name: "Conference League", country: World } # verify
   - id: fa-cup
     name: FA Cup
     code: FAC

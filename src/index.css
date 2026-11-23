@@ -227,6 +227,22 @@ button {
 .leagues > * {
   min-width: 0;
 }
+/* A column of mini cards: each card keeps its own height, the stack starts at the top. */
+.lg-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-content: start;
+  align-self: start;
+}
+.empty-view {
+  grid-column: 1 / -1;
+  align-self: center;
+  justify-self: center;
+  margin: 0;
+  color: var(--color-subtle);
+  font-size: 14px;
+}
 .lg {
   background: var(--color-card);
   border: 1px solid var(--color-border);
@@ -289,14 +305,6 @@ button {
 .lg-btn svg {
   width: 12px;
   height: 12px;
-}
-.restore-btn {
-  width: 28px;
-  height: 28px;
-  padding: 0;
-  border-color: var(--color-border);
-  font-family: var(--font-mono);
-  font-size: 10px;
 }
 .updated {
   margin-left: auto;
@@ -490,11 +498,10 @@ button {
   height: 10px;
 }
 
-/* ── Bottom band: calendar + Tier B sidebar ── */
+/* ── Bottom band: the calendar, full width ── */
 .lower {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 200px;
-  gap: 8px;
+  grid-template-columns: minmax(0, 1fr);
   min-height: 0;
 }
 .lower > * {
@@ -706,29 +713,6 @@ button {
   background: var(--color-primary);
 }
 
-.side {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  overflow-y: auto;
-  scrollbar-width: thin;
-  scrollbar-color: var(--color-border) transparent;
-}
-.side-title {
-  flex: none;
-  font-size: 9px;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  color: var(--color-subtle);
-  padding-inline: 2px;
-}
-.mini {
-  flex: none;
-  background: var(--color-card);
-  border: 1px solid var(--color-border);
-}
-
 /* ── Footer ── */
 .foot {
   display: flex;
@@ -796,25 +780,11 @@ button {
   .leagues {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
-  .lower {
-    grid-template-columns: minmax(0, 1fr);
-  }
   .days {
     grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
   }
   .day {
     max-height: 260px;
-  }
-  .side {
-    flex-direction: row;
-    flex-wrap: wrap;
-    overflow: visible;
-  }
-  .side-title {
-    width: 100%;
-  }
-  .mini {
-    flex: 1 1 200px;
   }
 }
 @media (max-width: 899px) {
@@ -870,14 +840,6 @@ button {
 }
 .m.live .t {
   color: var(--color-primary);
-}
-.mini.placeholder {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 120px;
-  color: var(--color-subtle);
-  border-style: dashed;
 }
 .app-message {
   grid-template-rows: auto 1fr;

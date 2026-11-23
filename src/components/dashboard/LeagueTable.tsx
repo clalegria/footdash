@@ -42,7 +42,9 @@ type Props = {
   /** Matches mode: only the top rows, so the table needs no scrolling. */
   compact: boolean;
   onToggleFilter: () => void;
-  onHide: () => void;
+  /** Which view the move button sends the competition to; absent means no button. */
+  moveTo?: "main" | "secondary" | undefined;
+  onMove?: () => void;
 };
 
 /** A funnel: filter the calendar. */
@@ -54,16 +56,20 @@ function FilterIcon() {
   );
 }
 
-/** An eye with a slash: hide this league. */
-function HideIcon() {
+/** An arrow pointing down: move to the secondary view. */
+function DownIcon() {
   return (
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
-      <path
-        strokeLinejoin="round"
-        d="M2 12s3.8-6.5 10-6.5S22 12 22 12s-3.8 6.5-10 6.5S2 12 2 12Z"
-      />
-      <circle cx="12" cy="12" r="2.8" />
-      <path strokeLinecap="round" d="M4 4l16 16" />
+      <path strokeLinecap="round" strokeLinejoin="round" d="M12 5v14M6 13l6 6 6-6" />
+    </svg>
+  );
+}
+
+/** An arrow pointing up: move to the main view. */
+function UpIcon() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+      <path strokeLinecap="round" strokeLinejoin="round" d="M12 19V5M6 11l6-6 6 6" />
     </svg>
   );
 }
@@ -76,7 +82,8 @@ export function LeagueTable({
   filtered,
   compact,
   onToggleFilter,
-  onHide,
+  moveTo,
+  onMove,
 }: Props) {
   const { t } = useLang();
   const allLines = pickTableLines(rows, competition.cutLines);
@@ -101,15 +108,17 @@ export function LeagueTable({
         >
           <FilterIcon />
         </button>
-        <button
-          type="button"
-          className="lg-btn"
-          aria-label={t.hideLeague(competition.name)}
-          title={t.hideLeague(competition.name)}
-          onClick={onHide}
-        >
-          <HideIcon />
-        </button>
+        {moveTo === undefined ? null : (
+          <button
+            type="button"
+            className="lg-btn"
+            aria-label={moveTo === "secondary" ? t.moveToSecondary : t.moveToMain}
+            title={moveTo === "secondary" ? t.moveToSecondary : t.moveToMain}
+            onClick={onMove}
+          >
+            {moveTo === "secondary" ? <DownIcon /> : <UpIcon />}
+          </button>
+        )}
       </div>
       <div className="tbl-scroll">
         <table className="tbl">
