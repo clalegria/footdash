@@ -114,7 +114,7 @@ teams:
     providers: { espn: 86 }
   atletico-madrid:
     name: Atlético Madrid
-    aliases: [Atlético Madrid, Atletico Madrid, Atlético de Madrid, Atlético]
+    aliases: [Atlético Madrid, Atletico Madrid, Atlético de Madrid, Atlético, Atl Madrid]
     providers: { espn: 1068 }
   internazionale:
     name: Internazionale
@@ -236,3 +236,25 @@ teams:
     name: Atalanta
     aliases: [Atalanta]
     providers: { espn: 105 }
+  # Other teams, listed only for the names highlight titles use (slug = ESPN's name).
+  # Misspellings seen in DAZN Portugal titles are kept on purpose.
+  fc-cologne:
+    name: FC Cologne
+    aliases: [FC Cologne, Cologne, Köln, 1. FC Köln, FC Köln]
+    providers: { espn: 122 }
+  hamburg-sv:
+    name: Hamburg SV
+    aliases: [Hamburg SV, Hamburger SV, HSV]
+    providers: { espn: 127 }
+  celta-vigo:
+    name: Celta Vigo
+    aliases: [Celta Vigo, Celta, RC Celta]
+    providers: { espn: 85 }
+  fulham:
+    name: Fulham
+    aliases: [Fulham, Fullham]
+    providers: { espn: 370 }
+  ipswich-town:
+    name: Ipswich Town
+    aliases: [Ipswich Town, Ipswich, Ipwitch]
+    providers: { espn: 373 }

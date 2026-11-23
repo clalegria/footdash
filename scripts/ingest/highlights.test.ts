@@ -173,18 +173,16 @@ describe("applyHighlights on the recorded feeds", () => {
     expect(result.report.matched).toBe(fixtureMatches.length);
   });
 
-  it("Getafe v Atlético: DAZN's 'Atl Madrid' is not an alias, so LaLiga's accented title wins", () => {
+  it("Getafe v Atlético: DAZN's 'Atl Madrid' is an alias, so DAZN Portugal's resumo wins", () => {
     const highlight = byId(result.matches, "m-gea").highlight;
-    expect(highlight?.channel).toBe("LaLiga");
-    expect(highlight?.title).toBe("GETAFE CF 0 - 3 ATLÉTICO DE MADRID | RESUMEN LALIGA EA SPORTS");
-    expect(highlight?.url).toMatch(/^https:\/\/www\.youtube\.com\/watch\?v=[\w-]{11}$/);
     const dazn = videos.find((v) => v.title === "Resumo | Getafe 0-3 Atl Madrid | LALIGA 26/27");
     expect(dazn).toBeDefined();
-    expect(highlight?.url.endsWith(dazn?.id ?? "")).toBe(false);
+    expect(highlight?.channel).toBe("DAZN Portugal");
+    expect(highlight?.url).toBe(`https://www.youtube.com/watch?v=${dazn?.id}`);
   });
 
-  it("reports the DAZN resumo it could not place, so the owner can add an alias", () => {
-    expect(result.report.unmatchedTitles).toContain(
+  it("no longer reports the DAZN resumo once the alias places it", () => {
+    expect(result.report.unmatchedTitles).not.toContain(
       "DAZN Portugal: Resumo | Getafe 0-3 Atl Madrid | LALIGA 26/27",
     );
   });
