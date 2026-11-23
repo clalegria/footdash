@@ -10,7 +10,7 @@ import {
 
 describe("formatMatchDay", () => {
   it("formats a winter date Portuguese-style", () => {
-    expect(formatMatchDay("2026-11-21T20:00:00Z")).toBe("sáb 21 nov");
+    expect(formatMatchDay("2026-11-21T20:00:00Z")).toBe("Sáb 21 Nov");
   });
 
   it("formats the same date English-style when asked", () => {
@@ -19,7 +19,7 @@ describe("formatMatchDay", () => {
 
   it("uses Madeira's date, not UTC's, around midnight in summer", () => {
     // 23:30 UTC on a Saturday in August is 00:30 Sunday in Madeira (UTC+1).
-    expect(formatMatchDay("2026-08-22T23:30:00Z")).toBe("dom 23 ago");
+    expect(formatMatchDay("2026-08-22T23:30:00Z")).toBe("Dom 23 Ago");
   });
 });
 
@@ -103,14 +103,14 @@ describe("calendarDays", () => {
 
 describe("formatDayKey", () => {
   it("follows the language", () => {
-    expect(formatDayKey("2026-11-21", "pt")).toBe("sáb 21 nov");
+    expect(formatDayKey("2026-11-21", "pt")).toBe("Sáb 21 Nov");
     expect(formatDayKey("2026-11-21", "en")).toBe("Sat 21 Nov");
   });
 });
 
 describe("formatUpdated", () => {
   it("shows day and Madeira time in Portuguese", () => {
-    expect(formatUpdated("2026-11-21T14:05:00Z")).toBe("sáb 21 nov, 14:05");
+    expect(formatUpdated("2026-11-21T14:05:00Z")).toBe("Sáb 21 Nov, 14:05");
   });
 
   it("shows the same instant in English", () => {
@@ -118,6 +118,6 @@ describe("formatUpdated", () => {
   });
 
   it("adds an hour in summer (UTC+1)", () => {
-    expect(formatUpdated("2026-08-22T23:30:00Z")).toBe("dom 23 ago, 00:30");
+    expect(formatUpdated("2026-08-22T23:30:00Z")).toBe("Dom 23 Ago, 00:30");
   });
 });

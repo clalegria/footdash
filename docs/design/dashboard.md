@@ -18,7 +18,7 @@ https://claude.ai/artifact/5Jwv5ouwc2r1HKWSTwM1At (sample data, frozen at Sun 22
   small buttons in it: filter the calendar to that competition (one at a time, not
   remembered) and hide the league (remembered in `localStorage`; the others widen, and
   a restore button with its flag appears in the left rail). Hiding does not touch the calendar.
-- The top bar shows "Atualizado sáb 21 nov, 14:05" (the snapshot's `generatedUtc`, Madeira
+- The top bar shows "Atualizado Sáb 21 Nov, 14:05" (the snapshot's `generatedUtc`, Madeira
   time). No refresh button for now. A leader row's tooltip reads
   "Kylian Mbappé (Real Madrid), 13 golos".
 - Under each table, **top-3 scorers and top-3 assists** side by side.

@@ -16,18 +16,26 @@ function localeFor(lang: TimeLang) {
   return lang === "pt" ? pt : enGB;
 }
 
-/** "sáb 21 nov" (pt) or "Sat 21 Nov" (en): short weekday, day, short month, Madeira time. */
-export function formatMatchDay(kickoffUtc: string, lang: TimeLang = "pt"): string {
-  return format(new TZDate(kickoffUtc, DISPLAY_TIME_ZONE), "EEE d MMM", {
-    locale: localeFor(lang),
-  });
+/** Capital first letter on each word, as English already prints them: "sáb 21 nov" → "Sáb 21 Nov". */
+function capitalizeWords(text: string): string {
+  return text.replace(
+    /(^|\s)(\p{L})/gu,
+    (_match, space: string, letter: string) => space + letter.toUpperCase(),
+  );
 }
 
-/** "sáb 21 nov, 14:05" / "Sat 21 Nov, 14:05": day and 24-hour time in Madeira time. */
+/** "Sáb 21 Nov" (pt) or "Sat 21 Nov" (en): short weekday, day, short month, Madeira time. */
+export function formatMatchDay(kickoffUtc: string, lang: TimeLang = "pt"): string {
+  return capitalizeWords(
+    format(new TZDate(kickoffUtc, DISPLAY_TIME_ZONE), "EEE d MMM", { locale: localeFor(lang) }),
+  );
+}
+
+/** "Sáb 21 Nov, 14:05" / "Sat 21 Nov, 14:05": day and 24-hour time in Madeira time. */
 export function formatUpdated(utc: string, lang: TimeLang = "pt"): string {
-  return format(new TZDate(utc, DISPLAY_TIME_ZONE), "EEE d MMM, HH:mm", {
-    locale: localeFor(lang),
-  });
+  return capitalizeWords(
+    format(new TZDate(utc, DISPLAY_TIME_ZONE), "EEE d MMM, HH:mm", { locale: localeFor(lang) }),
+  );
 }
 
 /** "20:45": 24-hour kick-off time in Madeira time. */
@@ -61,10 +69,10 @@ export function calendarDays(now: string | Date, before = 3, after = 3): Calenda
   return days;
 }
 
-/** "sáb 21 nov" / "Sat 21 Nov" for a day key from `calendarDays`. */
+/** "Sáb 21 Nov" / "Sat 21 Nov" for a day key from `calendarDays`. */
 export function formatDayKey(key: string, lang: TimeLang = "pt"): string {
   const [year, month, day] = key.split("-").map(Number);
   // Built at noon in the machine's own zone: the date parts then print back unchanged.
   const date = new Date(year ?? 1970, (month ?? 1) - 1, day ?? 1, 12);
-  return format(date, "EEE d MMM", { locale: localeFor(lang) });
+  return capitalizeWords(format(date, "EEE d MMM", { locale: localeFor(lang) }));
 }

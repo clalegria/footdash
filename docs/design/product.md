@@ -38,7 +38,7 @@ Tiers live in `config/competitions.yaml`; this is what each tier shows.
 ## UI
 Mobile-first. Top-right toggles, both remembered per browser:
 - DECIDED: **theme**, dark by default, light on request, as in alt-hist-race-sim.
-- DECIDED: **language**, Portuguese (default) or English; dates follow it (`sáb 21 nov` /
+- DECIDED: **language**, Portuguese (default) or English; dates follow it (`Sáb 21 Nov` /
   `Sat 21 Nov`). Team and competition names stay as the provider gives them, except
   national teams (`Polónia` / `Poland`).
 - **Home**: being redesigned as a one-screen desktop dashboard: `dashboard.md`. v1 was
