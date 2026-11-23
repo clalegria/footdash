@@ -26,7 +26,15 @@ competitions:
   ligue-1:
     channels: [Sport TV] # verify
   bundesliga:
-    channels: [] # TODO verify
+    channels: [DAZN] # owner, 2026-27
+  eredivisie:
+    channels: [DAZN] # owner, 2026-27
+  super-lig:
+    channels: [Sport TV] # owner, 2026-27
+  scottish-premiership:
+    channels: [Sport TV] # owner, 2026-27
+  brasileirao:
+    channels: [Canal 11] # owner, 2026-27
   dfb-pokal:
     channels: [] # TODO verify
 
