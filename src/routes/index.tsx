@@ -7,7 +7,7 @@ import { LeagueTable } from "../components/dashboard/LeagueTable.js";
 import { InterestRail, ViewRail } from "../components/dashboard/Rail.js";
 import { Header } from "../components/Header.js";
 import { useLang } from "../components/LangProvider.js";
-import type { InterestFilter } from "../lib/dashboard.js";
+import { type InterestFilter, matchDayRange } from "../lib/dashboard.js";
 import { readInterestFilter, saveInterestFilter } from "../lib/interestFilter.js";
 import { loadSnapshot } from "../lib/snapshot.js";
 import { readCompact, saveCompact } from "../lib/tableMode.js";
@@ -119,13 +119,14 @@ function Dashboard() {
   );
   const teams = new Map(snapshot.teams.map((team) => [team.id, team]));
   const split = splitForView(snapshot.competitions, overrides, view);
-  // The national view shows every competition as a full column (none have data yet).
-  const fullColumns = view === "national" ? [...split.full, ...split.minis] : split.full;
-  const miniColumns =
-    view === "national"
-      ? []
-      : stackMinis(split.minis, miniColumnCount(fullColumns.length, split.minis.length));
+  const fullColumns = split.full;
+  const miniColumns = stackMinis(
+    split.minis,
+    miniColumnCount(fullColumns.length, split.minis.length),
+  );
   const columnCount = fullColumns.length + miniColumns.length;
+  // The calendar's arrows stop at the snapshot's own first and last day, before any filter.
+  const dayRange = matchDayRange(snapshot.matches);
   // A CSS variable rather than gridTemplateColumns itself, so the narrow-screen media
   // queries in index.css can still override the column count.
   const leaguesStyle = { "--cols": Math.max(1, columnCount) } as CSSProperties;
@@ -144,7 +145,7 @@ function Dashboard() {
     <div className="app dash">
       <Header generatedUtc={snapshot.generatedUtc} />
       <ViewRail value={view} onChange={chooseView} />
-      <main className="leagues" style={leaguesStyle}>
+      <main className={compact ? "leagues compact" : "leagues"} style={leaguesStyle}>
         {view === "national" && columnCount === 0 ? (
           <p className="empty-view">{t.nationalSoon}</p>
         ) : null}
@@ -192,11 +193,13 @@ function Dashboard() {
                       : moveCompetition(competition.id, moveTarget)
                   }
                 />
-                <Leaders
-                  leaders={snapshot.leaders.find((l) => l.competitionId === competition.id)}
-                  teams={teams}
-                  limit={1}
-                />
+                {compact ? null : (
+                  <Leaders
+                    leaders={snapshot.leaders.find((l) => l.competitionId === competition.id)}
+                    teams={teams}
+                    limit={1}
+                  />
+                )}
               </section>
             ))}
           </div>
@@ -229,6 +232,7 @@ function Dashboard() {
           now={now}
           competitionFilter={filterId}
           interestFilter={interestFilter}
+          dayRange={dayRange}
         />
       </div>
       <Footer sources={snapshot.sources} generatedUtc={snapshot.generatedUtc} now={now} />

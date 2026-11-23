@@ -1,6 +1,9 @@
+import { type ReactNode, useState } from "react";
 import {
   bucketMatches,
+  canShiftWindow,
   type DayBucket,
+  type DayRange,
   type InterestFilter,
   matchInterest,
   passesInterestFilter,
@@ -63,7 +66,9 @@ function MatchLine({
   classes.push(`i${matchInterest(match, lookups.main, lookups.secondary)}`);
 
   const title = [
-    `${match.home.name} – ${match.away.name}`,
+    score === undefined
+      ? `${match.home.name} – ${match.away.name}`
+      : `${match.home.name} ${score} ${match.away.name}`,
     competition?.name,
     match.round,
     match.status === "SCHEDULED" || match.status === "FINISHED"
@@ -101,14 +106,56 @@ function NowMarker({ nowTime }: { nowTime: string }) {
   return <div className="now">{`${t.now} ${nowTime}`}</div>;
 }
 
+/** A small arrow in a day header that moves the window one day. */
+function ShiftButton({
+  direction,
+  disabled,
+  onClick,
+}: {
+  direction: "earlier" | "later";
+  disabled: boolean;
+  onClick: () => void;
+}) {
+  const { t } = useLang();
+  const label = direction === "earlier" ? t.dayEarlier : t.dayLater;
+  return (
+    <button
+      type="button"
+      className="day-shift"
+      aria-label={label}
+      title={label}
+      disabled={disabled}
+      onClick={onClick}
+    >
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2.5"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        aria-hidden="true"
+      >
+        <path d={direction === "earlier" ? "M15 5l-7 7 7 7" : "M9 5l7 7-7 7"} />
+      </svg>
+    </button>
+  );
+}
+
 function DayColumn({
   bucket,
   nowTime,
   lookups,
+  before,
+  after,
 }: {
   bucket: DayBucket;
   nowTime: string;
   lookups: Lookups;
+  /** An arrow shown left of the date (first column). */
+  before?: ReactNode;
+  /** An arrow shown right of the count (last column). */
+  after?: ReactNode;
 }) {
   const { lang, t } = useLang();
   const lines = [];
@@ -127,13 +174,15 @@ function DayColumn({
   return (
     <section className={bucket.isToday ? "day today" : "day"}>
       <div className="day-head">
-        <span>
+        {before}
+        <span className="day-name">
           {formatDayKey(bucket.key, lang)}
           {bucket.isToday ? <span className="rel">{` · ${t.today}`}</span> : null}
         </span>
         <span className="cnt" title={t.matchCount(bucket.matches.length)}>
           {bucket.matches.length}
         </span>
+        {after}
       </div>
       <div className="day-body">
         {bucket.matches.length === 0 && !bucket.isToday ? (
@@ -157,9 +206,11 @@ type Props = {
   competitionFilter: string | null;
   /** Which matches pass: all, main teams only, or main + secondary. */
   interestFilter: InterestFilter;
+  /** First and last day the snapshot has matches for (before any filter); bounds the arrows. */
+  dayRange: DayRange | null;
 };
 
-/** Seven day columns, today in the middle, one line per match. */
+/** Seven day columns, today in the middle at first, one line per match; arrows move the window. */
 export function Calendar({
   matches,
   competitions,
@@ -169,8 +220,11 @@ export function Calendar({
   now,
   competitionFilter,
   interestFilter,
+  dayRange,
 }: Props) {
   const { t } = useLang();
+  // Days the window is moved from today in the middle; not remembered.
+  const [shift, setShift] = useState(0);
   const lookups: Lookups = {
     competitions: new Map(competitions.map((c) => [c.id, c])),
     teams: new Map(teams.map((team) => [team.id, team])),
@@ -184,22 +238,48 @@ export function Calendar({
         passesInterestFilter(m, interestFilter, lookups.main, lookups.secondary),
     ),
     now,
+    3,
+    3,
+    shift,
   );
   // Days before today read as results, so the most interesting come first; today and
   // later stay in kick-off order around the "now" marker.
-  const todayIndex = buckets.findIndex((bucket) => bucket.isToday);
-  const days = buckets.map((bucket, i) =>
-    i < todayIndex
+  const days = buckets.map((bucket) =>
+    bucket.isPast
       ? { ...bucket, matches: sortByInterest(bucket.matches, lookups.main, lookups.secondary) }
       : bucket,
   );
   const nowTime = formatKickoffTime(now.toISOString());
+  const lastIndex = days.length - 1;
 
   return (
     <section className="cal" aria-label={t.calendar}>
       <div className="days">
-        {days.map((bucket) => (
-          <DayColumn key={bucket.key} bucket={bucket} nowTime={nowTime} lookups={lookups} />
+        {days.map((bucket, i) => (
+          <DayColumn
+            key={bucket.key}
+            bucket={bucket}
+            nowTime={nowTime}
+            lookups={lookups}
+            before={
+              i === 0 ? (
+                <ShiftButton
+                  direction="earlier"
+                  disabled={!canShiftWindow(buckets, dayRange, "earlier")}
+                  onClick={() => setShift(shift - 1)}
+                />
+              ) : undefined
+            }
+            after={
+              i === lastIndex ? (
+                <ShiftButton
+                  direction="later"
+                  disabled={!canShiftWindow(buckets, dayRange, "later")}
+                  onClick={() => setShift(shift + 1)}
+                />
+              ) : undefined
+            }
+          />
         ))}
       </div>
     </section>

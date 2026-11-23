@@ -68,6 +68,26 @@ describe("calendarDays", () => {
     expect(days.map((d) => d.offset)).toEqual([-3, -2, -1, 0, 1, 2, 3]);
   });
 
+  it("slides the window with a shift, offsets staying relative to the real today", () => {
+    const days = calendarDays("2026-11-22T09:00:00Z", 3, 3, 2);
+    expect(days.map((d) => d.key)).toEqual([
+      "2026-11-21",
+      "2026-11-22",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+    ]);
+    expect(days.map((d) => d.offset)).toEqual([-1, 0, 1, 2, 3, 4, 5]);
+  });
+
+  it("has no offset 0 when the window is shifted past today", () => {
+    const days = calendarDays("2026-11-22T09:00:00Z", 3, 3, -5);
+    expect(days.some((d) => d.offset === 0)).toBe(false);
+    expect(days[0]?.key).toBe("2026-11-14");
+  });
+
   it("takes today from Madeira's clock", () => {
     // 23:30 UTC in August is already the next day in Madeira.
     const days = calendarDays("2026-08-22T23:30:00Z");

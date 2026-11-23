@@ -152,7 +152,11 @@ export function calendarMatches(
   return kept;
 }
 
-/** What one view shows: Tier A competitions as full columns, the rest as mini cards. */
+/**
+ * What one view shows. The view decides, not the tier: main and national show every
+ * competition as a full column; secondary shows leagues as mini cards and cups (UEL, UECL)
+ * as full columns.
+ */
 export type ViewSplit = {
   full: Competition[];
   minis: Competition[];
@@ -165,9 +169,12 @@ export function splitForView(
   view: TablesView,
 ): ViewSplit {
   const inView = competitions.filter((c) => viewOf(c, overrides) === view);
+  if (view !== "secondary") {
+    return { full: inView, minis: [] };
+  }
   return {
-    full: inView.filter((c) => c.tier === "A"),
-    minis: inView.filter((c) => c.tier !== "A"),
+    full: inView.filter((c) => c.type !== "league"),
+    minis: inView.filter((c) => c.type === "league"),
   };
 }
 

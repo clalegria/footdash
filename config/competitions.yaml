@@ -151,13 +151,6 @@ competitions:
     tier: B
     type: league
     providers: { apiFootball: null, espn: aut.1 } # espn slug: verify
-  - id: swiss-super-league
-    name: Swiss Super League
-    code: SUI
-    flag: ch
-    tier: B
-    type: league
-    providers: { apiFootball: null, espn: sui.1 } # verify: ESPN had no 2026-27 standings on 2026-11-23
   - id: championship
     name: EFL Championship
     code: ELC

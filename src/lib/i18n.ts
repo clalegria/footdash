@@ -39,6 +39,8 @@ export type Dictionary = {
   updatedAt: (when: string) => string;
   moveToSecondary: string;
   moveToMain: string;
+  dayEarlier: string;
+  dayLater: string;
   filterLeague: (name: string) => string;
   clearFilter: string;
   viewGroup: string;
@@ -110,6 +112,8 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
       CANCELLED: "Cancelado",
     },
     updatedAt: (when) => `Atualizado ${when}`,
+    dayEarlier: "Dia anterior",
+    dayLater: "Dia seguinte",
     moveToSecondary: "Passar para a secundária",
     moveToMain: "Passar para a principal",
     filterLeague: (name) => `Mostrar só os jogos de ${name}`,
@@ -178,6 +182,8 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
       CANCELLED: "Cancelled",
     },
     updatedAt: (when) => `Updated ${when}`,
+    dayEarlier: "Earlier day",
+    dayLater: "Later day",
     moveToSecondary: "Move to secondary",
     moveToMain: "Move to main",
     filterLeague: (name) => `Show only ${name} matches`,

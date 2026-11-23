@@ -26,7 +26,7 @@ function competition(id: string, tier: Competition["tier"], defaultView: TablesV
 }
 
 const premier = competition("premier-league", "A", "main");
-const uel = competition("uel", "A", "secondary");
+const uel: Competition = { ...competition("uel", "A", "secondary"), type: "cup" };
 const eredivisie = competition("eredivisie", "B", "secondary");
 const worldCup = competition("world-cup", "N", "national");
 
@@ -93,20 +93,27 @@ describe("viewOf", () => {
 describe("splitForView", () => {
   const all = [premier, uel, eredivisie, worldCup];
 
-  it("splits Tier A from the rest, in config order", () => {
+  it("makes secondary leagues mini cards and cups full columns, in config order", () => {
     expect(splitForView(all, {}, "secondary")).toEqual({ full: [uel], minis: [eredivisie] });
+  });
+
+  it("makes everything in the main view a full column", () => {
     expect(splitForView(all, {}, "main")).toEqual({ full: [premier], minis: [] });
   });
 
-  it("follows the overrides", () => {
+  it("follows the overrides: the view decides, not the tier", () => {
     const moved = { eredivisie: "main", "premier-league": "secondary" } as const;
-    expect(splitForView(all, moved, "main")).toEqual({ full: [], minis: [eredivisie] });
-    expect(splitForView(all, moved, "secondary").full).toEqual([premier, uel]);
+    // A Tier B league moved to main is a full column; a Tier A league moved down is a mini.
+    expect(splitForView(all, moved, "main")).toEqual({ full: [eredivisie], minis: [] });
+    expect(splitForView(all, moved, "secondary")).toEqual({
+      full: [uel],
+      minis: [premier],
+    });
   });
 
-  it("lists national competitions only in the national view", () => {
-    expect(splitForView(all, {}, "national").minis).toEqual([worldCup]);
-    expect(splitForView(all, {}, "main").minis).toEqual([]);
+  it("lists national competitions as full columns, only in the national view", () => {
+    expect(splitForView(all, {}, "national")).toEqual({ full: [worldCup], minis: [] });
+    expect(splitForView(all, {}, "main").full).not.toContain(worldCup);
   });
 });
 

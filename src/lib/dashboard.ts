@@ -91,15 +91,19 @@ function compareMatches(a: Match, b: Match): number {
   return a.id < b.id ? -1 : 1;
 }
 
-/** Splits matches into the calendar's days (today minus 3 to plus 3) in Madeira time. */
+/**
+ * Splits matches into the calendar's days (today minus 3 to plus 3) in Madeira time.
+ * `shift` slides the window; today, past and the "now" marker still follow the real date.
+ */
 export function bucketMatches(
   matches: Match[],
   now: string | Date,
   before = 3,
   after = 3,
+  shift = 0,
 ): DayBucket[] {
   const nowMs = new Date(now).getTime();
-  const buckets: DayBucket[] = calendarDays(now, before, after).map((day) => ({
+  const buckets: DayBucket[] = calendarDays(now, before, after, shift).map((day) => ({
     key: day.key,
     isToday: day.offset === 0,
     isPast: day.offset < 0,
@@ -122,6 +126,41 @@ export function bucketMatches(
     }
   }
   return buckets;
+}
+
+/** The first and last Madeira day ("yyyy-MM-dd") that any match falls on. */
+export type DayRange = { first: string; last: string };
+
+/** The days the snapshot has data for; null when there are no matches. */
+export function matchDayRange(matches: Match[]): DayRange | null {
+  let first: string | null = null;
+  let last: string | null = null;
+  for (const match of matches) {
+    const key = madeiraDayKey(match.kickoffUtc);
+    if (first === null || key < first) first = key;
+    if (last === null || key > last) last = key;
+  }
+  return first === null || last === null ? null : { first, last };
+}
+
+/**
+ * Whether the window can move one day earlier or later: not once its edge day already
+ * reaches the snapshot's first or last day. Day keys sort as text.
+ */
+export function canShiftWindow(
+  buckets: DayBucket[],
+  range: DayRange | null,
+  direction: "earlier" | "later",
+): boolean {
+  if (range === null) {
+    return false;
+  }
+  if (direction === "earlier") {
+    const edge = buckets[0]?.key;
+    return edge !== undefined && edge > range.first;
+  }
+  const edge = buckets[buckets.length - 1]?.key;
+  return edge !== undefined && edge < range.last;
 }
 
 // ── Freshness ──

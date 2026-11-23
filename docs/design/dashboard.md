@@ -23,15 +23,27 @@ https://claude.ai/artifact/5Jwv5ouwc2r1HKWSTwM1At (sample data, frozen at Sun 22
   UECL as full columns, then Tier B as mini cards: top 5, one scorer, one assister,
   stacked, at most 7 columns in all) and **national teams** (Tier N; empty until ingested).
   The starting view per competition is `view` in config.
+- DECIDED (2026-11-23): the view decides the shape, not the tier. In the main and national
+  views every competition is a full table with top-3 leaders (a Tier B league moved to
+  main becomes full). In the secondary view leagues are mini cards and cups (UEL, UECL)
+  stay full; moving a league down turns it into a mini card.
+- DECIDED (2026-11-23): "Mais espaço para os jogos" never makes the tables area taller than
+  one league header plus 5 rows, in any view. Mini cards hide their leaders; a stack of
+  minis shares that height equally and each table scrolls inside its card (sticky header).
 - The top bar shows "Atualizado Sáb 21 Nov, 14:05" (the snapshot's `generatedUtc`, Madeira
   time). No refresh button for now. A leader row's tooltip reads
   "Kylian Mbappé (Real Madrid), 13 golos".
 - Under each table, **top-3 scorers and top-3 assists** side by side.
 - **Bottom half**: a calendar of **−3 … +3 days** (today in the middle, with a "now"
-  marker), one line per match: kick-off (not on past days), competition flag (the code when it has none), teams (a finished match as "Liverpool 4–0 Man Utd"), PT channel or
+  marker), one line per match: kick-off (not on past days), competition flag (the code when it has none), teams (a finished match as "Liverpool 4–0 Man Utd"; its tooltip reads "Liverpool 4–0 Man Utd · competition · round"), PT channel or
   ▶ highlight. Busy days scroll inside their cell. Each line is shaded by the pair of teams: main-interest
   teams strongest, secondary quieter, the rest near-grey (five levels, main v main to
   neither); days before today list the highest level first; a three-way filter (three icon buttons in the left rail beside the calendar) shows all, main only, or main + secondary. Tier B dimmed. Matches of competitions in the secondary tables view are left out, unless a chosen team (main or secondary tier) plays or the calendar is filtered to that competition. The calendar is full width.
+- DECIDED (2026-11-23): a small arrow in the first day's header moves the window one day
+  earlier, one in the last day's header one day later; not remembered, a reload recentres
+  on today. "Today", past days and the "now" marker follow the real date, not the window.
+  An arrow is disabled once the window's edge day reaches the snapshot's first or last
+  match day (all matches, before any filter).
 
 ## Phone
 - DECIDED: different from desktop; it can't show all this at once. OPEN: how. Propose

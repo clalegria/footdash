@@ -52,18 +52,20 @@ export function madeiraDayKey(utc: string | Date): string {
 export type CalendarDay = {
   /** Madeira calendar day, "yyyy-MM-dd". */
   key: string;
-  /** -3 for three days ago, 0 for today, +3 for three days ahead. */
+  /** Days from the real today: -3 for three days ago, 0 for today, +3 for three days ahead. */
   offset: number;
 };
 
 /**
  * The calendar's day list around `now`: `before` days ago up to `after` days ahead,
  * by Madeira calendar day (so a day is never 23 or 25 hours wide at a DST change).
+ * `shift` slides the whole window by that many days; `offset` stays relative to the real
+ * today, so offset 0 is today (when it is in the window) whatever the shift.
  */
-export function calendarDays(now: string | Date, before = 3, after = 3): CalendarDay[] {
+export function calendarDays(now: string | Date, before = 3, after = 3, shift = 0): CalendarDay[] {
   const today = new TZDate(new Date(now).getTime(), DISPLAY_TIME_ZONE);
   const days: CalendarDay[] = [];
-  for (let offset = -before; offset <= after; offset++) {
+  for (let offset = -before + shift; offset <= after + shift; offset++) {
     days.push({ key: format(addDays(today, offset), "yyyy-MM-dd"), offset });
   }
   return days;

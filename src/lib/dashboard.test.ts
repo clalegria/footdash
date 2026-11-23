@@ -3,8 +3,10 @@ import type { Match, SourceStatus, StandingRow } from "../model.js";
 import {
   ageMinutes,
   bucketMatches,
+  canShiftWindow,
   formatAge,
   freshnessText,
+  matchDayRange,
   pickTableLines,
   providerFreshness,
   surname,
@@ -118,6 +120,72 @@ describe("bucketMatches", () => {
     const c = makeMatch("c", "2026-11-22T15:00:00Z", 5);
     const today = bucketMatches([a, c, b], now).find((x) => x.isToday);
     expect(today?.matches.map((m) => m.id)).toEqual(["b", "c", "a"]);
+  });
+});
+
+describe("bucketMatches with a shift", () => {
+  const now = "2026-11-22T12:00:00Z";
+
+  it("slides the window but keeps today and past relative to the real date", () => {
+    const buckets = bucketMatches([], now, 3, 3, 2);
+    expect(buckets.map((b) => b.key.slice(8))).toEqual(["21", "22", "23", "24", "25", "26", "27"]);
+    expect(buckets.map((b) => b.isToday)).toEqual([false, true, false, false, false, false, false]);
+    expect(buckets.map((b) => b.isPast)).toEqual([true, false, false, false, false, false, false]);
+  });
+
+  it("has no today and no now marker when the window is past it", () => {
+    const m = makeMatch("m", "2026-11-28T15:00:00Z");
+    const buckets = bucketMatches([m], now, 3, 3, 5);
+    expect(buckets.some((b) => b.isToday)).toBe(false);
+    expect(buckets.every((b) => !b.isPast && b.nowIndex === null)).toBe(true);
+    expect(buckets.find((b) => b.key === "2026-11-28")?.matches.length).toBe(1);
+  });
+
+  it("marks every day past when the window is before today", () => {
+    const buckets = bucketMatches([], now, 3, 3, -4);
+    expect(buckets.every((b) => b.isPast)).toBe(true);
+  });
+});
+
+describe("matchDayRange and canShiftWindow", () => {
+  const now = "2026-11-22T12:00:00Z";
+  const matches = [
+    makeMatch("a", "2026-11-17T15:00:00Z"),
+    makeMatch("b", "2026-11-29T15:00:00Z"),
+    makeMatch("c", "2026-11-22T15:00:00Z"),
+  ];
+  const range = matchDayRange(matches);
+
+  it("finds the first and last day, in Madeira time", () => {
+    expect(range).toEqual({ first: "2026-11-17", last: "2026-11-29" });
+    // 23:30 UTC in August is already the next Madeira day.
+    expect(matchDayRange([makeMatch("s", "2026-08-22T23:30:00Z")])).toEqual({
+      first: "2026-08-23",
+      last: "2026-08-23",
+    });
+  });
+
+  it("gives null without matches, and then allows no move", () => {
+    expect(matchDayRange([])).toBeNull();
+    expect(canShiftWindow(bucketMatches([], now), null, "earlier")).toBe(false);
+    expect(canShiftWindow(bucketMatches([], now), null, "later")).toBe(false);
+  });
+
+  it("allows both moves while the window is inside the data", () => {
+    const buckets = bucketMatches(matches, now, 3, 3, 0);
+    expect(canShiftWindow(buckets, range, "earlier")).toBe(true);
+    expect(canShiftWindow(buckets, range, "later")).toBe(true);
+  });
+
+  it("stops earlier when the first day reaches the first data day", () => {
+    // Shift -1: the window starts on 18 Nov, one more step reaches 17 Nov.
+    expect(canShiftWindow(bucketMatches(matches, now, 3, 3, -1), range, "earlier")).toBe(true);
+    expect(canShiftWindow(bucketMatches(matches, now, 3, 3, -2), range, "earlier")).toBe(false);
+  });
+
+  it("stops later when the last day reaches the last data day", () => {
+    expect(canShiftWindow(bucketMatches(matches, now, 3, 3, 3), range, "later")).toBe(true);
+    expect(canShiftWindow(bucketMatches(matches, now, 3, 3, 4), range, "later")).toBe(false);
   });
 });
 
