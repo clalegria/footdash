@@ -35,11 +35,15 @@ function dataFor(id: "liga-portugal" | "champions-league", now: Date): Competiti
 }
 
 function ok(data: CompetitionData): CompetitionResult {
-  return { ok: true, competitionId: data.competition.id, data };
+  return { kind: "ok", competitionId: data.competition.id, data };
+}
+
+function kept(competitionId: string): CompetitionResult {
+  return { kind: "kept", competitionId };
 }
 
 function failed(competitionId: string): CompetitionResult {
-  return { ok: false, competitionId, error: "HTTP 500: boom" };
+  return { kind: "failed", competitionId, error: "HTTP 500: boom" };
 }
 
 describe("mergeWithPrevious", () => {
@@ -171,5 +175,47 @@ describe("mergeWithPrevious", () => {
     const first = mergeWithPrevious(null, [ok(dataFor("liga-portugal", T1))], options(T1)).snapshot;
     const { snapshot } = mergeWithPrevious(first, [failed("champions-league")], options(T2));
     expect(snapshot.competitions).toEqual([]);
+  });
+
+  it("carries a kept competition over exactly as it was, not stale", () => {
+    const first = mergeWithPrevious(
+      null,
+      [ok(dataFor("liga-portugal", T1)), ok(dataFor("champions-league", T1))],
+      options(T1),
+    ).snapshot;
+
+    const { snapshot, outcomes } = mergeWithPrevious(
+      first,
+      [kept("liga-portugal"), ok(dataFor("champions-league", T2))],
+      options(T2),
+    );
+
+    const of = <T extends { competitionId: string }>(rows: T[], id: string) =>
+      rows.filter((row) => row.competitionId === id);
+    expect(snapshot.competitions[0]).toEqual(first.competitions[0]);
+    expect(of(snapshot.standings, "liga-portugal")).toEqual(of(first.standings, "liga-portugal"));
+    expect(of(snapshot.matches, "liga-portugal")).toEqual(of(first.matches, "liga-portugal"));
+    expect(of(snapshot.leaders, "liga-portugal")).toEqual(of(first.leaders, "liga-portugal"));
+    // Source entry unchanged (old time, not stale); the fetched one is fresh.
+    expect(snapshot.sources[0]).toEqual(first.sources[0]);
+    expect(snapshot.sources[0]).toMatchObject({ lastSuccessUtc: utc(T1), stale: false });
+    expect(snapshot.sources[1]).toMatchObject({ lastSuccessUtc: utc(T2), stale: false });
+    expect(outcomes.map((o) => o.kind)).toEqual(["kept", "ok"]);
+    const teamIds = new Set(snapshot.teams.map((t) => t.id));
+    for (const row of of(snapshot.standings, "liga-portugal"))
+      expect(teamIds).toContain(row.teamId);
+  });
+
+  it("keeps a stale competition's stale source when it is kept", () => {
+    const first = mergeWithPrevious(null, [ok(dataFor("liga-portugal", T1))], options(T1)).snapshot;
+    const stale = mergeWithPrevious(first, [failed("liga-portugal")], options(T2)).snapshot;
+    const { snapshot } = mergeWithPrevious(stale, [kept("liga-portugal")], options(T3));
+    expect(snapshot.sources).toEqual(stale.sources);
+  });
+
+  it("reports a kept competition the previous snapshot never had as missing", () => {
+    const { snapshot, outcomes } = mergeWithPrevious(null, [kept("liga-portugal")], options(T2));
+    expect(snapshot.competitions).toEqual([]);
+    expect(outcomes[0]).toMatchObject({ kind: "missing" });
   });
 });

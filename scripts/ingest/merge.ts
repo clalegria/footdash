@@ -3,7 +3,7 @@
  * failed keeps its last good data, marked stale; good data is never replaced by
  * nothing (.claude/rules/ingest.md). Pure: "now" and the previous file are passed in.
  */
-import type { Snapshot } from "../../src/model.js";
+import type { CompetitionLeaders, Match, Snapshot, StandingRow } from "../../src/model.js";
 import { uniqueTeams } from "./teamIdentity.js";
 import type { CompetitionResult } from "./types.js";
 
@@ -18,8 +18,27 @@ export type MergeOptions = {
 /** What happened to one competition, for the log. */
 export type Outcome =
   | { competitionId: string; kind: "ok" }
+  | { competitionId: string; kind: "kept" }
   | { competitionId: string; kind: "stale"; reason: string; lastSuccessUtc: string }
   | { competitionId: string; kind: "missing"; reason: string };
+
+/** The ids of the teams that standings, matches and leaders mention. */
+export function referencedTeamIds(
+  standings: StandingRow[],
+  matches: Match[],
+  leaders: CompetitionLeaders[],
+): Set<string> {
+  const referenced = new Set<string>();
+  for (const row of standings) referenced.add(row.teamId);
+  for (const match of matches) {
+    referenced.add(match.home.id);
+    referenced.add(match.away.id);
+  }
+  for (const entry of leaders) {
+    for (const leader of [...entry.goals, ...entry.assists]) referenced.add(leader.teamId);
+  }
+  return referenced;
+}
 
 export type MergeResult = { snapshot: Snapshot; outcomes: Outcome[] };
 
@@ -47,7 +66,7 @@ export function mergeWithPrevious(
   for (const result of results) {
     const id = result.competitionId;
 
-    if (result.ok) {
+    if (result.kind === "ok") {
       const data = result.data;
       snapshot.competitions.push(data.competition);
       snapshot.teams.push(...data.teams);
@@ -64,10 +83,11 @@ export function mergeWithPrevious(
       continue;
     }
 
-    // Failed: carry over the previous data, if there is any.
+    // Failed or kept: carry over the previous data, if there is any.
+    const failure = result.kind === "failed" ? result.error : "not in the previous snapshot";
     const oldCompetition = previous?.competitions.find((c) => c.id === id);
     if (previous === null || oldCompetition === undefined) {
-      outcomes.push({ competitionId: id, kind: "missing", reason: result.error });
+      outcomes.push({ competitionId: id, kind: "missing", reason: failure });
       continue;
     }
     const oldSource = previous.sources.find((s) => s.competitionId === id);
@@ -77,28 +97,27 @@ export function mergeWithPrevious(
     const matches = previous.matches.filter((match) => match.competitionId === id);
     const leaders = previous.leaders.filter((entry) => entry.competitionId === id);
 
-    const referenced = new Set<string>();
-    for (const row of standings) referenced.add(row.teamId);
-    for (const match of matches) {
-      referenced.add(match.home.id);
-      referenced.add(match.away.id);
-    }
-    for (const entry of leaders) {
-      for (const leader of [...entry.goals, ...entry.assists]) referenced.add(leader.teamId);
-    }
+    const referenced = referencedTeamIds(standings, matches, leaders);
 
     snapshot.competitions.push(oldCompetition);
     snapshot.teams.push(...previous.teams.filter((team) => referenced.has(team.id)));
     snapshot.standings.push(...standings);
     snapshot.matches.push(...matches);
     snapshot.leaders.push(...leaders);
+    if (result.kind === "kept") {
+      // Not fetched on purpose: not stale, and its source entry stays as it was.
+      if (oldSource !== undefined) snapshot.sources.push(oldSource);
+      outcomes.push({ competitionId: id, kind: "kept" });
+      continue;
+    }
+
     snapshot.sources.push({
       competitionId: id,
       provider: oldSource?.provider ?? options.provider,
       lastSuccessUtc,
       stale: true,
     });
-    outcomes.push({ competitionId: id, kind: "stale", reason: result.error, lastSuccessUtc });
+    outcomes.push({ competitionId: id, kind: "stale", reason: failure, lastSuccessUtc });
   }
 
   // A team seen in a fresh competition wins over the carried-over copy.

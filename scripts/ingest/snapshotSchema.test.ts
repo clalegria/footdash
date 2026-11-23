@@ -19,7 +19,7 @@ describe("parseSnapshot", () => {
     now,
     { week: teamsFile.week_window_days, active: competitionsFile.active_window_days },
   );
-  const { snapshot } = mergeWithPrevious(null, [{ ok: true, competitionId: config.id, data }], {
+  const { snapshot } = mergeWithPrevious(null, [{ kind: "ok", competitionId: config.id, data }], {
     now,
     provider: "espn",
     favourites: teamsFile.favourites,

@@ -25,6 +25,8 @@ const goalSchema = z.object({
   penalty: z.boolean(),
 });
 
+// Field order is the order the run writes them in, so reading a snapshot back and
+// writing it again (pnpm ingest --local) leaves the file byte for byte the same.
 const matchSchema = z.object({
   id: z.string(),
   competitionId: z.string(),
@@ -34,7 +36,11 @@ const matchSchema = z.object({
   status: z.enum(["SCHEDULED", "LIVE", "FINISHED", "POSTPONED", "CANCELLED"]),
   home: teamRefSchema,
   away: teamRefSchema,
+  importance: z.number(),
+  source: z.string(),
   score: scoreSchema.optional(),
+  goals: z.array(goalSchema).optional(),
+  goalDetail: z.enum(["scorers", "full"]).optional(),
   tvPt: z
     .object({ channels: z.array(z.string()), confidence: z.enum(["confirmed", "likely"]) })
     .optional(),
@@ -48,10 +54,6 @@ const matchSchema = z.object({
     )
     .optional(),
   highlight: z.object({ url: z.string(), title: z.string(), channel: z.string() }).optional(),
-  importance: z.number(),
-  source: z.string(),
-  goals: z.array(goalSchema).optional(),
-  goalDetail: z.enum(["scorers", "full"]).optional(),
 });
 
 const standingRowSchema = z.object({
@@ -103,8 +105,8 @@ export const snapshotSchema = z.object({
       name: z.string(),
       shortName: z.string(),
       abbreviation: z.string(),
-      crestUrl: z.string().optional(),
       links: z.object({ zerozero: z.string().optional(), transfermarkt: z.string().optional() }),
+      crestUrl: z.string().optional(),
     }),
   ),
   standings: z.array(standingRowSchema),

@@ -30,7 +30,11 @@ export type CompetitionData = {
   leaders: CompetitionLeaders;
 };
 
-/** The outcome of fetching one competition. */
+/**
+ * The outcome of fetching one competition. "kept" = not fetched this run (a
+ * `--competitions` run): carry it over from the previous snapshot exactly as it was.
+ */
 export type CompetitionResult =
-  | { ok: true; competitionId: string; data: CompetitionData }
-  | { ok: false; competitionId: string; error: string };
+  | { kind: "ok"; competitionId: string; data: CompetitionData }
+  | { kind: "failed"; competitionId: string; error: string }
+  | { kind: "kept"; competitionId: string };
