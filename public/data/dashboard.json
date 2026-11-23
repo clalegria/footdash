@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-11-23T22:42:32Z",
+  "generatedUtc": "2026-11-23T22:58:51Z",
   "competitions": [
     {
       "id": "liga-portugal",
@@ -9604,7 +9604,13 @@
         "name": "C.D. Nacional"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401885392",
@@ -9620,7 +9626,13 @@
         "name": "Rio Ave"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401885388",
@@ -9636,7 +9648,13 @@
         "name": "Santa Clara"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401885393",
@@ -9652,7 +9670,13 @@
         "name": "Alverca"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401885385",
@@ -9668,7 +9692,13 @@
         "name": "Estrela"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401885390",
@@ -9684,7 +9714,13 @@
         "name": "Estoril"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401885387",
@@ -9700,7 +9736,13 @@
         "name": "Sporting CP"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401885386",
@@ -9716,7 +9758,13 @@
         "name": "FC Famalicao"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "BTV"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401885391",
@@ -9732,7 +9780,13 @@
         "name": "Braga"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401879233",
@@ -9758,9 +9812,9 @@
           "minute": "16'",
           "side": "away",
           "scorer": "Rodrigo Muniz",
+          "assist": "Oscar Bobb",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Oscar Bobb"
+          "penalty": false
         },
         {
           "minute": "57'",
@@ -9770,7 +9824,38 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports",
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "USA Net",
+            "Universo"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401879238",
@@ -9796,20 +9881,50 @@
           "minute": "19'",
           "side": "home",
           "scorer": "Evanilson",
+          "assist": "James Hill",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "James Hill"
+          "penalty": false
         },
         {
           "minute": "45+3'",
           "side": "home",
           "scorer": "Justin Kluivert",
+          "assist": "Marcus Tavernier",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Marcus Tavernier"
+          "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports",
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Peacock"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401878756",
@@ -9831,7 +9946,37 @@
         "away": 0
       },
       "goals": [],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports",
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Peacock"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401879236",
@@ -9857,17 +10002,17 @@
           "minute": "25'",
           "side": "home",
           "scorer": "Emmanuel Emegha",
+          "assist": "Morgan Rogers",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Morgan Rogers"
+          "penalty": false
         },
         {
           "minute": "28'",
           "side": "away",
           "scorer": "Noah Okafor",
+          "assist": "Dominic Calvert-Lewin",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Dominic Calvert-Lewin"
+          "penalty": false
         },
         {
           "minute": "53'",
@@ -9887,12 +10032,42 @@
           "minute": "90+1'",
           "side": "away",
           "scorer": "Brenden Aaronson",
+          "assist": "Harry Wilson",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Harry Wilson"
+          "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports",
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Peacock"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401879235",
@@ -9918,33 +10093,33 @@
           "minute": "5'",
           "side": "home",
           "scorer": "Taiwo Awoniyi",
+          "assist": "Jack Rudoni",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Jack Rudoni"
+          "penalty": false
         },
         {
           "minute": "13'",
           "side": "away",
           "scorer": "Yéremy Pino",
+          "assist": "Jørgen Strand Larsen",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Jørgen Strand Larsen"
+          "penalty": false
         },
         {
           "minute": "30'",
           "side": "home",
           "scorer": "Tatsuhiro Sakamoto",
+          "assist": "Jack Rudoni",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Jack Rudoni"
+          "penalty": false
         },
         {
           "minute": "45+1'",
           "side": "away",
           "scorer": "Jørgen Strand Larsen",
+          "assist": "Yéremy Pino",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Yéremy Pino"
+          "penalty": false
         },
         {
           "minute": "85'",
@@ -9954,7 +10129,37 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports",
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Peacock"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401878754",
@@ -9980,9 +10185,9 @@
           "minute": "15'",
           "side": "home",
           "scorer": "Luca Williams-Barnett",
+          "assist": "Pedro Porro",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Pedro Porro"
+          "penalty": false
         },
         {
           "minute": "51'",
@@ -9992,7 +10197,38 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports",
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "USA Net",
+            "Universo"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401879232",
@@ -10018,36 +10254,67 @@
           "minute": "33'",
           "side": "away",
           "scorer": "Eberechi Eze",
+          "assist": "Kai Havertz",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Kai Havertz"
+          "penalty": false
         },
         {
           "minute": "49'",
           "side": "home",
           "scorer": "Harvey Barnes",
+          "assist": "William Osula",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "William Osula"
+          "penalty": false
         },
         {
           "minute": "62'",
           "side": "home",
           "scorer": "Malick Thiaw",
+          "assist": "Joe Willock",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Joe Willock"
+          "penalty": false
         },
         {
           "minute": "78'",
           "side": "away",
           "scorer": "Noni Madueke",
+          "assist": "Martin Ødegaard",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Martin Ødegaard"
+          "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports",
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "USA Net",
+            "Tele"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401879234",
@@ -10073,20 +10340,51 @@
           "minute": "90+2'",
           "side": "home",
           "scorer": "Oliver McBurnie",
+          "assist": "Lucas Gourna-Douath",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Lucas Gourna-Douath"
+          "penalty": false
         },
         {
           "minute": "90+5'",
           "side": "home",
           "scorer": "Oliver McBurnie",
+          "assist": "Mohamed Belloumi",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Mohamed Belloumi"
+          "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports",
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "USA Net",
+            "Tele"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401878755",
@@ -10119,28 +10417,59 @@
           "minute": "13'",
           "side": "home",
           "scorer": "Florian Wirtz",
+          "assist": "Rio Ngumoha",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Rio Ngumoha"
+          "penalty": false
         },
         {
           "minute": "66'",
           "side": "home",
           "scorer": "Rio Ngumoha",
+          "assist": "Bradley Barcola",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Bradley Barcola"
+          "penalty": false
         },
         {
           "minute": "82'",
           "side": "home",
           "scorer": "Víctor Muñoz",
+          "assist": "Florian Wirtz",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Florian Wirtz"
+          "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports",
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "USA Net",
+            "Tele"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401879237",
@@ -10166,9 +10495,9 @@
           "minute": "23'",
           "side": "home",
           "scorer": "Keane Lewis-Potter",
+          "assist": "Jaidon Anthony",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Jaidon Anthony"
+          "penalty": false
         },
         {
           "minute": "25'",
@@ -10181,20 +10510,50 @@
           "minute": "67'",
           "side": "home",
           "scorer": "Vitaly Janelt",
+          "assist": "Jaidon Anthony",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Jaidon Anthony"
+          "penalty": false
         },
         {
           "minute": "90'",
           "side": "home",
           "scorer": "Fábio Carvalho",
+          "assist": "Mathias Jensen",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Mathias Jensen"
+          "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports",
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "USA Net"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401879225",
@@ -10210,7 +10569,30 @@
         "name": "Chelsea"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports",
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401879227",
@@ -10226,7 +10608,30 @@
         "name": "Coventry City"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports",
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401879226",
@@ -10242,7 +10647,30 @@
         "name": "Brentford"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports",
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401878752",
@@ -10258,7 +10686,30 @@
         "name": "Aston Villa"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports",
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401879229",
@@ -10274,7 +10725,30 @@
         "name": "Liverpool"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports",
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401879231",
@@ -10290,7 +10764,30 @@
         "name": "Newcastle United"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports",
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401879230",
@@ -10306,7 +10803,30 @@
         "name": "Hull City"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports",
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401879228",
@@ -10322,7 +10842,30 @@
         "name": "AFC Bournemouth"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports",
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401879224",
@@ -10338,7 +10881,30 @@
         "name": "Tottenham Hotspur"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports",
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401878753",
@@ -10354,7 +10920,30 @@
         "name": "Manchester City"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports",
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401882805",
@@ -10380,12 +10969,44 @@
           "minute": "66'",
           "side": "away",
           "scorer": "Roberto Fernández",
+          "assist": "Tyrhys Dolan",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Tyrhys Dolan"
+          "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Premier Sports",
+            "Disney+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+",
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "ESPN Deportes",
+            "ESPN+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401882806",
@@ -10411,9 +11032,9 @@
           "minute": "2'",
           "side": "home",
           "scorer": "Ángel Pérez",
+          "assist": "Antonio Blanco",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Antonio Blanco"
+          "penalty": false
         },
         {
           "minute": "41'",
@@ -10426,20 +11047,52 @@
           "minute": "62'",
           "side": "home",
           "scorer": "Lucas Boyé",
+          "assist": "Ángel Pérez",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Ángel Pérez"
+          "penalty": false
         },
         {
           "minute": "90'",
           "side": "home",
           "scorer": "Denis Suárez",
+          "assist": "Lucas Boyé",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Lucas Boyé"
+          "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Premier Sports",
+            "Disney+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+",
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "ESPN Deportes",
+            "ESPN+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401882799",
@@ -10465,12 +11118,44 @@
           "minute": "41'",
           "side": "away",
           "scorer": "Copete",
+          "assist": "Javier Guerra",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Javier Guerra"
+          "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Premier Sports",
+            "Disney+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+",
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "ESPN Deportes",
+            "ESPN+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401882797",
@@ -10496,20 +11181,52 @@
           "minute": "50'",
           "side": "away",
           "scorer": "Antony",
+          "assist": "Isco",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Isco"
+          "penalty": false
         },
         {
           "minute": "90+1'",
           "side": "home",
           "scorer": "Enrique Salas",
+          "assist": "Isaac Romero",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Isaac Romero"
+          "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Premier Sports",
+            "Disney+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+",
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "ESPN Deportes",
+            "ESPN+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401882798",
@@ -10535,17 +11252,17 @@
           "minute": "6'",
           "side": "away",
           "scorer": "Pablo Durán",
+          "assist": "Williot Swedberg",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Williot Swedberg"
+          "penalty": false
         },
         {
           "minute": "66'",
           "side": "home",
           "scorer": "Jude Bellingham",
+          "assist": "Kylian Mbappé",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Kylian Mbappé"
+          "penalty": false
         },
         {
           "minute": "85'",
@@ -10555,7 +11272,39 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Premier Sports",
+            "Disney+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+",
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "ESPN Deportes",
+            "ESPN+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401882804",
@@ -10588,25 +11337,25 @@
           "minute": "7'",
           "side": "away",
           "scorer": "Tani Oluwaseyi",
+          "assist": "Alberto Moleiro",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Alberto Moleiro"
+          "penalty": false
         },
         {
           "minute": "57'",
           "side": "home",
           "scorer": "Gerard Martín",
+          "assist": "Pedri",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Pedri"
+          "penalty": false
         },
         {
           "minute": "61'",
           "side": "home",
           "scorer": "Fermín López",
+          "assist": "Lamine Yamal",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Lamine Yamal"
+          "penalty": false
         },
         {
           "minute": "67'",
@@ -10616,7 +11365,39 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Premier Sports",
+            "Disney+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+",
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "ESPN Deportes",
+            "ESPN+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401882800",
@@ -10642,9 +11423,9 @@
           "minute": "6'",
           "side": "home",
           "scorer": "Yassir Zabiri",
+          "assist": "Iker Luque",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Iker Luque"
+          "penalty": false
         },
         {
           "minute": "8'",
@@ -10657,17 +11438,17 @@
           "minute": "45+1'",
           "side": "away",
           "scorer": "Mikel Oyarzabal",
+          "assist": "Sergio Gómez",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Sergio Gómez"
+          "penalty": false
         },
         {
           "minute": "60'",
           "side": "away",
           "scorer": "Gonçalo Guedes",
+          "assist": "Jon Gorrotxategi",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Jon Gorrotxategi"
+          "penalty": false
         },
         {
           "minute": "68'",
@@ -10677,7 +11458,39 @@
           "penalty": true
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Premier Sports",
+            "Disney+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+",
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "ESPN Deportes",
+            "ESPN+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401882801",
@@ -10703,12 +11516,44 @@
           "minute": "20'",
           "side": "home",
           "scorer": "Ante Budimir",
+          "assist": "Valentin Rosier",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Valentin Rosier"
+          "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Premier Sports",
+            "Disney+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+",
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "ESPN Deportes",
+            "ESPN+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401882803",
@@ -10734,17 +11579,17 @@
           "minute": "10'",
           "side": "away",
           "scorer": "Álex Baena",
+          "assist": "Julián Álvarez",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Julián Álvarez"
+          "penalty": false
         },
         {
           "minute": "30'",
           "side": "away",
           "scorer": "Johnny Cardoso",
+          "assist": "Julián Álvarez",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Julián Álvarez"
+          "penalty": false
         },
         {
           "minute": "90+2'",
@@ -10754,7 +11599,39 @@
           "penalty": true
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Premier Sports",
+            "Disney+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+",
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "ESPN Deportes",
+            "ESPN+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401882802",
@@ -10780,20 +11657,52 @@
           "minute": "62'",
           "side": "away",
           "scorer": "Roy Revivo",
+          "assist": "Germán Valera",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Germán Valera"
+          "penalty": false
         },
         {
           "minute": "88'",
           "side": "home",
           "scorer": "Dani Requena",
+          "assist": "Jon Ander Olasagasti",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Jon Ander Olasagasti"
+          "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Premier Sports",
+            "Disney+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+",
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "ESPN Deportes",
+            "ESPN+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401882791",
@@ -10809,7 +11718,39 @@
         "name": "Racing Santander"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Premier Sports",
+            "Disney+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+",
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "ESPN Deportes",
+            "ESPN+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401882796",
@@ -10825,7 +11766,39 @@
         "name": "Rayo Vallecano"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Premier Sports",
+            "Disney+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+",
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "ESPN Deportes",
+            "ESPN+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401882790",
@@ -10841,7 +11814,39 @@
         "name": "Athletic Club"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Premier Sports",
+            "Disney+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+",
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "ESPN Deportes",
+            "ESPN+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401882793",
@@ -10857,7 +11862,39 @@
         "name": "Atlético Madrid"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Premier Sports",
+            "Disney+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+",
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "ESPN Deportes",
+            "ESPN+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401882789",
@@ -10873,7 +11910,39 @@
         "name": "Alavés"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Premier Sports",
+            "Disney+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+",
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "ESPN Deportes",
+            "ESPN+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401882787",
@@ -10889,7 +11958,39 @@
         "name": "Osasuna"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Premier Sports",
+            "Disney+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+",
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "ESPN Deportes",
+            "ESPN+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401882794",
@@ -10905,7 +12006,39 @@
         "name": "Barcelona"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Premier Sports",
+            "Disney+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+",
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "ESPN Deportes",
+            "ESPN+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401882795",
@@ -10921,7 +12054,39 @@
         "name": "Villarreal"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Premier Sports",
+            "Disney+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+",
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "ESPN Deportes",
+            "ESPN+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401882788",
@@ -10937,7 +12102,39 @@
         "name": "Sevilla"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Premier Sports",
+            "Disney+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+",
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "ESPN Deportes",
+            "ESPN+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401882792",
@@ -10953,7 +12150,39 @@
         "name": "Getafe"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Premier Sports",
+            "Disney+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+",
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "ESPN Deportes",
+            "ESPN+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401875056",
@@ -10979,20 +12208,49 @@
           "minute": "24'",
           "side": "home",
           "scorer": "Jacobo Ramón",
+          "assist": "Yan Couto",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Yan Couto"
+          "penalty": false
         },
         {
           "minute": "56'",
           "side": "home",
           "scorer": "Lucas Da Cunha",
+          "assist": "Yan Couto",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Yan Couto"
+          "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401874981",
@@ -11018,28 +12276,57 @@
           "minute": "25'",
           "side": "home",
           "scorer": "Tijjani Noslin",
+          "assist": "Gustav Isaksen",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Gustav Isaksen"
+          "penalty": false
         },
         {
           "minute": "68'",
           "side": "home",
           "scorer": "Tijjani Noslin",
+          "assist": "Kenneth Taylor",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Kenneth Taylor"
+          "penalty": false
         },
         {
           "minute": "90'",
           "side": "home",
           "scorer": "Davide Frattesi",
+          "assist": "Matteo Cancellieri",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Matteo Cancellieri"
+          "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401874967",
@@ -11065,17 +12352,17 @@
           "minute": "39'",
           "side": "away",
           "scorer": "Donyell Malen",
+          "assist": "Emanuele Lulli",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Emanuele Lulli"
+          "penalty": false
         },
         {
           "minute": "54'",
           "side": "home",
           "scorer": "Nesta Elphege",
+          "assist": "Mariano Troilo",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Mariano Troilo"
+          "penalty": false
         },
         {
           "minute": "68'",
@@ -11095,20 +12382,49 @@
           "minute": "77'",
           "side": "away",
           "scorer": "Donyell Malen",
+          "assist": "Wesley",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Wesley"
+          "penalty": false
         },
         {
           "minute": "90'",
           "side": "away",
           "scorer": "Donyell Malen",
+          "assist": "Wesley",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Wesley"
+          "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401875067",
@@ -11134,12 +12450,41 @@
           "minute": "73'",
           "side": "home",
           "scorer": "Scott McTominay",
+          "assist": "Noa Lang",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Noa Lang"
+          "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401875008",
@@ -11172,17 +12517,17 @@
           "minute": "59'",
           "side": "home",
           "scorer": "Teun Koopmeiners",
+          "assist": "Nick Woltemade",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Nick Woltemade"
+          "penalty": false
         },
         {
           "minute": "65'",
           "side": "home",
           "scorer": "Juan Cabal",
+          "assist": "Edon Zhegrova",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Edon Zhegrova"
+          "penalty": false
         },
         {
           "minute": "71'",
@@ -11192,7 +12537,36 @@
           "penalty": true
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401875047",
@@ -11218,9 +12592,9 @@
           "minute": "43'",
           "side": "home",
           "scorer": "Nadir Zortea",
+          "assist": "Jens Odgaard",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Jens Odgaard"
+          "penalty": false
         },
         {
           "minute": "67'",
@@ -11230,7 +12604,37 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "CBSSN",
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401874960",
@@ -11256,9 +12660,9 @@
           "minute": "26'",
           "side": "away",
           "scorer": "Milutin Osmajic",
+          "assist": "Hamed Traoré",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Hamed Traoré"
+          "penalty": false
         },
         {
           "minute": "38'",
@@ -11268,7 +12672,36 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401874989",
@@ -11301,9 +12734,9 @@
           "minute": "19'",
           "side": "home",
           "scorer": "Gonçalo Ramos",
+          "assist": "Adrien Rabiot",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Adrien Rabiot"
+          "penalty": false
         },
         {
           "minute": "25'",
@@ -11316,17 +12749,17 @@
           "minute": "48'",
           "side": "home",
           "scorer": "Ardon Jashari",
+          "assist": "Adrien Rabiot",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Adrien Rabiot"
+          "penalty": false
         },
         {
           "minute": "60'",
           "side": "home",
           "scorer": "Alphadjo Cissè",
+          "assist": "Diego Moreira",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Diego Moreira"
+          "penalty": false
         },
         {
           "minute": "68'",
@@ -11336,7 +12769,36 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401875001",
@@ -11369,33 +12831,33 @@
           "minute": "32'",
           "side": "away",
           "scorer": "Pio Esposito",
+          "assist": "Federico Dimarco",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Federico Dimarco"
+          "penalty": false
         },
         {
           "minute": "35'",
           "side": "home",
           "scorer": "Eljif Elmas",
+          "assist": "Nicola Zalewski",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Nicola Zalewski"
+          "penalty": false
         },
         {
           "minute": "52'",
           "side": "away",
           "scorer": "Pio Esposito",
+          "assist": "Marcus Thuram",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Marcus Thuram"
+          "penalty": false
         },
         {
           "minute": "72'",
           "side": "home",
           "scorer": "Charles De Ketelaere",
+          "assist": "Nicola Zalewski",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Nicola Zalewski"
+          "penalty": false
         },
         {
           "minute": "76'",
@@ -11408,9 +12870,9 @@
           "minute": "80'",
           "side": "home",
           "scorer": "Charles De Ketelaere",
+          "assist": "Jon Rowe",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Jon Rowe"
+          "penalty": false
         },
         {
           "minute": "90+1'",
@@ -11420,7 +12882,36 @@
           "penalty": true
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401875009",
@@ -11453,9 +12944,9 @@
           "minute": "51'",
           "side": "home",
           "scorer": "Gustavo Varela",
+          "assist": "Matteo Pessina",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Matteo Pessina"
+          "penalty": false
         },
         {
           "minute": "59'",
@@ -11465,7 +12956,36 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401875004",
@@ -11481,7 +13001,36 @@
         "name": "Bologna"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401875081",
@@ -11497,7 +13046,36 @@
         "name": "Parma"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401874826",
@@ -11513,7 +13091,36 @@
         "name": "Lazio"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401874977",
@@ -11529,7 +13136,36 @@
         "name": "Genoa"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401875031",
@@ -11545,7 +13181,37 @@
         "name": "Fiorentina"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "CBSSN",
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401874992",
@@ -11561,7 +13227,37 @@
         "name": "Napoli"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "CBSSN",
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401874769",
@@ -11577,7 +13273,36 @@
         "name": "Monza"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401874994",
@@ -11593,7 +13318,36 @@
         "name": "Juventus"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401875095",
@@ -11609,7 +13363,36 @@
         "name": "Atalanta"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401875019",
@@ -11625,7 +13408,36 @@
         "name": "AC Milan"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401884736",
@@ -11651,20 +13463,43 @@
           "minute": "12'",
           "side": "away",
           "scorer": "Mikey Moore",
+          "assist": "Said El Mala",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Said El Mala"
+          "penalty": false
         },
         {
           "minute": "37'",
           "side": "home",
           "scorer": "Nathaniel Brown",
+          "assist": "Tom Bischof",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Tom Bischof"
+          "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "USA Net"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401884732",
@@ -11704,36 +13539,59 @@
           "minute": "50'",
           "side": "away",
           "scorer": "Rômulo",
+          "assist": "Brajan Gruda",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Brajan Gruda"
+          "penalty": false
         },
         {
           "minute": "72'",
           "side": "away",
           "scorer": "Brajan Gruda",
+          "assist": "Christopher Nkunku",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Christopher Nkunku"
+          "penalty": false
         },
         {
           "minute": "76'",
           "side": "away",
           "scorer": "Rocco Reitz",
+          "assist": "David Raum",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "David Raum"
+          "penalty": false
         },
         {
           "minute": "89'",
           "side": "away",
           "scorer": "Ridle Baku",
+          "assist": "Tidiam Gomis",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Tidiam Gomis"
+          "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Fandango"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401884735",
@@ -11759,36 +13617,59 @@
           "minute": "14'",
           "side": "home",
           "scorer": "Afonso Moreira",
+          "assist": "Malik Tillman",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Malik Tillman"
+          "penalty": false
         },
         {
           "minute": "47'",
           "side": "home",
           "scorer": "Afonso Moreira",
+          "assist": "Nathan Tella",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Nathan Tella"
+          "penalty": false
         },
         {
           "minute": "51'",
           "side": "home",
           "scorer": "Patrik Schick",
+          "assist": "Nathan Tella",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Nathan Tella"
+          "penalty": false
         },
         {
           "minute": "59'",
           "side": "home",
           "scorer": "Ezequiel Fernández",
+          "assist": "Afonso Moreira",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Afonso Moreira"
+          "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Fandango"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401884731",
@@ -11818,7 +13699,30 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Fandango"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401884734",
@@ -11844,12 +13748,35 @@
           "minute": "25'",
           "side": "home",
           "scorer": "Jonathan Burkardt",
+          "assist": "Ansgar Knauff",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Ansgar Knauff"
+          "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Fandango"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401884728",
@@ -11875,12 +13802,35 @@
           "minute": "68'",
           "side": "away",
           "scorer": "Igor Matanovic",
+          "assist": "Niklas Beste",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Niklas Beste"
+          "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Fandango"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401884729",
@@ -11902,7 +13852,30 @@
         "away": 0
       },
       "goals": [],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Fandango"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401884733",
@@ -11949,12 +13922,35 @@
           "minute": "51'",
           "side": "away",
           "scorer": "Ransford-Yeboah Königsdörffer",
+          "assist": "Danny da Costa",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Danny da Costa"
+          "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Fandango"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401884730",
@@ -11987,17 +13983,17 @@
           "minute": "66'",
           "side": "home",
           "scorer": "Justin Njinmah",
+          "assist": "Niclas Füllkrug",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Niclas Füllkrug"
+          "penalty": false
         },
         {
           "minute": "70'",
           "side": "home",
           "scorer": "Justin Njinmah",
+          "assist": "Ludovit Reis",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Ludovit Reis"
+          "penalty": false
         },
         {
           "minute": "90+2'",
@@ -12007,7 +14003,30 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Fandango"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401884720",
@@ -12023,7 +14042,23 @@
         "name": "Borussia Mönchengladbach"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401884721",
@@ -12039,7 +14074,23 @@
         "name": "SV Elversberg"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401884722",
@@ -12055,7 +14106,23 @@
         "name": "Bayern Munich"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401884723",
@@ -12071,7 +14138,23 @@
         "name": "1. FC Union Berlin"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401884719",
@@ -12087,7 +14170,23 @@
         "name": "Schalke 04"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401884726",
@@ -12103,7 +14202,23 @@
         "name": "Eintracht Frankfurt"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401884724",
@@ -12119,7 +14234,23 @@
         "name": "RB Leipzig"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401884725",
@@ -12135,7 +14266,23 @@
         "name": "FC Augsburg"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401884727",
@@ -12151,7 +14298,23 @@
         "name": "Bayer Leverkusen"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401876395",
@@ -12184,17 +14347,17 @@
           "minute": "19'",
           "side": "home",
           "scorer": "Antoine Mille",
+          "assist": "Kandet Diawara",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Kandet Diawara"
+          "penalty": false
         },
         {
           "minute": "69'",
           "side": "home",
           "scorer": "Antoine Mille",
+          "assist": "Anis Ouzenadji",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Anis Ouzenadji"
+          "penalty": false
         },
         {
           "minute": "90+8'",
@@ -12204,7 +14367,22 @@
           "penalty": true
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401876398",
@@ -12230,9 +14408,9 @@
           "minute": "8'",
           "side": "home",
           "scorer": "Mohamed Amoura",
+          "assist": "Jonathan Clauss",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Jonathan Clauss"
+          "penalty": false
         },
         {
           "minute": "31'",
@@ -12245,28 +14423,50 @@
           "minute": "32'",
           "side": "away",
           "scorer": "Désiré Doué",
+          "assist": "Achraf Hakimi",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Achraf Hakimi"
+          "penalty": false
         },
         {
           "minute": "85'",
           "side": "away",
           "scorer": "Ferran Torres",
+          "assist": "Ousmane Dembélé",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Ousmane Dembélé"
+          "penalty": false
         },
         {
           "minute": "90+5'",
           "side": "home",
           "scorer": "Ali Abdi",
+          "assist": "Jonathan Clauss",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Jonathan Clauss"
+          "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "beIn Sports"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401876399",
@@ -12292,20 +14492,42 @@
           "minute": "29'",
           "side": "away",
           "scorer": "Romain Faivre",
+          "assist": "Marvin Senaya",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Marvin Senaya"
+          "penalty": false
         },
         {
           "minute": "82'",
           "side": "home",
           "scorer": "Edan Diop",
+          "assist": "Vanderson",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Vanderson"
+          "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "beIn Sports"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401876403",
@@ -12342,7 +14564,22 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401876402",
@@ -12372,7 +14609,22 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401876396",
@@ -12398,12 +14650,27 @@
           "minute": "22'",
           "side": "away",
           "scorer": "Noah Edjouma",
+          "assist": "Joseph Nonge",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Joseph Nonge"
+          "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401876397",
@@ -12429,9 +14696,9 @@
           "minute": "47'",
           "side": "home",
           "scorer": "Zabi Gueu",
+          "assist": "Diego Coppola",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Diego Coppola"
+          "penalty": false
         },
         {
           "minute": "55'",
@@ -12451,12 +14718,34 @@
           "minute": "72'",
           "side": "home",
           "scorer": "Diego Coppola",
+          "assist": "Pablo Pagis",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Pablo Pagis"
+          "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "beIn Sports"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401876401",
@@ -12482,20 +14771,42 @@
           "minute": "27'",
           "side": "away",
           "scorer": "Boulaye Dia",
+          "assist": "Mousa Al-Tamari",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Mousa Al-Tamari"
+          "penalty": false
         },
         {
           "minute": "45'",
           "side": "home",
           "scorer": "Montassar Talbi",
+          "assist": "Arthur Avom",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Arthur Avom"
+          "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "beIn Sports"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401876400",
@@ -12521,17 +14832,17 @@
           "minute": "33'",
           "side": "home",
           "scorer": "Amine Gouiri",
+          "assist": "CJ Egan-Riley",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "CJ Egan-Riley"
+          "penalty": false
         },
         {
           "minute": "40'",
           "side": "home",
           "scorer": "Igor Paixão",
+          "assist": "Amine Gouiri",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Amine Gouiri"
+          "penalty": false
         },
         {
           "minute": "70'",
@@ -12551,12 +14862,34 @@
           "minute": "90+5'",
           "side": "away",
           "scorer": "Jean Vercruysse",
+          "assist": "Rayan Bamba",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Rayan Bamba"
+          "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "beIn Sports"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401876392",
@@ -12572,7 +14905,22 @@
         "name": "Paris FC"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401876394",
@@ -12588,7 +14936,22 @@
         "name": "Lens"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401876391",
@@ -12604,7 +14967,22 @@
         "name": "Strasbourg"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401876390",
@@ -12620,7 +14998,22 @@
         "name": "Lille"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401876388",
@@ -12636,7 +15029,22 @@
         "name": "Troyes"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401876387",
@@ -12652,7 +15060,22 @@
         "name": "Lorient"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401876393",
@@ -12668,7 +15091,22 @@
         "name": "Marseille"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401876386",
@@ -12684,7 +15122,22 @@
         "name": "Stade Rennais"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401876389",
@@ -12700,7 +15153,22 @@
         "name": "AS Monaco"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401915380",
@@ -12716,7 +15184,38 @@
         "name": "LASK Linz"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV",
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports",
+            "Prime Video"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915300",
@@ -12732,7 +15231,38 @@
         "name": "Aston Villa"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV",
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports",
+            "Prime Video"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915295",
@@ -12748,7 +15278,38 @@
         "name": "Borussia Dortmund"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV",
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports",
+            "Prime Video"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915296",
@@ -12764,7 +15325,38 @@
         "name": "AEK Athens"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV",
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports",
+            "Prime Video"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915294",
@@ -12780,7 +15372,38 @@
         "name": "FC Porto"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV",
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports",
+            "Prime Video"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915379",
@@ -12796,7 +15419,38 @@
         "name": "Napoli"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV",
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports",
+            "Prime Video"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915299",
@@ -12812,7 +15466,38 @@
         "name": "Lens"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV",
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports",
+            "Prime Video"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915298",
@@ -12828,7 +15513,38 @@
         "name": "PSV Eindhoven"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV",
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports",
+            "Prime Video"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915297",
@@ -12844,7 +15560,38 @@
         "name": "Real Betis"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV",
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports",
+            "Prime Video"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915378",
@@ -12860,7 +15607,38 @@
         "name": "Barcelona"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV",
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports",
+            "Prime Video"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915293",
@@ -12876,7 +15654,38 @@
         "name": "Villarreal"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV",
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports",
+            "Prime Video"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915291",
@@ -12892,7 +15701,38 @@
         "name": "Viking FK"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV",
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports",
+            "Prime Video"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915292",
@@ -12908,7 +15748,38 @@
         "name": "Liverpool"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV",
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports",
+            "Prime Video"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915376",
@@ -12924,7 +15795,38 @@
         "name": "VfB Stuttgart"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV",
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports",
+            "Prime Video"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915377",
@@ -12940,7 +15842,38 @@
         "name": "Bayern Munich"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV",
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports",
+            "Prime Video"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915374",
@@ -12956,7 +15889,38 @@
         "name": "AS Roma"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV",
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports",
+            "Prime Video"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915375",
@@ -12972,7 +15936,38 @@
         "name": "Fenerbahce"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV",
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports",
+            "Prime Video"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915373",
@@ -12988,7 +15983,38 @@
         "name": "Manchester United"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV",
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports",
+            "Prime Video"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915506",
@@ -13004,7 +16030,37 @@
         "name": "Hapoel Be'er"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN",
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915519",
@@ -13020,7 +16076,37 @@
         "name": "AFC Bournemouth"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN",
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915517",
@@ -13036,7 +16122,37 @@
         "name": "Bayer Leverkusen"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN",
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915507",
@@ -13052,7 +16168,37 @@
         "name": "Levski Sofia"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN",
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915521",
@@ -13068,7 +16214,37 @@
         "name": "AC Milan"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN",
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915520",
@@ -13084,7 +16260,37 @@
         "name": "Ararat-Armenia"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN",
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915508",
@@ -13100,7 +16306,37 @@
         "name": "Lech Poznan"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN",
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915518",
@@ -13116,7 +16352,37 @@
         "name": "Benfica"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN",
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915504",
@@ -13132,7 +16398,37 @@
         "name": "Real Sociedad"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN",
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915516",
@@ -13148,7 +16444,37 @@
         "name": "NK Celje"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN",
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915502",
@@ -13164,7 +16490,37 @@
         "name": "Omonia Nicosia"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN",
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915501",
@@ -13180,7 +16536,37 @@
         "name": "Lillestrom"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN",
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915505",
@@ -13196,7 +16582,37 @@
         "name": "Stade Rennais"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN",
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915503",
@@ -13212,7 +16628,37 @@
         "name": "Anderlecht"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN",
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915514",
@@ -13228,7 +16674,37 @@
         "name": "AZ Alkmaar"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN",
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915513",
@@ -13244,7 +16720,37 @@
         "name": "Jagiellonia Bialystok"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN",
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915512",
@@ -13260,7 +16766,37 @@
         "name": "Celtic"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN",
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915515",
@@ -13276,7 +16812,37 @@
         "name": "SK Sturm Graz"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN",
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915816",
@@ -13292,7 +16858,37 @@
         "name": "Mjällby AIF"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN",
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915815",
@@ -13308,7 +16904,37 @@
         "name": "FC Thun"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN",
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915814",
@@ -13324,7 +16950,37 @@
         "name": "CSU Craiova"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN",
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915810",
@@ -13340,7 +16996,37 @@
         "name": "Lincoln Red Imps"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN",
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915811",
@@ -13356,7 +17042,37 @@
         "name": "AS Monaco"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN",
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915813",
@@ -13372,7 +17088,37 @@
         "name": "Getafe"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN",
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915812",
@@ -13388,7 +17134,37 @@
         "name": "FC Lugano"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN",
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915739",
@@ -13404,7 +17180,37 @@
         "name": "Riga FC"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN",
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915809",
@@ -13420,7 +17226,37 @@
         "name": "FC Midtjylland"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN",
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915808",
@@ -13436,7 +17272,37 @@
         "name": "AGF"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN",
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915806",
@@ -13452,7 +17318,37 @@
         "name": "Atalanta"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN",
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915802",
@@ -13468,7 +17364,37 @@
         "name": "KuPS Kuopio"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN",
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915803",
@@ -13484,7 +17410,37 @@
         "name": "Trabzonspor"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN",
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915807",
@@ -13500,7 +17456,37 @@
         "name": "Panathinaikos"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN",
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915805",
@@ -13516,7 +17502,37 @@
         "name": "Sint-Truidense"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN",
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915738",
@@ -13532,7 +17548,37 @@
         "name": "F.C. København"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN",
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915804",
@@ -13548,7 +17594,37 @@
         "name": "Red Star Belgrade"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN",
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401915801",
@@ -13564,7 +17640,37 @@
         "name": "FC Twente"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN",
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401875541",
@@ -13590,9 +17696,9 @@
           "minute": "14'",
           "side": "away",
           "scorer": "Filip Kostic",
+          "assist": "Sven Mijnans",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Sven Mijnans"
+          "penalty": false
         },
         {
           "minute": "24'",
@@ -13612,9 +17718,9 @@
           "minute": "64'",
           "side": "away",
           "scorer": "Ruben Van Bommel",
+          "assist": "Guus Til",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Guus Til"
+          "penalty": false
         },
         {
           "minute": "73'",
@@ -13650,41 +17756,41 @@
           "minute": "25'",
           "side": "away",
           "scorer": "Nicolas Binder",
+          "assist": "Jason Ceka",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Jason Ceka"
+          "penalty": false
         },
         {
           "minute": "55'",
           "side": "away",
           "scorer": "Ilyes Hamache",
+          "assist": "Rafik El Arguioui",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Rafik El Arguioui"
+          "penalty": false
         },
         {
           "minute": "60'",
           "side": "home",
           "scorer": "Artem Stepanov",
+          "assist": "Joris van Overeem",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Joris van Overeem"
+          "penalty": false
         },
         {
           "minute": "81'",
           "side": "home",
           "scorer": "Sem van Duijn",
+          "assist": "Adrian Blake",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Adrian Blake"
+          "penalty": false
         },
         {
           "minute": "83'",
           "side": "away",
           "scorer": "Morgan Costarelli",
+          "assist": "Sami Bouhoudane",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Sami Bouhoudane"
+          "penalty": false
         }
       ],
       "goalDetail": "full"
@@ -13713,17 +17819,17 @@
           "minute": "2'",
           "side": "home",
           "scorer": "Givairo Read",
+          "assist": "Jerayno Schaken",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Jerayno Schaken"
+          "penalty": false
         },
         {
           "minute": "6'",
           "side": "away",
           "scorer": "Mario Dominguez",
+          "assist": "Ágúst Þorsteinsson",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Ágúst Þorsteinsson"
+          "penalty": false
         },
         {
           "minute": "40'",
@@ -13736,9 +17842,9 @@
           "minute": "58'",
           "side": "away",
           "scorer": "Casper Widell",
+          "assist": "Aymen Sliti",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Aymen Sliti"
+          "penalty": false
         },
         {
           "minute": "67'",
@@ -13781,25 +17887,25 @@
           "minute": "57'",
           "side": "home",
           "scorer": "Thom Van Bergen",
+          "assist": "Pelle Clement",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Pelle Clement"
+          "penalty": false
         },
         {
           "minute": "73'",
           "side": "away",
           "scorer": "Dylan Vente",
+          "assist": "Jacob Trenskow",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Jacob Trenskow"
+          "penalty": false
         },
         {
           "minute": "80'",
           "side": "away",
           "scorer": "Dirk Proper",
+          "assist": "Ringo Meerveld",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Ringo Meerveld"
+          "penalty": false
         }
       ],
       "goalDetail": "full"
@@ -13835,17 +17941,17 @@
           "minute": "22'",
           "side": "away",
           "scorer": "Dylan Mbayo",
+          "assist": "Simon Graves",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Simon Graves"
+          "penalty": false
         },
         {
           "minute": "31'",
           "side": "away",
           "scorer": "Dylan Mbayo",
+          "assist": "Sydney van Hooijdonk",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Sydney van Hooijdonk"
+          "penalty": false
         },
         {
           "minute": "54'",
@@ -13881,25 +17987,25 @@
           "minute": "53'",
           "side": "away",
           "scorer": "Devin Haen",
+          "assist": "Hidde ter Avest",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Hidde ter Avest"
+          "penalty": false
         },
         {
           "minute": "59'",
           "side": "home",
           "scorer": "Ramiz Zerrouki",
+          "assist": "Daouda Weidmann",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Daouda Weidmann"
+          "penalty": false
         },
         {
           "minute": "82'",
           "side": "home",
           "scorer": "Marko Pjaca",
+          "assist": "Kristian Hlynsson",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Kristian Hlynsson"
+          "penalty": false
         }
       ],
       "goalDetail": "full"
@@ -13928,25 +18034,25 @@
           "minute": "3'",
           "side": "home",
           "scorer": "Davy Klaassen",
+          "assist": "Oscar Gloukh",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Oscar Gloukh"
+          "penalty": false
         },
         {
           "minute": "15'",
           "side": "home",
           "scorer": "Jorthy Mokio",
+          "assist": "Davy Klaassen",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Davy Klaassen"
+          "penalty": false
         },
         {
           "minute": "43'",
           "side": "home",
           "scorer": "Davy Klaassen",
+          "assist": "Lucas Rosa",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Lucas Rosa"
+          "penalty": false
         }
       ],
       "goalDetail": "full"
@@ -13975,49 +18081,49 @@
           "minute": "15'",
           "side": "home",
           "scorer": "Isaac Babadi",
+          "assist": "Shunsuke Mito",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Shunsuke Mito"
+          "penalty": false
         },
         {
           "minute": "17'",
           "side": "away",
           "scorer": "Mateo Chávez",
+          "assist": "Ro-Zangelo Daal",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Ro-Zangelo Daal"
+          "penalty": false
         },
         {
           "minute": "50'",
           "side": "away",
           "scorer": "Calvin Stengs",
+          "assist": "Ro-Zangelo Daal",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Ro-Zangelo Daal"
+          "penalty": false
         },
         {
           "minute": "54'",
           "side": "away",
           "scorer": "Dave Kwakman",
+          "assist": "Mateo Chávez",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Mateo Chávez"
+          "penalty": false
         },
         {
           "minute": "75'",
           "side": "away",
           "scorer": "Ro-Zangelo Daal",
+          "assist": "Mateo Chávez",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Mateo Chávez"
+          "penalty": false
         },
         {
           "minute": "88'",
           "side": "away",
           "scorer": "Seiya Maikuma",
+          "assist": "Wassim Bouziane",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Wassim Bouziane"
+          "penalty": false
         }
       ],
       "goalDetail": "full"
@@ -14046,9 +18152,9 @@
           "minute": "50'",
           "side": "away",
           "scorer": "Anthony Descotte",
+          "assist": "Kristoffer Peterson",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Kristoffer Peterson"
+          "penalty": false
         }
       ],
       "goalDetail": "full"
@@ -14253,7 +18359,16 @@
           "penalty": true
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401878336",
@@ -14297,7 +18412,16 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401878335",
@@ -14348,7 +18472,16 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401878334",
@@ -14413,7 +18546,16 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401878337",
@@ -14492,7 +18634,16 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401878333",
@@ -14536,7 +18687,16 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401878348",
@@ -14552,7 +18712,16 @@
         "name": "Dundee"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401878345",
@@ -14568,7 +18737,16 @@
         "name": "Aberdeen"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401878332",
@@ -14584,7 +18762,16 @@
         "name": "Dundee"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401878331",
@@ -14600,7 +18787,16 @@
         "name": "St Johnstone"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401878328",
@@ -14616,7 +18812,16 @@
         "name": "Falkirk"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401878327",
@@ -14632,7 +18837,16 @@
         "name": "Kilmarnock"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401878329",
@@ -14648,7 +18862,16 @@
         "name": "Hibernian"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401878330",
@@ -14664,7 +18887,16 @@
         "name": "Celtic"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401878937",
@@ -15239,9 +19471,9 @@
           "minute": "3'",
           "side": "home",
           "scorer": "Jajá",
+          "assist": "Patrick",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Patrick"
+          "penalty": false
         },
         {
           "minute": "20'",
@@ -15277,9 +19509,9 @@
           "minute": "46'",
           "side": "away",
           "scorer": "Ramón Sosa",
+          "assist": "Lucas Evangelista",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Lucas Evangelista"
+          "penalty": false
         },
         {
           "minute": "74'",
@@ -15322,17 +19554,17 @@
           "minute": "11'",
           "side": "away",
           "scorer": "Kerwin Vargas",
+          "assist": "Bruno Zapelli",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Bruno Zapelli"
+          "penalty": false
         },
         {
           "minute": "17'",
           "side": "home",
           "scorer": "Jorge Carrascal",
+          "assist": "Guillermo Varela",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Guillermo Varela"
+          "penalty": false
         },
         {
           "minute": "27'",
@@ -15368,33 +19600,33 @@
           "minute": "28'",
           "side": "home",
           "scorer": "Kaio",
+          "assist": "Vitinho",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Vitinho"
+          "penalty": false
         },
         {
           "minute": "34'",
           "side": "home",
           "scorer": "Memphis Depay",
+          "assist": "Kaio",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Kaio"
+          "penalty": false
         },
         {
           "minute": "60'",
           "side": "home",
           "scorer": "Kaio",
+          "assist": "Memphis Depay",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Memphis Depay"
+          "penalty": false
         },
         {
           "minute": "67'",
           "side": "home",
           "scorer": "Kaio",
+          "assist": "Vitinho",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Vitinho"
+          "penalty": false
         }
       ],
       "goalDetail": "full"
@@ -15445,25 +19677,25 @@
           "minute": "26'",
           "side": "home",
           "scorer": "Thiago Mendes",
+          "assist": "Facundo Colidio",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Facundo Colidio"
+          "penalty": false
         },
         {
           "minute": "51'",
           "side": "away",
           "scorer": "Juninho",
+          "assist": "Bruno Gomes",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Bruno Gomes"
+          "penalty": false
         },
         {
           "minute": "63'",
           "side": "home",
           "scorer": "Facundo Colidio",
+          "assist": "Andrés Gómez",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Andrés Gómez"
+          "penalty": false
         }
       ],
       "goalDetail": "full"
@@ -15492,17 +19724,17 @@
           "minute": "4'",
           "side": "home",
           "scorer": "Emanuel Britez",
+          "assist": "Erick",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Erick"
+          "penalty": false
         },
         {
           "minute": "24'",
           "side": "home",
           "scorer": "Renê",
+          "assist": "Matheusinho",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Matheusinho"
+          "penalty": false
         },
         {
           "minute": "73'",
@@ -15538,9 +19770,9 @@
           "minute": "32'",
           "side": "away",
           "scorer": "Hércules",
+          "assist": "Hulk",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Hulk"
+          "penalty": false
         }
       ],
       "goalDetail": "full"
@@ -15569,17 +19801,17 @@
           "minute": "12'",
           "side": "home",
           "scorer": "Jhon Arias",
+          "assist": "Agustín Giay",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Agustín Giay"
+          "penalty": false
         },
         {
           "minute": "76'",
           "side": "away",
           "scorer": "Samuel Lino",
+          "assist": "Bruno Henrique",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Bruno Henrique"
+          "penalty": false
         }
       ],
       "goalDetail": "full"
@@ -15608,9 +19840,9 @@
           "minute": "74'",
           "side": "away",
           "scorer": "Breno",
+          "assist": "Tinga",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Tinga"
+          "penalty": false
         }
       ],
       "goalDetail": "full"
@@ -15646,17 +19878,17 @@
           "minute": "74'",
           "side": "home",
           "scorer": "Kauan",
+          "assist": "Max",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Max"
+          "penalty": false
         },
         {
           "minute": "88'",
           "side": "away",
           "scorer": "Wesley Ribeiro",
+          "assist": "Lucas Silva",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Lucas Silva"
+          "penalty": false
         }
       ],
       "goalDetail": "full"
@@ -15699,25 +19931,25 @@
           "minute": "62'",
           "side": "away",
           "scorer": "David Francisco",
+          "assist": "Antonio Galeano",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Antonio Galeano"
+          "penalty": false
         },
         {
           "minute": "68'",
           "side": "home",
           "scorer": "Leozinho",
+          "assist": "João Cruz",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "João Cruz"
+          "penalty": false
         },
         {
           "minute": "84'",
           "side": "home",
           "scorer": "Jorge Rivaldo",
+          "assist": "João Cruz",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "João Cruz"
+          "penalty": false
         },
         {
           "minute": "90'",
@@ -15806,7 +20038,7 @@
       "source": "espn",
       "score": {
         "home": 0,
-        "away": 1
+        "away": 2
       }
     },
     {
@@ -17309,7 +21541,23 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401880155",
@@ -17335,17 +21583,17 @@
           "minute": "48'",
           "side": "away",
           "scorer": "Yousef Salech",
+          "assist": "Alex Robertson",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Alex Robertson"
+          "penalty": false
         },
         {
           "minute": "62'",
           "side": "home",
           "scorer": "Paris Maghoma",
+          "assist": "Anthony Musaba",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Anthony Musaba"
+          "penalty": false
         },
         {
           "minute": "68'",
@@ -17355,7 +21603,23 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401880153",
@@ -17381,20 +21645,29 @@
           "minute": "57'",
           "side": "home",
           "scorer": "Cyle Larin",
+          "assist": "Finn Azaz",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Finn Azaz"
+          "penalty": false
         },
         {
           "minute": "90+5'",
           "side": "home",
           "scorer": "Divin Mubama",
+          "assist": "Lewis Dobbin",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Lewis Dobbin"
+          "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401880160",
@@ -17420,20 +21693,29 @@
           "minute": "7'",
           "side": "away",
           "scorer": "Josh Murphy",
+          "assist": "Terry Devlin",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Terry Devlin"
+          "penalty": false
         },
         {
           "minute": "12'",
           "side": "home",
           "scorer": "Sam Dalby",
+          "assist": "Max Conway",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Max Conway"
+          "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401880158",
@@ -17463,7 +21745,23 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401880157",
@@ -17489,20 +21787,36 @@
           "minute": "40'",
           "side": "home",
           "scorer": "Adilson Malanda",
+          "assist": "Sebastian Berhalter",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Sebastian Berhalter"
+          "penalty": false
         },
         {
           "minute": "54'",
           "side": "home",
           "scorer": "David Strelec",
+          "assist": "Amario Cozier-Duberry",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Amario Cozier-Duberry"
+          "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401880154",
@@ -17528,9 +21842,9 @@
           "minute": "5'",
           "side": "home",
           "scorer": "Ben Brereton Díaz",
+          "assist": "Romelle Donovan",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Romelle Donovan"
+          "penalty": false
         },
         {
           "minute": "8'",
@@ -17543,20 +21857,29 @@
           "minute": "61'",
           "side": "home",
           "scorer": "Jordan Ayew",
+          "assist": "Tahith Chong",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Tahith Chong"
+          "penalty": false
         },
         {
           "minute": "84'",
           "side": "home",
           "scorer": "Sydie Peck",
+          "assist": "Patrick Bamford",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Patrick Bamford"
+          "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401880152",
@@ -17582,12 +21905,21 @@
           "minute": "48'",
           "side": "home",
           "scorer": "George Hirst",
+          "assist": "Djibril Soumaré",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Djibril Soumaré"
+          "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401880151",
@@ -17613,17 +21945,17 @@
           "minute": "7'",
           "side": "away",
           "scorer": "Isaac Price",
+          "assist": "Kareem Tunde",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Kareem Tunde"
+          "penalty": false
         },
         {
           "minute": "16'",
           "side": "home",
           "scorer": "Moussa Yeo",
+          "assist": "Josh Tymon",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Josh Tymon"
+          "penalty": false
         },
         {
           "minute": "38'",
@@ -17636,12 +21968,21 @@
           "minute": "45+4'",
           "side": "home",
           "scorer": "Elijah Just",
+          "assist": "Eom Ji-Sung",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Eom Ji-Sung"
+          "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401880150",
@@ -17678,7 +22019,23 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401880149",
@@ -17704,17 +22061,17 @@
           "minute": "51'",
           "side": "home",
           "scorer": "Adam Armstrong",
+          "assist": "Mateus Mané",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Mateus Mané"
+          "penalty": false
         },
         {
           "minute": "54'",
           "side": "home",
           "scorer": "Rafiki Said",
+          "assist": "Mateus Mané",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Mateus Mané"
+          "penalty": false
         },
         {
           "minute": "82'",
@@ -17724,7 +22081,23 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401880159",
@@ -17750,25 +22123,25 @@
           "minute": "27'",
           "side": "home",
           "scorer": "Largie Ramazani",
+          "assist": "Kyle Walker",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Kyle Walker"
+          "penalty": false
         },
         {
           "minute": "31'",
           "side": "away",
           "scorer": "Andri Gudjohnsen",
+          "assist": "Sean McLoughlin",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Sean McLoughlin"
+          "penalty": false
         },
         {
           "minute": "51'",
           "side": "home",
           "scorer": "Jaydon Banel",
+          "assist": "Igor Julio",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Igor Julio"
+          "penalty": false
         },
         {
           "minute": "74'",
@@ -17778,7 +22151,23 @@
           "penalty": true
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401880148",
@@ -17794,7 +22183,23 @@
         "name": "Wrexham"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401880147",
@@ -17810,7 +22215,16 @@
         "name": "Preston North End"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401880146",
@@ -17826,7 +22240,16 @@
         "name": "Lincoln City"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401880145",
@@ -17842,7 +22265,16 @@
         "name": "Swansea City"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401880144",
@@ -17858,7 +22290,16 @@
         "name": "Queens Park Rangers"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401880143",
@@ -17874,7 +22315,23 @@
         "name": "West Ham United"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401880142",
@@ -17890,7 +22347,16 @@
         "name": "Southampton"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401880141",
@@ -17906,7 +22372,23 @@
         "name": "Derby County"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401880140",
@@ -17922,7 +22404,16 @@
         "name": "West Bromwich Albion"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401880139",
@@ -17938,7 +22429,23 @@
         "name": "Birmingham City"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401880137",
@@ -17954,7 +22461,16 @@
         "name": "Blackburn Rovers"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401880138",
@@ -17970,7 +22486,23 @@
         "name": "Millwall"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401880129",
@@ -17986,7 +22518,23 @@
         "name": "Middlesbrough"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401880135",
@@ -18002,7 +22550,16 @@
         "name": "Charlton Athletic"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401880133",
@@ -18018,7 +22575,23 @@
         "name": "Wolverhampton Wanderers"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401880131",
@@ -18034,7 +22607,23 @@
         "name": "Norwich City"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401880136",
@@ -18050,7 +22639,16 @@
         "name": "Bolton Wanderers"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401880134",
@@ -18066,7 +22664,16 @@
         "name": "Watford"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401880132",
@@ -18082,7 +22689,23 @@
         "name": "Burnley"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401880130",
@@ -18098,7 +22721,16 @@
         "name": "Sheffield United"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        }
+      ]
     },
     {
       "id": "espn-401880127",
@@ -18114,7 +22746,23 @@
         "name": "Bristol City"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401880126",
@@ -18130,7 +22778,23 @@
         "name": "Stoke City"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401880125",
@@ -18146,7 +22810,23 @@
         "name": "Portsmouth"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401880128",
@@ -18162,7 +22842,23 @@
         "name": "Cardiff City"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     }
   ],
   "leaders": [
@@ -19990,103 +24686,103 @@
     {
       "competitionId": "liga-portugal",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:42:32Z",
+      "lastSuccessUtc": "2026-11-23T22:58:51Z",
       "stale": false
     },
     {
       "competitionId": "premier-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:42:32Z",
+      "lastSuccessUtc": "2026-11-23T22:58:51Z",
       "stale": false
     },
     {
       "competitionId": "la-liga",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:42:32Z",
+      "lastSuccessUtc": "2026-11-23T22:58:51Z",
       "stale": false
     },
     {
       "competitionId": "serie-a",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:42:32Z",
+      "lastSuccessUtc": "2026-11-23T22:58:51Z",
       "stale": false
     },
     {
       "competitionId": "bundesliga",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:42:32Z",
+      "lastSuccessUtc": "2026-11-23T22:58:51Z",
       "stale": false
     },
     {
       "competitionId": "ligue-1",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:42:32Z",
+      "lastSuccessUtc": "2026-11-23T22:58:51Z",
       "stale": false
     },
     {
       "competitionId": "champions-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:42:32Z",
+      "lastSuccessUtc": "2026-11-23T22:58:51Z",
       "stale": false
     },
     {
       "competitionId": "europa-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:42:32Z",
+      "lastSuccessUtc": "2026-11-23T22:58:51Z",
       "stale": false
     },
     {
       "competitionId": "conference-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:42:32Z",
+      "lastSuccessUtc": "2026-11-23T22:58:51Z",
       "stale": false
     },
     {
       "competitionId": "eredivisie",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:42:32Z",
+      "lastSuccessUtc": "2026-11-23T22:58:51Z",
       "stale": false
     },
     {
       "competitionId": "scottish-premiership",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:42:32Z",
+      "lastSuccessUtc": "2026-11-23T22:58:51Z",
       "stale": false
     },
     {
       "competitionId": "belgian-pro-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:42:32Z",
+      "lastSuccessUtc": "2026-11-23T22:58:51Z",
       "stale": false
     },
     {
       "competitionId": "brasileirao",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:42:32Z",
+      "lastSuccessUtc": "2026-11-23T22:58:51Z",
       "stale": false
     },
     {
       "competitionId": "super-lig",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:42:32Z",
+      "lastSuccessUtc": "2026-11-23T22:58:51Z",
       "stale": false
     },
     {
       "competitionId": "greek-super-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:42:32Z",
+      "lastSuccessUtc": "2026-11-23T22:58:51Z",
       "stale": false
     },
     {
       "competitionId": "austrian-bundesliga",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:42:32Z",
+      "lastSuccessUtc": "2026-11-23T22:58:51Z",
       "stale": false
     },
     {
       "competitionId": "championship",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:42:32Z",
+      "lastSuccessUtc": "2026-11-23T22:58:51Z",
       "stale": false
     }
   ],
