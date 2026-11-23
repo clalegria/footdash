@@ -35,11 +35,14 @@ function MatchLine({ match, lookups }: { match: Match; lookups: Lookups }) {
   } else if (match.status === "LIVE") {
     // Live scores are out of scope: a snapshot's score would be hours old.
     left = t.statusLong.LIVE;
-  } else if (match.score !== undefined && match.status === "FINISHED") {
-    left = `${match.score.home}–${match.score.away}`;
   } else {
+    // A finished match keeps its kickoff time here; the score sits between the names.
     left = formatKickoffTime(match.kickoffUtc);
   }
+  const score =
+    match.score !== undefined && match.status === "FINISHED"
+      ? `${match.score.home}–${match.score.away}`
+      : undefined;
 
   const classes = ["m"];
   if (match.status === "FINISHED") classes.push("done");
@@ -69,7 +72,13 @@ function MatchLine({ match, lookups }: { match: Match; lookups: Lookups }) {
           (competition?.code ?? "")
         )}
       </span>
-      <span className="n">{`${homeShort} – ${awayShort}`}</span>
+      {score === undefined ? (
+        <span className="n">{`${homeShort} – ${awayShort}`}</span>
+      ) : (
+        <span className="n">
+          {homeShort} <b className="score">{score}</b> {awayShort}
+        </span>
+      )}
       {/* Phase 3/4: PT channel or highlight link goes here. */}
       <span className="r" />
     </div>

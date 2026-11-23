@@ -557,7 +557,14 @@ button {
   font-size: 10px;
   font-weight: 600;
 }
+/* A finished match: the kickoff time steps back, the score between the names leads. */
 .m.done .t {
+  font-weight: 400;
+  color: var(--color-subtle);
+}
+.m .score {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
   font-weight: 700;
 }
 /* "a decorrer" replaces the score, so the first column grows to fit it. */
