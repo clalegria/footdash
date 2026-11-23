@@ -42,6 +42,10 @@ type Props = {
   /** Matches mode: only the top rows, so the table needs no scrolling. */
   compact: boolean;
   onToggleFilter: () => void;
+  /** The team chosen for the calendar, if any; its row is highlighted. */
+  selectedTeamId: string | null;
+  /** A team row was clicked (the same team again clears the choice). */
+  onSelectTeam: (teamId: string) => void;
   /** Which view the move button sends the competition to; absent means no button. */
   moveTo?: "main" | "secondary" | undefined;
   onMove?: () => void;
@@ -82,6 +86,8 @@ export function LeagueTable({
   filtered,
   compact,
   onToggleFilter,
+  selectedTeamId,
+  onSelectTeam,
   moveTo,
   onMove,
 }: Props) {
@@ -142,10 +148,25 @@ export function LeagueTable({
             {lines.map((line) => {
               const row = line.row;
               const team = teams.get(row.teamId);
+              const teamName = team?.name ?? row.teamId;
+              const selected = selectedTeamId === row.teamId;
+              const rowClasses = [line.cutAfter ? "cut" : "", selected ? "sel" : ""]
+                .filter((c) => c !== "")
+                .join(" ");
               return (
-                <tr key={row.teamId} className={line.cutAfter ? "cut" : undefined}>
+                <tr key={row.teamId} className={rowClasses === "" ? undefined : rowClasses}>
                   <td className="num pos">{row.position}</td>
-                  <td title={team?.name ?? row.teamId}>{team?.shortName ?? row.teamId}</td>
+                  <td title={teamName}>
+                    <button
+                      type="button"
+                      className="team-pick"
+                      aria-pressed={selected}
+                      aria-label={selected ? t.clearTeamFilter : t.showTeamMatches(teamName)}
+                      onClick={() => onSelectTeam(row.teamId)}
+                    >
+                      {team?.shortName ?? row.teamId}
+                    </button>
+                  </td>
                   <td className="num">{row.played}</td>
                   <td className="num pts">{row.points}</td>
                   <td>

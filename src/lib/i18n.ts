@@ -43,6 +43,8 @@ export type Dictionary = {
   dayLater: string;
   filterLeague: (name: string) => string;
   clearFilter: string;
+  clearTeamFilter: string;
+  showTeamMatches: (name: string) => string;
   viewGroup: string;
   viewMain: string;
   viewSecondary: string;
@@ -118,6 +120,8 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     moveToMain: "Passar para a principal",
     filterLeague: (name) => `Mostrar só os jogos de ${name}`,
     clearFilter: "Mostrar os jogos de todas as competições",
+    clearTeamFilter: "Limpar filtro da equipa",
+    showTeamMatches: (name) => `Mostrar só os jogos de ${name}`,
     viewGroup: "Vista das classificações",
     viewMain: "Clubes (principal)",
     viewSecondary: "Clubes (secundária)",
@@ -188,6 +192,8 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     moveToMain: "Move to main",
     filterLeague: (name) => `Show only ${name} matches`,
     clearFilter: "Show matches from all competitions",
+    clearTeamFilter: "Clear team filter",
+    showTeamMatches: (name) => `Show only ${name} matches`,
     viewGroup: "Tables view",
     viewMain: "Clubs (main)",
     viewSecondary: "Clubs (secondary)",

@@ -18,6 +18,13 @@ https://claude.ai/artifact/5Jwv5ouwc2r1HKWSTwM1At (sample data, frozen at Sun 22
   small buttons in it: filter the calendar to that competition (one at a time, not
   remembered) and move it between the main and secondary clubs views (remembered in
   `localStorage`; the others widen). Moving does not touch the calendar.
+- DECIDED (2026-11-23): every team row in a table (full tables and mini cards) is a button.
+  Clicking it filters the calendar to that team's matches, home or away; clicking it again,
+  the chip "Team ✕" at the right of the divider above the calendar, or Escape clears it. One
+  team at a time, not remembered, exclusive with the competition filter (choosing either
+  clears the other). A chosen team shows all its matches in the snapshot window, ignoring
+  the all / main / main+secondary filter and the secondary-view rule; the arrows still stop
+  at the snapshot's first and last day. The team's row is highlighted in every table it is in.
 - DECIDED (2026-11-23): the tables area has three views, switched from the top of the left
   rail and remembered: **main clubs** (Tier A by default), **secondary clubs** (UEL and
   UECL as full columns, then Tier B as mini cards: top 5, one scorer, one assister,

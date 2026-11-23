@@ -423,6 +423,50 @@ button {
 .tbl svg {
   display: block;
 }
+.team-pick {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+.tbl tbody tr:hover td {
+  background: var(--color-accent);
+}
+.tbl tbody tr.sel td {
+  background: var(--color-primary);
+  color: var(--color-primary-foreground);
+}
+.tbl tbody tr.sel .pos,
+.tbl tbody tr.sel .pts {
+  color: var(--color-primary-foreground);
+}
+.team-pick:focus-visible {
+  outline: 1px solid var(--color-primary);
+  outline-offset: -1px;
+}
+/* The chosen-team chip sits in the split row, at the right, over the divider line. */
+.team-chip {
+  grid-area: split;
+  justify-self: end;
+  align-self: center;
+  z-index: 2;
+  height: 16px;
+  padding: 0 6px;
+  border: 1px solid var(--color-primary);
+  background: var(--color-primary);
+  color: var(--color-primary-foreground);
+  font-size: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
 .fw {
   fill: var(--color-win);
 }

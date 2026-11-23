@@ -7,7 +7,7 @@ import { LeagueTable } from "../components/dashboard/LeagueTable.js";
 import { InterestRail, ViewRail } from "../components/dashboard/Rail.js";
 import { Header } from "../components/Header.js";
 import { useLang } from "../components/LangProvider.js";
-import { type InterestFilter, matchDayRange } from "../lib/dashboard.js";
+import { type InterestFilter, matchDayRange, teamMatches } from "../lib/dashboard.js";
 import { readInterestFilter, saveInterestFilter } from "../lib/interestFilter.js";
 import { loadSnapshot } from "../lib/snapshot.js";
 import { readCompact, saveCompact } from "../lib/tableMode.js";
@@ -42,6 +42,8 @@ function Dashboard() {
   const [overrides, setOverrides] = useState(readOverrides);
   // Competition id the calendar is filtered to; not remembered.
   const [filterId, setFilterId] = useState<string | null>(null);
+  // Team id the calendar is filtered to (one at a time); exclusive with filterId; not remembered.
+  const [teamId, setTeamId] = useState<string | null>(null);
   // Matches mode: short tables, no Leaders, more room for the calendar. Remembered.
   // Main/secondary teams chosen on /settings, if any; read once, on mount.
   const [storedTiers] = useState(readTeamTiers);
@@ -73,6 +75,16 @@ function Dashboard() {
     // Its filter button leaves this view, so a filter on it would be stuck on.
     if (filterId === id) setFilterId(null);
   }
+
+  // Escape clears the team filter.
+  useEffect(() => {
+    if (teamId === null) return;
+    function onKey(event: KeyboardEvent) {
+      if (event.key === "Escape") setTeamId(null);
+    }
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [teamId]);
 
   useEffect(() => {
     let cancelled = false;
@@ -110,13 +122,11 @@ function Dashboard() {
   const snapshot = state.snapshot;
   const tiers = effectiveTiers(storedTiers, snapshot);
   const chosenTeamIds = [...tiers.main, ...tiers.secondary];
-  const shownMatches = calendarMatches(
-    snapshot.matches,
-    snapshot.competitions,
-    overrides,
-    chosenTeamIds,
-    filterId,
-  );
+  // A chosen team shows all its matches, ignoring the secondary-view rule.
+  const shownMatches =
+    teamId === null
+      ? calendarMatches(snapshot.matches, snapshot.competitions, overrides, chosenTeamIds, filterId)
+      : teamMatches(snapshot.matches, teamId);
   const teams = new Map(snapshot.teams.map((team) => [team.id, team]));
   const split = splitForView(snapshot.competitions, overrides, view);
   const fullColumns = split.full;
@@ -139,7 +149,15 @@ function Dashboard() {
 
   function toggleFilterOf(competition: Competition) {
     setFilterId(filterId === competition.id ? null : competition.id);
+    setTeamId(null);
   }
+
+  function toggleTeam(id: string) {
+    setTeamId(teamId === id ? null : id);
+    setFilterId(null);
+  }
+
+  const chosenTeam = teamId === null ? undefined : teams.get(teamId);
 
   return (
     <div className="app dash">
@@ -162,6 +180,8 @@ function Dashboard() {
               filtered={filterId === competition.id}
               compact={compact}
               onToggleFilter={() => toggleFilterOf(competition)}
+              selectedTeamId={teamId}
+              onSelectTeam={toggleTeam}
               moveTo={moveTarget}
               onMove={() =>
                 moveTarget === undefined ? undefined : moveCompetition(competition.id, moveTarget)
@@ -186,6 +206,8 @@ function Dashboard() {
                   filtered={filterId === competition.id}
                   compact={true}
                   onToggleFilter={() => toggleFilterOf(competition)}
+                  selectedTeamId={teamId}
+                  onSelectTeam={toggleTeam}
                   moveTo={moveTarget}
                   onMove={() =>
                     moveTarget === undefined
@@ -221,6 +243,18 @@ function Dashboard() {
           {compact ? t.fullTables : t.moreRoomForMatches}
         </span>
       </button>
+      {teamId === null ? null : (
+        <button
+          type="button"
+          className="team-chip"
+          aria-label={t.clearTeamFilter}
+          title={t.clearTeamFilter}
+          onClick={() => setTeamId(null)}
+        >
+          {chosenTeam?.shortName ?? teamId}
+          <span aria-hidden="true">{" ✕"}</span>
+        </button>
+      )}
       <InterestRail value={interestFilter} onChange={chooseInterest} />
       <div className="lower">
         <Calendar
@@ -230,8 +264,8 @@ function Dashboard() {
           favourites={tiers.main}
           follow={tiers.secondary}
           now={now}
-          competitionFilter={filterId}
-          interestFilter={interestFilter}
+          competitionFilter={teamId === null ? filterId : null}
+          interestFilter={teamId === null ? interestFilter : "all"}
           dayRange={dayRange}
         />
       </div>

@@ -283,3 +283,11 @@ export function passesInterestFilter(
   }
   return ids.some((id) => main.has(id) || secondary.has(id));
 }
+
+/**
+ * Every match a team plays, home or away, in the order given. Used when a team is chosen
+ * in a table: it ignores the interest filter and the secondary-view rule.
+ */
+export function teamMatches(matches: Match[], teamId: string): Match[] {
+  return matches.filter((m) => m.home.id === teamId || m.away.id === teamId);
+}

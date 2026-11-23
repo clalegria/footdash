@@ -10,6 +10,7 @@ import {
   pickTableLines,
   providerFreshness,
   surname,
+  teamMatches,
 } from "./dashboard.js";
 
 function makeRows(count: number): StandingRow[] {
@@ -276,5 +277,28 @@ describe("surname", () => {
 
   it("treats the first word as a given name", () => {
     expect(surname("De Jong")).toBe("Jong");
+  });
+});
+
+describe("teamMatches", () => {
+  function between(id: string, homeId: string, awayId: string): Match {
+    return {
+      ...makeMatch(id, "2026-11-22T12:00:00Z"),
+      home: { id: homeId, name: homeId },
+      away: { id: awayId, name: awayId },
+    };
+  }
+
+  it("keeps the matches of a team, home and away, in order", () => {
+    const matches = [
+      between("1", "ajax", "psv"),
+      between("2", "psv", "feyenoord"),
+      between("3", "feyenoord", "ajax"),
+    ];
+    expect(teamMatches(matches, "ajax").map((m) => m.id)).toEqual(["1", "3"]);
+  });
+
+  it("is empty for a team with no matches", () => {
+    expect(teamMatches([between("1", "ajax", "psv")], "porto")).toEqual([]);
   });
 });
