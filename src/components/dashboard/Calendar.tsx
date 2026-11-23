@@ -5,6 +5,7 @@ import {
   type InterestFilter,
   matchInterest,
   passesInterestFilter,
+  sortByInterest,
 } from "../../lib/dashboard.js";
 import { readInterestFilter, saveInterestFilter } from "../../lib/interestFilter.js";
 import { formatDayKey, formatKickoffTime } from "../../lib/time.js";
@@ -169,6 +170,14 @@ export function Calendar({
     ),
     now,
   );
+  // Days before today read as results, so the most interesting come first; today and
+  // later stay in kick-off order around the "now" marker.
+  const todayIndex = buckets.findIndex((bucket) => bucket.isToday);
+  const days = buckets.map((bucket, i) =>
+    i < todayIndex
+      ? { ...bucket, matches: sortByInterest(bucket.matches, lookups.main, lookups.secondary) }
+      : bucket,
+  );
   const nowTime = formatKickoffTime(now.toISOString());
 
   return (
@@ -187,7 +196,7 @@ export function Calendar({
         ))}
       </fieldset>
       <div className="days">
-        {buckets.map((bucket) => (
+        {days.map((bucket) => (
           <DayColumn key={bucket.key} bucket={bucket} nowTime={nowTime} lookups={lookups} />
         ))}
       </div>

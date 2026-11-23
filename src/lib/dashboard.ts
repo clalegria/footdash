@@ -209,6 +209,20 @@ export function matchInterest(match: Match, main: Set<string>, secondary: Set<st
   }
 }
 
+/**
+ * A copy of the matches, highest interest first; equal interest keeps the given order
+ * (the sort is stable), so a day already in kick-off order stays in it within a level.
+ */
+export function sortByInterest(
+  matches: Match[],
+  main: Set<string>,
+  secondary: Set<string>,
+): Match[] {
+  return [...matches].sort(
+    (a, b) => matchInterest(b, main, secondary) - matchInterest(a, main, secondary),
+  );
+}
+
 export type InterestFilter = "all" | "main" | "mainSecondary";
 
 /** Whether the calendar shows this match under the chosen interest filter. */

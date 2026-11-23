@@ -1,6 +1,11 @@
 import { describe, expect, it } from "vitest";
 import type { Match } from "../model.js";
-import { type InterestFilter, matchInterest, passesInterestFilter } from "./dashboard.js";
+import {
+  type InterestFilter,
+  matchInterest,
+  passesInterestFilter,
+  sortByInterest,
+} from "./dashboard.js";
 
 function between(homeId: string, awayId: string): Match {
   return {
@@ -34,6 +39,22 @@ describe("matchInterest", () => {
       expect(matchInterest(between(b, a), main, secondary)).toBe(expected);
     });
   }
+});
+
+describe("sortByInterest", () => {
+  it("puts higher interest first and keeps the given order within a level", () => {
+    const early = {
+      ...between("sec-1", "other-1"),
+      id: "early",
+      kickoffUtc: "2026-11-22T12:00:00Z",
+    };
+    const late = { ...between("sec-2", "other-2"), id: "late", kickoffUtc: "2026-11-22T20:00:00Z" };
+    const input = [between("other-1", "other-2"), early, between("main-1", "main-2"), late];
+    const ids = sortByInterest(input, main, secondary).map((m) => m.id);
+    expect(ids).toEqual(["main-1-main-2", "early", "late", "other-1-other-2"]);
+    // The input is left as it was.
+    expect(input[0]?.id).toBe("other-1-other-2");
+  });
 });
 
 describe("passesInterestFilter", () => {
