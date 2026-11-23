@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-11-23T16:41:34Z",
+  "generatedUtc": "2026-11-23T22:08:37Z",
   "competitions": [
     {
       "id": "liga-portugal",
@@ -419,20 +419,20 @@
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
     },
     {
+      "id": "brentford",
+      "name": "Brentford",
+      "shortName": "Brentford",
+      "abbreviation": "BRE",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png"
+    },
+    {
       "id": "leeds-united",
       "name": "Leeds United",
       "shortName": "Leeds",
       "abbreviation": "LEE",
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png"
-    },
-    {
-      "id": "everton",
-      "name": "Everton",
-      "shortName": "Everton",
-      "abbreviation": "EVE",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png"
     },
     {
       "id": "chelsea",
@@ -443,20 +443,20 @@
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png"
     },
     {
+      "id": "everton",
+      "name": "Everton",
+      "shortName": "Everton",
+      "abbreviation": "EVE",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png"
+    },
+    {
       "id": "tottenham-hotspur",
       "name": "Tottenham Hotspur",
       "shortName": "Spurs",
       "abbreviation": "TOT",
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
-    },
-    {
-      "id": "brentford",
-      "name": "Brentford",
-      "shortName": "Brentford",
-      "abbreviation": "BRE",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png"
     },
     {
       "id": "hull-city",
@@ -651,6 +651,14 @@
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png"
     },
     {
+      "id": "levante",
+      "name": "Levante",
+      "shortName": "Levante",
+      "abbreviation": "LEV",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png"
+    },
+    {
       "id": "rayo-vallecano",
       "name": "Rayo Vallecano",
       "shortName": "Rayo",
@@ -673,14 +681,6 @@
       "abbreviation": "GET",
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png"
-    },
-    {
-      "id": "levante",
-      "name": "Levante",
-      "shortName": "Levante",
-      "abbreviation": "LEV",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png"
     },
     {
       "id": "elche",
@@ -803,6 +803,14 @@
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png"
     },
     {
+      "id": "monza",
+      "name": "Monza",
+      "shortName": "Monza",
+      "abbreviation": "MON",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png"
+    },
+    {
       "id": "lecce",
       "name": "Lecce",
       "shortName": "Lecce",
@@ -833,14 +841,6 @@
       "abbreviation": "SAS",
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png"
-    },
-    {
-      "id": "monza",
-      "name": "Monza",
-      "shortName": "Monza",
-      "abbreviation": "MON",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png"
     },
     {
       "id": "udinese",
@@ -2131,6 +2131,14 @@
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/6870.png"
     },
     {
+      "id": "istanbul-basaksehir",
+      "name": "Istanbul Basaksehir",
+      "shortName": "Istanbul BB",
+      "abbreviation": "IBFK",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/7914.png"
+    },
+    {
       "id": "kocaelispor",
       "name": "Kocaelispor",
       "shortName": "Kocaelispor",
@@ -2145,14 +2153,6 @@
       "abbreviation": "GOZ",
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png"
-    },
-    {
-      "id": "istanbul-basaksehir",
-      "name": "Istanbul Basaksehir",
-      "shortName": "Istanbul BB",
-      "abbreviation": "IBFK",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/7914.png"
     },
     {
       "id": "caykur-rizespor",
@@ -2283,20 +2283,20 @@
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/6790.png"
     },
     {
-      "id": "asteras-tripoli",
-      "name": "Asteras Tripoli",
-      "shortName": "Asteras Trip",
-      "abbreviation": "AST",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/8354.png"
-    },
-    {
       "id": "levadiakos",
       "name": "Levadiakos",
       "shortName": "Levadiakos",
       "abbreviation": "LEV",
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/5276.png"
+    },
+    {
+      "id": "asteras-tripoli",
+      "name": "Asteras Tripoli",
+      "shortName": "Asteras Trip",
+      "abbreviation": "AST",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/8354.png"
     },
     {
       "id": "volos-nfc",
@@ -3035,6 +3035,26 @@
     {
       "competitionId": "premier-league",
       "position": 6,
+      "teamId": "brentford",
+      "played": 11,
+      "won": 4,
+      "drawn": 5,
+      "lost": 2,
+      "gf": 20,
+      "ga": 11,
+      "gd": 9,
+      "points": 17,
+      "form": [
+        "L",
+        "D",
+        "W",
+        "L",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "premier-league",
+      "position": 7,
       "teamId": "leeds-united",
       "played": 11,
       "won": 4,
@@ -3047,26 +3067,6 @@
       "form": [
         "D",
         "D",
-        "L",
-        "W",
-        "W"
-      ]
-    },
-    {
-      "competitionId": "premier-league",
-      "position": 7,
-      "teamId": "everton",
-      "played": 10,
-      "won": 4,
-      "drawn": 4,
-      "lost": 2,
-      "gf": 12,
-      "ga": 10,
-      "gd": 2,
-      "points": 16,
-      "form": [
-        "D",
-        "L",
         "L",
         "W",
         "W"
@@ -3095,6 +3095,26 @@
     {
       "competitionId": "premier-league",
       "position": 9,
+      "teamId": "everton",
+      "played": 11,
+      "won": 4,
+      "drawn": 4,
+      "lost": 3,
+      "gf": 12,
+      "ga": 14,
+      "gd": -2,
+      "points": 16,
+      "form": [
+        "L",
+        "L",
+        "W",
+        "W",
+        "L"
+      ]
+    },
+    {
+      "competitionId": "premier-league",
+      "position": 10,
       "teamId": "tottenham-hotspur",
       "played": 11,
       "won": 4,
@@ -3110,26 +3130,6 @@
         "W",
         "L",
         "W"
-      ]
-    },
-    {
-      "competitionId": "premier-league",
-      "position": 10,
-      "teamId": "brentford",
-      "played": 10,
-      "won": 3,
-      "drawn": 5,
-      "lost": 2,
-      "gf": 16,
-      "ga": 11,
-      "gd": 5,
-      "points": 14,
-      "form": [
-        "D",
-        "L",
-        "D",
-        "W",
-        "L"
       ]
     },
     {
@@ -3615,6 +3615,26 @@
     {
       "competitionId": "la-liga",
       "position": 15,
+      "teamId": "levante",
+      "played": 13,
+      "won": 2,
+      "drawn": 6,
+      "lost": 5,
+      "gf": 17,
+      "ga": 22,
+      "gd": -5,
+      "points": 12,
+      "form": [
+        "W",
+        "L",
+        "L",
+        "D",
+        "D"
+      ]
+    },
+    {
+      "competitionId": "la-liga",
+      "position": 16,
       "teamId": "rayo-vallecano",
       "played": 12,
       "won": 3,
@@ -3634,7 +3654,7 @@
     },
     {
       "competitionId": "la-liga",
-      "position": 16,
+      "position": 17,
       "teamId": "valencia",
       "played": 13,
       "won": 3,
@@ -3654,7 +3674,7 @@
     },
     {
       "competitionId": "la-liga",
-      "position": 17,
+      "position": 18,
       "teamId": "getafe",
       "played": 13,
       "won": 3,
@@ -3674,15 +3694,15 @@
     },
     {
       "competitionId": "la-liga",
-      "position": 18,
-      "teamId": "levante",
-      "played": 12,
+      "position": 19,
+      "teamId": "elche",
+      "played": 13,
       "won": 2,
       "drawn": 5,
-      "lost": 5,
-      "gf": 16,
+      "lost": 6,
+      "gf": 15,
       "ga": 21,
-      "gd": -5,
+      "gd": -6,
       "points": 11,
       "form": [
         "D",
@@ -3690,26 +3710,6 @@
         "L",
         "L",
         "D"
-      ]
-    },
-    {
-      "competitionId": "la-liga",
-      "position": 19,
-      "teamId": "elche",
-      "played": 12,
-      "won": 2,
-      "drawn": 4,
-      "lost": 6,
-      "gf": 14,
-      "ga": 20,
-      "gd": -6,
-      "points": 10,
-      "form": [
-        "D",
-        "D",
-        "W",
-        "L",
-        "L"
       ]
     },
     {
@@ -3995,6 +3995,26 @@
     {
       "competitionId": "serie-a",
       "position": 14,
+      "teamId": "monza",
+      "played": 12,
+      "won": 3,
+      "drawn": 1,
+      "lost": 8,
+      "gf": 20,
+      "ga": 25,
+      "gd": -5,
+      "points": 10,
+      "form": [
+        "L",
+        "L",
+        "L",
+        "L",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "serie-a",
+      "position": 15,
       "teamId": "lecce",
       "played": 12,
       "won": 3,
@@ -4014,27 +4034,27 @@
     },
     {
       "competitionId": "serie-a",
-      "position": 15,
+      "position": 16,
       "teamId": "fiorentina",
-      "played": 11,
+      "played": 12,
       "won": 2,
       "drawn": 3,
-      "lost": 6,
+      "lost": 7,
       "gf": 17,
-      "ga": 25,
-      "gd": -8,
+      "ga": 28,
+      "gd": -11,
       "points": 9,
       "form": [
         "L",
-        "L",
         "D",
         "W",
-        "D"
+        "D",
+        "L"
       ]
     },
     {
       "competitionId": "serie-a",
-      "position": 16,
+      "position": 17,
       "teamId": "parma",
       "played": 12,
       "won": 2,
@@ -4054,7 +4074,7 @@
     },
     {
       "competitionId": "serie-a",
-      "position": 17,
+      "position": 18,
       "teamId": "sassuolo",
       "played": 12,
       "won": 2,
@@ -4066,26 +4086,6 @@
       "points": 8,
       "form": [
         "L",
-        "L",
-        "L",
-        "L",
-        "L"
-      ]
-    },
-    {
-      "competitionId": "serie-a",
-      "position": 18,
-      "teamId": "monza",
-      "played": 11,
-      "won": 2,
-      "drawn": 1,
-      "lost": 8,
-      "gf": 17,
-      "ga": 25,
-      "gd": -8,
-      "points": 7,
-      "form": [
-        "W",
         "L",
         "L",
         "L",
@@ -8351,6 +8351,26 @@
     {
       "competitionId": "super-lig",
       "position": 7,
+      "teamId": "istanbul-basaksehir",
+      "played": 12,
+      "won": 6,
+      "drawn": 2,
+      "lost": 4,
+      "gf": 23,
+      "ga": 19,
+      "gd": 4,
+      "points": 20,
+      "form": [
+        "W",
+        "L",
+        "W",
+        "W",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "super-lig",
+      "position": 8,
       "teamId": "kocaelispor",
       "played": 12,
       "won": 6,
@@ -8370,7 +8390,7 @@
     },
     {
       "competitionId": "super-lig",
-      "position": 8,
+      "position": 9,
       "teamId": "goztepe",
       "played": 12,
       "won": 5,
@@ -8385,26 +8405,6 @@
         "W",
         "W",
         "L",
-        "W"
-      ]
-    },
-    {
-      "competitionId": "super-lig",
-      "position": 9,
-      "teamId": "istanbul-basaksehir",
-      "played": 11,
-      "won": 5,
-      "drawn": 2,
-      "lost": 4,
-      "gf": 19,
-      "ga": 17,
-      "gd": 2,
-      "points": 17,
-      "form": [
-        "D",
-        "W",
-        "L",
-        "W",
         "W"
       ]
     },
@@ -8432,19 +8432,19 @@
       "competitionId": "super-lig",
       "position": 11,
       "teamId": "corum-fk",
-      "played": 11,
+      "played": 12,
       "won": 5,
       "drawn": 1,
-      "lost": 5,
-      "gf": 21,
-      "ga": 21,
-      "gd": 0,
+      "lost": 6,
+      "gf": 23,
+      "ga": 25,
+      "gd": -2,
       "points": 16,
       "form": [
         "W",
-        "W",
         "L",
         "W",
+        "L",
         "L"
       ]
     },
@@ -8672,19 +8672,19 @@
       "competitionId": "greek-super-league",
       "position": 5,
       "teamId": "aris",
-      "played": 10,
-      "won": 6,
+      "played": 11,
+      "won": 7,
       "drawn": 1,
       "lost": 3,
-      "gf": 16,
+      "gf": 17,
       "ga": 17,
-      "gd": -1,
-      "points": 19,
+      "gd": 0,
+      "points": 22,
       "form": [
         "W",
         "W",
-        "W",
         "L",
+        "W",
         "W"
       ]
     },
@@ -8811,26 +8811,6 @@
     {
       "competitionId": "greek-super-league",
       "position": 12,
-      "teamId": "asteras-tripoli",
-      "played": 10,
-      "won": 1,
-      "drawn": 4,
-      "lost": 5,
-      "gf": 9,
-      "ga": 18,
-      "gd": -9,
-      "points": 7,
-      "form": [
-        "W",
-        "L",
-        "D",
-        "L",
-        "D"
-      ]
-    },
-    {
-      "competitionId": "greek-super-league",
-      "position": 13,
       "teamId": "levadiakos",
       "played": 11,
       "won": 1,
@@ -8846,6 +8826,26 @@
         "W",
         "L",
         "D"
+      ]
+    },
+    {
+      "competitionId": "greek-super-league",
+      "position": 13,
+      "teamId": "asteras-tripoli",
+      "played": 11,
+      "won": 1,
+      "drawn": 4,
+      "lost": 6,
+      "gf": 9,
+      "ga": 19,
+      "gd": -10,
+      "points": 7,
+      "form": [
+        "L",
+        "D",
+        "L",
+        "D",
+        "L"
       ]
     },
     {
@@ -9703,6 +9703,38 @@
       "source": "espn"
     },
     {
+      "id": "espn-401885386",
+      "competitionId": "liga-portugal",
+      "kickoffUtc": "2026-11-30T20:15:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "sl-benfica",
+        "name": "Benfica"
+      },
+      "away": {
+        "id": "fc-famalicao",
+        "name": "FC Famalicao"
+      },
+      "importance": 0,
+      "source": "espn"
+    },
+    {
+      "id": "espn-401885391",
+      "competitionId": "liga-portugal",
+      "kickoffUtc": "2026-11-30T20:15:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "casa-pia",
+        "name": "Casa Pia"
+      },
+      "away": {
+        "id": "braga",
+        "name": "Braga"
+      },
+      "importance": 0,
+      "source": "espn"
+    },
+    {
       "id": "espn-401879233",
       "competitionId": "premier-league",
       "kickoffUtc": "2026-11-21T12:30:00Z",
@@ -9886,7 +9918,7 @@
       "id": "espn-401879237",
       "competitionId": "premier-league",
       "kickoffUtc": "2026-11-23T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "brentford",
         "name": "Brentford"
@@ -9896,7 +9928,11 @@
         "name": "Everton"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "score": {
+        "home": 4,
+        "away": 0
+      }
     },
     {
       "id": "espn-401879225",
@@ -10242,7 +10278,7 @@
       "id": "espn-401882802",
       "competitionId": "la-liga",
       "kickoffUtc": "2026-11-23T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "levante",
         "name": "Levante"
@@ -10252,7 +10288,11 @@
         "name": "Elche"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "score": {
+        "home": 1,
+        "away": 1
+      }
     },
     {
       "id": "espn-401882791",
@@ -10394,6 +10434,22 @@
       "away": {
         "id": "sevilla",
         "name": "Sevilla"
+      },
+      "importance": 0,
+      "source": "espn"
+    },
+    {
+      "id": "espn-401882792",
+      "competitionId": "la-liga",
+      "kickoffUtc": "2026-11-30T20:00:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "espanyol",
+        "name": "Espanyol"
+      },
+      "away": {
+        "id": "getafe",
+        "name": "Getafe"
       },
       "importance": 0,
       "source": "espn"
@@ -10582,7 +10638,7 @@
       "id": "espn-401875009",
       "competitionId": "serie-a",
       "kickoffUtc": "2026-11-23T19:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "monza",
         "name": "Monza"
@@ -10592,7 +10648,11 @@
         "name": "Fiorentina"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "score": {
+        "home": 3,
+        "away": 0
+      }
     },
     {
       "id": "espn-401875004",
@@ -10718,6 +10778,38 @@
       "away": {
         "id": "juventus",
         "name": "Juventus"
+      },
+      "importance": 0,
+      "source": "espn"
+    },
+    {
+      "id": "espn-401875095",
+      "competitionId": "serie-a",
+      "kickoffUtc": "2026-11-30T17:30:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "lecce",
+        "name": "Lecce"
+      },
+      "away": {
+        "id": "atalanta",
+        "name": "Atalanta"
+      },
+      "importance": 0,
+      "source": "espn"
+    },
+    {
+      "id": "espn-401875019",
+      "competitionId": "serie-a",
+      "kickoffUtc": "2026-11-30T19:45:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "cagliari",
+        "name": "Cagliari"
+      },
+      "away": {
+        "id": "ac-milan",
+        "name": "AC Milan"
       },
       "importance": 0,
       "source": "espn"
@@ -13818,7 +13910,7 @@
       "id": "espn-401888370",
       "competitionId": "super-lig",
       "kickoffUtc": "2026-11-23T17:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "istanbul-basaksehir",
         "name": "Istanbul Basaksehir"
@@ -13828,7 +13920,11 @@
         "name": "Çorum FK"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "score": {
+        "home": 4,
+        "away": 2
+      }
     },
     {
       "id": "espn-401888241",
@@ -13959,6 +14055,22 @@
       "source": "espn"
     },
     {
+      "id": "espn-401888237",
+      "competitionId": "super-lig",
+      "kickoffUtc": "2026-11-30T18:00:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "besiktas",
+        "name": "Besiktas"
+      },
+      "away": {
+        "id": "galatasaray",
+        "name": "Galatasaray"
+      },
+      "importance": 0,
+      "source": "espn"
+    },
+    {
       "id": "espn-401896810",
       "competitionId": "greek-super-league",
       "kickoffUtc": "2026-11-21T17:30:00Z",
@@ -14082,7 +14194,7 @@
       "id": "espn-401896728",
       "competitionId": "greek-super-league",
       "kickoffUtc": "2026-11-23T15:00:00Z",
-      "status": "LIVE",
+      "status": "FINISHED",
       "home": {
         "id": "asteras-tripoli",
         "name": "Asteras Tripoli"
@@ -14095,7 +14207,7 @@
       "source": "espn",
       "score": {
         "home": 0,
-        "away": 0
+        "away": 1
       }
     },
     {
@@ -16876,103 +16988,103 @@
     {
       "competitionId": "liga-portugal",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T16:41:34Z",
+      "lastSuccessUtc": "2026-11-23T22:08:37Z",
       "stale": false
     },
     {
       "competitionId": "premier-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T16:41:34Z",
+      "lastSuccessUtc": "2026-11-23T22:08:37Z",
       "stale": false
     },
     {
       "competitionId": "la-liga",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T16:41:34Z",
+      "lastSuccessUtc": "2026-11-23T22:08:37Z",
       "stale": false
     },
     {
       "competitionId": "serie-a",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T16:41:34Z",
+      "lastSuccessUtc": "2026-11-23T22:08:37Z",
       "stale": false
     },
     {
       "competitionId": "bundesliga",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T16:41:34Z",
+      "lastSuccessUtc": "2026-11-23T22:08:37Z",
       "stale": false
     },
     {
       "competitionId": "ligue-1",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T16:41:34Z",
+      "lastSuccessUtc": "2026-11-23T22:08:37Z",
       "stale": false
     },
     {
       "competitionId": "champions-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T16:41:34Z",
+      "lastSuccessUtc": "2026-11-23T22:08:37Z",
       "stale": false
     },
     {
       "competitionId": "europa-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T16:41:34Z",
+      "lastSuccessUtc": "2026-11-23T22:08:37Z",
       "stale": false
     },
     {
       "competitionId": "conference-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T16:41:34Z",
+      "lastSuccessUtc": "2026-11-23T22:08:37Z",
       "stale": false
     },
     {
       "competitionId": "eredivisie",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T16:41:34Z",
+      "lastSuccessUtc": "2026-11-23T22:08:37Z",
       "stale": false
     },
     {
       "competitionId": "scottish-premiership",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T16:41:34Z",
+      "lastSuccessUtc": "2026-11-23T22:08:37Z",
       "stale": false
     },
     {
       "competitionId": "belgian-pro-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T16:41:34Z",
+      "lastSuccessUtc": "2026-11-23T22:08:37Z",
       "stale": false
     },
     {
       "competitionId": "brasileirao",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T16:41:34Z",
+      "lastSuccessUtc": "2026-11-23T22:08:37Z",
       "stale": false
     },
     {
       "competitionId": "super-lig",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T16:41:34Z",
+      "lastSuccessUtc": "2026-11-23T22:08:37Z",
       "stale": false
     },
     {
       "competitionId": "greek-super-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T16:41:34Z",
+      "lastSuccessUtc": "2026-11-23T22:08:37Z",
       "stale": false
     },
     {
       "competitionId": "austrian-bundesliga",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T16:41:34Z",
+      "lastSuccessUtc": "2026-11-23T22:08:37Z",
       "stale": false
     },
     {
       "competitionId": "championship",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T16:41:34Z",
+      "lastSuccessUtc": "2026-11-23T22:08:37Z",
       "stale": false
     }
   ],
@@ -17011,6 +17123,15 @@
     "bayer-leverkusen",
     "lyon",
     "marseille",
-    "as-monaco"
+    "as-monaco",
+    "ajax-amsterdam",
+    "celtic",
+    "rangers",
+    "feyenoord-rotterdam",
+    "psv-eindhoven",
+    "fenerbahce",
+    "galatasaray",
+    "besiktas",
+    "atalanta"
   ]
 }
