@@ -9,6 +9,8 @@
  *
  * YouTube highlight videos go to data/highlights.json: a full fetch and `--only highlights`
  * refresh it, other modes only read it. Every mode matches its videos to finished matches.
+ * With YOUTUBE_API_KEY (from .env) the videos come from the Data API, paged back to
+ * keep_days; otherwise, or when the API fails for a channel, from the 15-entry RSS feed.
  * A YouTube failure never fails the run or touches the ESPN data.
  *
  * This is the only ingest file that reads or writes files and reads the clock;
@@ -50,6 +52,10 @@ const UNMATCHED_PATH = join(ROOT, "docs", "unmatched-teams.md");
 const UNMATCHED_HEADER =
   "# Unmatched teams\n\nTeams whose slug clashed with another team. Map them in config/teams.yaml.\n\n";
 
+// Keys (YOUTUBE_API_KEY) come from .env locally; CI has no file and uses Actions secrets.
+const ENV_PATH = join(ROOT, ".env");
+if (existsSync(ENV_PATH)) process.loadEnvFile(ENV_PATH);
+
 function readPreviousSnapshot(): Snapshot | null {
   if (!existsSync(SNAPSHOT_PATH)) return null;
   const previous = parseSnapshot(readFileSync(SNAPSHOT_PATH, "utf8"));
@@ -79,11 +85,16 @@ async function refreshHighlights(
     const channels = file.channels.filter(
       (channel) => ids === null || channel.competitions.some((id) => ids.includes(id)),
     );
-    const fetches = await fetchChannelFeeds(channels);
+    // An empty YOUTUBE_API_KEY counts as no key.
+    const apiKey = process.env.YOUTUBE_API_KEY?.trim() || null;
+    const cutoffUtc = new Date(now.getTime() - file.keep_days * 24 * 60 * 60 * 1000).toISOString();
+    console.log(apiKey === null ? "youtube: RSS (no YOUTUBE_API_KEY)" : "youtube: Data API");
+    const fetches = await fetchChannelFeeds(channels, { apiKey, cutoffUtc });
     const store = mergeHighlights(readHighlightStore(), fetches, file.keep_days, now);
     for (const fetched of fetches) {
       if (fetched.status === "ok") {
-        console.log(`youtube ${fetched.channel}: ok, ${fetched.videos.length} videos`);
+        const note = fetched.note === undefined ? "" : ` ${fetched.note}`;
+        console.log(`youtube ${fetched.channel}: ok${note}, ${fetched.videos.length} videos`);
       } else if (fetched.status === "failed") {
         console.warn(`youtube ${fetched.channel}: STALE, kept old videos (${fetched.reason})`);
       } else {

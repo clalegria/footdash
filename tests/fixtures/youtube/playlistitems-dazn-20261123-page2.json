@@ -1,0 +1,760 @@
+{
+  "kind": "youtube#playlistItemListResponse",
+  "nextPageToken": "EAAaHlBUOkNHUWlFRUpFTVRRMU5EVkZRa0kxTWpZNE5UUQ",
+  "pageInfo": {
+    "totalResults": 12171,
+    "resultsPerPage": 50
+  },
+  "items": [
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-20T21:40:13Z",
+        "title": "Resumo | Bayern 1-1 Köln | Bundesliga 26/27",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "11Gh1xz-_ZY"
+        }
+      },
+      "contentDetails": {
+        "videoId": "11Gh1xz-_ZY",
+        "videoPublishedAt": "2026-11-20T21:40:13Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-20T19:15:46Z",
+        "title": "The Premier Pub Especial com Fabian Hürzeler",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "WuZT4CzplnE"
+        }
+      },
+      "contentDetails": {
+        "videoId": "WuZT4CzplnE",
+        "videoPublishedAt": "2026-11-20T19:15:46Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-18T17:37:07Z",
+        "title": "DAZN PLAYMAKERS - Entrevista a Evanilson e Rayan",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "YGfAkoxIBnY"
+        }
+      },
+      "contentDetails": {
+        "videoId": "YGfAkoxIBnY",
+        "videoPublishedAt": "2026-11-18T17:37:07Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-17T21:00:10Z",
+        "title": "DAZN F1 - 2027 com luta nunca vista?",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "FuoH9KcnK7c"
+        }
+      },
+      "contentDetails": {
+        "videoId": "FuoH9KcnK7c",
+        "videoPublishedAt": "2026-11-17T21:00:10Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-17T19:00:21Z",
+        "title": "Quem é o G.O.A.T. da F1? ft. Luís Tiago Martins e João Amaral",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "VyZl0Bvl0iE"
+        }
+      },
+      "contentDetails": {
+        "videoId": "VyZl0Bvl0iE",
+        "videoPublishedAt": "2026-11-17T19:00:21Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-16T02:17:23Z",
+        "title": "Momentos de Maior Tensão no Futebol | Premier League, LALIGA & Champions League",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "hH5jjthzsHk"
+        }
+      },
+      "contentDetails": {
+        "videoId": "hH5jjthzsHk",
+        "videoPublishedAt": "2026-11-16T02:17:23Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-14T03:07:41Z",
+        "title": "GOLOS E REVIRAVOLTAS nos últimos minutos de jogo | DAZN Portugal",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "-VESxNyZMH4"
+        }
+      },
+      "contentDetails": {
+        "videoId": "-VESxNyZMH4",
+        "videoPublishedAt": "2026-11-14T03:07:41Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-13T23:00:34Z",
+        "title": "Geração NFL | Melhores e piores a meio da temporada e as últimas Trades na NFL",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "Dj6rD3UyTCk"
+        }
+      },
+      "contentDetails": {
+        "videoId": "Dj6rD3UyTCk",
+        "videoPublishedAt": "2026-11-13T23:00:34Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-12T15:58:29Z",
+        "title": "José Mourinho: Ganhar - O Desafio de Voltar a Reinar | Trailer Oficial | DAZN",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "si1ZMzm0PdU"
+        }
+      },
+      "contentDetails": {
+        "videoId": "si1ZMzm0PdU",
+        "videoPublishedAt": "2026-11-12T15:58:29Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-12T03:07:25Z",
+        "title": "Formula 1: As BATALHAS MAIS INTENSAS entre pilotos em 2026",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "HuvCOw5IQAw"
+        }
+      },
+      "contentDetails": {
+        "videoId": "HuvCOw5IQAw",
+        "videoPublishedAt": "2026-11-12T03:07:25Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-11T15:00:23Z",
+        "title": "The Premier Pub | Man. United em zona de despromoção",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "LvTj8Ly6n-I"
+        }
+      },
+      "contentDetails": {
+        "videoId": "LvTj8Ly6n-I",
+        "videoPublishedAt": "2026-11-11T15:00:23Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-11T03:03:29Z",
+        "title": "Os MELHORES GOLOS da Temporada Atual | Champions League 26/27",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "_fJGC0Ttki8"
+        }
+      },
+      "contentDetails": {
+        "videoId": "_fJGC0Ttki8",
+        "videoPublishedAt": "2026-11-11T03:03:29Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-10T21:00:08Z",
+        "title": "DAZN F1 Debrief - Samba à chuva!",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "pzW7MZ60aQs"
+        }
+      },
+      "contentDetails": {
+        "videoId": "pzW7MZ60aQs",
+        "videoPublishedAt": "2026-11-10T21:00:08Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-10T19:00:38Z",
+        "title": "Top ou Nem Por Isso | Os momentos mais marcantes de CR7 na Seleção ft. Mariana Vaz Pinto",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "KFs75ZXW5FQ"
+        }
+      },
+      "contentDetails": {
+        "videoId": "KFs75ZXW5FQ",
+        "videoPublishedAt": "2026-11-10T19:00:38Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-09T01:30:56Z",
+        "title": "Todos os Golos da Jornada 12 | LALIGA 26/27",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "l93Luejb-RE"
+        }
+      },
+      "contentDetails": {
+        "videoId": "l93Luejb-RE",
+        "videoPublishedAt": "2026-11-09T01:30:56Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-09T01:07:51Z",
+        "title": "Todos os Golos da Jornada 10 | Premier League 26/27",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "Pu2CzI3QNFk"
+        }
+      },
+      "contentDetails": {
+        "videoId": "Pu2CzI3QNFk",
+        "videoPublishedAt": "2026-11-09T01:07:51Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-08T22:13:25Z",
+        "title": "Resumo | Atl Madrid 1-2 Barcelona | LALIGA 26/27",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "tUwwUF0YHFY"
+        }
+      },
+      "contentDetails": {
+        "videoId": "tUwwUF0YHFY",
+        "videoPublishedAt": "2026-11-08T22:13:25Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-08T21:40:44Z",
+        "title": "Golo de Fermin | Atl Madrid 1-2 Barcelona | LALIGA 26/27",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "kzgJEHV7qEw"
+        }
+      },
+      "contentDetails": {
+        "videoId": "kzgJEHV7qEw",
+        "videoPublishedAt": "2026-11-08T21:40:44Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-08T20:58:31Z",
+        "title": "Golo de Fermin | Atl Madrid 1-1 Barcelona | LALIGA 26/27",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "zHDcR1VfbWI"
+        }
+      },
+      "contentDetails": {
+        "videoId": "zHDcR1VfbWI",
+        "videoPublishedAt": "2026-11-08T20:58:31Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-08T20:50:25Z",
+        "title": "Resumo | Hoffenheim 2-1 Schalke | Bundesliga 26/27",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "PHQeewlObOo"
+        }
+      },
+      "contentDetails": {
+        "videoId": "PHQeewlObOo",
+        "videoPublishedAt": "2026-11-08T20:50:25Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-08T20:29:57Z",
+        "title": "Resumo | Grande Prémio de São Paulo | Formula 1 2026",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "oolKwvW3t0A"
+        }
+      },
+      "contentDetails": {
+        "videoId": "oolKwvW3t0A",
+        "videoPublishedAt": "2026-11-08T20:29:57Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-08T20:20:35Z",
+        "title": "Golo de Simeone | Atl Madrid 1-0 Barcelona | LALIGA 26/27",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "7enPBfaD3SQ"
+        }
+      },
+      "contentDetails": {
+        "videoId": "7enPBfaD3SQ",
+        "videoPublishedAt": "2026-11-08T20:20:35Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-08T19:47:55Z",
+        "title": "Resumo | Celta Vigo 0-0 Levante | LALIGA 26/27",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "zkI3r_NZIHs"
+        }
+      },
+      "contentDetails": {
+        "videoId": "zkI3r_NZIHs",
+        "videoPublishedAt": "2026-11-08T19:47:55Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-08T19:38:02Z",
+        "title": "Resumo | Villarreal 2-0 Getafe | LALIGA 26/27",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "Jrv_hXLr0N8"
+        }
+      },
+      "contentDetails": {
+        "videoId": "Jrv_hXLr0N8",
+        "videoPublishedAt": "2026-11-08T19:38:02Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-08T19:01:36Z",
+        "title": "Resumo | Man United 4-4 Aston Villa | Premier League 26/27",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "FEQygNYvnuI"
+        }
+      },
+      "contentDetails": {
+        "videoId": "FEQygNYvnuI",
+        "videoPublishedAt": "2026-11-08T19:01:36Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-08T18:40:29Z",
+        "title": "Golo de Dorgu | Man United 4-4 Aston Villa | Premier League 26/27",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "34hMfMUsYmk"
+        }
+      },
+      "contentDetails": {
+        "videoId": "34hMfMUsYmk",
+        "videoPublishedAt": "2026-11-08T18:40:29Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-08T18:39:04Z",
+        "title": "Resumo | Freiburg 2-0 Union Berlin | Bundesliga 26/27",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "vkkh99hNAzE"
+        }
+      },
+      "contentDetails": {
+        "videoId": "vkkh99hNAzE",
+        "videoPublishedAt": "2026-11-08T18:39:04Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-08T18:36:40Z",
+        "title": "Golo de Zirkzee | Man United 3-4 Aston Villa | Premier League 26/27",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "BExlsez8CnU"
+        }
+      },
+      "contentDetails": {
+        "videoId": "BExlsez8CnU",
+        "videoPublishedAt": "2026-11-08T18:36:40Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-08T17:52:55Z",
+        "title": "Golo de Goretzka | Man United 2-4 Aston Villa | Premier League 26/27",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "RqfGXniRxZ0"
+        }
+      },
+      "contentDetails": {
+        "videoId": "RqfGXniRxZ0",
+        "videoPublishedAt": "2026-11-08T17:52:55Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-08T17:48:14Z",
+        "title": "Golo de McGinn | Man United 2-3 Aston Villa | Premier League 26/27",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "SftS3qV9oH4"
+        }
+      },
+      "contentDetails": {
+        "videoId": "SftS3qV9oH4",
+        "videoPublishedAt": "2026-11-08T17:48:14Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-08T17:29:06Z",
+        "title": "Golo de Tielemans | Man United 2-2 Aston Villa | Premier League 26/27",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "AZsFR9BznJg"
+        }
+      },
+      "contentDetails": {
+        "videoId": "AZsFR9BznJg",
+        "videoPublishedAt": "2026-11-08T17:29:06Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-08T17:27:21Z",
+        "title": "Resumo | Real Sociedad 1-0 Rayo Vallecano | LALIGA 26/27",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "Q6qp5_lk9a4"
+        }
+      },
+      "contentDetails": {
+        "videoId": "Q6qp5_lk9a4",
+        "videoPublishedAt": "2026-11-08T17:27:21Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-08T17:07:04Z",
+        "title": "Golo de Nico Jackson | Man United 0-2 Aston Villa | Premier League 26/27",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "sTE-d5WI0VU"
+        }
+      },
+      "contentDetails": {
+        "videoId": "sTE-d5WI0VU",
+        "videoPublishedAt": "2026-11-08T17:07:04Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-08T17:05:45Z",
+        "title": "Golo de Alysson | Man United 0-1 Aston Villa | Premier League 26/27",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "Hz7hYT3seNc"
+        }
+      },
+      "contentDetails": {
+        "videoId": "Hz7hYT3seNc",
+        "videoPublishedAt": "2026-11-08T17:05:45Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-08T16:53:32Z",
+        "title": "Golo de Bruno Fernandes | Man United 1-2 Aston Villa | Premier League 26/27",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "buUZ7iWHkNs"
+        }
+      },
+      "contentDetails": {
+        "videoId": "buUZ7iWHkNs",
+        "videoPublishedAt": "2026-11-08T16:53:32Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-08T16:37:24Z",
+        "title": "Resumo | Koln 1-2 Leverkusen | Bundesliga 26/27",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "z_TkoD7fm68"
+        }
+      },
+      "contentDetails": {
+        "videoId": "z_TkoD7fm68",
+        "videoPublishedAt": "2026-11-08T16:37:24Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-08T16:26:55Z",
+        "title": "Resumo | Crystal Palace 1-3 Liverpool | Premier League 26/27",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "bU86S1OJ7Oo"
+        }
+      },
+      "contentDetails": {
+        "videoId": "bU86S1OJ7Oo",
+        "videoPublishedAt": "2026-11-08T16:26:55Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-08T16:24:24Z",
+        "title": "Resumo | Ipswich 1-2 Bournemouth | Premier League 26/27",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "U5d7riCs-KU"
+        }
+      },
+      "contentDetails": {
+        "videoId": "U5d7riCs-KU",
+        "videoPublishedAt": "2026-11-08T16:24:24Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-08T16:23:00Z",
+        "title": "Resumo | Sunderland 1-0 Chelsea | Premier League 26/27",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "sZGhuZnID4g"
+        }
+      },
+      "contentDetails": {
+        "videoId": "sZGhuZnID4g",
+        "videoPublishedAt": "2026-11-08T16:23:00Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-08T16:16:53Z",
+        "title": "Resumo | Brighton 2-0 Brentford | Premier League 26/27",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "0cJkchlzGwQ"
+        }
+      },
+      "contentDetails": {
+        "videoId": "0cJkchlzGwQ",
+        "videoPublishedAt": "2026-11-08T16:16:53Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-08T16:10:20Z",
+        "title": "Golo de Nketiah | Crystal Palace 1-3 Liverpool | Premier League 26/27",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "ZjlC_hEVs0k"
+        }
+      },
+      "contentDetails": {
+        "videoId": "ZjlC_hEVs0k",
+        "videoPublishedAt": "2026-11-08T16:10:20Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-08T16:09:06Z",
+        "title": "Golo de Isak | Crystal Palace 0-3 Liverpool | Premier League 26/27",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "8l9LxKMZbWY"
+        }
+      },
+      "contentDetails": {
+        "videoId": "8l9LxKMZbWY",
+        "videoPublishedAt": "2026-11-08T16:09:06Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-08T15:23:32Z",
+        "title": "Golo de Wirtz | Crystal Palace 0-2 Liverpool | Premier League 26/27",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "BcDmCFFKxSg"
+        }
+      },
+      "contentDetails": {
+        "videoId": "BcDmCFFKxSg",
+        "videoPublishedAt": "2026-11-08T15:23:32Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-08T15:22:33Z",
+        "title": "Golo de Le Fee | Sunderland 1-0 Chelsea | Premier League 26/27",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "biudobY0X24"
+        }
+      },
+      "contentDetails": {
+        "videoId": "biudobY0X24",
+        "videoPublishedAt": "2026-11-08T15:22:33Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-08T15:16:55Z",
+        "title": "Resumo | Elche 0-2 Betis | LALIGA 26/27",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "OPDLgD9OQYQ"
+        }
+      },
+      "contentDetails": {
+        "videoId": "OPDLgD9OQYQ",
+        "videoPublishedAt": "2026-11-08T15:16:55Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-08T14:58:57Z",
+        "title": "Golo de Mac Allister | Crystal Palace 0-1 Liverpool | Premier League 26/27",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "WPaLdGWioH4"
+        }
+      },
+      "contentDetails": {
+        "videoId": "WPaLdGWioH4",
+        "videoPublishedAt": "2026-11-08T14:58:57Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-07T23:12:32Z",
+        "title": "Resumo | Qualificação Grande Prémio de São Paulo | Formula 1 2026",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "jWANqnV5-u8"
+        }
+      },
+      "contentDetails": {
+        "videoId": "jWANqnV5-u8",
+        "videoPublishedAt": "2026-11-07T23:12:32Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-07T22:15:27Z",
+        "title": "Resumo | Valência 0-3 Real Madrid | LALIGA 26/27",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "ZS_9gkrG1KM"
+        }
+      },
+      "contentDetails": {
+        "videoId": "ZS_9gkrG1KM",
+        "videoPublishedAt": "2026-11-07T22:15:27Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-07T21:57:04Z",
+        "title": "Golo de Mbappé | Valencia 0-3 Real Madrid | LALIGA 26/27",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "C99CW_5v5M8"
+        }
+      },
+      "contentDetails": {
+        "videoId": "C99CW_5v5M8",
+        "videoPublishedAt": "2026-11-07T21:57:04Z"
+      }
+    },
+    {
+      "kind": "youtube#playlistItem",
+      "snippet": {
+        "publishedAt": "2026-11-07T20:46:36Z",
+        "title": "Golo de Arda Guller | Valencia 0-2 Real Madrid | LALIGA 26/27",
+        "resourceId": {
+          "kind": "youtube#video",
+          "videoId": "63DCZSoDXdg"
+        }
+      },
+      "contentDetails": {
+        "videoId": "63DCZSoDXdg",
+        "videoPublishedAt": "2026-11-07T20:46:36Z"
+      }
+    }
+  ]
+}

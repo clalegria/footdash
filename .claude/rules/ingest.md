@@ -32,6 +32,8 @@ Node scripts (run with `tsx`) that fetch providers and write the snapshot the UI
   `data/highlights.json` (`keep_days`); matching runs in `applyConfig`, so a new alias in
   `teams.yaml` applies with `--local`. Both teams named, posted within
   `max_hours_after_kickoff`; a video fitting two matches goes to neither. Never `search.list`.
+  Data API (`playlistItems.list`) when `YOUTUBE_API_KEY` is set, paged to `keep_days`; RSS
+  (15 entries) otherwise or when the API fails for a channel.
 - **Fetch only what changed** (`args.ts`): a config-only change is `--local`, with no network
   (`local.ts`'s `applyConfig`, which every mode ends in); a new competition is
   `--competitions <id>`; a new kind of data gets its own `--only <kind>` entry that runs on

@@ -89,8 +89,12 @@ becomes the primary source, API-Football may not be needed at all.
   without `UC`): same RSS, no Shorts. Checked 2026-11-23: LaLiga 11 of 15 highlights (2 on
   the channel feed), Bundesliga 14 (1), Serie A 13, DAZN 8.
 - **Highlights playlists are per matchday** (LaLiga, Bundesliga, Ligue 1, VSPORTS), so a
-  fixed playlist id in config would go stale every week. Fallback if RSS fails: YouTube
-  Data API `playlistItems.list` (1 quota unit, 50 items).
+  fixed playlist id in config would go stale every week.
+- **Data API when `YOUTUBE_API_KEY` is set**: `playlistItems.list` on the UULF playlist,
+  1 quota unit per call, 50 items per page, 10k units/day free, key sent as the
+  `X-Goog-Api-Key` header. Use `contentDetails.videoPublishedAt` (the video's own date;
+  `snippet.publishedAt` is when it joined the playlist); no `videoPublishedAt` means
+  private or deleted. RSS stays the fallback.
 - **Ligue 1's per-match titles have no "highlights" word** (`OGC NICE - PARIS
   SAINT-GERMAIN (2-3) | Week 11`); DAZN's carry goal clips (`Golo de …`) with both teams.
 - **Geo-blocking is not checked** (the probe runs on this PC, not a phone in Portugal).
