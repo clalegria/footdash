@@ -36,6 +36,15 @@ follow: # secondary interest: a quieter highlight
   - lyon
   - marseille
   - as-monaco
+  - ajax-amsterdam
+  - celtic
+  - rangers
+  - feyenoord-rotterdam
+  - psv-eindhoven
+  - fenerbahce
+  - galatasaray
+  - besiktas
+  - atalanta
 hidden_competitions: []
 derbies:
   - [fc-porto, sl-benfica]
@@ -191,3 +200,39 @@ teams:
     name: AS Monaco
     aliases: [AS Monaco, Monaco]
     providers: { espn: 174 }
+  ajax-amsterdam:
+    name: Ajax
+    aliases: [Ajax, Ajax Amsterdam, AFC Ajax]
+    providers: { espn: 139 }
+  celtic:
+    name: Celtic
+    aliases: [Celtic]
+    providers: { espn: 256 }
+  rangers:
+    name: Rangers
+    aliases: [Rangers]
+    providers: { espn: 257 }
+  feyenoord-rotterdam:
+    name: Feyenoord
+    aliases: [Feyenoord, Feyenoord Rotterdam]
+    providers: { espn: 142 }
+  psv-eindhoven:
+    name: PSV
+    aliases: [PSV, PSV Eindhoven]
+    providers: { espn: 148 }
+  fenerbahce:
+    name: Fenerbahçe
+    aliases: [Fenerbahce, Fenerbahçe]
+    providers: { espn: 436 }
+  galatasaray:
+    name: Galatasaray
+    aliases: [Galatasaray]
+    providers: { espn: 432 }
+  besiktas:
+    name: Beşiktaş
+    aliases: [Besiktas, Beşiktaş]
+    providers: { espn: 1895 }
+  atalanta:
+    name: Atalanta
+    aliases: [Atalanta]
+    providers: { espn: 105 }
