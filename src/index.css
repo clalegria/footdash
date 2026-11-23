@@ -13,20 +13,20 @@
   --font-sans: "Fira Sans", ui-sans-serif, system-ui, sans-serif;
   --font-mono: "Fira Mono", ui-monospace, monospace;
 
-  --color-background: oklch(19% 0.012 250);
-  --color-foreground: oklch(97% 0.004 250);
-  --color-card: oklch(23.5% 0.013 250);
-  --color-card-foreground: oklch(97% 0.004 250);
+  --color-background: oklch(24% 0.012 250);
+  --color-foreground: oklch(95% 0.004 250);
+  --color-card: oklch(28% 0.013 250);
+  --color-card-foreground: oklch(95% 0.004 250);
   /* The band at the top of a card, a table or the page: darker than `card`. */
-  --color-card-header: oklch(16% 0.011 250);
-  --color-muted: oklch(28.5% 0.014 250);
+  --color-card-header: oklch(21% 0.011 250);
+  --color-muted: oklch(33% 0.014 250);
   --color-muted-foreground: oklch(78% 0.015 250);
-  --color-subtle: oklch(64% 0.014 250);
-  --color-row-alt: oklch(25.5% 0.014 250);
-  --color-border: oklch(33% 0.015 250);
-  --color-accent: oklch(30.5% 0.015 250);
+  --color-subtle: oklch(67% 0.014 250);
+  --color-row-alt: oklch(30% 0.014 250);
+  --color-border: oklch(38% 0.015 250);
+  --color-accent: oklch(35% 0.015 250);
   --color-primary: oklch(72% 0.15 150);
-  --color-primary-foreground: oklch(19% 0.012 250);
+  --color-primary-foreground: oklch(20% 0.012 250);
   --color-primary-soft: oklch(72% 0.15 150 / 0.14);
   /* Results: win / draw / loss, always paired with a shape, never colour alone. */
   --color-win: oklch(72% 0.15 150);
@@ -34,7 +34,7 @@
   --color-loss: oklch(65% 0.18 25);
   --color-warn: oklch(80% 0.13 80);
   /* Header band of a European competition: a muted blue, so it reads as not national. */
-  --color-card-header-eu: oklch(26% 0.06 255);
+  --color-card-header-eu: oklch(30% 0.06 255);
 }
 
 :root {
@@ -868,15 +868,6 @@ button {
 .settings-top h1 {
   margin: 0;
   font-size: 18px;
-}
-.back-link {
-  color: var(--color-muted-foreground);
-  text-decoration: none;
-  font-family: var(--font-mono);
-  font-size: 12px;
-}
-.back-link:hover {
-  color: var(--color-foreground);
 }
 .settings .hint {
   color: var(--color-subtle);
