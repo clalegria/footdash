@@ -29,7 +29,7 @@ https://claude.ai/artifact/5Jwv5ouwc2r1HKWSTwM1At (sample data, frozen at Sun 22
   stay full; moving a league down turns it into a mini card.
 - DECIDED (2026-11-23): "Mais espaço para os jogos" never makes the tables area taller than
   one league header plus 5 rows, in any view. Mini cards hide their leaders; a stack of
-  minis shares that height equally and each table scrolls inside its card (sticky header).
+  minis shares that height equally and each table shows only the rows that fit (the leader), with no scroll.
 - The top bar shows "Atualizado Sáb 21 Nov, 14:05" (the snapshot's `generatedUtc`, Madeira
   time). No refresh button for now. A leader row's tooltip reads
   "Kylian Mbappé (Real Madrid), 13 golos".

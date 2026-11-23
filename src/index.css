@@ -259,6 +259,8 @@ button {
     flex: 1 1 0;
     min-height: 0;
     max-height: none;
+    /* No scroll: a stacked mini shows only the rows that fit (the leader). */
+    overflow: hidden;
   }
 }
 .empty-view {
