@@ -1,12 +1,41 @@
 # Priorities and team identity (.claude/rules/config.md). Edit freely, even from
 # GitHub's web editor on a phone: a commit rebuilds the site.
 
-favourites: # always surfaced and highlighted, in every competition
+favourites: # main interest: their matches get the strongest highlight
   - fc-porto
+  - sl-benfica
+  - sporting-cp
+  - arsenal
+  - manchester-city
+  - liverpool
+  - manchester-united
+  - chelsea
+  - tottenham-hotspur
   - fc-barcelona
-  - portugal # national team
-follow: # boosted in sorting
-  - cs-maritimo # example: edit me
+  - real-madrid
+  - atletico-madrid
+  - internazionale
+  - ac-milan
+  - juventus
+  - bayern-munich
+  - borussia-dortmund
+  - paris-saint-germain
+follow: # secondary interest: a quieter highlight
+  - braga
+  - aston-villa
+  - newcastle-united
+  - brighton-hove-albion
+  - afc-bournemouth
+  - villarreal
+  - lazio
+  - as-roma
+  - como
+  - napoli
+  - rb-leipzig
+  - bayer-leverkusen
+  - lyon
+  - marseille
+  - as-monaco
 hidden_competitions: []
 derbies:
   - [fc-porto, sl-benfica]
@@ -45,3 +74,120 @@ teams:
     name: Portugal
     aliases: [Portugal]
     providers: {}
+  # Main and secondary teams below: espn ids taken from the ESPN snapshot (crest URLs).
+  arsenal:
+    name: Arsenal
+    aliases: [Arsenal]
+    providers: { espn: 359 }
+  manchester-city:
+    name: Manchester City
+    aliases: [Manchester City, Man City]
+    providers: { espn: 382 }
+  liverpool:
+    name: Liverpool
+    aliases: [Liverpool]
+    providers: { espn: 364 }
+  manchester-united:
+    name: Manchester United
+    aliases: [Manchester United, Man Utd, Man United]
+    providers: { espn: 360 }
+  chelsea:
+    name: Chelsea
+    aliases: [Chelsea]
+    providers: { espn: 363 }
+  tottenham-hotspur:
+    name: Tottenham Hotspur
+    aliases: [Tottenham Hotspur, Tottenham, Spurs]
+    providers: { espn: 367 }
+  real-madrid:
+    name: Real Madrid
+    aliases: [Real Madrid]
+    providers: { espn: 86 }
+  atletico-madrid:
+    name: Atlético Madrid
+    aliases: [Atlético Madrid, Atletico Madrid, Atlético de Madrid, Atlético]
+    providers: { espn: 1068 }
+  internazionale:
+    name: Internazionale
+    aliases: [Internazionale, Inter, Inter Milan]
+    providers: { espn: 110 }
+  ac-milan:
+    name: AC Milan
+    aliases: [AC Milan, Milan]
+    providers: { espn: 103 }
+  juventus:
+    name: Juventus
+    aliases: [Juventus]
+    providers: { espn: 111 }
+  bayern-munich:
+    name: Bayern Munich
+    aliases: [Bayern Munich, Bayern München, Bayern]
+    providers: { espn: 132 }
+  borussia-dortmund:
+    name: Borussia Dortmund
+    aliases: [Borussia Dortmund, Dortmund]
+    providers: { espn: 124 }
+  paris-saint-germain:
+    name: Paris Saint-Germain
+    aliases: [Paris Saint-Germain, PSG]
+    providers: { espn: 160 }
+  braga:
+    name: Braga
+    aliases: [Braga, SC Braga, Sporting de Braga]
+    providers: { espn: 2994 }
+  aston-villa:
+    name: Aston Villa
+    aliases: [Aston Villa]
+    providers: { espn: 362 }
+  newcastle-united:
+    name: Newcastle United
+    aliases: [Newcastle United, Newcastle]
+    providers: { espn: 361 }
+  brighton-hove-albion:
+    name: Brighton & Hove Albion
+    aliases: [Brighton & Hove Albion, Brighton]
+    providers: { espn: 331 }
+  afc-bournemouth:
+    name: AFC Bournemouth
+    aliases: [AFC Bournemouth, Bournemouth]
+    providers: { espn: 349 }
+  villarreal:
+    name: Villarreal
+    aliases: [Villarreal]
+    providers: { espn: 102 }
+  lazio:
+    name: Lazio
+    aliases: [Lazio]
+    providers: { espn: 112 }
+  as-roma:
+    name: AS Roma
+    aliases: [AS Roma, Roma]
+    providers: { espn: 104 }
+  como:
+    name: Como
+    aliases: [Como]
+    providers: { espn: 2572 }
+  napoli:
+    name: Napoli
+    aliases: [Napoli]
+    providers: { espn: 114 }
+  rb-leipzig:
+    name: RB Leipzig
+    aliases: [RB Leipzig, Leipzig]
+    providers: { espn: 11420 }
+  bayer-leverkusen:
+    name: Bayer Leverkusen
+    aliases: [Bayer Leverkusen, Leverkusen]
+    providers: { espn: 131 }
+  lyon:
+    name: Lyon
+    aliases: [Lyon, Olympique Lyonnais]
+    providers: { espn: 167 }
+  marseille:
+    name: Marseille
+    aliases: [Marseille, Olympique de Marseille]
+    providers: { espn: 176 }
+  as-monaco:
+    name: AS Monaco
+    aliases: [AS Monaco, Monaco]
+    providers: { espn: 174 }

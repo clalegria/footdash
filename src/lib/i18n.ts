@@ -42,6 +42,10 @@ export type Dictionary = {
   filterLeague: (name: string) => string;
   clearFilter: string;
   hiddenLeagues: string;
+  interestGroup: string;
+  interestAll: string;
+  interestMain: string;
+  interestMainSecondary: string;
   goalsCount: (n: number) => string;
   assistsCount: (n: number) => string;
   otherLeagues: string;
@@ -92,6 +96,10 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     filterLeague: (name) => `Mostrar só os jogos de ${name}`,
     clearFilter: "Mostrar os jogos de todas as competições",
     hiddenLeagues: "Competições escondidas",
+    interestGroup: "Filtrar jogos por interesse",
+    interestAll: "Todos",
+    interestMain: "Principais",
+    interestMainSecondary: "Principais + secundárias",
     goalsCount: (n) => (n === 1 ? "1 golo" : `${n} golos`),
     assistsCount: (n) => (n === 1 ? "1 assistência" : `${n} assistências`),
     otherLeagues: "Outras ligas",
@@ -139,6 +147,10 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     filterLeague: (name) => `Show only ${name} matches`,
     clearFilter: "Show matches from all competitions",
     hiddenLeagues: "Hidden competitions",
+    interestGroup: "Filter matches by interest",
+    interestAll: "All",
+    interestMain: "Main",
+    interestMainSecondary: "Main + secondary",
     goalsCount: (n) => (n === 1 ? "1 goal" : `${n} goals`),
     assistsCount: (n) => (n === 1 ? "1 assist" : `${n} assists`),
     otherLeagues: "Other leagues",

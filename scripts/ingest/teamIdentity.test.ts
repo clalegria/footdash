@@ -33,11 +33,12 @@ describe("resolveTeamId", () => {
 
   it("keeps the first team's slug and suffixes the second, recording the clash", () => {
     const resolver = createTeamResolver(teams);
-    expect(resolveTeamId(resolver, "111", "Sporting")).toBe("sporting");
-    expect(resolveTeamId(resolver, "222", "Sporting")).toBe("sporting-222");
-    expect(resolveTeamId(resolver, "222", "Sporting")).toBe("sporting-222");
+    // Ids far above ESPN's real ones, so they never hit a team mapped in config/teams.yaml.
+    expect(resolveTeamId(resolver, "900111", "Sporting")).toBe("sporting");
+    expect(resolveTeamId(resolver, "900222", "Sporting")).toBe("sporting-900222");
+    expect(resolveTeamId(resolver, "900222", "Sporting")).toBe("sporting-900222");
     expect(resolver.collisions).toHaveLength(1);
-    expect(resolver.collisions[0]).toContain("222");
+    expect(resolver.collisions[0]).toContain("900222");
   });
 
   it("never lets an unmapped team take a slug that config/teams.yaml owns", () => {

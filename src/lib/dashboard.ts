@@ -180,3 +180,50 @@ export function providerFreshness(
     return { provider, stale: true, ageMinutes: ageMinutes(oldest.lastSuccessUtc, now) };
   });
 }
+
+// ── Interest ──
+
+/** How much a match matters to the owner, 0 (none) to 4 (two main teams). */
+export type Interest = 0 | 1 | 2 | 3 | 4;
+
+/**
+ * Each side scores 2 if its team is a main-interest team, 1 if secondary, else 0;
+ * the match gets the sum:
+ *   4 main v main        3 main v secondary      2 main v other
+ *   2 secondary v secondary   1 secondary v other   0 other v other
+ */
+export function matchInterest(match: Match, main: Set<string>, secondary: Set<string>): Interest {
+  const score = (teamId: string): number => (main.has(teamId) ? 2 : secondary.has(teamId) ? 1 : 0);
+  const total = score(match.home.id) + score(match.away.id);
+  switch (total) {
+    case 4:
+      return 4;
+    case 3:
+      return 3;
+    case 2:
+      return 2;
+    case 1:
+      return 1;
+    default:
+      return 0;
+  }
+}
+
+export type InterestFilter = "all" | "main" | "mainSecondary";
+
+/** Whether the calendar shows this match under the chosen interest filter. */
+export function passesInterestFilter(
+  match: Match,
+  filter: InterestFilter,
+  main: Set<string>,
+  secondary: Set<string>,
+): boolean {
+  if (filter === "all") {
+    return true;
+  }
+  const ids = [match.home.id, match.away.id];
+  if (filter === "main") {
+    return ids.some((id) => main.has(id));
+  }
+  return ids.some((id) => main.has(id) || secondary.has(id));
+}

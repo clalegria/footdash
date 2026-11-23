@@ -24,8 +24,9 @@ https://claude.ai/artifact/5Jwv5ouwc2r1HKWSTwM1At (sample data, frozen at Sun 22
 - Under each table, **top-3 scorers and top-3 assists** side by side.
 - **Bottom half**: a calendar of **−3 … +3 days** (today in the middle, with a "now"
   marker), one line per match: score or kick-off, competition flag (the code when it has none), teams, PT channel or
-  ▶ highlight. Busy days scroll inside their cell. Favourites tinted, important matches
-  bold, Tier B dimmed.
+  ▶ highlight. Busy days scroll inside their cell. Each line is shaded by the pair of teams: main-interest
+  teams strongest, secondary quieter, the rest near-grey (five levels, main v main to
+  neither); a three-way filter shows all, main only, or main + secondary. Tier B dimmed.
 - **Right sidebar** beside the calendar: Tier B (Eredivisie, Scottish Prem, Brasileirão,
   Championship), top 3 each.
 

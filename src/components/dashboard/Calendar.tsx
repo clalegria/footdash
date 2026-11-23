@@ -1,4 +1,12 @@
-import { bucketMatches, type DayBucket } from "../../lib/dashboard.js";
+import { useState } from "react";
+import {
+  bucketMatches,
+  type DayBucket,
+  type InterestFilter,
+  matchInterest,
+  passesInterestFilter,
+} from "../../lib/dashboard.js";
+import { readInterestFilter, saveInterestFilter } from "../../lib/interestFilter.js";
 import { formatDayKey, formatKickoffTime } from "../../lib/time.js";
 import type { Competition, Match, Team } from "../../model.js";
 import { Flag, hasFlag } from "../Flag.js";
@@ -7,8 +15,8 @@ import { useLang } from "../LangProvider.js";
 type Lookups = {
   competitions: Map<string, Competition>;
   teams: Map<string, Team>;
-  favourites: Set<string>;
-  follow: Set<string>;
+  main: Set<string>;
+  secondary: Set<string>;
 };
 
 function MatchLine({ match, lookups }: { match: Match; lookups: Lookups }) {
@@ -32,15 +40,12 @@ function MatchLine({ match, lookups }: { match: Match; lookups: Lookups }) {
     left = formatKickoffTime(match.kickoffUtc);
   }
 
-  const isFav = lookups.favourites.has(match.home.id) || lookups.favourites.has(match.away.id);
-  const isFollow = lookups.follow.has(match.home.id) || lookups.follow.has(match.away.id);
   const classes = ["m"];
   if (match.status === "FINISHED") classes.push("done");
   if (match.status === "LIVE") classes.push("live");
   if (isOff) classes.push("off");
   if (competition?.tier === "B") classes.push("b");
-  if (isFav) classes.push("fav");
-  else if (isFollow) classes.push("fol");
+  classes.push(`i${matchInterest(match, lookups.main, lookups.secondary)}`);
 
   const title = [
     `${match.home.name} – ${match.away.name}`,
@@ -143,19 +148,44 @@ export function Calendar({
   const lookups: Lookups = {
     competitions: new Map(competitions.map((c) => [c.id, c])),
     teams: new Map(teams.map((team) => [team.id, team])),
-    favourites: new Set(favourites),
-    follow: new Set(follow),
+    main: new Set(favourites),
+    secondary: new Set(follow),
   };
+  const [interestFilter, setInterestFilter] = useState<InterestFilter>(readInterestFilter);
+  const options: Array<{ value: InterestFilter; label: string }> = [
+    { value: "all", label: t.interestAll },
+    { value: "main", label: t.interestMain },
+    { value: "mainSecondary", label: t.interestMainSecondary },
+  ];
+  function chooseInterest(value: InterestFilter) {
+    setInterestFilter(value);
+    saveInterestFilter(value);
+  }
   const buckets = bucketMatches(
-    competitionFilter === null
-      ? matches
-      : matches.filter((m) => m.competitionId === competitionFilter),
+    matches.filter(
+      (m) =>
+        (competitionFilter === null || m.competitionId === competitionFilter) &&
+        passesInterestFilter(m, interestFilter, lookups.main, lookups.secondary),
+    ),
     now,
   );
   const nowTime = formatKickoffTime(now.toISOString());
 
   return (
     <section className="cal" aria-label={t.calendar}>
+      <fieldset className="interest" aria-label={t.interestGroup}>
+        {options.map((option) => (
+          <button
+            key={option.value}
+            type="button"
+            className="interest-btn"
+            aria-pressed={interestFilter === option.value}
+            onClick={() => chooseInterest(option.value)}
+          >
+            {option.label}
+          </button>
+        ))}
+      </fieldset>
       <div className="days">
         {buckets.map((bucket) => (
           <DayColumn key={bucket.key} bucket={bucket} nowTime={nowTime} lookups={lookups} />

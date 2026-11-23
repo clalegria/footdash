@@ -354,23 +354,6 @@ button {
 .tbl tbody tr:nth-child(even) td {
   background: var(--color-row-alt);
 }
-.tbl tbody tr.follow td {
-  font-weight: 500;
-}
-.tbl tbody tr.follow td:first-child {
-  box-shadow: inset 2px 0 0 var(--color-subtle);
-}
-.tbl tbody tr.fav td {
-  background: var(--color-primary-soft);
-  font-weight: 700;
-}
-.tbl tbody tr.fav td:first-child {
-  box-shadow: inset 2px 0 0 var(--color-primary);
-  color: var(--color-primary);
-}
-.tbl tbody tr.fav td.num {
-  font-weight: 600;
-}
 .tbl tbody tr.cut td {
   border-bottom: 1px solid var(--color-muted-foreground);
 }
@@ -572,12 +555,57 @@ button {
 .m.b .r {
   color: var(--color-subtle);
 }
-.m.fol {
-  box-shadow: inset 2px 0 0 var(--color-subtle);
+/* Interest, 0-4: two main teams strongest, secondary quieter, neither near-grey. */
+.m.i4 {
+  background: var(--color-primary-soft);
+  box-shadow: inset 3px 0 0 var(--color-primary);
 }
-.m.fav {
+.m.i4 .n {
+  font-weight: 700;
+}
+.m.i3 {
   background: var(--color-primary-soft);
   box-shadow: inset 2px 0 0 var(--color-primary);
+}
+.m.i3 .n {
+  font-weight: 600;
+}
+.m.i2 {
+  box-shadow: inset 2px 0 0 var(--color-primary);
+}
+.m.i1 {
+  box-shadow: inset 2px 0 0 var(--color-muted-foreground);
+}
+.m.i0 .n {
+  color: var(--color-subtle);
+}
+.interest {
+  margin: 0 0 4px;
+  padding: 0;
+  min-width: 0;
+  border: 0;
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+.interest-btn {
+  height: 20px;
+  padding: 0 6px;
+  border: 1px solid var(--color-border);
+  background: transparent;
+  color: var(--color-subtle);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  cursor: pointer;
+}
+.interest-btn:hover {
+  color: var(--color-foreground);
+  background: var(--color-accent);
+}
+.interest-btn[aria-pressed="true"] {
+  color: var(--color-primary-foreground);
+  background: var(--color-primary);
+  border-color: var(--color-primary);
 }
 .now {
   display: flex;

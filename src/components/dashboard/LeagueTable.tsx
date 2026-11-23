@@ -34,8 +34,6 @@ type Props = {
   competition: Competition;
   rows: StandingRow[];
   teams: Map<string, Team>;
-  favourites: Set<string>;
-  follow: Set<string>;
   /** Whether the calendar is filtered to this competition. */
   filtered: boolean;
   onToggleFilter: () => void;
@@ -66,16 +64,7 @@ function HideIcon() {
 }
 
 /** One competition's header and full table: #, team, played, points, form. */
-export function LeagueTable({
-  competition,
-  rows,
-  teams,
-  favourites,
-  follow,
-  filtered,
-  onToggleFilter,
-  onHide,
-}: Props) {
+export function LeagueTable({ competition, rows, teams, filtered, onToggleFilter, onHide }: Props) {
   const { t } = useLang();
   const lines = pickTableLines(rows, competition.cutLines);
 
@@ -130,14 +119,8 @@ export function LeagueTable({
             {lines.map((line) => {
               const row = line.row;
               const team = teams.get(row.teamId);
-              const kind = favourites.has(row.teamId)
-                ? "fav"
-                : follow.has(row.teamId)
-                  ? "follow"
-                  : "";
-              const className = `${kind}${line.cutAfter ? " cut" : ""}`.trim();
               return (
-                <tr key={row.teamId} className={className === "" ? undefined : className}>
+                <tr key={row.teamId} className={line.cutAfter ? "cut" : undefined}>
                   <td className="num pos">{row.position}</td>
                   <td title={team?.name ?? row.teamId}>{team?.shortName ?? row.teamId}</td>
                   <td className="num">{row.played}</td>

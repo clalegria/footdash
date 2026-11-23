@@ -136,8 +136,6 @@ function Dashboard() {
 
   const snapshot = state.snapshot;
   const teams = new Map(snapshot.teams.map((team) => [team.id, team]));
-  const favourites = new Set(snapshot.favourites);
-  const follow = new Set(snapshot.follow);
   const tierA = snapshot.competitions.filter((c) => c.tier === "A");
   const visible = tierA.filter((c) => !hiddenIds.includes(c.id));
   // A CSS variable rather than gridTemplateColumns itself, so the narrow-screen media
@@ -163,8 +161,6 @@ function Dashboard() {
               competition={competition}
               rows={snapshot.standings.filter((s) => s.competitionId === competition.id)}
               teams={teams}
-              favourites={favourites}
-              follow={follow}
               filtered={filterId === competition.id}
               onToggleFilter={() =>
                 setFilterId(filterId === competition.id ? null : competition.id)
