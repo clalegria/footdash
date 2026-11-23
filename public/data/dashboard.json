@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-11-22T16:12:44Z",
+  "generatedUtc": "2026-11-23T12:31:52Z",
   "competitions": [
     {
       "id": "liga-portugal",
@@ -9,6 +9,7 @@
       "season": "2026-27",
       "active": true,
       "code": "LP",
+      "flag": "pt",
       "cutLines": [
         4,
         15
@@ -22,6 +23,7 @@
       "season": "2026-27",
       "active": true,
       "code": "PL",
+      "flag": "gb-eng",
       "cutLines": [
         7,
         17
@@ -35,6 +37,7 @@
       "season": "2026-27",
       "active": true,
       "code": "LL",
+      "flag": "es",
       "cutLines": [
         7,
         17
@@ -48,6 +51,7 @@
       "season": "2026-27",
       "active": true,
       "code": "SA",
+      "flag": "it",
       "cutLines": [
         6,
         17
@@ -61,6 +65,7 @@
       "season": "2026-27",
       "active": true,
       "code": "BL",
+      "flag": "de",
       "cutLines": [
         6,
         15
@@ -74,6 +79,7 @@
       "season": "2026-27",
       "active": true,
       "code": "L1",
+      "flag": "fr",
       "cutLines": [
         6,
         15
@@ -87,6 +93,7 @@
       "season": "2026-27",
       "active": true,
       "code": "UCL",
+      "flag": "eu",
       "cutLines": [
         8,
         24
@@ -263,20 +270,20 @@
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png"
     },
     {
-      "id": "afc-bournemouth",
-      "name": "AFC Bournemouth",
-      "shortName": "Bournemouth",
-      "abbreviation": "BOU",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
-    },
-    {
       "id": "liverpool",
       "name": "Liverpool",
       "shortName": "Liverpool",
       "abbreviation": "LIV",
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png"
+    },
+    {
+      "id": "afc-bournemouth",
+      "name": "AFC Bournemouth",
+      "shortName": "Bournemouth",
+      "abbreviation": "BOU",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
     },
     {
       "id": "leeds-united",
@@ -447,6 +454,14 @@
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png"
     },
     {
+      "id": "racing-santander",
+      "name": "Racing Santander",
+      "shortName": "Racing",
+      "abbreviation": "RAC",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png"
+    },
+    {
       "id": "athletic-club",
       "name": "Athletic Club",
       "shortName": "Athletic",
@@ -487,12 +502,12 @@
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png"
     },
     {
-      "id": "racing-santander",
-      "name": "Racing Santander",
-      "shortName": "Racing",
-      "abbreviation": "RAC",
+      "id": "osasuna",
+      "name": "Osasuna",
+      "shortName": "Osasuna",
+      "abbreviation": "OSA",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png"
     },
     {
       "id": "celta-vigo",
@@ -511,28 +526,20 @@
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png"
     },
     {
-      "id": "getafe",
-      "name": "Getafe",
-      "shortName": "Getafe",
-      "abbreviation": "GET",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png"
-    },
-    {
-      "id": "osasuna",
-      "name": "Osasuna",
-      "shortName": "Osasuna",
-      "abbreviation": "OSA",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png"
-    },
-    {
       "id": "valencia",
       "name": "Valencia",
       "shortName": "Valencia",
       "abbreviation": "VAL",
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png"
+    },
+    {
+      "id": "getafe",
+      "name": "Getafe",
+      "shortName": "Getafe",
+      "abbreviation": "GET",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png"
     },
     {
       "id": "levante",
@@ -583,20 +590,20 @@
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png"
     },
     {
-      "id": "como",
-      "name": "Como",
-      "shortName": "Como",
-      "abbreviation": "COMO",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png"
-    },
-    {
       "id": "ac-milan",
       "name": "AC Milan",
       "shortName": "Milan",
       "abbreviation": "MIL",
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png"
+    },
+    {
+      "id": "como",
+      "name": "Como",
+      "shortName": "Como",
+      "abbreviation": "COMO",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png"
     },
     {
       "id": "juventus",
@@ -791,6 +798,14 @@
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png"
     },
     {
+      "id": "fc-augsburg",
+      "name": "FC Augsburg",
+      "shortName": "Augsburg",
+      "abbreviation": "FCA",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png"
+    },
+    {
       "id": "tsg-hoffenheim",
       "name": "TSG Hoffenheim",
       "shortName": "Hoffenheim",
@@ -829,14 +844,6 @@
       "abbreviation": "SCP",
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png"
-    },
-    {
-      "id": "fc-augsburg",
-      "name": "FC Augsburg",
-      "shortName": "Augsburg",
-      "abbreviation": "FCA",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png"
     },
     {
       "id": "schalke-04",
@@ -959,6 +966,14 @@
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png"
     },
     {
+      "id": "le-mans",
+      "name": "Le Mans",
+      "shortName": "Le Mans",
+      "abbreviation": "MNS",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png"
+    },
+    {
       "id": "troyes",
       "name": "Troyes",
       "shortName": "Troyes",
@@ -981,14 +996,6 @@
       "abbreviation": "STR",
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png"
-    },
-    {
-      "id": "le-mans",
-      "name": "Le Mans",
-      "shortName": "Le Mans",
-      "abbreviation": "MNS",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png"
     },
     {
       "id": "angers",
@@ -1535,6 +1542,26 @@
     {
       "competitionId": "premier-league",
       "position": 4,
+      "teamId": "liverpool",
+      "played": 11,
+      "won": 6,
+      "drawn": 3,
+      "lost": 2,
+      "gf": 18,
+      "ga": 10,
+      "gd": 8,
+      "points": 21,
+      "form": [
+        "W",
+        "W",
+        "L",
+        "W",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "premier-league",
+      "position": 5,
       "teamId": "afc-bournemouth",
       "played": 11,
       "won": 5,
@@ -1549,26 +1576,6 @@
         "W",
         "W",
         "W",
-        "W"
-      ]
-    },
-    {
-      "competitionId": "premier-league",
-      "position": 5,
-      "teamId": "liverpool",
-      "played": 10,
-      "won": 5,
-      "drawn": 3,
-      "lost": 2,
-      "gf": 14,
-      "ga": 10,
-      "gd": 4,
-      "points": 18,
-      "form": [
-        "L",
-        "W",
-        "W",
-        "L",
         "W"
       ]
     },
@@ -1836,20 +1843,20 @@
       "competitionId": "premier-league",
       "position": 19,
       "teamId": "manchester-united",
-      "played": 10,
+      "played": 11,
       "won": 1,
       "drawn": 5,
-      "lost": 4,
+      "lost": 5,
       "gf": 14,
-      "ga": 19,
-      "gd": -5,
+      "ga": 23,
+      "gd": -9,
       "points": 8,
       "form": [
         "D",
+        "L",
+        "L",
         "D",
-        "L",
-        "L",
-        "D"
+        "L"
       ]
     },
     {
@@ -1916,20 +1923,20 @@
       "competitionId": "la-liga",
       "position": 3,
       "teamId": "atletico-madrid",
-      "played": 12,
-      "won": 9,
+      "played": 13,
+      "won": 10,
       "drawn": 1,
       "lost": 2,
-      "gf": 23,
+      "gf": 26,
       "ga": 10,
-      "gd": 13,
-      "points": 28,
+      "gd": 16,
+      "points": 31,
       "form": [
         "W",
         "W",
         "W",
-        "W",
-        "L"
+        "L",
+        "W"
       ]
     },
     {
@@ -1956,20 +1963,20 @@
       "competitionId": "la-liga",
       "position": 5,
       "teamId": "real-sociedad",
-      "played": 12,
+      "played": 13,
       "won": 7,
       "drawn": 1,
-      "lost": 4,
-      "gf": 21,
-      "ga": 20,
-      "gd": 1,
+      "lost": 5,
+      "gf": 23,
+      "ga": 23,
+      "gd": 0,
       "points": 22,
       "form": [
         "W",
         "W",
-        "W",
         "L",
-        "W"
+        "W",
+        "L"
       ]
     },
     {
@@ -1995,6 +2002,26 @@
     {
       "competitionId": "la-liga",
       "position": 7,
+      "teamId": "racing-santander",
+      "played": 13,
+      "won": 5,
+      "drawn": 2,
+      "lost": 6,
+      "gf": 20,
+      "ga": 32,
+      "gd": -12,
+      "points": 17,
+      "form": [
+        "L",
+        "W",
+        "L",
+        "W",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "la-liga",
+      "position": 8,
       "teamId": "athletic-club",
       "played": 12,
       "won": 4,
@@ -2014,7 +2041,7 @@
     },
     {
       "competitionId": "la-liga",
-      "position": 8,
+      "position": 9,
       "teamId": "alaves",
       "played": 13,
       "won": 4,
@@ -2034,7 +2061,7 @@
     },
     {
       "competitionId": "la-liga",
-      "position": 9,
+      "position": 10,
       "teamId": "villarreal",
       "played": 13,
       "won": 4,
@@ -2054,7 +2081,7 @@
     },
     {
       "competitionId": "la-liga",
-      "position": 10,
+      "position": 11,
       "teamId": "espanyol",
       "played": 13,
       "won": 4,
@@ -2074,7 +2101,7 @@
     },
     {
       "competitionId": "la-liga",
-      "position": 11,
+      "position": 12,
       "teamId": "deportivo",
       "played": 13,
       "won": 3,
@@ -2094,27 +2121,27 @@
     },
     {
       "competitionId": "la-liga",
-      "position": 12,
-      "teamId": "racing-santander",
-      "played": 12,
+      "position": 13,
+      "teamId": "osasuna",
+      "played": 13,
       "won": 4,
-      "drawn": 2,
+      "drawn": 3,
       "lost": 6,
-      "gf": 17,
-      "ga": 30,
-      "gd": -13,
-      "points": 14,
+      "gf": 13,
+      "ga": 23,
+      "gd": -10,
+      "points": 15,
       "form": [
-        "D",
-        "L",
         "W",
         "L",
+        "L",
+        "D",
         "W"
       ]
     },
     {
       "competitionId": "la-liga",
-      "position": 13,
+      "position": 14,
       "teamId": "celta-vigo",
       "played": 13,
       "won": 2,
@@ -2134,7 +2161,7 @@
     },
     {
       "competitionId": "la-liga",
-      "position": 14,
+      "position": 15,
       "teamId": "rayo-vallecano",
       "played": 12,
       "won": 3,
@@ -2154,47 +2181,7 @@
     },
     {
       "competitionId": "la-liga",
-      "position": 15,
-      "teamId": "getafe",
-      "played": 12,
-      "won": 3,
-      "drawn": 3,
-      "lost": 6,
-      "gf": 8,
-      "ga": 18,
-      "gd": -10,
-      "points": 12,
-      "form": [
-        "L",
-        "D",
-        "L",
-        "W",
-        "L"
-      ]
-    },
-    {
-      "competitionId": "la-liga",
       "position": 16,
-      "teamId": "osasuna",
-      "played": 12,
-      "won": 3,
-      "drawn": 3,
-      "lost": 6,
-      "gf": 12,
-      "ga": 23,
-      "gd": -11,
-      "points": 12,
-      "form": [
-        "L",
-        "W",
-        "L",
-        "L",
-        "D"
-      ]
-    },
-    {
-      "competitionId": "la-liga",
-      "position": 17,
       "teamId": "valencia",
       "played": 13,
       "won": 3,
@@ -2210,6 +2197,26 @@
         "W",
         "L",
         "W"
+      ]
+    },
+    {
+      "competitionId": "la-liga",
+      "position": 17,
+      "teamId": "getafe",
+      "played": 13,
+      "won": 3,
+      "drawn": 3,
+      "lost": 7,
+      "gf": 8,
+      "ga": 21,
+      "gd": -13,
+      "points": 12,
+      "form": [
+        "D",
+        "L",
+        "W",
+        "L",
+        "L"
       ]
     },
     {
@@ -2256,18 +2263,18 @@
       "competitionId": "la-liga",
       "position": 20,
       "teamId": "malaga",
-      "played": 12,
+      "played": 13,
       "won": 0,
       "drawn": 5,
-      "lost": 7,
+      "lost": 8,
       "gf": 9,
-      "ga": 23,
-      "gd": -14,
+      "ga": 24,
+      "gd": -15,
       "points": 5,
       "form": [
-        "D",
         "L",
         "D",
+        "L",
         "L",
         "L"
       ]
@@ -2316,25 +2323,45 @@
       "competitionId": "serie-a",
       "position": 3,
       "teamId": "internazionale",
-      "played": 11,
+      "played": 12,
       "won": 9,
-      "drawn": 1,
+      "drawn": 2,
       "lost": 1,
-      "gf": 28,
-      "ga": 13,
+      "gf": 32,
+      "ga": 17,
       "gd": 15,
-      "points": 28,
+      "points": 29,
       "form": [
         "W",
         "W",
-        "W",
         "L",
-        "W"
+        "W",
+        "D"
       ]
     },
     {
       "competitionId": "serie-a",
       "position": 4,
+      "teamId": "ac-milan",
+      "played": 12,
+      "won": 8,
+      "drawn": 3,
+      "lost": 1,
+      "gf": 28,
+      "ga": 14,
+      "gd": 14,
+      "points": 27,
+      "form": [
+        "W",
+        "L",
+        "W",
+        "W",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "serie-a",
+      "position": 5,
       "teamId": "como",
       "played": 12,
       "won": 8,
@@ -2349,26 +2376,6 @@
         "W",
         "W",
         "L",
-        "W"
-      ]
-    },
-    {
-      "competitionId": "serie-a",
-      "position": 5,
-      "teamId": "ac-milan",
-      "played": 11,
-      "won": 7,
-      "drawn": 3,
-      "lost": 1,
-      "gf": 23,
-      "ga": 13,
-      "gd": 10,
-      "points": 24,
-      "form": [
-        "W",
-        "W",
-        "L",
-        "W",
         "W"
       ]
     },
@@ -2396,19 +2403,19 @@
       "competitionId": "serie-a",
       "position": 7,
       "teamId": "frosinone",
-      "played": 11,
+      "played": 12,
       "won": 6,
       "drawn": 2,
-      "lost": 3,
-      "gf": 24,
-      "ga": 15,
-      "gd": 9,
+      "lost": 4,
+      "gf": 25,
+      "ga": 20,
+      "gd": 5,
       "points": 20,
       "form": [
-        "W",
         "D",
         "W",
         "W",
+        "L",
         "L"
       ]
     },
@@ -2496,20 +2503,20 @@
       "competitionId": "serie-a",
       "position": 12,
       "teamId": "atalanta",
-      "played": 11,
+      "played": 12,
       "won": 4,
-      "drawn": 2,
+      "drawn": 3,
       "lost": 5,
-      "gf": 17,
-      "ga": 20,
+      "gf": 21,
+      "ga": 24,
       "gd": -3,
-      "points": 14,
+      "points": 15,
       "form": [
-        "L",
         "D",
         "D",
         "L",
-        "W"
+        "W",
+        "D"
       ]
     },
     {
@@ -2776,20 +2783,20 @@
       "competitionId": "bundesliga",
       "position": 6,
       "teamId": "werder-bremen",
-      "played": 9,
-      "won": 4,
+      "played": 10,
+      "won": 5,
       "drawn": 3,
       "lost": 2,
-      "gf": 17,
+      "gf": 21,
       "ga": 15,
-      "gd": 2,
-      "points": 15,
+      "gd": 6,
+      "points": 18,
       "form": [
         "D",
-        "D",
         "W",
         "W",
-        "L"
+        "L",
+        "W"
       ]
     },
     {
@@ -2855,6 +2862,26 @@
     {
       "competitionId": "bundesliga",
       "position": 10,
+      "teamId": "fc-augsburg",
+      "played": 10,
+      "won": 3,
+      "drawn": 3,
+      "lost": 4,
+      "gf": 23,
+      "ga": 21,
+      "gd": 2,
+      "points": 12,
+      "form": [
+        "L",
+        "D",
+        "L",
+        "L",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "bundesliga",
+      "position": 11,
       "teamId": "tsg-hoffenheim",
       "played": 10,
       "won": 4,
@@ -2874,39 +2901,39 @@
     },
     {
       "competitionId": "bundesliga",
-      "position": 11,
+      "position": 12,
       "teamId": "hamburg-sv",
-      "played": 9,
+      "played": 10,
       "won": 4,
       "drawn": 0,
-      "lost": 5,
+      "lost": 6,
       "gf": 10,
-      "ga": 20,
-      "gd": -10,
+      "ga": 24,
+      "gd": -14,
       "points": 12,
       "form": [
         "W",
+        "L",
+        "L",
         "W",
-        "L",
-        "L",
-        "W"
+        "L"
       ]
     },
     {
       "competitionId": "bundesliga",
-      "position": 12,
+      "position": 13,
       "teamId": "mainz",
-      "played": 9,
+      "played": 10,
       "won": 3,
       "drawn": 1,
-      "lost": 5,
-      "gf": 18,
-      "ga": 19,
-      "gd": -1,
+      "lost": 6,
+      "gf": 19,
+      "ga": 22,
+      "gd": -3,
       "points": 10,
       "form": [
-        "L",
         "W",
+        "L",
         "L",
         "L",
         "L"
@@ -2914,7 +2941,7 @@
     },
     {
       "competitionId": "bundesliga",
-      "position": 13,
+      "position": 14,
       "teamId": "fc-cologne",
       "played": 10,
       "won": 2,
@@ -2934,7 +2961,7 @@
     },
     {
       "competitionId": "bundesliga",
-      "position": 14,
+      "position": 15,
       "teamId": "sc-paderborn-07",
       "played": 10,
       "won": 2,
@@ -2949,26 +2976,6 @@
         "W",
         "D",
         "D",
-        "L"
-      ]
-    },
-    {
-      "competitionId": "bundesliga",
-      "position": 15,
-      "teamId": "fc-augsburg",
-      "played": 9,
-      "won": 2,
-      "drawn": 3,
-      "lost": 4,
-      "gf": 20,
-      "ga": 20,
-      "gd": 0,
-      "points": 9,
-      "form": [
-        "D",
-        "L",
-        "D",
-        "L",
         "L"
       ]
     },
@@ -3116,20 +3123,20 @@
       "competitionId": "ligue-1",
       "position": 5,
       "teamId": "marseille",
-      "played": 10,
+      "played": 11,
       "won": 6,
       "drawn": 0,
-      "lost": 4,
-      "gf": 22,
-      "ga": 14,
-      "gd": 8,
+      "lost": 5,
+      "gf": 24,
+      "ga": 17,
+      "gd": 7,
       "points": 18,
       "form": [
         "W",
         "W",
         "W",
         "W",
-        "W"
+        "L"
       ]
     },
     {
@@ -3196,40 +3203,40 @@
       "competitionId": "ligue-1",
       "position": 9,
       "teamId": "stade-rennais",
-      "played": 10,
+      "played": 11,
       "won": 5,
-      "drawn": 1,
+      "drawn": 2,
       "lost": 4,
-      "gf": 21,
-      "ga": 21,
+      "gf": 22,
+      "ga": 22,
       "gd": 0,
-      "points": 16,
+      "points": 17,
       "form": [
-        "W",
         "L",
         "W",
         "L",
-        "L"
+        "L",
+        "D"
       ]
     },
     {
       "competitionId": "ligue-1",
       "position": 10,
       "teamId": "lorient",
-      "played": 10,
+      "played": 11,
       "won": 4,
-      "drawn": 3,
+      "drawn": 4,
       "lost": 3,
-      "gf": 9,
-      "ga": 8,
+      "gf": 10,
+      "ga": 9,
       "gd": 1,
-      "points": 15,
+      "points": 16,
       "form": [
-        "W",
         "W",
         "D",
         "L",
-        "W"
+        "W",
+        "D"
       ]
     },
     {
@@ -3275,6 +3282,26 @@
     {
       "competitionId": "ligue-1",
       "position": 13,
+      "teamId": "le-mans",
+      "played": 11,
+      "won": 2,
+      "drawn": 5,
+      "lost": 4,
+      "gf": 15,
+      "ga": 21,
+      "gd": -6,
+      "points": 11,
+      "form": [
+        "L",
+        "D",
+        "L",
+        "D",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "ligue-1",
+      "position": 14,
       "teamId": "troyes",
       "played": 11,
       "won": 3,
@@ -3294,7 +3321,7 @@
     },
     {
       "competitionId": "ligue-1",
-      "position": 14,
+      "position": 15,
       "teamId": "aj-auxerre",
       "played": 11,
       "won": 3,
@@ -3314,7 +3341,7 @@
     },
     {
       "competitionId": "ligue-1",
-      "position": 15,
+      "position": 16,
       "teamId": "strasbourg",
       "played": 11,
       "won": 3,
@@ -3330,26 +3357,6 @@
         "W",
         "L",
         "L"
-      ]
-    },
-    {
-      "competitionId": "ligue-1",
-      "position": 16,
-      "teamId": "le-mans",
-      "played": 10,
-      "won": 1,
-      "drawn": 5,
-      "lost": 4,
-      "gf": 12,
-      "ga": 19,
-      "gd": -7,
-      "points": 8,
-      "form": [
-        "L",
-        "L",
-        "D",
-        "L",
-        "D"
       ]
     },
     {
@@ -4159,6 +4166,38 @@
       "source": "espn"
     },
     {
+      "id": "espn-401885390",
+      "competitionId": "liga-portugal",
+      "kickoffUtc": "2026-11-29T18:00:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "gil-vicente",
+        "name": "Gil Vicente"
+      },
+      "away": {
+        "id": "estoril",
+        "name": "Estoril"
+      },
+      "importance": 0,
+      "source": "espn"
+    },
+    {
+      "id": "espn-401885387",
+      "competitionId": "liga-portugal",
+      "kickoffUtc": "2026-11-29T20:30:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "fc-porto",
+        "name": "FC Porto"
+      },
+      "away": {
+        "id": "sporting-cp",
+        "name": "Sporting CP"
+      },
+      "importance": 0,
+      "source": "espn"
+    },
+    {
       "id": "espn-401879233",
       "competitionId": "premier-league",
       "kickoffUtc": "2026-11-21T12:30:00Z",
@@ -4322,7 +4361,7 @@
       "id": "espn-401878755",
       "competitionId": "premier-league",
       "kickoffUtc": "2026-11-22T16:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "liverpool",
         "name": "Liverpool"
@@ -4332,7 +4371,11 @@
         "name": "Manchester United"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "score": {
+        "home": 4,
+        "away": 0
+      }
     },
     {
       "id": "espn-401879237",
@@ -4495,6 +4538,22 @@
       "source": "espn"
     },
     {
+      "id": "espn-401878753",
+      "competitionId": "premier-league",
+      "kickoffUtc": "2026-11-29T16:30:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "arsenal",
+        "name": "Arsenal"
+      },
+      "away": {
+        "id": "manchester-city",
+        "name": "Manchester City"
+      },
+      "importance": 0,
+      "source": "espn"
+    },
+    {
       "id": "espn-401882805",
       "competitionId": "la-liga",
       "kickoffUtc": "2026-11-20T20:00:00Z",
@@ -4618,7 +4677,7 @@
       "id": "espn-401882800",
       "competitionId": "la-liga",
       "kickoffUtc": "2026-11-22T15:15:00Z",
-      "status": "LIVE",
+      "status": "FINISHED",
       "home": {
         "id": "racing-santander",
         "name": "Racing Santander"
@@ -4630,15 +4689,15 @@
       "importance": 0,
       "source": "espn",
       "score": {
-        "home": 2,
-        "away": 1
+        "home": 3,
+        "away": 2
       }
     },
     {
       "id": "espn-401882801",
       "competitionId": "la-liga",
       "kickoffUtc": "2026-11-22T17:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "osasuna",
         "name": "Osasuna"
@@ -4648,13 +4707,17 @@
         "name": "Málaga"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "score": {
+        "home": 1,
+        "away": 0
+      }
     },
     {
       "id": "espn-401882803",
       "competitionId": "la-liga",
       "kickoffUtc": "2026-11-22T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "getafe",
         "name": "Getafe"
@@ -4664,7 +4727,11 @@
         "name": "Atlético Madrid"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "score": {
+        "home": 0,
+        "away": 3
+      }
     },
     {
       "id": "espn-401882802",
@@ -4790,6 +4857,38 @@
       "away": {
         "id": "fc-barcelona",
         "name": "Barcelona"
+      },
+      "importance": 0,
+      "source": "espn"
+    },
+    {
+      "id": "espn-401882795",
+      "competitionId": "la-liga",
+      "kickoffUtc": "2026-11-29T17:30:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "celta-vigo",
+        "name": "Celta Vigo"
+      },
+      "away": {
+        "id": "villarreal",
+        "name": "Villarreal"
+      },
+      "importance": 0,
+      "source": "espn"
+    },
+    {
+      "id": "espn-401882788",
+      "competitionId": "la-liga",
+      "kickoffUtc": "2026-11-29T20:00:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "real-sociedad",
+        "name": "Real Sociedad"
+      },
+      "away": {
+        "id": "sevilla",
+        "name": "Sevilla"
       },
       "importance": 0,
       "source": "espn"
@@ -4938,7 +5037,7 @@
       "id": "espn-401874989",
       "competitionId": "serie-a",
       "kickoffUtc": "2026-11-22T17:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "ac-milan",
         "name": "AC Milan"
@@ -4948,13 +5047,17 @@
         "name": "Frosinone"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "score": {
+        "home": 5,
+        "away": 1
+      }
     },
     {
       "id": "espn-401875001",
       "competitionId": "serie-a",
       "kickoffUtc": "2026-11-22T19:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "atalanta",
         "name": "Atalanta"
@@ -4964,7 +5067,11 @@
         "name": "Internazionale"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "score": {
+        "home": 4,
+        "away": 4
+      }
     },
     {
       "id": "espn-401875009",
@@ -5074,6 +5181,38 @@
       "away": {
         "id": "napoli",
         "name": "Napoli"
+      },
+      "importance": 0,
+      "source": "espn"
+    },
+    {
+      "id": "espn-401874769",
+      "competitionId": "serie-a",
+      "kickoffUtc": "2026-11-29T17:00:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "as-roma",
+        "name": "AS Roma"
+      },
+      "away": {
+        "id": "monza",
+        "name": "Monza"
+      },
+      "importance": 0,
+      "source": "espn"
+    },
+    {
+      "id": "espn-401874994",
+      "competitionId": "serie-a",
+      "kickoffUtc": "2026-11-29T19:45:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "como",
+        "name": "Como"
+      },
+      "away": {
+        "id": "juventus",
+        "name": "Juventus"
       },
       "importance": 0,
       "source": "espn"
@@ -5222,7 +5361,7 @@
       "id": "espn-401884733",
       "competitionId": "bundesliga",
       "kickoffUtc": "2026-11-22T14:30:00Z",
-      "status": "LIVE",
+      "status": "FINISHED",
       "home": {
         "id": "fc-augsburg",
         "name": "FC Augsburg"
@@ -5242,7 +5381,7 @@
       "id": "espn-401884730",
       "competitionId": "bundesliga",
       "kickoffUtc": "2026-11-22T16:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "werder-bremen",
         "name": "Werder Bremen"
@@ -5252,7 +5391,11 @@
         "name": "Hamburg SV"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "score": {
+        "home": 4,
+        "away": 0
+      }
     },
     {
       "id": "espn-401884720",
@@ -5362,6 +5505,38 @@
       "away": {
         "id": "rb-leipzig",
         "name": "RB Leipzig"
+      },
+      "importance": 0,
+      "source": "espn"
+    },
+    {
+      "id": "espn-401884725",
+      "competitionId": "bundesliga",
+      "kickoffUtc": "2026-11-29T16:30:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "tsg-hoffenheim",
+        "name": "TSG Hoffenheim"
+      },
+      "away": {
+        "id": "fc-augsburg",
+        "name": "FC Augsburg"
+      },
+      "importance": 0,
+      "source": "espn"
+    },
+    {
+      "id": "espn-401884727",
+      "competitionId": "bundesliga",
+      "kickoffUtc": "2026-11-29T18:30:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "borussia-dortmund",
+        "name": "Borussia Dortmund"
+      },
+      "away": {
+        "id": "bayer-leverkusen",
+        "name": "Bayer Leverkusen"
       },
       "importance": 0,
       "source": "espn"
@@ -5510,7 +5685,7 @@
       "id": "espn-401876401",
       "competitionId": "ligue-1",
       "kickoffUtc": "2026-11-22T16:15:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "lorient",
         "name": "Lorient"
@@ -5520,13 +5695,17 @@
         "name": "Stade Rennais"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "score": {
+        "home": 1,
+        "away": 1
+      }
     },
     {
       "id": "espn-401876400",
       "competitionId": "ligue-1",
       "kickoffUtc": "2026-11-22T19:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "marseille",
         "name": "Marseille"
@@ -5536,7 +5715,11 @@
         "name": "Le Mans"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "score": {
+        "home": 2,
+        "away": 3
+      }
     },
     {
       "id": "espn-401876392",
@@ -5646,6 +5829,38 @@
       "away": {
         "id": "marseille",
         "name": "Marseille"
+      },
+      "importance": 0,
+      "source": "espn"
+    },
+    {
+      "id": "espn-401876386",
+      "competitionId": "ligue-1",
+      "kickoffUtc": "2026-11-29T16:15:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "toulouse",
+        "name": "Toulouse"
+      },
+      "away": {
+        "id": "stade-rennais",
+        "name": "Stade Rennais"
+      },
+      "importance": 0,
+      "source": "espn"
+    },
+    {
+      "id": "espn-401876389",
+      "competitionId": "ligue-1",
+      "kickoffUtc": "2026-11-29T19:45:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "lyon",
+        "name": "Lyon"
+      },
+      "away": {
+        "id": "as-monaco",
+        "name": "AS Monaco"
       },
       "importance": 0,
       "source": "espn"
@@ -6096,8 +6311,8 @@
           "value": 5
         },
         {
-          "playerName": "Dominic Calvert-Lewin",
-          "teamId": "leeds-united",
+          "playerName": "Oliver McBurnie",
+          "teamId": "hull-city",
           "value": 4
         }
       ],
@@ -6108,8 +6323,18 @@
           "value": 5
         },
         {
+          "playerName": "Pascal Gross",
+          "teamId": "brighton-hove-albion",
+          "value": 4
+        },
+        {
           "playerName": "Evanilson",
           "teamId": "afc-bournemouth",
+          "value": 4
+        },
+        {
+          "playerName": "Florian Wirtz",
+          "teamId": "liverpool",
           "value": 4
         },
         {
@@ -6118,8 +6343,8 @@
           "value": 4
         },
         {
-          "playerName": "Pascal Gross",
-          "teamId": "brighton-hove-albion",
+          "playerName": "Bradley Barcola",
+          "teamId": "liverpool",
           "value": 4
         },
         {
@@ -6133,23 +6358,13 @@
           "value": 3
         },
         {
-          "playerName": "Josko Gvardiol",
-          "teamId": "manchester-city",
-          "value": 3
-        },
-        {
-          "playerName": "Morgan Gibbs-White",
-          "teamId": "nottingham-forest",
-          "value": 3
-        },
-        {
           "playerName": "Maxim De Cuyper",
           "teamId": "brighton-hove-albion",
           "value": 3
         },
         {
-          "playerName": "Florian Wirtz",
-          "teamId": "liverpool",
+          "playerName": "Josko Gvardiol",
+          "teamId": "manchester-city",
           "value": 3
         }
       ]
@@ -6168,18 +6383,23 @@
           "value": 13
         },
         {
+          "playerName": "Yassir Zabiri",
+          "teamId": "racing-santander",
+          "value": 11
+        },
+        {
           "playerName": "Lamine Yamal",
           "teamId": "fc-barcelona",
           "value": 10
         },
         {
-          "playerName": "Yassir Zabiri",
-          "teamId": "racing-santander",
+          "playerName": "Ante Budimir",
+          "teamId": "osasuna",
           "value": 9
         },
         {
-          "playerName": "Ante Budimir",
-          "teamId": "osasuna",
+          "playerName": "Fermín López",
+          "teamId": "fc-barcelona",
           "value": 8
         },
         {
@@ -6193,18 +6413,13 @@
           "value": 7
         },
         {
-          "playerName": "Fermín López",
-          "teamId": "fc-barcelona",
-          "value": 7
+          "playerName": "Álex Baena",
+          "teamId": "atletico-madrid",
+          "value": 6
         },
         {
           "playerName": "Lucas Boyé",
           "teamId": "alaves",
-          "value": 6
-        },
-        {
-          "playerName": "Fer Niño",
-          "teamId": "elche",
           "value": 6
         }
       ],
@@ -6212,12 +6427,17 @@
         {
           "playerName": "Lamine Yamal",
           "teamId": "fc-barcelona",
-          "value": 8
+          "value": 9
         },
         {
           "playerName": "Javi Hernandez",
           "teamId": "espanyol",
           "value": 6
+        },
+        {
+          "playerName": "Alberto Moleiro",
+          "teamId": "villarreal",
+          "value": 5
         },
         {
           "playerName": "Fermín López",
@@ -6245,19 +6465,14 @@
           "value": 4
         },
         {
-          "playerName": "Alberto Moleiro",
-          "teamId": "villarreal",
-          "value": 4
-        },
-        {
           "playerName": "Anthony Gordon",
           "teamId": "fc-barcelona",
           "value": 4
         },
         {
-          "playerName": "Kylian Mbappé",
-          "teamId": "real-madrid",
-          "value": 3
+          "playerName": "Julián Álvarez",
+          "teamId": "atletico-madrid",
+          "value": 4
         }
       ]
     },
@@ -6285,8 +6500,13 @@
           "value": 7
         },
         {
-          "playerName": "Tijjani Noslin",
-          "teamId": "lazio",
+          "playerName": "Pio Esposito",
+          "teamId": "internazionale",
+          "value": 6
+        },
+        {
+          "playerName": "Milutin Osmajic",
+          "teamId": "genoa",
           "value": 6
         },
         {
@@ -6295,19 +6515,14 @@
           "value": 6
         },
         {
-          "playerName": "Tasos Douvikas",
-          "teamId": "como",
-          "value": 5
-        },
-        {
-          "playerName": "Davide Frattesi",
+          "playerName": "Tijjani Noslin",
           "teamId": "lazio",
-          "value": 5
+          "value": 6
         },
         {
-          "playerName": "Daniel Maldini",
-          "teamId": "cagliari",
-          "value": 5
+          "playerName": "Alphadjo Cissè",
+          "teamId": "ac-milan",
+          "value": 6
         },
         {
           "playerName": "Giacomo Calo",
@@ -6316,6 +6531,11 @@
         }
       ],
       "assists": [
+        {
+          "playerName": "Adrien Rabiot",
+          "teamId": "ac-milan",
+          "value": 6
+        },
         {
           "playerName": "Wesley",
           "teamId": "as-roma",
@@ -6332,9 +6552,9 @@
           "value": 5
         },
         {
-          "playerName": "Yan Couto",
-          "teamId": "como",
-          "value": 4
+          "playerName": "Nicola Zalewski",
+          "teamId": "atalanta",
+          "value": 5
         },
         {
           "playerName": "Giorgi Kvernadze",
@@ -6347,23 +6567,18 @@
           "value": 4
         },
         {
+          "playerName": "Yan Couto",
+          "teamId": "como",
+          "value": 4
+        },
+        {
           "playerName": "Tijjani Noslin",
           "teamId": "lazio",
           "value": 4
         },
         {
-          "playerName": "Andy Diouf",
-          "teamId": "internazionale",
-          "value": 4
-        },
-        {
           "playerName": "Farès Ghedjemis",
           "teamId": "frosinone",
-          "value": 4
-        },
-        {
-          "playerName": "Adrien Rabiot",
-          "teamId": "ac-milan",
           "value": 4
         }
       ]
@@ -6372,14 +6587,24 @@
       "competitionId": "bundesliga",
       "goals": [
         {
+          "playerName": "Niclas Füllkrug",
+          "teamId": "werder-bremen",
+          "value": 10
+        },
+        {
           "playerName": "Patrik Schick",
           "teamId": "bayer-leverkusen",
           "value": 9
         },
         {
-          "playerName": "Niclas Füllkrug",
-          "teamId": "werder-bremen",
-          "value": 9
+          "playerName": "Michael Gregoritsch",
+          "teamId": "fc-augsburg",
+          "value": 7
+        },
+        {
+          "playerName": "Phillip Tietz",
+          "teamId": "mainz",
+          "value": 6
         },
         {
           "playerName": "Michael Olise",
@@ -6397,11 +6622,6 @@
           "value": 6
         },
         {
-          "playerName": "Phillip Tietz",
-          "teamId": "mainz",
-          "value": 6
-        },
-        {
           "playerName": "Rômulo",
           "teamId": "rb-leipzig",
           "value": 6
@@ -6414,11 +6634,6 @@
         {
           "playerName": "Antonio Nusa",
           "teamId": "rb-leipzig",
-          "value": 5
-        },
-        {
-          "playerName": "Igor Matanovic",
-          "teamId": "sc-freiburg",
           "value": 5
         }
       ],
@@ -6486,7 +6701,7 @@
         {
           "playerName": "Amine Gouiri",
           "teamId": "marseille",
-          "value": 7
+          "value": 8
         },
         {
           "playerName": "Esteban Lepaul",
@@ -6504,6 +6719,11 @@
           "value": 6
         },
         {
+          "playerName": "Boulaye Dia",
+          "teamId": "stade-rennais",
+          "value": 6
+        },
+        {
           "playerName": "Ludovic Ajorque",
           "teamId": "brest",
           "value": 5
@@ -6514,18 +6734,13 @@
           "value": 5
         },
         {
+          "playerName": "Louis Mafouta",
+          "teamId": "le-mans",
+          "value": 5
+        },
+        {
           "playerName": "Ferran Torres",
           "teamId": "paris-saint-germain",
-          "value": 5
-        },
-        {
-          "playerName": "Josh Maja",
-          "teamId": "le-havre-ac",
-          "value": 5
-        },
-        {
-          "playerName": "Casper Tengstedt",
-          "teamId": "toulouse",
           "value": 5
         }
       ],
@@ -6546,6 +6761,11 @@
           "value": 5
         },
         {
+          "playerName": "Amine Gouiri",
+          "teamId": "marseille",
+          "value": 4
+        },
+        {
           "playerName": "Zachary Athekame",
           "teamId": "lyon",
           "value": 3
@@ -6561,6 +6781,11 @@
           "value": 3
         },
         {
+          "playerName": "Pablo Pagis",
+          "teamId": "paris-fc",
+          "value": 3
+        },
+        {
           "playerName": "Corentin Tolisso",
           "teamId": "lyon",
           "value": 3
@@ -6568,16 +6793,6 @@
         {
           "playerName": "Romain Faivre",
           "teamId": "aj-auxerre",
-          "value": 3
-        },
-        {
-          "playerName": "Gauthier Hein",
-          "teamId": "nice",
-          "value": 3
-        },
-        {
-          "playerName": "Sofiane Diop",
-          "teamId": "nice",
           "value": 3
         }
       ]
@@ -6694,43 +6909,43 @@
     {
       "competitionId": "liga-portugal",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-22T16:12:44Z",
+      "lastSuccessUtc": "2026-11-23T12:31:52Z",
       "stale": false
     },
     {
       "competitionId": "premier-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-22T16:12:44Z",
+      "lastSuccessUtc": "2026-11-23T12:31:52Z",
       "stale": false
     },
     {
       "competitionId": "la-liga",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-22T16:12:44Z",
+      "lastSuccessUtc": "2026-11-23T12:31:52Z",
       "stale": false
     },
     {
       "competitionId": "serie-a",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-22T16:12:44Z",
+      "lastSuccessUtc": "2026-11-23T12:31:52Z",
       "stale": false
     },
     {
       "competitionId": "bundesliga",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-22T16:12:44Z",
+      "lastSuccessUtc": "2026-11-23T12:31:52Z",
       "stale": false
     },
     {
       "competitionId": "ligue-1",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-22T16:12:44Z",
+      "lastSuccessUtc": "2026-11-23T12:31:52Z",
       "stale": false
     },
     {
       "competitionId": "champions-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-22T16:12:44Z",
+      "lastSuccessUtc": "2026-11-23T12:31:52Z",
       "stale": false
     }
   ],
