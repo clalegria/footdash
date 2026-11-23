@@ -70,7 +70,13 @@ body,
   height: 100%;
 }
 
+/*
+ * The whole page at 107%, the same as the browser's zoom: every px size below
+ * scales together, so fixed row heights still fit their text. Percentage heights
+ * still resolve against the viewport, so the page fills the screen as before.
+ */
 body {
+  zoom: 1.07;
   margin: 0;
   background-color: var(--color-background);
   color: var(--color-foreground);
