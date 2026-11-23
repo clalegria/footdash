@@ -10,8 +10,8 @@
  * are ported from docs/design/mockups/v2.html.
  */
 @theme static {
-  --font-sans: "Archivo Variable", ui-sans-serif, system-ui, sans-serif;
-  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --font-sans: "Fira Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Fira Mono", ui-monospace, monospace;
 
   --color-background: oklch(19% 0.012 250);
   --color-foreground: oklch(97% 0.004 250);
