@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-11-23T22:58:51Z",
+  "generatedUtc": "2026-11-23T23:06:44Z",
   "competitions": [
     {
       "id": "liga-portugal",
@@ -13477,6 +13477,12 @@
         }
       ],
       "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
       "tvAbroad": [
         {
           "country": "gb",
@@ -13569,6 +13575,12 @@
         }
       ],
       "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
       "tvAbroad": [
         {
           "country": "gb",
@@ -13647,6 +13659,12 @@
         }
       ],
       "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
       "tvAbroad": [
         {
           "country": "gb",
@@ -13700,6 +13718,12 @@
         }
       ],
       "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
       "tvAbroad": [
         {
           "country": "gb",
@@ -13754,6 +13778,12 @@
         }
       ],
       "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
       "tvAbroad": [
         {
           "country": "gb",
@@ -13808,6 +13838,12 @@
         }
       ],
       "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
       "tvAbroad": [
         {
           "country": "gb",
@@ -13853,6 +13889,12 @@
       },
       "goals": [],
       "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
       "tvAbroad": [
         {
           "country": "gb",
@@ -13928,6 +13970,12 @@
         }
       ],
       "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
       "tvAbroad": [
         {
           "country": "gb",
@@ -14004,6 +14052,12 @@
         }
       ],
       "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
       "tvAbroad": [
         {
           "country": "gb",
@@ -14043,6 +14097,12 @@
       },
       "importance": 0,
       "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
       "tvAbroad": [
         {
           "country": "gb",
@@ -14075,6 +14135,12 @@
       },
       "importance": 0,
       "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
       "tvAbroad": [
         {
           "country": "gb",
@@ -14107,6 +14173,12 @@
       },
       "importance": 0,
       "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
       "tvAbroad": [
         {
           "country": "gb",
@@ -14139,6 +14211,12 @@
       },
       "importance": 0,
       "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
       "tvAbroad": [
         {
           "country": "gb",
@@ -14171,6 +14249,12 @@
       },
       "importance": 0,
       "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
       "tvAbroad": [
         {
           "country": "gb",
@@ -14203,6 +14287,12 @@
       },
       "importance": 0,
       "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
       "tvAbroad": [
         {
           "country": "gb",
@@ -14235,6 +14325,12 @@
       },
       "importance": 0,
       "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
       "tvAbroad": [
         {
           "country": "gb",
@@ -14267,6 +14363,12 @@
       },
       "importance": 0,
       "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
       "tvAbroad": [
         {
           "country": "gb",
@@ -14299,6 +14401,12 @@
       },
       "importance": 0,
       "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
       "tvAbroad": [
         {
           "country": "gb",
@@ -17730,7 +17838,13 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401875544",
@@ -17793,7 +17907,13 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401875543",
@@ -17854,7 +17974,13 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401875546",
@@ -17908,7 +18034,13 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401875539",
@@ -17961,7 +18093,13 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401875545",
@@ -18008,7 +18146,13 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401875547",
@@ -18055,7 +18199,13 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401875540",
@@ -18126,7 +18276,13 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401875542",
@@ -18157,7 +18313,13 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401875536",
@@ -18173,7 +18335,13 @@
         "name": "Willem II"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401875537",
@@ -18189,7 +18357,13 @@
         "name": "Telstar"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401875531",
@@ -18205,7 +18379,13 @@
         "name": "Go Ahead Eagles"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401875530",
@@ -18221,7 +18401,13 @@
         "name": "Sparta Rotterdam"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401875538",
@@ -18237,7 +18423,13 @@
         "name": "FC Utrecht"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401875535",
@@ -18253,7 +18445,13 @@
         "name": "Ajax Amsterdam"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401875534",
@@ -18269,7 +18467,13 @@
         "name": "Heerenveen"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401875532",
@@ -18285,7 +18489,13 @@
         "name": "AZ Alkmaar"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401875533",
@@ -18301,7 +18511,13 @@
         "name": "FC Twente"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401878338",
@@ -18360,6 +18576,12 @@
         }
       ],
       "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
       "tvAbroad": [
         {
           "country": "gb",
@@ -18413,6 +18635,12 @@
         }
       ],
       "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
       "tvAbroad": [
         {
           "country": "gb",
@@ -18473,6 +18701,12 @@
         }
       ],
       "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
       "tvAbroad": [
         {
           "country": "gb",
@@ -18547,6 +18781,12 @@
         }
       ],
       "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
       "tvAbroad": [
         {
           "country": "gb",
@@ -18635,6 +18875,12 @@
         }
       ],
       "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
       "tvAbroad": [
         {
           "country": "gb",
@@ -18688,6 +18934,12 @@
         }
       ],
       "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
       "tvAbroad": [
         {
           "country": "gb",
@@ -18713,6 +18965,12 @@
       },
       "importance": 0,
       "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
       "tvAbroad": [
         {
           "country": "gb",
@@ -18738,6 +18996,12 @@
       },
       "importance": 0,
       "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
       "tvAbroad": [
         {
           "country": "gb",
@@ -18763,6 +19027,12 @@
       },
       "importance": 0,
       "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
       "tvAbroad": [
         {
           "country": "gb",
@@ -18788,6 +19058,12 @@
       },
       "importance": 0,
       "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
       "tvAbroad": [
         {
           "country": "gb",
@@ -18813,6 +19089,12 @@
       },
       "importance": 0,
       "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
       "tvAbroad": [
         {
           "country": "gb",
@@ -18838,6 +19120,12 @@
       },
       "importance": 0,
       "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
       "tvAbroad": [
         {
           "country": "gb",
@@ -18863,6 +19151,12 @@
       },
       "importance": 0,
       "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
       "tvAbroad": [
         {
           "country": "gb",
@@ -18888,6 +19182,12 @@
       },
       "importance": 0,
       "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
       "tvAbroad": [
         {
           "country": "gb",
@@ -19445,7 +19745,13 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Canal 11"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401841310",
@@ -19483,7 +19789,13 @@
           "penalty": true
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Canal 11"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401841314",
@@ -19528,7 +19840,13 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Canal 11"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401841313",
@@ -19574,7 +19892,13 @@
           "penalty": true
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Canal 11"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401841316",
@@ -19629,7 +19953,13 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Canal 11"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401841312",
@@ -19651,7 +19981,13 @@
         "away": 0
       },
       "goals": [],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Canal 11"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401841308",
@@ -19698,7 +20034,13 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Canal 11"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401841317",
@@ -19744,7 +20086,13 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Canal 11"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401841309",
@@ -19775,7 +20123,13 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Canal 11"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401841322",
@@ -19814,7 +20168,13 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Canal 11"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401841327",
@@ -19845,7 +20205,13 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Canal 11"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401841325",
@@ -19891,7 +20257,13 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Canal 11"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401841318",
@@ -19959,7 +20331,13 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Canal 11"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401841324",
@@ -19989,7 +20367,13 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Canal 11"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401841321",
@@ -20019,7 +20403,13 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Canal 11"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401841323",
@@ -20039,13 +20429,19 @@
       "score": {
         "home": 0,
         "away": 2
+      },
+      "tvPt": {
+        "channels": [
+          "Canal 11"
+        ],
+        "confidence": "likely"
       }
     },
     {
       "id": "espn-401841326",
       "competitionId": "brasileirao",
       "kickoffUtc": "2026-11-23T23:00:00Z",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "home": {
         "id": "botafogo",
         "name": "Botafogo"
@@ -20055,7 +20451,17 @@
         "name": "São Paulo"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "tvPt": {
+        "channels": [
+          "Canal 11"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401841320",
@@ -20071,7 +20477,13 @@
         "name": "Grêmio"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Canal 11"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401841335",
@@ -20087,7 +20499,13 @@
         "name": "Palmeiras"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Canal 11"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401841319",
@@ -20103,7 +20521,13 @@
         "name": "Corinthians"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Canal 11"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401841329",
@@ -20119,7 +20543,13 @@
         "name": "Remo"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Canal 11"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401841337",
@@ -20135,7 +20565,13 @@
         "name": "Cruzeiro"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Canal 11"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401841336",
@@ -20151,7 +20587,13 @@
         "name": "Bahia"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Canal 11"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401841333",
@@ -20167,7 +20609,13 @@
         "name": "Flamengo"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Canal 11"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401841332",
@@ -20183,7 +20631,13 @@
         "name": "Santos"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Canal 11"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401841334",
@@ -20199,7 +20653,13 @@
         "name": "Grêmio"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Canal 11"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401841331",
@@ -20215,7 +20675,13 @@
         "name": "Red Bull Bragantino"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Canal 11"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401841330",
@@ -20231,7 +20697,13 @@
         "name": "Athletico-PR"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Canal 11"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401841328",
@@ -20247,7 +20719,13 @@
         "name": "Vasco da Gama"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Canal 11"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401888247",
@@ -20277,7 +20755,13 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401888369",
@@ -20314,7 +20798,13 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401888245",
@@ -20358,7 +20848,13 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401888244",
@@ -20409,7 +20905,13 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401888243",
@@ -20439,7 +20941,13 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401888248",
@@ -20483,7 +20991,13 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401888246",
@@ -20548,7 +21062,13 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401888249",
@@ -20578,7 +21098,13 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401888370",
@@ -20643,7 +21169,13 @@
           "penalty": false
         }
       ],
-      "goalDetail": "full"
+      "goalDetail": "full",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401888241",
@@ -20659,7 +21191,13 @@
         "name": "Konyaspor"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401888240",
@@ -20675,7 +21213,13 @@
         "name": "Kasimpasa"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401888236",
@@ -20691,7 +21235,13 @@
         "name": "Genclerbirligi"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401888368",
@@ -20707,7 +21257,13 @@
         "name": "Amed SFK"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401888367",
@@ -20723,7 +21279,13 @@
         "name": "Kocaelispor"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401888242",
@@ -20739,7 +21301,13 @@
         "name": "Istanbul Basaksehir"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401888238",
@@ -20755,7 +21323,13 @@
         "name": "Erzurum BB"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401888239",
@@ -20771,7 +21345,13 @@
         "name": "Trabzonspor"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401888237",
@@ -20787,7 +21367,13 @@
         "name": "Galatasaray"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401896810",
@@ -24686,103 +25272,103 @@
     {
       "competitionId": "liga-portugal",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:58:51Z",
+      "lastSuccessUtc": "2026-11-23T23:06:44Z",
       "stale": false
     },
     {
       "competitionId": "premier-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:58:51Z",
+      "lastSuccessUtc": "2026-11-23T23:06:44Z",
       "stale": false
     },
     {
       "competitionId": "la-liga",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:58:51Z",
+      "lastSuccessUtc": "2026-11-23T23:06:44Z",
       "stale": false
     },
     {
       "competitionId": "serie-a",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:58:51Z",
+      "lastSuccessUtc": "2026-11-23T23:06:44Z",
       "stale": false
     },
     {
       "competitionId": "bundesliga",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:58:51Z",
+      "lastSuccessUtc": "2026-11-23T23:06:44Z",
       "stale": false
     },
     {
       "competitionId": "ligue-1",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:58:51Z",
+      "lastSuccessUtc": "2026-11-23T23:06:44Z",
       "stale": false
     },
     {
       "competitionId": "champions-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:58:51Z",
+      "lastSuccessUtc": "2026-11-23T23:06:44Z",
       "stale": false
     },
     {
       "competitionId": "europa-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:58:51Z",
+      "lastSuccessUtc": "2026-11-23T23:06:44Z",
       "stale": false
     },
     {
       "competitionId": "conference-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:58:51Z",
+      "lastSuccessUtc": "2026-11-23T23:06:44Z",
       "stale": false
     },
     {
       "competitionId": "eredivisie",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:58:51Z",
+      "lastSuccessUtc": "2026-11-23T23:06:44Z",
       "stale": false
     },
     {
       "competitionId": "scottish-premiership",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:58:51Z",
+      "lastSuccessUtc": "2026-11-23T23:06:44Z",
       "stale": false
     },
     {
       "competitionId": "belgian-pro-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:58:51Z",
+      "lastSuccessUtc": "2026-11-23T23:06:44Z",
       "stale": false
     },
     {
       "competitionId": "brasileirao",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:58:51Z",
+      "lastSuccessUtc": "2026-11-23T23:06:44Z",
       "stale": false
     },
     {
       "competitionId": "super-lig",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:58:51Z",
+      "lastSuccessUtc": "2026-11-23T23:06:44Z",
       "stale": false
     },
     {
       "competitionId": "greek-super-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:58:51Z",
+      "lastSuccessUtc": "2026-11-23T23:06:44Z",
       "stale": false
     },
     {
       "competitionId": "austrian-bundesliga",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:58:51Z",
+      "lastSuccessUtc": "2026-11-23T23:06:44Z",
       "stale": false
     },
     {
       "competitionId": "championship",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T22:58:51Z",
+      "lastSuccessUtc": "2026-11-23T23:06:44Z",
       "stale": false
     }
   ],
