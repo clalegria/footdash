@@ -33,6 +33,8 @@
   --color-draw: oklch(70% 0.02 250);
   --color-loss: oklch(65% 0.18 25);
   --color-warn: oklch(80% 0.13 80);
+  /* Header band of a European competition: a muted blue, so it reads as not national. */
+  --color-card-header-eu: oklch(26% 0.06 255);
 }
 
 :root {
@@ -58,6 +60,7 @@
   --color-draw: oklch(58% 0.015 250);
   --color-loss: oklch(52% 0.19 25);
   --color-warn: oklch(58% 0.14 70);
+  --color-card-header-eu: oklch(88% 0.05 255);
   color-scheme: light;
 }
 
@@ -180,7 +183,8 @@ button {
 /* ── Top band: 7 league columns ── */
 .leagues {
   display: grid;
-  grid-template-columns: repeat(7, minmax(0, 1fr));
+  /* --cols is the number of visible leagues, set inline by the dashboard. */
+  grid-template-columns: repeat(var(--cols, 7), minmax(0, 1fr));
   gap: 8px;
 }
 .leagues > * {
@@ -194,26 +198,97 @@ button {
 }
 .lg-head {
   display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  column-gap: 6px;
+  align-items: center;
+  gap: 3px;
   padding: 4px 6px;
   background: var(--color-card-header);
   border-bottom: 1px solid var(--color-border);
 }
+.lg.eu .lg-head {
+  background: var(--color-card-header-eu);
+}
 .lg-head h2 {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  overflow: hidden;
+  text-overflow: ellipsis;
   margin: 0;
   font-size: 12px;
   font-weight: 700;
   letter-spacing: -0.01em;
   white-space: nowrap;
 }
-.lg-head .meta {
+.flag {
+  flex: none;
+  display: inline-block;
+  vertical-align: middle;
+  outline: 1px solid color-mix(in oklab, var(--color-foreground) 25%, transparent);
+}
+.lg-btn {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--color-subtle);
+  cursor: pointer;
+}
+.lg-btn:hover {
+  color: var(--color-foreground);
+  background: var(--color-accent);
+}
+.lg-btn[aria-pressed="true"] {
+  color: var(--color-primary-foreground);
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+}
+.lg-btn svg {
+  width: 12px;
+  height: 12px;
+}
+.restore {
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+  border: 0;
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+.restore-btn {
+  width: auto;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 4px;
+  border-color: var(--color-border);
   font-family: var(--font-mono);
   font-size: 10px;
+}
+.updated {
+  margin-left: auto;
+  font-size: 11px;
   color: var(--color-subtle);
   white-space: nowrap;
+}
+.updated + .toggles {
+  margin-left: 0;
+}
+/*
+ * A table scrolls past 20 rows: the header row (14px) plus 20 body rows (15px), plus
+ * a few px for the cut-line borders. A 20-team league fits; the 36-team UCL scrolls.
+ */
+.tbl-scroll {
+  max-height: calc(14px + 20 * 15px + 5px);
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-border) transparent;
 }
 
 .tbl {
@@ -223,6 +298,12 @@ button {
   font-size: 11px;
 }
 .tbl th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--color-card);
+  /* border-bottom does not stay with a sticky cell in a collapsed table; a shadow does. */
+  box-shadow: inset 0 -1px 0 var(--color-border);
   height: 14px;
   padding: 0 2px;
   text-align: left;
@@ -233,7 +314,6 @@ button {
   text-transform: uppercase;
   letter-spacing: 0;
   color: var(--color-subtle);
-  border-bottom: 1px solid var(--color-border);
 }
 .tbl td {
   height: 15px;
@@ -293,13 +373,6 @@ button {
 }
 .tbl tbody tr.cut td {
   border-bottom: 1px solid var(--color-muted-foreground);
-}
-.tbl tbody tr.gap td {
-  text-align: center;
-  color: var(--color-subtle);
-  font-family: var(--font-mono);
-  font-size: 10px;
-  background: transparent;
 }
 .tbl svg {
   display: block;

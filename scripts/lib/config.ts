@@ -16,6 +16,8 @@ const competitionSchema = z.object({
   name: z.string(),
   /** Short label for calendar lines, e.g. "LP". */
   code: z.string(),
+  /** Flag for the header and calendar lines: a country code ("pt", "gb-eng") or "eu". */
+  flag: z.string().optional(),
   tier: tierSchema,
   type: z.enum(["league", "cup", "tournament"]),
   /** A line is drawn under each of these table positions; empty when none. */

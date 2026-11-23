@@ -40,6 +40,7 @@ describe("buildCompetitionData", () => {
       season: "2026-27",
       active: true,
       code: config.code,
+      ...(config.flag !== undefined ? { flag: config.flag } : {}),
       cutLines: config.cut_lines,
     });
   });

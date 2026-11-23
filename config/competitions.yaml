@@ -13,6 +13,9 @@
 active_window_days: { past: 14, future: 14 }
 
 #   code:      short label on calendar lines
+#   flag:      the flag shown before the name and on calendar lines: a country
+#              code (pt, gb-eng, es...), or eu for a European competition, which
+#              also gets its own header colour; omitted means the code is shown
 #   cut_lines: a line is drawn under each of these table positions (the last
 #              European place, the last safe place)
 # The dashboard shows Tier A left to right in the order listed here.
@@ -21,6 +24,7 @@ competitions:
   - id: liga-portugal
     name: Liga Portugal
     code: LP
+    flag: pt
     tier: A
     type: league
     cut_lines: [4, 15] # verify
@@ -28,6 +32,7 @@ competitions:
   - id: premier-league
     name: Premier League
     code: PL
+    flag: gb-eng
     tier: A
     type: league
     cut_lines: [7, 17] # verify
@@ -35,6 +40,7 @@ competitions:
   - id: la-liga
     name: La Liga
     code: LL
+    flag: es
     tier: A
     type: league
     cut_lines: [7, 17] # verify
@@ -42,6 +48,7 @@ competitions:
   - id: serie-a
     name: Serie A
     code: SA
+    flag: it
     tier: A
     type: league
     cut_lines: [6, 17] # verify
@@ -49,6 +56,7 @@ competitions:
   - id: bundesliga
     name: Bundesliga
     code: BL
+    flag: de
     tier: A
     type: league
     cut_lines: [6, 15] # verify
@@ -56,6 +64,7 @@ competitions:
   - id: ligue-1
     name: Ligue 1
     code: L1
+    flag: fr
     tier: A
     type: league
     cut_lines: [6, 15] # verify
@@ -63,6 +72,7 @@ competitions:
   - id: champions-league
     name: UEFA Champions League
     code: UCL
+    flag: eu
     tier: A
     type: tournament
     cut_lines: [8, 24] # top 8 to the last 16, 9-24 to the play-offs
@@ -72,12 +82,14 @@ competitions:
   - id: eredivisie
     name: Eredivisie
     code: ERE
+    flag: nl
     tier: B
     type: league
     providers: { footballData: DED, espn: ned.1 }
   - id: scottish-premiership
     name: Scottish Premiership
     code: SPL
+    flag: gb-sct
     tier: B
     type: league
     providers: { apiFootball: null, espn: sco.1 }
@@ -85,12 +97,14 @@ competitions:
   - id: brasileirao
     name: Brasileirão Série A
     code: BRA
+    flag: br
     tier: B
     type: league
     providers: { footballData: BSA, espn: bra.1 }
   - id: championship
     name: EFL Championship
     code: ELC
+    flag: gb-eng
     tier: B
     type: league
     providers: { footballData: ELC, espn: eng.2 }
@@ -99,6 +113,7 @@ competitions:
   - id: europa-league
     name: UEFA Europa League
     code: UEL
+    flag: eu
     tier: C
     type: tournament
     providers: { apiFootball: null, espn: uefa.europa }
@@ -106,6 +121,7 @@ competitions:
   - id: conference-league
     name: UEFA Conference League
     code: UECL
+    flag: eu
     tier: C
     type: tournament
     providers: { apiFootball: null, espn: uefa.europa.conf }
@@ -113,6 +129,7 @@ competitions:
   - id: fa-cup
     name: FA Cup
     code: FAC
+    flag: gb-eng
     tier: C
     type: cup
     providers: { apiFootball: null, espn: eng.fa }
@@ -120,6 +137,7 @@ competitions:
   - id: copa-del-rey
     name: Copa del Rey
     code: CDR
+    flag: es
     tier: C
     type: cup
     providers: { apiFootball: null, espn: esp.copa_del_rey }
@@ -127,6 +145,7 @@ competitions:
   - id: coppa-italia
     name: Coppa Italia
     code: CI
+    flag: it
     tier: C
     type: cup
     providers: { apiFootball: null, espn: ita.coppa_italia }
@@ -134,6 +153,7 @@ competitions:
   - id: dfb-pokal
     name: DFB-Pokal
     code: DFB
+    flag: de
     tier: C
     type: cup
     providers: { apiFootball: null, espn: ger.dfb_pokal }
@@ -141,6 +161,7 @@ competitions:
   - id: coupe-de-france
     name: Coupe de France
     code: CDF
+    flag: fr
     tier: C
     type: cup
     providers: { apiFootball: null, espn: fra.coupe_de_france }
@@ -148,6 +169,7 @@ competitions:
   - id: taca-de-portugal
     name: Taça de Portugal
     code: TP
+    flag: pt
     tier: C
     type: cup
     providers: { apiFootball: null, espn: por.taca.portugal }
@@ -171,12 +193,14 @@ competitions:
   - id: euros
     name: UEFA European Championship
     code: EURO
+    flag: eu
     tier: N
     type: tournament
     providers: { footballData: EC, espn: uefa.euro } # espn slug: verify
   - id: nations-league
     name: UEFA Nations League
     code: UNL
+    flag: eu
     tier: N
     type: tournament
     providers: { apiFootball: null, espn: uefa.nations }
@@ -184,6 +208,7 @@ competitions:
   - id: wc-qualifiers-uefa
     name: World Cup qualifiers (UEFA)
     code: WCQ
+    flag: eu
     tier: N
     type: tournament
     providers: { apiFootball: null, espn: fifa.worldq.uefa }
@@ -191,6 +216,7 @@ competitions:
   - id: euro-qualifiers
     name: Euro qualifiers
     code: ECQ
+    flag: eu
     tier: N
     type: tournament
     providers: { apiFootball: null, espn: uefa.euroq } # espn slug: verify

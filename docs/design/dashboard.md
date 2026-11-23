@@ -10,11 +10,20 @@ https://claude.ai/artifact/5Jwv5ouwc2r1HKWSTwM1At (sample data, frozen at Sun 22
   Ligue 1, Champions League. Each is the full table with only `#`, team (short name),
   games played, points and **last-5 form** (up tick W, dot D, down tick L; shape carries
   the meaning, colour backs it). No position sparkline: the owner removed it.
-- Cut lines under the European places and above relegation come from config. The UCL
-  column shows ranks 1–12, a "⋯ 13–21" row, then 22–27, so both its cut lines show.
+- Cut lines under the European places and above relegation come from config. Every table
+  shows all its rows; a table is at most header + 20 rows tall and scrolls inside that
+  (sticky header), so the 36-team UCL scrolls and 20-team leagues do not.
+- A league header is the competition flag (`flag` in config; `eu` = the European flag)
+  and its name, with no season. A European competition has a blue-tinted header. Two
+  small buttons in it: filter the calendar to that competition (one at a time, not
+  remembered) and hide the league (remembered in `localStorage`; the others widen, and
+  a restore button with its flag appears in the top bar). Hiding does not touch the calendar.
+- The top bar shows "Atualizado sáb 21 nov, 14:05" (the snapshot's `generatedUtc`, Madeira
+  time). No refresh button for now. A leader row's tooltip reads
+  "Kylian Mbappé (Real Madrid), 13 golos".
 - Under each table, **top-3 scorers and top-3 assists** side by side.
 - **Bottom half**: a calendar of **−3 … +3 days** (today in the middle, with a "now"
-  marker), one line per match: score or kick-off, competition code, teams, PT channel or
+  marker), one line per match: score or kick-off, competition flag (the code when it has none), teams, PT channel or
   ▶ highlight. Busy days scroll inside their cell. Favourites tinted, important matches
   bold, Tier B dimmed.
 - **Right sidebar** beside the calendar: Tier B (Eredivisie, Scottish Prem, Brasileirão,

@@ -60,6 +60,7 @@ export function buildCompetitionData(
       season: provider.season,
       active,
       code: config.code,
+      ...(config.flag !== undefined ? { flag: config.flag } : {}),
       cutLines: config.cut_lines,
     },
     teams,

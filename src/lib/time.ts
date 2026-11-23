@@ -23,6 +23,13 @@ export function formatMatchDay(kickoffUtc: string, lang: TimeLang = "pt"): strin
   });
 }
 
+/** "sáb 21 nov, 14:05" / "Sat 21 Nov, 14:05": day and 24-hour time in Madeira time. */
+export function formatUpdated(utc: string, lang: TimeLang = "pt"): string {
+  return format(new TZDate(utc, DISPLAY_TIME_ZONE), "EEE d MMM, HH:mm", {
+    locale: localeFor(lang),
+  });
+}
+
 /** "20:45": 24-hour kick-off time in Madeira time. */
 export function formatKickoffTime(kickoffUtc: string): string {
   return format(new TZDate(kickoffUtc, DISPLAY_TIME_ZONE), "HH:mm");

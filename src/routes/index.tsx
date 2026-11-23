@@ -1,15 +1,18 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { useEffect, useState } from "react";
+import { type CSSProperties, useEffect, useState } from "react";
 import { Calendar } from "../components/dashboard/Calendar.js";
 import { Footer } from "../components/dashboard/Footer.js";
 import { Leaders } from "../components/dashboard/Leaders.js";
 import { LeagueTable } from "../components/dashboard/LeagueTable.js";
 import { OtherLeagues } from "../components/dashboard/OtherLeagues.js";
+import { Flag } from "../components/Flag.js";
 import { useLang } from "../components/LangProvider.js";
 import { LangToggle } from "../components/LangToggle.js";
 import { ThemeToggle } from "../components/ThemeToggle.js";
+import { readHidden, saveHidden } from "../lib/hiddenCompetitions.js";
 import { loadSnapshot } from "../lib/snapshot.js";
-import type { Snapshot } from "../model.js";
+import { formatUpdated } from "../lib/time.js";
+import type { Competition, Snapshot } from "../model.js";
 
 /** Home: the desktop dashboard (tables on top, a 7-day calendar below). */
 export const Route = createFileRoute("/")({ component: Dashboard });
@@ -19,7 +22,15 @@ type LoadState =
   | { status: "failed" }
   | { status: "ready"; snapshot: Snapshot };
 
-function Header() {
+type HeaderProps = {
+  /** Set once the snapshot is loaded. */
+  generatedUtc?: string;
+  hiddenCompetitions?: Competition[];
+  onRestore?: (id: string) => void;
+};
+
+function Header({ generatedUtc, hiddenCompetitions = [], onRestore }: HeaderProps) {
+  const { lang, t } = useLang();
   return (
     <header className="bar">
       <div className="brand">
@@ -37,6 +48,29 @@ function Header() {
         </svg>
         footdash
       </div>
+      {hiddenCompetitions.length === 0 ? null : (
+        <fieldset className="restore" aria-label={t.hiddenLeagues}>
+          {hiddenCompetitions.map((competition) => (
+            <button
+              type="button"
+              className="lg-btn restore-btn"
+              key={competition.id}
+              aria-label={t.showLeague(competition.name)}
+              title={t.showLeague(competition.name)}
+              onClick={() => onRestore?.(competition.id)}
+            >
+              {competition.flag === undefined ? (
+                competition.code
+              ) : (
+                <Flag code={competition.flag} title={competition.name} />
+              )}
+            </button>
+          ))}
+        </fieldset>
+      )}
+      {generatedUtc === undefined ? null : (
+        <span className="updated">{t.updatedAt(formatUpdated(generatedUtc, lang))}</span>
+      )}
       <div className="toggles">
         <LangToggle />
         <ThemeToggle />
@@ -50,6 +84,22 @@ function Dashboard() {
   const [state, setState] = useState<LoadState>({ status: "loading" });
   // Fixed at load: the calendar and the freshness ages are measured from this moment.
   const [now] = useState(() => new Date());
+  const [hiddenIds, setHiddenIds] = useState<string[]>(readHidden);
+  // Competition id the calendar is filtered to; not remembered.
+  const [filterId, setFilterId] = useState<string | null>(null);
+
+  function hideCompetition(id: string) {
+    const next = [...hiddenIds, id];
+    setHiddenIds(next);
+    saveHidden(next);
+    if (filterId === id) setFilterId(null);
+  }
+
+  function restoreCompetition(id: string) {
+    const next = hiddenIds.filter((hidden) => hidden !== id);
+    setHiddenIds(next);
+    saveHidden(next);
+  }
 
   useEffect(() => {
     let cancelled = false;
@@ -89,19 +139,37 @@ function Dashboard() {
   const favourites = new Set(snapshot.favourites);
   const follow = new Set(snapshot.follow);
   const tierA = snapshot.competitions.filter((c) => c.tier === "A");
+  const visible = tierA.filter((c) => !hiddenIds.includes(c.id));
+  // A CSS variable rather than gridTemplateColumns itself, so the narrow-screen media
+  // queries in index.css can still override the column count.
+  const leaguesStyle = { "--cols": Math.max(1, visible.length) } as CSSProperties;
+  const hidden = tierA.filter((c) => hiddenIds.includes(c.id));
 
   return (
     <div className="app">
-      <Header />
-      <main className="leagues">
-        {tierA.map((competition) => (
-          <section className="lg" key={competition.id} aria-label={competition.name}>
+      <Header
+        generatedUtc={snapshot.generatedUtc}
+        hiddenCompetitions={hidden}
+        onRestore={restoreCompetition}
+      />
+      <main className="leagues" style={leaguesStyle}>
+        {visible.map((competition) => (
+          <section
+            className={competition.flag === "eu" ? "lg eu" : "lg"}
+            key={competition.id}
+            aria-label={competition.name}
+          >
             <LeagueTable
               competition={competition}
               rows={snapshot.standings.filter((s) => s.competitionId === competition.id)}
               teams={teams}
               favourites={favourites}
               follow={follow}
+              filtered={filterId === competition.id}
+              onToggleFilter={() =>
+                setFilterId(filterId === competition.id ? null : competition.id)
+              }
+              onHide={() => hideCompetition(competition.id)}
             />
             <Leaders
               leaders={snapshot.leaders.find((l) => l.competitionId === competition.id)}
@@ -118,6 +186,7 @@ function Dashboard() {
           favourites={snapshot.favourites}
           follow={snapshot.follow}
           now={now}
+          competitionFilter={filterId}
         />
         <OtherLeagues />
       </div>

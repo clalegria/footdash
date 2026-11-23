@@ -35,6 +35,15 @@ export type Dictionary = {
   /** Short label that replaces the score or kick-off for a match that is off. */
   statusShort: Record<"POSTPONED" | "CANCELLED", string>;
   statusLong: Record<MatchStatus, string>;
+  /** "Atualizado sáb 21 nov, 14:05". */
+  updatedAt: (when: string) => string;
+  hideLeague: (name: string) => string;
+  showLeague: (name: string) => string;
+  filterLeague: (name: string) => string;
+  clearFilter: string;
+  hiddenLeagues: string;
+  goalsCount: (n: number) => string;
+  assistsCount: (n: number) => string;
   otherLeagues: string;
   otherLeaguesSoon: string;
   /** "há 3 h" / "3 h ago". */
@@ -77,6 +86,14 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
       POSTPONED: "Adiado",
       CANCELLED: "Cancelado",
     },
+    updatedAt: (when) => `Atualizado ${when}`,
+    hideLeague: (name) => `Esconder ${name}`,
+    showLeague: (name) => `Mostrar ${name}`,
+    filterLeague: (name) => `Mostrar só os jogos de ${name}`,
+    clearFilter: "Mostrar os jogos de todas as competições",
+    hiddenLeagues: "Competições escondidas",
+    goalsCount: (n) => (n === 1 ? "1 golo" : `${n} golos`),
+    assistsCount: (n) => (n === 1 ? "1 assistência" : `${n} assistências`),
     otherLeagues: "Outras ligas",
     otherLeaguesSoon: "Em breve",
     ago: (age) => `há ${age}`,
@@ -116,6 +133,14 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
       POSTPONED: "Postponed",
       CANCELLED: "Cancelled",
     },
+    updatedAt: (when) => `Updated ${when}`,
+    hideLeague: (name) => `Hide ${name}`,
+    showLeague: (name) => `Show ${name}`,
+    filterLeague: (name) => `Show only ${name} matches`,
+    clearFilter: "Show matches from all competitions",
+    hiddenLeagues: "Hidden competitions",
+    goalsCount: (n) => (n === 1 ? "1 goal" : `${n} goals`),
+    assistsCount: (n) => (n === 1 ? "1 assist" : `${n} assists`),
     otherLeagues: "Other leagues",
     otherLeaguesSoon: "Coming soon",
     ago: (age) => `${age} ago`,

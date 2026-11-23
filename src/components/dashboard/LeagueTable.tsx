@@ -1,5 +1,6 @@
 import { pickTableLines } from "../../lib/dashboard.js";
 import type { Competition, ResultLetter, StandingRow, Team } from "../../model.js";
+import { Flag } from "../Flag.js";
 import { useLang } from "../LangProvider.js";
 
 /**
@@ -35,70 +36,121 @@ type Props = {
   teams: Map<string, Team>;
   favourites: Set<string>;
   follow: Set<string>;
+  /** Whether the calendar is filtered to this competition. */
+  filtered: boolean;
+  onToggleFilter: () => void;
+  onHide: () => void;
 };
 
+/** A funnel: filter the calendar. */
+function FilterIcon() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+      <path strokeLinejoin="round" d="M3 4.5h18l-7 8.5v6l-4 1.5V13Z" />
+    </svg>
+  );
+}
+
+/** An eye with a slash: hide this league. */
+function HideIcon() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+      <path
+        strokeLinejoin="round"
+        d="M2 12s3.8-6.5 10-6.5S22 12 22 12s-3.8 6.5-10 6.5S2 12 2 12Z"
+      />
+      <circle cx="12" cy="12" r="2.8" />
+      <path strokeLinecap="round" d="M4 4l16 16" />
+    </svg>
+  );
+}
+
 /** One competition's header and full table: #, team, played, points, form. */
-export function LeagueTable({ competition, rows, teams, favourites, follow }: Props) {
+export function LeagueTable({
+  competition,
+  rows,
+  teams,
+  favourites,
+  follow,
+  filtered,
+  onToggleFilter,
+  onHide,
+}: Props) {
   const { t } = useLang();
   const lines = pickTableLines(rows, competition.cutLines);
 
   return (
     <>
       <div className="lg-head">
-        <h2 title={competition.name}>{competition.name}</h2>
-        <span className="meta">{competition.season}</span>
+        <h2 title={competition.name}>
+          {competition.flag === undefined ? null : (
+            <Flag code={competition.flag} title={competition.name} />
+          )}
+          {competition.name}
+        </h2>
+        <button
+          type="button"
+          className="lg-btn"
+          aria-pressed={filtered}
+          aria-label={filtered ? t.clearFilter : t.filterLeague(competition.name)}
+          title={filtered ? t.clearFilter : t.filterLeague(competition.name)}
+          onClick={onToggleFilter}
+        >
+          <FilterIcon />
+        </button>
+        <button
+          type="button"
+          className="lg-btn"
+          aria-label={t.hideLeague(competition.name)}
+          title={t.hideLeague(competition.name)}
+          onClick={onHide}
+        >
+          <HideIcon />
+        </button>
       </div>
-      <table className="tbl">
-        <colgroup>
-          <col className="c-pos" />
-          <col />
-          <col className="c-j" />
-          <col className="c-pts" />
-          <col className="c-form" />
-        </colgroup>
-        <thead>
-          <tr>
-            <th className="num">{t.colPosition}</th>
-            <th />
-            <th className="num">{t.colPlayed}</th>
-            <th className="num">{t.colPoints}</th>
-            <th>{t.colForm}</th>
-          </tr>
-        </thead>
-        <tbody>
-          {lines.map((line) => {
-            if (line.kind === "gap") {
-              const range = `${line.from}–${line.to}`;
+      <div className="tbl-scroll">
+        <table className="tbl">
+          <colgroup>
+            <col className="c-pos" />
+            <col />
+            <col className="c-j" />
+            <col className="c-pts" />
+            <col className="c-form" />
+          </colgroup>
+          <thead>
+            <tr>
+              <th className="num">{t.colPosition}</th>
+              <th />
+              <th className="num">{t.colPlayed}</th>
+              <th className="num">{t.colPoints}</th>
+              <th>{t.colForm}</th>
+            </tr>
+          </thead>
+          <tbody>
+            {lines.map((line) => {
+              const row = line.row;
+              const team = teams.get(row.teamId);
+              const kind = favourites.has(row.teamId)
+                ? "fav"
+                : follow.has(row.teamId)
+                  ? "follow"
+                  : "";
+              const className = `${kind}${line.cutAfter ? " cut" : ""}`.trim();
               return (
-                <tr key={`gap-${line.from}`} className="gap">
-                  <td colSpan={5} title={range}>
-                    {`⋯ ${range}`}
+                <tr key={row.teamId} className={className === "" ? undefined : className}>
+                  <td className="num pos">{row.position}</td>
+                  <td title={team?.name ?? row.teamId}>{team?.shortName ?? row.teamId}</td>
+                  <td className="num">{row.played}</td>
+                  <td className="num pts">{row.points}</td>
+                  <td>
+                    <FormMarks form={row.form} />
                   </td>
                 </tr>
               );
-            }
-            const row = line.row;
-            const team = teams.get(row.teamId);
-            const kind = favourites.has(row.teamId)
-              ? "fav"
-              : follow.has(row.teamId)
-                ? "follow"
-                : "";
-            const className = `${kind}${line.cutAfter ? " cut" : ""}`.trim();
-            return (
-              <tr key={row.teamId} className={className === "" ? undefined : className}>
-                <td className="num pos">{row.position}</td>
-                <td title={team?.name ?? row.teamId}>{team?.shortName ?? row.teamId}</td>
-                <td className="num">{row.played}</td>
-                <td className="num pts">{row.points}</td>
-                <td>
-                  <FormMarks form={row.form} />
-                </td>
-              </tr>
-            );
-          })}
-        </tbody>
-      </table>
+            })}
+          </tbody>
+        </table>
+      </div>
     </>
   );
 }

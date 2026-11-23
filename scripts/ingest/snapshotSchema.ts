@@ -72,6 +72,7 @@ export const snapshotSchema = z.object({
       season: z.string(),
       active: z.boolean(),
       code: z.string(),
+      flag: z.string().optional(),
       cutLines: z.array(z.number()),
     }),
   ),

@@ -7,10 +7,12 @@ const TOP_N = 3;
 
 function LeaderList({
   title,
+  countLabel,
   leaders,
   teams,
 }: {
   title: string;
+  countLabel: (n: number) => string;
   leaders: Leader[];
   teams: Map<string, Team>;
 }) {
@@ -19,15 +21,12 @@ function LeaderList({
       <h3>{title}</h3>
       {leaders.slice(0, TOP_N).map((leader) => {
         const team = teams.get(leader.teamId);
+        // The abbreviation fits the narrow column; the row's tooltip has the full names.
+        const tip = `${leader.playerName} (${team?.shortName ?? leader.teamId}), ${countLabel(leader.value)}`;
         return (
-          <div className="row" key={`${leader.playerName}-${leader.teamId}`}>
-            <span className="who" title={leader.playerName}>
-              {surname(leader.playerName)}
-            </span>
-            {/* The abbreviation fits the narrow column; the full short name is the tooltip. */}
-            <span className="tla" title={team?.shortName ?? leader.teamId}>
-              {team?.abbreviation ?? ""}
-            </span>
+          <div className="row" key={`${leader.playerName}-${leader.teamId}`} title={tip}>
+            <span className="who">{surname(leader.playerName)}</span>
+            <span className="tla">{team?.abbreviation ?? ""}</span>
             <span className="n">{leader.value}</span>
           </div>
         );
@@ -47,8 +46,18 @@ export function Leaders({
   const { t } = useLang();
   return (
     <div className="sc">
-      <LeaderList title={t.goals} leaders={leaders?.goals ?? []} teams={teams} />
-      <LeaderList title={t.assists} leaders={leaders?.assists ?? []} teams={teams} />
+      <LeaderList
+        title={t.goals}
+        countLabel={t.goalsCount}
+        leaders={leaders?.goals ?? []}
+        teams={teams}
+      />
+      <LeaderList
+        title={t.assists}
+        countLabel={t.assistsCount}
+        leaders={leaders?.assists ?? []}
+        teams={teams}
+      />
     </div>
   );
 }

@@ -5,7 +5,6 @@ import {
   bucketMatches,
   formatAge,
   freshnessText,
-  LONG_TABLE_ROWS,
   pickTableLines,
   providerFreshness,
   surname,
@@ -32,57 +31,23 @@ function makeRows(count: number): StandingRow[] {
   return rows;
 }
 
-function positionsOf(rows: StandingRow[], cuts: number[]): (number | string)[] {
-  return pickTableLines(rows, cuts).map((l) => (l.kind === "row" ? l.row.position : "gap"));
-}
-
 describe("pickTableLines", () => {
-  it("shows a short table whole, marking the cut lines", () => {
-    const rows = makeRows(LONG_TABLE_ROWS - 2);
-    const lines = pickTableLines(rows, [4, 15]);
-    expect(lines.length).toBe(rows.length);
-    const cuts = lines.flatMap((l) => (l.kind === "row" && l.cutAfter ? [l.row.position] : []));
-    expect(cuts).toEqual([4, 15]);
-  });
-
-  it("shows a long table whole when it has fewer than 2 cut lines", () => {
-    const rows = makeRows(LONG_TABLE_ROWS + 16);
-    expect(pickTableLines(rows, [8]).length).toBe(rows.length);
-    expect(pickTableLines(rows, []).length).toBe(rows.length);
-  });
-
-  it("collapses a long table around both cut lines", () => {
-    const rows = makeRows(LONG_TABLE_ROWS + 16);
-    const first = 8;
-    const second = 24;
-    const topEnd = first + 4;
-    const bottomStart = second - 2;
-    const bottomEnd = second + 3;
-    const expected: (number | string)[] = [];
-    for (let p = 1; p <= topEnd; p++) expected.push(p);
-    expected.push("gap");
-    for (let p = bottomStart; p <= bottomEnd; p++) expected.push(p);
-    expect(positionsOf(rows, [first, second])).toEqual(expected);
-  });
-
-  it("describes the hidden range in the gap line", () => {
-    const rows = makeRows(LONG_TABLE_ROWS + 16);
-    const first = 8;
-    const second = 24;
-    const gap = pickTableLines(rows, [first, second]).find((l) => l.kind === "gap");
-    expect(gap).toEqual({ kind: "gap", from: first + 5, to: second - 3 });
-  });
-
-  it("keeps both cut lines visible after collapsing", () => {
-    const rows = makeRows(LONG_TABLE_ROWS + 16);
+  it("shows every row, marking the cut lines", () => {
+    const rows = makeRows(36);
     const lines = pickTableLines(rows, [8, 24]);
-    const cuts = lines.flatMap((l) => (l.kind === "row" && l.cutAfter ? [l.row.position] : []));
+    expect(lines.length).toBe(36);
+    const cuts = lines.filter((l) => l.cutAfter).map((l) => l.row.position);
     expect(cuts).toEqual([8, 24]);
+  });
+
+  it("marks nothing when there are no cut lines", () => {
+    const lines = pickTableLines(makeRows(20), []);
+    expect(lines.some((l) => l.cutAfter)).toBe(false);
   });
 
   it("sorts by position even if the rows arrive shuffled", () => {
     const rows = makeRows(6).reverse();
-    expect(positionsOf(rows, [2, 5])).toEqual([1, 2, 3, 4, 5, 6]);
+    expect(pickTableLines(rows, [2, 5]).map((l) => l.row.position)).toEqual([1, 2, 3, 4, 5, 6]);
   });
 });
 

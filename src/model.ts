@@ -21,6 +21,8 @@ export type Competition = {
   active: boolean;
   /** Short label for calendar lines, e.g. "LP"; from config. */
   code: string;
+  /** Country code ("pt", "gb-eng") or "eu"; absent = show `code` instead. */
+  flag?: string;
   /** A hairline is drawn under each of these table positions; from config (# verify). */
   cutLines: number[];
 };

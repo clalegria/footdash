@@ -8,48 +8,16 @@ import { calendarDays, madeiraDayKey } from "./time.js";
 
 // ── Tables ──
 
-/** A table longer than this collapses its middle (the Champions League, 36 rows). */
-export const LONG_TABLE_ROWS = 20;
-
-export type TableLine =
-  | { kind: "row"; row: StandingRow; cutAfter: boolean }
-  | { kind: "gap"; from: number; to: number };
+export type TableLine = { row: StandingRow; cutAfter: boolean };
 
 /**
- * The lines to draw for one competition's table.
- *
- * A short table (or one with fewer than 2 cut lines) is shown whole. A long one
- * shows ranks 1..(first cut + 4), one gap line, then (second cut - 2)..(second cut + 3),
- * so both cut lines stay visible. `cutAfter` marks the row a hairline goes under.
+ * The lines to draw for one competition's table: every row, sorted by position.
+ * `cutAfter` marks the row a hairline goes under. A long table (the Champions League)
+ * scrolls inside its box instead of collapsing; see `.tbl-scroll` in index.css.
  */
 export function pickTableLines(rows: StandingRow[], cutLines: number[]): TableLine[] {
   const sorted = [...rows].sort((a, b) => a.position - b.position);
-  const first = cutLines[0];
-  const second = cutLines[1];
-  const collapse = sorted.length > LONG_TABLE_ROWS && first !== undefined && second !== undefined;
-
-  const topEnd = first === undefined ? 0 : first + 4;
-  const bottomStart = second === undefined ? 0 : second - 2;
-  const bottomEnd = second === undefined ? 0 : second + 3;
-
-  const lines: TableLine[] = [];
-  let gapAdded = false;
-  for (const row of sorted) {
-    const cutAfter = cutLines.includes(row.position);
-    if (!collapse) {
-      lines.push({ kind: "row", row, cutAfter });
-      continue;
-    }
-    const shown =
-      row.position <= topEnd || (row.position >= bottomStart && row.position <= bottomEnd);
-    if (shown) {
-      lines.push({ kind: "row", row, cutAfter });
-    } else if (!gapAdded && row.position > topEnd && row.position < bottomStart) {
-      lines.push({ kind: "gap", from: topEnd + 1, to: bottomStart - 1 });
-      gapAdded = true;
-    }
-  }
-  return lines;
+  return sorted.map((row) => ({ row, cutAfter: cutLines.includes(row.position) }));
 }
 
 // ── Leaders ──

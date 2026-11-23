@@ -1,6 +1,7 @@
 import { bucketMatches, type DayBucket } from "../../lib/dashboard.js";
 import { formatDayKey, formatKickoffTime } from "../../lib/time.js";
 import type { Competition, Match, Team } from "../../model.js";
+import { Flag, hasFlag } from "../Flag.js";
 import { useLang } from "../LangProvider.js";
 
 type Lookups = {
@@ -55,7 +56,13 @@ function MatchLine({ match, lookups }: { match: Match; lookups: Lookups }) {
   return (
     <div className={classes.join(" ")} title={title}>
       <span className="t">{left}</span>
-      <span className="c">{competition?.code ?? ""}</span>
+      <span className="c">
+        {competition !== undefined && hasFlag(competition.flag) ? (
+          <Flag code={competition.flag} title={competition.name} />
+        ) : (
+          (competition?.code ?? "")
+        )}
+      </span>
       <span className="n">{`${homeShort} – ${awayShort}`}</span>
       {/* Phase 3/4: PT channel or highlight link goes here. */}
       <span className="r" />
@@ -118,10 +125,20 @@ type Props = {
   favourites: string[];
   follow: string[];
   now: Date;
+  /** Competition id to show matches of; null shows all. */
+  competitionFilter: string | null;
 };
 
 /** Seven day columns, today in the middle, one line per match. */
-export function Calendar({ matches, competitions, teams, favourites, follow, now }: Props) {
+export function Calendar({
+  matches,
+  competitions,
+  teams,
+  favourites,
+  follow,
+  now,
+  competitionFilter,
+}: Props) {
   const { t } = useLang();
   const lookups: Lookups = {
     competitions: new Map(competitions.map((c) => [c.id, c])),
@@ -129,7 +146,12 @@ export function Calendar({ matches, competitions, teams, favourites, follow, now
     favourites: new Set(favourites),
     follow: new Set(follow),
   };
-  const buckets = bucketMatches(matches, now);
+  const buckets = bucketMatches(
+    competitionFilter === null
+      ? matches
+      : matches.filter((m) => m.competitionId === competitionFilter),
+    now,
+  );
   const nowTime = formatKickoffTime(now.toISOString());
 
   return (
