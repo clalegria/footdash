@@ -3,7 +3,7 @@ What to build next, in order. Each phase ends deployed and usable. A finished it
 deleted; git keeps the history.
 
 1. **MVP** (minimum viable product: the first usable release): ESPN → the desktop dashboard,
-   theme and PT/EN toggles, behind Cloudflare Access at `footdash.clalegria.dev`, with the
+   theme and PT/EN toggles, live at `footdash.clalegria.dev`, with the
    ingest cron committing `data:` snapshots. [dashboard](design/dashboard.md); mockup: claude.ai/artifact/5Jwv5ouwc2r1HKWSTwM1At
 2. **History and trends**: daily snapshots in `data/history/`, form, trend arrows,
    importance sort, goals and assists charts. [trends](design/trends.md)

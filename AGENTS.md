@@ -28,7 +28,7 @@ two, a doc tweak): any real implementation, even a small feature, goes to a Sonn
 |---|---|---|---|
 | Architecture, plans, complex reasoning | Opus 5.5 | high | Main agent; the built-in Plan agent inherits Opus |
 | Hard debugging, major refactor | Opus 5.5 | high | Main agent; `Explore` for fact-finding |
-| Provider contracts, team identity, config facts; anything touching keys or Cloudflare Access | Opus 5.5 | high | Main agent only |
+| Provider contracts, team identity, config facts; anything touching keys or Cloudflare | Opus 5.5 | high | Main agent only |
 | Well-defined slice of an agreed plan | Sonnet 5.5 | medium; high if subtle | `implementer` |
 | Tests and fixtures for written or specified code | Sonnet 5.5 | medium | `test-writer` |
 | Focused correctness and convention review | Sonnet 5.5 | medium | `reviewer` |

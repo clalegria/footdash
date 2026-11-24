@@ -75,5 +75,5 @@ https://claude.ai/artifact/5Jwv5ouwc2r1HKWSTwM1At (sample data, frozen at Sun 22
 - NEXT (handoff), main agent only, ask before creating anything outside the repo:
   1. DONE (not yet run): `ingest.yml` and `wrangler.jsonc`. First run by hand (Actions →
      Ingest → Run workflow, mode full) to check ESPN answers from a GitHub runner.
-  2. Owner, in Cloudflare: connect the repo (Git integration), add the custom domain
-     `footdash.clalegria.dev`, then an Access app allowing only their email.
+  2. DONE (2026-11-24): Cloudflare Workers Git integration, live and public (no Access) at
+     `footdash.clalegria.dev`.
