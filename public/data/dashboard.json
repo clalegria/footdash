@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-11-24T07:59:25Z",
+  "generatedUtc": "2026-11-24T16:23:34Z",
   "competitions": [
     {
       "id": "liga-portugal",
@@ -10890,7 +10890,12 @@
           ],
           "confidence": "confirmed"
         }
-      ]
+      ],
+      "highlight": {
+        "url": "https://www.youtube.com/watch?v=8w08fcatou4",
+        "title": "Resumo | Brentford 4-0 Everton | Premier League 26/27",
+        "channel": "DAZN Portugal"
+      }
     },
     {
       "id": "espn-401879225",
@@ -12086,9 +12091,9 @@
         }
       ],
       "highlight": {
-        "url": "https://www.youtube.com/watch?v=YBi-3FM8-3U",
-        "title": "LEVANTE UD 1 - 1 ELCHE CF | RESUMEN LALIGA EA SPORTS",
-        "channel": "LaLiga"
+        "url": "https://www.youtube.com/watch?v=G70fl_Bmlfg",
+        "title": "Resumo | Levante 1-1 Elche | LALIGA 26/27",
+        "channel": "DAZN Portugal"
       }
     },
     {
@@ -20962,17 +20967,17 @@
           "minute": "1'",
           "side": "away",
           "scorer": "Renê",
+          "assist": "Diego Tarzia",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Diego Tarzia"
+          "penalty": false
         },
         {
           "minute": "19'",
           "side": "away",
           "scorer": "Diego Tarzia",
+          "assist": "Renê",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Renê"
+          "penalty": false
         },
         {
           "minute": "41'",
@@ -20992,25 +20997,25 @@
           "minute": "70'",
           "side": "home",
           "scorer": "Alerrando",
+          "assist": "Vitinho",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Vitinho"
+          "penalty": false
         },
         {
           "minute": "87'",
           "side": "away",
           "scorer": "Gabriel Baralhas",
+          "assist": "Renato Kayzer",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Renato Kayzer"
+          "penalty": false
         },
         {
           "minute": "90+2'",
           "side": "away",
           "scorer": "Renato Kayzer",
+          "assist": "Marinho",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Marinho"
+          "penalty": false
         }
       ],
       "goalDetail": "full",
@@ -21045,9 +21050,9 @@
           "minute": "28'",
           "side": "away",
           "scorer": "Pedro Lima",
+          "assist": "Luciano",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Luciano"
+          "penalty": false
         },
         {
           "minute": "81'",
@@ -21089,9 +21094,9 @@
           "minute": "14'",
           "side": "away",
           "scorer": "Francis Amuzu",
+          "assist": "Carlos Vinícius",
           "ownGoal": false,
-          "penalty": false,
-          "assist": "Carlos Vinícius"
+          "penalty": false
         },
         {
           "minute": "77'",
@@ -24260,6 +24265,11 @@
           "value": 4
         },
         {
+          "playerName": "Jaidon Anthony",
+          "teamId": "brentford",
+          "value": 4
+        },
+        {
           "playerName": "Bradley Barcola",
           "teamId": "liverpool",
           "value": 4
@@ -24277,11 +24287,6 @@
         {
           "playerName": "Maxim De Cuyper",
           "teamId": "brighton-hove-albion",
-          "value": 3
-        },
-        {
-          "playerName": "Josko Gvardiol",
-          "teamId": "manchester-city",
           "value": 3
         }
       ]
@@ -24330,13 +24335,13 @@
           "value": 7
         },
         {
-          "playerName": "Álex Baena",
-          "teamId": "atletico-madrid",
+          "playerName": "Fer Niño",
+          "teamId": "elche",
           "value": 6
         },
         {
-          "playerName": "Lucas Boyé",
-          "teamId": "alaves",
+          "playerName": "Álex Baena",
+          "teamId": "atletico-madrid",
           "value": 6
         }
       ],
@@ -24404,7 +24409,7 @@
         {
           "playerName": "Gustavo Varela",
           "teamId": "monza",
-          "value": 9
+          "value": 11
         },
         {
           "playerName": "Antonio Raimondo",
@@ -25385,6 +25390,11 @@
           "value": 13
         },
         {
+          "playerName": "Renê",
+          "teamId": "vitoria",
+          "value": 12
+        },
+        {
           "playerName": "Carlos Vinícius",
           "teamId": "gremio",
           "value": 11
@@ -25397,11 +25407,6 @@
         {
           "playerName": "Luciano Juba",
           "teamId": "bahia",
-          "value": 11
-        },
-        {
-          "playerName": "Renê",
-          "teamId": "vitoria",
           "value": 11
         },
         {
@@ -25482,6 +25487,11 @@
           "value": 9
         },
         {
+          "playerName": "Eldor Shomurodov",
+          "teamId": "istanbul-basaksehir",
+          "value": 9
+        },
+        {
           "playerName": "Mohamed Salah",
           "teamId": "trabzonspor",
           "value": 9
@@ -25492,9 +25502,9 @@
           "value": 9
         },
         {
-          "playerName": "Eldor Shomurodov",
-          "teamId": "istanbul-basaksehir",
-          "value": 8
+          "playerName": "Jesús Ramírez",
+          "teamId": "corum-fk",
+          "value": 7
         },
         {
           "playerName": "Juan",
@@ -25510,11 +25520,6 @@
           "playerName": "Mason Greenwood",
           "teamId": "fenerbahce",
           "value": 7
-        },
-        {
-          "playerName": "Dia Saba",
-          "teamId": "amed-sfk",
-          "value": 6
         }
       ],
       "assists": [
@@ -25539,6 +25544,11 @@
           "value": 5
         },
         {
+          "playerName": "Ivan Brnic",
+          "teamId": "istanbul-basaksehir",
+          "value": 5
+        },
+        {
           "playerName": "Gift Orban",
           "teamId": "amed-sfk",
           "value": 4
@@ -25551,11 +25561,6 @@
         {
           "playerName": "Alexandros Kyziridis",
           "teamId": "corum-fk",
-          "value": 4
-        },
-        {
-          "playerName": "Ivan Brnic",
-          "teamId": "istanbul-basaksehir",
           "value": 4
         },
         {
@@ -25614,13 +25619,13 @@
           "value": 4
         },
         {
-          "playerName": "Ángelo Sagal",
-          "teamId": "kifisia",
+          "playerName": "Fabiano",
+          "teamId": "aris",
           "value": 4
         },
         {
-          "playerName": "Cyriel Dessers",
-          "teamId": "panathinaikos",
+          "playerName": "Ángelo Sagal",
+          "teamId": "kifisia",
           "value": 4
         }
       ],
@@ -25651,6 +25656,11 @@
           "value": 3
         },
         {
+          "playerName": "Benjamin Garre",
+          "teamId": "aris",
+          "value": 3
+        },
+        {
           "playerName": "Diego Esteban",
           "teamId": "panetolikos",
           "value": 3
@@ -25658,11 +25668,6 @@
         {
           "playerName": "Ahmad Mendes Moreira",
           "teamId": "kalamata",
-          "value": 3
-        },
-        {
-          "playerName": "Benjamin Garre",
-          "teamId": "aris",
           "value": 3
         },
         {
@@ -25896,103 +25901,103 @@
     {
       "competitionId": "liga-portugal",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T07:59:25Z",
+      "lastSuccessUtc": "2026-11-24T16:23:34Z",
       "stale": false
     },
     {
       "competitionId": "premier-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T07:59:25Z",
+      "lastSuccessUtc": "2026-11-24T16:23:34Z",
       "stale": false
     },
     {
       "competitionId": "la-liga",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T07:59:25Z",
+      "lastSuccessUtc": "2026-11-24T16:23:34Z",
       "stale": false
     },
     {
       "competitionId": "serie-a",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T07:59:25Z",
+      "lastSuccessUtc": "2026-11-24T16:23:34Z",
       "stale": false
     },
     {
       "competitionId": "bundesliga",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T07:59:25Z",
+      "lastSuccessUtc": "2026-11-24T16:23:34Z",
       "stale": false
     },
     {
       "competitionId": "ligue-1",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T07:59:25Z",
+      "lastSuccessUtc": "2026-11-24T16:23:34Z",
       "stale": false
     },
     {
       "competitionId": "champions-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T07:59:25Z",
+      "lastSuccessUtc": "2026-11-24T16:23:34Z",
       "stale": false
     },
     {
       "competitionId": "europa-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T07:59:25Z",
+      "lastSuccessUtc": "2026-11-24T16:23:34Z",
       "stale": false
     },
     {
       "competitionId": "conference-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T07:59:25Z",
+      "lastSuccessUtc": "2026-11-24T16:23:34Z",
       "stale": false
     },
     {
       "competitionId": "eredivisie",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T07:59:25Z",
+      "lastSuccessUtc": "2026-11-24T16:23:34Z",
       "stale": false
     },
     {
       "competitionId": "scottish-premiership",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T07:59:25Z",
+      "lastSuccessUtc": "2026-11-24T16:23:34Z",
       "stale": false
     },
     {
       "competitionId": "belgian-pro-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T07:59:25Z",
+      "lastSuccessUtc": "2026-11-24T16:23:34Z",
       "stale": false
     },
     {
       "competitionId": "brasileirao",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T07:59:25Z",
+      "lastSuccessUtc": "2026-11-24T16:23:34Z",
       "stale": false
     },
     {
       "competitionId": "super-lig",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T07:59:25Z",
+      "lastSuccessUtc": "2026-11-24T16:23:34Z",
       "stale": false
     },
     {
       "competitionId": "greek-super-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T07:59:25Z",
+      "lastSuccessUtc": "2026-11-24T16:23:34Z",
       "stale": false
     },
     {
       "competitionId": "austrian-bundesliga",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T07:59:25Z",
+      "lastSuccessUtc": "2026-11-24T16:23:34Z",
       "stale": false
     },
     {
       "competitionId": "championship",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T07:59:25Z",
+      "lastSuccessUtc": "2026-11-24T16:23:34Z",
       "stale": false
     }
   ],
