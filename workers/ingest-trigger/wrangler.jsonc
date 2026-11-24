@@ -1,0 +1,21 @@
+// A second, separate Worker (the site's is ../../wrangler.jsonc): no web address, only
+// two timers that start the Ingest workflow on GitHub (see index.ts for why).
+// Cron times are UTC, as in .github/workflows/ingest.yml; keep the two lists equal.
+//
+// Deploy once, from the repo root:
+//   pnpm dlx wrangler login
+//   pnpm dlx wrangler deploy -c workers/ingest-trigger/wrangler.jsonc
+//   pnpm dlx wrangler secret put GITHUB_TOKEN -c workers/ingest-trigger/wrangler.jsonc
+// Logs: Cloudflare dashboard → Workers & Pages → footdash-ingest-trigger → Logs.
+{
+  "name": "footdash-ingest-trigger",
+  "main": "index.ts",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": false,
+  "triggers": {
+    "crons": ["17 * * * *", "41 5 * * *"]
+  },
+  "observability": {
+    "enabled": true
+  }
+}

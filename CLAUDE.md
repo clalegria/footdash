@@ -44,7 +44,7 @@ any other ingest.
   dates follow the PT/EN toggle (`Sáb 21 Nov` / `Sat 21 Nov`).
 - **Never hardcode a season or an uncertain football fact** (rights, formats, ids): put it
   in `config/` with `# verify` and tell the owner.
-- **Keys** live in `.env` (gitignored) and Actions secrets; never logged, never under
+- **Keys** live in `.env` (gitignored), Actions secrets and Worker secrets; never logged, never under
   `public/` or `src/`. `.env.example` lists them.
 
 ## Data sources
