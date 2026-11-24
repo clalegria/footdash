@@ -52,6 +52,54 @@ derbies:
   - [fc-porto, sporting-cp]
 week_window_days: { past: 7, future: 7 }
 
+# Country of each club, for its flag in the UEFA tables (a flag code from
+# competitions.yaml: pt, gb-eng, es, ...). Clubs in a domestic league we ingest
+# get it from that league; list here only the others, or to correct one.
+# The ingest logs UEFA clubs that still have no country.
+countries:
+  shakhtar-donetsk: ua
+  viking-fk: "no"
+  bodo-glimt: "no"
+  sk-brann: "no"
+  lillestrom: "no"
+  sabah-fk: az
+  slavia-prague: cz
+  sparta-prague: cz
+  viktoria-plzen: cz
+  jablonec: cz
+  slovan-bratislava: sk
+  ferencvaros: hu
+  dinamo-zagreb: hr
+  hajduk-split: hr
+  levski-sofia: bg
+  cska-sofia: bg
+  omonia-nicosia: cy
+  pafos: cy
+  torreense: pt
+  nk-celje: si
+  jagiellonia-bialystok: pl
+  lech-poznan: pl
+  hapoel-be-er: il
+  ararat-armenia: am
+  fc-lugano: ch
+  fc-thun: ch
+  f-c-k-benhavn: dk
+  agf: dk
+  fc-nordsj-lland: dk
+  fc-midtjylland: dk
+  csu-craiova: ro
+  mjallby-aif: se
+  red-star-belgrade: rs
+  riga-fc: lv
+  borac-banja-luka: ba
+  lincoln-red-imps: gi
+  egnatia: al
+  kairat-almaty: kz
+  iberia-1999: ge
+  kups-kuopio: fi
+  inter-d-escaldes: ad
+  kauno-zalgiris: lt
+
 # Canonical slug → provider ids, aliases (names the providers and highlight
 # titles use) and outbound link ids. Teams not listed get a slug generated from
 # their normalized name; unresolved names are logged to docs/unmatched-teams.md.

@@ -440,6 +440,11 @@ button {
   text-overflow: ellipsis;
   cursor: pointer;
 }
+/* A team's country flag sits inline before its name, so the name still truncates. */
+.team-pick .flag {
+  display: inline-block;
+  margin-right: 4px;
+}
 .tbl tbody tr:hover td {
   background: var(--color-accent);
 }

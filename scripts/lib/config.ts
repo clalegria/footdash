@@ -63,6 +63,8 @@ const teamsFileSchema = z.object({
   hidden_competitions: z.array(z.string()),
   derbies: z.array(z.array(z.string()).length(2)),
   week_window_days: z.object({ past: z.number().int(), future: z.number().int() }),
+  /** Canonical slug → flag code, for clubs whose country the domestic league can't give. */
+  countries: z.record(z.string(), z.string()).default({}),
   /** Canonical slug → what we know about the team. */
   teams: z.record(
     z.string(),

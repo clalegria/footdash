@@ -1,6 +1,6 @@
 import { pickTableLines } from "../../lib/dashboard.js";
 import type { Competition, ResultLetter, StandingRow, Team } from "../../model.js";
-import { Flag } from "../Flag.js";
+import { Flag, hasFlag } from "../Flag.js";
 import { useLang } from "../LangProvider.js";
 
 /**
@@ -164,6 +164,12 @@ export function LeagueTable({
                       aria-label={selected ? t.clearTeamFilter : t.showTeamMatches(teamName)}
                       onClick={() => onSelectTeam(row.teamId)}
                     >
+                      {competition.flag === "eu" && hasFlag(team?.country) ? (
+                        <Flag
+                          code={team.country}
+                          title={t.countryName[team.country] ?? team.country}
+                        />
+                      ) : null}
                       {team?.shortName ?? row.teamId}
                     </button>
                   </td>

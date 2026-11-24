@@ -107,6 +107,7 @@ export const snapshotSchema = z.object({
       abbreviation: z.string(),
       links: z.object({ zerozero: z.string().optional(), transfermarkt: z.string().optional() }),
       crestUrl: z.string().optional(),
+      country: z.string().optional(),
     }),
   ),
   standings: z.array(standingRowSchema),

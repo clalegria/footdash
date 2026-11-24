@@ -154,6 +154,422 @@ function shapes(code: string): ReactNode | undefined {
           <rect x="7" y="6.5" width="10" height="3" fill="#ffffff" />
         </>
       );
+    case "ua":
+      return (
+        <>
+          <rect width="24" height="16" fill="#0057b7" />
+          <rect y="8" width="24" height="8" fill="#ffd700" />
+        </>
+      );
+    case "no":
+      return (
+        <>
+          <rect width="24" height="16" fill="#ba0c2f" />
+          <rect x="6" width="4" height="16" fill="#ffffff" />
+          <rect y="6" width="24" height="4" fill="#ffffff" />
+          <rect x="7" width="2" height="16" fill="#00205b" />
+          <rect y="7" width="24" height="2" fill="#00205b" />
+        </>
+      );
+    case "az":
+      return (
+        <>
+          <rect width="24" height="16" fill="#509e2f" />
+          <rect width="24" height="5.34" fill="#00b5e2" />
+          <rect y="5.33" width="24" height="5.34" fill="#ef3340" />
+          <circle cx="11.5" cy="8" r="2.2" fill="#ffffff" />
+          <circle cx="12.2" cy="8" r="1.8" fill="#ef3340" />
+          <circle cx="14.2" cy="8" r="0.7" fill="#ffffff" />
+        </>
+      );
+    case "cz":
+      return (
+        <>
+          <rect width="24" height="16" fill="#d7141a" />
+          <rect width="24" height="8" fill="#ffffff" />
+          <path d="M0 0L12 8L0 16Z" fill="#11457e" />
+        </>
+      );
+    case "sk":
+      return (
+        <>
+          <rect width="24" height="16" fill="#ee1c25" />
+          <rect width="24" height="10.66" fill="#0b4ea2" />
+          <rect width="24" height="5.34" fill="#ffffff" />
+          <rect
+            x="4.5"
+            y="3.5"
+            width="6"
+            height="8"
+            fill="#ee1c25"
+            stroke="#ffffff"
+            strokeWidth="0.6"
+          />
+          <rect x="7" y="5" width="1" height="5" fill="#ffffff" />
+          <rect x="5.7" y="6.5" width="3.6" height="1" fill="#ffffff" />
+        </>
+      );
+    case "hu":
+      return (
+        <>
+          <rect width="24" height="16" fill="#477050" />
+          <rect width="24" height="10.66" fill="#ffffff" />
+          <rect width="24" height="5.34" fill="#ce2939" />
+        </>
+      );
+    case "hr":
+      return (
+        <>
+          <rect width="24" height="16" fill="#171796" />
+          <rect width="24" height="10.66" fill="#ffffff" />
+          <rect width="24" height="5.34" fill="#ff0000" />
+          <rect
+            x="9.5"
+            y="4.5"
+            width="5"
+            height="6"
+            fill="#ff0000"
+            stroke="#171796"
+            strokeWidth="0.5"
+          />
+          <rect x="10.5" y="5.5" width="1.5" height="1.5" fill="#ffffff" />
+          <rect x="12" y="7" width="1.5" height="1.5" fill="#ffffff" />
+          <rect x="10.5" y="8.5" width="1.5" height="1.5" fill="#ffffff" />
+        </>
+      );
+    case "bg":
+      return (
+        <>
+          <rect width="24" height="16" fill="#d62612" />
+          <rect width="24" height="10.66" fill="#00966e" />
+          <rect width="24" height="5.34" fill="#ffffff" />
+        </>
+      );
+    case "cy":
+      return (
+        <>
+          <rect width="24" height="16" fill="#ffffff" />
+          <path d="M5 8.5L8 6L11 6.5L14 4.5L17 6L19 7.5L16 8.5L13 9.5L9 9L6 10Z" fill="#d57800" />
+          <path d="M8 12Q12 14 16 12" fill="none" stroke="#4e5b31" strokeWidth="1" />
+        </>
+      );
+    case "si":
+      return (
+        <>
+          <rect width="24" height="16" fill="#ed1c24" />
+          <rect width="24" height="10.66" fill="#005da4" />
+          <rect width="24" height="5.34" fill="#ffffff" />
+          <rect
+            x="3"
+            y="2.5"
+            width="4.5"
+            height="5.5"
+            fill="#005da4"
+            stroke="#ffffff"
+            strokeWidth="0.6"
+          />
+        </>
+      );
+    case "pl":
+      return (
+        <>
+          <rect width="24" height="16" fill="#dc143c" />
+          <rect width="24" height="8" fill="#ffffff" />
+        </>
+      );
+    case "il":
+      return (
+        <>
+          <rect width="24" height="16" fill="#ffffff" />
+          <rect y="2" width="24" height="2" fill="#0038b8" />
+          <rect y="12" width="24" height="2" fill="#0038b8" />
+          <path
+            d="M12 4.8L14.6 9.4H9.4ZM12 11.2L9.4 6.6H14.6Z"
+            fill="none"
+            stroke="#0038b8"
+            strokeWidth="0.8"
+          />
+        </>
+      );
+    case "am":
+      return (
+        <>
+          <rect width="24" height="16" fill="#f2a800" />
+          <rect width="24" height="10.66" fill="#0033a0" />
+          <rect width="24" height="5.34" fill="#d90012" />
+        </>
+      );
+    case "dk":
+      return (
+        <>
+          <rect width="24" height="16" fill="#c8102e" />
+          <rect x="7" width="2.5" height="16" fill="#ffffff" />
+          <rect y="6.8" width="24" height="2.4" fill="#ffffff" />
+        </>
+      );
+    case "se":
+      return (
+        <>
+          <rect width="24" height="16" fill="#006aa7" />
+          <rect x="7" width="3" height="16" fill="#fecc00" />
+          <rect y="6.5" width="24" height="3" fill="#fecc00" />
+        </>
+      );
+    case "ro":
+      return (
+        <>
+          <rect width="24" height="16" fill="#ce1126" />
+          <rect width="16" height="16" fill="#fcd116" />
+          <rect width="8" height="16" fill="#002b7f" />
+        </>
+      );
+    case "rs":
+      return (
+        <>
+          <rect width="24" height="16" fill="#ffffff" />
+          <rect width="24" height="5.34" fill="#c6363c" />
+          <rect y="5.33" width="24" height="5.34" fill="#0c4076" />
+          <rect
+            x="4"
+            y="4"
+            width="4"
+            height="6"
+            fill="#c6363c"
+            stroke="#edb92e"
+            strokeWidth="0.6"
+          />
+        </>
+      );
+    case "lv":
+      return (
+        <>
+          <rect width="24" height="16" fill="#9e3039" />
+          <rect y="6.4" width="24" height="3.2" fill="#ffffff" />
+        </>
+      );
+    case "ba":
+      return (
+        <>
+          <rect width="24" height="16" fill="#002395" />
+          <path d="M6 0H18V16Z" fill="#fecb00" />
+          <circle cx="8" cy="1.5" r="0.8" fill="#ffffff" />
+          <circle cx="11" cy="5" r="0.8" fill="#ffffff" />
+          <circle cx="14" cy="8.5" r="0.8" fill="#ffffff" />
+          <circle cx="17" cy="12" r="0.8" fill="#ffffff" />
+        </>
+      );
+    case "gi":
+      return (
+        <>
+          <rect width="24" height="16" fill="#da000c" />
+          <rect width="24" height="11" fill="#ffffff" />
+          <rect x="9" y="5" width="6" height="8" fill="#da000c" />
+          <rect x="10.5" y="3" width="3" height="3" fill="#da000c" />
+        </>
+      );
+    case "al":
+      return (
+        <>
+          <rect width="24" height="16" fill="#e41e20" />
+          <path d="M12 3.5L15.5 6.5L13.5 8.5L15 12.5H9L10.5 8.5L8.5 6.5Z" fill="#000000" />
+        </>
+      );
+    case "kz":
+      return (
+        <>
+          <rect width="24" height="16" fill="#00afca" />
+          <circle cx="12" cy="7" r="2.8" fill="#fec50c" />
+          <rect x="7" y="11.5" width="10" height="1" fill="#fec50c" />
+        </>
+      );
+    case "ge":
+      return (
+        <>
+          <rect width="24" height="16" fill="#ffffff" />
+          <rect x="10.5" width="3" height="16" fill="#ff0000" />
+          <rect y="6.5" width="24" height="3" fill="#ff0000" />
+          <path
+            d="M5.5 2V4.4M4.3 3.2H6.7M18.5 2V4.4M17.3 3.2H19.7M5.5 11.6V14M4.3 12.8H6.7M18.5 11.6V14M17.3 12.8H19.7"
+            fill="none"
+            stroke="#ff0000"
+            strokeWidth="0.8"
+          />
+        </>
+      );
+    case "fi":
+      return (
+        <>
+          <rect width="24" height="16" fill="#ffffff" />
+          <rect x="6" width="4" height="16" fill="#003580" />
+          <rect y="6" width="24" height="4" fill="#003580" />
+        </>
+      );
+    case "ad":
+      return (
+        <>
+          <rect width="24" height="16" fill="#fedf00" />
+          <rect width="8" height="16" fill="#10069f" />
+          <rect x="16" width="8" height="16" fill="#d50032" />
+          <rect x="10" y="5" width="4" height="6" fill="#d50032" />
+        </>
+      );
+    case "lt":
+      return (
+        <>
+          <rect width="24" height="16" fill="#c1272d" />
+          <rect width="24" height="10.66" fill="#006a44" />
+          <rect width="24" height="5.34" fill="#fdb913" />
+        </>
+      );
+    case "ie":
+      return (
+        <>
+          <rect width="24" height="16" fill="#ff883e" />
+          <rect width="16" height="16" fill="#ffffff" />
+          <rect width="8" height="16" fill="#169b62" />
+        </>
+      );
+    case "is":
+      return (
+        <>
+          <rect width="24" height="16" fill="#02529c" />
+          <rect x="6" width="4" height="16" fill="#ffffff" />
+          <rect y="6" width="24" height="4" fill="#ffffff" />
+          <rect x="7" width="2" height="16" fill="#dc1e35" />
+          <rect y="7" width="24" height="2" fill="#dc1e35" />
+        </>
+      );
+    case "gb-wls":
+      return (
+        <>
+          <rect width="24" height="16" fill="#00ab39" />
+          <rect width="24" height="8" fill="#ffffff" />
+          <path d="M5 11L8 6.5L12 7.5L15 4L18 7L16 9L19 11L12 10.5Z" fill="#d30731" />
+        </>
+      );
+    case "gb-nir":
+      return (
+        <>
+          <rect width="24" height="16" fill="#ffffff" />
+          <rect x="10" width="4" height="16" fill="#cf142b" />
+          <rect y="6" width="24" height="4" fill="#cf142b" />
+          <circle cx="12" cy="8" r="2.8" fill="#ffffff" />
+          <circle cx="12" cy="8" r="1.3" fill="#cf142b" />
+        </>
+      );
+    case "md":
+      return (
+        <>
+          <rect width="24" height="16" fill="#cc092f" />
+          <rect width="16" height="16" fill="#ffd200" />
+          <rect width="8" height="16" fill="#0046ae" />
+          <ellipse cx="12" cy="8" rx="1.6" ry="2.4" fill="#b5651d" />
+        </>
+      );
+    case "me":
+      return (
+        <>
+          <rect width="24" height="16" fill="#d3ae3b" />
+          <rect x="0.8" y="0.8" width="22.4" height="14.4" fill="#c40308" />
+          <circle cx="12" cy="8" r="2.6" fill="#d3ae3b" />
+        </>
+      );
+    case "mk":
+      return (
+        <>
+          <rect width="24" height="16" fill="#d20000" />
+          <path
+            d="M12 8L0 0M12 8L24 0M12 8L0 16M12 8L24 16M12 8H0M12 8H24M12 8V0M12 8V16"
+            fill="none"
+            stroke="#ffe600"
+            strokeWidth="1.4"
+          />
+          <circle cx="12" cy="8" r="2.6" fill="#ffe600" />
+        </>
+      );
+    case "xk":
+      return (
+        <>
+          <rect width="24" height="16" fill="#244aa5" />
+          <path d="M7 10.5L9 8L12 7.5L15 7L17.5 9L16 11.5L12 12.5L8.5 12Z" fill="#d0a650" />
+          <circle cx="6.5" cy="3.4" r="0.7" fill="#ffffff" />
+          <circle cx="9" cy="2.8" r="0.7" fill="#ffffff" />
+          <circle cx="11.5" cy="2.5" r="0.7" fill="#ffffff" />
+          <circle cx="14" cy="2.5" r="0.7" fill="#ffffff" />
+          <circle cx="16.5" cy="2.8" r="0.7" fill="#ffffff" />
+          <circle cx="19" cy="3.4" r="0.7" fill="#ffffff" />
+        </>
+      );
+    case "by":
+      return (
+        <>
+          <rect width="24" height="16" fill="#4aa657" />
+          <rect width="24" height="10.66" fill="#c8313e" />
+          <rect width="2.8" height="16" fill="#ffffff" />
+          <path
+            d="M1.4 2L2.4 3.5L1.4 5L0.4 3.5ZM1.4 6.5L2.4 8L1.4 9.5L0.4 8ZM1.4 11L2.4 12.5L1.4 14L0.4 12.5Z"
+            fill="#c8313e"
+          />
+        </>
+      );
+    case "lu":
+      return (
+        <>
+          <rect width="24" height="16" fill="#00a1de" />
+          <rect width="24" height="10.66" fill="#ffffff" />
+          <rect width="24" height="5.34" fill="#ed2939" />
+        </>
+      );
+    case "mt":
+      return (
+        <>
+          <rect width="24" height="16" fill="#cf142b" />
+          <rect width="12" height="16" fill="#ffffff" />
+          <path d="M3.5 1.5V4.5M2 3H5" fill="none" stroke="#999999" strokeWidth="0.8" />
+        </>
+      );
+    case "fo":
+      return (
+        <>
+          <rect width="24" height="16" fill="#ffffff" />
+          <rect x="6" width="4" height="16" fill="#ef303e" />
+          <rect y="6" width="24" height="4" fill="#ef303e" />
+          <rect x="7" width="2" height="16" fill="#0065bd" />
+          <rect y="7" width="24" height="2" fill="#0065bd" />
+        </>
+      );
+    case "ee":
+      return (
+        <>
+          <rect width="24" height="16" fill="#ffffff" />
+          <rect width="24" height="10.66" fill="#000000" />
+          <rect width="24" height="5.34" fill="#0072ce" />
+        </>
+      );
+    case "sm":
+      return (
+        <>
+          <rect width="24" height="16" fill="#5eb6e4" />
+          <rect width="24" height="8" fill="#ffffff" />
+          <circle cx="12" cy="8" r="1.8" fill="#c9b037" />
+        </>
+      );
+    case "li":
+      return (
+        <>
+          <rect width="24" height="16" fill="#ce1126" />
+          <rect width="24" height="8" fill="#002b7f" />
+          <path d="M3 5.5L3.5 2.5L5 4L6.5 2.5L7 5.5Z" fill="#ffd83d" />
+        </>
+      );
+    case "ru":
+      return (
+        <>
+          <rect width="24" height="16" fill="#d52b1e" />
+          <rect width="24" height="10.66" fill="#0039a6" />
+          <rect width="24" height="5.34" fill="#ffffff" />
+        </>
+      );
     case "eu":
       return (
         <>

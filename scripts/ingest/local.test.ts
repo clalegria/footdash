@@ -1,8 +1,8 @@
 import { describe, expect, it } from "vitest";
-import type { Snapshot } from "../../src/model.js";
+import type { Competition, Snapshot, StandingRow, Team } from "../../src/model.js";
 import { type CompetitionConfig, loadCompetitions, loadTeams } from "../lib/config.js";
 import { buildCompetitionData } from "./build.js";
-import { applyConfig, type ConfigOptions } from "./local.js";
+import { applyConfig, type ConfigOptions, resolveCountries } from "./local.js";
 import { mergeWithPrevious } from "./merge.js";
 import { createTeamResolver } from "./teamIdentity.js";
 import { providerCompetitionFromFixtures } from "./testFixtures.js";
@@ -54,6 +54,7 @@ function options(extra: Partial<ConfigOptions> = {}): ConfigOptions {
     favourites: teamsFile.favourites,
     follow: teamsFile.follow,
     tv: noTv,
+    countries: {},
     highlights: null,
     reportMissing: true,
     ...extra,
@@ -64,7 +65,9 @@ describe("applyConfig", () => {
   it("changes nothing when config matches the snapshot", () => {
     const before = snapshotOf();
     const { snapshot, dropped, notInSnapshot } = applyConfig(before, options());
-    expect(snapshot).toEqual(before);
+    // Countries are the one thing config adds to teams; everything else is untouched.
+    expect({ ...snapshot, teams: [] }).toEqual({ ...before, teams: [] });
+    expect(snapshot.teams.map((t) => t.id)).toEqual(before.teams.map((t) => t.id));
     expect(dropped).toEqual([]);
     expect(notInSnapshot).toEqual([]);
   });
@@ -186,5 +189,131 @@ describe("applyConfig", () => {
     const { snapshot } = applyConfig(before, options());
     expect(snapshot.generatedUtc).toBe(before.generatedUtc);
     expect(snapshot.sources).toEqual(before.sources);
+  });
+
+  it("gives Champions League teams their domestic league's flag, and lists the rest", () => {
+    const before = snapshotOf();
+    const liga = configOf("liga-portugal");
+    const inLiga = new Set(
+      before.standings.filter((r) => r.competitionId === liga.id).map((r) => r.teamId),
+    );
+    const { snapshot, teamsWithoutCountry } = applyConfig(before, options());
+    for (const team of snapshot.teams) {
+      if (inLiga.has(team.id)) expect(team.country, team.id).toBe(liga.flag);
+    }
+    const inUcl = new Set(
+      before.standings.filter((r) => r.competitionId === "champions-league").map((r) => r.teamId),
+    );
+    const noCountry = snapshot.teams
+      .filter((t) => t.country === undefined && inUcl.has(t.id))
+      .map((t) => t.id);
+    expect([...teamsWithoutCountry].sort()).toEqual(noCountry.sort());
+  });
+});
+
+// resolveCountries is pure, so these use small hand-built inputs.
+function competitionOf(id: string, flag: string | undefined): Competition {
+  const base = { ...configOf("liga-portugal"), id };
+  return {
+    id,
+    name: id,
+    tier: base.tier,
+    type: base.type,
+    season: "test",
+    active: true,
+    code: base.code,
+    ...(flag !== undefined ? { flag } : {}),
+    cutLines: [],
+    defaultView: "main",
+  };
+}
+
+function teamOf(id: string, country?: string): Team {
+  return {
+    id,
+    name: id,
+    shortName: id,
+    abbreviation: id,
+    links: {},
+    ...(country !== undefined ? { country } : {}),
+  };
+}
+
+function rowOf(competitionId: string, teamId: string): StandingRow {
+  return {
+    competitionId,
+    teamId,
+    position: 1,
+    played: 0,
+    won: 0,
+    drawn: 0,
+    lost: 0,
+    gf: 0,
+    ga: 0,
+    gd: 0,
+    points: 0,
+    form: [],
+  };
+}
+
+describe("resolveCountries", () => {
+  const competitions = [
+    competitionOf("ucl", "eu"),
+    competitionOf("lib", undefined),
+    competitionOf("por", "pt"),
+    competitionOf("esp", "es"),
+  ];
+
+  it("lets a teams.yaml override win over the domestic league", () => {
+    const result = resolveCountries([teamOf("a")], competitions, [rowOf("por", "a")], { a: "br" });
+    expect(result[0]?.country).toBe("br");
+  });
+
+  it("derives the country from the domestic league", () => {
+    const result = resolveCountries([teamOf("a")], competitions, [rowOf("por", "a")], {});
+    expect(result[0]?.country).toBe("pt");
+  });
+
+  it("ignores eu and flagless competitions", () => {
+    const result = resolveCountries(
+      [teamOf("a")],
+      competitions,
+      [rowOf("ucl", "a"), rowOf("lib", "a")],
+      {},
+    );
+    expect(result[0]?.country).toBeUndefined();
+  });
+
+  it("takes the first competition in order when a team is in two", () => {
+    const standings = [rowOf("esp", "a"), rowOf("por", "a")];
+    const result = resolveCountries([teamOf("a")], competitions, standings, {});
+    expect(result[0]?.country).toBe("pt");
+  });
+
+  it("drops a stale country when nothing resolves one", () => {
+    const result = resolveCountries([teamOf("a", "xx")], competitions, [], {});
+    expect(result[0] !== undefined && "country" in result[0]).toBe(false);
+  });
+
+  it("lists a UEFA-table team with no country in teamsWithoutCountry", () => {
+    const snapshot: Snapshot = {
+      ...snapshotOf(),
+      competitions: [competitionOf("liga-portugal", "pt"), competitionOf("champions-league", "eu")],
+      teams: [teamOf("known"), teamOf("mystery"), teamOf("overridden")],
+      standings: [
+        rowOf("liga-portugal", "known"),
+        rowOf("champions-league", "known"),
+        rowOf("champions-league", "mystery"),
+        rowOf("champions-league", "overridden"),
+      ],
+      matches: [],
+      leaders: [],
+      sources: [],
+    };
+    const result = applyConfig(snapshot, options({ countries: { overridden: "ua" } }));
+    expect(result.teamsWithoutCountry).toEqual(["mystery"]);
+    const byId = new Map(result.snapshot.teams.map((t) => [t.id, t.country]));
+    expect(byId.get("known")).toBe("pt");
+    expect(byId.get("overridden")).toBe("ua");
   });
 });

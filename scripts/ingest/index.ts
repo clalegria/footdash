@@ -321,6 +321,7 @@ async function main(): Promise<void> {
     favourites: teamsFile.favourites,
     follow: teamsFile.follow,
     tv,
+    countries: teamsFile.countries,
     highlights:
       store === null
         ? null
@@ -336,6 +337,9 @@ async function main(): Promise<void> {
   for (const id of applied.dropped) console.log(`${id}: no longer in config, dropped`);
   for (const id of applied.notInSnapshot) {
     console.log(`${id}: not in the snapshot, fetch it with pnpm ingest --competitions ${id}`);
+  }
+  for (const id of applied.teamsWithoutCountry) {
+    console.log(`${id}: no country for its flag, add it under countries: in config/teams.yaml`);
   }
   snapshot = applied.snapshot;
 

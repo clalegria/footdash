@@ -70,6 +70,14 @@ describe("config files", () => {
     expect(file.week_window_days.future).toBeGreaterThan(0);
   });
 
+  it("teams.yaml countries are flag codes, and Norway loads as the string no", () => {
+    const { countries } = loadTeams();
+    for (const [slug, code] of Object.entries(countries)) {
+      expect(code, slug).toMatch(/^[a-z]{2}(-[a-z]{3})?$/);
+    }
+    expect(countries["viking-fk"]).toBe("no");
+  });
+
   it("the TV files are valid and name only known competitions and teams", () => {
     const competitions = new Set(loadCompetitions().competitions.map((c) => c.id));
     const teams = new Set(Object.keys(loadTeams().teams));

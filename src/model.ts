@@ -45,6 +45,11 @@ export type Team = {
   /** Three-ish letters, e.g. "FCP", as the provider gives it. */
   abbreviation: string;
   crestUrl?: string;
+  /**
+   * A flag code as in competitions.yaml (`pt`, `gb-eng`, `ua`...), from teams.yaml
+   * `countries` or else the team's domestic league; absent when unknown.
+   */
+  country?: string;
   links: TeamLinks;
 };
 
