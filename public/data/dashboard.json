@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-11-24T16:23:34Z",
+  "generatedUtc": "2026-11-24T20:39:37Z",
   "competitions": [
     {
       "id": "liga-portugal",
@@ -1270,15 +1270,6 @@
       "country": "be"
     },
     {
-      "id": "lask-linz",
-      "name": "LASK Linz",
-      "shortName": "LASK Linz",
-      "abbreviation": "LAS",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
-      "country": "at"
-    },
-    {
       "id": "galatasaray",
       "name": "Galatasaray",
       "shortName": "Galatasaray",
@@ -1286,6 +1277,24 @@
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
       "country": "tr"
+    },
+    {
+      "id": "bodo-glimt",
+      "name": "Bodo/Glimt",
+      "shortName": "Bodo/Glimt",
+      "abbreviation": "BODO",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
+      "country": "no"
+    },
+    {
+      "id": "lask-linz",
+      "name": "LASK Linz",
+      "shortName": "LASK Linz",
+      "abbreviation": "LAS",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
+      "country": "at"
     },
     {
       "id": "fenerbahce",
@@ -1322,15 +1331,6 @@
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
       "country": "nl"
-    },
-    {
-      "id": "bodo-glimt",
-      "name": "Bodo/Glimt",
-      "shortName": "Bodo/Glimt",
-      "abbreviation": "BODO",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2980.png",
-      "country": "no"
     },
     {
       "id": "aek-athens",
@@ -5242,25 +5242,6 @@
     {
       "competitionId": "champions-league",
       "position": 6,
-      "teamId": "aston-villa",
-      "played": 4,
-      "won": 3,
-      "drawn": 0,
-      "lost": 1,
-      "gf": 12,
-      "ga": 6,
-      "gd": 6,
-      "points": 9,
-      "form": [
-        "W",
-        "W",
-        "W",
-        "L"
-      ]
-    },
-    {
-      "competitionId": "champions-league",
-      "position": 7,
       "teamId": "manchester-city",
       "played": 4,
       "won": 3,
@@ -5275,6 +5256,26 @@
         "L",
         "W",
         "W"
+      ]
+    },
+    {
+      "competitionId": "champions-league",
+      "position": 7,
+      "teamId": "aston-villa",
+      "played": 5,
+      "won": 3,
+      "drawn": 0,
+      "lost": 2,
+      "gf": 12,
+      "ga": 7,
+      "gd": 5,
+      "points": 9,
+      "form": [
+        "W",
+        "W",
+        "W",
+        "L",
+        "L"
       ]
     },
     {
@@ -5375,6 +5376,26 @@
     {
       "competitionId": "champions-league",
       "position": 13,
+      "teamId": "galatasaray",
+      "played": 5,
+      "won": 3,
+      "drawn": 0,
+      "lost": 2,
+      "gf": 9,
+      "ga": 9,
+      "gd": 0,
+      "points": 9,
+      "form": [
+        "L",
+        "L",
+        "W",
+        "W",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "champions-league",
+      "position": 14,
       "teamId": "bayern-munich",
       "played": 4,
       "won": 2,
@@ -5393,7 +5414,7 @@
     },
     {
       "competitionId": "champions-league",
-      "position": 14,
+      "position": 15,
       "teamId": "vfb-stuttgart",
       "played": 4,
       "won": 2,
@@ -5412,7 +5433,27 @@
     },
     {
       "competitionId": "champions-league",
-      "position": 15,
+      "position": 16,
+      "teamId": "bodo-glimt",
+      "played": 5,
+      "won": 2,
+      "drawn": 1,
+      "lost": 2,
+      "gf": 5,
+      "ga": 9,
+      "gd": -4,
+      "points": 7,
+      "form": [
+        "L",
+        "W",
+        "L",
+        "D",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "champions-league",
+      "position": 17,
       "teamId": "internazionale",
       "played": 4,
       "won": 2,
@@ -5431,26 +5472,27 @@
     },
     {
       "competitionId": "champions-league",
-      "position": 16,
+      "position": 18,
       "teamId": "lask-linz",
-      "played": 4,
+      "played": 5,
       "won": 2,
       "drawn": 0,
-      "lost": 2,
+      "lost": 3,
       "gf": 10,
-      "ga": 9,
-      "gd": 1,
+      "ga": 10,
+      "gd": 0,
       "points": 6,
       "form": [
         "L",
         "L",
         "W",
-        "W"
+        "W",
+        "L"
       ]
     },
     {
       "competitionId": "champions-league",
-      "position": 17,
+      "position": 19,
       "teamId": "manchester-united",
       "played": 4,
       "won": 2,
@@ -5469,26 +5511,7 @@
     },
     {
       "competitionId": "champions-league",
-      "position": 18,
-      "teamId": "galatasaray",
-      "played": 4,
-      "won": 2,
-      "drawn": 0,
-      "lost": 2,
-      "gf": 8,
-      "ga": 9,
-      "gd": -1,
-      "points": 6,
-      "form": [
-        "L",
-        "L",
-        "W",
-        "W"
-      ]
-    },
-    {
-      "competitionId": "champions-league",
-      "position": 19,
+      "position": 20,
       "teamId": "fenerbahce",
       "played": 4,
       "won": 1,
@@ -5507,7 +5530,7 @@
     },
     {
       "competitionId": "champions-league",
-      "position": 20,
+      "position": 21,
       "teamId": "as-roma",
       "played": 4,
       "won": 1,
@@ -5526,7 +5549,7 @@
     },
     {
       "competitionId": "champions-league",
-      "position": 21,
+      "position": 22,
       "teamId": "shakhtar-donetsk",
       "played": 4,
       "won": 1,
@@ -5545,7 +5568,7 @@
     },
     {
       "competitionId": "champions-league",
-      "position": 22,
+      "position": 23,
       "teamId": "viking-fk",
       "played": 4,
       "won": 1,
@@ -5564,7 +5587,7 @@
     },
     {
       "competitionId": "champions-league",
-      "position": 23,
+      "position": 24,
       "teamId": "atletico-madrid",
       "played": 4,
       "won": 1,
@@ -5583,7 +5606,7 @@
     },
     {
       "competitionId": "champions-league",
-      "position": 24,
+      "position": 25,
       "teamId": "psv-eindhoven",
       "played": 4,
       "won": 1,
@@ -5598,25 +5621,6 @@
         "L",
         "W",
         "L"
-      ]
-    },
-    {
-      "competitionId": "champions-league",
-      "position": 25,
-      "teamId": "bodo-glimt",
-      "played": 4,
-      "won": 1,
-      "drawn": 1,
-      "lost": 2,
-      "gf": 4,
-      "ga": 9,
-      "gd": -5,
-      "points": 4,
-      "form": [
-        "L",
-        "W",
-        "L",
-        "D"
       ]
     },
     {
@@ -15814,7 +15818,7 @@
       "id": "espn-401915380",
       "competitionId": "champions-league",
       "kickoffUtc": "2026-11-24T17:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "bodo-glimt",
         "name": "Bodo/Glimt"
@@ -15825,6 +15829,20 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "goals": [
+        {
+          "minute": "90+2'",
+          "side": "home",
+          "scorer": "Melayro Bogarde",
+          "ownGoal": true,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "Sport TV",
@@ -15861,7 +15879,7 @@
       "id": "espn-401915300",
       "competitionId": "champions-league",
       "kickoffUtc": "2026-11-24T17:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "galatasaray",
         "name": "Galatasaray"
@@ -15872,6 +15890,20 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "goals": [
+        {
+          "minute": "77'",
+          "side": "home",
+          "scorer": "Deniz Gül",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "Sport TV",
@@ -15908,7 +15940,7 @@
       "id": "espn-401915295",
       "competitionId": "champions-league",
       "kickoffUtc": "2026-11-24T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "home": {
         "id": "arsenal",
         "name": "Arsenal"
@@ -15919,6 +15951,10 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
       "tvPt": {
         "channels": [
           "Sport TV",
@@ -15955,7 +15991,7 @@
       "id": "espn-401915296",
       "competitionId": "champions-league",
       "kickoffUtc": "2026-11-24T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "home": {
         "id": "como",
         "name": "Como"
@@ -15966,6 +16002,10 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
       "tvPt": {
         "channels": [
           "Sport TV",
@@ -16002,7 +16042,7 @@
       "id": "espn-401915294",
       "competitionId": "champions-league",
       "kickoffUtc": "2026-11-24T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "home": {
         "id": "feyenoord-rotterdam",
         "name": "Feyenoord Rotterdam"
@@ -16013,6 +16053,10 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
       "tvPt": {
         "channels": [
           "Sport TV",
@@ -16049,7 +16093,7 @@
       "id": "espn-401915379",
       "competitionId": "champions-league",
       "kickoffUtc": "2026-11-24T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "home": {
         "id": "manchester-city",
         "name": "Manchester City"
@@ -16060,6 +16104,10 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
       "tvPt": {
         "channels": [
           "Sport TV",
@@ -16096,7 +16144,7 @@
       "id": "espn-401915299",
       "competitionId": "champions-league",
       "kickoffUtc": "2026-11-24T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "home": {
         "id": "rb-leipzig",
         "name": "RB Leipzig"
@@ -16107,6 +16155,10 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
       "tvPt": {
         "channels": [
           "Sport TV",
@@ -16143,7 +16195,7 @@
       "id": "espn-401915298",
       "competitionId": "champions-league",
       "kickoffUtc": "2026-11-24T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "home": {
         "id": "real-madrid",
         "name": "Real Madrid"
@@ -16154,6 +16206,10 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
       "tvPt": {
         "channels": [
           "Sport TV",
@@ -16190,7 +16246,7 @@
       "id": "espn-401915297",
       "competitionId": "champions-league",
       "kickoffUtc": "2026-11-24T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "home": {
         "id": "slovan-bratislava",
         "name": "Slovan Bratislava"
@@ -16201,6 +16257,10 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
       "tvPt": {
         "channels": [
           "Sport TV",
@@ -25937,7 +25997,7 @@
     {
       "competitionId": "champions-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T16:23:34Z",
+      "lastSuccessUtc": "2026-11-24T20:39:37Z",
       "stale": false
     },
     {
