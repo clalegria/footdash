@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-11-24T00:13:28Z",
+  "generatedUtc": "2026-11-24T07:59:25Z",
   "competitions": [
     {
       "id": "liga-portugal",
@@ -2260,6 +2260,15 @@
       "country": "br"
     },
     {
+      "id": "sao-paulo",
+      "name": "São Paulo",
+      "shortName": "São Paulo",
+      "abbreviation": "SAO",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2026.png",
+      "country": "br"
+    },
+    {
       "id": "coritiba",
       "name": "Coritiba",
       "shortName": "Coritiba",
@@ -2269,12 +2278,12 @@
       "country": "br"
     },
     {
-      "id": "sao-paulo",
-      "name": "São Paulo",
-      "shortName": "São Paulo",
-      "abbreviation": "SAO",
+      "id": "vitoria",
+      "name": "Vitória",
+      "shortName": "Vitória",
+      "abbreviation": "VIT",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2026.png",
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3457.png",
       "country": "br"
     },
     {
@@ -2287,12 +2296,12 @@
       "country": "br"
     },
     {
-      "id": "vitoria",
-      "name": "Vitória",
-      "shortName": "Vitória",
-      "abbreviation": "VIT",
+      "id": "gremio",
+      "name": "Grêmio",
+      "shortName": "Grêmio",
+      "abbreviation": "GRE",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3457.png",
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/6273.png",
       "country": "br"
     },
     {
@@ -2320,15 +2329,6 @@
       "abbreviation": "INT",
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/1936.png",
-      "country": "br"
-    },
-    {
-      "id": "gremio",
-      "name": "Grêmio",
-      "shortName": "Grêmio",
-      "abbreviation": "GRE",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/6273.png",
       "country": "br"
     },
     {
@@ -8284,20 +8284,20 @@
       "competitionId": "brasileirao",
       "position": 9,
       "teamId": "santos",
-      "played": 35,
+      "played": 36,
       "won": 13,
       "drawn": 11,
-      "lost": 11,
+      "lost": 12,
       "gf": 51,
-      "ga": 49,
-      "gd": 2,
+      "ga": 51,
+      "gd": 0,
       "points": 50,
       "form": [
-        "W",
         "D",
         "D",
         "L",
-        "W"
+        "W",
+        "L"
       ]
     },
     {
@@ -8323,6 +8323,26 @@
     {
       "competitionId": "brasileirao",
       "position": 11,
+      "teamId": "sao-paulo",
+      "played": 36,
+      "won": 12,
+      "drawn": 9,
+      "lost": 15,
+      "gf": 40,
+      "ga": 41,
+      "gd": -1,
+      "points": 45,
+      "form": [
+        "D",
+        "L",
+        "D",
+        "L",
+        "D"
+      ]
+    },
+    {
+      "competitionId": "brasileirao",
+      "position": 12,
       "teamId": "coritiba",
       "played": 36,
       "won": 12,
@@ -8342,67 +8362,67 @@
     },
     {
       "competitionId": "brasileirao",
-      "position": 12,
-      "teamId": "sao-paulo",
-      "played": 35,
+      "position": 13,
+      "teamId": "vitoria",
+      "played": 36,
       "won": 12,
       "drawn": 8,
-      "lost": 15,
-      "gf": 39,
-      "ga": 40,
-      "gd": -1,
+      "lost": 16,
+      "gf": 42,
+      "ga": 54,
+      "gd": -12,
       "points": 44,
       "form": [
-        "W",
         "D",
-        "L",
-        "D",
-        "L"
-      ]
-    },
-    {
-      "competitionId": "brasileirao",
-      "position": 13,
-      "teamId": "botafogo",
-      "played": 35,
-      "won": 11,
-      "drawn": 9,
-      "lost": 15,
-      "gf": 46,
-      "ga": 57,
-      "gd": -11,
-      "points": 42,
-      "form": [
-        "W",
         "L",
         "L",
         "W",
-        "L"
-      ]
-    },
-    {
-      "competitionId": "brasileirao",
-      "position": 14,
-      "teamId": "vitoria",
-      "played": 35,
-      "won": 11,
-      "drawn": 8,
-      "lost": 16,
-      "gf": 37,
-      "ga": 52,
-      "gd": -15,
-      "points": 41,
-      "form": [
-        "D",
-        "D",
-        "L",
-        "L",
         "W"
       ]
     },
     {
       "competitionId": "brasileirao",
+      "position": 14,
+      "teamId": "botafogo",
+      "played": 36,
+      "won": 11,
+      "drawn": 10,
+      "lost": 15,
+      "gf": 47,
+      "ga": 58,
+      "gd": -11,
+      "points": 43,
+      "form": [
+        "L",
+        "L",
+        "W",
+        "L",
+        "D"
+      ]
+    },
+    {
+      "competitionId": "brasileirao",
       "position": 15,
+      "teamId": "gremio",
+      "played": 36,
+      "won": 10,
+      "drawn": 11,
+      "lost": 15,
+      "gf": 40,
+      "ga": 47,
+      "gd": -7,
+      "points": 41,
+      "form": [
+        "W",
+        "W",
+        "L",
+        "D",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "brasileirao",
+      "position": 16,
       "teamId": "mirassol",
       "played": 36,
       "won": 10,
@@ -8422,7 +8442,7 @@
     },
     {
       "competitionId": "brasileirao",
-      "position": 16,
+      "position": 17,
       "teamId": "corinthians",
       "played": 35,
       "won": 10,
@@ -8442,42 +8462,22 @@
     },
     {
       "competitionId": "brasileirao",
-      "position": 17,
-      "teamId": "internacional",
-      "played": 35,
-      "won": 9,
-      "drawn": 11,
-      "lost": 15,
-      "gf": 39,
-      "ga": 44,
-      "gd": -5,
-      "points": 38,
-      "form": [
-        "L",
-        "W",
-        "L",
-        "W",
-        "L"
-      ]
-    },
-    {
-      "competitionId": "brasileirao",
       "position": 18,
-      "teamId": "gremio",
-      "played": 35,
+      "teamId": "internacional",
+      "played": 36,
       "won": 9,
       "drawn": 11,
-      "lost": 15,
-      "gf": 38,
-      "ga": 47,
-      "gd": -9,
+      "lost": 16,
+      "gf": 41,
+      "ga": 49,
+      "gd": -8,
       "points": 38,
       "form": [
-        "L",
-        "W",
         "W",
         "L",
-        "D"
+        "W",
+        "L",
+        "L"
       ]
     },
     {
@@ -20942,7 +20942,7 @@
       "id": "espn-401841323",
       "competitionId": "brasileirao",
       "kickoffUtc": "2026-11-23T22:30:00Z",
-      "status": "LIVE",
+      "status": "FINISHED",
       "home": {
         "id": "internacional",
         "name": "Internacional"
@@ -20955,8 +20955,65 @@
       "source": "espn",
       "score": {
         "home": 2,
-        "away": 3
+        "away": 5
       },
+      "goals": [
+        {
+          "minute": "1'",
+          "side": "away",
+          "scorer": "Renê",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Diego Tarzia"
+        },
+        {
+          "minute": "19'",
+          "side": "away",
+          "scorer": "Diego Tarzia",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Renê"
+        },
+        {
+          "minute": "41'",
+          "side": "home",
+          "scorer": "Vitinho",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "57'",
+          "side": "away",
+          "scorer": "Ramon",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "70'",
+          "side": "home",
+          "scorer": "Alerrando",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Vitinho"
+        },
+        {
+          "minute": "87'",
+          "side": "away",
+          "scorer": "Gabriel Baralhas",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Renato Kayzer"
+        },
+        {
+          "minute": "90+2'",
+          "side": "away",
+          "scorer": "Renato Kayzer",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Marinho"
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "Canal 11"
@@ -20968,7 +21025,7 @@
       "id": "espn-401841326",
       "competitionId": "brasileirao",
       "kickoffUtc": "2026-11-23T23:00:00Z",
-      "status": "LIVE",
+      "status": "FINISHED",
       "home": {
         "id": "botafogo",
         "name": "Botafogo"
@@ -20980,9 +21037,27 @@
       "importance": 0,
       "source": "espn",
       "score": {
-        "home": 0,
+        "home": 1,
         "away": 1
       },
+      "goals": [
+        {
+          "minute": "28'",
+          "side": "away",
+          "scorer": "Pedro Lima",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Luciano"
+        },
+        {
+          "minute": "81'",
+          "side": "home",
+          "scorer": "Tiquinho Soares",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "Canal 11"
@@ -20994,7 +21069,7 @@
       "id": "espn-401841320",
       "competitionId": "brasileirao",
       "kickoffUtc": "2026-11-24T00:00:00Z",
-      "status": "LIVE",
+      "status": "FINISHED",
       "home": {
         "id": "santos",
         "name": "Santos"
@@ -21007,8 +21082,26 @@
       "source": "espn",
       "score": {
         "home": 0,
-        "away": 0
+        "away": 2
       },
+      "goals": [
+        {
+          "minute": "14'",
+          "side": "away",
+          "scorer": "Francis Amuzu",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Carlos Vinícius"
+        },
+        {
+          "minute": "77'",
+          "side": "away",
+          "scorer": "Martin Braithwaite",
+          "ownGoal": false,
+          "penalty": true
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "Canal 11"
@@ -25803,103 +25896,103 @@
     {
       "competitionId": "liga-portugal",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T00:13:28Z",
+      "lastSuccessUtc": "2026-11-24T07:59:25Z",
       "stale": false
     },
     {
       "competitionId": "premier-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T00:13:28Z",
+      "lastSuccessUtc": "2026-11-24T07:59:25Z",
       "stale": false
     },
     {
       "competitionId": "la-liga",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T00:13:28Z",
+      "lastSuccessUtc": "2026-11-24T07:59:25Z",
       "stale": false
     },
     {
       "competitionId": "serie-a",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T00:13:28Z",
+      "lastSuccessUtc": "2026-11-24T07:59:25Z",
       "stale": false
     },
     {
       "competitionId": "bundesliga",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T00:13:28Z",
+      "lastSuccessUtc": "2026-11-24T07:59:25Z",
       "stale": false
     },
     {
       "competitionId": "ligue-1",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T00:13:28Z",
+      "lastSuccessUtc": "2026-11-24T07:59:25Z",
       "stale": false
     },
     {
       "competitionId": "champions-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T00:13:28Z",
+      "lastSuccessUtc": "2026-11-24T07:59:25Z",
       "stale": false
     },
     {
       "competitionId": "europa-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T00:13:28Z",
+      "lastSuccessUtc": "2026-11-24T07:59:25Z",
       "stale": false
     },
     {
       "competitionId": "conference-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T00:13:28Z",
+      "lastSuccessUtc": "2026-11-24T07:59:25Z",
       "stale": false
     },
     {
       "competitionId": "eredivisie",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T00:13:28Z",
+      "lastSuccessUtc": "2026-11-24T07:59:25Z",
       "stale": false
     },
     {
       "competitionId": "scottish-premiership",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T00:13:28Z",
+      "lastSuccessUtc": "2026-11-24T07:59:25Z",
       "stale": false
     },
     {
       "competitionId": "belgian-pro-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T00:13:28Z",
+      "lastSuccessUtc": "2026-11-24T07:59:25Z",
       "stale": false
     },
     {
       "competitionId": "brasileirao",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T00:13:28Z",
+      "lastSuccessUtc": "2026-11-24T07:59:25Z",
       "stale": false
     },
     {
       "competitionId": "super-lig",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T00:13:28Z",
+      "lastSuccessUtc": "2026-11-24T07:59:25Z",
       "stale": false
     },
     {
       "competitionId": "greek-super-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T00:13:28Z",
+      "lastSuccessUtc": "2026-11-24T07:59:25Z",
       "stale": false
     },
     {
       "competitionId": "austrian-bundesliga",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T00:13:28Z",
+      "lastSuccessUtc": "2026-11-24T07:59:25Z",
       "stale": false
     },
     {
       "competitionId": "championship",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T00:13:28Z",
+      "lastSuccessUtc": "2026-11-24T07:59:25Z",
       "stale": false
     }
   ],
