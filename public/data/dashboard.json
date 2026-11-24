@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-11-23T23:06:44Z",
+  "generatedUtc": "2026-11-24T00:13:28Z",
   "competitions": [
     {
       "id": "liga-portugal",
@@ -20662,8 +20662,8 @@
       "importance": 0,
       "source": "espn",
       "score": {
-        "home": 0,
-        "away": 2
+        "home": 2,
+        "away": 3
       },
       "tvPt": {
         "channels": [
@@ -20689,7 +20689,7 @@
       "source": "espn",
       "score": {
         "home": 0,
-        "away": 0
+        "away": 1
       },
       "tvPt": {
         "channels": [
@@ -20702,7 +20702,7 @@
       "id": "espn-401841320",
       "competitionId": "brasileirao",
       "kickoffUtc": "2026-11-24T00:00:00Z",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "home": {
         "id": "santos",
         "name": "Santos"
@@ -20713,6 +20713,10 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
       "tvPt": {
         "channels": [
           "Canal 11"
@@ -25507,103 +25511,103 @@
     {
       "competitionId": "liga-portugal",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T23:06:44Z",
+      "lastSuccessUtc": "2026-11-24T00:13:28Z",
       "stale": false
     },
     {
       "competitionId": "premier-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T23:06:44Z",
+      "lastSuccessUtc": "2026-11-24T00:13:28Z",
       "stale": false
     },
     {
       "competitionId": "la-liga",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T23:06:44Z",
+      "lastSuccessUtc": "2026-11-24T00:13:28Z",
       "stale": false
     },
     {
       "competitionId": "serie-a",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T23:06:44Z",
+      "lastSuccessUtc": "2026-11-24T00:13:28Z",
       "stale": false
     },
     {
       "competitionId": "bundesliga",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T23:06:44Z",
+      "lastSuccessUtc": "2026-11-24T00:13:28Z",
       "stale": false
     },
     {
       "competitionId": "ligue-1",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T23:06:44Z",
+      "lastSuccessUtc": "2026-11-24T00:13:28Z",
       "stale": false
     },
     {
       "competitionId": "champions-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T23:06:44Z",
+      "lastSuccessUtc": "2026-11-24T00:13:28Z",
       "stale": false
     },
     {
       "competitionId": "europa-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T23:06:44Z",
+      "lastSuccessUtc": "2026-11-24T00:13:28Z",
       "stale": false
     },
     {
       "competitionId": "conference-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T23:06:44Z",
+      "lastSuccessUtc": "2026-11-24T00:13:28Z",
       "stale": false
     },
     {
       "competitionId": "eredivisie",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T23:06:44Z",
+      "lastSuccessUtc": "2026-11-24T00:13:28Z",
       "stale": false
     },
     {
       "competitionId": "scottish-premiership",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T23:06:44Z",
+      "lastSuccessUtc": "2026-11-24T00:13:28Z",
       "stale": false
     },
     {
       "competitionId": "belgian-pro-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T23:06:44Z",
+      "lastSuccessUtc": "2026-11-24T00:13:28Z",
       "stale": false
     },
     {
       "competitionId": "brasileirao",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T23:06:44Z",
+      "lastSuccessUtc": "2026-11-24T00:13:28Z",
       "stale": false
     },
     {
       "competitionId": "super-lig",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T23:06:44Z",
+      "lastSuccessUtc": "2026-11-24T00:13:28Z",
       "stale": false
     },
     {
       "competitionId": "greek-super-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T23:06:44Z",
+      "lastSuccessUtc": "2026-11-24T00:13:28Z",
       "stale": false
     },
     {
       "competitionId": "austrian-bundesliga",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T23:06:44Z",
+      "lastSuccessUtc": "2026-11-24T00:13:28Z",
       "stale": false
     },
     {
       "competitionId": "championship",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-23T23:06:44Z",
+      "lastSuccessUtc": "2026-11-24T00:13:28Z",
       "stale": false
     }
   ],
