@@ -2,9 +2,11 @@
 # what passes here passes without anything that only exists on one laptop.
 name: CI
 
+# Snapshot commits (data/ and public/data/ only) skip it: no code changed.
 on:
   push:
     branches: [main]
+    paths-ignore: ["data/**", "public/data/**"]
   pull_request:
 
 # A newer push to the same branch makes an older run's answer moot.

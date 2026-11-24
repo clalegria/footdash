@@ -22,9 +22,9 @@ Tiers live in `config/competitions.yaml`; this is what each tier shows.
   calendar year. Resolve the current season from the provider.
 
 ## Architecture
-- DECIDED: static snapshot site. GitHub Actions cron (`0 6,12,18,23 * * *` UTC) runs
-  `pnpm ingest` → `public/data/*.json` + `data/history/YYYY-MM-DD/*.json`, commits with
-  `data:`, and Cloudflare deploys it. Git is the database; a failed run leaves the last
+- DECIDED: static snapshot site. `.github/workflows/ingest.yml` runs a full `pnpm ingest`
+  daily and, hourly, only what `pnpm plan` finds due in the calendar → `public/data/*.json`,
+  commits with `data:` (not for timestamp-only changes), and Cloudflare deploys it. Git is the database; a failed run leaves the last
   good snapshot live.
 - DECIDED: the GitHub repo is private (snapshots republish third-party data). Deploys go
   through Cloudflare's Git integration: every push to `main` goes live, `data:` included.

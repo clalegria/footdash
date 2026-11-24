@@ -20,6 +20,7 @@
     "format": "biome check --write .",
     "probe": "tsx scripts/probe/index.ts",
     "ingest": "tsx scripts/ingest/index.ts",
+    "plan": "tsx scripts/schedule/index.ts",
     "tunnel": "tsx scripts/tunnel/index.ts"
   },
   "dependencies": {

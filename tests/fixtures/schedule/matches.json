@@ -1,0 +1,42 @@
+[
+  {
+    "id": "espn-1",
+    "competitionId": "premier-league",
+    "kickoffUtc": "2026-11-21T12:30:00Z",
+    "status": "SCHEDULED",
+    "home": { "id": "arsenal", "name": "Arsenal" },
+    "away": { "id": "chelsea", "name": "Chelsea" },
+    "importance": 0,
+    "source": "espn"
+  },
+  {
+    "id": "espn-2",
+    "competitionId": "premier-league",
+    "kickoffUtc": "2026-11-21T15:00:00Z",
+    "status": "SCHEDULED",
+    "home": { "id": "brentford", "name": "Brentford" },
+    "away": { "id": "everton", "name": "Everton" },
+    "importance": 0,
+    "source": "espn"
+  },
+  {
+    "id": "espn-3",
+    "competitionId": "primeira-liga",
+    "kickoffUtc": "2026-11-21T18:00:00Z",
+    "status": "SCHEDULED",
+    "home": { "id": "fc-porto", "name": "FC Porto" },
+    "away": { "id": "braga", "name": "Braga" },
+    "importance": 0,
+    "source": "espn"
+  },
+  {
+    "id": "espn-4",
+    "competitionId": "serie-a",
+    "kickoffUtc": "2026-11-21T18:00:00Z",
+    "status": "SCHEDULED",
+    "home": { "id": "arsenal", "name": "Arsenal" },
+    "away": { "id": "genoa", "name": "Genoa" },
+    "importance": 0,
+    "source": "espn"
+  }
+]
