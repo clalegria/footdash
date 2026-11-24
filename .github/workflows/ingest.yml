@@ -2,6 +2,8 @@
 # says what is due (a competition whose match should have ended, or a favourite/follow
 # match still without highlights); nothing due = a one-minute run with no commit.
 # Once a day, a full ingest. Each `data:` commit makes Cloudflare redeploy the site.
+# GitHub's cron can run late or skip a slot; if no `schedule` run shows up for hours,
+# a push that touches this file makes GitHub read the schedule again.
 name: Ingest
 
 on:
