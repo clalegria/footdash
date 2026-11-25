@@ -118,7 +118,8 @@ function MatchLine({
   const classes = ["m"];
   if (!showLeft) classes.push("notime");
   if (match.status === "FINISHED") classes.push("done");
-  if (match.status === "LIVE") classes.push("live");
+  // On a past day the status column is hidden, so the live layout (an extra column) must not apply.
+  if (match.status === "LIVE" && showLeft) classes.push("live");
   if (isOff) classes.push("off");
   if (competition?.tier === "B") classes.push("b");
   classes.push(`i${matchInterest(match, lookups.main, lookups.secondary)}`);
