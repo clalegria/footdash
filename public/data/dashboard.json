@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-11-25T16:02:34Z",
+  "generatedUtc": "2026-11-25T23:07:03Z",
   "competitions": [
     {
       "id": "liga-portugal",
@@ -1279,6 +1279,15 @@
       "country": "tr"
     },
     {
+      "id": "fenerbahce",
+      "name": "Fenerbahce",
+      "shortName": "Fenerbahce",
+      "abbreviation": "FEN",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
+      "country": "tr"
+    },
+    {
       "id": "bodo-glimt",
       "name": "Bodo/Glimt",
       "shortName": "Bodo/Glimt",
@@ -1295,15 +1304,6 @@
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/4411.png",
       "country": "at"
-    },
-    {
-      "id": "fenerbahce",
-      "name": "Fenerbahce",
-      "shortName": "Fenerbahce",
-      "abbreviation": "FEN",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
-      "country": "tr"
     },
     {
       "id": "shakhtar-donetsk",
@@ -1333,15 +1333,6 @@
       "country": "nl"
     },
     {
-      "id": "sabah-fk",
-      "name": "Sabah FK",
-      "shortName": "Sabah",
-      "abbreviation": "SAB",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
-      "country": "az"
-    },
-    {
       "id": "aek-athens",
       "name": "AEK Athens",
       "shortName": "AEK Athens",
@@ -1358,6 +1349,15 @@
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
       "country": "nl"
+    },
+    {
+      "id": "sabah-fk",
+      "name": "Sabah FK",
+      "shortName": "Sabah",
+      "abbreviation": "SAB",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
+      "country": "az"
     },
     {
       "id": "slavia-prague",
@@ -2656,21 +2656,21 @@
       "country": "gb-eng"
     },
     {
-      "id": "wolverhampton-wanderers",
-      "name": "Wolverhampton Wanderers",
-      "shortName": "Wolves",
-      "abbreviation": "WOL",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/380.png",
-      "country": "gb-eng"
-    },
-    {
       "id": "stoke-city",
       "name": "Stoke City",
       "shortName": "Stoke",
       "abbreviation": "STK",
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/336.png",
+      "country": "gb-eng"
+    },
+    {
+      "id": "wolverhampton-wanderers",
+      "name": "Wolverhampton Wanderers",
+      "shortName": "Wolves",
+      "abbreviation": "WOL",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/380.png",
       "country": "gb-eng"
     },
     {
@@ -2746,21 +2746,21 @@
       "country": "gb-eng"
     },
     {
-      "id": "west-ham-united",
-      "name": "West Ham United",
-      "shortName": "West Ham",
-      "abbreviation": "WHU",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
-      "country": "gb-eng"
-    },
-    {
       "id": "blackburn-rovers",
       "name": "Blackburn Rovers",
       "shortName": "Blackburn",
       "abbreviation": "BLK",
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/365.png",
+      "country": "gb-eng"
+    },
+    {
+      "id": "west-ham-united",
+      "name": "West Ham United",
+      "shortName": "West Ham",
+      "abbreviation": "WHU",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
       "country": "gb-eng"
     },
     {
@@ -5168,19 +5168,20 @@
       "competitionId": "champions-league",
       "position": 2,
       "teamId": "paris-saint-germain",
-      "played": 4,
+      "played": 5,
       "won": 4,
-      "drawn": 0,
+      "drawn": 1,
       "lost": 0,
-      "gf": 20,
-      "ga": 5,
+      "gf": 22,
+      "ga": 7,
       "gd": 15,
-      "points": 12,
+      "points": 13,
       "form": [
         "W",
         "W",
         "W",
-        "W"
+        "W",
+        "D"
       ]
     },
     {
@@ -5206,6 +5207,46 @@
     {
       "competitionId": "champions-league",
       "position": 4,
+      "teamId": "fc-barcelona",
+      "played": 5,
+      "won": 4,
+      "drawn": 0,
+      "lost": 1,
+      "gf": 18,
+      "ga": 7,
+      "gd": 11,
+      "points": 12,
+      "form": [
+        "W",
+        "W",
+        "L",
+        "W",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "champions-league",
+      "position": 5,
+      "teamId": "liverpool",
+      "played": 5,
+      "won": 4,
+      "drawn": 0,
+      "lost": 1,
+      "gf": 17,
+      "ga": 10,
+      "gd": 7,
+      "points": 12,
+      "form": [
+        "W",
+        "W",
+        "W",
+        "L",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "champions-league",
+      "position": 6,
       "teamId": "real-betis",
       "played": 5,
       "won": 4,
@@ -5225,7 +5266,7 @@
     },
     {
       "competitionId": "champions-league",
-      "position": 5,
+      "position": 7,
       "teamId": "arsenal",
       "played": 5,
       "won": 3,
@@ -5245,7 +5286,7 @@
     },
     {
       "competitionId": "champions-league",
-      "position": 6,
+      "position": 8,
       "teamId": "manchester-city",
       "played": 5,
       "won": 3,
@@ -5265,7 +5306,27 @@
     },
     {
       "competitionId": "champions-league",
-      "position": 7,
+      "position": 9,
+      "teamId": "sporting-cp",
+      "played": 5,
+      "won": 3,
+      "drawn": 1,
+      "lost": 1,
+      "gf": 10,
+      "ga": 6,
+      "gd": 4,
+      "points": 10,
+      "form": [
+        "W",
+        "W",
+        "L",
+        "W",
+        "D"
+      ]
+    },
+    {
+      "competitionId": "champions-league",
+      "position": 10,
       "teamId": "borussia-dortmund",
       "played": 5,
       "won": 3,
@@ -5285,26 +5346,7 @@
     },
     {
       "competitionId": "champions-league",
-      "position": 8,
-      "teamId": "fc-barcelona",
-      "played": 4,
-      "won": 3,
-      "drawn": 0,
-      "lost": 1,
-      "gf": 14,
-      "ga": 6,
-      "gd": 8,
-      "points": 9,
-      "form": [
-        "W",
-        "W",
-        "L",
-        "W"
-      ]
-    },
-    {
-      "competitionId": "champions-league",
-      "position": 9,
+      "position": 11,
       "teamId": "aston-villa",
       "played": 5,
       "won": 3,
@@ -5324,17 +5366,38 @@
     },
     {
       "competitionId": "champions-league",
-      "position": 10,
-      "teamId": "liverpool",
-      "played": 4,
+      "position": 12,
+      "teamId": "internazionale",
+      "played": 5,
       "won": 3,
       "drawn": 0,
-      "lost": 1,
-      "gf": 14,
-      "ga": 10,
+      "lost": 2,
+      "gf": 10,
+      "ga": 6,
       "gd": 4,
       "points": 9,
       "form": [
+        "L",
+        "L",
+        "W",
+        "W",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "champions-league",
+      "position": 13,
+      "teamId": "club-brugge",
+      "played": 5,
+      "won": 3,
+      "drawn": 0,
+      "lost": 2,
+      "gf": 11,
+      "ga": 10,
+      "gd": 1,
+      "points": 9,
+      "form": [
+        "L",
         "W",
         "W",
         "W",
@@ -5343,45 +5406,7 @@
     },
     {
       "competitionId": "champions-league",
-      "position": 11,
-      "teamId": "club-brugge",
-      "played": 4,
-      "won": 3,
-      "drawn": 0,
-      "lost": 1,
-      "gf": 11,
-      "ga": 7,
-      "gd": 4,
-      "points": 9,
-      "form": [
-        "L",
-        "W",
-        "W",
-        "W"
-      ]
-    },
-    {
-      "competitionId": "champions-league",
-      "position": 12,
-      "teamId": "sporting-cp",
-      "played": 4,
-      "won": 3,
-      "drawn": 0,
-      "lost": 1,
-      "gf": 8,
-      "ga": 4,
-      "gd": 4,
-      "points": 9,
-      "form": [
-        "W",
-        "W",
-        "L",
-        "W"
-      ]
-    },
-    {
-      "competitionId": "champions-league",
-      "position": 13,
+      "position": 14,
       "teamId": "galatasaray",
       "played": 5,
       "won": 3,
@@ -5401,45 +5426,107 @@
     },
     {
       "competitionId": "champions-league",
-      "position": 14,
+      "position": 15,
       "teamId": "bayern-munich",
-      "played": 4,
+      "played": 5,
       "won": 2,
       "drawn": 2,
-      "lost": 0,
-      "gf": 12,
-      "ga": 5,
-      "gd": 7,
+      "lost": 1,
+      "gf": 13,
+      "ga": 7,
+      "gd": 6,
       "points": 8,
       "form": [
         "W",
         "D",
         "D",
-        "W"
-      ]
-    },
-    {
-      "competitionId": "champions-league",
-      "position": 15,
-      "teamId": "vfb-stuttgart",
-      "played": 4,
-      "won": 2,
-      "drawn": 1,
-      "lost": 1,
-      "gf": 7,
-      "ga": 4,
-      "gd": 3,
-      "points": 7,
-      "form": [
         "W",
-        "W",
-        "D",
         "L"
       ]
     },
     {
       "competitionId": "champions-league",
       "position": 16,
+      "teamId": "fenerbahce",
+      "played": 5,
+      "won": 2,
+      "drawn": 2,
+      "lost": 1,
+      "gf": 7,
+      "ga": 11,
+      "gd": -4,
+      "points": 8,
+      "form": [
+        "D",
+        "L",
+        "D",
+        "W",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "champions-league",
+      "position": 17,
+      "teamId": "vfb-stuttgart",
+      "played": 5,
+      "won": 2,
+      "drawn": 1,
+      "lost": 2,
+      "gf": 7,
+      "ga": 6,
+      "gd": 1,
+      "points": 7,
+      "form": [
+        "W",
+        "W",
+        "D",
+        "L",
+        "L"
+      ]
+    },
+    {
+      "competitionId": "champions-league",
+      "position": 18,
+      "teamId": "atletico-madrid",
+      "played": 5,
+      "won": 2,
+      "drawn": 1,
+      "lost": 2,
+      "gf": 6,
+      "ga": 5,
+      "gd": 1,
+      "points": 7,
+      "form": [
+        "L",
+        "W",
+        "D",
+        "L",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "champions-league",
+      "position": 19,
+      "teamId": "manchester-united",
+      "played": 5,
+      "won": 2,
+      "drawn": 1,
+      "lost": 2,
+      "gf": 10,
+      "ga": 10,
+      "gd": 0,
+      "points": 7,
+      "form": [
+        "W",
+        "L",
+        "L",
+        "W",
+        "D"
+      ]
+    },
+    {
+      "competitionId": "champions-league",
+      "position": 20,
       "teamId": "bodo-glimt",
       "played": 5,
       "won": 2,
@@ -5459,26 +5546,7 @@
     },
     {
       "competitionId": "champions-league",
-      "position": 17,
-      "teamId": "internazionale",
-      "played": 4,
-      "won": 2,
-      "drawn": 0,
-      "lost": 2,
-      "gf": 8,
-      "ga": 6,
-      "gd": 2,
-      "points": 6,
-      "form": [
-        "L",
-        "L",
-        "W",
-        "W"
-      ]
-    },
-    {
-      "competitionId": "champions-league",
-      "position": 18,
+      "position": 21,
       "teamId": "lask-linz",
       "played": 5,
       "won": 2,
@@ -5498,26 +5566,7 @@
     },
     {
       "competitionId": "champions-league",
-      "position": 19,
-      "teamId": "manchester-united",
-      "played": 4,
-      "won": 2,
-      "drawn": 0,
-      "lost": 2,
-      "gf": 8,
-      "ga": 8,
-      "gd": 0,
-      "points": 6,
-      "form": [
-        "W",
-        "L",
-        "L",
-        "W"
-      ]
-    },
-    {
-      "competitionId": "champions-league",
-      "position": 20,
+      "position": 22,
       "teamId": "fc-porto",
       "played": 5,
       "won": 2,
@@ -5537,7 +5586,7 @@
     },
     {
       "competitionId": "champions-league",
-      "position": 21,
+      "position": 23,
       "teamId": "rb-leipzig",
       "played": 5,
       "won": 2,
@@ -5557,102 +5606,87 @@
     },
     {
       "competitionId": "champions-league",
-      "position": 22,
-      "teamId": "fenerbahce",
-      "played": 4,
-      "won": 1,
-      "drawn": 2,
-      "lost": 1,
-      "gf": 6,
-      "ga": 11,
-      "gd": -5,
-      "points": 5,
-      "form": [
-        "D",
-        "L",
-        "D",
-        "W"
-      ]
-    },
-    {
-      "competitionId": "champions-league",
-      "position": 23,
-      "teamId": "as-roma",
-      "played": 4,
-      "won": 1,
-      "drawn": 1,
-      "lost": 2,
-      "gf": 10,
-      "ga": 8,
-      "gd": 2,
-      "points": 4,
-      "form": [
-        "D",
-        "L",
-        "W",
-        "L"
-      ]
-    },
-    {
-      "competitionId": "champions-league",
       "position": 24,
-      "teamId": "shakhtar-donetsk",
-      "played": 4,
-      "won": 1,
-      "drawn": 1,
-      "lost": 2,
-      "gf": 4,
-      "ga": 4,
-      "gd": 0,
-      "points": 4,
+      "teamId": "villarreal",
+      "played": 5,
+      "won": 2,
+      "drawn": 0,
+      "lost": 3,
+      "gf": 9,
+      "ga": 14,
+      "gd": -5,
+      "points": 6,
       "form": [
-        "D",
+        "L",
         "W",
         "L",
-        "L"
+        "L",
+        "W"
       ]
     },
     {
       "competitionId": "champions-league",
       "position": 25,
-      "teamId": "viking-fk",
-      "played": 4,
+      "teamId": "as-roma",
+      "played": 5,
       "won": 1,
-      "drawn": 1,
+      "drawn": 2,
       "lost": 2,
-      "gf": 9,
+      "gf": 12,
       "ga": 10,
-      "gd": -1,
-      "points": 4,
+      "gd": 2,
+      "points": 5,
       "form": [
-        "L",
         "D",
         "L",
-        "W"
+        "W",
+        "L",
+        "D"
       ]
     },
     {
       "competitionId": "champions-league",
       "position": 26,
-      "teamId": "atletico-madrid",
-      "played": 4,
+      "teamId": "shakhtar-donetsk",
+      "played": 5,
       "won": 1,
       "drawn": 1,
-      "lost": 2,
+      "lost": 3,
       "gf": 4,
       "ga": 5,
       "gd": -1,
       "points": 4,
       "form": [
-        "L",
-        "W",
         "D",
+        "W",
+        "L",
+        "L",
         "L"
       ]
     },
     {
       "competitionId": "champions-league",
       "position": 27,
+      "teamId": "viking-fk",
+      "played": 5,
+      "won": 1,
+      "drawn": 1,
+      "lost": 3,
+      "gf": 9,
+      "ga": 12,
+      "gd": -3,
+      "points": 4,
+      "form": [
+        "L",
+        "D",
+        "L",
+        "W",
+        "L"
+      ]
+    },
+    {
+      "competitionId": "champions-league",
+      "position": 28,
       "teamId": "napoli",
       "played": 5,
       "won": 1,
@@ -5672,7 +5706,27 @@
     },
     {
       "competitionId": "champions-league",
-      "position": 28,
+      "position": 29,
+      "teamId": "lille",
+      "played": 5,
+      "won": 1,
+      "drawn": 1,
+      "lost": 3,
+      "gf": 6,
+      "ga": 11,
+      "gd": -5,
+      "points": 4,
+      "form": [
+        "L",
+        "L",
+        "L",
+        "D",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "champions-league",
+      "position": 30,
       "teamId": "psv-eindhoven",
       "played": 5,
       "won": 1,
@@ -5684,44 +5738,6 @@
       "points": 4,
       "form": [
         "D",
-        "L",
-        "W",
-        "L",
-        "L"
-      ]
-    },
-    {
-      "competitionId": "champions-league",
-      "position": 29,
-      "teamId": "villarreal",
-      "played": 4,
-      "won": 1,
-      "drawn": 0,
-      "lost": 3,
-      "gf": 8,
-      "ga": 14,
-      "gd": -6,
-      "points": 3,
-      "form": [
-        "L",
-        "W",
-        "L",
-        "L"
-      ]
-    },
-    {
-      "competitionId": "champions-league",
-      "position": 30,
-      "teamId": "sabah-fk",
-      "played": 4,
-      "won": 1,
-      "drawn": 0,
-      "lost": 3,
-      "gf": 4,
-      "ga": 10,
-      "gd": -6,
-      "points": 3,
-      "form": [
         "L",
         "W",
         "L",
@@ -5771,6 +5787,26 @@
     {
       "competitionId": "champions-league",
       "position": 33,
+      "teamId": "sabah-fk",
+      "played": 5,
+      "won": 1,
+      "drawn": 0,
+      "lost": 4,
+      "gf": 5,
+      "ga": 14,
+      "gd": -9,
+      "points": 3,
+      "form": [
+        "L",
+        "W",
+        "L",
+        "L",
+        "L"
+      ]
+    },
+    {
+      "competitionId": "champions-league",
+      "position": 34,
       "teamId": "lens",
       "played": 5,
       "won": 1,
@@ -5790,40 +5826,22 @@
     },
     {
       "competitionId": "champions-league",
-      "position": 34,
+      "position": 35,
       "teamId": "slavia-prague",
-      "played": 4,
+      "played": 5,
       "won": 0,
       "drawn": 1,
-      "lost": 3,
+      "lost": 4,
       "gf": 5,
-      "ga": 9,
-      "gd": -4,
+      "ga": 10,
+      "gd": -5,
       "points": 1,
       "form": [
         "L",
         "L",
         "D",
+        "L",
         "L"
-      ]
-    },
-    {
-      "competitionId": "champions-league",
-      "position": 35,
-      "teamId": "lille",
-      "played": 4,
-      "won": 0,
-      "drawn": 1,
-      "lost": 3,
-      "gf": 4,
-      "ga": 10,
-      "gd": -6,
-      "points": 1,
-      "form": [
-        "L",
-        "L",
-        "L",
-        "D"
       ]
     },
     {
@@ -9441,6 +9459,26 @@
     {
       "competitionId": "championship",
       "position": 2,
+      "teamId": "stoke-city",
+      "played": 17,
+      "won": 11,
+      "drawn": 2,
+      "lost": 4,
+      "gf": 27,
+      "ga": 19,
+      "gd": 8,
+      "points": 35,
+      "form": [
+        "W",
+        "W",
+        "W",
+        "W",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "championship",
+      "position": 3,
       "teamId": "wolverhampton-wanderers",
       "played": 17,
       "won": 10,
@@ -9460,62 +9498,42 @@
     },
     {
       "competitionId": "championship",
-      "position": 3,
-      "teamId": "stoke-city",
-      "played": 16,
-      "won": 10,
-      "drawn": 2,
-      "lost": 4,
-      "gf": 25,
-      "ga": 18,
-      "gd": 7,
-      "points": 32,
-      "form": [
-        "D",
-        "W",
-        "W",
-        "W",
-        "W"
-      ]
-    },
-    {
-      "competitionId": "championship",
       "position": 4,
       "teamId": "birmingham-city",
-      "played": 16,
-      "won": 8,
+      "played": 17,
+      "won": 9,
       "drawn": 5,
       "lost": 3,
-      "gf": 28,
+      "gf": 30,
       "ga": 15,
-      "gd": 13,
-      "points": 29,
+      "gd": 15,
+      "points": 32,
       "form": [
+        "W",
+        "W",
+        "W",
         "L",
-        "W",
-        "W",
-        "W",
-        "L"
+        "W"
       ]
     },
     {
       "competitionId": "championship",
       "position": 5,
       "teamId": "west-bromwich-albion",
-      "played": 16,
-      "won": 8,
+      "played": 17,
+      "won": 9,
       "drawn": 5,
       "lost": 3,
-      "gf": 25,
-      "ga": 17,
-      "gd": 8,
-      "points": 29,
+      "gf": 28,
+      "ga": 18,
+      "gd": 10,
+      "points": 32,
       "form": [
-        "D",
         "W",
         "D",
         "W",
-        "D"
+        "D",
+        "W"
       ]
     },
     {
@@ -9641,6 +9659,26 @@
     {
       "competitionId": "championship",
       "position": 12,
+      "teamId": "blackburn-rovers",
+      "played": 17,
+      "won": 7,
+      "drawn": 4,
+      "lost": 6,
+      "gf": 25,
+      "ga": 25,
+      "gd": 0,
+      "points": 25,
+      "form": [
+        "L",
+        "L",
+        "W",
+        "D",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "championship",
+      "position": 13,
       "teamId": "west-ham-united",
       "played": 17,
       "won": 6,
@@ -9656,26 +9694,6 @@
         "L",
         "D",
         "L"
-      ]
-    },
-    {
-      "competitionId": "championship",
-      "position": 13,
-      "teamId": "blackburn-rovers",
-      "played": 16,
-      "won": 6,
-      "drawn": 4,
-      "lost": 6,
-      "gf": 24,
-      "ga": 25,
-      "gd": -1,
-      "points": 22,
-      "form": [
-        "W",
-        "L",
-        "L",
-        "W",
-        "D"
       ]
     },
     {
@@ -9762,17 +9780,17 @@
       "competitionId": "championship",
       "position": 18,
       "teamId": "millwall",
-      "played": 16,
+      "played": 17,
       "won": 5,
       "drawn": 3,
-      "lost": 8,
-      "gf": 23,
-      "ga": 28,
-      "gd": -5,
+      "lost": 9,
+      "gf": 24,
+      "ga": 30,
+      "gd": -6,
       "points": 18,
       "form": [
-        "L",
         "W",
+        "L",
         "L",
         "L",
         "L"
@@ -9782,39 +9800,39 @@
       "competitionId": "championship",
       "position": 19,
       "teamId": "bolton-wanderers",
-      "played": 16,
+      "played": 17,
       "won": 5,
       "drawn": 3,
-      "lost": 8,
-      "gf": 21,
-      "ga": 30,
-      "gd": -9,
+      "lost": 9,
+      "gf": 22,
+      "ga": 33,
+      "gd": -11,
       "points": 18,
       "form": [
         "L",
-        "L",
         "W",
         "L",
-        "D"
+        "D",
+        "L"
       ]
     },
     {
       "competitionId": "championship",
       "position": 20,
       "teamId": "watford",
-      "played": 16,
+      "played": 17,
       "won": 4,
       "drawn": 3,
-      "lost": 9,
+      "lost": 10,
       "gf": 13,
-      "ga": 27,
-      "gd": -14,
+      "ga": 28,
+      "gd": -15,
       "points": 15,
       "form": [
         "L",
-        "L",
         "W",
         "D",
+        "L",
         "L"
       ]
     },
@@ -9862,20 +9880,20 @@
       "competitionId": "championship",
       "position": 23,
       "teamId": "burnley",
-      "played": 16,
+      "played": 17,
       "won": 1,
       "drawn": 8,
-      "lost": 7,
+      "lost": 8,
       "gf": 24,
-      "ga": 33,
-      "gd": -9,
+      "ga": 35,
+      "gd": -11,
       "points": 11,
       "form": [
-        "L",
         "D",
         "D",
         "L",
-        "D"
+        "D",
+        "L"
       ]
     },
     {
@@ -16773,7 +16791,7 @@
       "id": "espn-401915378",
       "competitionId": "champions-league",
       "kickoffUtc": "2026-11-25T17:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "sabah-fk",
         "name": "Sabah FK"
@@ -16784,6 +16802,50 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 1,
+        "away": 4
+      },
+      "goals": [
+        {
+          "minute": "31'",
+          "side": "away",
+          "scorer": "Anthony Gordon",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "51'",
+          "side": "away",
+          "scorer": "Anthony Gordon",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "55'",
+          "side": "away",
+          "scorer": "Karim Adeyemi",
+          "assist": "Alejandro Balde",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "60'",
+          "side": "away",
+          "scorer": "Gabriel Jesus",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "63'",
+          "side": "home",
+          "scorer": "Joy-Lance Mickels",
+          "assist": "Christian Nwachukwu",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "Sport TV",
@@ -16820,7 +16882,7 @@
       "id": "espn-401915293",
       "competitionId": "champions-league",
       "kickoffUtc": "2026-11-25T17:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "slavia-prague",
         "name": "Slavia Prague"
@@ -16831,6 +16893,21 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "goals": [
+        {
+          "minute": "62'",
+          "side": "away",
+          "scorer": "Tajon Buchanan",
+          "assist": "Ayoze Pérez",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "Sport TV",
@@ -16867,7 +16944,7 @@
       "id": "espn-401915291",
       "competitionId": "champions-league",
       "kickoffUtc": "2026-11-25T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "atletico-madrid",
         "name": "Atlético Madrid"
@@ -16878,6 +16955,28 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "goals": [
+        {
+          "minute": "19'",
+          "side": "home",
+          "scorer": "Alexander Sørloth",
+          "assist": "Alejandro Grimaldo",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "24'",
+          "side": "home",
+          "scorer": "Julián Álvarez",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "Sport TV",
@@ -16914,7 +17013,7 @@
       "id": "espn-401915292",
       "competitionId": "champions-league",
       "kickoffUtc": "2026-11-25T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "club-brugge",
         "name": "Club Brugge"
@@ -16925,6 +17024,37 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 0,
+        "away": 3
+      },
+      "goals": [
+        {
+          "minute": "13'",
+          "side": "away",
+          "scorer": "Alexander Isak",
+          "assist": "Dominik Szoboszlai",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "79'",
+          "side": "away",
+          "scorer": "Florian Wirtz",
+          "assist": "Rio Ngumoha",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "82'",
+          "side": "away",
+          "scorer": "Alexander Isak",
+          "assist": "Alisson Becker",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "Sport TV",
@@ -16955,13 +17085,18 @@
           ],
           "confidence": "confirmed"
         }
-      ]
+      ],
+      "highlight": {
+        "url": "https://www.youtube.com/watch?v=N1i_tmgprw8",
+        "title": "Resumo | Club Brugge 0-3 Liverpool | Champions League 26/27",
+        "channel": "DAZN Portugal"
+      }
     },
     {
       "id": "espn-401915376",
       "competitionId": "champions-league",
       "kickoffUtc": "2026-11-25T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "internazionale",
         "name": "Internazionale"
@@ -16972,6 +17107,28 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "goals": [
+        {
+          "minute": "57'",
+          "side": "home",
+          "scorer": "Petar Sucic",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "minute": "74'",
+          "side": "home",
+          "scorer": "Lautaro Martínez",
+          "assist": "Federico Dimarco",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "Sport TV",
@@ -17002,13 +17159,18 @@
           ],
           "confidence": "confirmed"
         }
-      ]
+      ],
+      "highlight": {
+        "url": "https://www.youtube.com/watch?v=ogl9_8gKoO4",
+        "title": "Resumo | Inter 2-0 Stuttgart | Champions League 26/27",
+        "channel": "DAZN Portugal"
+      }
     },
     {
       "id": "espn-401915377",
       "competitionId": "champions-league",
       "kickoffUtc": "2026-11-25T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "lille",
         "name": "Lille"
@@ -17019,6 +17181,36 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "goals": [
+        {
+          "minute": "15'",
+          "side": "away",
+          "scorer": "Dayot Upamecano",
+          "assist": "Tom Bischof",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "62'",
+          "side": "home",
+          "scorer": "Ayase Ueda",
+          "assist": "Nathan Ngoy",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "65'",
+          "side": "home",
+          "scorer": "Aleksandar Pavlovic",
+          "ownGoal": true,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "Sport TV",
@@ -17049,13 +17241,18 @@
           ],
           "confidence": "confirmed"
         }
-      ]
+      ],
+      "highlight": {
+        "url": "https://www.youtube.com/watch?v=tLwOvjbpdAM",
+        "title": "Resumo | Lille 2-1 Bayern | Champions League 26/27",
+        "channel": "DAZN Portugal"
+      }
     },
     {
       "id": "espn-401915374",
       "competitionId": "champions-league",
       "kickoffUtc": "2026-11-25T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "paris-saint-germain",
         "name": "Paris Saint-Germain"
@@ -17066,6 +17263,43 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "goals": [
+        {
+          "minute": "5'",
+          "side": "away",
+          "scorer": "Mario Hermoso",
+          "assist": "Matìas Soulè",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "31'",
+          "side": "home",
+          "scorer": "Illia Zabarnyi",
+          "assist": "Senny Mayulu",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "62'",
+          "side": "home",
+          "scorer": "Ousmane Dembélé",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "minute": "78'",
+          "side": "away",
+          "scorer": "Donyell Malen",
+          "ownGoal": false,
+          "penalty": true
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "Sport TV",
@@ -17096,13 +17330,18 @@
           ],
           "confidence": "confirmed"
         }
-      ]
+      ],
+      "highlight": {
+        "url": "https://www.youtube.com/watch?v=xyHgmA1ghhI",
+        "title": "Resumo | PSG 2-2 Roma | Champions League 26/27",
+        "channel": "DAZN Portugal"
+      }
     },
     {
       "id": "espn-401915375",
       "competitionId": "champions-league",
       "kickoffUtc": "2026-11-25T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "shakhtar-donetsk",
         "name": "Shakhtar Donetsk"
@@ -17113,6 +17352,20 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "goals": [
+        {
+          "minute": "56'",
+          "side": "away",
+          "scorer": "Vedat Muriqi",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "Sport TV",
@@ -17143,13 +17396,18 @@
           ],
           "confidence": "confirmed"
         }
-      ]
+      ],
+      "highlight": {
+        "url": "https://www.youtube.com/watch?v=ZjxSrApruYg",
+        "title": "Resumo | Shakhtar 0-1 Fenerbahce | Champions League 26/27",
+        "channel": "DAZN Portugal"
+      }
     },
     {
       "id": "espn-401915373",
       "competitionId": "champions-league",
       "kickoffUtc": "2026-11-25T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "sporting-cp",
         "name": "Sporting CP"
@@ -17160,6 +17418,42 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "goals": [
+        {
+          "minute": "33'",
+          "side": "home",
+          "scorer": "Luis Suárez",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "minute": "48'",
+          "side": "away",
+          "scorer": "Bruno Fernandes",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "minute": "50'",
+          "side": "away",
+          "scorer": "Bruno Fernandes",
+          "assist": "Amad Diallo",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "80'",
+          "side": "home",
+          "scorer": "Luis Suárez",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "Sport TV",
@@ -17190,7 +17484,12 @@
           ],
           "confidence": "confirmed"
         }
-      ]
+      ],
+      "highlight": {
+        "url": "https://www.youtube.com/watch?v=2by2rdG75HY",
+        "title": "Resumo | Sporting CP 2-2 Man United | Champions League 26/27",
+        "channel": "DAZN Portugal"
+      }
     },
     {
       "id": "espn-401915506",
@@ -24459,7 +24758,7 @@
       "id": "espn-401880140",
       "competitionId": "championship",
       "kickoffUtc": "2026-11-25T19:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "bolton-wanderers",
         "name": "Bolton Wanderers"
@@ -24470,6 +24769,42 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 1,
+        "away": 3
+      },
+      "goals": [
+        {
+          "minute": "21'",
+          "side": "away",
+          "scorer": "Aune Heggebo",
+          "assist": "Callum Styles",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "63'",
+          "side": "home",
+          "scorer": "Ruben Rodrigues",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "minute": "75'",
+          "side": "away",
+          "scorer": "Felix Horn Myhre",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "83'",
+          "side": "away",
+          "scorer": "Aune Heggebo",
+          "ownGoal": false,
+          "penalty": true
+        }
+      ],
+      "goalDetail": "full",
       "tvAbroad": [
         {
           "country": "gb",
@@ -24484,7 +24819,7 @@
       "id": "espn-401880139",
       "competitionId": "championship",
       "kickoffUtc": "2026-11-25T19:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "burnley",
         "name": "Burnley"
@@ -24495,6 +24830,28 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "goals": [
+        {
+          "minute": "7'",
+          "side": "away",
+          "scorer": "August Priske",
+          "assist": "Jay Stansfield",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "52'",
+          "side": "away",
+          "scorer": "Jaydon Banel",
+          "ownGoal": true,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvAbroad": [
         {
           "country": "gb",
@@ -24516,7 +24873,7 @@
       "id": "espn-401880137",
       "competitionId": "championship",
       "kickoffUtc": "2026-11-25T19:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "watford",
         "name": "Watford"
@@ -24527,6 +24884,20 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "goals": [
+        {
+          "minute": "57'",
+          "side": "away",
+          "scorer": "Todd Cantwell",
+          "ownGoal": false,
+          "penalty": true
+        }
+      ],
+      "goalDetail": "full",
       "tvAbroad": [
         {
           "country": "gb",
@@ -24541,7 +24912,7 @@
       "id": "espn-401880138",
       "competitionId": "championship",
       "kickoffUtc": "2026-11-25T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "stoke-city",
         "name": "Stoke City"
@@ -24552,6 +24923,37 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "goals": [
+        {
+          "minute": "13'",
+          "side": "home",
+          "scorer": "George Hirst",
+          "assist": "Jack McGlynn",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "40'",
+          "side": "home",
+          "scorer": "George Hirst",
+          "assist": "Million Manhoef",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "81'",
+          "side": "away",
+          "scorer": "Mark Sykes",
+          "assist": "Jake Cooper",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvAbroad": [
         {
           "country": "gb",
@@ -26787,7 +27189,7 @@
     {
       "competitionId": "champions-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-25T16:02:34Z",
+      "lastSuccessUtc": "2026-11-25T23:07:03Z",
       "stale": false
     },
     {
@@ -26847,7 +27249,7 @@
     {
       "competitionId": "championship",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-25T16:02:34Z",
+      "lastSuccessUtc": "2026-11-25T23:07:03Z",
       "stale": false
     }
   ],
