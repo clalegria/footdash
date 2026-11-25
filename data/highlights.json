@@ -2,51 +2,69 @@
   "channels": [
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-11-25T14:16:18.066Z",
+      "lastSuccessUtc": "2026-11-25T16:02:34.179Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-11-25T14:16:18.066Z",
+      "lastSuccessUtc": "2026-11-25T16:02:34.179Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-11-25T14:16:18.066Z",
+      "lastSuccessUtc": "2026-11-25T16:02:34.179Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-11-25T14:16:18.066Z",
+      "lastSuccessUtc": "2026-11-25T16:02:34.179Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-11-25T14:16:18.066Z",
+      "lastSuccessUtc": "2026-11-25T16:02:34.179Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-11-25T14:16:18.066Z",
+      "lastSuccessUtc": "2026-11-25T16:02:34.179Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-11-25T14:16:18.066Z",
+      "lastSuccessUtc": "2026-11-25T16:02:34.179Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-11-25T14:16:18.066Z",
+      "lastSuccessUtc": "2026-11-25T16:02:34.179Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-11-25T14:16:18.066Z",
+      "lastSuccessUtc": "2026-11-25T16:02:34.179Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "_35mgkCzAXo",
+      "title": "120 ANS DU RC STRASBOURG : UNE JOURNÉE AVEC LES LÉGENDES DU RACING",
+      "publishedUtc": "2026-11-25T16:00:06Z",
+      "channel": "Ligue 1"
+    },
+    {
+      "id": "Gl5P70UfNlA",
+      "title": "VARELA’s BACKHEEL!! GOAL OF THE SEASON?! 🤯 | Every Angle | Serie A Enilive 2026/27",
+      "publishedUtc": "2026-11-25T15:00:27Z",
+      "channel": "Serie A"
+    },
+    {
+      "id": "yI9E-PuCmOM",
+      "title": "From Kick-Off To Goal In 15 Seconds Or Less!",
+      "publishedUtc": "2026-11-25T14:55:18Z",
+      "channel": "Premier League"
+    },
     {
       "id": "MuXGpzIIsqo",
       "title": "Was This The BEST DERBY of ALL TIME ⁉️😳 Borussia Dortmund 4-4 FC Schalke 04",
@@ -1786,24 +1804,6 @@
       "title": "Behind The Scenes Of Inter-Como | Inside The Match | Serie A 2026/27",
       "publishedUtc": "2026-11-11T18:30:03Z",
       "channel": "Serie A"
-    },
-    {
-      "id": "FAwJznXxSDE",
-      "title": "FERRAN TORRES : SUR LES TRACES D' « EL TIBURÓN » 🦈​",
-      "publishedUtc": "2026-11-11T16:00:22Z",
-      "channel": "Ligue 1"
-    },
-    {
-      "id": "b5w8v0-n1OE",
-      "title": "Best of Gustavo Varela | Rising Star: October 2026 | Serie A 2026/27",
-      "publishedUtc": "2026-11-11T15:00:30Z",
-      "channel": "Serie A"
-    },
-    {
-      "id": "LvTj8Ly6n-I",
-      "title": "The Premier Pub | Man. United em zona de despromoção",
-      "publishedUtc": "2026-11-11T15:00:23Z",
-      "channel": "DAZN Portugal"
     }
   ]
 }

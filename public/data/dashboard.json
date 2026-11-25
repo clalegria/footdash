@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-11-25T14:16:00Z",
+  "generatedUtc": "2026-11-25T16:02:34Z",
   "competitions": [
     {
       "id": "liga-portugal",
@@ -10951,6 +10951,14 @@
             "DAZN"
           ],
           "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "USA Net",
+            "Universo"
+          ],
+          "confidence": "confirmed"
         }
       ]
     },
@@ -10990,6 +10998,14 @@
             "DAZN"
           ],
           "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "USA Net",
+            "Universo"
+          ],
+          "confidence": "confirmed"
         }
       ]
     },
@@ -11029,6 +11045,13 @@
             "DAZN"
           ],
           "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Peacock"
+          ],
+          "confidence": "confirmed"
         }
       ]
     },
@@ -11068,6 +11091,14 @@
             "DAZN"
           ],
           "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "USA Net",
+            "Tele"
+          ],
+          "confidence": "confirmed"
         }
       ]
     },
@@ -11107,6 +11138,14 @@
             "DAZN"
           ],
           "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "USA Net",
+            "Universo"
+          ],
+          "confidence": "confirmed"
         }
       ]
     },
@@ -11146,6 +11185,14 @@
             "DAZN"
           ],
           "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "USA Net",
+            "Universo"
+          ],
+          "confidence": "confirmed"
         }
       ]
     },
@@ -11185,6 +11232,13 @@
             "DAZN"
           ],
           "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Peacock"
+          ],
+          "confidence": "confirmed"
         }
       ]
     },
@@ -11224,6 +11278,13 @@
             "DAZN"
           ],
           "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Peacock"
+          ],
+          "confidence": "confirmed"
         }
       ]
     },
@@ -11263,6 +11324,13 @@
             "DAZN"
           ],
           "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Peacock"
+          ],
+          "confidence": "confirmed"
         }
       ]
     },
@@ -11278,6 +11346,53 @@
       "away": {
         "id": "manchester-city",
         "name": "Manchester City"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports",
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "USA Net",
+            "Tele"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
+    },
+    {
+      "id": "espn-401879221",
+      "competitionId": "premier-league",
+      "kickoffUtc": "2026-12-01T20:00:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "coventry-city",
+        "name": "Coventry City"
+      },
+      "away": {
+        "id": "ipswich-town",
+        "name": "Ipswich Town"
       },
       "importance": 0,
       "source": "espn",
@@ -14622,6 +14737,13 @@
             "Movistar Plus+"
           ],
           "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Fandango"
+          ],
+          "confidence": "confirmed"
         }
       ]
     },
@@ -14660,6 +14782,13 @@
             "Movistar Plus+"
           ],
           "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Fandango"
+          ],
+          "confidence": "confirmed"
         }
       ]
     },
@@ -14698,6 +14827,13 @@
             "Movistar Plus+"
           ],
           "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Fandango"
+          ],
+          "confidence": "confirmed"
         }
       ]
     },
@@ -14736,6 +14872,13 @@
             "Movistar Plus+"
           ],
           "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Fandango"
+          ],
+          "confidence": "confirmed"
         }
       ]
     },
@@ -14774,6 +14917,13 @@
             "Movistar Plus+"
           ],
           "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Fandango"
+          ],
+          "confidence": "confirmed"
         }
       ]
     },
@@ -14812,6 +14962,13 @@
             "Movistar Plus+"
           ],
           "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Fandango"
+          ],
+          "confidence": "confirmed"
         }
       ]
     },
@@ -14850,6 +15007,13 @@
             "Movistar Plus+"
           ],
           "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Fandango"
+          ],
+          "confidence": "confirmed"
         }
       ]
     },
@@ -14888,6 +15052,13 @@
             "Movistar Plus+"
           ],
           "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Fandango"
+          ],
+          "confidence": "confirmed"
         }
       ]
     },
@@ -14926,6 +15097,13 @@
             "Movistar Plus+"
           ],
           "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Fandango"
+          ],
+          "confidence": "confirmed"
         }
       ]
     },
@@ -15577,6 +15755,13 @@
             "Movistar Plus+"
           ],
           "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "beIn Sports"
+          ],
+          "confidence": "confirmed"
         }
       ]
     },
@@ -15608,6 +15793,13 @@
             "Movistar Plus+"
           ],
           "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "beIn Sports"
+          ],
+          "confidence": "confirmed"
         }
       ]
     },
@@ -15639,6 +15831,13 @@
             "Movistar Plus+"
           ],
           "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "beIn Sports"
+          ],
+          "confidence": "confirmed"
         }
       ]
     },
@@ -15670,6 +15869,13 @@
             "Movistar Plus+"
           ],
           "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "beIn Sports"
+          ],
+          "confidence": "confirmed"
         }
       ]
     },
@@ -15701,6 +15907,13 @@
             "Movistar Plus+"
           ],
           "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "beIn Sports"
+          ],
+          "confidence": "confirmed"
         }
       ]
     },
@@ -15732,6 +15945,13 @@
             "Movistar Plus+"
           ],
           "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "beIn Sports"
+          ],
+          "confidence": "confirmed"
         }
       ]
     },
@@ -15763,6 +15983,13 @@
             "Movistar Plus+"
           ],
           "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "beIn Sports"
+          ],
+          "confidence": "confirmed"
         }
       ]
     },
@@ -15794,6 +16021,13 @@
             "Movistar Plus+"
           ],
           "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "beIn Sports"
+          ],
+          "confidence": "confirmed"
         }
       ]
     },
@@ -15825,6 +16059,13 @@
             "Movistar Plus+"
           ],
           "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "beIn Sports"
+          ],
+          "confidence": "confirmed"
         }
       ]
     },
@@ -26510,103 +26751,103 @@
     {
       "competitionId": "liga-portugal",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T16:23:34Z",
+      "lastSuccessUtc": "2026-11-25T16:02:34Z",
       "stale": false
     },
     {
       "competitionId": "premier-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T16:23:34Z",
+      "lastSuccessUtc": "2026-11-25T16:02:34Z",
       "stale": false
     },
     {
       "competitionId": "la-liga",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T16:23:34Z",
+      "lastSuccessUtc": "2026-11-25T16:02:34Z",
       "stale": false
     },
     {
       "competitionId": "serie-a",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T16:23:34Z",
+      "lastSuccessUtc": "2026-11-25T16:02:34Z",
       "stale": false
     },
     {
       "competitionId": "bundesliga",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T16:23:34Z",
+      "lastSuccessUtc": "2026-11-25T16:02:34Z",
       "stale": false
     },
     {
       "competitionId": "ligue-1",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T16:23:34Z",
+      "lastSuccessUtc": "2026-11-25T16:02:34Z",
       "stale": false
     },
     {
       "competitionId": "champions-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-25T09:39:49Z",
+      "lastSuccessUtc": "2026-11-25T16:02:34Z",
       "stale": false
     },
     {
       "competitionId": "europa-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T16:23:34Z",
+      "lastSuccessUtc": "2026-11-25T16:02:34Z",
       "stale": false
     },
     {
       "competitionId": "conference-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T16:23:34Z",
+      "lastSuccessUtc": "2026-11-25T16:02:34Z",
       "stale": false
     },
     {
       "competitionId": "eredivisie",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T16:23:34Z",
+      "lastSuccessUtc": "2026-11-25T16:02:34Z",
       "stale": false
     },
     {
       "competitionId": "scottish-premiership",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-25T14:16:00Z",
+      "lastSuccessUtc": "2026-11-25T16:02:34Z",
       "stale": false
     },
     {
       "competitionId": "belgian-pro-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T16:23:34Z",
+      "lastSuccessUtc": "2026-11-25T16:02:34Z",
       "stale": false
     },
     {
       "competitionId": "brasileirao",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-25T14:16:00Z",
+      "lastSuccessUtc": "2026-11-25T16:02:34Z",
       "stale": false
     },
     {
       "competitionId": "super-lig",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T16:23:34Z",
+      "lastSuccessUtc": "2026-11-25T16:02:34Z",
       "stale": false
     },
     {
       "competitionId": "greek-super-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T16:23:34Z",
+      "lastSuccessUtc": "2026-11-25T16:02:34Z",
       "stale": false
     },
     {
       "competitionId": "austrian-bundesliga",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T16:23:34Z",
+      "lastSuccessUtc": "2026-11-25T16:02:34Z",
       "stale": false
     },
     {
       "competitionId": "championship",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-25T14:16:00Z",
+      "lastSuccessUtc": "2026-11-25T16:02:34Z",
       "stale": false
     }
   ],
