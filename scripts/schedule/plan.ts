@@ -8,10 +8,12 @@ import type { Match } from "../../src/model.js";
 
 const HOUR_MS = 60 * 60 * 1000;
 
-/** A match is expected to be over this long after kickoff, so it is worth fetching. */
+/**
+ * A match is expected to be over this long after kickoff, so it is worth fetching. There is
+ * no upper age: a missed run is caught by the next one. A match ESPN never settles is
+ * fetched hourly until it leaves the snapshot's window (one competition, a cheap call).
+ */
 export const RESULT_MIN_AGE_HOURS = 2;
-/** Past this age a match still not FINISHED is treated as stuck or postponed: stop fetching. */
-export const RESULT_MAX_AGE_HOURS = 6;
 /** A priority match is checked for a missing highlight from this long after kickoff. */
 export const HIGHLIGHT_MIN_AGE_HOURS = 2;
 /** ...and until this long after kickoff, when it is given up on. */
@@ -60,7 +62,7 @@ export function planRun(input: PlanInput): RunPlan {
     // Results: should be over by now, but the snapshot does not know yet.
     const isSettled =
       match.status === "FINISHED" || match.status === "POSTPONED" || match.status === "CANCELLED";
-    if (!isSettled && age >= RESULT_MIN_AGE_HOURS && age <= RESULT_MAX_AGE_HOURS) {
+    if (!isSettled && age >= RESULT_MIN_AGE_HOURS) {
       competitions.add(match.competitionId);
       reasons.push(
         `${match.competitionId}: ${label(match)} kicked off ${formatAge(age)} ago, not FINISHED in the snapshot`,

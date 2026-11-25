@@ -6,7 +6,6 @@ import {
   HIGHLIGHT_MAX_AGE_HOURS,
   HIGHLIGHT_MIN_AGE_HOURS,
   planRun,
-  RESULT_MAX_AGE_HOURS,
   RESULT_MIN_AGE_HOURS,
 } from "./plan.js";
 
@@ -51,12 +50,8 @@ describe("planRun results", () => {
     expect(plan([match(1, RESULT_MIN_AGE_HOURS - 0.01)]).competitions).toEqual([]);
   });
 
-  it("is due at exactly the maximum age", () => {
-    expect(plan([match(1, RESULT_MAX_AGE_HOURS)]).competitions).toEqual(["premier-league"]);
-  });
-
-  it("is not due past the maximum age", () => {
-    expect(plan([match(1, RESULT_MAX_AGE_HOURS + 0.01)]).competitions).toEqual([]);
+  it("is still due long after kickoff, so a missed run is caught by the next", () => {
+    expect(plan([match(1, 30)]).competitions).toEqual(["premier-league"]);
   });
 
   it("is not due when the match is FINISHED", () => {
