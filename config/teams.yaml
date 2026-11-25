@@ -274,7 +274,7 @@ teams:
     providers: { espn: 436 }
   galatasaray:
     name: Galatasaray
-    aliases: [Galatasaray]
+    aliases: [Galatasaray, Galatasray]
     providers: { espn: 432 }
   besiktas:
     name: Beşiktaş
@@ -310,3 +310,7 @@ teams:
     name: Nottingham Forest
     aliases: [Nottingham Forest, Nottm Forest, Nottm, Forest]
     providers: { espn: 393 }
+  lask-linz:
+    name: LASK Linz
+    aliases: [LASK Linz, LASK]
+    providers: { espn: 4411 } # verify: from ESPN's crest URL
