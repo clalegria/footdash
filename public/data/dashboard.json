@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-11-24T20:39:37Z",
+  "generatedUtc": "2026-11-25T09:39:49Z",
   "competitions": [
     {
       "id": "liga-portugal",
@@ -1333,15 +1333,6 @@
       "country": "nl"
     },
     {
-      "id": "aek-athens",
-      "name": "AEK Athens",
-      "shortName": "AEK Athens",
-      "abbreviation": "AEK",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
-      "country": "gr"
-    },
-    {
       "id": "sabah-fk",
       "name": "Sabah FK",
       "shortName": "Sabah",
@@ -1349,6 +1340,15 @@
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
       "country": "az"
+    },
+    {
+      "id": "aek-athens",
+      "name": "AEK Athens",
+      "shortName": "AEK Athens",
+      "abbreviation": "AEK",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
+      "country": "gr"
     },
     {
       "id": "feyenoord-rotterdam",
@@ -5147,6 +5147,26 @@
     {
       "competitionId": "champions-league",
       "position": 1,
+      "teamId": "real-madrid",
+      "played": 5,
+      "won": 5,
+      "drawn": 0,
+      "lost": 0,
+      "gf": 18,
+      "ga": 8,
+      "gd": 10,
+      "points": 15,
+      "form": [
+        "W",
+        "W",
+        "W",
+        "W",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "champions-league",
+      "position": 2,
       "teamId": "paris-saint-germain",
       "played": 4,
       "won": 4,
@@ -5165,64 +5185,107 @@
     },
     {
       "competitionId": "champions-league",
-      "position": 2,
-      "teamId": "real-madrid",
-      "played": 4,
+      "position": 3,
+      "teamId": "como",
+      "played": 5,
       "won": 4,
       "drawn": 0,
-      "lost": 0,
-      "gf": 13,
-      "ga": 7,
-      "gd": 6,
+      "lost": 1,
+      "gf": 20,
+      "ga": 6,
+      "gd": 14,
       "points": 12,
       "form": [
         "W",
+        "L",
         "W",
         "W",
-        "W"
-      ]
-    },
-    {
-      "competitionId": "champions-league",
-      "position": 3,
-      "teamId": "arsenal",
-      "played": 4,
-      "won": 3,
-      "drawn": 1,
-      "lost": 0,
-      "gf": 8,
-      "ga": 3,
-      "gd": 5,
-      "points": 10,
-      "form": [
-        "W",
-        "W",
-        "D",
         "W"
       ]
     },
     {
       "competitionId": "champions-league",
       "position": 4,
-      "teamId": "como",
-      "played": 4,
-      "won": 3,
+      "teamId": "real-betis",
+      "played": 5,
+      "won": 4,
       "drawn": 0,
       "lost": 1,
-      "gf": 19,
+      "gf": 10,
       "ga": 6,
-      "gd": 13,
-      "points": 9,
+      "gd": 4,
+      "points": 12,
       "form": [
         "W",
-        "L",
         "W",
+        "W",
+        "L",
         "W"
       ]
     },
     {
       "competitionId": "champions-league",
       "position": 5,
+      "teamId": "arsenal",
+      "played": 5,
+      "won": 3,
+      "drawn": 2,
+      "lost": 0,
+      "gf": 9,
+      "ga": 4,
+      "gd": 5,
+      "points": 11,
+      "form": [
+        "W",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    },
+    {
+      "competitionId": "champions-league",
+      "position": 6,
+      "teamId": "manchester-city",
+      "played": 5,
+      "won": 3,
+      "drawn": 1,
+      "lost": 1,
+      "gf": 14,
+      "ga": 9,
+      "gd": 5,
+      "points": 10,
+      "form": [
+        "W",
+        "L",
+        "W",
+        "W",
+        "D"
+      ]
+    },
+    {
+      "competitionId": "champions-league",
+      "position": 7,
+      "teamId": "borussia-dortmund",
+      "played": 5,
+      "won": 3,
+      "drawn": 1,
+      "lost": 1,
+      "gf": 8,
+      "ga": 6,
+      "gd": 2,
+      "points": 10,
+      "form": [
+        "W",
+        "L",
+        "W",
+        "W",
+        "D"
+      ]
+    },
+    {
+      "competitionId": "champions-league",
+      "position": 8,
       "teamId": "fc-barcelona",
       "played": 4,
       "won": 3,
@@ -5241,26 +5304,7 @@
     },
     {
       "competitionId": "champions-league",
-      "position": 6,
-      "teamId": "manchester-city",
-      "played": 4,
-      "won": 3,
-      "drawn": 0,
-      "lost": 1,
-      "gf": 12,
-      "ga": 7,
-      "gd": 5,
-      "points": 9,
-      "form": [
-        "W",
-        "L",
-        "W",
-        "W"
-      ]
-    },
-    {
-      "competitionId": "champions-league",
-      "position": 7,
+      "position": 9,
       "teamId": "aston-villa",
       "played": 5,
       "won": 3,
@@ -5280,7 +5324,7 @@
     },
     {
       "competitionId": "champions-league",
-      "position": 8,
+      "position": 10,
       "teamId": "liverpool",
       "played": 4,
       "won": 3,
@@ -5299,7 +5343,7 @@
     },
     {
       "competitionId": "champions-league",
-      "position": 9,
+      "position": 11,
       "teamId": "club-brugge",
       "played": 4,
       "won": 3,
@@ -5318,7 +5362,7 @@
     },
     {
       "competitionId": "champions-league",
-      "position": 10,
+      "position": 12,
       "teamId": "sporting-cp",
       "played": 4,
       "won": 3,
@@ -5332,44 +5376,6 @@
         "W",
         "W",
         "L",
-        "W"
-      ]
-    },
-    {
-      "competitionId": "champions-league",
-      "position": 11,
-      "teamId": "real-betis",
-      "played": 4,
-      "won": 3,
-      "drawn": 0,
-      "lost": 1,
-      "gf": 8,
-      "ga": 6,
-      "gd": 2,
-      "points": 9,
-      "form": [
-        "W",
-        "W",
-        "W",
-        "L"
-      ]
-    },
-    {
-      "competitionId": "champions-league",
-      "position": 12,
-      "teamId": "borussia-dortmund",
-      "played": 4,
-      "won": 3,
-      "drawn": 0,
-      "lost": 1,
-      "gf": 7,
-      "ga": 5,
-      "gd": 2,
-      "points": 9,
-      "form": [
-        "W",
-        "L",
-        "W",
         "W"
       ]
     },
@@ -5512,6 +5518,46 @@
     {
       "competitionId": "champions-league",
       "position": 20,
+      "teamId": "fc-porto",
+      "played": 5,
+      "won": 2,
+      "drawn": 0,
+      "lost": 3,
+      "gf": 7,
+      "ga": 7,
+      "gd": 0,
+      "points": 6,
+      "form": [
+        "L",
+        "L",
+        "L",
+        "W",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "champions-league",
+      "position": 21,
+      "teamId": "rb-leipzig",
+      "played": 5,
+      "won": 2,
+      "drawn": 0,
+      "lost": 3,
+      "gf": 8,
+      "ga": 12,
+      "gd": -4,
+      "points": 6,
+      "form": [
+        "L",
+        "W",
+        "L",
+        "L",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "champions-league",
+      "position": 22,
       "teamId": "fenerbahce",
       "played": 4,
       "won": 1,
@@ -5530,7 +5576,7 @@
     },
     {
       "competitionId": "champions-league",
-      "position": 21,
+      "position": 23,
       "teamId": "as-roma",
       "played": 4,
       "won": 1,
@@ -5549,7 +5595,7 @@
     },
     {
       "competitionId": "champions-league",
-      "position": 22,
+      "position": 24,
       "teamId": "shakhtar-donetsk",
       "played": 4,
       "won": 1,
@@ -5568,7 +5614,7 @@
     },
     {
       "competitionId": "champions-league",
-      "position": 23,
+      "position": 25,
       "teamId": "viking-fk",
       "played": 4,
       "won": 1,
@@ -5587,7 +5633,7 @@
     },
     {
       "competitionId": "champions-league",
-      "position": 24,
+      "position": 26,
       "teamId": "atletico-madrid",
       "played": 4,
       "won": 1,
@@ -5606,64 +5652,47 @@
     },
     {
       "competitionId": "champions-league",
-      "position": 25,
-      "teamId": "psv-eindhoven",
-      "played": 4,
-      "won": 1,
-      "drawn": 1,
-      "lost": 2,
-      "gf": 3,
-      "ga": 4,
-      "gd": -1,
-      "points": 4,
-      "form": [
-        "D",
-        "L",
-        "W",
-        "L"
-      ]
-    },
-    {
-      "competitionId": "champions-league",
-      "position": 26,
-      "teamId": "fc-porto",
-      "played": 4,
-      "won": 1,
-      "drawn": 0,
-      "lost": 3,
-      "gf": 6,
-      "ga": 7,
-      "gd": -1,
-      "points": 3,
-      "form": [
-        "L",
-        "L",
-        "L",
-        "W"
-      ]
-    },
-    {
-      "competitionId": "champions-league",
       "position": 27,
       "teamId": "napoli",
-      "played": 4,
+      "played": 5,
       "won": 1,
-      "drawn": 0,
+      "drawn": 1,
       "lost": 3,
-      "gf": 6,
-      "ga": 11,
+      "gf": 8,
+      "ga": 13,
       "gd": -5,
-      "points": 3,
+      "points": 4,
       "form": [
         "L",
         "L",
         "W",
-        "L"
+        "L",
+        "D"
       ]
     },
     {
       "competitionId": "champions-league",
       "position": 28,
+      "teamId": "psv-eindhoven",
+      "played": 5,
+      "won": 1,
+      "drawn": 1,
+      "lost": 3,
+      "gf": 4,
+      "ga": 9,
+      "gd": -5,
+      "points": 4,
+      "form": [
+        "D",
+        "L",
+        "W",
+        "L",
+        "L"
+      ]
+    },
+    {
+      "competitionId": "champions-league",
+      "position": 29,
       "teamId": "villarreal",
       "played": 4,
       "won": 1,
@@ -5682,45 +5711,7 @@
     },
     {
       "competitionId": "champions-league",
-      "position": 29,
-      "teamId": "aek-athens",
-      "played": 4,
-      "won": 1,
-      "drawn": 0,
-      "lost": 3,
-      "gf": 5,
-      "ga": 11,
-      "gd": -6,
-      "points": 3,
-      "form": [
-        "W",
-        "L",
-        "L",
-        "L"
-      ]
-    },
-    {
-      "competitionId": "champions-league",
       "position": 30,
-      "teamId": "rb-leipzig",
-      "played": 4,
-      "won": 1,
-      "drawn": 0,
-      "lost": 3,
-      "gf": 5,
-      "ga": 11,
-      "gd": -6,
-      "points": 3,
-      "form": [
-        "L",
-        "W",
-        "L",
-        "L"
-      ]
-    },
-    {
-      "competitionId": "champions-league",
-      "position": 31,
       "teamId": "sabah-fk",
       "played": 4,
       "won": 1,
@@ -5739,19 +5730,40 @@
     },
     {
       "competitionId": "champions-league",
-      "position": 32,
-      "teamId": "feyenoord-rotterdam",
-      "played": 4,
+      "position": 31,
+      "teamId": "aek-athens",
+      "played": 5,
       "won": 1,
       "drawn": 0,
-      "lost": 3,
-      "gf": 4,
-      "ga": 11,
+      "lost": 4,
+      "gf": 5,
+      "ga": 12,
       "gd": -7,
+      "points": 3,
+      "form": [
+        "W",
+        "L",
+        "L",
+        "L",
+        "L"
+      ]
+    },
+    {
+      "competitionId": "champions-league",
+      "position": 32,
+      "teamId": "feyenoord-rotterdam",
+      "played": 5,
+      "won": 1,
+      "drawn": 0,
+      "lost": 4,
+      "gf": 4,
+      "ga": 12,
+      "gd": -8,
       "points": 3,
       "form": [
         "L",
         "W",
+        "L",
         "L",
         "L"
       ]
@@ -5760,16 +5772,17 @@
       "competitionId": "champions-league",
       "position": 33,
       "teamId": "lens",
-      "played": 4,
+      "played": 5,
       "won": 1,
       "drawn": 0,
-      "lost": 3,
-      "gf": 4,
-      "ga": 16,
-      "gd": -12,
+      "lost": 4,
+      "gf": 5,
+      "ga": 19,
+      "gd": -14,
       "points": 3,
       "form": [
         "W",
+        "L",
         "L",
         "L",
         "L"
@@ -5817,15 +5830,16 @@
       "competitionId": "champions-league",
       "position": 36,
       "teamId": "slovan-bratislava",
-      "played": 4,
+      "played": 5,
       "won": 0,
       "drawn": 0,
-      "lost": 4,
+      "lost": 5,
       "gf": 1,
-      "ga": 17,
-      "gd": -16,
+      "ga": 19,
+      "gd": -18,
       "points": 0,
       "form": [
+        "L",
         "L",
         "L",
         "L",
@@ -15950,7 +15964,7 @@
       "id": "espn-401915295",
       "competitionId": "champions-league",
       "kickoffUtc": "2026-11-24T20:00:00Z",
-      "status": "LIVE",
+      "status": "FINISHED",
       "home": {
         "id": "arsenal",
         "name": "Arsenal"
@@ -15963,8 +15977,27 @@
       "source": "espn",
       "score": {
         "home": 1,
-        "away": 0
+        "away": 1
       },
+      "goals": [
+        {
+          "minute": "10'",
+          "side": "home",
+          "scorer": "Viktor Gyökeres",
+          "assist": "Noni Madueke",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "55'",
+          "side": "away",
+          "scorer": "Maximilian Beier",
+          "assist": "Kouakou Gadou",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "Sport TV",
@@ -15995,13 +16028,18 @@
           ],
           "confidence": "confirmed"
         }
-      ]
+      ],
+      "highlight": {
+        "url": "https://www.youtube.com/watch?v=5rT7VL6WwtA",
+        "title": "Resumo | Arsenal 1-1 Dortmund | Champions League 26/27",
+        "channel": "DAZN Portugal"
+      }
     },
     {
       "id": "espn-401915296",
       "competitionId": "champions-league",
       "kickoffUtc": "2026-11-24T20:00:00Z",
-      "status": "LIVE",
+      "status": "FINISHED",
       "home": {
         "id": "como",
         "name": "Como"
@@ -16013,9 +16051,20 @@
       "importance": 0,
       "source": "espn",
       "score": {
-        "home": 0,
+        "home": 1,
         "away": 0
       },
+      "goals": [
+        {
+          "minute": "57'",
+          "side": "home",
+          "scorer": "Luis Milla",
+          "assist": "Martin Baturina",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "Sport TV",
@@ -16046,13 +16095,18 @@
           ],
           "confidence": "confirmed"
         }
-      ]
+      ],
+      "highlight": {
+        "url": "https://www.youtube.com/watch?v=0zv_fYR5304",
+        "title": "Resumo | Como 1-0 AEK | Champions League 26/27",
+        "channel": "DAZN Portugal"
+      }
     },
     {
       "id": "espn-401915294",
       "competitionId": "champions-league",
       "kickoffUtc": "2026-11-24T20:00:00Z",
-      "status": "LIVE",
+      "status": "FINISHED",
       "home": {
         "id": "feyenoord-rotterdam",
         "name": "Feyenoord Rotterdam"
@@ -16067,6 +16121,16 @@
         "home": 0,
         "away": 1
       },
+      "goals": [
+        {
+          "minute": "2'",
+          "side": "away",
+          "scorer": "Oussama Targhaline",
+          "ownGoal": true,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "Sport TV",
@@ -16097,13 +16161,18 @@
           ],
           "confidence": "confirmed"
         }
-      ]
+      ],
+      "highlight": {
+        "url": "https://www.youtube.com/watch?v=KAXFFwxJ38o",
+        "title": "Resumo | Feyenoord 0-1 FC Porto | Champions League 26/27",
+        "channel": "DAZN Portugal"
+      }
     },
     {
       "id": "espn-401915379",
       "competitionId": "champions-league",
       "kickoffUtc": "2026-11-24T20:00:00Z",
-      "status": "LIVE",
+      "status": "FINISHED",
       "home": {
         "id": "manchester-city",
         "name": "Manchester City"
@@ -16115,9 +16184,44 @@
       "importance": 0,
       "source": "espn",
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 2,
+        "away": 2
       },
+      "goals": [
+        {
+          "minute": "55'",
+          "side": "away",
+          "scorer": "Rasmus Højlund",
+          "assist": "Billy Gilmour",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "67'",
+          "side": "home",
+          "scorer": "Ayyoub Bouaddi",
+          "assist": "Jérémy Doku",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "76'",
+          "side": "away",
+          "scorer": "Noa Lang",
+          "assist": "Leonardo Spinazzola",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "86'",
+          "side": "home",
+          "scorer": "Rayan Cherki",
+          "assist": "Iliman Ndiaye",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "Sport TV",
@@ -16148,13 +16252,18 @@
           ],
           "confidence": "confirmed"
         }
-      ]
+      ],
+      "highlight": {
+        "url": "https://www.youtube.com/watch?v=pcOMWo6K7EM",
+        "title": "Resumo | Man City 2-2 Napoli | Champions League 26/27",
+        "channel": "DAZN Portugal"
+      }
     },
     {
       "id": "espn-401915299",
       "competitionId": "champions-league",
       "kickoffUtc": "2026-11-24T20:00:00Z",
-      "status": "LIVE",
+      "status": "FINISHED",
       "home": {
         "id": "rb-leipzig",
         "name": "RB Leipzig"
@@ -16166,9 +16275,41 @@
       "importance": 0,
       "source": "espn",
       "score": {
-        "home": 2,
-        "away": 0
+        "home": 3,
+        "away": 1
       },
+      "goals": [
+        {
+          "minute": "6'",
+          "side": "home",
+          "scorer": "David Raum",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "9'",
+          "side": "home",
+          "scorer": "Antonio Nusa",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "58'",
+          "side": "away",
+          "scorer": "Matthieu Udol",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "90+4'",
+          "side": "home",
+          "scorer": "Antonio Nusa",
+          "assist": "Christopher Nkunku",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "Sport TV",
@@ -16199,13 +16340,18 @@
           ],
           "confidence": "confirmed"
         }
-      ]
+      ],
+      "highlight": {
+        "url": "https://www.youtube.com/watch?v=VLGfhseDmjw",
+        "title": "Resumo | Leipzig 3-1 Lens | Champions League 26/27",
+        "channel": "DAZN Portugal"
+      }
     },
     {
       "id": "espn-401915298",
       "competitionId": "champions-league",
       "kickoffUtc": "2026-11-24T20:00:00Z",
-      "status": "LIVE",
+      "status": "FINISHED",
       "home": {
         "id": "real-madrid",
         "name": "Real Madrid"
@@ -16217,9 +16363,59 @@
       "importance": 0,
       "source": "espn",
       "score": {
-        "home": 0,
+        "home": 5,
         "away": 1
       },
+      "goals": [
+        {
+          "minute": "32'",
+          "side": "away",
+          "scorer": "Ivan Perisic",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "minute": "50'",
+          "side": "home",
+          "scorer": "Federico Valverde",
+          "assist": "Arda Güler",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "60'",
+          "side": "home",
+          "scorer": "Jude Bellingham",
+          "assist": "Kylian Mbappé",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "64'",
+          "side": "home",
+          "scorer": "Kylian Mbappé",
+          "assist": "Arda Güler",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "84'",
+          "side": "home",
+          "scorer": "Kylian Mbappé",
+          "assist": "Brahim Díaz",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "87'",
+          "side": "home",
+          "scorer": "Vinícius Júnior",
+          "assist": "Jude Bellingham",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "Sport TV",
@@ -16250,13 +16446,18 @@
           ],
           "confidence": "confirmed"
         }
-      ]
+      ],
+      "highlight": {
+        "url": "https://www.youtube.com/watch?v=2cLp-wFAtXI",
+        "title": "Resumo | Real Madrid 5-1 PSV | Champions League 26/27",
+        "channel": "DAZN Portugal"
+      }
     },
     {
       "id": "espn-401915297",
       "competitionId": "champions-league",
       "kickoffUtc": "2026-11-24T20:00:00Z",
-      "status": "LIVE",
+      "status": "FINISHED",
       "home": {
         "id": "slovan-bratislava",
         "name": "Slovan Bratislava"
@@ -16269,8 +16470,27 @@
       "source": "espn",
       "score": {
         "home": 0,
-        "away": 0
+        "away": 2
       },
+      "goals": [
+        {
+          "minute": "43'",
+          "side": "away",
+          "scorer": "Cucho Hernández",
+          "assist": "Ángel Ortiz",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "57'",
+          "side": "away",
+          "scorer": "Cucho Hernández",
+          "assist": "Isco",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "Sport TV",
@@ -16301,7 +16521,12 @@
           ],
           "confidence": "confirmed"
         }
-      ]
+      ],
+      "highlight": {
+        "url": "https://www.youtube.com/watch?v=w4P7e19aFn4",
+        "title": "Resumo | Bratislava 0-2 Betis | Champions League 26/27",
+        "channel": "DAZN Portugal"
+      }
     },
     {
       "id": "espn-401915378",
@@ -24793,14 +25018,14 @@
       "competitionId": "champions-league",
       "goals": [
         {
-          "playerName": "Tasos Douvikas",
-          "teamId": "como",
+          "playerName": "Kylian Mbappé",
+          "teamId": "real-madrid",
           "value": 6
         },
         {
-          "playerName": "Nicolo Tresoldi",
-          "teamId": "club-brugge",
-          "value": 5
+          "playerName": "Tasos Douvikas",
+          "teamId": "como",
+          "value": 6
         },
         {
           "playerName": "Erling Haaland",
@@ -24808,13 +25033,23 @@
           "value": 5
         },
         {
-          "playerName": "Harry Kane",
-          "teamId": "bayern-munich",
+          "playerName": "Nicolo Tresoldi",
+          "teamId": "club-brugge",
+          "value": 5
+        },
+        {
+          "playerName": "Alexey Batrakov",
+          "teamId": "galatasaray",
           "value": 4
         },
         {
-          "playerName": "Kylian Mbappé",
-          "teamId": "real-madrid",
+          "playerName": "Serhou Guirassy",
+          "teamId": "borussia-dortmund",
+          "value": 4
+        },
+        {
+          "playerName": "Harry Kane",
+          "teamId": "bayern-munich",
           "value": 4
         },
         {
@@ -24831,16 +25066,6 @@
           "playerName": "Donyell Malen",
           "teamId": "as-roma",
           "value": 4
-        },
-        {
-          "playerName": "Alexey Batrakov",
-          "teamId": "galatasaray",
-          "value": 4
-        },
-        {
-          "playerName": "Serhou Guirassy",
-          "teamId": "borussia-dortmund",
-          "value": 4
         }
       ],
       "assists": [
@@ -24853,6 +25078,26 @@
           "playerName": "Lamine Yamal",
           "teamId": "fc-barcelona",
           "value": 4
+        },
+        {
+          "playerName": "Brahim Díaz",
+          "teamId": "real-madrid",
+          "value": 4
+        },
+        {
+          "playerName": "Arda Güler",
+          "teamId": "real-madrid",
+          "value": 4
+        },
+        {
+          "playerName": "Christopher Nkunku",
+          "teamId": "rb-leipzig",
+          "value": 3
+        },
+        {
+          "playerName": "Yvan Dibango",
+          "teamId": "lask-linz",
+          "value": 3
         },
         {
           "playerName": "Harry Kane",
@@ -24873,26 +25118,6 @@
           "playerName": "Maghnes Akliouche",
           "teamId": "paris-saint-germain",
           "value": 3
-        },
-        {
-          "playerName": "Yvan Dibango",
-          "teamId": "lask-linz",
-          "value": 3
-        },
-        {
-          "playerName": "Ousmane Dembélé",
-          "teamId": "paris-saint-germain",
-          "value": 3
-        },
-        {
-          "playerName": "Brahim Díaz",
-          "teamId": "real-madrid",
-          "value": 3
-        },
-        {
-          "playerName": "Jacobo Ramón",
-          "teamId": "como",
-          "value": 2
         }
       ]
     },
@@ -26007,7 +26232,7 @@
     {
       "competitionId": "champions-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T20:39:37Z",
+      "lastSuccessUtc": "2026-11-25T09:39:49Z",
       "stale": false
     },
     {

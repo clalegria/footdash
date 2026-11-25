@@ -314,3 +314,15 @@ teams:
     name: LASK Linz
     aliases: [LASK Linz, LASK]
     providers: { espn: 4411 } # verify: from ESPN's crest URL
+  aek-athens:
+    name: AEK Athens
+    aliases: [AEK Athens, AEK]
+    providers: { espn: 887 } # verify: from ESPN's crest URL
+  slovan-bratislava:
+    name: Slovan Bratislava
+    aliases: [Slovan Bratislava, Bratislava]
+    providers: { espn: 521 } # verify: from ESPN's crest URL
+  real-betis:
+    name: Real Betis
+    aliases: [Real Betis, Betis]
+    providers: { espn: 244 } # verify: from ESPN's crest URL
