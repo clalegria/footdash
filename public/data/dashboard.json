@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-11-25T09:39:49Z",
+  "generatedUtc": "2026-11-25T14:16:00Z",
   "competitions": [
     {
       "id": "liga-portugal",
@@ -2017,6 +2017,15 @@
       "country": "gb-sct"
     },
     {
+      "id": "hibernian",
+      "name": "Hibernian",
+      "shortName": "Hibernian",
+      "abbreviation": "HIBS",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/258.png",
+      "country": "gb-sct"
+    },
+    {
       "id": "st-mirren",
       "name": "St Mirren",
       "shortName": "St Mirren",
@@ -2032,15 +2041,6 @@
       "abbreviation": "MOT",
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/266.png",
-      "country": "gb-sct"
-    },
-    {
-      "id": "hibernian",
-      "name": "Hibernian",
-      "shortName": "Hibernian",
-      "abbreviation": "HIBS",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/258.png",
       "country": "gb-sct"
     },
     {
@@ -2656,21 +2656,21 @@
       "country": "gb-eng"
     },
     {
-      "id": "stoke-city",
-      "name": "Stoke City",
-      "shortName": "Stoke",
-      "abbreviation": "STK",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/336.png",
-      "country": "gb-eng"
-    },
-    {
       "id": "wolverhampton-wanderers",
       "name": "Wolverhampton Wanderers",
       "shortName": "Wolves",
       "abbreviation": "WOL",
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/380.png",
+      "country": "gb-eng"
+    },
+    {
+      "id": "stoke-city",
+      "name": "Stoke City",
+      "shortName": "Stoke",
+      "abbreviation": "STK",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/336.png",
       "country": "gb-eng"
     },
     {
@@ -2728,12 +2728,12 @@
       "country": "gb-eng"
     },
     {
-      "id": "west-ham-united",
-      "name": "West Ham United",
-      "shortName": "West Ham",
-      "abbreviation": "WHU",
+      "id": "portsmouth",
+      "name": "Portsmouth",
+      "shortName": "Portsmouth",
+      "abbreviation": "POR",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/385.png",
       "country": "gb-eng"
     },
     {
@@ -2746,12 +2746,12 @@
       "country": "gb-eng"
     },
     {
-      "id": "portsmouth",
-      "name": "Portsmouth",
-      "shortName": "Portsmouth",
-      "abbreviation": "POR",
+      "id": "west-ham-united",
+      "name": "West Ham United",
+      "shortName": "West Ham",
+      "abbreviation": "WHU",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/385.png",
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
       "country": "gb-eng"
     },
     {
@@ -2770,6 +2770,24 @@
       "abbreviation": "WXM",
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/352.png",
+      "country": "gb-eng"
+    },
+    {
+      "id": "charlton-athletic",
+      "name": "Charlton Athletic",
+      "shortName": "Charlton",
+      "abbreviation": "CHA",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/372.png",
+      "country": "gb-eng"
+    },
+    {
+      "id": "bristol-city",
+      "name": "Bristol City",
+      "shortName": "Bristol City",
+      "abbreviation": "BRC",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/333.png",
       "country": "gb-eng"
     },
     {
@@ -2800,21 +2818,12 @@
       "country": "gb-eng"
     },
     {
-      "id": "bristol-city",
-      "name": "Bristol City",
-      "shortName": "Bristol City",
-      "abbreviation": "BRC",
+      "id": "watford",
+      "name": "Watford",
+      "shortName": "Watford",
+      "abbreviation": "WAT",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/333.png",
-      "country": "gb-eng"
-    },
-    {
-      "id": "charlton-athletic",
-      "name": "Charlton Athletic",
-      "shortName": "Charlton",
-      "abbreviation": "CHA",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/372.png",
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/395.png",
       "country": "gb-eng"
     },
     {
@@ -2827,12 +2836,12 @@
       "country": "gb-eng"
     },
     {
-      "id": "watford",
-      "name": "Watford",
-      "shortName": "Watford",
-      "abbreviation": "WAT",
+      "id": "preston-north-end",
+      "name": "Preston North End",
+      "shortName": "Preston",
+      "abbreviation": "PNE",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/395.png",
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/394.png",
       "country": "gb-eng"
     },
     {
@@ -2851,15 +2860,6 @@
       "abbreviation": "DER",
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/374.png",
-      "country": "gb-eng"
-    },
-    {
-      "id": "preston-north-end",
-      "name": "Preston North End",
-      "shortName": "Preston",
-      "abbreviation": "PNE",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/394.png",
       "country": "gb-eng"
     }
   ],
@@ -7562,18 +7562,18 @@
       "competitionId": "scottish-premiership",
       "position": 2,
       "teamId": "rangers",
-      "played": 13,
-      "won": 9,
+      "played": 14,
+      "won": 10,
       "drawn": 3,
       "lost": 1,
-      "gf": 23,
-      "ga": 10,
-      "gd": 13,
-      "points": 30,
+      "gf": 26,
+      "ga": 12,
+      "gd": 14,
+      "points": 33,
       "form": [
-        "D",
         "W",
         "D",
+        "W",
         "W",
         "W"
       ]
@@ -7662,18 +7662,18 @@
       "competitionId": "scottish-premiership",
       "position": 7,
       "teamId": "dundee",
-      "played": 13,
+      "played": 14,
       "won": 5,
       "drawn": 2,
-      "lost": 6,
-      "gf": 18,
-      "ga": 23,
-      "gd": -5,
+      "lost": 7,
+      "gf": 19,
+      "ga": 25,
+      "gd": -6,
       "points": 17,
       "form": [
-        "D",
         "L",
         "W",
+        "L",
         "L",
         "L"
       ]
@@ -7682,25 +7682,45 @@
       "competitionId": "scottish-premiership",
       "position": 8,
       "teamId": "aberdeen",
-      "played": 13,
+      "played": 14,
       "won": 4,
       "drawn": 2,
-      "lost": 7,
-      "gf": 16,
-      "ga": 20,
-      "gd": -4,
+      "lost": 8,
+      "gf": 18,
+      "ga": 23,
+      "gd": -5,
       "points": 14,
       "form": [
+        "L",
+        "L",
+        "L",
         "W",
+        "L"
+      ]
+    },
+    {
+      "competitionId": "scottish-premiership",
+      "position": 9,
+      "teamId": "hibernian",
+      "played": 14,
+      "won": 4,
+      "drawn": 2,
+      "lost": 8,
+      "gf": 17,
+      "ga": 22,
+      "gd": -5,
+      "points": 14,
+      "form": [
         "L",
-        "L",
+        "D",
+        "W",
         "L",
         "W"
       ]
     },
     {
       "competitionId": "scottish-premiership",
-      "position": 9,
+      "position": 10,
       "teamId": "st-mirren",
       "played": 14,
       "won": 4,
@@ -7720,7 +7740,7 @@
     },
     {
       "competitionId": "scottish-premiership",
-      "position": 10,
+      "position": 11,
       "teamId": "motherwell",
       "played": 14,
       "won": 3,
@@ -7735,26 +7755,6 @@
         "D",
         "W",
         "D",
-        "L"
-      ]
-    },
-    {
-      "competitionId": "scottish-premiership",
-      "position": 11,
-      "teamId": "hibernian",
-      "played": 13,
-      "won": 3,
-      "drawn": 2,
-      "lost": 8,
-      "gf": 15,
-      "ga": 21,
-      "gd": -6,
-      "points": 11,
-      "form": [
-        "L",
-        "L",
-        "D",
-        "W",
         "L"
       ]
     },
@@ -8162,20 +8162,20 @@
       "competitionId": "brasileirao",
       "position": 2,
       "teamId": "palmeiras",
-      "played": 36,
+      "played": 37,
       "won": 21,
       "drawn": 11,
-      "lost": 4,
+      "lost": 5,
       "gf": 64,
-      "ga": 26,
-      "gd": 38,
+      "ga": 29,
+      "gd": 35,
       "points": 74,
       "form": [
-        "W",
         "D",
         "W",
         "L",
-        "D"
+        "D",
+        "L"
       ]
     },
     {
@@ -8522,20 +8522,20 @@
       "competitionId": "brasileirao",
       "position": 20,
       "teamId": "chapecoense",
-      "played": 36,
-      "won": 4,
+      "played": 37,
+      "won": 5,
       "drawn": 9,
       "lost": 23,
-      "gf": 34,
+      "gf": 37,
       "ga": 74,
-      "gd": -40,
-      "points": 21,
+      "gd": -37,
+      "points": 24,
       "form": [
         "L",
         "L",
         "L",
         "L",
-        "L"
+        "W"
       ]
     },
     {
@@ -9422,25 +9422,45 @@
       "competitionId": "championship",
       "position": 1,
       "teamId": "middlesbrough",
-      "played": 16,
-      "won": 9,
+      "played": 17,
+      "won": 10,
       "drawn": 5,
       "lost": 2,
-      "gf": 32,
-      "ga": 19,
-      "gd": 13,
-      "points": 32,
+      "gf": 34,
+      "ga": 20,
+      "gd": 14,
+      "points": 35,
       "form": [
-        "W",
         "W",
         "L",
         "D",
+        "W",
         "W"
       ]
     },
     {
       "competitionId": "championship",
       "position": 2,
+      "teamId": "wolverhampton-wanderers",
+      "played": 17,
+      "won": 10,
+      "drawn": 4,
+      "lost": 3,
+      "gf": 31,
+      "ga": 19,
+      "gd": 12,
+      "points": 34,
+      "form": [
+        "W",
+        "W",
+        "D",
+        "W",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "championship",
+      "position": 3,
       "teamId": "stoke-city",
       "played": 16,
       "won": 10,
@@ -9455,26 +9475,6 @@
         "W",
         "W",
         "W",
-        "W"
-      ]
-    },
-    {
-      "competitionId": "championship",
-      "position": 3,
-      "teamId": "wolverhampton-wanderers",
-      "played": 16,
-      "won": 9,
-      "drawn": 4,
-      "lost": 3,
-      "gf": 28,
-      "ga": 19,
-      "gd": 9,
-      "points": 31,
-      "form": [
-        "W",
-        "W",
-        "W",
-        "D",
         "W"
       ]
     },
@@ -9522,140 +9522,140 @@
       "competitionId": "championship",
       "position": 6,
       "teamId": "southampton",
-      "played": 16,
+      "played": 17,
       "won": 9,
-      "drawn": 4,
+      "drawn": 5,
       "lost": 3,
-      "gf": 31,
-      "ga": 15,
+      "gf": 32,
+      "ga": 16,
       "gd": 16,
-      "points": 27,
+      "points": 28,
       "form": [
-        "W",
         "W",
         "D",
         "L",
-        "W"
+        "W",
+        "D"
       ]
     },
     {
       "competitionId": "championship",
       "position": 7,
       "teamId": "queens-park-rangers",
-      "played": 16,
+      "played": 17,
       "won": 7,
-      "drawn": 6,
+      "drawn": 7,
       "lost": 3,
-      "gf": 25,
-      "ga": 18,
+      "gf": 26,
+      "ga": 19,
       "gd": 7,
-      "points": 27,
+      "points": 28,
       "form": [
-        "W",
         "L",
         "D",
         "W",
-        "W"
+        "W",
+        "D"
       ]
     },
     {
       "competitionId": "championship",
       "position": 8,
       "teamId": "swansea-city",
-      "played": 16,
+      "played": 17,
       "won": 8,
       "drawn": 3,
-      "lost": 5,
-      "gf": 24,
-      "ga": 20,
-      "gd": 4,
+      "lost": 6,
+      "gf": 25,
+      "ga": 22,
+      "gd": 3,
       "points": 27,
       "form": [
-        "L",
         "W",
         "L",
         "L",
-        "D"
+        "D",
+        "L"
       ]
     },
     {
       "competitionId": "championship",
       "position": 9,
       "teamId": "sheffield-united",
-      "played": 16,
+      "played": 17,
       "won": 7,
-      "drawn": 4,
+      "drawn": 5,
       "lost": 5,
-      "gf": 25,
-      "ga": 19,
+      "gf": 26,
+      "ga": 20,
       "gd": 6,
-      "points": 25,
+      "points": 26,
       "form": [
-        "D",
         "W",
         "W",
         "L",
-        "W"
+        "W",
+        "D"
       ]
     },
     {
       "competitionId": "championship",
       "position": 10,
-      "teamId": "west-ham-united",
-      "played": 16,
-      "won": 6,
-      "drawn": 6,
-      "lost": 4,
-      "gf": 38,
-      "ga": 24,
-      "gd": 14,
-      "points": 24,
+      "teamId": "portsmouth",
+      "played": 17,
+      "won": 7,
+      "drawn": 5,
+      "lost": 5,
+      "gf": 22,
+      "ga": 19,
+      "gd": 3,
+      "points": 26,
       "form": [
-        "L",
+        "D",
+        "W",
         "L",
         "D",
-        "L",
-        "D"
+        "W"
       ]
     },
     {
       "competitionId": "championship",
       "position": 11,
       "teamId": "norwich-city",
-      "played": 16,
+      "played": 17,
       "won": 8,
-      "drawn": 0,
+      "drawn": 1,
       "lost": 8,
-      "gf": 34,
-      "ga": 25,
+      "gf": 35,
+      "ga": 26,
       "gd": 9,
-      "points": 24,
+      "points": 25,
       "form": [
         "W",
         "W",
         "W",
         "W",
-        "W"
+        "D"
       ]
     },
     {
       "competitionId": "championship",
       "position": 12,
-      "teamId": "portsmouth",
-      "played": 16,
+      "teamId": "west-ham-united",
+      "played": 17,
       "won": 6,
-      "drawn": 5,
+      "drawn": 6,
       "lost": 5,
-      "gf": 21,
-      "ga": 19,
-      "gd": 2,
-      "points": 23,
+      "gf": 38,
+      "ga": 25,
+      "gd": 13,
+      "points": 24,
       "form": [
-        "W",
-        "D",
-        "W",
         "L",
-        "D"
+        "D",
+        "L",
+        "D",
+        "L"
       ]
     },
     {
@@ -9682,45 +9682,85 @@
       "competitionId": "championship",
       "position": 14,
       "teamId": "wrexham",
-      "played": 16,
+      "played": 17,
       "won": 5,
-      "drawn": 6,
+      "drawn": 7,
       "lost": 5,
-      "gf": 19,
-      "ga": 20,
+      "gf": 20,
+      "ga": 21,
       "gd": -1,
-      "points": 21,
+      "points": 22,
       "form": [
-        "L",
         "L",
         "W",
         "D",
-        "W"
+        "W",
+        "D"
       ]
     },
     {
       "competitionId": "championship",
       "position": 15,
-      "teamId": "cardiff-city",
-      "played": 16,
-      "won": 4,
-      "drawn": 6,
-      "lost": 6,
-      "gf": 28,
-      "ga": 29,
-      "gd": -1,
-      "points": 18,
+      "teamId": "charlton-athletic",
+      "played": 17,
+      "won": 5,
+      "drawn": 5,
+      "lost": 7,
+      "gf": 18,
+      "ga": 25,
+      "gd": -7,
+      "points": 20,
       "form": [
+        "L",
+        "L",
         "W",
         "L",
-        "D",
-        "W",
-        "L"
+        "W"
       ]
     },
     {
       "competitionId": "championship",
       "position": 16,
+      "teamId": "bristol-city",
+      "played": 17,
+      "won": 5,
+      "drawn": 4,
+      "lost": 8,
+      "gf": 17,
+      "ga": 27,
+      "gd": -10,
+      "points": 19,
+      "form": [
+        "W",
+        "L",
+        "L",
+        "L",
+        "D"
+      ]
+    },
+    {
+      "competitionId": "championship",
+      "position": 17,
+      "teamId": "cardiff-city",
+      "played": 17,
+      "won": 4,
+      "drawn": 6,
+      "lost": 7,
+      "gf": 28,
+      "ga": 33,
+      "gd": -5,
+      "points": 18,
+      "form": [
+        "L",
+        "D",
+        "W",
+        "L",
+        "L"
+      ]
+    },
+    {
+      "competitionId": "championship",
+      "position": 18,
       "teamId": "millwall",
       "played": 16,
       "won": 5,
@@ -9740,7 +9780,7 @@
     },
     {
       "competitionId": "championship",
-      "position": 17,
+      "position": 19,
       "teamId": "bolton-wanderers",
       "played": 16,
       "won": 5,
@@ -9760,67 +9800,7 @@
     },
     {
       "competitionId": "championship",
-      "position": 18,
-      "teamId": "bristol-city",
-      "played": 16,
-      "won": 5,
-      "drawn": 3,
-      "lost": 8,
-      "gf": 16,
-      "ga": 26,
-      "gd": -10,
-      "points": 18,
-      "form": [
-        "D",
-        "W",
-        "L",
-        "L",
-        "L"
-      ]
-    },
-    {
-      "competitionId": "championship",
-      "position": 19,
-      "teamId": "charlton-athletic",
-      "played": 16,
-      "won": 4,
-      "drawn": 5,
-      "lost": 7,
-      "gf": 14,
-      "ga": 25,
-      "gd": -11,
-      "points": 17,
-      "form": [
-        "L",
-        "L",
-        "L",
-        "W",
-        "L"
-      ]
-    },
-    {
-      "competitionId": "championship",
       "position": 20,
-      "teamId": "lincoln-city",
-      "played": 16,
-      "won": 4,
-      "drawn": 3,
-      "lost": 9,
-      "gf": 15,
-      "ga": 27,
-      "gd": -12,
-      "points": 15,
-      "form": [
-        "W",
-        "L",
-        "L",
-        "L",
-        "L"
-      ]
-    },
-    {
-      "competitionId": "championship",
-      "position": 21,
       "teamId": "watford",
       "played": 16,
       "won": 4,
@@ -9840,7 +9820,47 @@
     },
     {
       "competitionId": "championship",
+      "position": 21,
+      "teamId": "lincoln-city",
+      "played": 17,
+      "won": 4,
+      "drawn": 3,
+      "lost": 10,
+      "gf": 15,
+      "ga": 31,
+      "gd": -16,
+      "points": 15,
+      "form": [
+        "L",
+        "L",
+        "L",
+        "L",
+        "L"
+      ]
+    },
+    {
+      "competitionId": "championship",
       "position": 22,
+      "teamId": "preston-north-end",
+      "played": 17,
+      "won": 3,
+      "drawn": 3,
+      "lost": 11,
+      "gf": 18,
+      "ga": 31,
+      "gd": -13,
+      "points": 12,
+      "form": [
+        "L",
+        "L",
+        "W",
+        "D",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "championship",
+      "position": 23,
       "teamId": "burnley",
       "played": 16,
       "won": 1,
@@ -9860,42 +9880,22 @@
     },
     {
       "competitionId": "championship",
-      "position": 23,
+      "position": 24,
       "teamId": "derby-county",
-      "played": 16,
+      "played": 17,
       "won": 2,
       "drawn": 4,
-      "lost": 10,
-      "gf": 14,
-      "ga": 32,
-      "gd": -18,
-      "points": 10,
-      "form": [
-        "D",
-        "L",
-        "L",
-        "W",
-        "L"
-      ]
-    },
-    {
-      "competitionId": "championship",
-      "position": 24,
-      "teamId": "preston-north-end",
-      "played": 16,
-      "won": 2,
-      "drawn": 3,
       "lost": 11,
       "gf": 14,
-      "ga": 31,
-      "gd": -17,
-      "points": 9,
+      "ga": 35,
+      "gd": -21,
+      "points": 10,
       "form": [
-        "D",
         "L",
         "L",
         "W",
-        "D"
+        "L",
+        "L"
       ]
     }
   ],
@@ -19781,7 +19781,7 @@
       "id": "espn-401878348",
       "competitionId": "scottish-premiership",
       "kickoffUtc": "2026-11-24T19:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "hibernian",
         "name": "Hibernian"
@@ -19792,6 +19792,34 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "goals": [
+        {
+          "minute": "40'",
+          "side": "home",
+          "scorer": "Martin Boyle",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "minute": "42'",
+          "side": "home",
+          "scorer": "Nicky Cadden",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "67'",
+          "side": "away",
+          "scorer": "Joe Wright",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "Sport TV"
@@ -19812,7 +19840,7 @@
       "id": "espn-401878345",
       "competitionId": "scottish-premiership",
       "kickoffUtc": "2026-11-24T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "rangers",
         "name": "Rangers"
@@ -19823,6 +19851,48 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 3,
+        "away": 2
+      },
+      "goals": [
+        {
+          "minute": "30'",
+          "side": "away",
+          "scorer": "Brad Lyons",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "46'",
+          "side": "home",
+          "scorer": "Ryan Naderi",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "47'",
+          "side": "home",
+          "scorer": "Djeidi Gassama",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "56'",
+          "side": "home",
+          "scorer": "Nicolas Raskin",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "57'",
+          "side": "away",
+          "scorer": "Findlay Marshall",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "Sport TV"
@@ -21413,7 +21483,7 @@
       "id": "espn-401841335",
       "competitionId": "brasileirao",
       "kickoffUtc": "2026-11-24T21:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "chapecoense",
         "name": "Chapecoense"
@@ -21424,6 +21494,36 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 3,
+        "away": 0
+      },
+      "goals": [
+        {
+          "minute": "5'",
+          "side": "home",
+          "scorer": "Camilo",
+          "assist": "Giovanni Augusto",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "32'",
+          "side": "home",
+          "scorer": "Max",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "90'",
+          "side": "home",
+          "scorer": "Miguel Carvalho",
+          "assist": "Rubens Tadeu Hartmann Ricoldi",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "Canal 11"
@@ -23683,7 +23783,7 @@
       "id": "espn-401880148",
       "competitionId": "championship",
       "kickoffUtc": "2026-11-24T19:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "bristol-city",
         "name": "Bristol City"
@@ -23694,6 +23794,28 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "goals": [
+        {
+          "minute": "7'",
+          "side": "away",
+          "scorer": "Joe Worrall",
+          "assist": "Benjamin Whiteman",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "51'",
+          "side": "home",
+          "scorer": "Cameron Pring",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvAbroad": [
         {
           "country": "gb",
@@ -23715,7 +23837,7 @@
       "id": "espn-401880147",
       "competitionId": "championship",
       "kickoffUtc": "2026-11-24T19:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "cardiff-city",
         "name": "Cardiff City"
@@ -23726,6 +23848,44 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 0,
+        "away": 4
+      },
+      "goals": [
+        {
+          "minute": "27'",
+          "side": "away",
+          "scorer": "Thierry Small",
+          "assist": "Stanley Mills",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "32'",
+          "side": "away",
+          "scorer": "Alfie Devine",
+          "assist": "Andy Moran",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "63'",
+          "side": "away",
+          "scorer": "Andy Moran",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "69'",
+          "side": "away",
+          "scorer": "Andrew Hughes",
+          "assist": "Alfie Devine",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvAbroad": [
         {
           "country": "gb",
@@ -23740,7 +23900,7 @@
       "id": "espn-401880146",
       "competitionId": "championship",
       "kickoffUtc": "2026-11-24T19:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "charlton-athletic",
         "name": "Charlton Athletic"
@@ -23751,6 +23911,42 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 4,
+        "away": 0
+      },
+      "goals": [
+        {
+          "minute": "8'",
+          "side": "home",
+          "scorer": "Joe Rankin-Costello",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "13'",
+          "side": "home",
+          "scorer": "Ivan Mesik",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "48'",
+          "side": "home",
+          "scorer": "Tyreece Campbell",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "90+4'",
+          "side": "home",
+          "scorer": "Miles Leaburn",
+          "assist": "Joshua Edwards",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvAbroad": [
         {
           "country": "gb",
@@ -23765,7 +23961,7 @@
       "id": "espn-401880145",
       "competitionId": "championship",
       "kickoffUtc": "2026-11-24T19:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "middlesbrough",
         "name": "Middlesbrough"
@@ -23776,6 +23972,36 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "goals": [
+        {
+          "minute": "9'",
+          "side": "home",
+          "scorer": "Myles Peart-Harris",
+          "assist": "Neto Borges",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "22'",
+          "side": "away",
+          "scorer": "Joseph Opoku",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "54'",
+          "side": "home",
+          "scorer": "Will Lankshear",
+          "assist": "Myles Peart-Harris",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvAbroad": [
         {
           "country": "gb",
@@ -23790,7 +24016,7 @@
       "id": "espn-401880144",
       "competitionId": "championship",
       "kickoffUtc": "2026-11-24T19:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "norwich-city",
         "name": "Norwich City"
@@ -23801,6 +24027,29 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "goals": [
+        {
+          "minute": "41'",
+          "side": "away",
+          "scorer": "Harvey Vale",
+          "assist": "Kealey Adamson",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "48'",
+          "side": "home",
+          "scorer": "Anthony Musaba",
+          "assist": "Mathias Kvistgaarden",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvAbroad": [
         {
           "country": "gb",
@@ -23815,7 +24064,7 @@
       "id": "espn-401880143",
       "competitionId": "championship",
       "kickoffUtc": "2026-11-24T19:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "portsmouth",
         "name": "Portsmouth"
@@ -23826,6 +24075,20 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "goals": [
+        {
+          "minute": "31'",
+          "side": "home",
+          "scorer": "Odin Bailey",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvAbroad": [
         {
           "country": "gb",
@@ -23847,7 +24110,7 @@
       "id": "espn-401880142",
       "competitionId": "championship",
       "kickoffUtc": "2026-11-24T19:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "sheffield-united",
         "name": "Sheffield United"
@@ -23858,6 +24121,28 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "goals": [
+        {
+          "minute": "10'",
+          "side": "away",
+          "scorer": "Lewis Dobbin",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "90'",
+          "side": "home",
+          "scorer": "Sydie Peck",
+          "assist": "Jordan Ayew",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvAbroad": [
         {
           "country": "gb",
@@ -23872,7 +24157,7 @@
       "id": "espn-401880141",
       "competitionId": "championship",
       "kickoffUtc": "2026-11-24T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "wolverhampton-wanderers",
         "name": "Wolverhampton Wanderers"
@@ -23883,6 +24168,35 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 3,
+        "away": 0
+      },
+      "goals": [
+        {
+          "minute": "29'",
+          "side": "home",
+          "scorer": "Adam Armstrong",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "74'",
+          "side": "home",
+          "scorer": "Mateus Mané",
+          "assist": "Rodrigo Gomes",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "76'",
+          "side": "home",
+          "scorer": "Adam Armstrong",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvAbroad": [
         {
           "country": "gb",
@@ -25451,6 +25765,11 @@
           "value": 8
         },
         {
+          "playerName": "Ryan Naderi",
+          "teamId": "rangers",
+          "value": 8
+        },
+        {
           "playerName": "Jacob Murrell",
           "teamId": "falkirk",
           "value": 8
@@ -25461,18 +25780,13 @@
           "value": 7
         },
         {
-          "playerName": "Ryan Naderi",
-          "teamId": "rangers",
-          "value": 7
+          "playerName": "Kevin Nisbet",
+          "teamId": "aberdeen",
+          "value": 6
         },
         {
           "playerName": "Josh Fowler",
           "teamId": "st-johnstone",
-          "value": 6
-        },
-        {
-          "playerName": "Kevin Nisbet",
-          "teamId": "aberdeen",
           "value": 6
         },
         {
@@ -25518,6 +25832,16 @@
           "value": 5
         },
         {
+          "playerName": "Djeidi Gassama",
+          "teamId": "rangers",
+          "value": 4
+        },
+        {
+          "playerName": "Ryan Naderi",
+          "teamId": "rangers",
+          "value": 4
+        },
+        {
           "playerName": "Tom Sparrow",
           "teamId": "motherwell",
           "value": 3
@@ -25535,16 +25859,6 @@
         {
           "playerName": "Jesse Randall",
           "teamId": "dundee-united",
-          "value": 3
-        },
-        {
-          "playerName": "Djeidi Gassama",
-          "teamId": "rangers",
-          "value": 3
-        },
-        {
-          "playerName": "Sabah Kerjota",
-          "teamId": "heart-of-midlothian",
           "value": 3
         }
       ]
@@ -25732,6 +26046,11 @@
           "value": 9
         },
         {
+          "playerName": "Giovanni Augusto",
+          "teamId": "chapecoense",
+          "value": 8
+        },
+        {
           "playerName": "Erick",
           "teamId": "vitoria",
           "value": 7
@@ -25754,11 +26073,6 @@
         {
           "playerName": "Keny Arroyo",
           "teamId": "cruzeiro",
-          "value": 7
-        },
-        {
-          "playerName": "João Cruz",
-          "teamId": "athletico-pr",
           "value": 7
         }
       ]
@@ -26090,7 +26404,7 @@
         {
           "playerName": "Will Lankshear",
           "teamId": "middlesbrough",
-          "value": 13
+          "value": 14
         },
         {
           "playerName": "Andri Gudjohnsen",
@@ -26123,18 +26437,18 @@
           "value": 7
         },
         {
+          "playerName": "Adam Armstrong",
+          "teamId": "wolverhampton-wanderers",
+          "value": 7
+        },
+        {
+          "playerName": "Sydie Peck",
+          "teamId": "sheffield-united",
+          "value": 6
+        },
+        {
           "playerName": "Fernando López",
           "teamId": "wolverhampton-wanderers",
-          "value": 6
-        },
-        {
-          "playerName": "Konstantinos Mavropanos",
-          "teamId": "west-ham-united",
-          "value": 6
-        },
-        {
-          "playerName": "Yousef Salech",
-          "teamId": "cardiff-city",
           "value": 6
         }
       ],
@@ -26160,6 +26474,11 @@
           "value": 6
         },
         {
+          "playerName": "Mathias Kvistgaarden",
+          "teamId": "norwich-city",
+          "value": 5
+        },
+        {
           "playerName": "Lucas Pires",
           "teamId": "burnley",
           "value": 5
@@ -26175,18 +26494,13 @@
           "value": 4
         },
         {
-          "playerName": "Gaizka Larrazabal",
-          "teamId": "bolton-wanderers",
-          "value": 4
-        },
-        {
           "playerName": "Valentín Castellanos",
           "teamId": "west-ham-united",
           "value": 4
         },
         {
-          "playerName": "Ethan Galbraith",
-          "teamId": "stoke-city",
+          "playerName": "Gaizka Larrazabal",
+          "teamId": "bolton-wanderers",
           "value": 4
         }
       ]
@@ -26256,7 +26570,7 @@
     {
       "competitionId": "scottish-premiership",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T16:23:34Z",
+      "lastSuccessUtc": "2026-11-25T14:16:00Z",
       "stale": false
     },
     {
@@ -26268,7 +26582,7 @@
     {
       "competitionId": "brasileirao",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T16:23:34Z",
+      "lastSuccessUtc": "2026-11-25T14:16:00Z",
       "stale": false
     },
     {
@@ -26292,7 +26606,7 @@
     {
       "competitionId": "championship",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-24T16:23:34Z",
+      "lastSuccessUtc": "2026-11-25T14:16:00Z",
       "stale": false
     }
   ],

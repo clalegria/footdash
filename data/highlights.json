@@ -2,51 +2,81 @@
   "channels": [
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-11-25T04:09:24.100Z",
+      "lastSuccessUtc": "2026-11-25T14:16:18.066Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-11-25T04:09:24.100Z",
+      "lastSuccessUtc": "2026-11-25T14:16:18.066Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-11-25T04:09:24.100Z",
+      "lastSuccessUtc": "2026-11-25T14:16:18.066Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-11-25T04:09:24.100Z",
+      "lastSuccessUtc": "2026-11-25T14:16:18.066Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-11-25T04:09:24.100Z",
+      "lastSuccessUtc": "2026-11-25T14:16:18.066Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-11-25T04:09:24.100Z",
+      "lastSuccessUtc": "2026-11-25T14:16:18.066Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-11-25T04:09:24.100Z",
+      "lastSuccessUtc": "2026-11-25T14:16:18.066Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-11-25T04:09:24.100Z",
+      "lastSuccessUtc": "2026-11-25T14:16:18.066Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-11-25T04:09:24.100Z",
+      "lastSuccessUtc": "2026-11-25T14:16:18.066Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "MuXGpzIIsqo",
+      "title": "Was This The BEST DERBY of ALL TIME ⁉️😳 Borussia Dortmund 4-4 FC Schalke 04",
+      "publishedUtc": "2026-11-25T13:00:36Z",
+      "channel": "Bundesliga"
+    },
+    {
+      "id": "vwG4oIQJxcM",
+      "title": "\"How Can I Defend Like This?\" | The Best REFCAM Clips From Round 12 | Serie A 2026/27",
+      "publishedUtc": "2026-11-25T12:00:12Z",
+      "channel": "Serie A"
+    },
+    {
+      "id": "iXKLVQ5WnpY",
+      "title": "Las MEJORES JUGADAS de PEDRI en LALIGA EA SPORTS",
+      "publishedUtc": "2026-11-25T11:00:03Z",
+      "channel": "LaLiga"
+    },
+    {
+      "id": "S9980AeQlM4",
+      "title": "El partidazo del Barça, la sorpresa del Espanyol y el récord de Simeone | JORNADA DE TRES",
+      "publishedUtc": "2026-11-25T08:16:38Z",
+      "channel": "LaLiga"
+    },
+    {
+      "id": "VUx9uar7cj4",
+      "title": "TOP SAVES 🧤 From the Serie A Round 12 | 2026/27",
+      "publishedUtc": "2026-11-25T08:00:19Z",
+      "channel": "Serie A"
+    },
     {
       "id": "6evkX9pQ03o",
       "title": "Golos da Noite | terça-feira, Matchday 5 | Champions League 26/27",
@@ -1774,48 +1804,6 @@
       "title": "The Premier Pub | Man. United em zona de despromoção",
       "publishedUtc": "2026-11-11T15:00:23Z",
       "channel": "DAZN Portugal"
-    },
-    {
-      "id": "rY3l9REntDk",
-      "title": "REFCAM Valencia CF vs Real Madrid",
-      "publishedUtc": "2026-11-11T14:00:23Z",
-      "channel": "LaLiga"
-    },
-    {
-      "id": "hrjWRxvkH_E",
-      "title": "When Dani Olmo Became WORLD CLASS In the Bundesliga 🚀",
-      "publishedUtc": "2026-11-11T13:00:31Z",
-      "channel": "Bundesliga"
-    },
-    {
-      "id": "dfAlgeDIgVA",
-      "title": "CS Marítimo - Vamos à Bola T4 | sport tv",
-      "publishedUtc": "2026-11-11T12:31:18Z",
-      "channel": "Sport TV"
-    },
-    {
-      "id": "bVDyVaT-ktI",
-      "title": "Best of Lazio: Gennaro Gattuso | Philadelphia Coach of the Month: October 2026 | Serie A 2026/27",
-      "publishedUtc": "2026-11-11T12:00:15Z",
-      "channel": "Serie A"
-    },
-    {
-      "id": "8tlswHDgab4",
-      "title": "Everyone Thought It Was A Goal... Until These Tackles!",
-      "publishedUtc": "2026-11-11T11:21:55Z",
-      "channel": "Premier League"
-    },
-    {
-      "id": "Dver9ChEE5o",
-      "title": "ARDA GÜLER está BRILLANDO en el REAL MADRID ✨",
-      "publishedUtc": "2026-11-11T11:00:11Z",
-      "channel": "LaLiga"
-    },
-    {
-      "id": "TY-iGrA4sg8",
-      "title": "A Calcio Journey | Episode 3 | Rossoneri like AC Milan",
-      "publishedUtc": "2026-11-11T09:00:01Z",
-      "channel": "Serie A"
     }
   ]
 }
