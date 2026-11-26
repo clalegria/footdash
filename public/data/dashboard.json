@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-11-25T23:07:03Z",
+  "generatedUtc": "2026-11-26T04:59:19Z",
   "competitions": [
     {
       "id": "liga-portugal",
@@ -2296,6 +2296,15 @@
       "country": "br"
     },
     {
+      "id": "corinthians",
+      "name": "Corinthians",
+      "shortName": "Corinthians",
+      "abbreviation": "COR",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/874.png",
+      "country": "br"
+    },
+    {
       "id": "gremio",
       "name": "Grêmio",
       "shortName": "Grêmio",
@@ -2311,15 +2320,6 @@
       "abbreviation": "MIR",
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/9169.png",
-      "country": "br"
-    },
-    {
-      "id": "corinthians",
-      "name": "Corinthians",
-      "shortName": "Corinthians",
-      "abbreviation": "COR",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/874.png",
       "country": "br"
     },
     {
@@ -8280,19 +8280,19 @@
       "competitionId": "brasileirao",
       "position": 7,
       "teamId": "atletico-mg",
-      "played": 35,
+      "played": 36,
       "won": 14,
-      "drawn": 9,
+      "drawn": 10,
       "lost": 12,
-      "gf": 44,
-      "ga": 40,
+      "gf": 45,
+      "ga": 41,
       "gd": 4,
-      "points": 51,
+      "points": 52,
       "form": [
-        "W",
         "L",
         "L",
         "L",
+        "D",
         "D"
       ]
     },
@@ -8439,6 +8439,26 @@
     {
       "competitionId": "brasileirao",
       "position": 15,
+      "teamId": "corinthians",
+      "played": 36,
+      "won": 10,
+      "drawn": 11,
+      "lost": 15,
+      "gf": 41,
+      "ga": 43,
+      "gd": -2,
+      "points": 41,
+      "form": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "D"
+      ]
+    },
+    {
+      "competitionId": "brasileirao",
+      "position": 16,
       "teamId": "gremio",
       "played": 36,
       "won": 10,
@@ -8458,7 +8478,7 @@
     },
     {
       "competitionId": "brasileirao",
-      "position": 16,
+      "position": 17,
       "teamId": "mirassol",
       "played": 36,
       "won": 10,
@@ -8474,26 +8494,6 @@
         "W",
         "D",
         "L"
-      ]
-    },
-    {
-      "competitionId": "brasileirao",
-      "position": 17,
-      "teamId": "corinthians",
-      "played": 35,
-      "won": 10,
-      "drawn": 10,
-      "lost": 15,
-      "gf": 40,
-      "ga": 42,
-      "gd": -2,
-      "points": 40,
-      "form": [
-        "D",
-        "L",
-        "W",
-        "D",
-        "W"
       ]
     },
     {
@@ -21155,278 +21155,6 @@
       "source": "espn"
     },
     {
-      "id": "espn-401841315",
-      "competitionId": "brasileirao",
-      "kickoffUtc": "2026-11-18T22:30:00Z",
-      "status": "FINISHED",
-      "home": {
-        "id": "coritiba",
-        "name": "Coritiba"
-      },
-      "away": {
-        "id": "santos",
-        "name": "Santos"
-      },
-      "importance": 0,
-      "source": "espn",
-      "score": {
-        "home": 0,
-        "away": 1
-      },
-      "goals": [
-        {
-          "minute": "90+2'",
-          "side": "away",
-          "scorer": "Gabriel Barbosa",
-          "ownGoal": false,
-          "penalty": false
-        }
-      ],
-      "goalDetail": "full",
-      "tvPt": {
-        "channels": [
-          "Canal 11"
-        ],
-        "confidence": "likely"
-      }
-    },
-    {
-      "id": "espn-401841310",
-      "competitionId": "brasileirao",
-      "kickoffUtc": "2026-11-18T23:00:00Z",
-      "status": "FINISHED",
-      "home": {
-        "id": "remo",
-        "name": "Remo"
-      },
-      "away": {
-        "id": "chapecoense",
-        "name": "Chapecoense"
-      },
-      "importance": 0,
-      "source": "espn",
-      "score": {
-        "home": 2,
-        "away": 0
-      },
-      "goals": [
-        {
-          "minute": "3'",
-          "side": "home",
-          "scorer": "Jajá",
-          "assist": "Patrick",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "20'",
-          "side": "home",
-          "scorer": "Patrick",
-          "ownGoal": false,
-          "penalty": true
-        }
-      ],
-      "goalDetail": "full",
-      "tvPt": {
-        "channels": [
-          "Canal 11"
-        ],
-        "confidence": "likely"
-      }
-    },
-    {
-      "id": "espn-401841314",
-      "competitionId": "brasileirao",
-      "kickoffUtc": "2026-11-18T23:30:00Z",
-      "status": "FINISHED",
-      "home": {
-        "id": "cruzeiro",
-        "name": "Cruzeiro"
-      },
-      "away": {
-        "id": "palmeiras",
-        "name": "Palmeiras"
-      },
-      "importance": 0,
-      "source": "espn",
-      "score": {
-        "home": 2,
-        "away": 1
-      },
-      "goals": [
-        {
-          "minute": "46'",
-          "side": "away",
-          "scorer": "Ramón Sosa",
-          "assist": "Lucas Evangelista",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "74'",
-          "side": "home",
-          "scorer": "Matheus Pereira",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "77'",
-          "side": "home",
-          "scorer": "Khellven",
-          "ownGoal": true,
-          "penalty": false
-        }
-      ],
-      "goalDetail": "full",
-      "tvPt": {
-        "channels": [
-          "Canal 11"
-        ],
-        "confidence": "likely"
-      }
-    },
-    {
-      "id": "espn-401841313",
-      "competitionId": "brasileirao",
-      "kickoffUtc": "2026-11-18T23:30:00Z",
-      "status": "FINISHED",
-      "home": {
-        "id": "flamengo",
-        "name": "Flamengo"
-      },
-      "away": {
-        "id": "athletico-pr",
-        "name": "Athletico-PR"
-      },
-      "importance": 0,
-      "source": "espn",
-      "score": {
-        "home": 2,
-        "away": 1
-      },
-      "goals": [
-        {
-          "minute": "11'",
-          "side": "away",
-          "scorer": "Kerwin Vargas",
-          "assist": "Bruno Zapelli",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "17'",
-          "side": "home",
-          "scorer": "Jorge Carrascal",
-          "assist": "Guillermo Varela",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "27'",
-          "side": "home",
-          "scorer": "Jorginho",
-          "ownGoal": false,
-          "penalty": true
-        }
-      ],
-      "goalDetail": "full",
-      "tvPt": {
-        "channels": [
-          "Canal 11"
-        ],
-        "confidence": "likely"
-      }
-    },
-    {
-      "id": "espn-401841316",
-      "competitionId": "brasileirao",
-      "kickoffUtc": "2026-11-19T00:30:00Z",
-      "status": "FINISHED",
-      "home": {
-        "id": "corinthians",
-        "name": "Corinthians"
-      },
-      "away": {
-        "id": "botafogo",
-        "name": "Botafogo"
-      },
-      "importance": 0,
-      "source": "espn",
-      "score": {
-        "home": 4,
-        "away": 0
-      },
-      "goals": [
-        {
-          "minute": "28'",
-          "side": "home",
-          "scorer": "Kaio",
-          "assist": "Vitinho",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "34'",
-          "side": "home",
-          "scorer": "Memphis Depay",
-          "assist": "Kaio",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "60'",
-          "side": "home",
-          "scorer": "Kaio",
-          "assist": "Memphis Depay",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "67'",
-          "side": "home",
-          "scorer": "Kaio",
-          "assist": "Vitinho",
-          "ownGoal": false,
-          "penalty": false
-        }
-      ],
-      "goalDetail": "full",
-      "tvPt": {
-        "channels": [
-          "Canal 11"
-        ],
-        "confidence": "likely"
-      }
-    },
-    {
-      "id": "espn-401841312",
-      "competitionId": "brasileirao",
-      "kickoffUtc": "2026-11-19T00:30:00Z",
-      "status": "FINISHED",
-      "home": {
-        "id": "gremio",
-        "name": "Grêmio"
-      },
-      "away": {
-        "id": "bahia",
-        "name": "Bahia"
-      },
-      "importance": 0,
-      "source": "espn",
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "goals": [],
-      "goalDetail": "full",
-      "tvPt": {
-        "channels": [
-          "Canal 11"
-        ],
-        "confidence": "likely"
-      }
-    },
-    {
       "id": "espn-401841308",
       "competitionId": "brasileirao",
       "kickoffUtc": "2026-11-19T22:30:00Z",
@@ -22075,7 +21803,7 @@
       "id": "espn-401841319",
       "competitionId": "brasileirao",
       "kickoffUtc": "2026-11-25T23:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "atletico-mg",
         "name": "Atlético-MG"
@@ -22086,6 +21814,29 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "goals": [
+        {
+          "minute": "70'",
+          "side": "away",
+          "scorer": "Kaio",
+          "assist": "Fabrizio Angileri",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "90+2'",
+          "side": "home",
+          "scorer": "Tomás Cuello",
+          "assist": "Alexsander",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "Canal 11"
@@ -22281,6 +22032,226 @@
       "away": {
         "id": "vasco-da-gama",
         "name": "Vasco da Gama"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Canal 11"
+        ],
+        "confidence": "likely"
+      }
+    },
+    {
+      "id": "espn-401841338",
+      "competitionId": "brasileirao",
+      "kickoffUtc": "2026-12-03T00:30:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "athletico-pr",
+        "name": "Athletico-PR"
+      },
+      "away": {
+        "id": "sao-paulo",
+        "name": "São Paulo"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Canal 11"
+        ],
+        "confidence": "likely"
+      }
+    },
+    {
+      "id": "espn-401841339",
+      "competitionId": "brasileirao",
+      "kickoffUtc": "2026-12-03T00:30:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "bahia",
+        "name": "Bahia"
+      },
+      "away": {
+        "id": "atletico-mg",
+        "name": "Atlético-MG"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Canal 11"
+        ],
+        "confidence": "likely"
+      }
+    },
+    {
+      "id": "espn-401841340",
+      "competitionId": "brasileirao",
+      "kickoffUtc": "2026-12-03T00:30:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "cruzeiro",
+        "name": "Cruzeiro"
+      },
+      "away": {
+        "id": "internacional",
+        "name": "Internacional"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Canal 11"
+        ],
+        "confidence": "likely"
+      }
+    },
+    {
+      "id": "espn-401841341",
+      "competitionId": "brasileirao",
+      "kickoffUtc": "2026-12-03T00:30:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "flamengo",
+        "name": "Flamengo"
+      },
+      "away": {
+        "id": "chapecoense",
+        "name": "Chapecoense"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Canal 11"
+        ],
+        "confidence": "likely"
+      }
+    },
+    {
+      "id": "espn-401841347",
+      "competitionId": "brasileirao",
+      "kickoffUtc": "2026-12-03T00:30:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "gremio",
+        "name": "Grêmio"
+      },
+      "away": {
+        "id": "mirassol",
+        "name": "Mirassol"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Canal 11"
+        ],
+        "confidence": "likely"
+      }
+    },
+    {
+      "id": "espn-401841343",
+      "competitionId": "brasileirao",
+      "kickoffUtc": "2026-12-03T00:30:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "palmeiras",
+        "name": "Palmeiras"
+      },
+      "away": {
+        "id": "coritiba",
+        "name": "Coritiba"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Canal 11"
+        ],
+        "confidence": "likely"
+      }
+    },
+    {
+      "id": "espn-401841344",
+      "competitionId": "brasileirao",
+      "kickoffUtc": "2026-12-03T00:30:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "red-bull-bragantino",
+        "name": "Red Bull Bragantino"
+      },
+      "away": {
+        "id": "fluminense",
+        "name": "Fluminense"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Canal 11"
+        ],
+        "confidence": "likely"
+      }
+    },
+    {
+      "id": "espn-401841345",
+      "competitionId": "brasileirao",
+      "kickoffUtc": "2026-12-03T00:30:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "remo",
+        "name": "Remo"
+      },
+      "away": {
+        "id": "corinthians",
+        "name": "Corinthians"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Canal 11"
+        ],
+        "confidence": "likely"
+      }
+    },
+    {
+      "id": "espn-401841346",
+      "competitionId": "brasileirao",
+      "kickoffUtc": "2026-12-03T00:30:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "santos",
+        "name": "Santos"
+      },
+      "away": {
+        "id": "botafogo",
+        "name": "Botafogo"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Canal 11"
+        ],
+        "confidence": "likely"
+      }
+    },
+    {
+      "id": "espn-401841342",
+      "competitionId": "brasileirao",
+      "kickoffUtc": "2026-12-03T00:30:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "vasco-da-gama",
+        "name": "Vasco da Gama"
+      },
+      "away": {
+        "id": "vitoria",
+        "name": "Vitória"
       },
       "importance": 0,
       "source": "espn",
@@ -27225,7 +27196,7 @@
     {
       "competitionId": "brasileirao",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-25T16:02:34Z",
+      "lastSuccessUtc": "2026-11-26T04:59:19Z",
       "stale": false
     },
     {

@@ -2,51 +2,57 @@
   "channels": [
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-11-25T23:07:15.475Z",
+      "lastSuccessUtc": "2026-11-26T04:59:26.235Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-11-25T23:07:15.475Z",
+      "lastSuccessUtc": "2026-11-26T04:59:26.235Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-11-25T23:07:15.475Z",
+      "lastSuccessUtc": "2026-11-26T04:59:26.235Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-11-25T23:07:15.475Z",
+      "lastSuccessUtc": "2026-11-26T04:59:26.235Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-11-25T23:07:15.475Z",
+      "lastSuccessUtc": "2026-11-26T04:59:26.235Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-11-25T23:07:15.475Z",
+      "lastSuccessUtc": "2026-11-26T04:59:26.235Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-11-25T23:07:15.475Z",
+      "lastSuccessUtc": "2026-11-26T04:59:26.235Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-11-25T23:07:15.475Z",
+      "lastSuccessUtc": "2026-11-26T04:59:26.235Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-11-25T23:07:15.475Z",
+      "lastSuccessUtc": "2026-11-26T04:59:26.235Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "dMJT6UkMw6A",
+      "title": "Paddock Club - Arte ou Artificial?",
+      "publishedUtc": "2026-11-25T23:51:29Z",
+      "channel": "DAZN Portugal"
+    },
     {
       "id": "FNfJWnV7Vjw",
       "title": "Golos da Noite | quarta-feira, Matchday 5 | Champions League 26/27",
@@ -1930,12 +1936,6 @@
       "title": "Le soluzioni dell’INTER e il ruolo di HERMOSO: le curiosità della giornata 11 📝 | TATTICAMENTE S1 E9",
       "publishedUtc": "2026-11-12T09:00:36Z",
       "channel": "Serie A"
-    },
-    {
-      "id": "HuvCOw5IQAw",
-      "title": "Formula 1: As BATALHAS MAIS INTENSAS entre pilotos em 2026",
-      "publishedUtc": "2026-11-12T03:07:25Z",
-      "channel": "DAZN Portugal"
     }
   ]
 }
