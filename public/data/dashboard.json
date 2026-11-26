@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-11-26T04:59:19Z",
+  "generatedUtc": "2026-11-26T15:46:47Z",
   "competitions": [
     {
       "id": "liga-portugal",
@@ -11439,6 +11439,318 @@
       ]
     },
     {
+      "id": "espn-401879222",
+      "competitionId": "premier-league",
+      "kickoffUtc": "2026-12-02T19:30:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "chelsea",
+        "name": "Chelsea"
+      },
+      "away": {
+        "id": "crystal-palace",
+        "name": "Crystal Palace"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports",
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        }
+      ]
+    },
+    {
+      "id": "espn-401879220",
+      "competitionId": "premier-league",
+      "kickoffUtc": "2026-12-02T19:30:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "hull-city",
+        "name": "Hull City"
+      },
+      "away": {
+        "id": "nottingham-forest",
+        "name": "Nottingham Forest"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports",
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        }
+      ]
+    },
+    {
+      "id": "espn-401879219",
+      "competitionId": "premier-league",
+      "kickoffUtc": "2026-12-02T19:30:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "liverpool",
+        "name": "Liverpool"
+      },
+      "away": {
+        "id": "sunderland",
+        "name": "Sunderland"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports",
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        }
+      ]
+    },
+    {
+      "id": "espn-401879218",
+      "competitionId": "premier-league",
+      "kickoffUtc": "2026-12-02T19:30:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "manchester-city",
+        "name": "Manchester City"
+      },
+      "away": {
+        "id": "leeds-united",
+        "name": "Leeds United"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports",
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        }
+      ]
+    },
+    {
+      "id": "espn-401879223",
+      "competitionId": "premier-league",
+      "kickoffUtc": "2026-12-02T20:15:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "afc-bournemouth",
+        "name": "AFC Bournemouth"
+      },
+      "away": {
+        "id": "brighton-hove-albion",
+        "name": "Brighton & Hove Albion"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports",
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        }
+      ]
+    },
+    {
+      "id": "espn-401878751",
+      "competitionId": "premier-league",
+      "kickoffUtc": "2026-12-02T20:15:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "aston-villa",
+        "name": "Aston Villa"
+      },
+      "away": {
+        "id": "everton",
+        "name": "Everton"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports",
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        }
+      ]
+    },
+    {
+      "id": "espn-401878750",
+      "competitionId": "premier-league",
+      "kickoffUtc": "2026-12-02T20:15:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "brentford",
+        "name": "Brentford"
+      },
+      "away": {
+        "id": "arsenal",
+        "name": "Arsenal"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports",
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        }
+      ]
+    },
+    {
+      "id": "espn-401879217",
+      "competitionId": "premier-league",
+      "kickoffUtc": "2026-12-02T20:15:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "newcastle-united",
+        "name": "Newcastle United"
+      },
+      "away": {
+        "id": "manchester-united",
+        "name": "Manchester United"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports",
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        }
+      ]
+    },
+    {
       "id": "espn-401882805",
       "competitionId": "la-liga",
       "kickoffUtc": "2026-11-20T20:00:00Z",
@@ -12720,6 +13032,104 @@
         {
           "country": "us",
           "channels": [
+            "ESPN Deportes",
+            "ESPN+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
+    },
+    {
+      "id": "espn-401882698",
+      "competitionId": "la-liga",
+      "kickoffUtc": "2026-12-02T18:00:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "real-sociedad",
+        "name": "Real Sociedad"
+      },
+      "away": {
+        "id": "real-madrid",
+        "name": "Real Madrid"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Premier Sports",
+            "Disney+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+",
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "ESPN2",
+            "ESPN Deportes",
+            "ESPN+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
+    },
+    {
+      "id": "espn-401882700",
+      "competitionId": "la-liga",
+      "kickoffUtc": "2026-12-02T20:30:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "fc-barcelona",
+        "name": "Barcelona"
+      },
+      "away": {
+        "id": "atletico-madrid",
+        "name": "Atlético Madrid"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Premier Sports",
+            "Disney+"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+",
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "ESPN2",
             "ESPN Deportes",
             "ESPN+"
           ],
@@ -18323,7 +18733,7 @@
       "id": "espn-401915816",
       "competitionId": "conference-league",
       "kickoffUtc": "2026-11-26T15:30:00Z",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "home": {
         "id": "kairat-almaty",
         "name": "Kairat Almaty"
@@ -18334,6 +18744,10 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
       "tvPt": {
         "channels": [
           "DAZN",
@@ -19752,7 +20166,16 @@
           "DAZN"
         ],
         "confidence": "likely"
-      }
+      },
+      "tvAbroad": [
+        {
+          "country": "us",
+          "channels": [
+            "ESPN+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401875530",
@@ -19818,7 +20241,16 @@
           "DAZN"
         ],
         "confidence": "likely"
-      }
+      },
+      "tvAbroad": [
+        {
+          "country": "us",
+          "channels": [
+            "ESPN+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401875534",
@@ -19862,7 +20294,16 @@
           "DAZN"
         ],
         "confidence": "likely"
-      }
+      },
+      "tvAbroad": [
+        {
+          "country": "us",
+          "channels": [
+            "ESPN+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401875533",
@@ -19884,7 +20325,16 @@
           "DAZN"
         ],
         "confidence": "likely"
-      }
+      },
+      "tvAbroad": [
+        {
+          "country": "us",
+          "channels": [
+            "ESPN+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     },
     {
       "id": "espn-401878338",
@@ -20616,6 +21066,192 @@
       "away": {
         "id": "celtic",
         "name": "Celtic"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        }
+      ]
+    },
+    {
+      "id": "espn-401878326",
+      "competitionId": "scottish-premiership",
+      "kickoffUtc": "2026-12-02T19:45:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "dundee",
+        "name": "Dundee"
+      },
+      "away": {
+        "id": "celtic",
+        "name": "Celtic"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        }
+      ]
+    },
+    {
+      "id": "espn-401878325",
+      "competitionId": "scottish-premiership",
+      "kickoffUtc": "2026-12-02T19:45:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "falkirk",
+        "name": "Falkirk"
+      },
+      "away": {
+        "id": "motherwell",
+        "name": "Motherwell"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        }
+      ]
+    },
+    {
+      "id": "espn-401878324",
+      "competitionId": "scottish-premiership",
+      "kickoffUtc": "2026-12-02T19:45:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "heart-of-midlothian",
+        "name": "Heart of Midlothian"
+      },
+      "away": {
+        "id": "aberdeen",
+        "name": "Aberdeen"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        }
+      ]
+    },
+    {
+      "id": "espn-401878323",
+      "competitionId": "scottish-premiership",
+      "kickoffUtc": "2026-12-02T19:45:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "kilmarnock",
+        "name": "Kilmarnock"
+      },
+      "away": {
+        "id": "hibernian",
+        "name": "Hibernian"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        }
+      ]
+    },
+    {
+      "id": "espn-401878322",
+      "competitionId": "scottish-premiership",
+      "kickoffUtc": "2026-12-02T19:45:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "rangers",
+        "name": "Rangers"
+      },
+      "away": {
+        "id": "dundee-united",
+        "name": "Dundee United"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        }
+      ]
+    },
+    {
+      "id": "espn-401878321",
+      "competitionId": "scottish-premiership",
+      "kickoffUtc": "2026-12-02T19:45:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "st-johnstone",
+        "name": "St Johnstone"
+      },
+      "away": {
+        "id": "st-mirren",
+        "name": "St Mirren"
       },
       "importance": 0,
       "source": "espn",
@@ -25951,9 +26587,24 @@
           "value": 6
         },
         {
+          "playerName": "Luis Suárez",
+          "teamId": "sporting-cp",
+          "value": 6
+        },
+        {
           "playerName": "Tasos Douvikas",
           "teamId": "como",
           "value": 6
+        },
+        {
+          "playerName": "Nicolo Tresoldi",
+          "teamId": "club-brugge",
+          "value": 5
+        },
+        {
+          "playerName": "Donyell Malen",
+          "teamId": "as-roma",
+          "value": 5
         },
         {
           "playerName": "Erling Haaland",
@@ -25961,9 +26612,14 @@
           "value": 5
         },
         {
-          "playerName": "Nicolo Tresoldi",
-          "teamId": "club-brugge",
-          "value": 5
+          "playerName": "Fabián Ruiz",
+          "teamId": "paris-saint-germain",
+          "value": 4
+        },
+        {
+          "playerName": "Bruno Fernandes",
+          "teamId": "manchester-united",
+          "value": 4
         },
         {
           "playerName": "Alexey Batrakov",
@@ -25973,26 +26629,6 @@
         {
           "playerName": "Serhou Guirassy",
           "teamId": "borussia-dortmund",
-          "value": 4
-        },
-        {
-          "playerName": "Harry Kane",
-          "teamId": "bayern-munich",
-          "value": 4
-        },
-        {
-          "playerName": "Fabián Ruiz",
-          "teamId": "paris-saint-germain",
-          "value": 4
-        },
-        {
-          "playerName": "Luis Suárez",
-          "teamId": "sporting-cp",
-          "value": 4
-        },
-        {
-          "playerName": "Donyell Malen",
-          "teamId": "as-roma",
           "value": 4
         }
       ],
@@ -26018,6 +26654,26 @@
           "value": 4
         },
         {
+          "playerName": "Zlatko Tripic",
+          "teamId": "viking-fk",
+          "value": 3
+        },
+        {
+          "playerName": "Matìas Soulè",
+          "teamId": "as-roma",
+          "value": 3
+        },
+        {
+          "playerName": "Maghnes Akliouche",
+          "teamId": "paris-saint-germain",
+          "value": 3
+        },
+        {
+          "playerName": "Rio Ngumoha",
+          "teamId": "liverpool",
+          "value": 3
+        },
+        {
           "playerName": "Christopher Nkunku",
           "teamId": "rb-leipzig",
           "value": 3
@@ -26025,26 +26681,6 @@
         {
           "playerName": "Yvan Dibango",
           "teamId": "lask-linz",
-          "value": 3
-        },
-        {
-          "playerName": "Harry Kane",
-          "teamId": "bayern-munich",
-          "value": 3
-        },
-        {
-          "playerName": "Zlatko Tripic",
-          "teamId": "viking-fk",
-          "value": 3
-        },
-        {
-          "playerName": "Kostas Tsimikas",
-          "teamId": "liverpool",
-          "value": 3
-        },
-        {
-          "playerName": "Maghnes Akliouche",
-          "teamId": "paris-saint-germain",
           "value": 3
         }
       ]
@@ -27041,13 +27677,13 @@
           "value": 7
         },
         {
-          "playerName": "Isaac Price",
-          "teamId": "west-bromwich-albion",
+          "playerName": "Sam Dalby",
+          "teamId": "bolton-wanderers",
           "value": 7
         },
         {
-          "playerName": "Sam Dalby",
-          "teamId": "bolton-wanderers",
+          "playerName": "Isaac Price",
+          "teamId": "west-bromwich-albion",
           "value": 7
         },
         {
@@ -27056,13 +27692,13 @@
           "value": 7
         },
         {
-          "playerName": "Sydie Peck",
-          "teamId": "sheffield-united",
-          "value": 6
+          "playerName": "August Priske",
+          "teamId": "birmingham-city",
+          "value": 7
         },
         {
-          "playerName": "Fernando López",
-          "teamId": "wolverhampton-wanderers",
+          "playerName": "Sydie Peck",
+          "teamId": "sheffield-united",
           "value": 6
         }
       ],
@@ -27108,13 +27744,13 @@
           "value": 4
         },
         {
-          "playerName": "Valentín Castellanos",
-          "teamId": "west-ham-united",
+          "playerName": "Gaizka Larrazabal",
+          "teamId": "bolton-wanderers",
           "value": 4
         },
         {
-          "playerName": "Gaizka Larrazabal",
-          "teamId": "bolton-wanderers",
+          "playerName": "Valentín Castellanos",
+          "teamId": "west-ham-united",
           "value": 4
         }
       ]
@@ -27124,103 +27760,103 @@
     {
       "competitionId": "liga-portugal",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-25T16:02:34Z",
+      "lastSuccessUtc": "2026-11-26T15:46:47Z",
       "stale": false
     },
     {
       "competitionId": "premier-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-25T16:02:34Z",
+      "lastSuccessUtc": "2026-11-26T15:46:47Z",
       "stale": false
     },
     {
       "competitionId": "la-liga",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-25T16:02:34Z",
+      "lastSuccessUtc": "2026-11-26T15:46:47Z",
       "stale": false
     },
     {
       "competitionId": "serie-a",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-25T16:02:34Z",
+      "lastSuccessUtc": "2026-11-26T15:46:47Z",
       "stale": false
     },
     {
       "competitionId": "bundesliga",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-25T16:02:34Z",
+      "lastSuccessUtc": "2026-11-26T15:46:47Z",
       "stale": false
     },
     {
       "competitionId": "ligue-1",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-25T16:02:34Z",
+      "lastSuccessUtc": "2026-11-26T15:46:47Z",
       "stale": false
     },
     {
       "competitionId": "champions-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-25T23:07:03Z",
+      "lastSuccessUtc": "2026-11-26T15:46:47Z",
       "stale": false
     },
     {
       "competitionId": "europa-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-25T16:02:34Z",
+      "lastSuccessUtc": "2026-11-26T15:46:47Z",
       "stale": false
     },
     {
       "competitionId": "conference-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-25T16:02:34Z",
+      "lastSuccessUtc": "2026-11-26T15:46:47Z",
       "stale": false
     },
     {
       "competitionId": "eredivisie",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-25T16:02:34Z",
+      "lastSuccessUtc": "2026-11-26T15:46:47Z",
       "stale": false
     },
     {
       "competitionId": "scottish-premiership",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-25T16:02:34Z",
+      "lastSuccessUtc": "2026-11-26T15:46:47Z",
       "stale": false
     },
     {
       "competitionId": "belgian-pro-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-25T16:02:34Z",
+      "lastSuccessUtc": "2026-11-26T15:46:47Z",
       "stale": false
     },
     {
       "competitionId": "brasileirao",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-26T04:59:19Z",
+      "lastSuccessUtc": "2026-11-26T15:46:47Z",
       "stale": false
     },
     {
       "competitionId": "super-lig",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-25T16:02:34Z",
+      "lastSuccessUtc": "2026-11-26T15:46:47Z",
       "stale": false
     },
     {
       "competitionId": "greek-super-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-25T16:02:34Z",
+      "lastSuccessUtc": "2026-11-26T15:46:47Z",
       "stale": false
     },
     {
       "competitionId": "austrian-bundesliga",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-25T16:02:34Z",
+      "lastSuccessUtc": "2026-11-26T15:46:47Z",
       "stale": false
     },
     {
       "competitionId": "championship",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-25T23:07:03Z",
+      "lastSuccessUtc": "2026-11-26T15:46:47Z",
       "stale": false
     }
   ],
