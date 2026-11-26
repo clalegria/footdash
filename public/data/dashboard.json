@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-11-26T15:46:47Z",
+  "generatedUtc": "2026-11-26T23:17:47Z",
   "competitions": [
     {
       "id": "liga-portugal",
@@ -1396,15 +1396,6 @@
       "country": "be"
     },
     {
-      "id": "olympiacos",
-      "name": "Olympiacos",
-      "shortName": "Olympiacos",
-      "abbreviation": "OLY",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/435.png",
-      "country": "gr"
-    },
-    {
       "id": "besiktas",
       "name": "Besiktas",
       "shortName": "Besiktas",
@@ -1414,24 +1405,6 @@
       "country": "tr"
     },
     {
-      "id": "dinamo-zagreb",
-      "name": "Dinamo Zagreb",
-      "shortName": "Dinamo Zagreb",
-      "abbreviation": "DZG",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/597.png",
-      "country": "hr"
-    },
-    {
-      "id": "levski-sofia",
-      "name": "Levski Sofia",
-      "shortName": "Levski Sofia",
-      "abbreviation": "LEV",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/490.png",
-      "country": "bg"
-    },
-    {
       "id": "nec-nijmegen",
       "name": "NEC Nijmegen",
       "shortName": "NEC",
@@ -1439,6 +1412,15 @@
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
       "country": "nl"
+    },
+    {
+      "id": "olympiacos",
+      "name": "Olympiacos",
+      "shortName": "Olympiacos",
+      "abbreviation": "OLY",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/435.png",
+      "country": "gr"
     },
     {
       "id": "az-alkmaar",
@@ -1459,58 +1441,22 @@
       "country": "be"
     },
     {
-      "id": "ofi-crete",
-      "name": "OFI Crete",
-      "shortName": "OFI Crete",
-      "abbreviation": "OFI",
+      "id": "levski-sofia",
+      "name": "Levski Sofia",
+      "shortName": "Levski Sofia",
+      "abbreviation": "LEV",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/1010.png",
-      "country": "gr"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/490.png",
+      "country": "bg"
     },
     {
-      "id": "omonia-nicosia",
-      "name": "Omonia Nicosia",
-      "shortName": "Omonia",
-      "abbreviation": "OMON",
+      "id": "dinamo-zagreb",
+      "name": "Dinamo Zagreb",
+      "shortName": "Dinamo Zagreb",
+      "abbreviation": "DZG",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/617.png",
-      "country": "cy"
-    },
-    {
-      "id": "torreense",
-      "name": "Torreense",
-      "shortName": "Torreense",
-      "abbreviation": "TOR",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/21615.png",
-      "country": "pt"
-    },
-    {
-      "id": "sparta-prague",
-      "name": "Sparta Prague",
-      "shortName": "Sparta",
-      "abbreviation": "SPP",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/433.png",
-      "country": "cz"
-    },
-    {
-      "id": "sk-sturm-graz",
-      "name": "SK Sturm Graz",
-      "shortName": "Sturm Graz",
-      "abbreviation": "STG",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3746.png",
-      "country": "at"
-    },
-    {
-      "id": "nk-celje",
-      "name": "NK Celje",
-      "shortName": "NK Celje",
-      "abbreviation": "NKC",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3362.png",
-      "country": "si"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/597.png",
+      "country": "hr"
     },
     {
       "id": "rb-salzburg",
@@ -1522,15 +1468,6 @@
       "country": "at"
     },
     {
-      "id": "jagiellonia-bialystok",
-      "name": "Jagiellonia Bialystok",
-      "shortName": "Jagiellonia ",
-      "abbreviation": "JAG",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/11505.png",
-      "country": "pl"
-    },
-    {
       "id": "viktoria-plzen",
       "name": "Viktoria Plzen",
       "shortName": "Viktoria Plzen",
@@ -1538,6 +1475,24 @@
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/11706.png",
       "country": "cz"
+    },
+    {
+      "id": "ofi-crete",
+      "name": "OFI Crete",
+      "shortName": "OFI Crete",
+      "abbreviation": "OFI",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/1010.png",
+      "country": "gr"
+    },
+    {
+      "id": "torreense",
+      "name": "Torreense",
+      "shortName": "Torreense",
+      "abbreviation": "TOR",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/21615.png",
+      "country": "pt"
     },
     {
       "id": "celtic",
@@ -1549,13 +1504,49 @@
       "country": "gb-sct"
     },
     {
-      "id": "hapoel-be-er",
-      "name": "Hapoel Be'er",
-      "shortName": "Hapoel Be'er",
-      "abbreviation": "HBE",
+      "id": "omonia-nicosia",
+      "name": "Omonia Nicosia",
+      "shortName": "Omonia",
+      "abbreviation": "OMON",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/13083.png",
-      "country": "il"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/617.png",
+      "country": "cy"
+    },
+    {
+      "id": "nk-celje",
+      "name": "NK Celje",
+      "shortName": "NK Celje",
+      "abbreviation": "NKC",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3362.png",
+      "country": "si"
+    },
+    {
+      "id": "sparta-prague",
+      "name": "Sparta Prague",
+      "shortName": "Sparta",
+      "abbreviation": "SPP",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/433.png",
+      "country": "cz"
+    },
+    {
+      "id": "jagiellonia-bialystok",
+      "name": "Jagiellonia Bialystok",
+      "shortName": "Jagiellonia ",
+      "abbreviation": "JAG",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/11505.png",
+      "country": "pl"
+    },
+    {
+      "id": "sk-sturm-graz",
+      "name": "SK Sturm Graz",
+      "shortName": "Sturm Graz",
+      "abbreviation": "STG",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3746.png",
+      "country": "at"
     },
     {
       "id": "lillestrom",
@@ -1576,6 +1567,15 @@
       "country": "pl"
     },
     {
+      "id": "hapoel-be-er",
+      "name": "Hapoel Be'er",
+      "shortName": "Hapoel Be'er",
+      "abbreviation": "HBE",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/13083.png",
+      "country": "il"
+    },
+    {
       "id": "ararat-armenia",
       "name": "Ararat-Armenia",
       "shortName": "Ararat-Armenia",
@@ -1583,69 +1583,6 @@
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/20024.png",
       "country": "am"
-    },
-    {
-      "id": "fc-lugano",
-      "name": "FC Lugano",
-      "shortName": "FC Lugano",
-      "abbreviation": "LUG",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/7672.png",
-      "country": "ch"
-    },
-    {
-      "id": "panathinaikos",
-      "name": "Panathinaikos",
-      "shortName": "Panathinaikos",
-      "abbreviation": "PAO",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/443.png",
-      "country": "gr"
-    },
-    {
-      "id": "fc-twente",
-      "name": "FC Twente",
-      "shortName": "FC Twente",
-      "abbreviation": "TWE",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
-      "country": "nl"
-    },
-    {
-      "id": "sk-brann",
-      "name": "SK Brann",
-      "shortName": "SK Brann",
-      "abbreviation": "SKBR",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/620.png",
-      "country": "no"
-    },
-    {
-      "id": "f-c-k-benhavn",
-      "name": "F.C. København",
-      "shortName": "København",
-      "abbreviation": "KBH",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/909.png",
-      "country": "dk"
-    },
-    {
-      "id": "csu-craiova",
-      "name": "CSU Craiova",
-      "shortName": "CSU Craiova",
-      "abbreviation": "UCRA",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/8089.png",
-      "country": "ro"
-    },
-    {
-      "id": "mjallby-aif",
-      "name": "Mjällby AIF",
-      "shortName": "Mjällby",
-      "abbreviation": "MJA",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/20301.png",
-      "country": "se"
     },
     {
       "id": "sint-truidense",
@@ -1666,6 +1603,33 @@
       "country": "nl"
     },
     {
+      "id": "panathinaikos",
+      "name": "Panathinaikos",
+      "shortName": "Panathinaikos",
+      "abbreviation": "PAO",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/443.png",
+      "country": "gr"
+    },
+    {
+      "id": "fc-lugano",
+      "name": "FC Lugano",
+      "shortName": "FC Lugano",
+      "abbreviation": "LUG",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/7672.png",
+      "country": "ch"
+    },
+    {
+      "id": "fc-twente",
+      "name": "FC Twente",
+      "shortName": "FC Twente",
+      "abbreviation": "TWE",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
+      "country": "nl"
+    },
+    {
       "id": "trabzonspor",
       "name": "Trabzonspor",
       "shortName": "Trabzonspor",
@@ -1673,6 +1637,41 @@
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
       "country": "tr"
+    },
+    {
+      "id": "mjallby-aif",
+      "name": "Mjällby AIF",
+      "shortName": "Mjällby",
+      "abbreviation": "MJA",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/20301.png",
+      "country": "se"
+    },
+    {
+      "id": "f-c-k-benhavn",
+      "name": "F.C. København",
+      "shortName": "København",
+      "abbreviation": "KBH",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/909.png",
+      "country": "dk"
+    },
+    {
+      "id": "sk-brann",
+      "name": "SK Brann",
+      "shortName": "SK Brann",
+      "abbreviation": "SKBR",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/620.png",
+      "country": "no"
+    },
+    {
+      "id": "universitatea-craiova",
+      "name": "Universitatea Craiova",
+      "shortName": "Craiova",
+      "abbreviation": "CRA",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/8089.png"
     },
     {
       "id": "hajduk-split",
@@ -1684,58 +1683,13 @@
       "country": "hr"
     },
     {
-      "id": "red-star-belgrade",
-      "name": "Red Star Belgrade",
-      "shortName": "Red Star",
-      "abbreviation": "RSB",
+      "id": "agf",
+      "name": "AGF",
+      "shortName": "AGF",
+      "abbreviation": "AGF",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2290.png",
-      "country": "rs"
-    },
-    {
-      "id": "kaa-gent",
-      "name": "KAA Gent",
-      "shortName": "KAA Gent",
-      "abbreviation": "GENT",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3611.png",
-      "country": "be"
-    },
-    {
-      "id": "riga-fc",
-      "name": "Riga FC",
-      "shortName": "Riga FC",
-      "abbreviation": "RIG",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/19246.png",
-      "country": "lv"
-    },
-    {
-      "id": "fc-thun",
-      "name": "FC Thun",
-      "shortName": "FC Thun",
-      "abbreviation": "THUN",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3024.png",
-      "country": "ch"
-    },
-    {
-      "id": "borac-banja-luka",
-      "name": "Borac Banja Luka",
-      "shortName": "Borac",
-      "abbreviation": "BBL",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/20710.png",
-      "country": "ba"
-    },
-    {
-      "id": "lincoln-red-imps",
-      "name": "Lincoln Red Imps",
-      "shortName": "Red Imps",
-      "abbreviation": "LRI",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/17856.png",
-      "country": "gi"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/7853.png",
+      "country": "dk"
     },
     {
       "id": "jablonec",
@@ -1747,13 +1701,13 @@
       "country": "cz"
     },
     {
-      "id": "agf",
-      "name": "AGF",
-      "shortName": "AGF",
-      "abbreviation": "AGF",
+      "id": "red-star-belgrade",
+      "name": "Red Star Belgrade",
+      "shortName": "Red Star",
+      "abbreviation": "RSB",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/7853.png",
-      "country": "dk"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2290.png",
+      "country": "rs"
     },
     {
       "id": "fc-nordsj-lland",
@@ -1774,6 +1728,15 @@
       "country": "al"
     },
     {
+      "id": "kaa-gent",
+      "name": "KAA Gent",
+      "shortName": "KAA Gent",
+      "abbreviation": "GENT",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3611.png",
+      "country": "be"
+    },
+    {
       "id": "kairat-almaty",
       "name": "Kairat Almaty",
       "shortName": "Kairat Almaty",
@@ -1781,15 +1744,6 @@
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2528.png",
       "country": "kz"
-    },
-    {
-      "id": "cska-sofia",
-      "name": "CSKA Sofia",
-      "shortName": "CSKA Sofia",
-      "abbreviation": "CSKA",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/10834.png",
-      "country": "bg"
     },
     {
       "id": "iberia-1999",
@@ -1801,33 +1755,6 @@
       "country": "ge"
     },
     {
-      "id": "pafos",
-      "name": "Pafos",
-      "shortName": "Pafos",
-      "abbreviation": "PAF",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/22281.png",
-      "country": "cy"
-    },
-    {
-      "id": "heart-of-midlothian",
-      "name": "Heart of Midlothian",
-      "shortName": "Hearts",
-      "abbreviation": "HOM",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
-      "country": "gb-sct"
-    },
-    {
-      "id": "kups-kuopio",
-      "name": "KuPS Kuopio",
-      "shortName": "KuPS Kuopio",
-      "abbreviation": "KUPS",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/8169.png",
-      "country": "fi"
-    },
-    {
       "id": "fc-midtjylland",
       "name": "FC Midtjylland",
       "shortName": "Midtjylland",
@@ -1835,6 +1762,24 @@
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/572.png",
       "country": "dk"
+    },
+    {
+      "id": "borac-banja-luka",
+      "name": "Borac Banja Luka",
+      "shortName": "Borac",
+      "abbreviation": "BBL",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/20710.png",
+      "country": "ba"
+    },
+    {
+      "id": "riga-fc",
+      "name": "Riga FC",
+      "shortName": "Riga FC",
+      "abbreviation": "RIG",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/19246.png",
+      "country": "lv"
     },
     {
       "id": "inter-d-escaldes",
@@ -1846,6 +1791,24 @@
       "country": "ad"
     },
     {
+      "id": "lincoln-red-imps",
+      "name": "Lincoln Red Imps",
+      "shortName": "Red Imps",
+      "abbreviation": "LRI",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/17856.png",
+      "country": "gi"
+    },
+    {
+      "id": "fc-thun",
+      "name": "FC Thun",
+      "shortName": "FC Thun",
+      "abbreviation": "THUN",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3024.png",
+      "country": "ch"
+    },
+    {
       "id": "kauno-zalgiris",
       "name": "Kauno Zalgiris",
       "shortName": "Kauno Zalgiris",
@@ -1853,6 +1816,42 @@
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/20028.png",
       "country": "lt"
+    },
+    {
+      "id": "cska-sofia",
+      "name": "CSKA Sofia",
+      "shortName": "CSKA Sofia",
+      "abbreviation": "CSKA",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/10834.png",
+      "country": "bg"
+    },
+    {
+      "id": "heart-of-midlothian",
+      "name": "Heart of Midlothian",
+      "shortName": "Hearts",
+      "abbreviation": "HOM",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
+      "country": "gb-sct"
+    },
+    {
+      "id": "pafos",
+      "name": "Pafos",
+      "shortName": "Pafos",
+      "abbreviation": "PAF",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/22281.png",
+      "country": "cy"
+    },
+    {
+      "id": "kups-kuopio",
+      "name": "KuPS Kuopio",
+      "shortName": "KuPS Kuopio",
+      "abbreviation": "KUPS",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/8169.png",
+      "country": "fi"
     },
     {
       "id": "heerenveen",
@@ -5867,16 +5866,17 @@
     {
       "competitionId": "europa-league",
       "position": 1,
-      "teamId": "sl-benfica",
-      "played": 4,
-      "won": 4,
+      "teamId": "afc-bournemouth",
+      "played": 5,
+      "won": 5,
       "drawn": 0,
       "lost": 0,
       "gf": 13,
       "ga": 3,
       "gd": 10,
-      "points": 12,
+      "points": 15,
       "form": [
+        "W",
         "W",
         "W",
         "W",
@@ -5886,18 +5886,19 @@
     {
       "competitionId": "europa-league",
       "position": 2,
-      "teamId": "afc-bournemouth",
-      "played": 4,
+      "teamId": "juventus",
+      "played": 5,
       "won": 4,
-      "drawn": 0,
+      "drawn": 1,
       "lost": 0,
-      "gf": 11,
-      "ga": 2,
-      "gd": 9,
-      "points": 12,
+      "gf": 15,
+      "ga": 5,
+      "gd": 10,
+      "points": 13,
       "form": [
         "W",
         "W",
+        "D",
         "W",
         "W"
       ]
@@ -5906,13 +5907,693 @@
       "competitionId": "europa-league",
       "position": 3,
       "teamId": "ferencvaros",
-      "played": 4,
+      "played": 5,
       "won": 4,
-      "drawn": 0,
+      "drawn": 1,
       "lost": 0,
       "gf": 11,
       "ga": 3,
       "gd": 8,
+      "points": 13,
+      "form": [
+        "W",
+        "W",
+        "W",
+        "W",
+        "D"
+      ]
+    },
+    {
+      "competitionId": "europa-league",
+      "position": 4,
+      "teamId": "bayer-leverkusen",
+      "played": 5,
+      "won": 4,
+      "drawn": 0,
+      "lost": 1,
+      "gf": 10,
+      "ga": 1,
+      "gd": 9,
+      "points": 12,
+      "form": [
+        "W",
+        "W",
+        "W",
+        "L",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "europa-league",
+      "position": 5,
+      "teamId": "sl-benfica",
+      "played": 5,
+      "won": 4,
+      "drawn": 0,
+      "lost": 1,
+      "gf": 13,
+      "ga": 7,
+      "gd": 6,
+      "points": 12,
+      "form": [
+        "W",
+        "W",
+        "W",
+        "W",
+        "L"
+      ]
+    },
+    {
+      "competitionId": "europa-league",
+      "position": 6,
+      "teamId": "union-st-gilloise",
+      "played": 5,
+      "won": 3,
+      "drawn": 2,
+      "lost": 0,
+      "gf": 12,
+      "ga": 4,
+      "gd": 8,
+      "points": 11,
+      "form": [
+        "W",
+        "D",
+        "W",
+        "W",
+        "D"
+      ]
+    },
+    {
+      "competitionId": "europa-league",
+      "position": 7,
+      "teamId": "besiktas",
+      "played": 5,
+      "won": 3,
+      "drawn": 1,
+      "lost": 1,
+      "gf": 13,
+      "ga": 9,
+      "gd": 4,
+      "points": 10,
+      "form": [
+        "W",
+        "W",
+        "D",
+        "L",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "europa-league",
+      "position": 8,
+      "teamId": "nec-nijmegen",
+      "played": 5,
+      "won": 3,
+      "drawn": 1,
+      "lost": 1,
+      "gf": 11,
+      "ga": 10,
+      "gd": 1,
+      "points": 10,
+      "form": [
+        "L",
+        "D",
+        "W",
+        "W",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "europa-league",
+      "position": 9,
+      "teamId": "olympiacos",
+      "played": 5,
+      "won": 3,
+      "drawn": 1,
+      "lost": 1,
+      "gf": 6,
+      "ga": 5,
+      "gd": 1,
+      "points": 10,
+      "form": [
+        "W",
+        "W",
+        "W",
+        "D",
+        "L"
+      ]
+    },
+    {
+      "competitionId": "europa-league",
+      "position": 10,
+      "teamId": "az-alkmaar",
+      "played": 5,
+      "won": 3,
+      "drawn": 0,
+      "lost": 2,
+      "gf": 11,
+      "ga": 6,
+      "gd": 5,
+      "points": 9,
+      "form": [
+        "L",
+        "W",
+        "W",
+        "L",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "europa-league",
+      "position": 11,
+      "teamId": "anderlecht",
+      "played": 5,
+      "won": 3,
+      "drawn": 0,
+      "lost": 2,
+      "gf": 9,
+      "ga": 4,
+      "gd": 5,
+      "points": 9,
+      "form": [
+        "L",
+        "L",
+        "W",
+        "W",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "europa-league",
+      "position": 12,
+      "teamId": "crystal-palace",
+      "played": 5,
+      "won": 2,
+      "drawn": 2,
+      "lost": 1,
+      "gf": 11,
+      "ga": 7,
+      "gd": 4,
+      "points": 8,
+      "form": [
+        "W",
+        "L",
+        "D",
+        "D",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "europa-league",
+      "position": 13,
+      "teamId": "sunderland",
+      "played": 5,
+      "won": 2,
+      "drawn": 2,
+      "lost": 1,
+      "gf": 5,
+      "ga": 5,
+      "gd": 0,
+      "points": 8,
+      "form": [
+        "W",
+        "W",
+        "D",
+        "L",
+        "D"
+      ]
+    },
+    {
+      "competitionId": "europa-league",
+      "position": 14,
+      "teamId": "lyon",
+      "played": 5,
+      "won": 2,
+      "drawn": 2,
+      "lost": 1,
+      "gf": 6,
+      "ga": 7,
+      "gd": -1,
+      "points": 8,
+      "form": [
+        "W",
+        "W",
+        "L",
+        "D",
+        "D"
+      ]
+    },
+    {
+      "competitionId": "europa-league",
+      "position": 15,
+      "teamId": "tsg-hoffenheim",
+      "played": 5,
+      "won": 2,
+      "drawn": 1,
+      "lost": 2,
+      "gf": 9,
+      "ga": 7,
+      "gd": 2,
+      "points": 7,
+      "form": [
+        "L",
+        "L",
+        "W",
+        "D",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "europa-league",
+      "position": 16,
+      "teamId": "levski-sofia",
+      "played": 5,
+      "won": 2,
+      "drawn": 1,
+      "lost": 2,
+      "gf": 4,
+      "ga": 4,
+      "gd": 0,
+      "points": 7,
+      "form": [
+        "L",
+        "D",
+        "W",
+        "W",
+        "L"
+      ]
+    },
+    {
+      "competitionId": "europa-league",
+      "position": 17,
+      "teamId": "dinamo-zagreb",
+      "played": 5,
+      "won": 2,
+      "drawn": 1,
+      "lost": 2,
+      "gf": 5,
+      "ga": 6,
+      "gd": -1,
+      "points": 7,
+      "form": [
+        "D",
+        "W",
+        "L",
+        "W",
+        "L"
+      ]
+    },
+    {
+      "competitionId": "europa-league",
+      "position": 18,
+      "teamId": "rb-salzburg",
+      "played": 5,
+      "won": 2,
+      "drawn": 1,
+      "lost": 2,
+      "gf": 5,
+      "ga": 8,
+      "gd": -3,
+      "points": 7,
+      "form": [
+        "W",
+        "L",
+        "D",
+        "L",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "europa-league",
+      "position": 19,
+      "teamId": "viktoria-plzen",
+      "played": 5,
+      "won": 2,
+      "drawn": 0,
+      "lost": 3,
+      "gf": 7,
+      "ga": 7,
+      "gd": 0,
+      "points": 6,
+      "form": [
+        "L",
+        "L",
+        "L",
+        "W",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "europa-league",
+      "position": 20,
+      "teamId": "ac-milan",
+      "played": 5,
+      "won": 2,
+      "drawn": 0,
+      "lost": 3,
+      "gf": 8,
+      "ga": 9,
+      "gd": -1,
+      "points": 6,
+      "form": [
+        "L",
+        "W",
+        "L",
+        "L",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "europa-league",
+      "position": 21,
+      "teamId": "ofi-crete",
+      "played": 5,
+      "won": 2,
+      "drawn": 0,
+      "lost": 3,
+      "gf": 6,
+      "ga": 7,
+      "gd": -1,
+      "points": 6,
+      "form": [
+        "W",
+        "L",
+        "L",
+        "W",
+        "L"
+      ]
+    },
+    {
+      "competitionId": "europa-league",
+      "position": 22,
+      "teamId": "stade-rennais",
+      "played": 5,
+      "won": 1,
+      "drawn": 3,
+      "lost": 1,
+      "gf": 5,
+      "ga": 6,
+      "gd": -1,
+      "points": 6,
+      "form": [
+        "D",
+        "W",
+        "D",
+        "D",
+        "L"
+      ]
+    },
+    {
+      "competitionId": "europa-league",
+      "position": 23,
+      "teamId": "torreense",
+      "played": 5,
+      "won": 2,
+      "drawn": 0,
+      "lost": 3,
+      "gf": 8,
+      "ga": 11,
+      "gd": -3,
+      "points": 6,
+      "form": [
+        "W",
+        "L",
+        "L",
+        "W",
+        "L"
+      ]
+    },
+    {
+      "competitionId": "europa-league",
+      "position": 24,
+      "teamId": "marseille",
+      "played": 5,
+      "won": 2,
+      "drawn": 0,
+      "lost": 3,
+      "gf": 3,
+      "ga": 6,
+      "gd": -3,
+      "points": 6,
+      "form": [
+        "L",
+        "L",
+        "L",
+        "W",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "europa-league",
+      "position": 25,
+      "teamId": "celtic",
+      "played": 5,
+      "won": 2,
+      "drawn": 0,
+      "lost": 3,
+      "gf": 8,
+      "ga": 12,
+      "gd": -4,
+      "points": 6,
+      "form": [
+        "L",
+        "L",
+        "L",
+        "W",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "europa-league",
+      "position": 26,
+      "teamId": "omonia-nicosia",
+      "played": 5,
+      "won": 2,
+      "drawn": 0,
+      "lost": 3,
+      "gf": 7,
+      "ga": 11,
+      "gd": -4,
+      "points": 6,
+      "form": [
+        "W",
+        "W",
+        "L",
+        "L",
+        "L"
+      ]
+    },
+    {
+      "competitionId": "europa-league",
+      "position": 27,
+      "teamId": "real-sociedad",
+      "played": 5,
+      "won": 1,
+      "drawn": 2,
+      "lost": 2,
+      "gf": 10,
+      "ga": 6,
+      "gd": 4,
+      "points": 5,
+      "form": [
+        "L",
+        "D",
+        "W",
+        "D",
+        "L"
+      ]
+    },
+    {
+      "competitionId": "europa-league",
+      "position": 28,
+      "teamId": "nk-celje",
+      "played": 5,
+      "won": 1,
+      "drawn": 2,
+      "lost": 2,
+      "gf": 5,
+      "ga": 9,
+      "gd": -4,
+      "points": 5,
+      "form": [
+        "L",
+        "L",
+        "D",
+        "W",
+        "D"
+      ]
+    },
+    {
+      "competitionId": "europa-league",
+      "position": 29,
+      "teamId": "sparta-prague",
+      "played": 5,
+      "won": 1,
+      "drawn": 1,
+      "lost": 3,
+      "gf": 8,
+      "ga": 10,
+      "gd": -2,
+      "points": 4,
+      "form": [
+        "W",
+        "D",
+        "L",
+        "L",
+        "L"
+      ]
+    },
+    {
+      "competitionId": "europa-league",
+      "position": 30,
+      "teamId": "jagiellonia-bialystok",
+      "played": 5,
+      "won": 1,
+      "drawn": 1,
+      "lost": 3,
+      "gf": 5,
+      "ga": 8,
+      "gd": -3,
+      "points": 4,
+      "form": [
+        "L",
+        "W",
+        "L",
+        "L",
+        "D"
+      ]
+    },
+    {
+      "competitionId": "europa-league",
+      "position": 31,
+      "teamId": "sk-sturm-graz",
+      "played": 5,
+      "won": 1,
+      "drawn": 1,
+      "lost": 3,
+      "gf": 4,
+      "ga": 9,
+      "gd": -5,
+      "points": 4,
+      "form": [
+        "D",
+        "L",
+        "W",
+        "L",
+        "L"
+      ]
+    },
+    {
+      "competitionId": "europa-league",
+      "position": 32,
+      "teamId": "celta-vigo",
+      "played": 5,
+      "won": 1,
+      "drawn": 0,
+      "lost": 4,
+      "gf": 5,
+      "ga": 8,
+      "gd": -3,
+      "points": 3,
+      "form": [
+        "L",
+        "L",
+        "W",
+        "L",
+        "L"
+      ]
+    },
+    {
+      "competitionId": "europa-league",
+      "position": 33,
+      "teamId": "lillestrom",
+      "played": 5,
+      "won": 0,
+      "drawn": 2,
+      "lost": 3,
+      "gf": 2,
+      "ga": 10,
+      "gd": -8,
+      "points": 2,
+      "form": [
+        "L",
+        "D",
+        "L",
+        "L",
+        "D"
+      ]
+    },
+    {
+      "competitionId": "europa-league",
+      "position": 34,
+      "teamId": "lech-poznan",
+      "played": 5,
+      "won": 0,
+      "drawn": 2,
+      "lost": 3,
+      "gf": 4,
+      "ga": 14,
+      "gd": -10,
+      "points": 2,
+      "form": [
+        "L",
+        "L",
+        "D",
+        "L",
+        "D"
+      ]
+    },
+    {
+      "competitionId": "europa-league",
+      "position": 35,
+      "teamId": "hapoel-be-er",
+      "played": 5,
+      "won": 0,
+      "drawn": 1,
+      "lost": 4,
+      "gf": 2,
+      "ga": 10,
+      "gd": -8,
+      "points": 1,
+      "form": [
+        "D",
+        "L",
+        "L",
+        "L",
+        "L"
+      ]
+    },
+    {
+      "competitionId": "europa-league",
+      "position": 36,
+      "teamId": "ararat-armenia",
+      "played": 5,
+      "won": 0,
+      "drawn": 0,
+      "lost": 5,
+      "gf": 4,
+      "ga": 16,
+      "gd": -12,
+      "points": 0,
+      "form": [
+        "L",
+        "L",
+        "L",
+        "L",
+        "L"
+      ]
+    },
+    {
+      "competitionId": "conference-league",
+      "position": 1,
+      "teamId": "as-monaco",
+      "played": 4,
+      "won": 4,
+      "drawn": 0,
+      "lost": 0,
+      "gf": 10,
+      "ga": 3,
+      "gd": 7,
       "points": 12,
       "form": [
         "W",
@@ -5922,16 +6603,16 @@
       ]
     },
     {
-      "competitionId": "europa-league",
-      "position": 4,
-      "teamId": "union-st-gilloise",
+      "competitionId": "conference-league",
+      "position": 2,
+      "teamId": "brighton-hove-albion",
       "played": 4,
       "won": 3,
       "drawn": 1,
       "lost": 0,
-      "gf": 10,
-      "ga": 2,
-      "gd": 8,
+      "gf": 9,
+      "ga": 0,
+      "gd": 9,
       "points": 10,
       "form": [
         "W",
@@ -5941,54 +6622,54 @@
       ]
     },
     {
-      "competitionId": "europa-league",
-      "position": 5,
-      "teamId": "juventus",
+      "competitionId": "conference-league",
+      "position": 3,
+      "teamId": "sint-truidense",
       "played": 4,
       "won": 3,
       "drawn": 1,
       "lost": 0,
-      "gf": 11,
-      "ga": 4,
-      "gd": 7,
-      "points": 10,
-      "form": [
-        "W",
-        "W",
-        "D",
-        "W"
-      ]
-    },
-    {
-      "competitionId": "europa-league",
-      "position": 6,
-      "teamId": "olympiacos",
-      "played": 4,
-      "won": 3,
-      "drawn": 1,
-      "lost": 0,
-      "gf": 4,
+      "gf": 6,
       "ga": 1,
-      "gd": 3,
+      "gd": 5,
       "points": 10,
       "form": [
         "W",
         "W",
-        "W",
-        "D"
+        "D",
+        "W"
       ]
     },
     {
-      "competitionId": "europa-league",
-      "position": 7,
-      "teamId": "bayer-leverkusen",
+      "competitionId": "conference-league",
+      "position": 4,
+      "teamId": "ajax-amsterdam",
       "played": 4,
       "won": 3,
       "drawn": 0,
       "lost": 1,
-      "gf": 8,
-      "ga": 1,
-      "gd": 7,
+      "gf": 13,
+      "ga": 3,
+      "gd": 10,
+      "points": 9,
+      "form": [
+        "L",
+        "W",
+        "W",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "conference-league",
+      "position": 5,
+      "teamId": "panathinaikos",
+      "played": 4,
+      "won": 3,
+      "drawn": 0,
+      "lost": 1,
+      "gf": 11,
+      "ga": 6,
+      "gd": 5,
       "points": 9,
       "form": [
         "W",
@@ -5998,205 +6679,205 @@
       ]
     },
     {
-      "competitionId": "europa-league",
-      "position": 8,
-      "teamId": "besiktas",
+      "competitionId": "conference-league",
+      "position": 6,
+      "teamId": "fc-lugano",
       "played": 4,
-      "won": 2,
-      "drawn": 1,
+      "won": 3,
+      "drawn": 0,
       "lost": 1,
       "gf": 11,
-      "ga": 8,
-      "gd": 3,
-      "points": 7,
+      "ga": 6,
+      "gd": 5,
+      "points": 9,
       "form": [
         "W",
         "W",
-        "D",
+        "W",
         "L"
       ]
     },
     {
-      "competitionId": "europa-league",
+      "competitionId": "conference-league",
+      "position": 7,
+      "teamId": "fc-twente",
+      "played": 4,
+      "won": 3,
+      "drawn": 0,
+      "lost": 1,
+      "gf": 9,
+      "ga": 4,
+      "gd": 5,
+      "points": 9,
+      "form": [
+        "W",
+        "W",
+        "W",
+        "L"
+      ]
+    },
+    {
+      "competitionId": "conference-league",
+      "position": 8,
+      "teamId": "trabzonspor",
+      "played": 4,
+      "won": 3,
+      "drawn": 0,
+      "lost": 1,
+      "gf": 8,
+      "ga": 4,
+      "gd": 4,
+      "points": 9,
+      "form": [
+        "W",
+        "W",
+        "L",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "conference-league",
       "position": 9,
-      "teamId": "dinamo-zagreb",
+      "teamId": "sc-freiburg",
+      "played": 4,
+      "won": 3,
+      "drawn": 0,
+      "lost": 1,
+      "gf": 6,
+      "ga": 6,
+      "gd": 0,
+      "points": 9,
+      "form": [
+        "W",
+        "L",
+        "W",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "conference-league",
+      "position": 10,
+      "teamId": "braga",
+      "played": 4,
+      "won": 2,
+      "drawn": 1,
+      "lost": 1,
+      "gf": 6,
+      "ga": 3,
+      "gd": 3,
+      "points": 7,
+      "form": [
+        "L",
+        "W",
+        "D",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "conference-league",
+      "position": 11,
+      "teamId": "mjallby-aif",
       "played": 4,
       "won": 2,
       "drawn": 1,
       "lost": 1,
       "gf": 5,
-      "ga": 4,
-      "gd": 1,
-      "points": 7,
-      "form": [
-        "D",
-        "W",
-        "L",
-        "W"
-      ]
-    },
-    {
-      "competitionId": "europa-league",
-      "position": 10,
-      "teamId": "levski-sofia",
-      "played": 4,
-      "won": 2,
-      "drawn": 1,
-      "lost": 1,
-      "gf": 4,
-      "ga": 3,
-      "gd": 1,
-      "points": 7,
-      "form": [
-        "L",
-        "D",
-        "W",
-        "W"
-      ]
-    },
-    {
-      "competitionId": "europa-league",
-      "position": 11,
-      "teamId": "sunderland",
-      "played": 4,
-      "won": 2,
-      "drawn": 1,
-      "lost": 1,
-      "gf": 4,
-      "ga": 4,
-      "gd": 0,
+      "ga": 2,
+      "gd": 3,
       "points": 7,
       "form": [
         "W",
-        "W",
         "D",
+        "W",
         "L"
       ]
     },
     {
-      "competitionId": "europa-league",
+      "competitionId": "conference-league",
       "position": 12,
-      "teamId": "nec-nijmegen",
+      "teamId": "f-c-k-benhavn",
+      "played": 4,
+      "won": 2,
+      "drawn": 1,
+      "lost": 1,
+      "gf": 7,
+      "ga": 5,
+      "gd": 2,
+      "points": 7,
+      "form": [
+        "W",
+        "D",
+        "W",
+        "L"
+      ]
+    },
+    {
+      "competitionId": "conference-league",
+      "position": 13,
+      "teamId": "sk-brann",
       "played": 4,
       "won": 2,
       "drawn": 1,
       "lost": 1,
       "gf": 8,
-      "ga": 9,
-      "gd": -1,
-      "points": 7,
-      "form": [
-        "L",
-        "D",
-        "W",
-        "W"
-      ]
-    },
-    {
-      "competitionId": "europa-league",
-      "position": 13,
-      "teamId": "lyon",
-      "played": 4,
-      "won": 2,
-      "drawn": 1,
-      "lost": 1,
-      "gf": 6,
       "ga": 7,
-      "gd": -1,
+      "gd": 1,
       "points": 7,
       "form": [
         "W",
         "W",
-        "L",
-        "D"
+        "D",
+        "L"
       ]
     },
     {
-      "competitionId": "europa-league",
+      "competitionId": "conference-league",
       "position": 14,
-      "teamId": "az-alkmaar",
+      "teamId": "atalanta",
       "played": 4,
       "won": 2,
-      "drawn": 0,
-      "lost": 2,
+      "drawn": 1,
+      "lost": 1,
       "gf": 7,
-      "ga": 4,
-      "gd": 3,
-      "points": 6,
+      "ga": 6,
+      "gd": 1,
+      "points": 7,
       "form": [
+        "W",
         "L",
+        "D",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "conference-league",
+      "position": 15,
+      "teamId": "universitatea-craiova",
+      "played": 4,
+      "won": 2,
+      "drawn": 1,
+      "lost": 1,
+      "gf": 6,
+      "ga": 6,
+      "gd": 0,
+      "points": 7,
+      "form": [
+        "D",
         "W",
         "W",
         "L"
       ]
     },
     {
-      "competitionId": "europa-league",
-      "position": 15,
-      "teamId": "anderlecht",
-      "played": 4,
-      "won": 2,
-      "drawn": 0,
-      "lost": 2,
-      "gf": 6,
-      "ga": 3,
-      "gd": 3,
-      "points": 6,
-      "form": [
-        "L",
-        "L",
-        "W",
-        "W"
-      ]
-    },
-    {
-      "competitionId": "europa-league",
+      "competitionId": "conference-league",
       "position": 16,
-      "teamId": "ofi-crete",
+      "teamId": "hajduk-split",
       "played": 4,
       "won": 2,
       "drawn": 0,
       "lost": 2,
-      "gf": 5,
+      "gf": 3,
       "ga": 4,
-      "gd": 1,
-      "points": 6,
-      "form": [
-        "W",
-        "L",
-        "L",
-        "W"
-      ]
-    },
-    {
-      "competitionId": "europa-league",
-      "position": 17,
-      "teamId": "stade-rennais",
-      "played": 4,
-      "won": 1,
-      "drawn": 3,
-      "lost": 0,
-      "gf": 4,
-      "ga": 3,
-      "gd": 1,
-      "points": 6,
-      "form": [
-        "D",
-        "W",
-        "D",
-        "D"
-      ]
-    },
-    {
-      "competitionId": "europa-league",
-      "position": 18,
-      "teamId": "omonia-nicosia",
-      "played": 4,
-      "won": 2,
-      "drawn": 0,
-      "lost": 2,
-      "gf": 6,
-      "ga": 7,
       "gd": -1,
       "points": 6,
       "form": [
@@ -6207,180 +6888,218 @@
       ]
     },
     {
-      "competitionId": "europa-league",
-      "position": 19,
-      "teamId": "torreense",
-      "played": 4,
-      "won": 2,
-      "drawn": 0,
-      "lost": 2,
-      "gf": 7,
-      "ga": 9,
-      "gd": -2,
-      "points": 6,
-      "form": [
-        "W",
-        "L",
-        "L",
-        "W"
-      ]
-    },
-    {
-      "competitionId": "europa-league",
-      "position": 20,
-      "teamId": "real-sociedad",
+      "competitionId": "conference-league",
+      "position": 17,
+      "teamId": "agf",
       "played": 4,
       "won": 1,
       "drawn": 2,
       "lost": 1,
-      "gf": 9,
-      "ga": 4,
-      "gd": 5,
-      "points": 5,
-      "form": [
-        "L",
-        "D",
-        "W",
-        "D"
-      ]
-    },
-    {
-      "competitionId": "europa-league",
-      "position": 21,
-      "teamId": "crystal-palace",
-      "played": 4,
-      "won": 1,
-      "drawn": 2,
-      "lost": 1,
-      "gf": 9,
-      "ga": 6,
-      "gd": 3,
-      "points": 5,
-      "form": [
-        "W",
-        "L",
-        "D",
-        "D"
-      ]
-    },
-    {
-      "competitionId": "europa-league",
-      "position": 22,
-      "teamId": "sparta-prague",
-      "played": 4,
-      "won": 1,
-      "drawn": 1,
-      "lost": 2,
-      "gf": 6,
-      "ga": 6,
-      "gd": 0,
-      "points": 4,
-      "form": [
-        "W",
-        "D",
-        "L",
-        "L"
-      ]
-    },
-    {
-      "competitionId": "europa-league",
-      "position": 23,
-      "teamId": "tsg-hoffenheim",
-      "played": 4,
-      "won": 1,
-      "drawn": 1,
-      "lost": 2,
-      "gf": 6,
-      "ga": 6,
-      "gd": 0,
-      "points": 4,
-      "form": [
-        "L",
-        "L",
-        "W",
-        "D"
-      ]
-    },
-    {
-      "competitionId": "europa-league",
-      "position": 24,
-      "teamId": "sk-sturm-graz",
-      "played": 4,
-      "won": 1,
-      "drawn": 1,
-      "lost": 2,
-      "gf": 3,
-      "ga": 6,
-      "gd": -3,
-      "points": 4,
-      "form": [
-        "D",
-        "L",
-        "W",
-        "L"
-      ]
-    },
-    {
-      "competitionId": "europa-league",
-      "position": 25,
-      "teamId": "nk-celje",
-      "played": 4,
-      "won": 1,
-      "drawn": 1,
-      "lost": 2,
       "gf": 5,
-      "ga": 9,
-      "gd": -4,
-      "points": 4,
+      "ga": 3,
+      "gd": 2,
+      "points": 5,
       "form": [
         "L",
+        "D",
+        "D",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "conference-league",
+      "position": 18,
+      "teamId": "jablonec",
+      "played": 4,
+      "won": 1,
+      "drawn": 2,
+      "lost": 1,
+      "gf": 5,
+      "ga": 4,
+      "gd": 1,
+      "points": 5,
+      "form": [
+        "L",
+        "D",
+        "D",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "conference-league",
+      "position": 19,
+      "teamId": "red-star-belgrade",
+      "played": 4,
+      "won": 1,
+      "drawn": 2,
+      "lost": 1,
+      "gf": 7,
+      "ga": 7,
+      "gd": 0,
+      "points": 5,
+      "form": [
+        "L",
+        "D",
+        "W",
+        "D"
+      ]
+    },
+    {
+      "competitionId": "conference-league",
+      "position": 20,
+      "teamId": "fc-nordsj-lland",
+      "played": 4,
+      "won": 1,
+      "drawn": 2,
+      "lost": 1,
+      "gf": 6,
+      "ga": 7,
+      "gd": -1,
+      "points": 5,
+      "form": [
+        "D",
+        "D",
+        "L",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "conference-league",
+      "position": 21,
+      "teamId": "egnatia",
+      "played": 4,
+      "won": 1,
+      "drawn": 2,
+      "lost": 1,
+      "gf": 4,
+      "ga": 5,
+      "gd": -1,
+      "points": 5,
+      "form": [
+        "D",
+        "D",
+        "L",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "conference-league",
+      "position": 22,
+      "teamId": "kaa-gent",
+      "played": 4,
+      "won": 1,
+      "drawn": 2,
+      "lost": 1,
+      "gf": 2,
+      "ga": 3,
+      "gd": -1,
+      "points": 5,
+      "form": [
+        "W",
+        "L",
+        "D",
+        "D"
+      ]
+    },
+    {
+      "competitionId": "conference-league",
+      "position": 23,
+      "teamId": "kairat-almaty",
+      "played": 4,
+      "won": 1,
+      "drawn": 2,
+      "lost": 1,
+      "gf": 4,
+      "ga": 7,
+      "gd": -3,
+      "points": 5,
+      "form": [
+        "D",
         "L",
         "D",
         "W"
       ]
     },
     {
-      "competitionId": "europa-league",
-      "position": 26,
-      "teamId": "rb-salzburg",
+      "competitionId": "conference-league",
+      "position": 24,
+      "teamId": "iberia-1999",
       "played": 4,
       "won": 1,
       "drawn": 1,
       "lost": 2,
       "gf": 3,
-      "ga": 8,
-      "gd": -5,
+      "ga": 5,
+      "gd": -2,
       "points": 4,
       "form": [
+        "L",
+        "D",
+        "L",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "conference-league",
+      "position": 25,
+      "teamId": "fc-midtjylland",
+      "played": 4,
+      "won": 1,
+      "drawn": 1,
+      "lost": 2,
+      "gf": 4,
+      "ga": 8,
+      "gd": -4,
+      "points": 4,
+      "form": [
+        "D",
+        "L",
+        "L",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "conference-league",
+      "position": 26,
+      "teamId": "borac-banja-luka",
+      "played": 4,
+      "won": 1,
+      "drawn": 0,
+      "lost": 3,
+      "gf": 5,
+      "ga": 7,
+      "gd": -2,
+      "points": 3,
+      "form": [
+        "L",
         "W",
         "L",
+        "L"
+      ]
+    },
+    {
+      "competitionId": "conference-league",
+      "position": 27,
+      "teamId": "riga-fc",
+      "played": 4,
+      "won": 0,
+      "drawn": 3,
+      "lost": 1,
+      "gf": 3,
+      "ga": 5,
+      "gd": -2,
+      "points": 3,
+      "form": [
+        "D",
+        "D",
         "D",
         "L"
       ]
     },
     {
-      "competitionId": "europa-league",
-      "position": 27,
-      "teamId": "celta-vigo",
-      "played": 4,
-      "won": 1,
-      "drawn": 0,
-      "lost": 3,
-      "gf": 4,
-      "ga": 6,
-      "gd": -2,
-      "points": 3,
-      "form": [
-        "L",
-        "L",
-        "W",
-        "L"
-      ]
-    },
-    {
-      "competitionId": "europa-league",
+      "competitionId": "conference-league",
       "position": 28,
-      "teamId": "ac-milan",
+      "teamId": "inter-d-escaldes",
       "played": 4,
       "won": 1,
       "drawn": 0,
@@ -6391,34 +7110,34 @@
       "points": 3,
       "form": [
         "L",
-        "W",
         "L",
-        "L"
+        "L",
+        "W"
       ]
     },
     {
-      "competitionId": "europa-league",
+      "competitionId": "conference-league",
       "position": 29,
-      "teamId": "jagiellonia-bialystok",
+      "teamId": "lincoln-red-imps",
       "played": 4,
       "won": 1,
       "drawn": 0,
       "lost": 3,
       "gf": 4,
-      "ga": 7,
-      "gd": -3,
+      "ga": 8,
+      "gd": -4,
       "points": 3,
       "form": [
         "L",
-        "W",
         "L",
+        "W",
         "L"
       ]
     },
     {
-      "competitionId": "europa-league",
+      "competitionId": "conference-league",
       "position": 30,
-      "teamId": "viktoria-plzen",
+      "teamId": "fc-thun",
       "played": 4,
       "won": 1,
       "drawn": 0,
@@ -6430,40 +7149,21 @@
       "form": [
         "L",
         "L",
-        "L",
-        "W"
+        "W",
+        "L"
       ]
     },
     {
-      "competitionId": "europa-league",
+      "competitionId": "conference-league",
       "position": 31,
-      "teamId": "marseille",
+      "teamId": "kauno-zalgiris",
       "played": 4,
       "won": 1,
       "drawn": 0,
       "lost": 3,
-      "gf": 2,
-      "ga": 6,
-      "gd": -4,
-      "points": 3,
-      "form": [
-        "L",
-        "L",
-        "L",
-        "W"
-      ]
-    },
-    {
-      "competitionId": "europa-league",
-      "position": 32,
-      "teamId": "celtic",
-      "played": 4,
-      "won": 1,
-      "drawn": 0,
-      "lost": 3,
-      "gf": 6,
+      "gf": 3,
       "ga": 11,
-      "gd": -5,
+      "gd": -8,
       "points": 3,
       "form": [
         "L",
@@ -6473,16 +7173,35 @@
       ]
     },
     {
-      "competitionId": "europa-league",
-      "position": 33,
-      "teamId": "hapoel-be-er",
+      "competitionId": "conference-league",
+      "position": 32,
+      "teamId": "cska-sofia",
       "played": 4,
       "won": 0,
       "drawn": 1,
       "lost": 3,
-      "gf": 1,
+      "gf": 5,
       "ga": 8,
-      "gd": -7,
+      "gd": -3,
+      "points": 1,
+      "form": [
+        "L",
+        "D",
+        "L",
+        "L"
+      ]
+    },
+    {
+      "competitionId": "conference-league",
+      "position": 33,
+      "teamId": "heart-of-midlothian",
+      "played": 4,
+      "won": 0,
+      "drawn": 1,
+      "lost": 3,
+      "gf": 4,
+      "ga": 9,
+      "gd": -5,
       "points": 1,
       "form": [
         "D",
@@ -6492,9 +7211,47 @@
       ]
     },
     {
-      "competitionId": "europa-league",
+      "competitionId": "conference-league",
       "position": 34,
-      "teamId": "lillestrom",
+      "teamId": "getafe",
+      "played": 4,
+      "won": 0,
+      "drawn": 1,
+      "lost": 3,
+      "gf": 3,
+      "ga": 8,
+      "gd": -5,
+      "points": 1,
+      "form": [
+        "D",
+        "L",
+        "L",
+        "L"
+      ]
+    },
+    {
+      "competitionId": "conference-league",
+      "position": 35,
+      "teamId": "pafos",
+      "played": 4,
+      "won": 0,
+      "drawn": 1,
+      "lost": 3,
+      "gf": 3,
+      "ga": 9,
+      "gd": -6,
+      "points": 1,
+      "form": [
+        "L",
+        "D",
+        "L",
+        "L"
+      ]
+    },
+    {
+      "competitionId": "conference-league",
+      "position": 36,
+      "teamId": "kups-kuopio",
       "played": 4,
       "won": 0,
       "drawn": 1,
@@ -6505,694 +7262,8 @@
       "points": 1,
       "form": [
         "L",
-        "D",
-        "L",
-        "L"
-      ]
-    },
-    {
-      "competitionId": "europa-league",
-      "position": 35,
-      "teamId": "lech-poznan",
-      "played": 4,
-      "won": 0,
-      "drawn": 1,
-      "lost": 3,
-      "gf": 2,
-      "ga": 12,
-      "gd": -10,
-      "points": 1,
-      "form": [
-        "L",
         "L",
         "D",
-        "L"
-      ]
-    },
-    {
-      "competitionId": "europa-league",
-      "position": 36,
-      "teamId": "ararat-armenia",
-      "played": 4,
-      "won": 0,
-      "drawn": 0,
-      "lost": 4,
-      "gf": 4,
-      "ga": 14,
-      "gd": -10,
-      "points": 0,
-      "form": [
-        "L",
-        "L",
-        "L",
-        "L"
-      ]
-    },
-    {
-      "competitionId": "conference-league",
-      "position": 1,
-      "teamId": "fc-lugano",
-      "played": 3,
-      "won": 3,
-      "drawn": 0,
-      "lost": 0,
-      "gf": 11,
-      "ga": 4,
-      "gd": 7,
-      "points": 9,
-      "form": [
-        "W",
-        "W",
-        "W"
-      ]
-    },
-    {
-      "competitionId": "conference-league",
-      "position": 2,
-      "teamId": "panathinaikos",
-      "played": 3,
-      "won": 3,
-      "drawn": 0,
-      "lost": 0,
-      "gf": 9,
-      "ga": 3,
-      "gd": 6,
-      "points": 9,
-      "form": [
-        "W",
-        "W",
-        "W"
-      ]
-    },
-    {
-      "competitionId": "conference-league",
-      "position": 3,
-      "teamId": "fc-twente",
-      "played": 3,
-      "won": 3,
-      "drawn": 0,
-      "lost": 0,
-      "gf": 8,
-      "ga": 2,
-      "gd": 6,
-      "points": 9,
-      "form": [
-        "W",
-        "W",
-        "W"
-      ]
-    },
-    {
-      "competitionId": "conference-league",
-      "position": 4,
-      "teamId": "as-monaco",
-      "played": 3,
-      "won": 3,
-      "drawn": 0,
-      "lost": 0,
-      "gf": 7,
-      "ga": 1,
-      "gd": 6,
-      "points": 9,
-      "form": [
-        "W",
-        "W",
-        "W"
-      ]
-    },
-    {
-      "competitionId": "conference-league",
-      "position": 5,
-      "teamId": "brighton-hove-albion",
-      "played": 3,
-      "won": 2,
-      "drawn": 1,
-      "lost": 0,
-      "gf": 5,
-      "ga": 0,
-      "gd": 5,
-      "points": 7,
-      "form": [
-        "W",
-        "D",
-        "W"
-      ]
-    },
-    {
-      "competitionId": "conference-league",
-      "position": 6,
-      "teamId": "sk-brann",
-      "played": 3,
-      "won": 2,
-      "drawn": 1,
-      "lost": 0,
-      "gf": 7,
-      "ga": 3,
-      "gd": 4,
-      "points": 7,
-      "form": [
-        "W",
-        "W",
-        "D"
-      ]
-    },
-    {
-      "competitionId": "conference-league",
-      "position": 7,
-      "teamId": "f-c-k-benhavn",
-      "played": 3,
-      "won": 2,
-      "drawn": 1,
-      "lost": 0,
-      "gf": 7,
-      "ga": 3,
-      "gd": 4,
-      "points": 7,
-      "form": [
-        "W",
-        "D",
-        "W"
-      ]
-    },
-    {
-      "competitionId": "conference-league",
-      "position": 8,
-      "teamId": "csu-craiova",
-      "played": 3,
-      "won": 2,
-      "drawn": 1,
-      "lost": 0,
-      "gf": 6,
-      "ga": 2,
-      "gd": 4,
-      "points": 7,
-      "form": [
-        "D",
-        "W",
-        "W"
-      ]
-    },
-    {
-      "competitionId": "conference-league",
-      "position": 9,
-      "teamId": "mjallby-aif",
-      "played": 3,
-      "won": 2,
-      "drawn": 1,
-      "lost": 0,
-      "gf": 5,
-      "ga": 1,
-      "gd": 4,
-      "points": 7,
-      "form": [
-        "W",
-        "D",
-        "W"
-      ]
-    },
-    {
-      "competitionId": "conference-league",
-      "position": 10,
-      "teamId": "sint-truidense",
-      "played": 3,
-      "won": 2,
-      "drawn": 1,
-      "lost": 0,
-      "gf": 4,
-      "ga": 1,
-      "gd": 3,
-      "points": 7,
-      "form": [
-        "W",
-        "W",
-        "D"
-      ]
-    },
-    {
-      "competitionId": "conference-league",
-      "position": 11,
-      "teamId": "ajax-amsterdam",
-      "played": 3,
-      "won": 2,
-      "drawn": 0,
-      "lost": 1,
-      "gf": 9,
-      "ga": 3,
-      "gd": 6,
-      "points": 6,
-      "form": [
-        "L",
-        "W",
-        "W"
-      ]
-    },
-    {
-      "competitionId": "conference-league",
-      "position": 12,
-      "teamId": "trabzonspor",
-      "played": 3,
-      "won": 2,
-      "drawn": 0,
-      "lost": 1,
-      "gf": 6,
-      "ga": 3,
-      "gd": 3,
-      "points": 6,
-      "form": [
-        "W",
-        "W",
-        "L"
-      ]
-    },
-    {
-      "competitionId": "conference-league",
-      "position": 13,
-      "teamId": "hajduk-split",
-      "played": 3,
-      "won": 2,
-      "drawn": 0,
-      "lost": 1,
-      "gf": 3,
-      "ga": 2,
-      "gd": 1,
-      "points": 6,
-      "form": [
-        "W",
-        "W",
-        "L"
-      ]
-    },
-    {
-      "competitionId": "conference-league",
-      "position": 14,
-      "teamId": "sc-freiburg",
-      "played": 3,
-      "won": 2,
-      "drawn": 0,
-      "lost": 1,
-      "gf": 4,
-      "ga": 5,
-      "gd": -1,
-      "points": 6,
-      "form": [
-        "W",
-        "L",
-        "W"
-      ]
-    },
-    {
-      "competitionId": "conference-league",
-      "position": 15,
-      "teamId": "red-star-belgrade",
-      "played": 3,
-      "won": 1,
-      "drawn": 1,
-      "lost": 1,
-      "gf": 6,
-      "ga": 6,
-      "gd": 0,
-      "points": 4,
-      "form": [
-        "L",
-        "D",
-        "W"
-      ]
-    },
-    {
-      "competitionId": "conference-league",
-      "position": 16,
-      "teamId": "atalanta",
-      "played": 3,
-      "won": 1,
-      "drawn": 1,
-      "lost": 1,
-      "gf": 4,
-      "ga": 4,
-      "gd": 0,
-      "points": 4,
-      "form": [
-        "W",
-        "L",
-        "D"
-      ]
-    },
-    {
-      "competitionId": "conference-league",
-      "position": 17,
-      "teamId": "braga",
-      "played": 3,
-      "won": 1,
-      "drawn": 1,
-      "lost": 1,
-      "gf": 2,
-      "ga": 3,
-      "gd": -1,
-      "points": 4,
-      "form": [
-        "L",
-        "W",
-        "D"
-      ]
-    },
-    {
-      "competitionId": "conference-league",
-      "position": 18,
-      "teamId": "kaa-gent",
-      "played": 3,
-      "won": 1,
-      "drawn": 1,
-      "lost": 1,
-      "gf": 1,
-      "ga": 2,
-      "gd": -1,
-      "points": 4,
-      "form": [
-        "W",
-        "L",
-        "D"
-      ]
-    },
-    {
-      "competitionId": "conference-league",
-      "position": 19,
-      "teamId": "riga-fc",
-      "played": 3,
-      "won": 0,
-      "drawn": 3,
-      "lost": 0,
-      "gf": 3,
-      "ga": 3,
-      "gd": 0,
-      "points": 3,
-      "form": [
-        "D",
-        "D",
-        "D"
-      ]
-    },
-    {
-      "competitionId": "conference-league",
-      "position": 20,
-      "teamId": "fc-thun",
-      "played": 3,
-      "won": 1,
-      "drawn": 0,
-      "lost": 2,
-      "gf": 3,
-      "ga": 3,
-      "gd": 0,
-      "points": 3,
-      "form": [
-        "L",
-        "L",
-        "W"
-      ]
-    },
-    {
-      "competitionId": "conference-league",
-      "position": 21,
-      "teamId": "borac-banja-luka",
-      "played": 3,
-      "won": 1,
-      "drawn": 0,
-      "lost": 2,
-      "gf": 3,
-      "ga": 4,
-      "gd": -1,
-      "points": 3,
-      "form": [
-        "L",
-        "W",
-        "L"
-      ]
-    },
-    {
-      "competitionId": "conference-league",
-      "position": 22,
-      "teamId": "lincoln-red-imps",
-      "played": 3,
-      "won": 1,
-      "drawn": 0,
-      "lost": 2,
-      "gf": 3,
-      "ga": 6,
-      "gd": -3,
-      "points": 3,
-      "form": [
-        "L",
-        "L",
-        "W"
-      ]
-    },
-    {
-      "competitionId": "conference-league",
-      "position": 23,
-      "teamId": "jablonec",
-      "played": 3,
-      "won": 0,
-      "drawn": 2,
-      "lost": 1,
-      "gf": 3,
-      "ga": 4,
-      "gd": -1,
-      "points": 2,
-      "form": [
-        "L",
-        "D",
-        "D"
-      ]
-    },
-    {
-      "competitionId": "conference-league",
-      "position": 24,
-      "teamId": "agf",
-      "played": 3,
-      "won": 0,
-      "drawn": 2,
-      "lost": 1,
-      "gf": 1,
-      "ga": 2,
-      "gd": -1,
-      "points": 2,
-      "form": [
-        "L",
-        "D",
-        "D"
-      ]
-    },
-    {
-      "competitionId": "conference-league",
-      "position": 25,
-      "teamId": "fc-nordsj-lland",
-      "played": 3,
-      "won": 0,
-      "drawn": 2,
-      "lost": 1,
-      "gf": 3,
-      "ga": 5,
-      "gd": -2,
-      "points": 2,
-      "form": [
-        "D",
-        "D",
-        "L"
-      ]
-    },
-    {
-      "competitionId": "conference-league",
-      "position": 26,
-      "teamId": "egnatia",
-      "played": 3,
-      "won": 0,
-      "drawn": 2,
-      "lost": 1,
-      "gf": 2,
-      "ga": 4,
-      "gd": -2,
-      "points": 2,
-      "form": [
-        "D",
-        "D",
-        "L"
-      ]
-    },
-    {
-      "competitionId": "conference-league",
-      "position": 27,
-      "teamId": "kairat-almaty",
-      "played": 3,
-      "won": 0,
-      "drawn": 2,
-      "lost": 1,
-      "gf": 3,
-      "ga": 7,
-      "gd": -4,
-      "points": 2,
-      "form": [
-        "D",
-        "L",
-        "D"
-      ]
-    },
-    {
-      "competitionId": "conference-league",
-      "position": 28,
-      "teamId": "cska-sofia",
-      "played": 3,
-      "won": 0,
-      "drawn": 1,
-      "lost": 2,
-      "gf": 4,
-      "ga": 6,
-      "gd": -2,
-      "points": 1,
-      "form": [
-        "L",
-        "D",
-        "L"
-      ]
-    },
-    {
-      "competitionId": "conference-league",
-      "position": 29,
-      "teamId": "iberia-1999",
-      "played": 3,
-      "won": 0,
-      "drawn": 1,
-      "lost": 2,
-      "gf": 2,
-      "ga": 5,
-      "gd": -3,
-      "points": 1,
-      "form": [
-        "L",
-        "D",
-        "L"
-      ]
-    },
-    {
-      "competitionId": "conference-league",
-      "position": 30,
-      "teamId": "pafos",
-      "played": 3,
-      "won": 0,
-      "drawn": 1,
-      "lost": 2,
-      "gf": 3,
-      "ga": 7,
-      "gd": -4,
-      "points": 1,
-      "form": [
-        "L",
-        "D",
-        "L"
-      ]
-    },
-    {
-      "competitionId": "conference-league",
-      "position": 31,
-      "teamId": "getafe",
-      "played": 3,
-      "won": 0,
-      "drawn": 1,
-      "lost": 2,
-      "gf": 3,
-      "ga": 7,
-      "gd": -4,
-      "points": 1,
-      "form": [
-        "D",
-        "L",
-        "L"
-      ]
-    },
-    {
-      "competitionId": "conference-league",
-      "position": 32,
-      "teamId": "heart-of-midlothian",
-      "played": 3,
-      "won": 0,
-      "drawn": 1,
-      "lost": 2,
-      "gf": 2,
-      "ga": 6,
-      "gd": -4,
-      "points": 1,
-      "form": [
-        "D",
-        "L",
-        "L"
-      ]
-    },
-    {
-      "competitionId": "conference-league",
-      "position": 33,
-      "teamId": "kups-kuopio",
-      "played": 3,
-      "won": 0,
-      "drawn": 1,
-      "lost": 2,
-      "gf": 2,
-      "ga": 6,
-      "gd": -4,
-      "points": 1,
-      "form": [
-        "L",
-        "L",
-        "D"
-      ]
-    },
-    {
-      "competitionId": "conference-league",
-      "position": 34,
-      "teamId": "fc-midtjylland",
-      "played": 3,
-      "won": 0,
-      "drawn": 1,
-      "lost": 2,
-      "gf": 2,
-      "ga": 8,
-      "gd": -6,
-      "points": 1,
-      "form": [
-        "D",
-        "L",
-        "L"
-      ]
-    },
-    {
-      "competitionId": "conference-league",
-      "position": 35,
-      "teamId": "inter-d-escaldes",
-      "played": 3,
-      "won": 0,
-      "drawn": 0,
-      "lost": 3,
-      "gf": 2,
-      "ga": 7,
-      "gd": -5,
-      "points": 0,
-      "form": [
-        "L",
-        "L",
-        "L"
-      ]
-    },
-    {
-      "competitionId": "conference-league",
-      "position": 36,
-      "teamId": "kauno-zalgiris",
-      "played": 3,
-      "won": 0,
-      "drawn": 0,
-      "lost": 3,
-      "gf": 1,
-      "ga": 11,
-      "gd": -10,
-      "points": 0,
-      "form": [
-        "L",
-        "L",
         "L"
       ]
     },
@@ -17905,7 +17976,7 @@
       "id": "espn-401915506",
       "competitionId": "europa-league",
       "kickoffUtc": "2026-11-26T17:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "besiktas",
         "name": "Besiktas"
@@ -17916,6 +17987,36 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "goals": [
+        {
+          "minute": "75'",
+          "side": "home",
+          "scorer": "Junior Olaitan",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "90'",
+          "side": "home",
+          "scorer": "Orkun Kökçü",
+          "assist": "Dusan Vlahovic",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "90+3'",
+          "side": "away",
+          "scorer": "Javon East",
+          "assist": "João Victor",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "DAZN",
@@ -17951,7 +18052,7 @@
       "id": "espn-401915519",
       "competitionId": "europa-league",
       "kickoffUtc": "2026-11-26T17:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "celta-vigo",
         "name": "Celta Vigo"
@@ -17962,6 +18063,37 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "goals": [
+        {
+          "minute": "19'",
+          "side": "home",
+          "scorer": "Iago Aspas",
+          "assist": "Javi Rueda",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "47'",
+          "side": "away",
+          "scorer": "Álvaro Rodríguez",
+          "assist": "Amine Adli",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "78'",
+          "side": "away",
+          "scorer": "Rayan",
+          "assist": "Marcus Tavernier",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "DAZN",
@@ -17997,7 +18129,7 @@
       "id": "espn-401915517",
       "competitionId": "europa-league",
       "kickoffUtc": "2026-11-26T17:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "dinamo-zagreb",
         "name": "Dinamo Zagreb"
@@ -18008,6 +18140,28 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "goals": [
+        {
+          "minute": "10'",
+          "side": "away",
+          "scorer": "Malik Tillman",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "45'",
+          "side": "away",
+          "scorer": "Jarell Quansah",
+          "assist": "Moussa Diaby",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "DAZN",
@@ -18043,7 +18197,7 @@
       "id": "espn-401915507",
       "competitionId": "europa-league",
       "kickoffUtc": "2026-11-26T17:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "marseille",
         "name": "Marseille"
@@ -18054,6 +18208,20 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "goals": [
+        {
+          "minute": "28'",
+          "side": "home",
+          "scorer": "Amine Gouiri",
+          "ownGoal": false,
+          "penalty": true
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "DAZN",
@@ -18089,7 +18257,7 @@
       "id": "espn-401915521",
       "competitionId": "europa-league",
       "kickoffUtc": "2026-11-26T17:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "olympiacos",
         "name": "Olympiacos"
@@ -18100,6 +18268,59 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 2,
+        "away": 4
+      },
+      "goals": [
+        {
+          "minute": "31'",
+          "side": "home",
+          "scorer": "Mike Maignan",
+          "ownGoal": true,
+          "penalty": false
+        },
+        {
+          "minute": "49'",
+          "side": "home",
+          "scorer": "Jota Silva",
+          "assist": "Remo Freuler",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "56'",
+          "side": "away",
+          "scorer": "Omari Hutchinson",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "63'",
+          "side": "away",
+          "scorer": "Alphadjo Cissè",
+          "assist": "Omari Hutchinson",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "71'",
+          "side": "away",
+          "scorer": "Christian Pulisic",
+          "assist": "Omari Hutchinson",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "90+5'",
+          "side": "away",
+          "scorer": "Diego Moreira",
+          "assist": "Christian Pulisic",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "DAZN",
@@ -18135,7 +18356,7 @@
       "id": "espn-401915520",
       "competitionId": "europa-league",
       "kickoffUtc": "2026-11-26T17:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "rb-salzburg",
         "name": "RB Salzburg"
@@ -18146,6 +18367,29 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "goals": [
+        {
+          "minute": "47'",
+          "side": "home",
+          "scorer": "Bartosz Mazurek",
+          "assist": "Leandro Morgalla",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "51'",
+          "side": "home",
+          "scorer": "Bartosz Mazurek",
+          "assist": "Soumaïla Diabaté",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "DAZN",
@@ -18181,7 +18425,7 @@
       "id": "espn-401915508",
       "competitionId": "europa-league",
       "kickoffUtc": "2026-11-26T17:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "union-st-gilloise",
         "name": "Union St.-Gilloise"
@@ -18192,6 +18436,44 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "goals": [
+        {
+          "minute": "15'",
+          "side": "away",
+          "scorer": "Yannick Agnero",
+          "assist": "Luis Palma",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "18'",
+          "side": "away",
+          "scorer": "Luis Palma",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "54'",
+          "side": "home",
+          "scorer": "Raul Florucz",
+          "assist": "Louis Patris",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "66'",
+          "side": "home",
+          "scorer": "Kevin Rodríguez",
+          "assist": "Louis Patris",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "DAZN",
@@ -18221,13 +18503,18 @@
           ],
           "confidence": "confirmed"
         }
-      ]
+      ],
+      "highlight": {
+        "url": "https://www.youtube.com/watch?v=Ct_k82zyNlI",
+        "title": "Resumo | Union SG 2-2 Lech Poznan | Europa League 26/27",
+        "channel": "DAZN Portugal"
+      }
     },
     {
       "id": "espn-401915518",
       "competitionId": "europa-league",
       "kickoffUtc": "2026-11-26T17:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "viktoria-plzen",
         "name": "Viktoria Plzen"
@@ -18238,6 +18525,44 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 4,
+        "away": 0
+      },
+      "goals": [
+        {
+          "minute": "30'",
+          "side": "home",
+          "scorer": "Patrik Hrosovský",
+          "assist": "Lukás Cerv",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "43'",
+          "side": "home",
+          "scorer": "Prince Adu",
+          "assist": "Christophe Kabongo",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "44'",
+          "side": "home",
+          "scorer": "Christophe Kabongo",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "46'",
+          "side": "home",
+          "scorer": "Christophe Kabongo",
+          "assist": "Patrik Hrosovský",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "DAZN",
@@ -18273,7 +18598,7 @@
       "id": "espn-401915504",
       "competitionId": "europa-league",
       "kickoffUtc": "2026-11-26T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "crystal-palace",
         "name": "Crystal Palace"
@@ -18284,6 +18609,36 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "goals": [
+        {
+          "minute": "66'",
+          "side": "away",
+          "scorer": "Mamadou Sarr",
+          "assist": "Job Ochieng",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "73'",
+          "side": "home",
+          "scorer": "Jean-Philippe Mateta",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "minute": "81'",
+          "side": "home",
+          "scorer": "Dwight McNeil",
+          "assist": "Jørgen Strand Larsen",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "DAZN",
@@ -18313,13 +18668,18 @@
           ],
           "confidence": "confirmed"
         }
-      ]
+      ],
+      "highlight": {
+        "url": "https://www.youtube.com/watch?v=F7tyUyGxKbM",
+        "title": "Resumo | Crystal Palace 2-1 Real Sociedad | Europa League 26/27",
+        "channel": "DAZN Portugal"
+      }
     },
     {
       "id": "espn-401915516",
       "competitionId": "europa-league",
       "kickoffUtc": "2026-11-26T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "ferencvaros",
         "name": "Ferencvaros"
@@ -18330,6 +18690,12 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "goals": [],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "DAZN",
@@ -18365,7 +18731,7 @@
       "id": "espn-401915502",
       "competitionId": "europa-league",
       "kickoffUtc": "2026-11-26T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "juventus",
         "name": "Juventus"
@@ -18376,6 +18742,52 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 4,
+        "away": 1
+      },
+      "goals": [
+        {
+          "minute": "15'",
+          "side": "away",
+          "scorer": "Lubomir Satka",
+          "assist": "Muamer Tankovic",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "37'",
+          "side": "home",
+          "scorer": "Andrea Cambiaso",
+          "assist": "Francisco Conceição",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "43'",
+          "side": "home",
+          "scorer": "Jeff Ekhator",
+          "assist": "Francisco Conceição",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "68'",
+          "side": "home",
+          "scorer": "Francisco Conceição",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "73'",
+          "side": "home",
+          "scorer": "Jérémie Boga",
+          "assist": "Andrea Cambiaso",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "DAZN",
@@ -18405,13 +18817,18 @@
           ],
           "confidence": "confirmed"
         }
-      ]
+      ],
+      "highlight": {
+        "url": "https://www.youtube.com/watch?v=B55WiUXyZ4w",
+        "title": "Resumo | Juventus 4-1 Omonia | Europa League 26/27",
+        "channel": "DAZN Portugal"
+      }
     },
     {
       "id": "espn-401915501",
       "competitionId": "europa-league",
       "kickoffUtc": "2026-11-26T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "lyon",
         "name": "Lyon"
@@ -18422,6 +18839,12 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "goals": [],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "DAZN",
@@ -18451,13 +18874,18 @@
           ],
           "confidence": "confirmed"
         }
-      ]
+      ],
+      "highlight": {
+        "url": "https://www.youtube.com/watch?v=QF_kF1KHtLU",
+        "title": "Resumo | Lyon 0-0 Lillestrom | Europa League 26/27",
+        "channel": "DAZN Portugal"
+      }
     },
     {
       "id": "espn-401915505",
       "competitionId": "europa-league",
       "kickoffUtc": "2026-11-26T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "nec-nijmegen",
         "name": "NEC Nijmegen"
@@ -18468,6 +18896,42 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "goals": [
+        {
+          "minute": "29'",
+          "side": "home",
+          "scorer": "Bryan Linssen",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "36'",
+          "side": "away",
+          "scorer": "Adrien Thomasson",
+          "assist": "Sebastian Szymanski",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "81'",
+          "side": "home",
+          "scorer": "Tjaronn Chery",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "minute": "89'",
+          "side": "home",
+          "scorer": "Clement Bischoff",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "DAZN",
@@ -18497,13 +18961,18 @@
           ],
           "confidence": "confirmed"
         }
-      ]
+      ],
+      "highlight": {
+        "url": "https://www.youtube.com/watch?v=gBzF_HSPS7c",
+        "title": "Resumo | NEC 3-1 Rennes | Europa League 26/27",
+        "channel": "DAZN Portugal"
+      }
     },
     {
       "id": "espn-401915503",
       "competitionId": "europa-league",
       "kickoffUtc": "2026-11-26T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "ofi-crete",
         "name": "OFI Crete"
@@ -18514,6 +18983,43 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 1,
+        "away": 3
+      },
+      "goals": [
+        {
+          "minute": "20'",
+          "side": "away",
+          "scorer": "Tawfik Bentayeb",
+          "assist": "Mihajlo Cvetkovic",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "39'",
+          "side": "away",
+          "scorer": "Thelo Aasgaard",
+          "assist": "Oleg Reabciuk",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "54'",
+          "side": "home",
+          "scorer": "Taxiarchis Fountas",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "minute": "90+5'",
+          "side": "away",
+          "scorer": "Adriano Bertaccini",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "DAZN",
@@ -18549,7 +19055,7 @@
       "id": "espn-401915514",
       "competitionId": "europa-league",
       "kickoffUtc": "2026-11-26T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "sparta-prague",
         "name": "Sparta Prague"
@@ -18560,6 +19066,61 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 2,
+        "away": 4
+      },
+      "goals": [
+        {
+          "minute": "4'",
+          "side": "home",
+          "scorer": "Jonatan Brunes",
+          "assist": "John Mercado",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "27'",
+          "side": "home",
+          "scorer": "Patrik Vydra",
+          "assist": "Jonatan Brunes",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "52'",
+          "side": "away",
+          "scorer": "Peer Koopmeiners",
+          "assist": "Wassim Bouziane",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "68'",
+          "side": "away",
+          "scorer": "Ro-Zangelo Daal",
+          "assist": "Dave Kwakman",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "73'",
+          "side": "away",
+          "scorer": "Ayoub Oufkir",
+          "assist": "Ro-Zangelo Daal",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "84'",
+          "side": "away",
+          "scorer": "Ayoub Oufkir",
+          "assist": "Calvin Stengs",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "DAZN",
@@ -18595,7 +19156,7 @@
       "id": "espn-401915513",
       "competitionId": "europa-league",
       "kickoffUtc": "2026-11-26T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "sunderland",
         "name": "Sunderland"
@@ -18606,6 +19167,28 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "goals": [
+        {
+          "minute": "47'",
+          "side": "home",
+          "scorer": "Tymur Tutierov",
+          "assist": "Enzo Le Fée",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "52'",
+          "side": "away",
+          "scorer": "Kamil Jozwiak",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "DAZN",
@@ -18635,13 +19218,18 @@
           ],
           "confidence": "confirmed"
         }
-      ]
+      ],
+      "highlight": {
+        "url": "https://www.youtube.com/watch?v=O3Pg84eQSVw",
+        "title": "Resumo | Sunderland 1-1 Jagiellonia | Europa League 26/27",
+        "channel": "DAZN Portugal"
+      }
     },
     {
       "id": "espn-401915512",
       "competitionId": "europa-league",
       "kickoffUtc": "2026-11-26T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "torreense",
         "name": "Torreense"
@@ -18652,6 +19240,35 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "goals": [
+        {
+          "minute": "9'",
+          "side": "away",
+          "scorer": "Javier Vazquez",
+          "ownGoal": true,
+          "penalty": false
+        },
+        {
+          "minute": "19'",
+          "side": "home",
+          "scorer": "Dany Jean",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "84'",
+          "side": "away",
+          "scorer": "Camilo Durán",
+          "assist": "James Forrest",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "DAZN",
@@ -18681,13 +19298,18 @@
           ],
           "confidence": "confirmed"
         }
-      ]
+      ],
+      "highlight": {
+        "url": "https://www.youtube.com/watch?v=z5xzkMmN7II",
+        "title": "Resumo | Torreense 1-2 Celtic | Europa League 26/27",
+        "channel": "DAZN Portugal"
+      }
     },
     {
       "id": "espn-401915515",
       "competitionId": "europa-league",
       "kickoffUtc": "2026-11-26T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "tsg-hoffenheim",
         "name": "TSG Hoffenheim"
@@ -18698,6 +19320,43 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "goals": [
+        {
+          "minute": "43'",
+          "side": "away",
+          "scorer": "Oumar Diakité",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "72'",
+          "side": "home",
+          "scorer": "Adam Hlozek",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "80'",
+          "side": "home",
+          "scorer": "Bambasé Conté",
+          "assist": "Tim Lemperle",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "90'",
+          "side": "home",
+          "scorer": "Max Moerstedt",
+          "assist": "Andrej Kramaric",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "DAZN",
@@ -18733,7 +19392,7 @@
       "id": "espn-401915816",
       "competitionId": "conference-league",
       "kickoffUtc": "2026-11-26T15:30:00Z",
-      "status": "LIVE",
+      "status": "FINISHED",
       "home": {
         "id": "kairat-almaty",
         "name": "Kairat Almaty"
@@ -18748,6 +19407,17 @@
         "home": 1,
         "away": 0
       },
+      "goals": [
+        {
+          "minute": "14'",
+          "side": "home",
+          "scorer": "Erkin Tapalov",
+          "assist": "Marc Gual",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "DAZN",
@@ -18783,7 +19453,7 @@
       "id": "espn-401915815",
       "competitionId": "conference-league",
       "kickoffUtc": "2026-11-26T17:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "ajax-amsterdam",
         "name": "Ajax Amsterdam"
@@ -18794,6 +19464,44 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 4,
+        "away": 0
+      },
+      "goals": [
+        {
+          "minute": "6'",
+          "side": "home",
+          "scorer": "Rayane Bounida",
+          "assist": "Oliver Edvardsen",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "41'",
+          "side": "home",
+          "scorer": "Marcos Leonardo",
+          "assist": "Abdellah Ouazane",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "70'",
+          "side": "home",
+          "scorer": "Rayane Bounida",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "89'",
+          "side": "home",
+          "scorer": "Steven Berghuis",
+          "assist": "Marcos Leonardo",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "DAZN",
@@ -18829,17 +19537,55 @@
       "id": "espn-401915814",
       "competitionId": "conference-league",
       "kickoffUtc": "2026-11-26T17:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "brighton-hove-albion",
         "name": "Brighton & Hove Albion"
       },
       "away": {
-        "id": "csu-craiova",
-        "name": "CSU Craiova"
+        "id": "universitatea-craiova",
+        "name": "Universitatea Craiova"
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 4,
+        "away": 0
+      },
+      "goals": [
+        {
+          "minute": "3'",
+          "side": "home",
+          "scorer": "Ibrahim Osman",
+          "assist": "Jack Hinshelwood",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "33'",
+          "side": "home",
+          "scorer": "Maxim De Cuyper",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "61'",
+          "side": "home",
+          "scorer": "Charalambos Kostoulas",
+          "assist": "Ibrahim Osman",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "63'",
+          "side": "home",
+          "scorer": "Ibrahim Osman",
+          "assist": "Ferdi Kadioglu",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "DAZN",
@@ -18875,7 +19621,7 @@
       "id": "espn-401915810",
       "competitionId": "conference-league",
       "kickoffUtc": "2026-11-26T17:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "egnatia",
         "name": "Egnatia"
@@ -18886,6 +19632,37 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "goals": [
+        {
+          "minute": "47'",
+          "side": "home",
+          "scorer": "Alessandro Albanese",
+          "assist": "Fernando Medeiros",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "79'",
+          "side": "away",
+          "scorer": "Yussef Flalhi Idrissi",
+          "assist": "Manu Toledano",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "81'",
+          "side": "home",
+          "scorer": "Fernando Medeiros",
+          "assist": "Numan Ajetovikj",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "DAZN",
@@ -18921,7 +19698,7 @@
       "id": "espn-401915811",
       "competitionId": "conference-league",
       "kickoffUtc": "2026-11-26T17:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "heart-of-midlothian",
         "name": "Heart of Midlothian"
@@ -18932,6 +19709,51 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 2,
+        "away": 3
+      },
+      "goals": [
+        {
+          "minute": "15'",
+          "side": "home",
+          "scorer": "Jordi Altena",
+          "assist": "Sabah Kerjota",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "25'",
+          "side": "away",
+          "scorer": "Folarin Balogun",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "minute": "41'",
+          "side": "away",
+          "scorer": "Edan Diop",
+          "assist": "Folarin Balogun",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "44'",
+          "side": "home",
+          "scorer": "Sabah Kerjota",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "90+4'",
+          "side": "away",
+          "scorer": "Folarin Balogun",
+          "assist": "Mamadou Coulibaly",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "DAZN",
@@ -18967,7 +19789,7 @@
       "id": "espn-401915813",
       "competitionId": "conference-league",
       "kickoffUtc": "2026-11-26T17:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "iberia-1999",
         "name": "Iberia 1999"
@@ -18978,6 +19800,20 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "goals": [
+        {
+          "minute": "25'",
+          "side": "home",
+          "scorer": "Giorgi Kobuladze",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "DAZN",
@@ -19013,7 +19849,7 @@
       "id": "espn-401915812",
       "competitionId": "conference-league",
       "kickoffUtc": "2026-11-26T17:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "jablonec",
         "name": "Jablonec"
@@ -19024,6 +19860,27 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "goals": [
+        {
+          "minute": "70'",
+          "side": "home",
+          "scorer": "Martin Cedidla",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "85'",
+          "side": "home",
+          "scorer": "Lamin Jawo",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "DAZN",
@@ -19059,7 +19916,7 @@
       "id": "espn-401915739",
       "competitionId": "conference-league",
       "kickoffUtc": "2026-11-26T17:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "kauno-zalgiris",
         "name": "Kauno Zalgiris"
@@ -19070,6 +19927,28 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "goals": [
+        {
+          "minute": "56'",
+          "side": "home",
+          "scorer": "Anthony Kalik",
+          "assist": "Leon Krekovic",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "61'",
+          "side": "home",
+          "scorer": "Gabriel Debeljuh",
+          "ownGoal": false,
+          "penalty": true
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "DAZN",
@@ -19105,7 +19984,7 @@
       "id": "espn-401915809",
       "competitionId": "conference-league",
       "kickoffUtc": "2026-11-26T17:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "pafos",
         "name": "Pafos"
@@ -19116,6 +19995,28 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "goals": [
+        {
+          "minute": "43'",
+          "side": "away",
+          "scorer": "Mileta Rajovic",
+          "assist": "Abdou Ndiaye",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "82'",
+          "side": "away",
+          "scorer": "Mikel Gogorza",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "DAZN",
@@ -19151,7 +20052,7 @@
       "id": "espn-401915808",
       "competitionId": "conference-league",
       "kickoffUtc": "2026-11-26T17:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "sk-brann",
         "name": "SK Brann"
@@ -19162,6 +20063,50 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 1,
+        "away": 4
+      },
+      "goals": [
+        {
+          "minute": "25'",
+          "side": "away",
+          "scorer": "Tobias Bech",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "39'",
+          "side": "away",
+          "scorer": "Daniel Grétarsson",
+          "assist": "Kristian Malt Arnstad",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "51'",
+          "side": "home",
+          "scorer": "Niklas Castro",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "minute": "56'",
+          "side": "away",
+          "scorer": "Stefen Tchamche",
+          "assist": "Callum McCowatt",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "60'",
+          "side": "away",
+          "scorer": "Magnus Knudsen",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "DAZN",
@@ -19197,7 +20142,7 @@
       "id": "espn-401915806",
       "competitionId": "conference-league",
       "kickoffUtc": "2026-11-26T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "borac-banja-luka",
         "name": "Borac Banja Luka"
@@ -19208,6 +20153,51 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 2,
+        "away": 3
+      },
+      "goals": [
+        {
+          "minute": "22'",
+          "side": "home",
+          "scorer": "Luka Juricic",
+          "assist": "Omar Sijaric",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "29'",
+          "side": "home",
+          "scorer": "Matej Deket",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "86'",
+          "side": "away",
+          "scorer": "Nikola Krstovic",
+          "assist": "Raoul Bellanova",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "90'",
+          "side": "away",
+          "scorer": "Sead Kolasinac",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "90+3'",
+          "side": "away",
+          "scorer": "Davide Zappacosta",
+          "assist": "Eljif Elmas",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "DAZN",
@@ -19243,7 +20233,7 @@
       "id": "espn-401915802",
       "competitionId": "conference-league",
       "kickoffUtc": "2026-11-26T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "braga",
         "name": "Braga"
@@ -19254,6 +20244,45 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 4,
+        "away": 0
+      },
+      "goals": [
+        {
+          "minute": "18'",
+          "side": "home",
+          "scorer": "Pau Víctor",
+          "assist": "Gabri Martínez",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "31'",
+          "side": "home",
+          "scorer": "Fran Navarro",
+          "assist": "Pau Víctor",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "71'",
+          "side": "home",
+          "scorer": "Mario Dorgeles",
+          "assist": "Pau Víctor",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "82'",
+          "side": "home",
+          "scorer": "Jovan Milosevic",
+          "assist": "Pau Víctor",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "DAZN",
@@ -19289,7 +20318,7 @@
       "id": "espn-401915803",
       "competitionId": "conference-league",
       "kickoffUtc": "2026-11-26T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "cska-sofia",
         "name": "CSKA Sofia"
@@ -19300,6 +20329,35 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "goals": [
+        {
+          "minute": "32'",
+          "side": "home",
+          "scorer": "Sidny Lopes Cabral",
+          "ownGoal": true,
+          "penalty": false
+        },
+        {
+          "minute": "69'",
+          "side": "away",
+          "scorer": "Mohamed Salah",
+          "assist": "Batista Mendy",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "90+3'",
+          "side": "away",
+          "scorer": "Noah Saviolo",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "DAZN",
@@ -19335,7 +20393,7 @@
       "id": "espn-401915807",
       "competitionId": "conference-league",
       "kickoffUtc": "2026-11-26T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "fc-nordsj-lland",
         "name": "FC Nordsjælland"
@@ -19346,6 +20404,52 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 3,
+        "away": 2
+      },
+      "goals": [
+        {
+          "minute": "45'",
+          "side": "away",
+          "scorer": "Adriano Jagusic",
+          "assist": "Elmin Rastoder",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "55'",
+          "side": "away",
+          "scorer": "Elmin Rastoder",
+          "assist": "Adriano Jagusic",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "61'",
+          "side": "home",
+          "scorer": "Alexander Lind",
+          "assist": "Ibrahim Adel",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "78'",
+          "side": "home",
+          "scorer": "Victor Kristiansen",
+          "ownGoal": true,
+          "penalty": false
+        },
+        {
+          "minute": "80'",
+          "side": "home",
+          "scorer": "Alexander Lind",
+          "assist": "Hjalte Boe Rasmussen",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "DAZN",
@@ -19381,7 +20485,7 @@
       "id": "espn-401915805",
       "competitionId": "conference-league",
       "kickoffUtc": "2026-11-26T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "hajduk-split",
         "name": "Hajduk Split"
@@ -19392,6 +20496,28 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "goals": [
+        {
+          "minute": "45+1'",
+          "side": "away",
+          "scorer": "Samed Bazdar",
+          "assist": "Nelson Ishiwatari",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "51'",
+          "side": "away",
+          "scorer": "Shion Shinkawa",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "DAZN",
@@ -19427,7 +20553,7 @@
       "id": "espn-401915738",
       "competitionId": "conference-league",
       "kickoffUtc": "2026-11-26T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "inter-d-escaldes",
         "name": "Inter D'Escaldes"
@@ -19438,6 +20564,27 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "goals": [
+        {
+          "minute": "19'",
+          "side": "home",
+          "scorer": "David López",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "59'",
+          "side": "home",
+          "scorer": "Faysal Choaib",
+          "ownGoal": false,
+          "penalty": true
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "DAZN",
@@ -19473,7 +20620,7 @@
       "id": "espn-401915804",
       "competitionId": "conference-league",
       "kickoffUtc": "2026-11-26T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "kaa-gent",
         "name": "KAA Gent"
@@ -19484,6 +20631,29 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "goals": [
+        {
+          "minute": "26'",
+          "side": "home",
+          "scorer": "Tiago Araújo",
+          "assist": "Matties Volckaert",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "85'",
+          "side": "away",
+          "scorer": "Matej Gashtarov",
+          "assist": "Tomás Händel",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "DAZN",
@@ -19519,7 +20689,7 @@
       "id": "espn-401915801",
       "competitionId": "conference-league",
       "kickoffUtc": "2026-11-26T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "sc-freiburg",
         "name": "SC Freiburg"
@@ -19530,6 +20700,35 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "goals": [
+        {
+          "minute": "11'",
+          "side": "home",
+          "scorer": "Cyriaque Irié",
+          "assist": "Yuito Suzuki",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "62'",
+          "side": "away",
+          "scorer": "Younes Taha",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "90+3'",
+          "side": "home",
+          "scorer": "Niklas Beste",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "DAZN",
@@ -26859,7 +28058,7 @@
         },
         {
           "playerName": "Alexandru Cicaldau",
-          "teamId": "csu-craiova",
+          "teamId": "universitatea-craiova",
           "value": 2
         },
         {
@@ -27802,13 +29001,13 @@
     {
       "competitionId": "europa-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-26T15:46:47Z",
+      "lastSuccessUtc": "2026-11-26T23:17:47Z",
       "stale": false
     },
     {
       "competitionId": "conference-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-26T15:46:47Z",
+      "lastSuccessUtc": "2026-11-26T23:17:47Z",
       "stale": false
     },
     {

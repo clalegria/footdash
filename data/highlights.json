@@ -2,51 +2,195 @@
   "channels": [
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-11-26T15:46:47.938Z",
+      "lastSuccessUtc": "2026-11-26T23:18:07.259Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-11-26T15:46:47.938Z",
+      "lastSuccessUtc": "2026-11-26T23:18:07.259Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-11-26T15:46:47.938Z",
+      "lastSuccessUtc": "2026-11-26T23:18:07.259Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-11-26T15:46:47.938Z",
+      "lastSuccessUtc": "2026-11-26T23:18:07.259Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-11-26T15:46:47.938Z",
+      "lastSuccessUtc": "2026-11-26T23:18:07.259Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-11-26T15:46:47.938Z",
+      "lastSuccessUtc": "2026-11-26T23:18:07.259Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-11-26T15:46:47.938Z",
+      "lastSuccessUtc": "2026-11-26T23:18:07.259Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-11-26T15:46:47.938Z",
+      "lastSuccessUtc": "2026-11-26T23:18:07.259Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-11-26T15:46:47.938Z",
+      "lastSuccessUtc": "2026-11-26T23:18:07.259Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "QF_kF1KHtLU",
+      "title": "Resumo | Lyon 0-0 Lillestrom | Europa League 26/27",
+      "publishedUtc": "2026-11-26T23:15:52Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "gBzF_HSPS7c",
+      "title": "Resumo | NEC 3-1 Rennes | Europa League 26/27",
+      "publishedUtc": "2026-11-26T23:12:06Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "VIqp0h28Mac",
+      "title": "Resumo | Salzburg 2-0 Armenia | Europa League 26/27",
+      "publishedUtc": "2026-11-26T23:01:41Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "B55WiUXyZ4w",
+      "title": "Resumo | Juventus 4-1 Omonia | Europa League 26/27",
+      "publishedUtc": "2026-11-26T22:46:13Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "O3Pg84eQSVw",
+      "title": "Resumo | Sunderland 1-1 Jagiellonia | Europa League 26/27",
+      "publishedUtc": "2026-11-26T22:44:10Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "zJ7lFb_L4Ms",
+      "title": "Resumo | Sparta Praga 2-4 AZ Alkmmar  | Europa League 26/27",
+      "publishedUtc": "2026-11-26T22:42:48Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "F7tyUyGxKbM",
+      "title": "Resumo | Crystal Palace 2-1 Real Sociedad | Europa League 26/27",
+      "publishedUtc": "2026-11-26T22:37:43Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "mobYMMD4cfQ",
+      "title": "Resumo | SC Braga 4-0 KuPS | Conference League 26/27",
+      "publishedUtc": "2026-11-26T22:24:40Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "z5xzkMmN7II",
+      "title": "Resumo | Torreense 1-2 Celtic | Europa League 26/27",
+      "publishedUtc": "2026-11-26T22:22:51Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "OaKt9xI9OnU",
+      "title": "Golo de Camilo Duran | Torreense 1-2 Celtic | Europa League 26/27",
+      "publishedUtc": "2026-11-26T22:08:47Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "lA2wcIv9DIM",
+      "title": "Resumo | Plzen 4-0 SL Benfica | Europa League 26/27",
+      "publishedUtc": "2026-11-26T22:00:35Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "Z9kdA6sXC_4",
+      "title": "Golo de Milosevic | SC Braga 4-0 KuPS | Conference League 26/27",
+      "publishedUtc": "2026-11-26T21:51:27Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "SfdxX13oIgU",
+      "title": "Golo de Mario Dorgeles | SC Braga 3-0 KuPS | Conference League 26/27",
+      "publishedUtc": "2026-11-26T21:36:32Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "Go2v4lYs3mg",
+      "title": "Resumo | Marselha 1-0 Levski Sofia | Europa League 26/27",
+      "publishedUtc": "2026-11-26T21:33:36Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "Ct_k82zyNlI",
+      "title": "Resumo | Union SG 2-2 Lech Poznan | Europa League 26/27",
+      "publishedUtc": "2026-11-26T21:14:01Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "L13mt5IaaUQ",
+      "title": "Liga Europa (Liga - Jornada 5) | Viktoria Plzeň 4-0 Benfica: Flash Interview Tomás Araújo",
+      "publishedUtc": "2026-11-26T19:50:32Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "FpixstaykZI",
+      "title": "Resumo: Viktoria Plzen 4-0 Benfica - UEFA Europa League 2026/27 | sport tv",
+      "publishedUtc": "2026-11-26T19:49:51Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "7gTMaMbWqdE",
+      "title": "Golo C. Kabongo: Viktoria Plzen (4)-0 Benfica - UEFA Europa League 2026/27 | sport tv",
+      "publishedUtc": "2026-11-26T18:59:27Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "m5CRqwf2C3A",
+      "title": "Golo C. Kabongo: Viktoria Plzen (3)-0 Benfica - UEFA Europa League 2026/27 | sport tv",
+      "publishedUtc": "2026-11-26T18:42:29Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "xV0k2sl8MsM",
+      "title": "Golo P. Adu: Viktoria Plzen (2)-0 Benfica - UEFA Europa League 2026/27 | sport tv",
+      "publishedUtc": "2026-11-26T18:36:24Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "9to5v7OUuO8",
+      "title": "Golo P. Hrošovský: Viktoria Plzen (1)-0 Benfica - UEFA Europa League 2026/27 | sport tv",
+      "publishedUtc": "2026-11-26T18:25:03Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "U_w4EfTojGc",
+      "title": "Is It Time To Remove Erling Haaland From Your Team | FPL Podcast 2026/27",
+      "publishedUtc": "2026-11-26T17:21:01Z",
+      "channel": "Premier League"
+    },
+    {
+      "id": "fpd0PEZoLsU",
+      "title": "ALL ROUND 11 HIGHLIGHTS ⚽ | PRIMAVERA 1 2026/27",
+      "publishedUtc": "2026-11-26T17:00:35Z",
+      "channel": "Serie A"
+    },
+    {
+      "id": "Zap6yxpCxx0",
+      "title": "LASSINE SINAYOKO : LES SECRETS DE SON JEU DÉCRYPTÉS !",
+      "publishedUtc": "2026-11-26T16:00:13Z",
+      "channel": "Ligue 1"
+    },
     {
       "id": "KYvnZWQkO00",
       "title": "O Jogador Perfeito: FC Porto x Sporting CP - Banca Livre | sport tv",
@@ -1912,36 +2056,6 @@
       "title": "Iñigo Sainz-Maza | Capitán de un solo club | CAPITANES #18",
       "publishedUtc": "2026-11-13T07:00:20Z",
       "channel": "LaLiga"
-    },
-    {
-      "id": "rty9Tj5ZFnQ",
-      "title": "FORMA UM 1️⃣1️⃣ SEM OS 3️⃣ GRANDES c/ Jota, Tomás Machado e Beatriz Moreira | Bancada Livre",
-      "publishedUtc": "2026-11-12T18:00:23Z",
-      "channel": "Sport TV"
-    },
-    {
-      "id": "uOEyN4eA4mY",
-      "title": "How to make the most of the Arsenal backline | FPL Podcast 2026/27",
-      "publishedUtc": "2026-11-12T17:01:24Z",
-      "channel": "Premier League"
-    },
-    {
-      "id": "DkQIvuDOGWU",
-      "title": "BEST Champions League Saves of the Season So Far",
-      "publishedUtc": "2026-11-12T17:00:25Z",
-      "channel": "UEFA"
-    },
-    {
-      "id": "9zqcMoRTddo",
-      "title": "Los MEJORES REGATES hasta ahora en LALIGA EA SPORTS 2026/27 ⚡",
-      "publishedUtc": "2026-11-12T17:00:07Z",
-      "channel": "LaLiga"
-    },
-    {
-      "id": "si1ZMzm0PdU",
-      "title": "José Mourinho: Ganhar - O Desafio de Voltar a Reinar | Trailer Oficial | DAZN",
-      "publishedUtc": "2026-11-12T15:58:29Z",
-      "channel": "DAZN Portugal"
     }
   ]
 }
