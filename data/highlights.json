@@ -2,55 +2,97 @@
   "channels": [
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-11-26T04:59:26.235Z",
+      "lastSuccessUtc": "2026-11-26T15:08:21.826Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-11-26T04:59:26.235Z",
+      "lastSuccessUtc": "2026-11-26T15:08:21.826Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-11-26T04:59:26.235Z",
+      "lastSuccessUtc": "2026-11-26T15:08:21.826Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-11-26T04:59:26.235Z",
+      "lastSuccessUtc": "2026-11-26T15:08:21.826Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-11-26T04:59:26.235Z",
+      "lastSuccessUtc": "2026-11-26T15:08:21.826Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-11-26T04:59:26.235Z",
+      "lastSuccessUtc": "2026-11-26T15:08:21.826Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-11-26T04:59:26.235Z",
+      "lastSuccessUtc": "2026-11-26T15:08:21.826Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-11-26T04:59:26.235Z",
+      "lastSuccessUtc": "2026-11-26T15:08:21.826Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-11-26T04:59:26.235Z",
+      "lastSuccessUtc": "2026-11-26T15:08:21.826Z",
       "stale": false
     }
   ],
   "videos": [
     {
+      "id": "uJUN2WCrxuU",
+      "title": "EVERY Champions League Goal From Matchday 5 | Highlights",
+      "publishedUtc": "2026-11-26T14:10:25Z",
+      "channel": "UEFA"
+    },
+    {
+      "id": "BYmTEhHddIM",
+      "title": "Rayan Cherki Rates His BEST Attacking Moments for Man City",
+      "publishedUtc": "2026-11-26T14:01:32Z",
+      "channel": "Premier League"
+    },
+    {
+      "id": "8gyg-YSEU3c",
+      "title": "RAMON in attacco, MUSAH in difesa: le letture decisive della giornata 12 📝 | TATTICAMENTE S1 E10",
+      "publishedUtc": "2026-11-26T14:00:29Z",
+      "channel": "Serie A"
+    },
+    {
+      "id": "uIhzKwrfR0I",
+      "title": "Futebol Arte com Mateus Fernandes | sport tv",
+      "publishedUtc": "2026-11-26T12:07:45Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "QBGHJoQCZvQ",
+      "title": "How A Winless Team Won FIVE In A Row!",
+      "publishedUtc": "2026-11-26T11:01:02Z",
+      "channel": "Premier League"
+    },
+    {
+      "id": "JQAppl6vtGE",
+      "title": "Los 18 MINUTOS FINALES del REAL MADRID con UNO MENOS | LALIGA EA SPORTS",
+      "publishedUtc": "2026-11-26T11:00:13Z",
+      "channel": "LaLiga"
+    },
+    {
+      "id": "g7JaDbummIM",
+      "title": "INTER-GENOA 2-0 | CLASSIC HIGHLIGHTS SERIE A 2025/26",
+      "publishedUtc": "2026-11-26T10:00:20Z",
+      "channel": "Serie A"
+    },
+    {
       "id": "dMJT6UkMw6A",
       "title": "Paddock Club - Arte ou Artificial?",
-      "publishedUtc": "2026-11-25T23:51:29Z",
+      "publishedUtc": "2026-11-26T08:30:09Z",
       "channel": "DAZN Portugal"
     },
     {
@@ -217,7 +259,7 @@
     },
     {
       "id": "MuXGpzIIsqo",
-      "title": "Was This The BEST DERBY of ALL TIME ⁉️😳 Borussia Dortmund 4-4 FC Schalke 04",
+      "title": "Was This The BEST Bundesliga GAME of ALL TIME ⁉️😳 Borussia Dortmund 4-4 FC Schalke 04",
       "publishedUtc": "2026-11-25T13:00:36Z",
       "channel": "Bundesliga"
     },
@@ -1894,48 +1936,6 @@
       "title": "José Mourinho: Ganhar - O Desafio de Voltar a Reinar | Trailer Oficial | DAZN",
       "publishedUtc": "2026-11-12T15:58:29Z",
       "channel": "DAZN Portugal"
-    },
-    {
-      "id": "0JWH4OzYLMQ",
-      "title": "ALL ROUND 10 HIGHLIGHTS ⚽ | PRIMAVERA 1 2026/27",
-      "publishedUtc": "2026-11-12T15:00:01Z",
-      "channel": "Serie A"
-    },
-    {
-      "id": "dCUhzDI7RCs",
-      "title": "Best of Giacomo Calò | EA Sports FC Player of the Month: October 2026 | Serie A 2026/27",
-      "publishedUtc": "2026-11-12T13:00:34Z",
-      "channel": "Serie A"
-    },
-    {
-      "id": "mT3IlErUk30",
-      "title": "Why Nobody Can Stop Martin Odegaard",
-      "publishedUtc": "2026-11-12T11:01:17Z",
-      "channel": "Premier League"
-    },
-    {
-      "id": "f2J50fQ88JU",
-      "title": "REFCAM Osasuna vs Athletic Club",
-      "publishedUtc": "2026-11-12T11:00:33Z",
-      "channel": "LaLiga"
-    },
-    {
-      "id": "-LAu4v90gHw",
-      "title": "O Tri de Larson e o ajuste de contas de Blaney 🤝- Nascar na sport tv - TP2 | EP 37",
-      "publishedUtc": "2026-11-12T11:00:11Z",
-      "channel": "Sport TV"
-    },
-    {
-      "id": "BuF0hQf-vvE",
-      "title": "Futebol Arte com Jesualdo Ferreira | sport tv",
-      "publishedUtc": "2026-11-12T10:32:08Z",
-      "channel": "Sport TV"
-    },
-    {
-      "id": "9aijwKHcXk0",
-      "title": "Le soluzioni dell’INTER e il ruolo di HERMOSO: le curiosità della giornata 11 📝 | TATTICAMENTE S1 E9",
-      "publishedUtc": "2026-11-12T09:00:36Z",
-      "channel": "Serie A"
     }
   ]
 }
