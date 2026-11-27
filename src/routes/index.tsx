@@ -11,6 +11,7 @@ import { type InterestFilter, matchDayRange, teamMatches } from "../lib/dashboar
 import { isEuropeanFlag } from "../lib/flags.js";
 import { readGoalsOpen, saveGoalsOpen } from "../lib/goalsToggle.js";
 import { readInterestFilter, saveInterestFilter } from "../lib/interestFilter.js";
+import { phasesOf } from "../lib/phases.js";
 import { loadSnapshot } from "../lib/snapshot.js";
 import { readCompact, saveCompact } from "../lib/tableMode.js";
 import {
@@ -247,6 +248,7 @@ function Dashboard() {
             <LeagueTable
               competition={competition}
               rows={standingsOf(competition)}
+              phases={phasesOf(snapshot.phases, competition.id)}
               teams={teams}
               filtered={filterId === competition.id}
               compact={compact}
@@ -275,6 +277,7 @@ function Dashboard() {
                 <LeagueTable
                   competition={competition}
                   rows={standingsOf(competition)}
+                  phases={phasesOf(snapshot.phases, competition.id)}
                   teams={teams}
                   filtered={filterId === competition.id}
                   compact={true}

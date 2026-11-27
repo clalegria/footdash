@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import type { Match } from "../../../../src/model.js";
+import type { Match, Phase } from "../../../../src/model.js";
 import { loadTeams } from "../../../lib/config.js";
 import { createTeamResolver, type TeamResolver } from "../../teamIdentity.js";
 import { loadEspnFixture } from "../../testFixtures.js";
@@ -540,5 +540,52 @@ describe("mergePhases", () => {
     expect(phases.find((p) => p.name === "Final")?.matches.map((m) => m.id)).toEqual(
       november.matches.map((m) => m.id),
     );
+  });
+
+  // Two phases from the fixture's own list, holding the given matches, for the leg tests.
+  function twoPhases(first: Match[], second: Match[]): Phase[] {
+    const [early, late] = libertadoresBoard("202610").phases.filter((p) => p.kind === "ties");
+    if (early === undefined || late === undefined)
+      throw new Error("fixture has no two ties phases");
+    return [
+      { ...early, matches: first },
+      { ...late, matches: second },
+    ];
+  }
+
+  it("moves a second leg that falls in a later window to its first leg's phase", () => {
+    const [firstLeg, , secondLeg] = libertadoresBoard("202610").matches;
+    if (firstLeg === undefined || secondLeg === undefined) throw new Error("fixture too small");
+    // The second leg has the same two teams, home and away swapped.
+    const lateSecondLeg: Match = {
+      ...secondLeg,
+      home: firstLeg.away,
+      away: firstLeg.home,
+      leg: 2,
+      // A week after the first leg, whatever the fixture says.
+      kickoffUtc: new Date(Date.parse(firstLeg.kickoffUtc) + 7 * 24 * 3600 * 1000).toISOString(),
+    };
+    const merged = mergePhases([twoPhases([firstLeg], [lateSecondLeg])]);
+    expect(merged[0]?.matches.map((m) => m.id)).toEqual([firstLeg.id, lateSecondLeg.id]);
+    expect(merged[1]?.matches).toEqual([]);
+  });
+
+  it("leaves a second leg without a first leg where the dates put it", () => {
+    const [firstLeg] = libertadoresBoard("202610").matches;
+    if (firstLeg === undefined) throw new Error("fixture too small");
+    const alone: Match = { ...firstLeg, leg: 2 };
+    const merged = mergePhases([twoPhases([], [alone])]);
+    expect(merged[0]?.matches).toEqual([]);
+    expect(merged[1]?.matches.map((m) => m.id)).toEqual([alone.id]);
+  });
+
+  it("never moves a match without a leg", () => {
+    const [firstLeg] = libertadoresBoard("202610").matches;
+    if (firstLeg === undefined) throw new Error("fixture too small");
+    const { leg: _leg, ...withoutLeg } = firstLeg;
+    const single: Match = { ...withoutLeg, id: "single-tie" };
+    const other: Match = { ...firstLeg, leg: 1 };
+    const merged = mergePhases([twoPhases([other], [single])]);
+    expect(merged[1]?.matches.map((m) => m.id)).toEqual(["single-tie"]);
   });
 });

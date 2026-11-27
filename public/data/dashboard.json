@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-11-27T01:17:46Z",
+  "generatedUtc": "2026-11-27T02:36:57Z",
   "competitions": [
     {
       "id": "liga-portugal",
@@ -229,6 +229,17 @@
       "active": true,
       "code": "ELC",
       "flag": "gb-eng",
+      "cutLines": [],
+      "defaultView": "secondary"
+    },
+    {
+      "id": "libertadores",
+      "name": "Copa Libertadores",
+      "tier": "B",
+      "type": "tournament",
+      "season": "2026",
+      "active": true,
+      "code": "LIB",
       "cutLines": [],
       "defaultView": "secondary"
     }
@@ -2861,6 +2872,318 @@
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/374.png",
       "country": "gb-eng"
+    },
+    {
+      "id": "estudiantes-de-la-plata",
+      "name": "Estudiantes de La Plata",
+      "shortName": "Estudiantes",
+      "abbreviation": "EST",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/8.png"
+    },
+    {
+      "id": "independiente-medellin",
+      "name": "Independiente Medellín",
+      "shortName": "Ind. Medellín",
+      "abbreviation": "DIM",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2690.png"
+    },
+    {
+      "id": "cusco-fc",
+      "name": "Cusco FC",
+      "shortName": "Cusco",
+      "abbreviation": "CFC",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/11995.png"
+    },
+    {
+      "id": "nacional",
+      "name": "Nacional",
+      "shortName": "Nacional",
+      "abbreviation": "NAC",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2684.png"
+    },
+    {
+      "id": "universitario",
+      "name": "Universitario",
+      "shortName": "Universitario",
+      "abbreviation": "UNI",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2685.png"
+    },
+    {
+      "id": "deportes-tolima",
+      "name": "Deportes Tolima",
+      "shortName": "Tolima",
+      "abbreviation": "TOL",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/5489.png"
+    },
+    {
+      "id": "coquimbo-unido",
+      "name": "Coquimbo Unido",
+      "shortName": "Coquimbo",
+      "abbreviation": "COQ",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/8186.png"
+    },
+    {
+      "id": "bolivar",
+      "name": "Bolívar",
+      "shortName": "Bolívar",
+      "abbreviation": "BOL",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2681.png"
+    },
+    {
+      "id": "independiente-rivadavia",
+      "name": "Independiente Rivadavia",
+      "shortName": "Ind. Rivadavia",
+      "abbreviation": "RIV",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/9744.png"
+    },
+    {
+      "id": "deportivo-la-guaira",
+      "name": "Deportivo La Guaira",
+      "shortName": "La Guaira",
+      "abbreviation": "LGA",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/17090.png"
+    },
+    {
+      "id": "boca-juniors",
+      "name": "Boca Juniors",
+      "shortName": "Boca ",
+      "abbreviation": "CABJ",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png"
+    },
+    {
+      "id": "universidad-catolica",
+      "name": "Universidad Católica",
+      "shortName": "U Católica",
+      "abbreviation": "CDUC",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/885.png"
+    },
+    {
+      "id": "barcelona-sc",
+      "name": "Barcelona SC",
+      "shortName": "Barcelona",
+      "abbreviation": "BAR",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2686.png"
+    },
+    {
+      "id": "penarol",
+      "name": "Peñarol",
+      "shortName": "Peñarol",
+      "abbreviation": "PEN",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2683.png"
+    },
+    {
+      "id": "independiente-santa-fe",
+      "name": "Independiente Santa Fe",
+      "shortName": "Santa Fe",
+      "abbreviation": "SFE",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/5488.png"
+    },
+    {
+      "id": "platense",
+      "name": "Platense",
+      "shortName": "Platense",
+      "abbreviation": "PLA",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/7764.png"
+    },
+    {
+      "id": "cerro-porteno",
+      "name": "Cerro Porteño",
+      "shortName": "Cerro Porteño",
+      "abbreviation": "CPT",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2671.png"
+    },
+    {
+      "id": "sporting-cristal",
+      "name": "Sporting Cristal",
+      "shortName": "Sporting Cristal",
+      "abbreviation": "SCR",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2673.png"
+    },
+    {
+      "id": "atletico-junior",
+      "name": "Atlético Junior",
+      "shortName": "Atl. Junior",
+      "abbreviation": "JUN",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/4815.png"
+    },
+    {
+      "id": "lanus",
+      "name": "Lanús",
+      "shortName": "Lanús ",
+      "abbreviation": "LAN",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/12.png"
+    },
+    {
+      "id": "liga-de-quito",
+      "name": "Liga de Quito",
+      "shortName": "LDU",
+      "abbreviation": "LDU",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/4816.png"
+    },
+    {
+      "id": "always-ready",
+      "name": "Always Ready",
+      "shortName": "Always Ready",
+      "abbreviation": "CAR",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/19425.png"
+    },
+    {
+      "id": "rosario-central",
+      "name": "Rosario Central",
+      "shortName": "Rosario Central",
+      "abbreviation": "ROS",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png"
+    },
+    {
+      "id": "libertad",
+      "name": "Libertad",
+      "shortName": "Libertad",
+      "abbreviation": "LIB",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2670.png"
+    },
+    {
+      "id": "ucv-fc",
+      "name": "UCV FC",
+      "shortName": "UCV FC",
+      "abbreviation": "UCV",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/10094.png"
+    },
+    {
+      "id": "independiente-del-valle",
+      "name": "Independiente del Valle",
+      "shortName": "Ind. del Valle",
+      "abbreviation": "IDV",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/17086.png"
+    },
+    {
+      "id": "the-strongest",
+      "name": "The Strongest",
+      "shortName": "Strongest",
+      "abbreviation": "STR",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2687.png"
+    },
+    {
+      "id": "deportivo-tachira",
+      "name": "Deportivo Táchira",
+      "shortName": "Táchira",
+      "abbreviation": "TAC",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/4818.png"
+    },
+    {
+      "id": "2-de-mayo",
+      "name": "2 de Mayo",
+      "shortName": "2 de Mayo",
+      "abbreviation": "MAY",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/6097.png"
+    },
+    {
+      "id": "alianza-lima",
+      "name": "Alianza Lima",
+      "shortName": "Alianza Lima",
+      "abbreviation": "ALM",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2680.png"
+    },
+    {
+      "id": "juventud",
+      "name": "Juventud",
+      "shortName": "Juventud",
+      "abbreviation": "JUV",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/8416.png"
+    },
+    {
+      "id": "universidad-catolica-quito",
+      "name": "Universidad Católica (Quito)",
+      "shortName": "U. Católica",
+      "abbreviation": "UCA",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/9283.png"
+    },
+    {
+      "id": "carabobo",
+      "name": "Carabobo",
+      "shortName": "Carabobo",
+      "abbreviation": "CAR",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/6037.png"
+    },
+    {
+      "id": "huachipato",
+      "name": "Huachipato",
+      "shortName": "Huachipato",
+      "abbreviation": "HUA",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/4134.png"
+    },
+    {
+      "id": "liverpool-5492",
+      "name": "Liverpool",
+      "shortName": "Liverpool",
+      "abbreviation": "LIV",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/5492.png"
+    },
+    {
+      "id": "o-higgins",
+      "name": "O'Higgins",
+      "shortName": "O'Higgins",
+      "abbreviation": "OHI",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/6072.png"
+    },
+    {
+      "id": "argentinos-juniors",
+      "name": "Argentinos Juniors",
+      "shortName": "Argentinos ",
+      "abbreviation": "ARGJ",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3.png"
+    },
+    {
+      "id": "nacional-potosi",
+      "name": "Nacional Potosí",
+      "shortName": "N Potosí",
+      "abbreviation": "POT",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/10311.png"
+    },
+    {
+      "id": "guarani",
+      "name": "Guaraní",
+      "shortName": "Guaraní",
+      "abbreviation": "GUA",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/7385.png"
     }
   ],
   "standings": [
@@ -9987,6 +10310,678 @@
         "L",
         "L"
       ]
+    },
+    {
+      "competitionId": "libertadores",
+      "position": 1,
+      "teamId": "flamengo",
+      "played": 6,
+      "won": 5,
+      "drawn": 1,
+      "lost": 0,
+      "gf": 14,
+      "ga": 2,
+      "gd": 12,
+      "points": 16,
+      "form": [
+        "W",
+        "W",
+        "D",
+        "D",
+        "D"
+      ],
+      "group": "Group A"
+    },
+    {
+      "competitionId": "libertadores",
+      "position": 2,
+      "teamId": "estudiantes-de-la-plata",
+      "played": 6,
+      "won": 2,
+      "drawn": 3,
+      "lost": 1,
+      "gf": 6,
+      "ga": 5,
+      "gd": 1,
+      "points": 9,
+      "form": [
+        "W",
+        "D",
+        "W",
+        "D",
+        "D"
+      ],
+      "group": "Group A"
+    },
+    {
+      "competitionId": "libertadores",
+      "position": 3,
+      "teamId": "independiente-medellin",
+      "played": 6,
+      "won": 2,
+      "drawn": 1,
+      "lost": 3,
+      "gf": 6,
+      "ga": 11,
+      "gd": -5,
+      "points": 7,
+      "form": [
+        "L",
+        "W",
+        "L",
+        "W",
+        "L"
+      ],
+      "group": "Group A"
+    },
+    {
+      "competitionId": "libertadores",
+      "position": 4,
+      "teamId": "cusco-fc",
+      "played": 6,
+      "won": 0,
+      "drawn": 1,
+      "lost": 5,
+      "gf": 4,
+      "ga": 12,
+      "gd": -8,
+      "points": 1,
+      "form": [
+        "L",
+        "L",
+        "D",
+        "L",
+        "L"
+      ],
+      "group": "Group A"
+    },
+    {
+      "competitionId": "libertadores",
+      "position": 1,
+      "teamId": "coquimbo-unido",
+      "played": 6,
+      "won": 3,
+      "drawn": 1,
+      "lost": 2,
+      "gf": 8,
+      "ga": 6,
+      "gd": 2,
+      "points": 10,
+      "form": [
+        "W",
+        "W",
+        "L",
+        "D",
+        "D"
+      ],
+      "group": "Group B"
+    },
+    {
+      "competitionId": "libertadores",
+      "position": 2,
+      "teamId": "deportes-tolima",
+      "played": 6,
+      "won": 2,
+      "drawn": 2,
+      "lost": 2,
+      "gf": 7,
+      "ga": 6,
+      "gd": 1,
+      "points": 8,
+      "form": [
+        "W",
+        "L",
+        "D",
+        "L",
+        "L"
+      ],
+      "group": "Group B"
+    },
+    {
+      "competitionId": "libertadores",
+      "position": 3,
+      "teamId": "nacional",
+      "played": 6,
+      "won": 2,
+      "drawn": 2,
+      "lost": 2,
+      "gf": 7,
+      "ga": 9,
+      "gd": -2,
+      "points": 8,
+      "form": [
+        "W",
+        "L",
+        "L",
+        "D",
+        "W"
+      ],
+      "group": "Group B"
+    },
+    {
+      "competitionId": "libertadores",
+      "position": 4,
+      "teamId": "universitario",
+      "played": 6,
+      "won": 1,
+      "drawn": 3,
+      "lost": 2,
+      "gf": 5,
+      "ga": 6,
+      "gd": -1,
+      "points": 6,
+      "form": [
+        "L",
+        "W",
+        "L",
+        "D",
+        "D"
+      ],
+      "group": "Group B"
+    },
+    {
+      "competitionId": "libertadores",
+      "position": 1,
+      "teamId": "independiente-rivadavia",
+      "played": 6,
+      "won": 5,
+      "drawn": 1,
+      "lost": 0,
+      "gf": 15,
+      "ga": 6,
+      "gd": 9,
+      "points": 16,
+      "form": [
+        "D",
+        "W",
+        "W",
+        "D",
+        "D"
+      ],
+      "group": "Group C"
+    },
+    {
+      "competitionId": "libertadores",
+      "position": 2,
+      "teamId": "fluminense",
+      "played": 6,
+      "won": 2,
+      "drawn": 2,
+      "lost": 2,
+      "gf": 7,
+      "ga": 7,
+      "gd": 0,
+      "points": 8,
+      "form": [
+        "D",
+        "W",
+        "L",
+        "L",
+        "W"
+      ],
+      "group": "Group C"
+    },
+    {
+      "competitionId": "libertadores",
+      "position": 3,
+      "teamId": "bolivar",
+      "played": 6,
+      "won": 1,
+      "drawn": 2,
+      "lost": 3,
+      "gf": 6,
+      "ga": 8,
+      "gd": -2,
+      "points": 5,
+      "form": [
+        "D",
+        "W",
+        "D",
+        "L",
+        "L"
+      ],
+      "group": "Group C"
+    },
+    {
+      "competitionId": "libertadores",
+      "position": 4,
+      "teamId": "deportivo-la-guaira",
+      "played": 6,
+      "won": 0,
+      "drawn": 3,
+      "lost": 3,
+      "gf": 6,
+      "ga": 13,
+      "gd": -7,
+      "points": 3,
+      "form": [
+        "D",
+        "L",
+        "D",
+        "L",
+        "L"
+      ],
+      "group": "Group C"
+    },
+    {
+      "competitionId": "libertadores",
+      "position": 1,
+      "teamId": "universidad-catolica",
+      "played": 6,
+      "won": 4,
+      "drawn": 1,
+      "lost": 1,
+      "gf": 8,
+      "ga": 4,
+      "gd": 4,
+      "points": 13,
+      "form": [
+        "D",
+        "W",
+        "W",
+        "D",
+        "L"
+      ],
+      "group": "Group D"
+    },
+    {
+      "competitionId": "libertadores",
+      "position": 2,
+      "teamId": "cruzeiro",
+      "played": 6,
+      "won": 3,
+      "drawn": 2,
+      "lost": 1,
+      "gf": 8,
+      "ga": 3,
+      "gd": 5,
+      "points": 11,
+      "form": [
+        "D",
+        "D",
+        "W",
+        "D",
+        "L"
+      ],
+      "group": "Group D"
+    },
+    {
+      "competitionId": "libertadores",
+      "position": 3,
+      "teamId": "boca-juniors",
+      "played": 6,
+      "won": 2,
+      "drawn": 1,
+      "lost": 3,
+      "gf": 6,
+      "ga": 5,
+      "gd": 1,
+      "points": 7,
+      "form": [
+        "W",
+        "L",
+        "L",
+        "D",
+        "L"
+      ],
+      "group": "Group D"
+    },
+    {
+      "competitionId": "libertadores",
+      "position": 4,
+      "teamId": "barcelona-sc",
+      "played": 6,
+      "won": 1,
+      "drawn": 0,
+      "lost": 5,
+      "gf": 2,
+      "ga": 12,
+      "gd": -10,
+      "points": 3,
+      "form": [
+        "L",
+        "L",
+        "W",
+        "L",
+        "L"
+      ],
+      "group": "Group D"
+    },
+    {
+      "competitionId": "libertadores",
+      "position": 1,
+      "teamId": "corinthians",
+      "played": 6,
+      "won": 3,
+      "drawn": 2,
+      "lost": 1,
+      "gf": 8,
+      "ga": 4,
+      "gd": 4,
+      "points": 11,
+      "form": [
+        "L",
+        "D",
+        "W",
+        "D",
+        "L"
+      ],
+      "group": "Group E"
+    },
+    {
+      "competitionId": "libertadores",
+      "position": 2,
+      "teamId": "platense",
+      "played": 6,
+      "won": 3,
+      "drawn": 1,
+      "lost": 2,
+      "gf": 8,
+      "ga": 7,
+      "gd": 1,
+      "points": 10,
+      "form": [
+        "W",
+        "D",
+        "D",
+        "L",
+        "W"
+      ],
+      "group": "Group E"
+    },
+    {
+      "competitionId": "libertadores",
+      "position": 3,
+      "teamId": "independiente-santa-fe",
+      "played": 6,
+      "won": 2,
+      "drawn": 2,
+      "lost": 2,
+      "gf": 6,
+      "ga": 7,
+      "gd": -1,
+      "points": 8,
+      "form": [
+        "L",
+        "L",
+        "D",
+        "W",
+        "W"
+      ],
+      "group": "Group E"
+    },
+    {
+      "competitionId": "libertadores",
+      "position": 4,
+      "teamId": "penarol",
+      "played": 6,
+      "won": 0,
+      "drawn": 3,
+      "lost": 3,
+      "gf": 4,
+      "ga": 8,
+      "gd": -4,
+      "points": 3,
+      "form": [
+        "L",
+        "L",
+        "D",
+        "D",
+        "L"
+      ],
+      "group": "Group E"
+    },
+    {
+      "competitionId": "libertadores",
+      "position": 1,
+      "teamId": "cerro-porteno",
+      "played": 6,
+      "won": 4,
+      "drawn": 1,
+      "lost": 1,
+      "gf": 6,
+      "ga": 2,
+      "gd": 4,
+      "points": 13,
+      "form": [
+        "W",
+        "W",
+        "W",
+        "D",
+        "L"
+      ],
+      "group": "Group F"
+    },
+    {
+      "competitionId": "libertadores",
+      "position": 2,
+      "teamId": "palmeiras",
+      "played": 6,
+      "won": 3,
+      "drawn": 2,
+      "lost": 1,
+      "gf": 10,
+      "ga": 5,
+      "gd": 5,
+      "points": 11,
+      "form": [
+        "W",
+        "W",
+        "L",
+        "W",
+        "L"
+      ],
+      "group": "Group F"
+    },
+    {
+      "competitionId": "libertadores",
+      "position": 3,
+      "teamId": "sporting-cristal",
+      "played": 6,
+      "won": 2,
+      "drawn": 0,
+      "lost": 4,
+      "gf": 6,
+      "ga": 9,
+      "gd": -3,
+      "points": 6,
+      "form": [
+        "L",
+        "W",
+        "L",
+        "L",
+        "L"
+      ],
+      "group": "Group F"
+    },
+    {
+      "competitionId": "libertadores",
+      "position": 4,
+      "teamId": "atletico-junior",
+      "played": 6,
+      "won": 1,
+      "drawn": 1,
+      "lost": 4,
+      "gf": 5,
+      "ga": 11,
+      "gd": -6,
+      "points": 4,
+      "form": [
+        "L",
+        "L",
+        "L",
+        "W",
+        "L"
+      ],
+      "group": "Group F"
+    },
+    {
+      "competitionId": "libertadores",
+      "position": 1,
+      "teamId": "liga-de-quito",
+      "played": 6,
+      "won": 4,
+      "drawn": 0,
+      "lost": 2,
+      "gf": 8,
+      "ga": 5,
+      "gd": 3,
+      "points": 12,
+      "form": [
+        "W",
+        "D",
+        "D",
+        "L",
+        "W"
+      ],
+      "group": "Group G"
+    },
+    {
+      "competitionId": "libertadores",
+      "position": 2,
+      "teamId": "mirassol",
+      "played": 6,
+      "won": 4,
+      "drawn": 0,
+      "lost": 2,
+      "gf": 7,
+      "ga": 4,
+      "gd": 3,
+      "points": 12,
+      "form": [
+        "W",
+        "W",
+        "L",
+        "D",
+        "D"
+      ],
+      "group": "Group G"
+    },
+    {
+      "competitionId": "libertadores",
+      "position": 3,
+      "teamId": "lanus",
+      "played": 6,
+      "won": 3,
+      "drawn": 0,
+      "lost": 3,
+      "gf": 3,
+      "ga": 7,
+      "gd": -4,
+      "points": 9,
+      "form": [
+        "W",
+        "W",
+        "L",
+        "L",
+        "W"
+      ],
+      "group": "Group G"
+    },
+    {
+      "competitionId": "libertadores",
+      "position": 4,
+      "teamId": "always-ready",
+      "played": 6,
+      "won": 1,
+      "drawn": 0,
+      "lost": 5,
+      "gf": 7,
+      "ga": 9,
+      "gd": -2,
+      "points": 3,
+      "form": [
+        "L",
+        "L",
+        "W",
+        "L",
+        "L"
+      ],
+      "group": "Group G"
+    },
+    {
+      "competitionId": "libertadores",
+      "position": 1,
+      "teamId": "independiente-del-valle",
+      "played": 6,
+      "won": 4,
+      "drawn": 1,
+      "lost": 1,
+      "gf": 11,
+      "ga": 6,
+      "gd": 5,
+      "points": 13,
+      "form": [
+        "W",
+        "W",
+        "W",
+        "L",
+        "D"
+      ],
+      "group": "Group H"
+    },
+    {
+      "competitionId": "libertadores",
+      "position": 2,
+      "teamId": "rosario-central",
+      "played": 6,
+      "won": 4,
+      "drawn": 1,
+      "lost": 1,
+      "gf": 9,
+      "ga": 1,
+      "gd": 8,
+      "points": 13,
+      "form": [
+        "W",
+        "W",
+        "L",
+        "D",
+        "L"
+      ],
+      "group": "Group H"
+    },
+    {
+      "competitionId": "libertadores",
+      "position": 3,
+      "teamId": "ucv-fc",
+      "played": 6,
+      "won": 3,
+      "drawn": 0,
+      "lost": 3,
+      "gf": 7,
+      "ga": 11,
+      "gd": -4,
+      "points": 9,
+      "form": [
+        "L",
+        "L",
+        "W",
+        "L",
+        "W"
+      ],
+      "group": "Group H"
+    },
+    {
+      "competitionId": "libertadores",
+      "position": 4,
+      "teamId": "libertad",
+      "played": 6,
+      "won": 0,
+      "drawn": 0,
+      "lost": 6,
+      "gf": 4,
+      "ga": 13,
+      "gd": -9,
+      "points": 0,
+      "form": [
+        "L",
+        "L",
+        "L",
+        "L",
+        "L"
+      ],
+      "group": "Group H"
     }
   ],
   "matches": [
@@ -27168,9 +28163,2337 @@
           "confidence": "confirmed"
         }
       ]
+    },
+    {
+      "id": "espn-401912519",
+      "competitionId": "libertadores",
+      "kickoffUtc": "2026-11-28T20:00:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "palmeiras",
+        "name": "Palmeiras"
+      },
+      "away": {
+        "id": "estudiantes-de-la-plata",
+        "name": "Estudiantes de La Plata"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "us",
+          "channels": [
+            "beIn Sports"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
     }
   ],
-  "phases": [],
+  "phases": [
+    {
+      "competitionId": "libertadores",
+      "order": 1,
+      "name": "First Stage",
+      "kind": "ties",
+      "matches": [
+        {
+          "id": "espn-401842610",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-02-04T00:30:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "the-strongest",
+            "name": "The Strongest"
+          },
+          "away": {
+            "id": "deportivo-tachira",
+            "name": "Deportivo Táchira"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 1,
+          "score": {
+            "home": 2,
+            "away": 1
+          },
+          "goals": [
+            {
+              "minute": "56'",
+              "side": "home",
+              "scorer": "Jaime Arrascaita",
+              "ownGoal": false,
+              "penalty": true
+            },
+            {
+              "minute": "63'",
+              "side": "away",
+              "scorer": "Carlos Calzadilla",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "82'",
+              "side": "home",
+              "scorer": "Víctor Abrego",
+              "ownGoal": false,
+              "penalty": true
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401842612",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-02-05T00:30:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "2-de-mayo",
+            "name": "2 de Mayo"
+          },
+          "away": {
+            "id": "alianza-lima",
+            "name": "Alianza Lima"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 1,
+          "score": {
+            "home": 1,
+            "away": 0
+          },
+          "goals": [
+            {
+              "minute": "84'",
+              "side": "home",
+              "scorer": "Diego Acosta",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401842611",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-02-06T00:30:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "juventud",
+            "name": "Juventud"
+          },
+          "away": {
+            "id": "universidad-catolica-quito",
+            "name": "Universidad Católica (Quito)"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 1,
+          "score": {
+            "home": 0,
+            "away": 1
+          },
+          "goals": [
+            {
+              "minute": "47'",
+              "side": "away",
+              "scorer": "Jhon Chancellor",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401842614",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-02-11T00:30:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "deportivo-tachira",
+            "name": "Deportivo Táchira"
+          },
+          "away": {
+            "id": "the-strongest",
+            "name": "The Strongest"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 2,
+          "tieWinnerId": "deportivo-tachira",
+          "score": {
+            "home": 1,
+            "away": 0,
+            "pens": {
+              "home": 5,
+              "away": 3
+            }
+          },
+          "goals": [
+            {
+              "minute": "32'",
+              "side": "home",
+              "scorer": "Rodrígo Pollero",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401842635",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-02-12T00:30:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "alianza-lima",
+            "name": "Alianza Lima"
+          },
+          "away": {
+            "id": "2-de-mayo",
+            "name": "2 de Mayo"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 2,
+          "tieWinnerId": "2-de-mayo",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "goals": [
+            {
+              "minute": "63'",
+              "side": "home",
+              "scorer": "Luis Advíncula",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "74'",
+              "side": "away",
+              "scorer": "Brahian Ayala",
+              "ownGoal": false,
+              "penalty": true
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401842613",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-02-13T00:30:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "universidad-catolica-quito",
+            "name": "Universidad Católica (Quito)"
+          },
+          "away": {
+            "id": "juventud",
+            "name": "Juventud"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 2,
+          "tieWinnerId": "juventud",
+          "score": {
+            "home": 3,
+            "away": 4,
+            "pens": {
+              "home": 3,
+              "away": 4
+            }
+          },
+          "goals": [
+            {
+              "minute": "6'",
+              "side": "home",
+              "scorer": "José Fajardo",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "25'",
+              "side": "away",
+              "scorer": "Renzo Sánchez",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "45+2'",
+              "side": "away",
+              "scorer": "Federico Barrandeguy",
+              "ownGoal": false,
+              "penalty": true
+            },
+            {
+              "minute": "49'",
+              "side": "away",
+              "scorer": "Pablo Lago",
+              "ownGoal": false,
+              "penalty": true
+            },
+            {
+              "minute": "64'",
+              "side": "home",
+              "scorer": "Jhon Chancellor",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "75'",
+              "side": "home",
+              "scorer": "José Fajardo",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "90+2'",
+              "side": "away",
+              "scorer": "Patricio Pernicone",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        }
+      ]
+    },
+    {
+      "competitionId": "libertadores",
+      "order": 2,
+      "name": "Second Stage",
+      "kind": "ties",
+      "matches": [
+        {
+          "id": "espn-401842643",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-02-17T22:00:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "carabobo",
+            "name": "Carabobo"
+          },
+          "away": {
+            "id": "huachipato",
+            "name": "Huachipato"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 1,
+          "score": {
+            "home": 1,
+            "away": 0
+          },
+          "goals": [
+            {
+              "minute": "35'",
+              "side": "home",
+              "scorer": "Edson Tortolero",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401842640",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-02-18T00:30:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "2-de-mayo",
+            "name": "2 de Mayo"
+          },
+          "away": {
+            "id": "sporting-cristal",
+            "name": "Sporting Cristal"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 1,
+          "score": {
+            "home": 2,
+            "away": 2
+          },
+          "goals": [
+            {
+              "minute": "62'",
+              "side": "away",
+              "scorer": "Yoshimar Yotún",
+              "ownGoal": false,
+              "penalty": true
+            },
+            {
+              "minute": "83'",
+              "side": "home",
+              "scorer": "Fernando Cáceres",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "84'",
+              "side": "home",
+              "scorer": "Cris Silva",
+              "ownGoal": true,
+              "penalty": false
+            },
+            {
+              "minute": "87'",
+              "side": "away",
+              "scorer": "Ángel Martínez",
+              "ownGoal": true,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401842639",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-02-18T00:30:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "liverpool-5492",
+            "name": "Liverpool"
+          },
+          "away": {
+            "id": "independiente-medellin",
+            "name": "Independiente Medellín"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 1,
+          "score": {
+            "home": 1,
+            "away": 2
+          },
+          "goals": [
+            {
+              "minute": "52'",
+              "side": "away",
+              "scorer": "Francisco Fydriszewski",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "64'",
+              "side": "home",
+              "scorer": "Santiago Strasorier",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "90+2'",
+              "side": "away",
+              "scorer": "Hayen Palacios",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401842638",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-02-18T22:00:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "o-higgins",
+            "name": "O'Higgins"
+          },
+          "away": {
+            "id": "bahia",
+            "name": "Bahia"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 1,
+          "score": {
+            "home": 1,
+            "away": 0
+          },
+          "goals": [
+            {
+              "minute": "4'",
+              "side": "home",
+              "scorer": "Francisco González",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401842636",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-02-19T00:30:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "barcelona-sc",
+            "name": "Barcelona SC"
+          },
+          "away": {
+            "id": "argentinos-juniors",
+            "name": "Argentinos Juniors"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 1,
+          "score": {
+            "home": 0,
+            "away": 1
+          },
+          "goals": [
+            {
+              "minute": "90+1'",
+              "side": "away",
+              "scorer": "Diego Porcel",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401842637",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-02-19T00:30:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "nacional-potosi",
+            "name": "Nacional Potosí"
+          },
+          "away": {
+            "id": "botafogo",
+            "name": "Botafogo"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 1,
+          "score": {
+            "home": 1,
+            "away": 0
+          },
+          "goals": [
+            {
+              "minute": "47'",
+              "side": "home",
+              "scorer": "Oscar Baldomar",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401842641",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-02-19T22:00:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "juventud",
+            "name": "Juventud"
+          },
+          "away": {
+            "id": "guarani",
+            "name": "Guaraní"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 1,
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "goals": [],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401842642",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-02-20T00:30:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "deportivo-tachira",
+            "name": "Deportivo Táchira"
+          },
+          "away": {
+            "id": "deportes-tolima",
+            "name": "Deportes Tolima"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 1,
+          "score": {
+            "home": 0,
+            "away": 1
+          },
+          "goals": [
+            {
+              "minute": "65'",
+              "side": "away",
+              "scorer": "Kelvin Florez",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401842649",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-02-24T22:00:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "huachipato",
+            "name": "Huachipato"
+          },
+          "away": {
+            "id": "carabobo",
+            "name": "Carabobo"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 2,
+          "tieWinnerId": "carabobo",
+          "score": {
+            "home": 1,
+            "away": 2
+          },
+          "goals": [
+            {
+              "minute": "29'",
+              "side": "away",
+              "scorer": "Eric Ramírez",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "42'",
+              "side": "away",
+              "scorer": "Edson Tortolero",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "87'",
+              "side": "home",
+              "scorer": "Cris Martínez",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401842650",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-02-25T00:30:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "independiente-medellin",
+            "name": "Independiente Medellín"
+          },
+          "away": {
+            "id": "liverpool-5492",
+            "name": "Liverpool"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 2,
+          "tieWinnerId": "independiente-medellin",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "goals": [],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401842651",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-02-25T00:30:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "sporting-cristal",
+            "name": "Sporting Cristal"
+          },
+          "away": {
+            "id": "2-de-mayo",
+            "name": "2 de Mayo"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 2,
+          "tieWinnerId": "sporting-cristal",
+          "score": {
+            "home": 0,
+            "away": 0,
+            "pens": {
+              "home": 5,
+              "away": 4
+            }
+          },
+          "goals": [],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401842645",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-02-25T22:00:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "bahia",
+            "name": "Bahia"
+          },
+          "away": {
+            "id": "o-higgins",
+            "name": "O'Higgins"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 2,
+          "tieWinnerId": "o-higgins",
+          "score": {
+            "home": 2,
+            "away": 1,
+            "pens": {
+              "home": 3,
+              "away": 4
+            }
+          },
+          "goals": [
+            {
+              "minute": "1'",
+              "side": "home",
+              "scorer": "Willian José",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "45+1'",
+              "side": "home",
+              "scorer": "Willian José",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "54'",
+              "side": "away",
+              "scorer": "Arnaldo Castillo",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401842644",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-02-26T00:30:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "argentinos-juniors",
+            "name": "Argentinos Juniors"
+          },
+          "away": {
+            "id": "barcelona-sc",
+            "name": "Barcelona SC"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 2,
+          "tieWinnerId": "barcelona-sc",
+          "score": {
+            "home": 0,
+            "away": 1,
+            "pens": {
+              "home": 4,
+              "away": 5
+            }
+          },
+          "goals": [
+            {
+              "minute": "66'",
+              "side": "away",
+              "scorer": "Johnny Raul Quiñonez",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401842646",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-02-26T00:30:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "botafogo",
+            "name": "Botafogo"
+          },
+          "away": {
+            "id": "nacional-potosi",
+            "name": "Nacional Potosí"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 2,
+          "tieWinnerId": "botafogo",
+          "score": {
+            "home": 2,
+            "away": 0
+          },
+          "goals": [
+            {
+              "minute": "5'",
+              "side": "home",
+              "scorer": "Alex Telles",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "45+6'",
+              "side": "home",
+              "scorer": "Danilo Santos",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401842647",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-02-26T22:00:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "guarani",
+            "name": "Guaraní"
+          },
+          "away": {
+            "id": "juventud",
+            "name": "Juventud"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 2,
+          "tieWinnerId": "juventud",
+          "score": {
+            "home": 1,
+            "away": 2
+          },
+          "goals": [
+            {
+              "minute": "50'",
+              "side": "away",
+              "scorer": "Federico Barrandeguy",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "56'",
+              "side": "home",
+              "scorer": "Gaspar Servio",
+              "ownGoal": false,
+              "penalty": true
+            },
+            {
+              "minute": "90+4'",
+              "side": "away",
+              "scorer": "Ramiro Peralta",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401842648",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-02-27T00:30:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "deportes-tolima",
+            "name": "Deportes Tolima"
+          },
+          "away": {
+            "id": "deportivo-tachira",
+            "name": "Deportivo Táchira"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 2,
+          "tieWinnerId": "deportes-tolima",
+          "score": {
+            "home": 0,
+            "away": 1,
+            "pens": {
+              "home": 3,
+              "away": 0
+            }
+          },
+          "goals": [
+            {
+              "minute": "90+4'",
+              "side": "away",
+              "scorer": "Luis González",
+              "ownGoal": false,
+              "penalty": true
+            }
+          ],
+          "goalDetail": "scorers"
+        }
+      ]
+    },
+    {
+      "competitionId": "libertadores",
+      "order": 3,
+      "name": "Third Stage",
+      "kind": "ties",
+      "matches": [
+        {
+          "id": "espn-401862714",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-03-04T00:30:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "barcelona-sc",
+            "name": "Barcelona SC"
+          },
+          "away": {
+            "id": "botafogo",
+            "name": "Botafogo"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 1,
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "goals": [
+            {
+              "minute": "22'",
+              "side": "home",
+              "scorer": "Héctor Villalba",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "66'",
+              "side": "away",
+              "scorer": "Matheus Martins",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401862629",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-03-04T22:00:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "carabobo",
+            "name": "Carabobo"
+          },
+          "away": {
+            "id": "sporting-cristal",
+            "name": "Sporting Cristal"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 1,
+          "score": {
+            "home": 0,
+            "away": 1
+          },
+          "goals": [
+            {
+              "minute": "14'",
+              "side": "away",
+              "scorer": "Yoshimar Yotún",
+              "ownGoal": false,
+              "penalty": true
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401862669",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-03-05T00:30:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "o-higgins",
+            "name": "O'Higgins"
+          },
+          "away": {
+            "id": "deportes-tolima",
+            "name": "Deportes Tolima"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 1,
+          "score": {
+            "home": 1,
+            "away": 0
+          },
+          "goals": [
+            {
+              "minute": "45+8'",
+              "side": "home",
+              "scorer": "Francisco González",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401862877",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-03-06T00:30:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "juventud",
+            "name": "Juventud"
+          },
+          "away": {
+            "id": "independiente-medellin",
+            "name": "Independiente Medellín"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 1,
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "goals": [
+            {
+              "minute": "32'",
+              "side": "away",
+              "scorer": "Enzo Larrosa",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "74'",
+              "side": "home",
+              "scorer": "Bruno Larregui",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401862715",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-03-11T00:30:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "botafogo",
+            "name": "Botafogo"
+          },
+          "away": {
+            "id": "barcelona-sc",
+            "name": "Barcelona SC"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 2,
+          "tieWinnerId": "barcelona-sc",
+          "score": {
+            "home": 0,
+            "away": 1
+          },
+          "goals": [
+            {
+              "minute": "8'",
+              "side": "away",
+              "scorer": "Milton Céliz",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401862630",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-03-11T22:00:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "sporting-cristal",
+            "name": "Sporting Cristal"
+          },
+          "away": {
+            "id": "carabobo",
+            "name": "Carabobo"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 2,
+          "tieWinnerId": "sporting-cristal",
+          "score": {
+            "home": 1,
+            "away": 2,
+            "pens": {
+              "home": 3,
+              "away": 2
+            }
+          },
+          "goals": [
+            {
+              "minute": "4'",
+              "side": "away",
+              "scorer": "Edson Castillo",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "29'",
+              "side": "away",
+              "scorer": "Edson Castillo",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "50'",
+              "side": "home",
+              "scorer": "Maxloren Castro",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401862670",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-03-12T00:30:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "deportes-tolima",
+            "name": "Deportes Tolima"
+          },
+          "away": {
+            "id": "o-higgins",
+            "name": "O'Higgins"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 2,
+          "tieWinnerId": "deportes-tolima",
+          "score": {
+            "home": 2,
+            "away": 0
+          },
+          "goals": [
+            {
+              "minute": "38'",
+              "side": "home",
+              "scorer": "Junior Hernández",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "87'",
+              "side": "home",
+              "scorer": "Juan Torres",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401862878",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-03-13T00:30:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "independiente-medellin",
+            "name": "Independiente Medellín"
+          },
+          "away": {
+            "id": "juventud",
+            "name": "Juventud"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 2,
+          "tieWinnerId": "independiente-medellin",
+          "score": {
+            "home": 2,
+            "away": 1
+          },
+          "goals": [
+            {
+              "minute": "14'",
+              "side": "home",
+              "scorer": "Hayen Palacios",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "25'",
+              "side": "away",
+              "scorer": "Federico Barrandeguy",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "82'",
+              "side": "home",
+              "scorer": "Francisco Fydriszewski",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        }
+      ]
+    },
+    {
+      "competitionId": "libertadores",
+      "order": 4,
+      "name": "Group",
+      "kind": "table",
+      "matches": []
+    },
+    {
+      "competitionId": "libertadores",
+      "order": 5,
+      "name": "Rd of 16",
+      "kind": "ties",
+      "matches": [
+        {
+          "id": "espn-401874070",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-08-11T22:00:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "fluminense",
+            "name": "Fluminense"
+          },
+          "away": {
+            "id": "independiente-rivadavia",
+            "name": "Independiente Rivadavia"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 1,
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "goals": [],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401874145",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-08-12T00:30:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "estudiantes-de-la-plata",
+            "name": "Estudiantes de La Plata"
+          },
+          "away": {
+            "id": "universidad-catolica",
+            "name": "Universidad Católica"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 1,
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "goals": [
+            {
+              "minute": "4'",
+              "side": "home",
+              "scorer": "Joaquín Tobio Burgos",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "80'",
+              "side": "away",
+              "scorer": "Fernando Zampedri",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401874076",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-08-12T22:00:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "palmeiras",
+            "name": "Palmeiras"
+          },
+          "away": {
+            "id": "cerro-porteno",
+            "name": "Cerro Porteño"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 1,
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "goals": [
+            {
+              "minute": "82'",
+              "side": "home",
+              "scorer": "José Manuel López",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "90+3'",
+              "side": "away",
+              "scorer": "Carlos Miguel",
+              "ownGoal": true,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401874074",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-08-12T22:00:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "platense",
+            "name": "Platense"
+          },
+          "away": {
+            "id": "coquimbo-unido",
+            "name": "Coquimbo Unido"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 1,
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "goals": [
+            {
+              "minute": "35'",
+              "side": "home",
+              "scorer": "Luciano Giménez",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "90+4'",
+              "side": "away",
+              "scorer": "Guido Vadalá",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401874153",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-08-13T00:30:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "cruzeiro",
+            "name": "Cruzeiro"
+          },
+          "away": {
+            "id": "flamengo",
+            "name": "Flamengo"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 1,
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "goals": [
+            {
+              "minute": "53'",
+              "side": "home",
+              "scorer": "Keny Arroyo",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "67'",
+              "side": "away",
+              "scorer": "Lucas Paquetá",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401874073",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-08-13T22:00:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "mirassol",
+            "name": "Mirassol"
+          },
+          "away": {
+            "id": "liga-de-quito",
+            "name": "Liga de Quito"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 1,
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "goals": [
+            {
+              "minute": "15'",
+              "side": "home",
+              "scorer": "Carlos Eduardo",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "82'",
+              "side": "away",
+              "scorer": "Michael Estrada",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401874075",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-08-14T00:30:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "rosario-central",
+            "name": "Rosario Central"
+          },
+          "away": {
+            "id": "corinthians",
+            "name": "Corinthians"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 1,
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "goals": [],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401874156",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-08-18T22:00:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "independiente-rivadavia",
+            "name": "Independiente Rivadavia"
+          },
+          "away": {
+            "id": "fluminense",
+            "name": "Fluminense"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 2,
+          "tieWinnerId": "fluminense",
+          "score": {
+            "home": 1,
+            "away": 1,
+            "pens": {
+              "home": 4,
+              "away": 5
+            }
+          },
+          "goals": [
+            {
+              "minute": "75'",
+              "side": "away",
+              "scorer": "Kevin Serna",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "90+7'",
+              "side": "home",
+              "scorer": "Alex Arce",
+              "ownGoal": false,
+              "penalty": true
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401874152",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-08-19T00:30:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "deportes-tolima",
+            "name": "Deportes Tolima"
+          },
+          "away": {
+            "id": "independiente-del-valle",
+            "name": "Independiente del Valle"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 1,
+          "score": {
+            "home": 0,
+            "away": 1
+          },
+          "goals": [
+            {
+              "minute": "11'",
+              "side": "away",
+              "scorer": "Arón Rodríguez",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401874163",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-08-19T00:30:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "universidad-catolica",
+            "name": "Universidad Católica"
+          },
+          "away": {
+            "id": "estudiantes-de-la-plata",
+            "name": "Estudiantes de La Plata"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 2,
+          "tieWinnerId": "estudiantes-de-la-plata",
+          "score": {
+            "home": 0,
+            "away": 3
+          },
+          "goals": [
+            {
+              "minute": "44'",
+              "side": "away",
+              "scorer": "Joaquín Correa",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "53'",
+              "side": "away",
+              "scorer": "Guido Carrillo",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "83'",
+              "side": "away",
+              "scorer": "Guido Carrillo",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401874155",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-08-19T22:00:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "cerro-porteno",
+            "name": "Cerro Porteño"
+          },
+          "away": {
+            "id": "palmeiras",
+            "name": "Palmeiras"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 2,
+          "tieWinnerId": "palmeiras",
+          "score": {
+            "home": 0,
+            "away": 1
+          },
+          "goals": [
+            {
+              "minute": "41'",
+              "side": "away",
+              "scorer": "Gustavo Gómez",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401874143",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-08-19T22:00:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "coquimbo-unido",
+            "name": "Coquimbo Unido"
+          },
+          "away": {
+            "id": "platense",
+            "name": "Platense"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 2,
+          "tieWinnerId": "platense",
+          "score": {
+            "home": 0,
+            "away": 0,
+            "pens": {
+              "home": 6,
+              "away": 7
+            }
+          },
+          "goals": [],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401874141",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-08-20T00:30:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "flamengo",
+            "name": "Flamengo"
+          },
+          "away": {
+            "id": "cruzeiro",
+            "name": "Cruzeiro"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 2,
+          "tieWinnerId": "flamengo",
+          "score": {
+            "home": 2,
+            "away": 1
+          },
+          "goals": [
+            {
+              "minute": "35'",
+              "side": "home",
+              "scorer": "Giorgian de Arrascaeta",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "51'",
+              "side": "away",
+              "scorer": "Lucas Romero",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "62'",
+              "side": "home",
+              "scorer": "Samuel Lino",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401874142",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-08-20T22:00:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "liga-de-quito",
+            "name": "Liga de Quito"
+          },
+          "away": {
+            "id": "mirassol",
+            "name": "Mirassol"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 2,
+          "tieWinnerId": "liga-de-quito",
+          "score": {
+            "home": 0,
+            "away": 0,
+            "pens": {
+              "home": 5,
+              "away": 4
+            }
+          },
+          "goals": [],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401874149",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-08-21T00:30:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "corinthians",
+            "name": "Corinthians"
+          },
+          "away": {
+            "id": "rosario-central",
+            "name": "Rosario Central"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 2,
+          "tieWinnerId": "corinthians",
+          "score": {
+            "home": 1,
+            "away": 0
+          },
+          "goals": [
+            {
+              "minute": "80'",
+              "side": "home",
+              "scorer": "Breno Bidon",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401874147",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-08-26T00:30:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "independiente-del-valle",
+            "name": "Independiente del Valle"
+          },
+          "away": {
+            "id": "deportes-tolima",
+            "name": "Deportes Tolima"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 2,
+          "tieWinnerId": "independiente-del-valle",
+          "score": {
+            "home": 3,
+            "away": 1
+          },
+          "goals": [
+            {
+              "minute": "59'",
+              "side": "home",
+              "scorer": "Daykol Romero",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "70'",
+              "side": "home",
+              "scorer": "Carlos González",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "84'",
+              "side": "away",
+              "scorer": "Junior Hernández",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "90+5'",
+              "side": "home",
+              "scorer": "Matías Perello",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        }
+      ]
+    },
+    {
+      "competitionId": "libertadores",
+      "order": 6,
+      "name": "Quarterfinals",
+      "kind": "ties",
+      "matches": [
+        {
+          "id": "espn-401912518",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-09-08T22:00:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "fluminense",
+            "name": "Fluminense"
+          },
+          "away": {
+            "id": "platense",
+            "name": "Platense"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 1,
+          "score": {
+            "home": 2,
+            "away": 0
+          },
+          "goals": [
+            {
+              "minute": "21'",
+              "side": "home",
+              "scorer": "Nonato",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "31'",
+              "side": "home",
+              "scorer": "Hulk",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401912527",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-09-09T22:00:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "palmeiras",
+            "name": "Palmeiras"
+          },
+          "away": {
+            "id": "liga-de-quito",
+            "name": "Liga de Quito"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 1,
+          "score": {
+            "home": 1,
+            "away": 0
+          },
+          "goals": [
+            {
+              "minute": "26'",
+              "side": "home",
+              "scorer": "Agustín Giay",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401912541",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-09-10T00:30:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "estudiantes-de-la-plata",
+            "name": "Estudiantes de La Plata"
+          },
+          "away": {
+            "id": "corinthians",
+            "name": "Corinthians"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 1,
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "goals": [
+            {
+              "minute": "4'",
+              "side": "home",
+              "scorer": "Alexis Castro",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "49'",
+              "side": "away",
+              "scorer": "Kaio",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401912543",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-09-11T00:30:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "independiente-del-valle",
+            "name": "Independiente del Valle"
+          },
+          "away": {
+            "id": "flamengo",
+            "name": "Flamengo"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 1,
+          "score": {
+            "home": 0,
+            "away": 2
+          },
+          "goals": [
+            {
+              "minute": "61'",
+              "side": "away",
+              "scorer": "Bruno Henrique",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "75'",
+              "side": "away",
+              "scorer": "Léo Pereira",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401912517",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-09-15T22:00:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "platense",
+            "name": "Platense"
+          },
+          "away": {
+            "id": "fluminense",
+            "name": "Fluminense"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 2,
+          "tieWinnerId": "platense",
+          "score": {
+            "home": 2,
+            "away": 1
+          },
+          "goals": [
+            {
+              "minute": "30'",
+              "side": "home",
+              "scorer": "Guido Mainero",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "45+2'",
+              "side": "home",
+              "scorer": "Bruno Sepúlveda",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "57'",
+              "side": "away",
+              "scorer": "Agustín Canobbio",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401912525",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-09-16T22:00:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "liga-de-quito",
+            "name": "Liga de Quito"
+          },
+          "away": {
+            "id": "palmeiras",
+            "name": "Palmeiras"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 2,
+          "tieWinnerId": "palmeiras",
+          "score": {
+            "home": 3,
+            "away": 2,
+            "pens": {
+              "home": 3,
+              "away": 4
+            }
+          },
+          "goals": [
+            {
+              "minute": "10'",
+              "side": "away",
+              "scorer": "Marlon Freitas",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "15'",
+              "side": "home",
+              "scorer": "Luis Segovia",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "73'",
+              "side": "away",
+              "scorer": "Vitor Roque",
+              "ownGoal": false,
+              "penalty": true
+            },
+            {
+              "minute": "90'",
+              "side": "home",
+              "scorer": "Michael Estrada",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "90+3'",
+              "side": "home",
+              "scorer": "Michael Estrada",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401912540",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-09-17T00:30:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "corinthians",
+            "name": "Corinthians"
+          },
+          "away": {
+            "id": "estudiantes-de-la-plata",
+            "name": "Estudiantes de La Plata"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 2,
+          "tieWinnerId": "estudiantes-de-la-plata",
+          "score": {
+            "home": 0,
+            "away": 1
+          },
+          "goals": [
+            {
+              "minute": "87'",
+              "side": "away",
+              "scorer": "Alexis Castro",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401912526",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-09-18T00:30:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "flamengo",
+            "name": "Flamengo"
+          },
+          "away": {
+            "id": "independiente-del-valle",
+            "name": "Independiente del Valle"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 2,
+          "tieWinnerId": "flamengo",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "goals": [
+            {
+              "minute": "31'",
+              "side": "away",
+              "scorer": "Djorkaeff Reasco",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "83'",
+              "side": "home",
+              "scorer": "Giorgian de Arrascaeta",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        }
+      ]
+    },
+    {
+      "competitionId": "libertadores",
+      "order": 7,
+      "name": "Semifinals",
+      "kind": "ties",
+      "matches": [
+        {
+          "id": "espn-401912522",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-10-15T00:30:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "fluminense",
+            "name": "Fluminense"
+          },
+          "away": {
+            "id": "palmeiras",
+            "name": "Palmeiras"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 1,
+          "tvAbroad": [
+            {
+              "country": "us",
+              "channels": [
+                "beIn Sports"
+              ],
+              "confidence": "confirmed"
+            }
+          ],
+          "score": {
+            "home": 1,
+            "away": 2
+          },
+          "goals": [
+            {
+              "minute": "45'",
+              "side": "away",
+              "scorer": "José Manuel López",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "85'",
+              "side": "away",
+              "scorer": "Marlon Freitas",
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "minute": "90+3'",
+              "side": "home",
+              "scorer": "Wesley Natã",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401912523",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-10-16T00:30:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "estudiantes-de-la-plata",
+            "name": "Estudiantes de La Plata"
+          },
+          "away": {
+            "id": "flamengo",
+            "name": "Flamengo"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 1,
+          "tvAbroad": [
+            {
+              "country": "us",
+              "channels": [
+                "beIn Sports"
+              ],
+              "confidence": "confirmed"
+            }
+          ],
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "goals": [],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401912520",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-10-22T00:30:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "palmeiras",
+            "name": "Palmeiras"
+          },
+          "away": {
+            "id": "fluminense",
+            "name": "Fluminense"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 2,
+          "tieWinnerId": "palmeiras",
+          "tvAbroad": [
+            {
+              "country": "us",
+              "channels": [
+                "beIn Sports"
+              ],
+              "confidence": "confirmed"
+            }
+          ],
+          "score": {
+            "home": 0,
+            "away": 1,
+            "pens": {
+              "home": 5,
+              "away": 3
+            }
+          },
+          "goals": [
+            {
+              "minute": "82'",
+              "side": "away",
+              "scorer": "Hércules",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers"
+        },
+        {
+          "id": "espn-401912521",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-10-23T00:30:00Z",
+          "status": "FINISHED",
+          "home": {
+            "id": "flamengo",
+            "name": "Flamengo"
+          },
+          "away": {
+            "id": "estudiantes-de-la-plata",
+            "name": "Estudiantes de La Plata"
+          },
+          "importance": 0,
+          "source": "espn",
+          "leg": 2,
+          "tieWinnerId": "estudiantes-de-la-plata",
+          "tvAbroad": [
+            {
+              "country": "us",
+              "channels": [
+                "beIn Sports"
+              ],
+              "confidence": "confirmed"
+            }
+          ],
+          "score": {
+            "home": 0,
+            "away": 0,
+            "pens": {
+              "home": 2,
+              "away": 3
+            }
+          },
+          "goals": [],
+          "goalDetail": "scorers"
+        }
+      ]
+    },
+    {
+      "competitionId": "libertadores",
+      "order": 8,
+      "name": "Final",
+      "kind": "ties",
+      "matches": [
+        {
+          "id": "espn-401912519",
+          "competitionId": "libertadores",
+          "kickoffUtc": "2026-11-28T20:00:00Z",
+          "status": "SCHEDULED",
+          "home": {
+            "id": "palmeiras",
+            "name": "Palmeiras"
+          },
+          "away": {
+            "id": "estudiantes-de-la-plata",
+            "name": "Estudiantes de La Plata"
+          },
+          "importance": 0,
+          "source": "espn",
+          "tvAbroad": [
+            {
+              "country": "us",
+              "channels": [
+                "beIn Sports"
+              ],
+              "confidence": "confirmed"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "leaders": [
     {
       "competitionId": "liga-portugal",
@@ -28990,6 +32313,113 @@
           "value": 4
         }
       ]
+    },
+    {
+      "competitionId": "libertadores",
+      "goals": [
+        {
+          "playerName": "Alex Arce",
+          "teamId": "independiente-rivadavia",
+          "value": 8
+        },
+        {
+          "playerName": "Carlos González",
+          "teamId": "independiente-del-valle",
+          "value": 6
+        },
+        {
+          "playerName": "Bruno Henrique",
+          "teamId": "flamengo",
+          "value": 5
+        },
+        {
+          "playerName": "Matheus Pereira",
+          "teamId": "cruzeiro",
+          "value": 4
+        },
+        {
+          "playerName": "Lorenzo Melgarejo",
+          "teamId": "libertad",
+          "value": 4
+        },
+        {
+          "playerName": "Jhon Arias",
+          "teamId": "palmeiras",
+          "value": 3
+        },
+        {
+          "playerName": "José Manuel López",
+          "teamId": "palmeiras",
+          "value": 3
+        },
+        {
+          "playerName": "Gustavo Henrique",
+          "teamId": "corinthians",
+          "value": 3
+        },
+        {
+          "playerName": "Franco Zapiola",
+          "teamId": "platense",
+          "value": 3
+        },
+        {
+          "playerName": "Tiago Palacios",
+          "teamId": "estudiantes-de-la-plata",
+          "value": 3
+        }
+      ],
+      "assists": [
+        {
+          "playerName": "Rodrigo Garro",
+          "teamId": "corinthians",
+          "value": 5
+        },
+        {
+          "playerName": "José Manuel López",
+          "teamId": "palmeiras",
+          "value": 4
+        },
+        {
+          "playerName": "Matías Fernández",
+          "teamId": "independiente-rivadavia",
+          "value": 4
+        },
+        {
+          "playerName": "Guido Mainero",
+          "teamId": "platense",
+          "value": 3
+        },
+        {
+          "playerName": "Lautaro Blanco",
+          "teamId": "boca-juniors",
+          "value": 3
+        },
+        {
+          "playerName": "Sebastián Villa",
+          "teamId": "boca-juniors",
+          "value": 3
+        },
+        {
+          "playerName": "Alesson",
+          "teamId": "mirassol",
+          "value": 3
+        },
+        {
+          "playerName": "Bruno Henrique",
+          "teamId": "flamengo",
+          "value": 2
+        },
+        {
+          "playerName": "Layan Loor",
+          "teamId": "independiente-del-valle",
+          "value": 2
+        },
+        {
+          "playerName": "Ayrton Lucas",
+          "teamId": "flamengo",
+          "value": 2
+        }
+      ]
     }
   ],
   "sources": [
@@ -29093,6 +32523,12 @@
       "competitionId": "championship",
       "provider": "espn",
       "lastSuccessUtc": "2026-11-26T15:46:47Z",
+      "stale": false
+    },
+    {
+      "competitionId": "libertadores",
+      "provider": "espn",
+      "lastSuccessUtc": "2026-11-27T02:36:57Z",
       "stale": false
     }
   ],

@@ -343,6 +343,7 @@ export function normalizeScoreboard(
 /**
  * One phase list from the months' lists: the same phases every month, each month with
  * its own matches. A match on a month's edge may come twice, so duplicates go; oldest first.
+ * A second leg joins the phase of its first leg (ESPN's windows are wrong at the edges).
  */
 export function mergePhases(perMonth: Phase[][]): Phase[] {
   const byOrder = new Map<number, Phase>();
@@ -353,6 +354,25 @@ export function mergePhases(perMonth: Phase[][]): Phase[] {
       else known.matches.push(...phase.matches);
     }
   }
+
+  // The phase of each tie's first leg, keyed by the two team ids in a fixed order.
+  const pairKey = (match: Match): string => [match.home.id, match.away.id].sort().join("|");
+  const firstLegPhase = new Map<string, Phase>();
+  for (const phase of byOrder.values()) {
+    for (const match of phase.matches) {
+      if (match.leg === 1) firstLegPhase.set(pairKey(match), phase);
+    }
+  }
+  for (const phase of byOrder.values()) {
+    const staying: Match[] = [];
+    for (const match of phase.matches) {
+      const target = match.leg === 2 ? firstLegPhase.get(pairKey(match)) : undefined;
+      if (target === undefined || target === phase) staying.push(match);
+      else target.matches.push(match);
+    }
+    phase.matches = staying;
+  }
+
   return [...byOrder.values()]
     .sort((a, b) => a.order - b.order)
     .map((phase) => {

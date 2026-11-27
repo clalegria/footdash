@@ -46,6 +46,14 @@ export type Dictionary = {
   moveLeft: string;
   moveRight: string;
   cupsSoon: string;
+  /** Provider phase name to label; a name not listed is shown as given. */
+  phaseName: Record<string, string>;
+  prevPhase: string;
+  nextPhase: string;
+  aggregate: string;
+  pensShort: string;
+  /** A standings group as the provider names it ("Group A"), shown as "Grupo A" in PT. */
+  groupLabel: (name: string) => string;
   moreOptions: string;
   dayEarlier: string;
   dayLater: string;
@@ -148,6 +156,24 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     moveLeft: "Mover para a esquerda",
     moveRight: "Mover para a direita",
     cupsSoon: "Taças do país (em breve)",
+    phaseName: {
+      "First Stage": "1.ª fase",
+      "Second Stage": "2.ª fase",
+      "Third Stage": "3.ª fase",
+      Group: "Fase de grupos",
+      "League Phase": "Fase de liga",
+      "Knockout Round Playoffs": "Play-off",
+      "Rd of 16": "Oitavos de final",
+      "Round of 16": "Oitavos de final",
+      Quarterfinals: "Quartos de final",
+      Semifinals: "Meias-finais",
+      Final: "Final",
+    },
+    prevPhase: "Fase anterior",
+    nextPhase: "Fase seguinte",
+    aggregate: "Agregado",
+    pensShort: "g.p.",
+    groupLabel: (name) => name.replace(/^Group\s+/, "Grupo "),
     moreOptions: "Mais opções",
     filterLeague: (name) => `Mostrar só os jogos de ${name}`,
     clearFilter: "Mostrar os jogos de todas as competições",
@@ -297,6 +323,24 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     moveLeft: "Move left",
     moveRight: "Move right",
     cupsSoon: "Domestic cups (coming soon)",
+    phaseName: {
+      "First Stage": "First stage",
+      "Second Stage": "Second stage",
+      "Third Stage": "Third stage",
+      Group: "Group stage",
+      "League Phase": "League phase",
+      "Knockout Round Playoffs": "Play-offs",
+      "Rd of 16": "Round of 16",
+      "Round of 16": "Round of 16",
+      Quarterfinals: "Quarter-finals",
+      Semifinals: "Semi-finals",
+      Final: "Final",
+    },
+    prevPhase: "Previous phase",
+    nextPhase: "Next phase",
+    aggregate: "Aggregate",
+    pensShort: "pens",
+    groupLabel: (name) => name,
     moreOptions: "More options",
     filterLeague: (name) => `Show only ${name} matches`,
     clearFilter: "Show matches from all competitions",

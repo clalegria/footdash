@@ -27,6 +27,7 @@ function looksLikeSnapshot(value: unknown): boolean {
     "teams",
     "standings",
     "matches",
+    "phases",
     "leaders",
     "sources",
     "favourites",

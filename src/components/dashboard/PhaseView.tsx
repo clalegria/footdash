@@ -1,0 +1,84 @@
+import { tiesOf } from "../../lib/phases.js";
+import { formatKickoffTime, formatMatchDay } from "../../lib/time.js";
+import type { Match, Phase, Team } from "../../model.js";
+import { useLang } from "../LangProvider.js";
+
+type Props = {
+  phase: Phase;
+  teams: Map<string, Team>;
+  selectedTeamId: string | null;
+  onSelectTeam: (teamId: string) => void;
+};
+
+/** A knockout phase: one block per tie, one line per leg. Scrolls inside the card. */
+export function PhaseView({ phase, teams, selectedTeamId, onSelectTeam }: Props) {
+  const { t, lang } = useLang();
+  const ties = tiesOf(phase);
+
+  function teamButton(teamId: string, winnerId: string | undefined) {
+    const name = teams.get(teamId)?.name ?? teamId;
+    const selected = selectedTeamId === teamId;
+    const classes = ["team-pick", teamId === winnerId ? "win" : "", selected ? "sel" : ""]
+      .filter((c) => c !== "")
+      .join(" ");
+    return (
+      <button
+        type="button"
+        className={classes}
+        title={name}
+        aria-pressed={selected}
+        aria-label={selected ? t.clearTeamFilter : t.showTeamMatches(name)}
+        onClick={() => onSelectTeam(teamId)}
+      >
+        {teams.get(teamId)?.shortName ?? teamId}
+      </button>
+    );
+  }
+
+  function middle(match: Match): string {
+    if (match.status === "POSTPONED" || match.status === "CANCELLED") {
+      return t.statusShort[match.status];
+    }
+    if (match.score === undefined) {
+      return formatKickoffTime(match.kickoffUtc);
+    }
+    return `${match.score.home}–${match.score.away}`;
+  }
+
+  return (
+    <div className="tbl-scroll ties">
+      {ties.map((tie) => {
+        const lastLeg = tie.legs[tie.legs.length - 1];
+        const pens = lastLeg?.score?.pens;
+        // The last leg's penalties are from its home side's view; show them first-team first.
+        const pensText =
+          pens === undefined || lastLeg === undefined
+            ? ""
+            : lastLeg.home.id === tie.firstTeamId
+              ? `${pens.home}–${pens.away}`
+              : `${pens.away}–${pens.home}`;
+        const aggregateText =
+          tie.aggregate === undefined ? "" : `${tie.aggregate.first}–${tie.aggregate.second}`;
+        const summary = [
+          tie.aggregate === undefined ? "" : `${t.aggregate} ${aggregateText}`,
+          pensText === "" ? "" : `(${pensText} ${t.pensShort})`,
+        ]
+          .filter((part) => part !== "")
+          .join(" ");
+        return (
+          <div className="tie" key={tie.legs.map((m) => m.id).join("+")}>
+            {tie.legs.map((match) => (
+              <div className="tie-leg" key={match.id}>
+                <span className="tie-day">{formatMatchDay(match.kickoffUtc, lang)}</span>
+                <span className="tie-home">{teamButton(match.home.id, tie.winnerId)}</span>
+                <span className="tie-score">{middle(match)}</span>
+                <span className="tie-away">{teamButton(match.away.id, tie.winnerId)}</span>
+              </div>
+            ))}
+            {summary === "" ? null : <div className="tie-agg">{summary}</div>}
+          </div>
+        );
+      })}
+    </div>
+  );
+}
