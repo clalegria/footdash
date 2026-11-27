@@ -213,7 +213,7 @@ competitions:
   - id: libertadores
     name: Copa Libertadores
     code: LIB
-    tier: C
+    tier: B
     type: tournament
     providers: { apiFootball: null, espn: conmebol.libertadores }
     apiFootballSearch: { name: "Libertadores", country: World } # verify

@@ -3,7 +3,7 @@
  * failed keeps its last good data, marked stale; good data is never replaced by
  * nothing (.claude/rules/ingest.md). Pure: "now" and the previous file are passed in.
  */
-import type { CompetitionLeaders, Match, Snapshot, StandingRow } from "../../src/model.js";
+import type { CompetitionLeaders, Match, Phase, Snapshot, StandingRow } from "../../src/model.js";
 import { uniqueTeams } from "./teamIdentity.js";
 import type { CompetitionResult } from "./types.js";
 
@@ -27,10 +27,11 @@ export function referencedTeamIds(
   standings: StandingRow[],
   matches: Match[],
   leaders: CompetitionLeaders[],
+  phases: Phase[] = [],
 ): Set<string> {
   const referenced = new Set<string>();
   for (const row of standings) referenced.add(row.teamId);
-  for (const match of matches) {
+  for (const match of [...matches, ...phases.flatMap((phase) => phase.matches)]) {
     referenced.add(match.home.id);
     referenced.add(match.away.id);
   }
@@ -56,6 +57,7 @@ export function mergeWithPrevious(
     teams: [],
     standings: [],
     matches: [],
+    phases: [],
     leaders: [],
     sources: [],
     favourites: options.favourites,
@@ -72,6 +74,7 @@ export function mergeWithPrevious(
       snapshot.teams.push(...data.teams);
       snapshot.standings.push(...data.standings);
       snapshot.matches.push(...data.matches);
+      snapshot.phases.push(...data.phases);
       snapshot.leaders.push(data.leaders);
       snapshot.sources.push({
         competitionId: id,
@@ -95,14 +98,16 @@ export function mergeWithPrevious(
 
     const standings = previous.standings.filter((row) => row.competitionId === id);
     const matches = previous.matches.filter((match) => match.competitionId === id);
+    const phases = previous.phases.filter((phase) => phase.competitionId === id);
     const leaders = previous.leaders.filter((entry) => entry.competitionId === id);
 
-    const referenced = referencedTeamIds(standings, matches, leaders);
+    const referenced = referencedTeamIds(standings, matches, leaders, phases);
 
     snapshot.competitions.push(oldCompetition);
     snapshot.teams.push(...previous.teams.filter((team) => referenced.has(team.id)));
     snapshot.standings.push(...standings);
     snapshot.matches.push(...matches);
+    snapshot.phases.push(...phases);
     snapshot.leaders.push(...leaders);
     if (result.kind === "kept") {
       // Not fetched on purpose: not stale, and its source entry stays as it was.

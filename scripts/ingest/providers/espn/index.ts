@@ -12,6 +12,7 @@ import { monthOf, monthsToFetch } from "../../months.js";
 import { type TeamResolver, uniqueTeams } from "../../teamIdentity.js";
 import type { Parsed, ProviderCompetition } from "../../types.js";
 import {
+  mergePhases,
   normalizeLeaders,
   normalizeScoreboard,
   normalizeStandings,
@@ -49,6 +50,7 @@ export async function fetchEspnCompetition(
   if (!current.ok) return { ok: false, error: `scoreboard ${currentMonth}: ${current.error}` };
   const firstBoard = normalizeScoreboard(current.data, config.id, resolver);
   if (!firstBoard.ok) return firstBoard;
+  const boards = [firstBoard.data];
 
   const matches: Match[] = [...firstBoard.data.matches];
   const matchTeams = [...firstBoard.data.teams];
@@ -60,9 +62,12 @@ export async function fetchEspnCompetition(
     if (!response.ok) return { ok: false, error: `scoreboard ${month}: ${response.error}` };
     const board = normalizeScoreboard(response.data, config.id, resolver);
     if (!board.ok) return board;
+    boards.push(board.data);
     matches.push(...board.data.matches);
     matchTeams.push(...board.data.teams);
   }
+
+  const phases = mergePhases(boards.map((board) => board.phases));
 
   const standingsResponse = await getJson(`${STANDINGS}/${slug}/standings`);
   if (!standingsResponse.ok) {
@@ -90,6 +95,7 @@ export async function fetchEspnCompetition(
     data: {
       season: firstBoard.data.season,
       matches: sortedMatches,
+      phases,
       standings: standings.data.rows,
       leaders: leaders.data.leaders,
       // Standings first: their team records are the fullest.

@@ -91,6 +91,10 @@ export type Match = {
   competitionId: string;
   round?: string;
   stage?: string;
+  /** 1 or 2, only on a two-legged tie of a cup or tournament. */
+  leg?: number;
+  /** Canonical id of the side that went through, once the tie's series is completed. */
+  tieWinnerId?: string;
   kickoffUtc: string;
   status: MatchStatus;
   home: TeamRef;
@@ -123,6 +127,19 @@ export type Goal = {
   assist?: string;
   ownGoal: boolean;
   penalty: boolean;
+};
+
+/** One phase of a cup or tournament, in the provider's order. */
+export type Phase = {
+  competitionId: string;
+  /** 1 = the first phase; also its key within the competition. */
+  order: number;
+  /** As the provider names it, e.g. "Semifinals"; the UI translates the names it knows. */
+  name: string;
+  /** "table": a group or league phase, shown as the standings; "ties": knockout, shown as its matches. */
+  kind: "table" | "ties";
+  /** The phase's matches, oldest first; always empty for a table phase. */
+  matches: Match[];
 };
 
 export type ResultLetter = "W" | "D" | "L";
@@ -188,6 +205,8 @@ export type Snapshot = {
   standings: StandingRow[];
   /** Matches inside week_window_days around generatedUtc. */
   matches: Match[];
+  /** The phases of cups and tournaments; empty for a plain league. */
+  phases: Phase[];
   leaders: CompetitionLeaders[];
   sources: SourceStatus[];
   /** Team ids from config/teams.yaml, so the UI can tint them. */

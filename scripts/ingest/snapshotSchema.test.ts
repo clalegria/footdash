@@ -49,6 +49,24 @@ describe("parseSnapshot", () => {
     expect(parseSnapshot(JSON.stringify(snapshot))).not.toBeNull();
   });
 
+  it("reads an older snapshot without phases as having none, and phases back", () => {
+    const { phases: _none, ...older } = snapshot;
+    expect(parseSnapshot(JSON.stringify(older))?.phases).toEqual([]);
+    const first = snapshot.matches[0];
+    if (first === undefined) throw new Error("no match in the fixture snapshot");
+    const tie = { ...first, leg: 2, tieWinnerId: first.home.id };
+    const phases = [
+      {
+        competitionId: first.competitionId,
+        order: 1,
+        name: "Final",
+        kind: "ties" as const,
+        matches: [tie],
+      },
+    ];
+    expect(parseSnapshot(JSON.stringify({ ...snapshot, phases }))?.phases).toEqual(phases);
+  });
+
   it("is null when a goal is malformed", () => {
     const first = snapshot.matches[0];
     if (first === undefined) throw new Error("no match in the fixture snapshot");

@@ -113,13 +113,14 @@ export function applyConfig(snapshot: Snapshot, options: ConfigOptions): ConfigR
   const isKept = (competitionId: string): boolean => !dropped.includes(competitionId);
   const standings = snapshot.standings.filter((row) => isKept(row.competitionId));
   const matches = snapshot.matches.filter((match) => isKept(match.competitionId));
+  const phases = snapshot.phases.filter((phase) => isKept(phase.competitionId));
   const leaders = snapshot.leaders.filter((entry) => isKept(entry.competitionId));
   const sources = snapshot.sources.filter((source) => isKept(source.competitionId));
 
   // Teams only go when a competition does: nothing else changes who is mentioned.
   let teams = snapshot.teams;
   if (dropped.length > 0) {
-    const referenced = referencedTeamIds(standings, matches, leaders);
+    const referenced = referencedTeamIds(standings, matches, leaders, phases);
     teams = teams.filter((team) => referenced.has(team.id));
   }
 
@@ -148,6 +149,7 @@ export function applyConfig(snapshot: Snapshot, options: ConfigOptions): ConfigR
       teams,
       standings,
       matches: finalMatches,
+      phases,
       leaders,
       sources,
       favourites: options.favourites,

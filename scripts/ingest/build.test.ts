@@ -1,8 +1,9 @@
 import { describe, expect, it } from "vitest";
+import type { Phase } from "../../src/model.js";
 import { loadCompetitions, loadTeams } from "../lib/config.js";
 import { buildCompetitionData, defaultViewOf, type Windows } from "./build.js";
 import { createTeamResolver } from "./teamIdentity.js";
-import { providerCompetitionFromFixtures } from "./testFixtures.js";
+import { libertadoresFromFixtures, providerCompetitionFromFixtures } from "./testFixtures.js";
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 const NOW = new Date("2026-11-22T12:00:00Z");
@@ -133,5 +134,84 @@ describe("defaultViewOf", () => {
     expect(defaultViewOf({ ...base, tier: "B", view: undefined })).toBe("secondary");
     expect(defaultViewOf({ ...base, tier: "C", view: undefined })).toBe("secondary");
     expect(defaultViewOf({ ...base, tier: "N", view: undefined })).toBe("national");
+  });
+});
+
+describe("buildCompetitionData phases", () => {
+  const resolver = () => createTeamResolver(teamsFile.teams);
+  // Two days before the final: the October semifinals are outside the week window.
+  const beforeFinal = new Date("2026-11-26T12:00:00Z");
+
+  function oldPhases() {
+    return buildCompetitionData(
+      configOf("libertadores"),
+      libertadoresFromFixtures(resolver(), "played"),
+      beforeFinal,
+      windows,
+    ).phases;
+  }
+
+  it("builds knockout phases from every match fetched, not the week window", () => {
+    const provider = libertadoresFromFixtures(resolver(), "none");
+    const data = buildCompetitionData(configOf("libertadores"), provider, beforeFinal, windows);
+    expect(data.phases.map((p) => p.name)).toEqual(["Semifinals", "Final"]);
+    const semifinals = data.phases.find((p) => p.name === "Semifinals");
+    expect(semifinals?.matches.length).toBeGreaterThan(0);
+    const weekIds = data.matches.map((m) => m.id);
+    for (const match of semifinals?.matches ?? []) expect(weekIds).not.toContain(match.id);
+  });
+
+  it("drops a knockout phase without matches, and the group when there is no table", () => {
+    const provider = libertadoresFromFixtures(resolver(), "none");
+    const data = buildCompetitionData(configOf("libertadores"), provider, beforeFinal, windows);
+    expect(data.phases.some((p) => p.name === "Group")).toBe(false);
+    for (const phase of data.phases) expect(phase.matches.length).toBeGreaterThan(0);
+  });
+
+  it("keeps the group as a table phase, with no matches, when the competition has a table", () => {
+    expect(oldPhases().find((p) => p.name === "Group")).toMatchObject({
+      kind: "table",
+      matches: [],
+    });
+  });
+
+  it("lists the teams of phase matches, though no week match has them", () => {
+    const provider = libertadoresFromFixtures(resolver(), "none");
+    const data = buildCompetitionData(configOf("libertadores"), provider, beforeFinal, windows);
+    const ids = new Set(data.teams.map((t) => t.id));
+    for (const phase of data.phases) {
+      for (const match of phase.matches) {
+        expect(ids).toContain(match.home.id);
+        expect(ids).toContain(match.away.id);
+      }
+    }
+  });
+
+  it("keeps the previous phases in a new season with nothing played", () => {
+    const old = oldPhases();
+    const fresh = libertadoresFromFixtures(resolver(), "unplayed");
+    for (const phase of fresh.phases) phase.matches = [];
+    const data = buildCompetitionData(configOf("libertadores"), fresh, beforeFinal, windows, old);
+    expect(data.phases).toEqual(old);
+  });
+
+  it("uses the fetched phases once a knockout match exists, even with nothing in the table", () => {
+    const old: Phase[] = [
+      { competitionId: "libertadores", order: 99, name: "Old", kind: "ties", matches: [] },
+    ];
+    const fetched = libertadoresFromFixtures(resolver(), "unplayed");
+    const data = buildCompetitionData(configOf("libertadores"), fetched, beforeFinal, windows, old);
+    expect(data.phases.map((p) => p.name)).not.toContain("Old");
+    expect(data.phases.length).toBeGreaterThan(0);
+  });
+
+  it("has no phases for a league", () => {
+    const data = buildCompetitionData(
+      configOf("liga-portugal"),
+      ligaPortugalProvider(),
+      NOW,
+      windows,
+    );
+    expect(data.phases).toEqual([]);
   });
 });

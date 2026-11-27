@@ -41,7 +41,9 @@ is the fallback for its 12 competitions when ESPN fails; API-Football only if a 
   can read "League Phase". Event dates have no seconds (`2026-11-01T15:30Z`).
 - **Status** is `status.type` {name, state pre/in/post, completed}. `STATUS_SUSPENDED` is
   `post` with `completed: false` and a fake 0-0. `score` is "0" before kick-off. No
-  round or matchday on events.
+  round or matchday on events. Cups have phases: `leagues[0].calendar[0].entries` (label,
+  value, startDate, endDate) when `calendarType` is "list"; knockout events carry `leg`
+  and `series` (`winner` once completed).
 - **Standings stats**: `gamesPlayed wins ties losses pointsFor pointsAgainst
   pointDifferential points rank`. **Leaders**: the team is on `athlete.team` (no short name).
 - `broadcasts` are US-only (`[{market, names}]`, e.g. "USA Net"); used as the US channel.

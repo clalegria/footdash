@@ -3,7 +3,7 @@ import { loadCompetitions, loadTeams } from "../lib/config.js";
 import { buildCompetitionData } from "./build.js";
 import { type MergeOptions, mergeWithPrevious } from "./merge.js";
 import { createTeamResolver } from "./teamIdentity.js";
-import { providerCompetitionFromFixtures } from "./testFixtures.js";
+import { libertadoresFromFixtures, providerCompetitionFromFixtures } from "./testFixtures.js";
 import type { CompetitionData, CompetitionResult } from "./types.js";
 
 const competitionsFile = loadCompetitions();
@@ -217,5 +217,39 @@ describe("mergeWithPrevious", () => {
     const { snapshot, outcomes } = mergeWithPrevious(null, [kept("liga-portugal")], options(T2));
     expect(snapshot.competitions).toEqual([]);
     expect(outcomes[0]).toMatchObject({ kind: "missing" });
+  });
+});
+
+describe("mergeWithPrevious phases", () => {
+  const T = new Date("2026-11-26T12:00:00Z");
+
+  function libertadoresData(): CompetitionData {
+    const config = competitionsFile.competitions.find((c) => c.id === "libertadores");
+    if (config === undefined) throw new Error("no libertadores in config");
+    const provider = libertadoresFromFixtures(createTeamResolver(teamsFile.teams), "none");
+    return buildCompetitionData(config, provider, T, windows);
+  }
+
+  it("puts a fresh competition's phases in the snapshot", () => {
+    const data = libertadoresData();
+    const { snapshot } = mergeWithPrevious(null, [ok(data)], options(T));
+    expect(data.phases.length).toBeGreaterThan(0);
+    expect(snapshot.phases).toEqual(data.phases);
+  });
+
+  it("carries the phases over, and their teams, when the competition failed or was kept", () => {
+    const first = mergeWithPrevious(null, [ok(libertadoresData())], options(T)).snapshot;
+    const failedRun = mergeWithPrevious(first, [failed("libertadores")], options(T3)).snapshot;
+    expect(failedRun.phases).toEqual(first.phases);
+    const keptRun = mergeWithPrevious(
+      first,
+      [{ kind: "kept", competitionId: "libertadores" }],
+      options(T3),
+    ).snapshot;
+    expect(keptRun.phases).toEqual(first.phases);
+    const teamIds = new Set(failedRun.teams.map((t) => t.id));
+    for (const phase of failedRun.phases) {
+      for (const match of phase.matches) expect(teamIds).toContain(match.home.id);
+    }
   });
 });

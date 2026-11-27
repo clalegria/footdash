@@ -183,7 +183,8 @@ async function fetchOne(
   try {
     const fetched = await fetchEspnCompetition(config, now, futureDays, resolver);
     if (!fetched.ok) return { kind: "failed", competitionId: config.id, error: fetched.error };
-    const data = buildCompetitionData(config, fetched.data, now, windows);
+    const previousPhases = previous?.phases.filter((p) => p.competitionId === config.id) ?? [];
+    const data = buildCompetitionData(config, fetched.data, now, windows, previousPhases);
     if (config.providers.espn !== undefined) {
       data.matches = await addGoalDetails(config.providers.espn, config.id, data.matches, previous);
     }

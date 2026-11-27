@@ -65,6 +65,15 @@ const eventSchema = z.object({
         broadcasts: z
           .array(z.object({ market: z.string().optional(), names: z.array(z.string()) }))
           .optional(),
+        /** Two-legged ties only: { value: 1 | 2 }. */
+        leg: z.object({ value: z.number() }).optional(),
+        /** Knockout ties only; `winner` is set once the series is completed. */
+        series: z
+          .object({
+            completed: z.boolean(),
+            competitors: z.array(z.object({ id: z.string(), winner: z.boolean().optional() })),
+          })
+          .optional(),
       }),
     )
     .min(1),
@@ -83,11 +92,33 @@ export const scoreboardSchema = z.object({
           displayName: z.string(),
           type: z.object({ abbreviation: z.string().optional() }).optional(),
         }),
+        /** "list" when the calendar is the competition's phases; domestic leagues have another type. */
+        calendarType: z.string().optional(),
+        /** Read loosely: only a "list" calendar is parsed, with `calendarSchema`. */
+        calendar: z.array(z.unknown()).optional(),
       }),
     )
     .min(1),
   events: z.array(eventSchema).default([]),
 });
+
+/** A "list" calendar: one entry holding every phase, in order. */
+export const calendarSchema = z
+  .array(
+    z.object({
+      entries: z.array(
+        z.object({
+          /** "Group", "Rd of 16", "Semifinals", "Final" */
+          label: z.string(),
+          /** "1" to "8": the phase's position. */
+          value: z.string(),
+          startDate: z.string(),
+          endDate: z.string(),
+        }),
+      ),
+    }),
+  )
+  .min(1);
 
 const standingsStatSchema = z.object({
   name: z.string(),

@@ -2,7 +2,14 @@
  * Shapes shared by the ingest modules. The canonical model itself lives in
  * src/model.ts; these are only the in-between shapes of a run.
  */
-import type { Competition, CompetitionLeaders, Match, StandingRow, Team } from "../../src/model.js";
+import type {
+  Competition,
+  CompetitionLeaders,
+  Match,
+  Phase,
+  StandingRow,
+  Team,
+} from "../../src/model.js";
 
 /** A result that can fail without throwing: provider failures are values, never crashes. */
 export type Parsed<T> = { ok: true; data: T } | { ok: false; error: string };
@@ -13,6 +20,8 @@ export type ProviderCompetition = {
   season: string;
   /** Every match in the months fetched, not only the week window. */
   matches: Match[];
+  /** Cups and tournaments only: every phase, its matches from all the months fetched. */
+  phases: Phase[];
   /** Positions straight from the provider; `form` is still empty here. */
   standings: StandingRow[];
   leaders: CompetitionLeaders;
@@ -27,6 +36,8 @@ export type CompetitionData = {
   standings: StandingRow[];
   /** Only matches inside the week window. */
   matches: Match[];
+  /** Phases worth showing: knockout ones with matches, group ones with a table. */
+  phases: Phase[];
   leaders: CompetitionLeaders;
 };
 

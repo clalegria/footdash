@@ -38,6 +38,8 @@ const matchSchema = z.object({
   away: teamRefSchema,
   importance: z.number(),
   source: z.string(),
+  leg: z.number().optional(),
+  tieWinnerId: z.string().optional(),
   score: scoreSchema.optional(),
   goals: z.array(goalSchema).optional(),
   goalDetail: z.enum(["scorers", "full"]).optional(),
@@ -54,6 +56,14 @@ const matchSchema = z.object({
     )
     .optional(),
   highlight: z.object({ url: z.string(), title: z.string(), channel: z.string() }).optional(),
+});
+
+const phaseSchema = z.object({
+  competitionId: z.string(),
+  order: z.number(),
+  name: z.string(),
+  kind: z.enum(["table", "ties"]),
+  matches: z.array(matchSchema),
 });
 
 const standingRowSchema = z.object({
@@ -112,6 +122,8 @@ export const snapshotSchema = z.object({
   ),
   standings: z.array(standingRowSchema),
   matches: z.array(matchSchema),
+  // An older snapshot has no phases.
+  phases: z.array(phaseSchema).default([]),
   leaders: z.array(
     z.object({
       competitionId: z.string(),

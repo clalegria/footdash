@@ -3,7 +3,7 @@
  * keeps the week window's matches, fills in form, decides whether the competition
  * is active. Pure: "now" is always passed in.
  */
-import type { Match, StandingRow, TablesView, Team } from "../../src/model.js";
+import type { Match, Phase, StandingRow, TablesView, Team } from "../../src/model.js";
 import type { CompetitionConfig } from "../lib/config.js";
 import { isInWindow, windowAround } from "../probe/window.js";
 import { computeForm } from "./form.js";
@@ -31,11 +31,30 @@ export function defaultViewOf(config: CompetitionConfig): TablesView {
   return "secondary";
 }
 
+/**
+ * The phases worth keeping, built from every match fetched (not the week window): a
+ * knockout phase with at least one match, a table phase when the competition has a table.
+ * In a new season with nothing played yet (no knockout match, no game in the table) the
+ * previous phases stay, so the last final is shown until the new edition starts.
+ */
+function keepPhases(fetched: Phase[], standings: StandingRow[], previousPhases: Phase[]): Phase[] {
+  const hasTies = fetched.some((phase) => phase.kind === "ties" && phase.matches.length > 0);
+  const hasPlayed = standings.some((row) => row.played > 0);
+  if (fetched.length > 0 && !hasTies && !hasPlayed && previousPhases.length > 0) {
+    return previousPhases;
+  }
+  return fetched.filter((phase) =>
+    phase.kind === "ties" ? phase.matches.length > 0 : standings.length > 0,
+  );
+}
+
 export function buildCompetitionData(
   config: CompetitionConfig,
   provider: ProviderCompetition,
   now: Date,
   windows: Windows,
+  /** This competition's phases in the previous snapshot. */
+  previousPhases: Phase[] = [],
 ): CompetitionData {
   const weekMatches = matchesInWindow(provider.matches, now, windows.week);
   // "Active" comes from fixtures near now, never from the season label.
@@ -47,10 +66,12 @@ export function buildCompetitionData(
     form: computeForm(provider.matches, row.teamId, now),
   }));
 
+  const phases = keepPhases(provider.phases, provider.standings, previousPhases);
+
   // Only teams that the snapshot actually mentions.
   const referenced = new Set<string>();
   for (const row of standings) referenced.add(row.teamId);
-  for (const match of weekMatches) {
+  for (const match of [...weekMatches, ...phases.flatMap((phase) => phase.matches)]) {
     referenced.add(match.home.id);
     referenced.add(match.away.id);
   }
@@ -75,6 +96,7 @@ export function buildCompetitionData(
     teams,
     standings,
     matches: weekMatches,
+    phases,
     leaders: provider.leaders,
   };
 }

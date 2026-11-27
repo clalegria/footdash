@@ -7,6 +7,7 @@ import {
   formatMinute,
   LEADERS_TOP_N,
   mapStatus,
+  mergePhases,
   normalizeLeaders,
   normalizeScoreboard,
   normalizeStandings,
@@ -446,5 +447,98 @@ describe("normalizeSummaryGoals", () => {
 
   it("fails on JSON that is not a summary", () => {
     expect(normalizeSummaryGoals({}, matchOf("espn-401878755")).ok).toBe(false);
+  });
+});
+
+function libertadoresBoard(month: "202610" | "202611") {
+  const result = normalizeScoreboard(
+    loadEspnFixture(`lib-scoreboard-${month}`),
+    "libertadores",
+    newResolver(),
+  );
+  if (!result.ok) throw new Error(result.error);
+  return result.data;
+}
+
+describe("phases of a cup", () => {
+  it("lists every phase of the calendar in order, a group as a table and the rest as ties", () => {
+    const { phases } = libertadoresBoard("202611");
+    expect(phases.map((p) => p.order)).toEqual([1, 2, 3, 4, 5, 6, 7, 8]);
+    expect(phases.map((p) => p.name)).toEqual([
+      "First Stage",
+      "Second Stage",
+      "Third Stage",
+      "Group",
+      "Rd of 16",
+      "Quarterfinals",
+      "Semifinals",
+      "Final",
+    ]);
+    for (const phase of phases) {
+      expect(phase.competitionId).toBe("libertadores");
+      expect(phase.kind).toBe(phase.name === "Group" ? "table" : "ties");
+    }
+  });
+
+  it("puts each match in the phase whose window holds its kickoff", () => {
+    const october = libertadoresBoard("202610");
+    const semifinals = october.phases.find((p) => p.name === "Semifinals");
+    expect(semifinals?.matches.map((m) => m.id)).toEqual(october.matches.map((m) => m.id));
+    expect(october.phases.find((p) => p.name === "Final")?.matches).toEqual([]);
+    const november = libertadoresBoard("202611");
+    const final = november.phases.find((p) => p.name === "Final");
+    expect(final?.matches.map((m) => m.id)).toEqual(november.matches.map((m) => m.id));
+  });
+
+  it("has no phases for a league (another calendarType)", () => {
+    const result = normalizeScoreboard(
+      loadEspnFixture("por1-scoreboard-202611"),
+      "liga-portugal",
+      newResolver(),
+    );
+    if (!result.ok) throw new Error(result.error);
+    expect(result.data.phases).toEqual([]);
+  });
+
+  it("fails on a list calendar it cannot read", () => {
+    const json = structuredClone(loadEspnFixture("lib-scoreboard-202611")) as {
+      leagues: { calendar: unknown[] }[];
+    };
+    const league = json.leagues[0];
+    if (league === undefined) throw new Error("fixture has no league");
+    league.calendar = [{ entries: [{ label: "Final" }] }];
+    expect(normalizeScoreboard(json, "libertadores", newResolver()).ok).toBe(false);
+  });
+
+  it("sets the leg of a two-legged tie and none on the single final", () => {
+    expect(libertadoresBoard("202610").matches.map((m) => m.leg)).toEqual([1, 1, 2, 2]);
+    expect(libertadoresBoard("202611").matches[0]?.leg).toBeUndefined();
+  });
+
+  it("names the side that went through once the series is completed, penalties included", () => {
+    const [firstLeg, , secondLeg, otherSecondLeg] = libertadoresBoard("202610").matches;
+    // The series is not completed after the first leg.
+    expect(firstLeg?.tieWinnerId).toBeUndefined();
+    // Palmeiras (home) went through on penalties, 5-3.
+    expect(secondLeg?.score?.pens).toEqual({ home: 5, away: 3 });
+    expect(secondLeg?.tieWinnerId).toBe(secondLeg?.home.id);
+    // Flamengo (home) lost on penalties to Estudiantes (away).
+    expect(otherSecondLeg?.tieWinnerId).toBe(otherSecondLeg?.away.id);
+    expect(libertadoresBoard("202611").matches[0]?.tieWinnerId).toBeUndefined();
+  });
+});
+
+describe("mergePhases", () => {
+  it("joins the months' matches under each phase, once, oldest first", () => {
+    const october = libertadoresBoard("202610");
+    const november = libertadoresBoard("202611");
+    // The October board twice: a match on a month's edge comes from both boards.
+    const phases = mergePhases([october.phases, november.phases, october.phases]);
+    expect(phases.map((p) => p.order)).toEqual([1, 2, 3, 4, 5, 6, 7, 8]);
+    const semifinals = phases.find((p) => p.name === "Semifinals");
+    expect(semifinals?.matches.map((m) => m.id)).toEqual(october.matches.map((m) => m.id));
+    expect(phases.find((p) => p.name === "Final")?.matches.map((m) => m.id)).toEqual(
+      november.matches.map((m) => m.id),
+    );
   });
 });

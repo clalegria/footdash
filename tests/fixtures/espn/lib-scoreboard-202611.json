@@ -1,0 +1,125 @@
+{
+  "leagues": [
+    {
+      "season": {
+        "startDate": "2026-01-01T05:00Z",
+        "displayName": "2026 CONMEBOL Libertadores",
+        "type": {
+          "abbreviation": "Final"
+        }
+      },
+      "calendarType": "list",
+      "calendar": [
+        {
+          "label": "CONMEBOL Libertadores",
+          "startDate": "2026-01-01T05:00Z",
+          "endDate": "2027-01-01T04:59Z",
+          "entries": [
+            {
+              "label": "First Stage",
+              "detail": "Feb 3-12",
+              "value": "1",
+              "startDate": "2026-01-01T08:00Z",
+              "endDate": "2026-02-14T07:59Z"
+            },
+            {
+              "label": "Second Stage",
+              "detail": "Feb 17-26",
+              "value": "2",
+              "startDate": "2026-02-14T08:00Z",
+              "endDate": "2026-02-28T07:59Z"
+            },
+            {
+              "label": "Third Stage",
+              "detail": "Mar 3-12",
+              "value": "3",
+              "startDate": "2026-02-28T08:00Z",
+              "endDate": "2026-03-14T06:59Z"
+            },
+            {
+              "label": "Group",
+              "detail": "Apr 7-May 28",
+              "value": "4",
+              "startDate": "2026-03-14T07:00Z",
+              "endDate": "2026-05-30T06:59Z"
+            },
+            {
+              "label": "Rd of 16",
+              "detail": "Aug 11-25",
+              "value": "5",
+              "startDate": "2026-05-30T07:00Z",
+              "endDate": "2026-08-22T06:59Z"
+            },
+            {
+              "label": "Quarterfinals",
+              "detail": "Sep 8-17",
+              "value": "6",
+              "startDate": "2026-08-22T07:00Z",
+              "endDate": "2026-09-19T06:59Z"
+            },
+            {
+              "label": "Semifinals",
+              "detail": "Oct 14-22",
+              "value": "7",
+              "startDate": "2026-09-19T07:00Z",
+              "endDate": "2026-10-24T06:59Z"
+            },
+            {
+              "label": "Final",
+              "detail": "Nov 28",
+              "value": "8",
+              "startDate": "2026-10-24T07:00Z",
+              "endDate": "2027-01-01T07:59Z"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "401912519",
+      "date": "2026-11-28T20:00Z",
+      "status": {
+        "type": {
+          "name": "STATUS_SCHEDULED",
+          "state": "pre",
+          "completed": false
+        }
+      },
+      "competitions": [
+        {
+          "altGameNote": "CONMEBOL Libertadores, Final",
+          "competitors": [
+            {
+              "id": "2029",
+              "homeAway": "home",
+              "winner": false,
+              "score": "0",
+              "team": {
+                "id": "2029",
+                "displayName": "Palmeiras",
+                "shortDisplayName": "Palmeiras",
+                "name": "Palmeiras",
+                "abbreviation": "PAL"
+              }
+            },
+            {
+              "id": "8",
+              "homeAway": "away",
+              "winner": false,
+              "score": "0",
+              "team": {
+                "id": "8",
+                "displayName": "Estudiantes de La Plata",
+                "shortDisplayName": "Estudiantes",
+                "name": "Estudiantes de La Plata",
+                "abbreviation": "EST"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

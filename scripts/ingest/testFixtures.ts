@@ -4,7 +4,9 @@
  */
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
+import type { Match } from "../../src/model.js";
 import {
+  mergePhases,
   normalizeLeaders,
   normalizeScoreboard,
   normalizeStandings,
@@ -46,8 +48,45 @@ export function providerCompetitionFromFixtures(
   return {
     season: board.data.season,
     matches: board.data.matches,
+    phases: board.data.phases,
     standings: standings.data.rows,
     leaders: leaders.data.leaders,
     teams: uniqueTeams([...standings.data.teams, ...board.data.teams, ...leaders.data.teams]),
+  };
+}
+
+/**
+ * What the ESPN provider would return for the Copa Libertadores (a cup with phases), from the
+ * October and November scoreboards. There is no Libertadores table fixture: `withTable` borrows
+ * the Primeira Liga rows, played games or not, so a table phase can be kept or dropped.
+ */
+export function libertadoresFromFixtures(
+  resolver: TeamResolver,
+  withTable: "played" | "unplayed" | "none",
+): ProviderCompetition {
+  const boards = ["202610", "202611"].map((month) => {
+    const board = normalizeScoreboard(
+      loadEspnFixture(`lib-scoreboard-${month}`),
+      "libertadores",
+      resolver,
+    );
+    if (!board.ok) throw new Error(board.error);
+    return board.data;
+  });
+  const standings = normalizeStandings(loadEspnFixture("por1-standings"), "libertadores", resolver);
+  if (!standings.ok) throw new Error(standings.error);
+  const matches: Match[] = boards
+    .flatMap((board) => board.matches)
+    .sort((a, b) => a.kickoffUtc.localeCompare(b.kickoffUtc));
+  const rows = standings.data.rows.map((row) =>
+    withTable === "unplayed" ? { ...row, played: 0 } : row,
+  );
+  return {
+    season: "2026",
+    matches,
+    phases: mergePhases(boards.map((board) => board.phases)),
+    standings: withTable === "none" ? [] : rows,
+    leaders: { competitionId: "libertadores", goals: [], assists: [] },
+    teams: uniqueTeams([...boards.flatMap((board) => board.teams), ...standings.data.teams]),
   };
 }

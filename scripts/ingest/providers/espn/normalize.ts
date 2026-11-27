@@ -8,6 +8,7 @@ import type {
   Leader,
   Match,
   MatchStatus,
+  Phase,
   Score,
   StandingRow,
   Team,
@@ -15,6 +16,7 @@ import type {
 import { resolveTeamId, type TeamResolver, uniqueTeams } from "../../teamIdentity.js";
 import type { Parsed } from "../../types.js";
 import {
+  calendarSchema,
   describeZodError,
   type EspnDetail,
   type EspnEvent,
@@ -34,6 +36,8 @@ export type ScoreboardData = {
   /** "2026-27" */
   season: string;
   matches: Match[];
+  /** Empty unless the competition has phases; their matches are this month's only. */
+  phases: Phase[];
   teams: Team[];
 };
 
@@ -215,6 +219,16 @@ function normalizeEvent(
       if (!usNames.includes(channel)) usNames.push(channel);
     }
   }
+  // A two-legged tie: the leg, and who went through once the series is completed.
+  const leg = event.competitions[0]?.leg?.value;
+  if (leg !== undefined) match.leg = leg;
+  const series = event.competitions[0]?.series;
+  if (series?.completed === true) {
+    const winnerId = series.competitors.find((c) => c.winner === true)?.id;
+    if (winnerId === home.team.id) match.tieWinnerId = homeTeam.id;
+    else if (winnerId === away.team.id) match.tieWinnerId = awayTeam.id;
+  }
+
   if (usNames.length > 0) {
     match.tvAbroad = [{ country: "us", channels: usNames, confidence: "confirmed" }];
   }
@@ -246,6 +260,45 @@ function normalizeEvent(
   return { ok: true, data: { match, teams: [homeTeam, awayTeam] } };
 }
 
+/** Phase names that are a table, not a knockout: "Group", "League Phase". ESPN quirk. */
+const TABLE_PHASE = /group|league/i;
+
+/**
+ * The phases of a competition from `leagues[0].calendar`, each knockout phase holding
+ * the matches whose kickoff falls in [startDate, endDate). Domestic leagues have another
+ * calendarType and no phases. A table phase never holds matches.
+ */
+function buildPhases(
+  calendarType: string | undefined,
+  calendar: unknown[] | undefined,
+  competitionId: string,
+  matches: Match[],
+): Parsed<Phase[]> {
+  if (calendarType !== "list" || calendar === undefined) return { ok: true, data: [] };
+  const parsed = calendarSchema.safeParse(calendar);
+  if (!parsed.success) return { ok: false, error: `calendar: ${describeZodError(parsed.error)}` };
+
+  const phases: Phase[] = [];
+  for (const entry of parsed.data[0]?.entries ?? []) {
+    const order = Number.parseInt(entry.value, 10);
+    const start = Date.parse(entry.startDate);
+    const end = Date.parse(entry.endDate);
+    if (Number.isNaN(order) || Number.isNaN(start) || Number.isNaN(end)) {
+      return { ok: false, error: `calendar: bad phase "${entry.label}"` };
+    }
+    const kind = TABLE_PHASE.test(entry.label) ? "table" : "ties";
+    const inPhase =
+      kind === "ties"
+        ? matches.filter((match) => {
+            const kickoff = Date.parse(match.kickoffUtc);
+            return kickoff >= start && kickoff < end;
+          })
+        : [];
+    phases.push({ competitionId, order, name: entry.label, kind, matches: inPhase });
+  }
+  return { ok: true, data: phases };
+}
+
 /** One month of the scoreboard: its matches, the teams in them, and the season's start and label. */
 export function normalizeScoreboard(
   json: unknown,
@@ -272,15 +325,42 @@ export function normalizeScoreboard(
     teams.push(...result.data.teams);
   }
 
+  const phases = buildPhases(league.calendarType, league.calendar, competitionId, matches);
+  if (!phases.ok) return { ok: false, error: `scoreboard: ${phases.error}` };
+
   return {
     ok: true,
     data: {
       seasonStartUtc,
       season: seasonLabel(league.season.displayName, league.season.type?.abbreviation),
       matches,
+      phases: phases.data,
       teams: uniqueTeams(teams),
     },
   };
+}
+
+/**
+ * One phase list from the months' lists: the same phases every month, each month with
+ * its own matches. A match on a month's edge may come twice, so duplicates go; oldest first.
+ */
+export function mergePhases(perMonth: Phase[][]): Phase[] {
+  const byOrder = new Map<number, Phase>();
+  for (const phases of perMonth) {
+    for (const phase of phases) {
+      const known = byOrder.get(phase.order);
+      if (known === undefined) byOrder.set(phase.order, { ...phase, matches: [...phase.matches] });
+      else known.matches.push(...phase.matches);
+    }
+  }
+  return [...byOrder.values()]
+    .sort((a, b) => a.order - b.order)
+    .map((phase) => {
+      const unique = new Map<string, Match>();
+      for (const match of phase.matches) unique.set(match.id, match);
+      const matches = [...unique.values()].sort((a, b) => a.kickoffUtc.localeCompare(b.kickoffUtc));
+      return { ...phase, matches };
+    });
 }
 
 /**

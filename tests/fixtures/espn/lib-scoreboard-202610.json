@@ -1,0 +1,329 @@
+{
+  "leagues": [
+    {
+      "season": {
+        "startDate": "2026-01-01T05:00Z",
+        "displayName": "2026 CONMEBOL Libertadores",
+        "type": {
+          "abbreviation": "Final"
+        }
+      },
+      "calendarType": "list",
+      "calendar": [
+        {
+          "label": "CONMEBOL Libertadores",
+          "startDate": "2026-01-01T05:00Z",
+          "endDate": "2027-01-01T04:59Z",
+          "entries": [
+            {
+              "label": "First Stage",
+              "detail": "Feb 3-12",
+              "value": "1",
+              "startDate": "2026-01-01T08:00Z",
+              "endDate": "2026-02-14T07:59Z"
+            },
+            {
+              "label": "Second Stage",
+              "detail": "Feb 17-26",
+              "value": "2",
+              "startDate": "2026-02-14T08:00Z",
+              "endDate": "2026-02-28T07:59Z"
+            },
+            {
+              "label": "Third Stage",
+              "detail": "Mar 3-12",
+              "value": "3",
+              "startDate": "2026-02-28T08:00Z",
+              "endDate": "2026-03-14T06:59Z"
+            },
+            {
+              "label": "Group",
+              "detail": "Apr 7-May 28",
+              "value": "4",
+              "startDate": "2026-03-14T07:00Z",
+              "endDate": "2026-05-30T06:59Z"
+            },
+            {
+              "label": "Rd of 16",
+              "detail": "Aug 11-25",
+              "value": "5",
+              "startDate": "2026-05-30T07:00Z",
+              "endDate": "2026-08-22T06:59Z"
+            },
+            {
+              "label": "Quarterfinals",
+              "detail": "Sep 8-17",
+              "value": "6",
+              "startDate": "2026-08-22T07:00Z",
+              "endDate": "2026-09-19T06:59Z"
+            },
+            {
+              "label": "Semifinals",
+              "detail": "Oct 14-22",
+              "value": "7",
+              "startDate": "2026-09-19T07:00Z",
+              "endDate": "2026-10-24T06:59Z"
+            },
+            {
+              "label": "Final",
+              "detail": "Nov 28",
+              "value": "8",
+              "startDate": "2026-10-24T07:00Z",
+              "endDate": "2027-01-01T07:59Z"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "401912522",
+      "date": "2026-10-15T00:30Z",
+      "status": {
+        "type": {
+          "name": "STATUS_FULL_TIME",
+          "state": "post",
+          "completed": true
+        }
+      },
+      "competitions": [
+        {
+          "leg": {
+            "value": 1
+          },
+          "series": {
+            "completed": false,
+            "competitors": [
+              {
+                "id": "3445",
+                "winner": false
+              },
+              {
+                "id": "2029",
+                "winner": false
+              }
+            ]
+          },
+          "altGameNote": "CONMEBOL Libertadores, Semifinals",
+          "competitors": [
+            {
+              "id": "3445",
+              "homeAway": "home",
+              "winner": false,
+              "score": "1",
+              "team": {
+                "id": "3445",
+                "displayName": "Fluminense",
+                "shortDisplayName": "Fluminense",
+                "name": "Fluminense",
+                "abbreviation": "FLU"
+              }
+            },
+            {
+              "id": "2029",
+              "homeAway": "away",
+              "winner": true,
+              "score": "2",
+              "team": {
+                "id": "2029",
+                "displayName": "Palmeiras",
+                "shortDisplayName": "Palmeiras",
+                "name": "Palmeiras",
+                "abbreviation": "PAL"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401912523",
+      "date": "2026-10-16T00:30Z",
+      "status": {
+        "type": {
+          "name": "STATUS_FULL_TIME",
+          "state": "post",
+          "completed": true
+        }
+      },
+      "competitions": [
+        {
+          "leg": {
+            "value": 1
+          },
+          "series": {
+            "completed": false,
+            "competitors": [
+              {
+                "id": "8",
+                "winner": false
+              },
+              {
+                "id": "819",
+                "winner": false
+              }
+            ]
+          },
+          "altGameNote": "CONMEBOL Libertadores, Semifinals",
+          "competitors": [
+            {
+              "id": "8",
+              "homeAway": "home",
+              "winner": false,
+              "score": "0",
+              "team": {
+                "id": "8",
+                "displayName": "Estudiantes de La Plata",
+                "shortDisplayName": "Estudiantes",
+                "name": "Estudiantes de La Plata",
+                "abbreviation": "EST"
+              }
+            },
+            {
+              "id": "819",
+              "homeAway": "away",
+              "winner": false,
+              "score": "0",
+              "team": {
+                "id": "819",
+                "displayName": "Flamengo",
+                "shortDisplayName": "Flamengo",
+                "name": "Flamengo",
+                "abbreviation": "FLA"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401912520",
+      "date": "2026-10-22T00:30Z",
+      "status": {
+        "type": {
+          "name": "STATUS_FINAL_PEN",
+          "state": "post",
+          "completed": true
+        }
+      },
+      "competitions": [
+        {
+          "leg": {
+            "value": 2
+          },
+          "series": {
+            "completed": true,
+            "competitors": [
+              {
+                "id": "2029",
+                "winner": true,
+                "aggregateScore": 2
+              },
+              {
+                "id": "3445",
+                "winner": false,
+                "aggregateScore": 2
+              }
+            ]
+          },
+          "altGameNote": "CONMEBOL Libertadores, Semifinals",
+          "competitors": [
+            {
+              "id": "2029",
+              "homeAway": "home",
+              "winner": true,
+              "score": "0",
+              "shootoutScore": 5,
+              "team": {
+                "id": "2029",
+                "displayName": "Palmeiras",
+                "shortDisplayName": "Palmeiras",
+                "name": "Palmeiras",
+                "abbreviation": "PAL"
+              }
+            },
+            {
+              "id": "3445",
+              "homeAway": "away",
+              "winner": false,
+              "score": "1",
+              "shootoutScore": 3,
+              "team": {
+                "id": "3445",
+                "displayName": "Fluminense",
+                "shortDisplayName": "Fluminense",
+                "name": "Fluminense",
+                "abbreviation": "FLU"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401912521",
+      "date": "2026-10-23T00:30Z",
+      "status": {
+        "type": {
+          "name": "STATUS_FINAL_PEN",
+          "state": "post",
+          "completed": true
+        }
+      },
+      "competitions": [
+        {
+          "leg": {
+            "value": 2
+          },
+          "series": {
+            "completed": true,
+            "competitors": [
+              {
+                "id": "819",
+                "winner": false,
+                "aggregateScore": 0
+              },
+              {
+                "id": "8",
+                "winner": true,
+                "aggregateScore": 0
+              }
+            ]
+          },
+          "altGameNote": "CONMEBOL Libertadores, Semifinals",
+          "competitors": [
+            {
+              "id": "819",
+              "homeAway": "home",
+              "winner": false,
+              "score": "0",
+              "shootoutScore": 2,
+              "team": {
+                "id": "819",
+                "displayName": "Flamengo",
+                "shortDisplayName": "Flamengo",
+                "name": "Flamengo",
+                "abbreviation": "FLA"
+              }
+            },
+            {
+              "id": "8",
+              "homeAway": "away",
+              "winner": true,
+              "score": "0",
+              "shootoutScore": 3,
+              "team": {
+                "id": "8",
+                "displayName": "Estudiantes de La Plata",
+                "shortDisplayName": "Estudiantes",
+                "name": "Estudiantes de La Plata",
+                "abbreviation": "EST"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
