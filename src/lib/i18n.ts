@@ -39,8 +39,13 @@ export type Dictionary = {
   updatedAt: (when: string) => string;
   moveToSecondary: string;
   moveToMain: string;
+  mainFull: (max: number) => string;
+  mainLast: string;
+  moveLeft: string;
+  moveRight: string;
   dayEarlier: string;
   dayLater: string;
+  centerToday: string;
   filterLeague: (name: string) => string;
   clearFilter: string;
   clearTeamFilter: string;
@@ -130,8 +135,13 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     updatedAt: (when) => `Atualizado ${when}`,
     dayEarlier: "Dia anterior",
     dayLater: "Dia seguinte",
+    centerToday: "Centrar em hoje",
     moveToSecondary: "Passar para a secundária",
     moveToMain: "Passar para a principal",
+    mainFull: (max) => `A principal já tem ${max} ligas`,
+    mainLast: "A principal precisa de pelo menos 1 liga",
+    moveLeft: "Mover para a esquerda",
+    moveRight: "Mover para a direita",
     filterLeague: (name) => `Mostrar só os jogos de ${name}`,
     clearFilter: "Mostrar os jogos de todas as competições",
     clearTeamFilter: "Limpar filtro da equipa",
@@ -271,8 +281,13 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     updatedAt: (when) => `Updated ${when}`,
     dayEarlier: "Earlier day",
     dayLater: "Later day",
+    centerToday: "Centre on today",
     moveToSecondary: "Move to secondary",
     moveToMain: "Move to main",
+    mainFull: (max) => `Main already has ${max} leagues`,
+    mainLast: "Main needs at least 1 league",
+    moveLeft: "Move left",
+    moveRight: "Move right",
     filterLeague: (name) => `Show only ${name} matches`,
     clearFilter: "Show matches from all competitions",
     clearTeamFilter: "Clear team filter",

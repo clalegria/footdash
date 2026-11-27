@@ -257,6 +257,32 @@ function ShiftButton({
   );
 }
 
+/** A target in a day header that puts today back in the middle of the window. */
+function CenterButton({ onClick }: { onClick: () => void }) {
+  const { t } = useLang();
+  return (
+    <button
+      type="button"
+      className="day-shift"
+      aria-label={t.centerToday}
+      title={t.centerToday}
+      onClick={onClick}
+    >
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2.5"
+        strokeLinecap="round"
+        aria-hidden="true"
+      >
+        <circle cx="12" cy="12" r="7" />
+        <circle cx="12" cy="12" r="1.5" fill="currentColor" />
+      </svg>
+    </button>
+  );
+}
+
 function DayColumn({
   bucket,
   nowTime,
@@ -265,6 +291,7 @@ function DayColumn({
   flippedGoals,
   onFlipGoals,
   before,
+  center,
   after,
 }: {
   bucket: DayBucket;
@@ -275,6 +302,8 @@ function DayColumn({
   onFlipGoals: (matchId: string) => void;
   /** An arrow shown left of the date (first column). */
   before?: ReactNode;
+  /** The centre-on-today button, shown left of the count. */
+  center?: ReactNode;
   /** An arrow shown right of the count (last column). */
   after?: ReactNode;
 }) {
@@ -307,6 +336,7 @@ function DayColumn({
           {formatDayKey(bucket.key, lang)}
           {bucket.isToday ? <span className="rel">{` · ${t.today}`}</span> : null}
         </span>
+        {center}
         <span className="cnt" title={t.matchCount(bucket.matches.length)}>
           {bucket.matches.length}
         </span>
@@ -386,6 +416,14 @@ export function Calendar({
   );
   const nowTime = formatKickoffTime(now.toISOString());
   const lastIndex = days.length - 1;
+  // Once the window is moved, the centre button sits on today; if today has left the
+  // window, on the edge column nearest to it.
+  const todayShown = days.some((bucket) => bucket.isToday);
+  function showsCenter(bucket: DayBucket, i: number): boolean {
+    if (shift === 0) return false;
+    if (todayShown) return bucket.isToday;
+    return shift > 0 ? i === 0 : i === lastIndex;
+  }
 
   return (
     <section className="cal" aria-label={t.calendar}>
@@ -407,6 +445,9 @@ export function Calendar({
                   onClick={() => setShift(shift - 1)}
                 />
               ) : undefined
+            }
+            center={
+              showsCenter(bucket, i) ? <CenterButton onClick={() => setShift(0)} /> : undefined
             }
             after={
               i === lastIndex ? (

@@ -14,13 +14,20 @@ import { loadSnapshot } from "../lib/snapshot.js";
 import { readCompact, saveCompact } from "../lib/tableMode.js";
 import {
   calendarMatches,
+  MAX_MAIN,
+  MIN_MAIN,
+  mainCount,
   miniColumnCount,
+  orderCompetitions,
+  readOrder,
   readOverrides,
   readView,
+  saveOrder,
   saveOverrides,
   saveView,
   splitForView,
   stackMinis,
+  swapInOrder,
 } from "../lib/tablesView.js";
 import { effectiveTiers, readTeamTiers } from "../lib/teamTiers.js";
 import type { Competition, Snapshot, TablesView } from "../model.js";
@@ -41,6 +48,8 @@ function Dashboard() {
   // Which tables the top half shows, and which club competitions the owner moved. Remembered.
   const [view, setView] = useState<TablesView>(readView);
   const [overrides, setOverrides] = useState(readOverrides);
+  // The owner's left-to-right order of competitions (ids). Remembered.
+  const [order, setOrder] = useState<string[]>(readOrder);
   // Competition id the calendar is filtered to; not remembered.
   const [filterId, setFilterId] = useState<string | null>(null);
   // Team id the calendar is filtered to (one at a time); exclusive with filterId; not remembered.
@@ -89,14 +98,6 @@ function Dashboard() {
   function chooseView(next: TablesView) {
     setView(next);
     saveView(next);
-  }
-
-  function moveCompetition(id: string, to: "main" | "secondary") {
-    const next = { ...overrides, [id]: to };
-    setOverrides(next);
-    saveOverrides(next);
-    // Its filter button leaves this view, so a filter on it would be stuck on.
-    if (filterId === id) setFilterId(null);
   }
 
   // Escape clears the team filter.
@@ -151,7 +152,10 @@ function Dashboard() {
       ? calendarMatches(snapshot.matches, snapshot.competitions, overrides, chosenTeamIds, filterId)
       : teamMatches(snapshot.matches, teamId);
   const teams = new Map(snapshot.teams.map((team) => [team.id, team]));
-  const split = splitForView(snapshot.competitions, overrides, view);
+  // Config order, with the saved order of the owner applied on top.
+  const orderedCompetitions = orderCompetitions(snapshot.competitions, order);
+  const split = splitForView(orderedCompetitions, overrides, view);
+  const inMain = mainCount(snapshot.competitions, overrides);
   const fullColumns = split.full;
   const miniColumns = stackMinis(
     split.minis,
@@ -165,6 +169,44 @@ function Dashboard() {
   const leaguesStyle = { "--cols": Math.max(1, columnCount) } as CSSProperties;
   // The other view a competition can be moved to; national ones cannot be moved.
   const moveTarget = view === "main" ? "secondary" : view === "secondary" ? "main" : undefined;
+
+  function moveCompetition(id: string, to: "main" | "secondary") {
+    // Main holds between MIN_MAIN and MAX_MAIN competitions.
+    if (to === "main" && inMain >= MAX_MAIN) return;
+    if (to === "secondary" && inMain <= MIN_MAIN) return;
+    const next = { ...overrides, [id]: to };
+    setOverrides(next);
+    saveOverrides(next);
+    // Its filter button leaves this view, so a filter on it would be stuck on.
+    if (filterId === id) setFilterId(null);
+  }
+
+  // Swaps a competition with its neighbour in the same displayed group.
+  function swapWith(neighbour: Competition, competition: Competition) {
+    const next = swapInOrder(orderedCompetitions, competition.id, neighbour.id);
+    setOrder(next);
+    saveOrder(next);
+  }
+
+  // The left and right handlers for the competition at index of group; none at an end.
+  function reorderHandlers(group: Competition[], index: number) {
+    const competition = group[index];
+    const left = group[index - 1];
+    const right = group[index + 1];
+    return {
+      onMoveLeft:
+        competition === undefined || left === undefined
+          ? undefined
+          : () => swapWith(left, competition),
+      onMoveRight:
+        competition === undefined || right === undefined
+          ? undefined
+          : () => swapWith(right, competition),
+    };
+  }
+
+  // The move button is off when main is full (moving up) or would be empty (moving down).
+  const moveDisabled = view === "secondary" ? inMain >= MAX_MAIN : inMain <= MIN_MAIN;
 
   function standingsOf(competition: Competition) {
     return snapshot.standings.filter((s) => s.competitionId === competition.id);
@@ -195,7 +237,7 @@ function Dashboard() {
         {view === "national" && columnCount === 0 ? (
           <p className="empty-view">{t.nationalSoon}</p>
         ) : null}
-        {fullColumns.map((competition) => (
+        {fullColumns.map((competition, index) => (
           <section
             className={competition.flag === "eu" ? "lg eu" : "lg"}
             key={competition.id}
@@ -211,6 +253,8 @@ function Dashboard() {
               selectedTeamId={teamId}
               onSelectTeam={toggleTeam}
               moveTo={moveTarget}
+              moveDisabled={moveDisabled}
+              {...reorderHandlers(fullColumns, index)}
               onMove={() =>
                 moveTarget === undefined ? undefined : moveCompetition(competition.id, moveTarget)
               }
@@ -237,6 +281,8 @@ function Dashboard() {
                   selectedTeamId={teamId}
                   onSelectTeam={toggleTeam}
                   moveTo={moveTarget}
+                  moveDisabled={moveDisabled}
+                  {...reorderHandlers(split.minis, split.minis.indexOf(competition))}
                   onMove={() =>
                     moveTarget === undefined
                       ? undefined

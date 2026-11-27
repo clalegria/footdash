@@ -1,4 +1,5 @@
 import { pickTableLines } from "../../lib/dashboard.js";
+import { MAX_MAIN } from "../../lib/tablesView.js";
 import type { Competition, ResultLetter, StandingRow, Team } from "../../model.js";
 import { Flag, hasFlag } from "../Flag.js";
 import { useLang } from "../LangProvider.js";
@@ -49,6 +50,12 @@ type Props = {
   /** Which view the move button sends the competition to; absent means no button. */
   moveTo?: "main" | "secondary" | undefined;
   onMove?: () => void;
+  /** The move button is off: main is full (moving up) or would be left empty (moving down). */
+  moveDisabled?: boolean;
+  /** Swap with the neighbour on the left; absent at the left end, where the button is disabled. */
+  onMoveLeft?: (() => void) | undefined;
+  /** Swap with the neighbour on the right; absent at the right end, where the button is disabled. */
+  onMoveRight?: (() => void) | undefined;
 };
 
 /** A funnel: filter the calendar. */
@@ -56,6 +63,24 @@ function FilterIcon() {
   return (
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
       <path strokeLinejoin="round" d="M3 4.5h18l-7 8.5v6l-4 1.5V13Z" />
+    </svg>
+  );
+}
+
+/** A chevron pointing left: swap with the competition on the left. */
+function LeftIcon() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+      <path strokeLinecap="round" strokeLinejoin="round" d="M15 5l-7 7 7 7" />
+    </svg>
+  );
+}
+
+/** A chevron pointing right: swap with the competition on the right. */
+function RightIcon() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+      <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
     </svg>
   );
 }
@@ -90,8 +115,18 @@ export function LeagueTable({
   onSelectTeam,
   moveTo,
   onMove,
+  moveDisabled = false,
+  onMoveLeft,
+  onMoveRight,
 }: Props) {
   const { t } = useLang();
+  // Why the move button is off, shown as its title.
+  const moveLabel = moveTo === "secondary" ? t.moveToSecondary : t.moveToMain;
+  const moveTitle = !moveDisabled
+    ? moveLabel
+    : moveTo === "main"
+      ? t.mainFull(MAX_MAIN)
+      : t.mainLast;
   const allLines = pickTableLines(rows, competition.cutLines);
   const lines = compact ? allLines.slice(0, COMPACT_ROWS) : allLines;
 
@@ -115,15 +150,38 @@ export function LeagueTable({
           <FilterIcon />
         </button>
         {moveTo === undefined ? null : (
-          <button
-            type="button"
-            className="lg-btn"
-            aria-label={moveTo === "secondary" ? t.moveToSecondary : t.moveToMain}
-            title={moveTo === "secondary" ? t.moveToSecondary : t.moveToMain}
-            onClick={onMove}
-          >
-            {moveTo === "secondary" ? <DownIcon /> : <UpIcon />}
-          </button>
+          <>
+            <button
+              type="button"
+              className="lg-btn"
+              aria-label={t.moveLeft}
+              title={t.moveLeft}
+              disabled={onMoveLeft === undefined}
+              onClick={onMoveLeft}
+            >
+              <LeftIcon />
+            </button>
+            <button
+              type="button"
+              className="lg-btn"
+              aria-label={t.moveRight}
+              title={t.moveRight}
+              disabled={onMoveRight === undefined}
+              onClick={onMoveRight}
+            >
+              <RightIcon />
+            </button>
+            <button
+              type="button"
+              className="lg-btn"
+              aria-label={moveTitle}
+              title={moveTitle}
+              disabled={moveDisabled}
+              onClick={onMove}
+            >
+              {moveTo === "secondary" ? <DownIcon /> : <UpIcon />}
+            </button>
+          </>
         )}
       </div>
       <div className="tbl-scroll">

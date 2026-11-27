@@ -13,6 +13,15 @@ export type ViewOverrides = Record<string, "main" | "secondary">;
 /** At most this many columns across the top half. */
 export const MAX_COLUMNS = 7;
 
+/** The main view holds at most this many competitions. */
+export const MAX_MAIN = 8;
+
+/** The main view keeps at least this many competitions. */
+export const MIN_MAIN = 1;
+
+/** The owner's left-to-right order of competitions: a list of ids. */
+const ORDER_KEY = "footdash.competitionOrder";
+
 /** Reads the chosen view; anything unknown gives "main". */
 export function parseView(raw: string | null): TablesView {
   return raw === "secondary" || raw === "national" ? raw : "main";
@@ -118,6 +127,77 @@ export function viewOf(competition: Competition, overrides: ViewOverrides): Tabl
     return "national";
   }
   return overrides[competition.id] ?? competition.defaultView;
+}
+
+/** How many competitions show in the main view. */
+export function mainCount(competitions: Competition[], overrides: ViewOverrides): number {
+  return competitions.filter((c) => viewOf(c, overrides) === "main").length;
+}
+
+/** Reads the stored order; anything that is not a list gives [], and non-strings are dropped. */
+export function parseOrder(raw: string | null): string[] {
+  if (raw === null) {
+    return [];
+  }
+  try {
+    const value: unknown = JSON.parse(raw);
+    if (Array.isArray(value)) {
+      return value.filter((item): item is string => typeof item === "string");
+    }
+  } catch {
+    // A broken value means no order was saved.
+  }
+  return [];
+}
+
+/** The order to start with; storage can throw (private mode), so it is wrapped. */
+export function readOrder(): string[] {
+  if (typeof localStorage === "undefined") {
+    return [];
+  }
+  try {
+    return parseOrder(localStorage.getItem(ORDER_KEY));
+  } catch {
+    return [];
+  }
+}
+
+/** Remembers the order. */
+export function saveOrder(order: string[]): void {
+  if (typeof localStorage === "undefined") {
+    return;
+  }
+  try {
+    localStorage.setItem(ORDER_KEY, JSON.stringify(order));
+  } catch {
+    // Remembering is a convenience.
+  }
+}
+
+/** Competitions in the saved order; ids not in it follow in config order. Ids not in the list are ignored. */
+export function orderCompetitions(competitions: Competition[], order: string[]): Competition[] {
+  const placed: Competition[] = [];
+  for (const id of order) {
+    const found = competitions.find((c) => c.id === id);
+    if (found !== undefined && !placed.includes(found)) {
+      placed.push(found);
+    }
+  }
+  const rest = competitions.filter((c) => !placed.includes(c));
+  return [...placed, ...rest];
+}
+
+/** The ids of `ordered`, with the two competitions swapped. Unknown ids change nothing. */
+export function swapInOrder(ordered: Competition[], aId: string, bId: string): string[] {
+  const ids = ordered.map((c) => c.id);
+  const a = ids.indexOf(aId);
+  const b = ids.indexOf(bId);
+  if (a === -1 || b === -1) {
+    return ids;
+  }
+  ids[a] = bId;
+  ids[b] = aId;
+  return ids;
 }
 
 /**

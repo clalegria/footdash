@@ -2,12 +2,16 @@ import { describe, expect, it } from "vitest";
 import type { Competition, Match, TablesView } from "../model.js";
 import {
   calendarMatches,
+  mainCount,
   miniColumnCount,
+  orderCompetitions,
   parseLegacyHidden,
+  parseOrder,
   parseOverrides,
   parseView,
   splitForView,
   stackMinis,
+  swapInOrder,
   viewOf,
 } from "./tablesView.js";
 
@@ -211,5 +215,68 @@ describe("calendarMatches", () => {
     expect(
       ids(calendarMatches([inPremier], all, { "premier-league": "secondary" }, [], null)),
     ).toEqual([]);
+  });
+});
+
+describe("mainCount", () => {
+  const all = [premier, uel, eredivisie, worldCup];
+
+  it("counts the competitions in the main view, national ones never", () => {
+    expect(mainCount(all, {})).toBe(1);
+  });
+
+  it("follows the overrides", () => {
+    expect(mainCount(all, { eredivisie: "main", "premier-league": "secondary" })).toBe(1);
+    expect(mainCount(all, { eredivisie: "main", uel: "main" })).toBe(3);
+  });
+});
+
+describe("parseOrder", () => {
+  it("reads a list of ids", () => {
+    expect(parseOrder('["a","b"]')).toEqual(["a", "b"]);
+  });
+
+  it("keeps only strings", () => {
+    expect(parseOrder('["a",1,null,"b"]')).toEqual(["a", "b"]);
+  });
+
+  it("gives [] for null, a non-list or broken JSON", () => {
+    expect(parseOrder(null)).toEqual([]);
+    expect(parseOrder('{"a":1}')).toEqual([]);
+    expect(parseOrder("not json")).toEqual([]);
+  });
+});
+
+describe("orderCompetitions", () => {
+  const all = [premier, uel, eredivisie, worldCup];
+
+  it("puts the ordered ids first, then the rest in config order", () => {
+    const ids = orderCompetitions(all, ["eredivisie", "premier-league"]).map((c) => c.id);
+    expect(ids).toEqual(["eredivisie", "premier-league", "uel", "world-cup"]);
+  });
+
+  it("ignores unknown ids and repeats", () => {
+    const ids = orderCompetitions(all, ["gone", "uel", "uel"]).map((c) => c.id);
+    expect(ids).toEqual(["uel", "premier-league", "eredivisie", "world-cup"]);
+  });
+
+  it("keeps config order with no saved order", () => {
+    expect(orderCompetitions(all, [])).toEqual(all);
+  });
+});
+
+describe("swapInOrder", () => {
+  const all = [premier, uel, eredivisie];
+
+  it("swaps two ids in the full list", () => {
+    expect(swapInOrder(all, "premier-league", "eredivisie")).toEqual([
+      "eredivisie",
+      "uel",
+      "premier-league",
+    ]);
+  });
+
+  it("changes nothing for an unknown id", () => {
+    expect(swapInOrder(all, "premier-league", "gone")).toEqual(all.map((c) => c.id));
   });
 });

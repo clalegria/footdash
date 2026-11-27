@@ -324,9 +324,13 @@ button {
   color: var(--color-subtle);
   cursor: pointer;
 }
-.lg-btn:hover {
+.lg-btn:hover:not(:disabled) {
   color: var(--color-foreground);
   background: var(--color-accent);
+}
+.lg-btn:disabled {
+  opacity: 0.35;
+  cursor: default;
 }
 .lg-btn[aria-pressed="true"] {
   color: var(--color-primary-foreground);
