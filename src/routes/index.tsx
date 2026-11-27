@@ -181,6 +181,11 @@ function Dashboard() {
   }
 
   const chosenTeam = teamId === null ? undefined : teams.get(teamId);
+  // The team and competition filters are exclusive, so at most one chip shows.
+  const chosenCompetition =
+    teamId !== null || filterId === null
+      ? undefined
+      : snapshot.competitions.find((c) => c.id === filterId);
 
   return (
     <div className="app dash">
@@ -275,6 +280,18 @@ function Dashboard() {
           onClick={() => setTeamId(null)}
         >
           {chosenTeam?.shortName ?? teamId}
+          <span aria-hidden="true">{" ✕"}</span>
+        </button>
+      )}
+      {chosenCompetition === undefined ? null : (
+        <button
+          type="button"
+          className="team-chip"
+          aria-label={t.clearFilter}
+          title={t.clearFilter}
+          onClick={() => setFilterId(null)}
+        >
+          {chosenCompetition.name}
           <span aria-hidden="true">{" ✕"}</span>
         </button>
       )}
