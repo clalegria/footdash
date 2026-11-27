@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-11-26T23:17:47Z",
+  "generatedUtc": "2026-11-27T01:17:46Z",
   "competitions": [
     {
       "id": "liga-portugal",
@@ -2250,21 +2250,21 @@
       "country": "br"
     },
     {
-      "id": "vasco-da-gama",
-      "name": "Vasco da Gama",
-      "shortName": "Vasco",
-      "abbreviation": "VAS",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3454.png",
-      "country": "br"
-    },
-    {
       "id": "sao-paulo",
       "name": "São Paulo",
       "shortName": "São Paulo",
       "abbreviation": "SAO",
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2026.png",
+      "country": "br"
+    },
+    {
+      "id": "vasco-da-gama",
+      "name": "Vasco da Gama",
+      "shortName": "Vasco",
+      "abbreviation": "VAS",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3454.png",
       "country": "br"
     },
     {
@@ -8410,6 +8410,26 @@
     {
       "competitionId": "brasileirao",
       "position": 10,
+      "teamId": "sao-paulo",
+      "played": 37,
+      "won": 13,
+      "drawn": 9,
+      "lost": 15,
+      "gf": 43,
+      "ga": 42,
+      "gd": 1,
+      "points": 48,
+      "form": [
+        "L",
+        "D",
+        "L",
+        "D",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "brasileirao",
+      "position": 11,
       "teamId": "vasco-da-gama",
       "played": 36,
       "won": 13,
@@ -8425,26 +8445,6 @@
         "W",
         "W",
         "L"
-      ]
-    },
-    {
-      "competitionId": "brasileirao",
-      "position": 11,
-      "teamId": "sao-paulo",
-      "played": 36,
-      "won": 12,
-      "drawn": 9,
-      "lost": 15,
-      "gf": 40,
-      "ga": 41,
-      "gd": -1,
-      "points": 45,
-      "form": [
-        "D",
-        "L",
-        "D",
-        "L",
-        "D"
       ]
     },
     {
@@ -8591,19 +8591,19 @@
       "competitionId": "brasileirao",
       "position": 19,
       "teamId": "remo",
-      "played": 36,
+      "played": 37,
       "won": 7,
       "drawn": 11,
-      "lost": 18,
-      "gf": 41,
-      "ga": 61,
-      "gd": -20,
+      "lost": 19,
+      "gf": 42,
+      "ga": 64,
+      "gd": -22,
       "points": 32,
       "form": [
-        "L",
         "W",
         "L",
         "W",
+        "L",
         "L"
       ]
     },
@@ -22995,148 +22995,6 @@
       "source": "espn"
     },
     {
-      "id": "espn-401841308",
-      "competitionId": "brasileirao",
-      "kickoffUtc": "2026-11-19T22:30:00Z",
-      "status": "FINISHED",
-      "home": {
-        "id": "vasco-da-gama",
-        "name": "Vasco da Gama"
-      },
-      "away": {
-        "id": "internacional",
-        "name": "Internacional"
-      },
-      "importance": 0,
-      "source": "espn",
-      "score": {
-        "home": 2,
-        "away": 1
-      },
-      "goals": [
-        {
-          "minute": "26'",
-          "side": "home",
-          "scorer": "Thiago Mendes",
-          "assist": "Facundo Colidio",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "51'",
-          "side": "away",
-          "scorer": "Juninho",
-          "assist": "Bruno Gomes",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "63'",
-          "side": "home",
-          "scorer": "Facundo Colidio",
-          "assist": "Andrés Gómez",
-          "ownGoal": false,
-          "penalty": false
-        }
-      ],
-      "goalDetail": "full",
-      "tvPt": {
-        "channels": [
-          "Canal 11"
-        ],
-        "confidence": "likely"
-      }
-    },
-    {
-      "id": "espn-401841317",
-      "competitionId": "brasileirao",
-      "kickoffUtc": "2026-11-19T22:30:00Z",
-      "status": "FINISHED",
-      "home": {
-        "id": "vitoria",
-        "name": "Vitória"
-      },
-      "away": {
-        "id": "red-bull-bragantino",
-        "name": "Red Bull Bragantino"
-      },
-      "importance": 0,
-      "source": "espn",
-      "score": {
-        "home": 2,
-        "away": 1
-      },
-      "goals": [
-        {
-          "minute": "4'",
-          "side": "home",
-          "scorer": "Emanuel Britez",
-          "assist": "Erick",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "24'",
-          "side": "home",
-          "scorer": "Renê",
-          "assist": "Matheusinho",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "73'",
-          "side": "away",
-          "scorer": "Henry Mosquera",
-          "ownGoal": false,
-          "penalty": false
-        }
-      ],
-      "goalDetail": "full",
-      "tvPt": {
-        "channels": [
-          "Canal 11"
-        ],
-        "confidence": "likely"
-      }
-    },
-    {
-      "id": "espn-401841309",
-      "competitionId": "brasileirao",
-      "kickoffUtc": "2026-11-20T00:30:00Z",
-      "status": "FINISHED",
-      "home": {
-        "id": "sao-paulo",
-        "name": "São Paulo"
-      },
-      "away": {
-        "id": "fluminense",
-        "name": "Fluminense"
-      },
-      "importance": 0,
-      "source": "espn",
-      "score": {
-        "home": 0,
-        "away": 1
-      },
-      "goals": [
-        {
-          "minute": "32'",
-          "side": "away",
-          "scorer": "Hércules",
-          "assist": "Hulk",
-          "ownGoal": false,
-          "penalty": false
-        }
-      ],
-      "goalDetail": "full",
-      "tvPt": {
-        "channels": [
-          "Canal 11"
-        ],
-        "confidence": "likely"
-      }
-    },
-    {
       "id": "espn-401841322",
       "competitionId": "brasileirao",
       "kickoffUtc": "2026-11-21T19:30:00Z",
@@ -23688,7 +23546,7 @@
       "id": "espn-401841329",
       "competitionId": "brasileirao",
       "kickoffUtc": "2026-11-26T23:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "sao-paulo",
         "name": "São Paulo"
@@ -23699,6 +23557,43 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "goals": [
+        {
+          "minute": "39'",
+          "side": "home",
+          "scorer": "Jonathan Calleri",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "55'",
+          "side": "away",
+          "scorer": "Gabriel Poveda",
+          "assist": "Yago Pikachu",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "87'",
+          "side": "home",
+          "scorer": "Ryan Francisco",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "90+5'",
+          "side": "home",
+          "scorer": "Jonathan Calleri",
+          "assist": "Damián Bobadilla",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "Canal 11"
@@ -29036,7 +28931,7 @@
     {
       "competitionId": "brasileirao",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-26T15:46:47Z",
+      "lastSuccessUtc": "2026-11-27T01:17:46Z",
       "stale": false
     },
     {
