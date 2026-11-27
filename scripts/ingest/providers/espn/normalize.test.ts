@@ -480,6 +480,22 @@ describe("phases of a cup", () => {
     }
   });
 
+  it("marks the semi-finals and the final with a stage, no other phase", () => {
+    const { phases } = libertadoresBoard("202611");
+    expect(phases.map((p) => p.stage)).toEqual([
+      undefined,
+      undefined,
+      undefined,
+      undefined,
+      undefined,
+      undefined,
+      "semi-final",
+      "final",
+    ]);
+    // The key is absent, not undefined, so the JSON snapshot stays clean.
+    expect("stage" in (phases.find((p) => p.name === "Quarterfinals") ?? {})).toBe(false);
+  });
+
   it("puts each match in the phase whose window holds its kickoff", () => {
     const october = libertadoresBoard("202610");
     const semifinals = october.phases.find((p) => p.name === "Semifinals");

@@ -4,7 +4,7 @@
  * Pure. Every ingest mode ends here, so config is applied in one place; `--local` is
  * this and nothing else.
  */
-import { isEuropeanFlag } from "../../src/lib/flags.js";
+import { isContinentalFlag } from "../../src/lib/flags.js";
 import type { Competition, Snapshot, StandingRow, Team } from "../../src/model.js";
 import type { CompetitionConfig } from "../lib/config.js";
 import { defaultViewOf } from "./build.js";
@@ -32,7 +32,7 @@ export type ConfigResult = {
   dropped: string[];
   /** Configured Tier A/B ids the snapshot has no data for (only with reportMissing). */
   notInSnapshot: string[];
-  /** Teams in a UEFA (`eu`) table that ended with no country: add them to teams.yaml `countries`. */
+  /** Teams in a continental (UEFA or CONMEBOL) table that ended with no country: add them to teams.yaml `countries`. */
   teamsWithoutCountry: string[];
   /** How highlight matching went; null when options.highlights was null. */
   highlightReport: HighlightReport | null;
@@ -57,7 +57,7 @@ function withConfig(old: Competition, config: CompetitionConfig): Competition {
 /**
  * Each team with its country: the override if there is one, else the flag of the first
  * competition (in `competitions` order) where it has a standing row and that has a flag
- * other than "eu" or "eu-*", else none. Teams are rebuilt, so a stale value goes.
+ * other than a continental one ("eu", "eu-*", "conmebol"), else none. Teams are rebuilt, so a stale value goes.
  */
 export function resolveCountries(
   teams: Team[],
@@ -71,7 +71,7 @@ export function resolveCountries(
     if (override !== undefined) return { ...rest, country: override };
     for (const competition of competitions) {
       const flag = competition.flag;
-      if (flag === undefined || isEuropeanFlag(flag)) continue;
+      if (flag === undefined || isContinentalFlag(flag)) continue;
       const inTable = standings.some(
         (row) => row.competitionId === competition.id && row.teamId === team.id,
       );
@@ -81,17 +81,21 @@ export function resolveCountries(
   });
 }
 
-/** Ids of the teams in an `eu` competition's table that have no country. */
-function euTeamsWithoutCountry(
+/** Ids of the teams in a continental (UEFA or CONMEBOL) competition's table that have no country. */
+function continentalTeamsWithoutCountry(
   teams: Team[],
   competitions: Competition[],
   standings: StandingRow[],
 ): string[] {
-  const euIds = new Set(competitions.filter((c) => isEuropeanFlag(c.flag)).map((c) => c.id));
-  const inEuTable = new Set(
-    standings.filter((row) => euIds.has(row.competitionId)).map((row) => row.teamId),
+  const continentalIds = new Set(
+    competitions.filter((c) => isContinentalFlag(c.flag)).map((c) => c.id),
   );
-  return teams.filter((t) => t.country === undefined && inEuTable.has(t.id)).map((t) => t.id);
+  const inContinentalTable = new Set(
+    standings.filter((row) => continentalIds.has(row.competitionId)).map((row) => row.teamId),
+  );
+  return teams
+    .filter((t) => t.country === undefined && inContinentalTable.has(t.id))
+    .map((t) => t.id);
 }
 
 export function applyConfig(snapshot: Snapshot, options: ConfigOptions): ConfigResult {
@@ -125,7 +129,7 @@ export function applyConfig(snapshot: Snapshot, options: ConfigOptions): ConfigR
   }
 
   teams = resolveCountries(teams, kept, standings, options.countries);
-  const teamsWithoutCountry = euTeamsWithoutCountry(teams, kept, standings);
+  const teamsWithoutCountry = continentalTeamsWithoutCountry(teams, kept, standings);
 
   const notInSnapshot = options.reportMissing
     ? wanted.filter((c) => !kept.some((k) => k.id === c.id)).map((c) => c.id)

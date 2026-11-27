@@ -1,22 +1,26 @@
 import { tiesOf } from "../../lib/phases.js";
 import { formatKickoffTime, formatMatchDay } from "../../lib/time.js";
 import type { Match, Phase, Team } from "../../model.js";
+import { Flag, hasFlag } from "../Flag.js";
 import { useLang } from "../LangProvider.js";
 
 type Props = {
   phase: Phase;
   teams: Map<string, Team>;
+  /** Show each club's country flag before its name (continental competitions). */
+  showClubFlags: boolean;
   selectedTeamId: string | null;
   onSelectTeam: (teamId: string) => void;
 };
 
 /** A knockout phase: one block per tie, one line per leg. Scrolls inside the card. */
-export function PhaseView({ phase, teams, selectedTeamId, onSelectTeam }: Props) {
+export function PhaseView({ phase, teams, showClubFlags, selectedTeamId, onSelectTeam }: Props) {
   const { t, lang } = useLang();
   const ties = tiesOf(phase);
 
   function teamButton(teamId: string, winnerId: string | undefined) {
-    const name = teams.get(teamId)?.name ?? teamId;
+    const team = teams.get(teamId);
+    const name = team?.name ?? teamId;
     const selected = selectedTeamId === teamId;
     const classes = ["team-pick", teamId === winnerId ? "win" : "", selected ? "sel" : ""]
       .filter((c) => c !== "")
@@ -30,7 +34,10 @@ export function PhaseView({ phase, teams, selectedTeamId, onSelectTeam }: Props)
         aria-label={selected ? t.clearTeamFilter : t.showTeamMatches(name)}
         onClick={() => onSelectTeam(teamId)}
       >
-        {teams.get(teamId)?.shortName ?? teamId}
+        {showClubFlags && hasFlag(team?.country) ? (
+          <Flag code={team.country} title={t.countryName[team.country] ?? team.country} />
+        ) : null}
+        {team?.shortName ?? teamId}
       </button>
     );
   }

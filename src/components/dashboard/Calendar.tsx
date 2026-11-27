@@ -1,5 +1,6 @@
 import { type KeyboardEvent, type ReactNode, useState } from "react";
 import {
+  bigMatchIds,
   bucketMatches,
   canShiftWindow,
   channelsText,
@@ -19,7 +20,7 @@ import {
   tvTitle,
 } from "../../lib/dashboard.js";
 import { formatDayKey, formatKickoffTime } from "../../lib/time.js";
-import type { Competition, Match, Team, TvCountry, TvInfo } from "../../model.js";
+import type { Competition, Match, Phase, Team, TvCountry, TvInfo } from "../../model.js";
 import { Flag, hasFlag } from "../Flag.js";
 import { useLang } from "../LangProvider.js";
 
@@ -28,6 +29,8 @@ type Lookups = {
   teams: Map<string, Team>;
   main: Set<string>;
   secondary: Set<string>;
+  /** Ids of the matches that count as main whoever plays (see bigMatchIds). */
+  big: Set<string>;
 };
 
 /** The goals under a finished match: minute, scorer and assist; away goals are indented. */
@@ -122,7 +125,7 @@ function MatchLine({
   if (match.status === "LIVE" && showLeft) classes.push("live");
   if (isOff) classes.push("off");
   if (competition?.tier === "B") classes.push("b");
-  classes.push(`i${matchInterest(match, lookups.main, lookups.secondary)}`);
+  classes.push(`i${matchInterest(match, lookups.main, lookups.secondary, lookups.big)}`);
 
   const title = [
     score === undefined
@@ -357,6 +360,8 @@ type Props = {
   matches: Match[];
   competitions: Competition[];
   teams: Team[];
+  /** The snapshot's phases; their semi-finals and final of the big knockouts count as main. */
+  phases: Phase[];
   favourites: string[];
   follow: string[];
   now: Date;
@@ -377,6 +382,7 @@ export function Calendar({
   matches,
   competitions,
   teams,
+  phases,
   favourites,
   follow,
   now,
@@ -395,12 +401,13 @@ export function Calendar({
     teams: new Map(teams.map((team) => [team.id, team])),
     main: new Set(favourites),
     secondary: new Set(follow),
+    big: bigMatchIds(phases),
   };
   const buckets = bucketMatches(
     matches.filter(
       (m) =>
         (competitionFilter === null || m.competitionId === competitionFilter) &&
-        passesInterestFilter(m, interestFilter, lookups.main, lookups.secondary),
+        passesInterestFilter(m, interestFilter, lookups.main, lookups.secondary, lookups.big),
     ),
     now,
     3,
@@ -411,7 +418,10 @@ export function Calendar({
   // later stay in kick-off order around the "now" marker.
   const days = buckets.map((bucket) =>
     bucket.isPast
-      ? { ...bucket, matches: sortByInterest(bucket.matches, lookups.main, lookups.secondary) }
+      ? {
+          ...bucket,
+          matches: sortByInterest(bucket.matches, lookups.main, lookups.secondary, lookups.big),
+        }
       : bucket,
   );
   const nowTime = formatKickoffTime(now.toISOString());

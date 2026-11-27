@@ -240,6 +240,7 @@
       "season": "2026",
       "active": true,
       "code": "LIB",
+      "flag": "conmebol",
       "cutLines": [],
       "defaultView": "secondary"
     }
@@ -2879,7 +2880,8 @@
       "shortName": "Estudiantes",
       "abbreviation": "EST",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/8.png"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/8.png",
+      "country": "ar"
     },
     {
       "id": "independiente-medellin",
@@ -2887,7 +2889,8 @@
       "shortName": "Ind. Medellín",
       "abbreviation": "DIM",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2690.png"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2690.png",
+      "country": "co"
     },
     {
       "id": "cusco-fc",
@@ -2895,7 +2898,8 @@
       "shortName": "Cusco",
       "abbreviation": "CFC",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/11995.png"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/11995.png",
+      "country": "pe"
     },
     {
       "id": "nacional",
@@ -2903,7 +2907,8 @@
       "shortName": "Nacional",
       "abbreviation": "NAC",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2684.png"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2684.png",
+      "country": "uy"
     },
     {
       "id": "universitario",
@@ -2911,7 +2916,8 @@
       "shortName": "Universitario",
       "abbreviation": "UNI",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2685.png"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2685.png",
+      "country": "pe"
     },
     {
       "id": "deportes-tolima",
@@ -2919,7 +2925,8 @@
       "shortName": "Tolima",
       "abbreviation": "TOL",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/5489.png"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/5489.png",
+      "country": "co"
     },
     {
       "id": "coquimbo-unido",
@@ -2927,7 +2934,8 @@
       "shortName": "Coquimbo",
       "abbreviation": "COQ",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/8186.png"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/8186.png",
+      "country": "cl"
     },
     {
       "id": "bolivar",
@@ -2935,7 +2943,8 @@
       "shortName": "Bolívar",
       "abbreviation": "BOL",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2681.png"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2681.png",
+      "country": "bo"
     },
     {
       "id": "independiente-rivadavia",
@@ -2943,7 +2952,8 @@
       "shortName": "Ind. Rivadavia",
       "abbreviation": "RIV",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/9744.png"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/9744.png",
+      "country": "ar"
     },
     {
       "id": "deportivo-la-guaira",
@@ -2951,7 +2961,8 @@
       "shortName": "La Guaira",
       "abbreviation": "LGA",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/17090.png"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/17090.png",
+      "country": "ve"
     },
     {
       "id": "boca-juniors",
@@ -2959,7 +2970,8 @@
       "shortName": "Boca ",
       "abbreviation": "CABJ",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/5.png",
+      "country": "ar"
     },
     {
       "id": "universidad-catolica",
@@ -2967,7 +2979,8 @@
       "shortName": "U Católica",
       "abbreviation": "CDUC",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/885.png"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/885.png",
+      "country": "cl"
     },
     {
       "id": "barcelona-sc",
@@ -2975,7 +2988,8 @@
       "shortName": "Barcelona",
       "abbreviation": "BAR",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2686.png"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2686.png",
+      "country": "ec"
     },
     {
       "id": "penarol",
@@ -2983,7 +2997,8 @@
       "shortName": "Peñarol",
       "abbreviation": "PEN",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2683.png"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2683.png",
+      "country": "uy"
     },
     {
       "id": "independiente-santa-fe",
@@ -2991,7 +3006,8 @@
       "shortName": "Santa Fe",
       "abbreviation": "SFE",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/5488.png"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/5488.png",
+      "country": "co"
     },
     {
       "id": "platense",
@@ -2999,7 +3015,8 @@
       "shortName": "Platense",
       "abbreviation": "PLA",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/7764.png"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/7764.png",
+      "country": "ar"
     },
     {
       "id": "cerro-porteno",
@@ -3007,7 +3024,8 @@
       "shortName": "Cerro Porteño",
       "abbreviation": "CPT",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2671.png"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2671.png",
+      "country": "py"
     },
     {
       "id": "sporting-cristal",
@@ -3015,7 +3033,8 @@
       "shortName": "Sporting Cristal",
       "abbreviation": "SCR",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2673.png"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2673.png",
+      "country": "pe"
     },
     {
       "id": "atletico-junior",
@@ -3023,7 +3042,8 @@
       "shortName": "Atl. Junior",
       "abbreviation": "JUN",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/4815.png"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/4815.png",
+      "country": "co"
     },
     {
       "id": "lanus",
@@ -3031,7 +3051,8 @@
       "shortName": "Lanús ",
       "abbreviation": "LAN",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/12.png"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/12.png",
+      "country": "ar"
     },
     {
       "id": "liga-de-quito",
@@ -3039,7 +3060,8 @@
       "shortName": "LDU",
       "abbreviation": "LDU",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/4816.png"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/4816.png",
+      "country": "ec"
     },
     {
       "id": "always-ready",
@@ -3047,7 +3069,8 @@
       "shortName": "Always Ready",
       "abbreviation": "CAR",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/19425.png"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/19425.png",
+      "country": "bo"
     },
     {
       "id": "rosario-central",
@@ -3055,7 +3078,8 @@
       "shortName": "Rosario Central",
       "abbreviation": "ROS",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png",
+      "country": "ar"
     },
     {
       "id": "libertad",
@@ -3063,7 +3087,8 @@
       "shortName": "Libertad",
       "abbreviation": "LIB",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2670.png"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2670.png",
+      "country": "py"
     },
     {
       "id": "ucv-fc",
@@ -3071,7 +3096,8 @@
       "shortName": "UCV FC",
       "abbreviation": "UCV",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/10094.png"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/10094.png",
+      "country": "ve"
     },
     {
       "id": "independiente-del-valle",
@@ -3079,7 +3105,8 @@
       "shortName": "Ind. del Valle",
       "abbreviation": "IDV",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/17086.png"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/17086.png",
+      "country": "ec"
     },
     {
       "id": "the-strongest",
@@ -3087,7 +3114,8 @@
       "shortName": "Strongest",
       "abbreviation": "STR",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2687.png"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2687.png",
+      "country": "bo"
     },
     {
       "id": "deportivo-tachira",
@@ -3095,7 +3123,8 @@
       "shortName": "Táchira",
       "abbreviation": "TAC",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/4818.png"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/4818.png",
+      "country": "ve"
     },
     {
       "id": "2-de-mayo",
@@ -3103,7 +3132,8 @@
       "shortName": "2 de Mayo",
       "abbreviation": "MAY",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/6097.png"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/6097.png",
+      "country": "py"
     },
     {
       "id": "alianza-lima",
@@ -3111,7 +3141,8 @@
       "shortName": "Alianza Lima",
       "abbreviation": "ALM",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2680.png"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2680.png",
+      "country": "pe"
     },
     {
       "id": "juventud",
@@ -3119,7 +3150,8 @@
       "shortName": "Juventud",
       "abbreviation": "JUV",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/8416.png"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/8416.png",
+      "country": "uy"
     },
     {
       "id": "universidad-catolica-quito",
@@ -3127,7 +3159,8 @@
       "shortName": "U. Católica",
       "abbreviation": "UCA",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/9283.png"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/9283.png",
+      "country": "ec"
     },
     {
       "id": "carabobo",
@@ -3135,7 +3168,8 @@
       "shortName": "Carabobo",
       "abbreviation": "CAR",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/6037.png"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/6037.png",
+      "country": "ve"
     },
     {
       "id": "huachipato",
@@ -3143,7 +3177,8 @@
       "shortName": "Huachipato",
       "abbreviation": "HUA",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/4134.png"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/4134.png",
+      "country": "cl"
     },
     {
       "id": "liverpool-5492",
@@ -3151,7 +3186,8 @@
       "shortName": "Liverpool",
       "abbreviation": "LIV",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/5492.png"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/5492.png",
+      "country": "uy"
     },
     {
       "id": "o-higgins",
@@ -3159,7 +3195,8 @@
       "shortName": "O'Higgins",
       "abbreviation": "OHI",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/6072.png"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/6072.png",
+      "country": "cl"
     },
     {
       "id": "argentinos-juniors",
@@ -3167,7 +3204,8 @@
       "shortName": "Argentinos ",
       "abbreviation": "ARGJ",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3.png"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3.png",
+      "country": "ar"
     },
     {
       "id": "nacional-potosi",
@@ -3175,7 +3213,8 @@
       "shortName": "N Potosí",
       "abbreviation": "POT",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/10311.png"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/10311.png",
+      "country": "bo"
     },
     {
       "id": "guarani",
@@ -3183,7 +3222,8 @@
       "shortName": "Guaraní",
       "abbreviation": "GUA",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/7385.png"
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/7385.png",
+      "country": "py"
     }
   ],
   "standings": [
@@ -10313,6 +10353,7 @@
     },
     {
       "competitionId": "libertadores",
+      "group": "Group A",
       "position": 1,
       "teamId": "flamengo",
       "played": 6,
@@ -10329,11 +10370,11 @@
         "D",
         "D",
         "D"
-      ],
-      "group": "Group A"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group A",
       "position": 2,
       "teamId": "estudiantes-de-la-plata",
       "played": 6,
@@ -10350,11 +10391,11 @@
         "W",
         "D",
         "D"
-      ],
-      "group": "Group A"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group A",
       "position": 3,
       "teamId": "independiente-medellin",
       "played": 6,
@@ -10371,11 +10412,11 @@
         "L",
         "W",
         "L"
-      ],
-      "group": "Group A"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group A",
       "position": 4,
       "teamId": "cusco-fc",
       "played": 6,
@@ -10392,11 +10433,11 @@
         "D",
         "L",
         "L"
-      ],
-      "group": "Group A"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group B",
       "position": 1,
       "teamId": "coquimbo-unido",
       "played": 6,
@@ -10413,11 +10454,11 @@
         "L",
         "D",
         "D"
-      ],
-      "group": "Group B"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group B",
       "position": 2,
       "teamId": "deportes-tolima",
       "played": 6,
@@ -10434,11 +10475,11 @@
         "D",
         "L",
         "L"
-      ],
-      "group": "Group B"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group B",
       "position": 3,
       "teamId": "nacional",
       "played": 6,
@@ -10455,11 +10496,11 @@
         "L",
         "D",
         "W"
-      ],
-      "group": "Group B"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group B",
       "position": 4,
       "teamId": "universitario",
       "played": 6,
@@ -10476,11 +10517,11 @@
         "L",
         "D",
         "D"
-      ],
-      "group": "Group B"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group C",
       "position": 1,
       "teamId": "independiente-rivadavia",
       "played": 6,
@@ -10497,11 +10538,11 @@
         "W",
         "D",
         "D"
-      ],
-      "group": "Group C"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group C",
       "position": 2,
       "teamId": "fluminense",
       "played": 6,
@@ -10518,11 +10559,11 @@
         "L",
         "L",
         "W"
-      ],
-      "group": "Group C"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group C",
       "position": 3,
       "teamId": "bolivar",
       "played": 6,
@@ -10539,11 +10580,11 @@
         "D",
         "L",
         "L"
-      ],
-      "group": "Group C"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group C",
       "position": 4,
       "teamId": "deportivo-la-guaira",
       "played": 6,
@@ -10560,11 +10601,11 @@
         "D",
         "L",
         "L"
-      ],
-      "group": "Group C"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group D",
       "position": 1,
       "teamId": "universidad-catolica",
       "played": 6,
@@ -10581,11 +10622,11 @@
         "W",
         "D",
         "L"
-      ],
-      "group": "Group D"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group D",
       "position": 2,
       "teamId": "cruzeiro",
       "played": 6,
@@ -10602,11 +10643,11 @@
         "W",
         "D",
         "L"
-      ],
-      "group": "Group D"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group D",
       "position": 3,
       "teamId": "boca-juniors",
       "played": 6,
@@ -10623,11 +10664,11 @@
         "L",
         "D",
         "L"
-      ],
-      "group": "Group D"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group D",
       "position": 4,
       "teamId": "barcelona-sc",
       "played": 6,
@@ -10644,11 +10685,11 @@
         "W",
         "L",
         "L"
-      ],
-      "group": "Group D"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group E",
       "position": 1,
       "teamId": "corinthians",
       "played": 6,
@@ -10665,11 +10706,11 @@
         "W",
         "D",
         "L"
-      ],
-      "group": "Group E"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group E",
       "position": 2,
       "teamId": "platense",
       "played": 6,
@@ -10686,11 +10727,11 @@
         "D",
         "L",
         "W"
-      ],
-      "group": "Group E"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group E",
       "position": 3,
       "teamId": "independiente-santa-fe",
       "played": 6,
@@ -10707,11 +10748,11 @@
         "D",
         "W",
         "W"
-      ],
-      "group": "Group E"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group E",
       "position": 4,
       "teamId": "penarol",
       "played": 6,
@@ -10728,11 +10769,11 @@
         "D",
         "D",
         "L"
-      ],
-      "group": "Group E"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group F",
       "position": 1,
       "teamId": "cerro-porteno",
       "played": 6,
@@ -10749,11 +10790,11 @@
         "W",
         "D",
         "L"
-      ],
-      "group": "Group F"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group F",
       "position": 2,
       "teamId": "palmeiras",
       "played": 6,
@@ -10770,11 +10811,11 @@
         "L",
         "W",
         "L"
-      ],
-      "group": "Group F"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group F",
       "position": 3,
       "teamId": "sporting-cristal",
       "played": 6,
@@ -10791,11 +10832,11 @@
         "L",
         "L",
         "L"
-      ],
-      "group": "Group F"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group F",
       "position": 4,
       "teamId": "atletico-junior",
       "played": 6,
@@ -10812,11 +10853,11 @@
         "L",
         "W",
         "L"
-      ],
-      "group": "Group F"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group G",
       "position": 1,
       "teamId": "liga-de-quito",
       "played": 6,
@@ -10833,11 +10874,11 @@
         "D",
         "L",
         "W"
-      ],
-      "group": "Group G"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group G",
       "position": 2,
       "teamId": "mirassol",
       "played": 6,
@@ -10854,11 +10895,11 @@
         "L",
         "D",
         "D"
-      ],
-      "group": "Group G"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group G",
       "position": 3,
       "teamId": "lanus",
       "played": 6,
@@ -10875,11 +10916,11 @@
         "L",
         "L",
         "W"
-      ],
-      "group": "Group G"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group G",
       "position": 4,
       "teamId": "always-ready",
       "played": 6,
@@ -10896,11 +10937,11 @@
         "W",
         "L",
         "L"
-      ],
-      "group": "Group G"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group H",
       "position": 1,
       "teamId": "independiente-del-valle",
       "played": 6,
@@ -10917,11 +10958,11 @@
         "W",
         "L",
         "D"
-      ],
-      "group": "Group H"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group H",
       "position": 2,
       "teamId": "rosario-central",
       "played": 6,
@@ -10938,11 +10979,11 @@
         "L",
         "D",
         "L"
-      ],
-      "group": "Group H"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group H",
       "position": 3,
       "teamId": "ucv-fc",
       "played": 6,
@@ -10959,11 +11000,11 @@
         "W",
         "L",
         "W"
-      ],
-      "group": "Group H"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group H",
       "position": 4,
       "teamId": "libertad",
       "played": 6,
@@ -10980,8 +11021,7 @@
         "L",
         "L",
         "L"
-      ],
-      "group": "Group H"
+      ]
     }
   ],
   "matches": [
@@ -30306,15 +30346,6 @@
           "importance": 0,
           "source": "espn",
           "leg": 1,
-          "tvAbroad": [
-            {
-              "country": "us",
-              "channels": [
-                "beIn Sports"
-              ],
-              "confidence": "confirmed"
-            }
-          ],
           "score": {
             "home": 1,
             "away": 2
@@ -30342,7 +30373,16 @@
               "penalty": false
             }
           ],
-          "goalDetail": "scorers"
+          "goalDetail": "scorers",
+          "tvAbroad": [
+            {
+              "country": "us",
+              "channels": [
+                "beIn Sports"
+              ],
+              "confidence": "confirmed"
+            }
+          ]
         },
         {
           "id": "espn-401912523",
@@ -30360,6 +30400,12 @@
           "importance": 0,
           "source": "espn",
           "leg": 1,
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "goals": [],
+          "goalDetail": "scorers",
           "tvAbroad": [
             {
               "country": "us",
@@ -30368,13 +30414,7 @@
               ],
               "confidence": "confirmed"
             }
-          ],
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "goals": [],
-          "goalDetail": "scorers"
+          ]
         },
         {
           "id": "espn-401912520",
@@ -30393,15 +30433,6 @@
           "source": "espn",
           "leg": 2,
           "tieWinnerId": "palmeiras",
-          "tvAbroad": [
-            {
-              "country": "us",
-              "channels": [
-                "beIn Sports"
-              ],
-              "confidence": "confirmed"
-            }
-          ],
           "score": {
             "home": 0,
             "away": 1,
@@ -30419,7 +30450,16 @@
               "penalty": false
             }
           ],
-          "goalDetail": "scorers"
+          "goalDetail": "scorers",
+          "tvAbroad": [
+            {
+              "country": "us",
+              "channels": [
+                "beIn Sports"
+              ],
+              "confidence": "confirmed"
+            }
+          ]
         },
         {
           "id": "espn-401912521",
@@ -30438,15 +30478,6 @@
           "source": "espn",
           "leg": 2,
           "tieWinnerId": "estudiantes-de-la-plata",
-          "tvAbroad": [
-            {
-              "country": "us",
-              "channels": [
-                "beIn Sports"
-              ],
-              "confidence": "confirmed"
-            }
-          ],
           "score": {
             "home": 0,
             "away": 0,
@@ -30456,7 +30487,16 @@
             }
           },
           "goals": [],
-          "goalDetail": "scorers"
+          "goalDetail": "scorers",
+          "tvAbroad": [
+            {
+              "country": "us",
+              "channels": [
+                "beIn Sports"
+              ],
+              "confidence": "confirmed"
+            }
+          ]
         }
       ]
     },

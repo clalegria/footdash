@@ -1,5 +1,5 @@
 import type { Competition, Snapshot, StandingRow, Team } from "../model.js";
-import { isEuropeanFlag } from "./flags.js";
+import { isContinentalFlag } from "./flags.js";
 
 /**
  * Which teams are "main" and "secondary", remembered between visits. Nothing stored means
@@ -144,7 +144,7 @@ export function groupTeams(
   const placed = new Set<string>();
   const groups: TeamGroup[] = [];
   for (const competition of competitions) {
-    if (competition.tier !== "A" || isEuropeanFlag(competition.flag)) {
+    if (competition.tier !== "A" || isContinentalFlag(competition.flag)) {
       continue;
     }
     const members: Team[] = [];

@@ -16,7 +16,8 @@ active_window_days: { past: 14, future: 14 }
 #   flag:      the flag shown before the name and on calendar lines: a country
 #              code (pt, gb-eng, es...), or eu for a European competition, which
 #              also gets its own header colour (eu-ucl, eu-uel, eu-uecl are the
-#              three UEFA club cups, each a different colour); omitted means
+#              three UEFA club cups, each a different colour), or conmebol for
+#              a South American competition; omitted means
 #              the code is shown
 #   view:      main | secondary | national, the tables view it starts in;
 #              omitted = main for Tier A, secondary for Tier B, national for Tier N
@@ -213,6 +214,7 @@ competitions:
   - id: libertadores
     name: Copa Libertadores
     code: LIB
+    flag: conmebol
     tier: B
     type: tournament
     providers: { apiFootball: null, espn: conmebol.libertadores }

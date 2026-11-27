@@ -12,6 +12,18 @@ function euDots(color = "#ffcc00"): ReactNode[] {
   return dots;
 }
 
+/** The ring of 10 gold dots around a white centre circle, as on the CONMEBOL badge. */
+function conmebolDots(): ReactNode[] {
+  const dots: ReactNode[] = [];
+  for (let i = 0; i < 10; i++) {
+    const angle = (i * 36 * Math.PI) / 180;
+    const cx = 12 + 5 * Math.sin(angle);
+    const cy = 8 - 5 * Math.cos(angle);
+    dots.push(<circle key={i} cx={cx.toFixed(2)} cy={cy.toFixed(2)} r="0.9" fill="#c9a34e" />);
+  }
+  return dots;
+}
+
 /** The drawing for each known code, in a 24×16 box. */
 function shapes(code: string): ReactNode | undefined {
   switch (code) {
@@ -596,6 +608,101 @@ function shapes(code: string): ReactNode | undefined {
         <>
           <rect width="24" height="16" fill="#00be14" />
           {euDots("#ffffff")}
+        </>
+      );
+    case "conmebol":
+      return (
+        <>
+          <rect width="24" height="16" fill="#0c2340" />
+          <circle cx="12" cy="8" r="2.6" fill="#ffffff" />
+          {conmebolDots()}
+        </>
+      );
+    case "ar":
+      return (
+        <>
+          <rect width="24" height="16" fill="#74acdf" />
+          <rect y="5.34" width="24" height="5.34" fill="#ffffff" />
+          <circle cx="12" cy="8" r="1.5" fill="#f6b40e" />
+        </>
+      );
+    case "bo":
+      return (
+        <>
+          <rect width="24" height="16" fill="#007934" />
+          <rect width="24" height="10.66" fill="#f9e300" />
+          <rect width="24" height="5.34" fill="#d52b1e" />
+        </>
+      );
+    case "cl":
+      return (
+        <>
+          <rect width="24" height="16" fill="#d52b1e" />
+          <rect width="24" height="8" fill="#ffffff" />
+          <rect width="8" height="8" fill="#0039a6" />
+          <circle cx="4" cy="4" r="1.3" fill="#ffffff" />
+        </>
+      );
+    case "co":
+      return (
+        <>
+          <rect width="24" height="16" fill="#ce1126" />
+          <rect width="24" height="12" fill="#003893" />
+          <rect width="24" height="8" fill="#fcd116" />
+        </>
+      );
+    case "ec":
+      return (
+        <>
+          <rect width="24" height="16" fill="#ed1c24" />
+          <rect width="24" height="12" fill="#034ea2" />
+          <rect width="24" height="8" fill="#ffdd00" />
+          <circle cx="12" cy="8" r="2" fill="#8a5a2b" />
+        </>
+      );
+    case "py":
+      return (
+        <>
+          <rect width="24" height="16" fill="#0038a8" />
+          <rect width="24" height="10.66" fill="#ffffff" />
+          <rect width="24" height="5.34" fill="#d52b1e" />
+          <circle cx="12" cy="8" r="1.8" fill="#4e8a3a" />
+        </>
+      );
+    case "pe":
+      return (
+        <>
+          <rect width="24" height="16" fill="#ffffff" />
+          <rect width="8" height="16" fill="#d91023" />
+          <rect x="16" width="8" height="16" fill="#d91023" />
+        </>
+      );
+    case "uy":
+      return (
+        <>
+          <rect width="24" height="16" fill="#ffffff" />
+          <rect y="1.78" width="24" height="1.78" fill="#0038a8" />
+          <rect y="5.33" width="24" height="1.78" fill="#0038a8" />
+          <rect y="8.89" width="24" height="1.78" fill="#0038a8" />
+          <rect y="12.44" width="24" height="1.78" fill="#0038a8" />
+          <rect width="9" height="9" fill="#ffffff" />
+          <circle cx="4.5" cy="4.5" r="2" fill="#f6c200" />
+        </>
+      );
+    case "ve":
+      return (
+        <>
+          <rect width="24" height="16" fill="#cf142b" />
+          <rect width="24" height="10.66" fill="#00247d" />
+          <rect width="24" height="5.34" fill="#ffcc00" />
+          <circle cx="7" cy="9" r="0.6" fill="#ffffff" />
+          <circle cx="8.8" cy="7.6" r="0.6" fill="#ffffff" />
+          <circle cx="10.8" cy="6.9" r="0.6" fill="#ffffff" />
+          <circle cx="13.2" cy="6.9" r="0.6" fill="#ffffff" />
+          <circle cx="15.2" cy="7.6" r="0.6" fill="#ffffff" />
+          <circle cx="17" cy="9" r="0.6" fill="#ffffff" />
+          <circle cx="18.4" cy="10.8" r="0.6" fill="#ffffff" />
+          <circle cx="5.6" cy="10.8" r="0.6" fill="#ffffff" />
         </>
       );
     default:

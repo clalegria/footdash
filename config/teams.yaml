@@ -52,10 +52,10 @@ derbies:
   - [fc-porto, sporting-cp]
 week_window_days: { past: 7, future: 7 }
 
-# Country of each club, for its flag in the UEFA tables (a flag code from
+# Country of each club, for its flag in the continental (UEFA or CONMEBOL) tables (a flag code from
 # competitions.yaml: pt, gb-eng, es, ...). Clubs in a domestic league we ingest
 # get it from that league; list here only the others, or to correct one.
-# The ingest logs UEFA clubs that still have no country.
+# The ingest logs continental clubs that still have no country.
 countries:
   shakhtar-donetsk: ua
   viking-fk: "no"
@@ -100,6 +100,45 @@ countries:
   kups-kuopio: fi
   inter-d-escaldes: ad
   kauno-zalgiris: lt
+  2-de-mayo: py # verify
+  alianza-lima: pe
+  always-ready: bo
+  argentinos-juniors: ar
+  atletico-junior: co
+  barcelona-sc: ec
+  boca-juniors: ar
+  bolivar: bo
+  carabobo: ve
+  cerro-porteno: py
+  coquimbo-unido: cl
+  cusco-fc: pe
+  deportes-tolima: co
+  deportivo-la-guaira: ve
+  deportivo-tachira: ve
+  estudiantes-de-la-plata: ar
+  guarani: py
+  huachipato: cl
+  independiente-del-valle: ec
+  independiente-medellin: co
+  independiente-rivadavia: ar
+  independiente-santa-fe: co
+  juventud: uy # verify
+  lanus: ar
+  libertad: py
+  liga-de-quito: ec
+  liverpool-5492: uy
+  nacional: uy # verify (Nacional of Montevideo)
+  nacional-potosi: bo
+  o-higgins: cl
+  penarol: uy
+  platense: ar
+  rosario-central: ar
+  sporting-cristal: pe
+  the-strongest: bo
+  ucv-fc: ve
+  universidad-catolica: cl
+  universidad-catolica-quito: ec
+  universitario: pe
 
 # Canonical slug → provider ids, aliases (names the providers and highlight
 # titles use) and outbound link ids. Teams not listed get a slug generated from

@@ -49,7 +49,7 @@ https://claude.ai/artifact/5Jwv5ouwc2r1HKWSTwM1At (sample data, frozen at Sun 22
   marker), one line per match: kick-off (not on past days), competition flag (the code when it has none), teams (a finished match as "Liverpool 4–0 Man Utd"; its tooltip reads "Liverpool 4–0 Man Utd · competition · round"), PT channel or
   ▶ highlight. Busy days scroll inside their cell. Each line is shaded by the pair of teams: main-interest
   teams strongest, secondary quieter, the rest near-grey (five levels, main v main to
-  neither); days before today list the highest level first; a three-way filter (three icon buttons in the left rail beside the calendar) shows all, main only, or main + secondary. Tier B dimmed. Matches of competitions in the secondary tables view are left out, unless a chosen team (main or secondary tier) plays or the calendar is filtered to that competition. The calendar is full width.
+  neither); days before today list the highest level first; a three-way filter (three icon buttons in the left rail beside the calendar) shows all, main only, or main + secondary. The semi-finals and final of the Libertadores, Europa League and Conference League count as main-interest matches whoever plays (`BIG_KNOCKOUT_COMPETITIONS`, hardcoded for now). Tier B dimmed. Matches of competitions in the secondary tables view are left out, unless a chosen team (main or secondary tier) plays or the calendar is filtered to that competition. The calendar is full width.
 - DECIDED (2026-11-23): a small arrow in the first day's header moves the window one day
   earlier, one in the last day's header one day later; not remembered, a reload recentres
   on today. "Today", past days and the "now" marker follow the real date, not the window.

@@ -263,6 +263,13 @@ function normalizeEvent(
 /** Phase names that are a table, not a knockout: "Group", "League Phase". ESPN quirk. */
 const TABLE_PHASE = /group|league/i;
 
+/** The stage of a knockout phase from ESPN's label ("Semifinals", "Final"); "Quarterfinals" is neither. */
+function stageOf(label: string): Phase["stage"] {
+  if (/^semi/i.test(label)) return "semi-final";
+  if (/^final$/i.test(label)) return "final";
+  return undefined;
+}
+
 /**
  * The phases of a competition from `leagues[0].calendar`, each knockout phase holding
  * the matches whose kickoff falls in [startDate, endDate). Domestic leagues have another
@@ -294,7 +301,15 @@ function buildPhases(
             return kickoff >= start && kickoff < end;
           })
         : [];
-    phases.push({ competitionId, order, name: entry.label, kind, matches: inPhase });
+    const stage = stageOf(entry.label);
+    phases.push({
+      competitionId,
+      order,
+      name: entry.label,
+      kind,
+      ...(stage === undefined ? {} : { stage }),
+      matches: inPhase,
+    });
   }
   return { ok: true, data: phases };
 }

@@ -356,6 +356,7 @@ function Dashboard() {
           matches={shownMatches}
           competitions={snapshot.competitions}
           teams={snapshot.teams}
+          phases={snapshot.phases}
           favourites={tiers.main}
           follow={tiers.secondary}
           now={now}

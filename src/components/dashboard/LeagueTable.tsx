@@ -1,7 +1,7 @@
 import * as DropdownMenu from "@radix-ui/react-dropdown-menu";
 import { Fragment, useState } from "react";
 import { pickTableLines, type TableLine } from "../../lib/dashboard.js";
-import { isEuropeanFlag } from "../../lib/flags.js";
+import { isContinentalFlag, isEuropeanFlag } from "../../lib/flags.js";
 import { currentPhaseIndex, hasPhases } from "../../lib/phases.js";
 import { MAX_MAIN } from "../../lib/tablesView.js";
 import type { Competition, Phase, ResultLetter, StandingRow, Team } from "../../model.js";
@@ -281,6 +281,7 @@ export function LeagueTable({
         <PhaseView
           phase={phase}
           teams={teams}
+          showClubFlags={isContinentalFlag(competition.flag)}
           selectedTeamId={selectedTeamId}
           onSelectTeam={onSelectTeam}
         />
@@ -330,7 +331,7 @@ export function LeagueTable({
                           aria-label={selected ? t.clearTeamFilter : t.showTeamMatches(teamName)}
                           onClick={() => onSelectTeam(row.teamId)}
                         >
-                          {isEuropeanFlag(competition.flag) && hasFlag(team?.country) ? (
+                          {isContinentalFlag(competition.flag) && hasFlag(team?.country) ? (
                             <Flag
                               code={team.country}
                               title={t.countryName[team.country] ?? team.country}

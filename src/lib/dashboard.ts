@@ -2,7 +2,7 @@
  * Pure layout logic for the dashboard: which table rows to show, how matches fall
  * into the calendar's days, and the wording of data freshness. No React here.
  */
-import type { Highlight, Match, SourceStatus, StandingRow, TvInfo } from "../model.js";
+import type { Highlight, Match, Phase, SourceStatus, StandingRow, TvInfo } from "../model.js";
 import { DICTIONARY, type Lang } from "./i18n.js";
 import { calendarDays, madeiraDayKey } from "./time.js";
 
@@ -342,15 +342,37 @@ export function providerFreshness(
 /** How much a match matters to the owner, 0 (none) to 4 (two main teams). */
 export type Interest = 0 | 1 | 2 | 3 | 4;
 
+/** Competitions whose semi-finals and final are main matches, whoever plays. Hardcoded for now; to become a setting. */
+export const BIG_KNOCKOUT_COMPETITIONS = ["libertadores", "europa-league", "conference-league"];
+
+/** Ids of the matches in the semi-final and final phases of BIG_KNOCKOUT_COMPETITIONS. */
+export function bigMatchIds(phases: Phase[]): Set<string> {
+  const ids = new Set<string>();
+  for (const phase of phases) {
+    if (phase.stage === undefined || !BIG_KNOCKOUT_COMPETITIONS.includes(phase.competitionId)) {
+      continue;
+    }
+    for (const match of phase.matches) ids.add(match.id);
+  }
+  return ids;
+}
+
 /**
  * Each side scores 2 if its team is a main-interest team, 1 if secondary, else 0;
  * the match gets the sum:
  *   4 main v main        3 main v secondary      2 main v other
  *   2 secondary v secondary   1 secondary v other   0 other v other
+ * A match in `big` (a semi-final or final of a big knockout) counts at least 2, as if a
+ * main team played.
  */
-export function matchInterest(match: Match, main: Set<string>, secondary: Set<string>): Interest {
+export function matchInterest(
+  match: Match,
+  main: Set<string>,
+  secondary: Set<string>,
+  big: Set<string> = new Set(),
+): Interest {
   const score = (teamId: string): number => (main.has(teamId) ? 2 : secondary.has(teamId) ? 1 : 0);
-  const total = score(match.home.id) + score(match.away.id);
+  const total = Math.max(score(match.home.id) + score(match.away.id), big.has(match.id) ? 2 : 0);
   switch (total) {
     case 4:
       return 4;
@@ -373,9 +395,10 @@ export function sortByInterest(
   matches: Match[],
   main: Set<string>,
   secondary: Set<string>,
+  big: Set<string> = new Set(),
 ): Match[] {
   return [...matches].sort(
-    (a, b) => matchInterest(b, main, secondary) - matchInterest(a, main, secondary),
+    (a, b) => matchInterest(b, main, secondary, big) - matchInterest(a, main, secondary, big),
   );
 }
 
@@ -387,8 +410,9 @@ export function passesInterestFilter(
   filter: InterestFilter,
   main: Set<string>,
   secondary: Set<string>,
+  big: Set<string> = new Set(),
 ): boolean {
-  if (filter === "all") {
+  if (filter === "all" || big.has(match.id)) {
     return true;
   }
   const ids = [match.home.id, match.away.id];

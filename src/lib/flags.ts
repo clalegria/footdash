@@ -3,3 +3,8 @@ export function isEuropeanFlag(code: string | undefined): boolean {
   if (code === undefined) return false;
   return code === "eu" || code.startsWith("eu-");
 }
+
+/** True for a multi-country competition whose clubs get their own flag: European ones and "conmebol". */
+export function isContinentalFlag(code: string | undefined): boolean {
+  return isEuropeanFlag(code) || code === "conmebol";
+}

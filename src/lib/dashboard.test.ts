@@ -1,7 +1,8 @@
 import { describe, expect, it } from "vitest";
-import type { Match, SourceStatus, StandingRow } from "../model.js";
+import type { Match, Phase, SourceStatus, StandingRow } from "../model.js";
 import {
   ageMinutes,
+  bigMatchIds,
   bucketMatches,
   canShiftWindow,
   channelsText,
@@ -14,10 +15,13 @@ import {
   isGoalDetailOpen,
   isMatchDetailOpen,
   matchDayRange,
+  matchInterest,
+  passesInterestFilter,
   pickTableLines,
   providerFreshness,
   shortChannels,
   showsTvSlot,
+  sortByInterest,
   surname,
   teamMatches,
   tvTitle,
@@ -446,5 +450,47 @@ describe("TV detail", () => {
 
   it("channels join with a slash", () => {
     expect(channelsText({ channels: ["A", "B"], confidence: "likely" })).toBe("A / B");
+  });
+});
+
+describe("big knockout matches", () => {
+  function phaseOf(competitionId: string, stage: Phase["stage"], matches: Match[]): Phase {
+    const phase: Phase = { competitionId, order: 1, name: "Phase", kind: "ties", matches };
+    return stage === undefined ? phase : { ...phase, stage };
+  }
+  const final = makeMatch("final", "2026-11-28T20:00:00Z");
+  const quarter = makeMatch("quarter", "2026-10-01T20:00:00Z");
+  const other = makeMatch("other", "2026-11-28T20:00:00Z");
+  const none = new Set<string>();
+
+  it("collects the matches of a semi-final or final phase of a big competition", () => {
+    const phases = [
+      phaseOf("libertadores", "final", [final]),
+      phaseOf("libertadores", undefined, [quarter]),
+      phaseOf("liga-portugal", "final", [other]),
+    ];
+    expect([...bigMatchIds(phases)]).toEqual(["final"]);
+  });
+
+  it("lifts a match with no main team to interest 2, and never lowers one", () => {
+    const big = new Set(["final"]);
+    expect(matchInterest(final, none, none, big)).toBe(2);
+    expect(matchInterest(final, none, none)).toBe(0);
+    expect(matchInterest(final, new Set(["a", "b"]), none, big)).toBe(4);
+    expect(matchInterest(final, none, new Set(["a"]), big)).toBe(2);
+    expect(matchInterest(final, new Set(["a"]), new Set(["b"]), big)).toBe(3);
+  });
+
+  it("lets a big match through the main and mainSecondary filters", () => {
+    const big = new Set(["final"]);
+    expect(passesInterestFilter(final, "main", none, none, big)).toBe(true);
+    expect(passesInterestFilter(final, "mainSecondary", none, none, big)).toBe(true);
+    expect(passesInterestFilter(other, "main", none, none, big)).toBe(false);
+    expect(passesInterestFilter(other, "mainSecondary", none, none, big)).toBe(false);
+  });
+
+  it("sorts a big match above a plain one", () => {
+    const sorted = sortByInterest([other, final], none, none, new Set(["final"]));
+    expect(sorted.map((m) => m.id)).toEqual(["final", "other"]);
   });
 });
