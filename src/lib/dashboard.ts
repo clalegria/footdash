@@ -150,11 +150,19 @@ function initial(word: string): string {
   return word.length > 1 && word === word.toUpperCase() ? word : word.charAt(0).toUpperCase();
 }
 
-/** The line's short form: the first channel as initials ("Sport TV" gives "STV"), "+" if more. */
+/**
+ * The line's short form: the first channel as initials ("Sport TV" gives "STV"), "+" if more.
+ * DAZN and Sport TV together (the shared UEFA competitions) give "D/S".
+ */
 export function shortChannels(info: TvInfo): string {
   const first = info.channels[0] ?? "";
   const words = first.trim().split(/\s+/);
   const short = words.length > 1 ? words.map(initial).join("") : first;
+  const shared =
+    info.channels.length === 2 &&
+    info.channels.includes("DAZN") &&
+    info.channels.includes("Sport TV");
+  if (shared) return "D/S";
   return info.channels.length > 1 ? `${short}+` : short;
 }
 

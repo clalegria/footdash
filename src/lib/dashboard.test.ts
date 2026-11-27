@@ -439,7 +439,8 @@ describe("TV detail", () => {
     expect(shortChannels({ channels: ["Sport TV"], confidence: "confirmed" })).toBe("STV");
     expect(shortChannels({ channels: ["Sky Sports"], confidence: "likely" })).toBe("SS");
     expect(shortChannels({ channels: ["DAZN"], confidence: "confirmed" })).toBe("DAZN");
-    expect(shortChannels({ channels: ["Sport TV", "DAZN"], confidence: "confirmed" })).toBe("STV+");
+    expect(shortChannels({ channels: ["Sport TV", "DAZN"], confidence: "confirmed" })).toBe("D/S");
+    expect(shortChannels({ channels: ["DAZN", "Sport TV"], confidence: "confirmed" })).toBe("D/S");
     expect(shortChannels({ channels: ["DAZN", "BTV"], confidence: "confirmed" })).toBe("DAZN+");
   });
 

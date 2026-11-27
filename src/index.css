@@ -688,7 +688,8 @@ button {
   gap: 3px;
   align-items: center;
   height: 16px;
-  padding: 0 4px;
+  /* 7px on the right keeps the channel clear of the day column's scrollbar. */
+  padding: 0 7px 0 4px;
   font-size: 11px;
   white-space: nowrap;
 }
