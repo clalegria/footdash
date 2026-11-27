@@ -168,16 +168,6 @@ export function LeagueTable({
           )}
           {competition.name}
         </h2>
-        <button
-          type="button"
-          className="lg-btn"
-          aria-pressed={filtered}
-          aria-label={filtered ? t.clearFilter : t.filterLeague(competition.name)}
-          title={filtered ? t.clearFilter : t.filterLeague(competition.name)}
-          onClick={onToggleFilter}
-        >
-          <FilterIcon />
-        </button>
         {showCups ? (
           <button
             type="button"
@@ -189,6 +179,16 @@ export function LeagueTable({
             <TrophyIcon />
           </button>
         ) : null}
+        <button
+          type="button"
+          className="lg-btn"
+          aria-pressed={filtered}
+          aria-label={filtered ? t.clearFilter : t.filterLeague(competition.name)}
+          title={filtered ? t.clearFilter : t.filterLeague(competition.name)}
+          onClick={onToggleFilter}
+        >
+          <FilterIcon />
+        </button>
         {moveTo === undefined ? null : (
           <DropdownMenu.Root>
             <DropdownMenu.Trigger asChild>

@@ -15,8 +15,8 @@ https://claude.ai/artifact/5Jwv5ouwc2r1HKWSTwM1At (sample data, frozen at Sun 22
   (sticky header), so the 36-team UCL scrolls and 20-team leagues do not.
 - A league header is the competition flag (`flag` in config; `eu` = the European flag)
   and its name, with no season. A European competition has a blue-tinted header. Its
-  buttons: filter the calendar to that competition (one at a time, not remembered); the
-  country's cups (domestic leagues only, not built yet); and a menu to swap it left/right
+  buttons: the country's cups (domestic leagues only, not built yet); filter the calendar
+  to that competition (one at a time, not remembered); and a menu to swap it left/right
   in its view or move it between main and secondary (main keeps 1 to 8; remembered).
 - DECIDED (2026-11-23): every team row in a table (full tables and mini cards) is a button.
   Clicking it filters the calendar to that team's matches, home or away; clicking it again,

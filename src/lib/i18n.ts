@@ -137,7 +137,7 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     updatedAt: (when) => `Atualizado ${when}`,
     dayEarlier: "Dia anterior",
     dayLater: "Dia seguinte",
-    centerToday: "Centrar em hoje",
+    centerToday: "Centrar no dia de hoje",
     moveToSecondary: "Passar para a secundária",
     moveToMain: "Passar para a principal",
     mainFull: (max) => `A principal já tem ${max} ligas`,
