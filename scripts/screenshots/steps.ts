@@ -74,8 +74,24 @@ export const STEPS: readonly Step[] = [
     },
   },
   {
+    // The first league's options menu, open; the next step closes it.
+    name: "menu",
+    reach: async (page) => {
+      const trigger = await need(
+        "menu",
+        'a "Mais opções" button',
+        page.getByRole("button", { name: "Mais opções" }).first(),
+      );
+      await trigger.click();
+      await need("menu", "the open menu", page.getByRole("menu"));
+      return undefined;
+    },
+  },
+  {
     name: "secondary",
     reach: async (page) => {
+      // Closes the menu the step before may have left open.
+      await page.keyboard.press("Escape");
       const button = await need(
         "secondary",
         `the "${VIEW_SECONDARY}" button`,

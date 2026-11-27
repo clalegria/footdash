@@ -11,8 +11,8 @@ You look at the dashboard's screens after a change and say whether they show wha
 brief expects. You change nothing.
 
 - Run `pnpm screenshots <steps> <variant>` once, e.g. `pnpm screenshots main --desktop`.
-  Steps: `main`, `secondary`, `compact`, `settings`; an unknown name lists them all. The
-  tool's rules are in `.claude/rules/screenshots.md`.
+  Steps: `main`, `menu` (the first options menu, open), `secondary`, `compact`,
+  `settings`; an unknown name lists them all. Rules: `.claude/rules/screenshots.md`.
 - Read each PNG in `scripts/screenshots/out/` and compare it with the brief. Also flag
   anything plainly broken: clipped or overlapping text, a horizontal scrollbar at phone
   width, an empty area where content belongs, an error overlay. A step the run reports as

@@ -1,3 +1,4 @@
+import * as DropdownMenu from "@radix-ui/react-dropdown-menu";
 import { pickTableLines } from "../../lib/dashboard.js";
 import { MAX_MAIN } from "../../lib/tablesView.js";
 import type { Competition, ResultLetter, StandingRow, Team } from "../../model.js";
@@ -67,6 +68,36 @@ function FilterIcon() {
   );
 }
 
+/** A trophy: the domestic cups (not built yet). */
+function TrophyIcon() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+      <path
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        d="M7 4h10v5a5 5 0 0 1-10 0ZM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3M12 14v4M8 20h8"
+      />
+    </svg>
+  );
+}
+
+/** Three dots in a row: the options menu. */
+function DotsIcon() {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="currentColor"
+      stroke="currentColor"
+      strokeWidth="2"
+      aria-hidden="true"
+    >
+      <circle cx="5" cy="12" r="1.5" />
+      <circle cx="12" cy="12" r="1.5" />
+      <circle cx="19" cy="12" r="1.5" />
+    </svg>
+  );
+}
+
 /** A chevron pointing left: swap with the competition on the left. */
 function LeftIcon() {
   return (
@@ -120,13 +151,11 @@ export function LeagueTable({
   onMoveRight,
 }: Props) {
   const { t } = useLang();
-  // Why the move button is off, shown as its title.
   const moveLabel = moveTo === "secondary" ? t.moveToSecondary : t.moveToMain;
-  const moveTitle = !moveDisabled
-    ? moveLabel
-    : moveTo === "main"
-      ? t.mainFull(MAX_MAIN)
-      : t.mainLast;
+  // Why the move item is off, shown under its label.
+  const moveReason = moveTo === "main" ? t.mainFull(MAX_MAIN) : t.mainLast;
+  // The cups button is for domestic leagues only, never European ones.
+  const showCups = competition.type === "league" && competition.flag !== "eu";
   const allLines = pickTableLines(rows, competition.cutLines);
   const lines = compact ? allLines.slice(0, COMPACT_ROWS) : allLines;
 
@@ -149,39 +178,57 @@ export function LeagueTable({
         >
           <FilterIcon />
         </button>
+        {showCups ? (
+          <button
+            type="button"
+            className="lg-btn"
+            aria-label={t.cupsSoon}
+            title={t.cupsSoon}
+            disabled
+          >
+            <TrophyIcon />
+          </button>
+        ) : null}
         {moveTo === undefined ? null : (
-          <>
-            <button
-              type="button"
-              className="lg-btn"
-              aria-label={t.moveLeft}
-              title={t.moveLeft}
-              disabled={onMoveLeft === undefined}
-              onClick={onMoveLeft}
-            >
-              <LeftIcon />
-            </button>
-            <button
-              type="button"
-              className="lg-btn"
-              aria-label={t.moveRight}
-              title={t.moveRight}
-              disabled={onMoveRight === undefined}
-              onClick={onMoveRight}
-            >
-              <RightIcon />
-            </button>
-            <button
-              type="button"
-              className="lg-btn"
-              aria-label={moveTitle}
-              title={moveTitle}
-              disabled={moveDisabled}
-              onClick={onMove}
-            >
-              {moveTo === "secondary" ? <DownIcon /> : <UpIcon />}
-            </button>
-          </>
+          <DropdownMenu.Root>
+            <DropdownMenu.Trigger asChild>
+              <button
+                type="button"
+                className="lg-btn"
+                aria-label={t.moreOptions}
+                title={t.moreOptions}
+              >
+                <DotsIcon />
+              </button>
+            </DropdownMenu.Trigger>
+            <DropdownMenu.Portal>
+              <DropdownMenu.Content className="menu" align="end" sideOffset={4}>
+                <DropdownMenu.Item
+                  className="menu-item"
+                  disabled={onMoveLeft === undefined}
+                  onSelect={onMoveLeft}
+                >
+                  <LeftIcon />
+                  {t.moveLeft}
+                </DropdownMenu.Item>
+                <DropdownMenu.Item
+                  className="menu-item"
+                  disabled={onMoveRight === undefined}
+                  onSelect={onMoveRight}
+                >
+                  <RightIcon />
+                  {t.moveRight}
+                </DropdownMenu.Item>
+                <DropdownMenu.Item className="menu-item" disabled={moveDisabled} onSelect={onMove}>
+                  {moveTo === "secondary" ? <DownIcon /> : <UpIcon />}
+                  <span>
+                    {moveLabel}
+                    {moveDisabled ? <span className="menu-item-reason">{moveReason}</span> : null}
+                  </span>
+                </DropdownMenu.Item>
+              </DropdownMenu.Content>
+            </DropdownMenu.Portal>
+          </DropdownMenu.Root>
         )}
       </div>
       <div className="tbl-scroll">

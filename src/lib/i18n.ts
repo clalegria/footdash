@@ -43,6 +43,8 @@ export type Dictionary = {
   mainLast: string;
   moveLeft: string;
   moveRight: string;
+  cupsSoon: string;
+  moreOptions: string;
   dayEarlier: string;
   dayLater: string;
   centerToday: string;
@@ -142,6 +144,8 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     mainLast: "A principal precisa de pelo menos 1 liga",
     moveLeft: "Mover para a esquerda",
     moveRight: "Mover para a direita",
+    cupsSoon: "Taças do país (em breve)",
+    moreOptions: "Mais opções",
     filterLeague: (name) => `Mostrar só os jogos de ${name}`,
     clearFilter: "Mostrar os jogos de todas as competições",
     clearTeamFilter: "Limpar filtro da equipa",
@@ -288,6 +292,8 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     mainLast: "Main needs at least 1 league",
     moveLeft: "Move left",
     moveRight: "Move right",
+    cupsSoon: "Domestic cups (coming soon)",
+    moreOptions: "More options",
     filterLeague: (name) => `Show only ${name} matches`,
     clearFilter: "Show matches from all competitions",
     clearTeamFilter: "Clear team filter",
