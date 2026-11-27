@@ -2,66 +2,78 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-11-27T09:17:45.066Z",
+      "lastSuccessUtc": "2026-11-27T10:17:47.865Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-11-27T09:17:45.066Z",
+      "lastSuccessUtc": "2026-11-27T10:17:47.865Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-11-27T09:17:45.066Z",
+      "lastSuccessUtc": "2026-11-27T10:17:47.865Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-11-27T09:17:45.066Z",
+      "lastSuccessUtc": "2026-11-27T10:17:47.865Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-11-27T09:17:45.066Z",
+      "lastSuccessUtc": "2026-11-27T10:17:47.865Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-11-27T09:17:45.066Z",
+      "lastSuccessUtc": "2026-11-27T10:17:47.865Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-11-27T09:17:45.066Z",
+      "lastSuccessUtc": "2026-11-27T10:17:47.865Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-11-27T09:17:45.066Z",
+      "lastSuccessUtc": "2026-11-27T10:17:47.865Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-11-27T09:17:45.066Z",
+      "lastSuccessUtc": "2026-11-27T10:17:47.865Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-11-27T09:17:45.066Z",
+      "lastSuccessUtc": "2026-11-27T10:17:47.865Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-11-27T09:17:45.066Z",
+      "lastSuccessUtc": "2026-11-27T10:17:47.865Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-11-27T09:17:45.066Z",
+      "lastSuccessUtc": "2026-11-27T10:17:47.865Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "HxW3Mv39fHw",
+      "title": "Héroes de El Plantío Burgos CF – 42 LEGADOS | Capitulo 6",
+      "publishedUtc": "2026-11-27T10:05:32Z",
+      "channel": "LaLiga"
+    },
+    {
+      "id": "KWTioY9rZ4k",
+      "title": "COMO-JUVENTUS 2-0 | CLASSIC HIGHLIGHTS SERIE A 2025/26",
+      "publishedUtc": "2026-11-27T10:00:32Z",
+      "channel": "Serie A"
+    },
     {
       "id": "s7t-CRG1Y78",
       "title": "Golos da noite | quinta-feira, Matchday 5 | Europa League 26/27",
@@ -3121,12 +3133,6 @@
       "title": "RAPHINHA: el ‘9’ del FC BARCELONA y su GRAN IMPACTO ⚽",
       "publishedUtc": "2026-11-13T11:00:01Z",
       "channel": "LaLiga"
-    },
-    {
-      "id": "rqPyoNii7iw",
-      "title": "Best of Santiago Castro | iliad Goal Of The Month: October 2026 | Serie A 2026/27",
-      "publishedUtc": "2026-11-13T10:00:16Z",
-      "channel": "Serie A"
     }
   ]
 }
