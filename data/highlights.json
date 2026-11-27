@@ -2,47 +2,47 @@
   "channels": [
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-11-27T01:17:52.933Z",
+      "lastSuccessUtc": "2026-11-27T01:25:06.933Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-11-27T01:17:52.933Z",
+      "lastSuccessUtc": "2026-11-27T01:25:06.933Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-11-27T01:17:52.933Z",
+      "lastSuccessUtc": "2026-11-27T01:25:06.933Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-11-27T01:17:52.933Z",
+      "lastSuccessUtc": "2026-11-27T01:25:06.933Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-11-27T01:17:52.933Z",
+      "lastSuccessUtc": "2026-11-27T01:25:06.933Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-11-27T01:17:52.933Z",
+      "lastSuccessUtc": "2026-11-27T01:25:06.933Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-11-27T01:17:52.933Z",
+      "lastSuccessUtc": "2026-11-27T01:25:06.933Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-11-27T01:17:52.933Z",
+      "lastSuccessUtc": "2026-11-27T01:25:06.933Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-11-27T01:17:52.933Z",
+      "lastSuccessUtc": "2026-11-27T01:25:06.933Z",
       "stale": false
     }
   ],
@@ -153,6 +153,54 @@
       "id": "Ct_k82zyNlI",
       "title": "Resumo | Union SG 2-2 Lech Poznan | Europa League 26/27",
       "publishedUtc": "2026-11-26T21:14:01Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "ngKwLzVc7KM",
+      "title": "Resumo | Celta de Vigo 1-2 Bournemouth | Europa League 26/27",
+      "publishedUtc": "2026-11-26T21:10:00Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "JlKgWEpBS_U",
+      "title": "Resumo | Olympiacos 2-4 AC Milan | Europa League 26/27",
+      "publishedUtc": "2026-11-26T21:08:08Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "b6rZAsnj4DA",
+      "title": "Resumo | Dinamo Zagreb 0-2 Leverkusen | Europa League 26/27",
+      "publishedUtc": "2026-11-26T21:04:30Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "_2siCNnV3ZE",
+      "title": "Resumo | Besiktas 2-1 Hapoel Beer Sheva | Europa League 26/27",
+      "publishedUtc": "2026-11-26T21:02:22Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "6BCBG0qOPw0",
+      "title": "Golo de Dany Jean | Torreense 1-1 Celtic | Europa League 26/27",
+      "publishedUtc": "2026-11-26T21:00:47Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "RFS7Z4V5xG8",
+      "title": "Autogolo de Javi Vasquez | Torreense 0-1 Celtic | Europa League 26/27",
+      "publishedUtc": "2026-11-26T20:58:13Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "jZPHeo3UPN0",
+      "title": "Golo de Fran Navarro | SC Braga 2-0 KuPS | Conference League 26/27",
+      "publishedUtc": "2026-11-26T20:54:18Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "OUjtiVZS6Ww",
+      "title": "Golo de Pau Victor | SC Braga 1-0 KuPS | Conference League 26/27",
+      "publishedUtc": "2026-11-26T20:52:47Z",
       "channel": "DAZN Portugal"
     },
     {
@@ -390,10 +438,64 @@
       "channel": "DAZN Portugal"
     },
     {
+      "id": "_YemOKWhx_M",
+      "title": "Resumo | Slavia Praga 0-1 Villarreal | Champions League 26/27",
+      "publishedUtc": "2026-11-25T20:17:59Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "3DHd2kKw47Y",
+      "title": "Golo de Hermoso | PSG 0-1 Roma | Champions League 26/27",
+      "publishedUtc": "2026-11-25T20:15:20Z",
+      "channel": "DAZN Portugal"
+    },
+    {
       "id": "i21tuQcunpg",
       "title": "MONZA FIRE THROUGH 🔥 | MONZA-FIORENTINA CINEMATIC HIGHLIGHTS | Serie A 2026/27",
       "publishedUtc": "2026-11-25T20:00:23Z",
       "channel": "Serie A"
+    },
+    {
+      "id": "hVpHGkEwHLo",
+      "title": "Resumo | Sabah 1-4 Barcelona | Champions League 26/27",
+      "publishedUtc": "2026-11-25T19:44:49Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "D2FLTiZmzWI",
+      "title": "Golo de Joy-Lance Mickels | Sabah 1-4 Barcelona | Champions League 26/27",
+      "publishedUtc": "2026-11-25T19:21:57Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "mI2bF1aC3Fc",
+      "title": "A caótica estreia de Pochettino e a antevisão do Arsenal x Man. City",
+      "publishedUtc": "2026-11-25T19:17:30Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "eEI1dWYdrRs",
+      "title": "Golo de Gabriel Jesus | Sabah 0-4 Barcelona | Champions League 26/27",
+      "publishedUtc": "2026-11-25T19:12:10Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "YGmc1yGhgDc",
+      "title": "Golo de Adeyemi | Sabah 0-3 Barcelona | Champions League 26/27",
+      "publishedUtc": "2026-11-25T19:05:35Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "5U_kXxnClvQ",
+      "title": "Golo de Gordon | Sabah 0-2 Barcelona | Champions League 26/27",
+      "publishedUtc": "2026-11-25T19:04:14Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "tuRbyD89l8A",
+      "title": "Golo de Gordon | Sabah 0-1 Barcelona | Champions League 26/27",
+      "publishedUtc": "2026-11-25T18:27:02Z",
+      "channel": "DAZN Portugal"
     },
     {
       "id": "iUPqTVlj27M",
@@ -549,6 +651,36 @@
       "id": "6rEXV-G0Cck",
       "title": "Golo de Mbappé | Real Madrid 3-1 PSV | Champions League 26/27",
       "publishedUtc": "2026-11-24T21:29:46Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "JQNr4dTL0WI",
+      "title": "Golo de Bellingham | Real Madrid 2-1 PSV | Champions League 26/27",
+      "publishedUtc": "2026-11-24T21:28:26Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "eOycJaIhvvk",
+      "title": "Golo de Beier | Arsenal 1-1 Dortmund | Champions League 26/27",
+      "publishedUtc": "2026-11-24T21:23:40Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "zd6FxHVsZ5Y",
+      "title": "Golo de Valverde | Real Madrid 1-1 PSV | Champions League 26/27",
+      "publishedUtc": "2026-11-24T21:19:50Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "8PM8n9raZTw",
+      "title": "DAZN F1 Debrief - Max: destruidor de autoestimas",
+      "publishedUtc": "2026-11-24T21:00:05Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "zB-NB3yjAi4",
+      "title": "Golo de Perisic | Real Madrid 0-1 PSV | Champions League 26/27",
+      "publishedUtc": "2026-11-24T20:42:06Z",
       "channel": "DAZN Portugal"
     },
     {
