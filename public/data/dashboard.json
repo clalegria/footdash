@@ -10353,6 +10353,7 @@
     },
     {
       "competitionId": "libertadores",
+      "group": "Group A",
       "position": 1,
       "teamId": "flamengo",
       "played": 6,
@@ -10369,11 +10370,11 @@
         "D",
         "D",
         "D"
-      ],
-      "group": "Group A"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group A",
       "position": 2,
       "teamId": "estudiantes-de-la-plata",
       "played": 6,
@@ -10390,11 +10391,11 @@
         "W",
         "D",
         "D"
-      ],
-      "group": "Group A"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group A",
       "position": 3,
       "teamId": "independiente-medellin",
       "played": 6,
@@ -10411,11 +10412,11 @@
         "L",
         "W",
         "L"
-      ],
-      "group": "Group A"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group A",
       "position": 4,
       "teamId": "cusco-fc",
       "played": 6,
@@ -10432,11 +10433,11 @@
         "D",
         "L",
         "L"
-      ],
-      "group": "Group A"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group B",
       "position": 1,
       "teamId": "coquimbo-unido",
       "played": 6,
@@ -10453,11 +10454,11 @@
         "L",
         "D",
         "D"
-      ],
-      "group": "Group B"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group B",
       "position": 2,
       "teamId": "deportes-tolima",
       "played": 6,
@@ -10474,11 +10475,11 @@
         "D",
         "L",
         "L"
-      ],
-      "group": "Group B"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group B",
       "position": 3,
       "teamId": "nacional",
       "played": 6,
@@ -10495,11 +10496,11 @@
         "L",
         "D",
         "W"
-      ],
-      "group": "Group B"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group B",
       "position": 4,
       "teamId": "universitario",
       "played": 6,
@@ -10516,11 +10517,11 @@
         "L",
         "D",
         "D"
-      ],
-      "group": "Group B"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group C",
       "position": 1,
       "teamId": "independiente-rivadavia",
       "played": 6,
@@ -10537,11 +10538,11 @@
         "W",
         "D",
         "D"
-      ],
-      "group": "Group C"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group C",
       "position": 2,
       "teamId": "fluminense",
       "played": 6,
@@ -10558,11 +10559,11 @@
         "L",
         "L",
         "W"
-      ],
-      "group": "Group C"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group C",
       "position": 3,
       "teamId": "bolivar",
       "played": 6,
@@ -10579,11 +10580,11 @@
         "D",
         "L",
         "L"
-      ],
-      "group": "Group C"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group C",
       "position": 4,
       "teamId": "deportivo-la-guaira",
       "played": 6,
@@ -10600,11 +10601,11 @@
         "D",
         "L",
         "L"
-      ],
-      "group": "Group C"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group D",
       "position": 1,
       "teamId": "universidad-catolica",
       "played": 6,
@@ -10621,11 +10622,11 @@
         "W",
         "D",
         "L"
-      ],
-      "group": "Group D"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group D",
       "position": 2,
       "teamId": "cruzeiro",
       "played": 6,
@@ -10642,11 +10643,11 @@
         "W",
         "D",
         "L"
-      ],
-      "group": "Group D"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group D",
       "position": 3,
       "teamId": "boca-juniors",
       "played": 6,
@@ -10663,11 +10664,11 @@
         "L",
         "D",
         "L"
-      ],
-      "group": "Group D"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group D",
       "position": 4,
       "teamId": "barcelona-sc",
       "played": 6,
@@ -10684,11 +10685,11 @@
         "W",
         "L",
         "L"
-      ],
-      "group": "Group D"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group E",
       "position": 1,
       "teamId": "corinthians",
       "played": 6,
@@ -10705,11 +10706,11 @@
         "W",
         "D",
         "L"
-      ],
-      "group": "Group E"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group E",
       "position": 2,
       "teamId": "platense",
       "played": 6,
@@ -10726,11 +10727,11 @@
         "D",
         "L",
         "W"
-      ],
-      "group": "Group E"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group E",
       "position": 3,
       "teamId": "independiente-santa-fe",
       "played": 6,
@@ -10747,11 +10748,11 @@
         "D",
         "W",
         "W"
-      ],
-      "group": "Group E"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group E",
       "position": 4,
       "teamId": "penarol",
       "played": 6,
@@ -10768,11 +10769,11 @@
         "D",
         "D",
         "L"
-      ],
-      "group": "Group E"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group F",
       "position": 1,
       "teamId": "cerro-porteno",
       "played": 6,
@@ -10789,11 +10790,11 @@
         "W",
         "D",
         "L"
-      ],
-      "group": "Group F"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group F",
       "position": 2,
       "teamId": "palmeiras",
       "played": 6,
@@ -10810,11 +10811,11 @@
         "L",
         "W",
         "L"
-      ],
-      "group": "Group F"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group F",
       "position": 3,
       "teamId": "sporting-cristal",
       "played": 6,
@@ -10831,11 +10832,11 @@
         "L",
         "L",
         "L"
-      ],
-      "group": "Group F"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group F",
       "position": 4,
       "teamId": "atletico-junior",
       "played": 6,
@@ -10852,11 +10853,11 @@
         "L",
         "W",
         "L"
-      ],
-      "group": "Group F"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group G",
       "position": 1,
       "teamId": "liga-de-quito",
       "played": 6,
@@ -10873,11 +10874,11 @@
         "D",
         "L",
         "W"
-      ],
-      "group": "Group G"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group G",
       "position": 2,
       "teamId": "mirassol",
       "played": 6,
@@ -10894,11 +10895,11 @@
         "L",
         "D",
         "D"
-      ],
-      "group": "Group G"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group G",
       "position": 3,
       "teamId": "lanus",
       "played": 6,
@@ -10915,11 +10916,11 @@
         "L",
         "L",
         "W"
-      ],
-      "group": "Group G"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group G",
       "position": 4,
       "teamId": "always-ready",
       "played": 6,
@@ -10936,11 +10937,11 @@
         "W",
         "L",
         "L"
-      ],
-      "group": "Group G"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group H",
       "position": 1,
       "teamId": "independiente-del-valle",
       "played": 6,
@@ -10957,11 +10958,11 @@
         "W",
         "L",
         "D"
-      ],
-      "group": "Group H"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group H",
       "position": 2,
       "teamId": "rosario-central",
       "played": 6,
@@ -10978,11 +10979,11 @@
         "L",
         "D",
         "L"
-      ],
-      "group": "Group H"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group H",
       "position": 3,
       "teamId": "ucv-fc",
       "played": 6,
@@ -10999,11 +11000,11 @@
         "W",
         "L",
         "W"
-      ],
-      "group": "Group H"
+      ]
     },
     {
       "competitionId": "libertadores",
+      "group": "Group H",
       "position": 4,
       "teamId": "libertad",
       "played": 6,
@@ -11020,8 +11021,7 @@
         "L",
         "L",
         "L"
-      ],
-      "group": "Group H"
+      ]
     }
   ],
   "matches": [
@@ -30379,15 +30379,6 @@
           "importance": 0,
           "source": "espn",
           "leg": 1,
-          "tvAbroad": [
-            {
-              "country": "us",
-              "channels": [
-                "beIn Sports"
-              ],
-              "confidence": "confirmed"
-            }
-          ],
           "score": {
             "home": 1,
             "away": 2
@@ -30415,7 +30406,16 @@
               "penalty": false
             }
           ],
-          "goalDetail": "scorers"
+          "goalDetail": "scorers",
+          "tvAbroad": [
+            {
+              "country": "us",
+              "channels": [
+                "beIn Sports"
+              ],
+              "confidence": "confirmed"
+            }
+          ]
         },
         {
           "id": "espn-401912523",
@@ -30433,6 +30433,12 @@
           "importance": 0,
           "source": "espn",
           "leg": 1,
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "goals": [],
+          "goalDetail": "scorers",
           "tvAbroad": [
             {
               "country": "us",
@@ -30441,13 +30447,7 @@
               ],
               "confidence": "confirmed"
             }
-          ],
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "goals": [],
-          "goalDetail": "scorers"
+          ]
         },
         {
           "id": "espn-401912520",
@@ -30466,15 +30466,6 @@
           "source": "espn",
           "leg": 2,
           "tieWinnerId": "palmeiras",
-          "tvAbroad": [
-            {
-              "country": "us",
-              "channels": [
-                "beIn Sports"
-              ],
-              "confidence": "confirmed"
-            }
-          ],
           "score": {
             "home": 0,
             "away": 1,
@@ -30492,7 +30483,16 @@
               "penalty": false
             }
           ],
-          "goalDetail": "scorers"
+          "goalDetail": "scorers",
+          "tvAbroad": [
+            {
+              "country": "us",
+              "channels": [
+                "beIn Sports"
+              ],
+              "confidence": "confirmed"
+            }
+          ]
         },
         {
           "id": "espn-401912521",
@@ -30511,15 +30511,6 @@
           "source": "espn",
           "leg": 2,
           "tieWinnerId": "estudiantes-de-la-plata",
-          "tvAbroad": [
-            {
-              "country": "us",
-              "channels": [
-                "beIn Sports"
-              ],
-              "confidence": "confirmed"
-            }
-          ],
           "score": {
             "home": 0,
             "away": 0,
@@ -30529,7 +30520,16 @@
             }
           },
           "goals": [],
-          "goalDetail": "scorers"
+          "goalDetail": "scorers",
+          "tvAbroad": [
+            {
+              "country": "us",
+              "channels": [
+                "beIn Sports"
+              ],
+              "confidence": "confirmed"
+            }
+          ]
         }
       ]
     },
