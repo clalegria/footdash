@@ -13,4 +13,6 @@ deleted; git keeps the history.
    real European and relegation places per season (ESPN standings entries may carry a
    zone note to derive them from). [dashboard](design/dashboard.md)
 5. **Calendar view and ICS feed**. [calendar-feed](design/calendar-feed.md)
-6. *(Optional)* more settings on `/settings` (teams done), season backfill for trends, extra leagues.
+6. **Live data without redeploys**: stop wasted deploys (build watch paths), then the
+   snapshot in R2 so data updates never redeploy. [live-data](design/live-data.md)
+7. *(Optional)* more settings on `/settings` (teams done), season backfill for trends, extra leagues.
