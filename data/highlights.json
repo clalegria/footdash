@@ -1,53 +1,63 @@
 {
   "channels": [
     {
+      "name": "AFC Ajax",
+      "lastSuccessUtc": "2026-11-27T01:40:20.051Z",
+      "stale": false
+    },
+    {
+      "name": "beIN SPORTS Türkiye",
+      "lastSuccessUtc": "2026-11-27T01:40:20.051Z",
+      "stale": false
+    },
+    {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-11-27T01:30:36.159Z",
+      "lastSuccessUtc": "2026-11-27T01:40:20.051Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-11-27T01:30:36.159Z",
+      "lastSuccessUtc": "2026-11-27T01:40:20.051Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-11-27T01:30:36.159Z",
+      "lastSuccessUtc": "2026-11-27T01:40:20.051Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-11-27T01:30:36.159Z",
+      "lastSuccessUtc": "2026-11-27T01:40:20.051Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-11-27T01:30:36.159Z",
+      "lastSuccessUtc": "2026-11-27T01:40:20.051Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-11-27T01:30:36.159Z",
+      "lastSuccessUtc": "2026-11-27T01:40:20.051Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-11-27T01:30:36.159Z",
+      "lastSuccessUtc": "2026-11-27T01:40:20.051Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-11-27T01:30:36.159Z",
+      "lastSuccessUtc": "2026-11-27T01:40:20.051Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-11-27T01:30:36.159Z",
+      "lastSuccessUtc": "2026-11-27T01:40:20.051Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-11-27T01:30:36.159Z",
+      "lastSuccessUtc": "2026-11-27T01:40:20.051Z",
       "stale": false
     }
   ],
@@ -87,6 +97,12 @@
       "title": "Resumo | Salzburg 2-0 Armenia | Europa League 26/27",
       "publishedUtc": "2026-11-26T23:01:41Z",
       "channel": "DAZN Portugal"
+    },
+    {
+      "id": "i_K4Y6I-Hgw",
+      "title": "Stunners from Bounida & Berghuis! 😍 | Highlights Ajax - FC Thun | UEFA Conference League",
+      "publishedUtc": "2026-11-26T23:00:24Z",
+      "channel": "AFC Ajax"
     },
     {
       "id": "B55WiUXyZ4w",
@@ -221,6 +237,12 @@
       "channel": "Sport TV"
     },
     {
+      "id": "lwjN_fJl9Cs",
+      "title": "Kia Seltos İncelemesi | beIN GARAJ",
+      "publishedUtc": "2026-11-26T19:00:26Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
       "id": "7gTMaMbWqdE",
       "title": "Golo C. Kabongo: Viktoria Plzen (4)-0 Benfica - UEFA Europa League 2026/27 | sport tv",
       "publishedUtc": "2026-11-26T18:59:27Z",
@@ -245,10 +267,22 @@
       "channel": "Sport TV"
     },
     {
+      "id": "kPavj9F-X7o",
+      "title": "Trendyol Süper Lig'de 12. Haftanın Bütün Golleri | 2026/27",
+      "publishedUtc": "2026-11-26T17:45:07Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
       "id": "U_w4EfTojGc",
       "title": "Is It Time To Remove Erling Haaland From Your Team | FPL Podcast 2026/27",
       "publishedUtc": "2026-11-26T17:21:01Z",
       "channel": "Premier League"
+    },
+    {
+      "id": "aqf0sg52WXY",
+      "title": "Başakşehir - Çorum FK | 12. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "publishedUtc": "2026-11-26T17:15:17Z",
+      "channel": "beIN SPORTS Türkiye"
     },
     {
       "id": "fpd0PEZoLsU",
@@ -257,10 +291,28 @@
       "channel": "Serie A"
     },
     {
+      "id": "K2WLnhU7NCI",
+      "title": "Soğanlı, Ergene Misinli Ve Dursunbey Balat Spor Kulübü'ne konuk olduk! | beIN SQUAD 2026-2027 #3",
+      "publishedUtc": "2026-11-26T17:00:24Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "C8Yf2mjXeCM",
+      "title": "Geçmişten Günümüze Göztepe - Trabzonspor Maçlarının Golleri | Trendyol Süper Lig",
+      "publishedUtc": "2026-11-26T16:45:37Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
       "id": "Zap6yxpCxx0",
       "title": "LASSINE SINAYOKO : LES SECRETS DE SON JEU DÉCRYPTÉS !",
       "publishedUtc": "2026-11-26T16:00:13Z",
       "channel": "Ligue 1"
+    },
+    {
+      "id": "SrmtbVl5bYI",
+      "title": "Geçmişten Günümüze Beşiktaş - Galatasaray Maçlarının Golleri | Trendyol Süper Lig",
+      "publishedUtc": "2026-11-26T15:30:25Z",
+      "channel": "beIN SPORTS Türkiye"
     },
     {
       "id": "KYvnZWQkO00",
@@ -269,10 +321,28 @@
       "channel": "Sport TV"
     },
     {
+      "id": "WmOUFF9XqaQ",
+      "title": "Kadro Tercihi | Beşiktaş vs Galatasaray: Tercihin Hangi Futbolcu? | Trendyol Süper Lig",
+      "publishedUtc": "2026-11-26T15:00:02Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "jS4OoRruKxc",
+      "title": "Galatasaray'ın Beşiktaş'a Attığı En Güzel 10 Gol | Trendyol Süper Lig",
+      "publishedUtc": "2026-11-26T14:11:24Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
       "id": "uJUN2WCrxuU",
       "title": "EVERY Champions League Goal From Matchday 5 | Highlights",
       "publishedUtc": "2026-11-26T14:10:25Z",
       "channel": "UEFA"
+    },
+    {
+      "id": "mWByiSvHWIw",
+      "title": "Beşiktaş'ın Galatasaray'a Attığı En Güzel 10 Gol | Trendyol Süper Lig",
+      "publishedUtc": "2026-11-26T14:09:18Z",
+      "channel": "beIN SPORTS Türkiye"
     },
     {
       "id": "BYmTEhHddIM",
@@ -293,6 +363,12 @@
       "channel": "Sport TV"
     },
     {
+      "id": "uMOIENhGdiA",
+      "title": "Verstappen-Russell Kapışması, Ferrari’de İç Savaş, McLaren’in Stratejisi | Grid Talk #21",
+      "publishedUtc": "2026-11-26T12:07:04Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
       "id": "QBGHJoQCZvQ",
       "title": "How A Winless Team Won FIVE In A Row!",
       "publishedUtc": "2026-11-26T11:01:02Z",
@@ -309,6 +385,12 @@
       "title": "INTER-GENOA 2-0 | CLASSIC HIGHLIGHTS SERIE A 2025/26",
       "publishedUtc": "2026-11-26T10:00:20Z",
       "channel": "Serie A"
+    },
+    {
+      "id": "sYa31RHftvo",
+      "title": "Taraftar Bu Hafta Konyaspor - Beşiktaş Maçında | Taraftar 2026/2027 #17",
+      "publishedUtc": "2026-11-26T09:19:25Z",
+      "channel": "beIN SPORTS Türkiye"
     },
     {
       "id": "dMJT6UkMw6A",
@@ -509,6 +591,12 @@
       "channel": "Serie A"
     },
     {
+      "id": "oTIG7YPVuRg",
+      "title": "Trabzonspor - Eyüpspor | 12. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "publishedUtc": "2026-11-25T18:00:07Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
       "id": "fA9pUUc38ys",
       "title": "¿Cómo juega el nuevo VALENCIA CF de Javier AGUIRRE?",
       "publishedUtc": "2026-11-25T17:00:15Z",
@@ -521,10 +609,22 @@
       "channel": "Ligue 1"
     },
     {
+      "id": "FgVyuPI3rRI",
+      "title": "Konyaspor - Beşiktaş | 12. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "publishedUtc": "2026-11-25T15:00:27Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
       "id": "Gl5P70UfNlA",
       "title": "VARELA’s BACKHEEL!! GOAL OF THE SEASON?! 🤯 | Every Angle | Serie A Enilive 2026/27",
       "publishedUtc": "2026-11-25T15:00:27Z",
       "channel": "Serie A"
+    },
+    {
+      "id": "NEosopM1KQg",
+      "title": "Kasımpaşa - Alanyaspor | 12. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "publishedUtc": "2026-11-25T15:00:26Z",
+      "channel": "beIN SPORTS Türkiye"
     },
     {
       "id": "yI9E-PuCmOM",
@@ -533,10 +633,28 @@
       "channel": "Premier League"
     },
     {
+      "id": "9-douq84XVk",
+      "title": "A Milli Erkek Basketbol Takımımızın Başantrenörü Ergin Ataman Özel Röportajı",
+      "publishedUtc": "2026-11-25T14:45:15Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "rj1N7HqfZuk",
+      "title": "Ligue 1 McDonald's 11. Haftanın Bütün Golleri | 2026/27",
+      "publishedUtc": "2026-11-25T13:46:21Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
       "id": "MuXGpzIIsqo",
       "title": "Was This The BEST Bundesliga GAME of ALL TIME ⁉️😳 Borussia Dortmund 4-4 FC Schalke 04",
       "publishedUtc": "2026-11-25T13:00:36Z",
       "channel": "Bundesliga"
+    },
+    {
+      "id": "h4j-GovevYU",
+      "title": "Erzurumspor - Göztepe | 12. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "publishedUtc": "2026-11-25T12:00:14Z",
+      "channel": "beIN SPORTS Türkiye"
     },
     {
       "id": "vwG4oIQJxcM",
@@ -731,6 +849,12 @@
       "channel": "Serie A"
     },
     {
+      "id": "aIfx0Pe7_SQ",
+      "title": "Kocaelispor - Fenerbahçe | 12. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "publishedUtc": "2026-11-24T17:00:26Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
       "id": "PyqXaoZ05iQ",
       "title": "Jake YT VideosArs v Dor UCL   Previous Meets   Arsenal v B Dortmund   Nov 2026 Update UEEC 16x9 Dirt",
       "publishedUtc": "2026-11-24T17:00:24Z",
@@ -749,16 +873,46 @@
       "channel": "Serie A"
     },
     {
+      "id": "pv5i0FGY36I",
+      "title": "Trendyol 1. Lig'de 15. Haftanın Bütün Golleri | 2026/27",
+      "publishedUtc": "2026-11-24T16:10:18Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
       "id": "a_0cGzA1YBc",
       "title": "Loïs Openda se déguise pour surprendre un jeune supporter ! 🥸 | Ma Super Ligue 1- Saison2, épisode10",
       "publishedUtc": "2026-11-24T16:00:27Z",
       "channel": "Ligue 1"
     },
     {
+      "id": "Ba3M25iwUZ0",
+      "title": "Galatasaray - Samsunspor | 12. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "publishedUtc": "2026-11-24T15:02:22Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
       "id": "9l0XXOVjI-U",
       "title": "GREAT SCOTT! McTominay Delivers 🔥 | Every Angle | Serie A Enilive 2026/27",
       "publishedUtc": "2026-11-24T15:00:23Z",
       "channel": "Serie A"
+    },
+    {
+      "id": "sCBo4n6bR6Q",
+      "title": "Derbide Kazanan Beşiktaş Fuzul, Bahçeşehir Koleji Liderliğini Sürdürdü | Taktik Tahtası #9",
+      "publishedUtc": "2026-11-24T15:00:05Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "S2oMMA5TOhs",
+      "title": "Amed SF - Çaykur Rizespor | 12. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "publishedUtc": "2026-11-24T14:58:57Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "4rYashkGO-0",
+      "title": "Gençlerbirliği - Gazintep FK | 12. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "publishedUtc": "2026-11-24T14:56:23Z",
+      "channel": "beIN SPORTS Türkiye"
     },
     {
       "id": "kAi2LEKw_o4",
@@ -771,6 +925,12 @@
       "title": "INCREDIBLE Goals Scored During Matchday 5 In The Champions League!",
       "publishedUtc": "2026-11-24T13:00:23Z",
       "channel": "UEFA"
+    },
+    {
+      "id": "ZBxCMtTW0wA",
+      "title": "İngiltere Premier League'de 11. Haftanın Bütün Golleri | 2026/27",
+      "publishedUtc": "2026-11-24T12:56:37Z",
+      "channel": "beIN SPORTS Türkiye"
     },
     {
       "id": "iSP8OaatL14",
@@ -845,6 +1005,18 @@
       "channel": "Ligue 1"
     },
     {
+      "id": "ADkzkRIwYdQ",
+      "title": "Brentford - Everton | 11. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "publishedUtc": "2026-11-24T08:45:39Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "nPjLpFT0MNs",
+      "title": "Başakşehir - Çorum FK Maçının Tartışmalı Pozisyonları | Trio",
+      "publishedUtc": "2026-11-24T08:35:21Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
       "id": "HbRETDR-cYk",
       "title": "🔥 GOAL SERIE A | PIO ESPOSITO's First HAT-TRICK! | Goal Collection | Round 12 | Serie A 2026/27",
       "publishedUtc": "2026-11-24T07:00:27Z",
@@ -855,6 +1027,12 @@
       "title": "Fenomeno Varela Trascina il Monza | MONZA-FIORENTINA | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
       "publishedUtc": "2026-11-24T01:44:10Z",
       "channel": "Serie A"
+    },
+    {
+      "id": "2-NrP3xS8l0",
+      "title": "That assist from Levi Acheampong 😮‍💨 | Highlights Jong Ajax - Jong AZ | Keuken Kampioen Divisie",
+      "publishedUtc": "2026-11-23T22:59:32Z",
+      "channel": "AFC Ajax"
     },
     {
       "id": "W1XS5zSvtzs",
@@ -869,6 +1047,24 @@
       "channel": "LaLiga"
     },
     {
+      "id": "5hU3z0I5SHY",
+      "title": "Bodrum FK - Vanspor FK | 15. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
+      "publishedUtc": "2026-11-23T19:49:59Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "ZXC2a_lx4TM",
+      "title": "Başakşehir - Çorum FK  - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+      "publishedUtc": "2026-11-23T19:24:46Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "38pk1iJveWM",
+      "title": "Bertuğ Yıldırım'dan Hat-trick | Başakşehir - Çorum FK",
+      "publishedUtc": "2026-11-23T19:01:48Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
       "id": "dKApzqqa4ik",
       "title": "REFCAM Sevilla FC v Real Betis",
       "publishedUtc": "2026-11-23T17:06:34Z",
@@ -881,6 +1077,18 @@
       "channel": "Ligue 1"
     },
     {
+      "id": "MxnYWcB1p6U",
+      "title": "Wirtz Şov Yaptı, Zirvede Puan Kayıpları, GS-Aston Villa, Hull City | Premier Express 2026/27 #11",
+      "publishedUtc": "2026-11-23T16:59:05Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "3kwjYDByOyQ",
+      "title": "Alcaraz, ATP Finalleri'nde Tarihe Geçti! Mert Alkaya'dan Kariyeri Ve Hedeflerine Dair Açıklamalar",
+      "publishedUtc": "2026-11-23T16:30:23Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
       "id": "jJqN2R8w0p4",
       "title": "PARMA-ROMA 1-5 | EXTENDED HIGHLIGHTS | SERIE A 2026/27",
       "publishedUtc": "2026-11-23T16:00:19Z",
@@ -891,6 +1099,12 @@
       "title": "MAXI SINTESI PARMA-ROMA 1-5 | EXTENDED HIGHLIGHTS | SERIE A ENILIVE 2026/27",
       "publishedUtc": "2026-11-23T16:00:04Z",
       "channel": "Serie A"
+    },
+    {
+      "id": "x0CQWVFofsg",
+      "title": "Galatasaray'ın Oyun Ezberi, Fenerbahçe'nin Yaratıcılık Problemi, Beşiktaş'ta Trossard'ın Yeni Görevi",
+      "publishedUtc": "2026-11-23T15:59:36Z",
+      "channel": "beIN SPORTS Türkiye"
     },
     {
       "id": "8Y0yo4amZ8s",
@@ -933,6 +1147,24 @@
       "title": "Resumo | MotoGP Portugal 2026",
       "publishedUtc": "2026-11-23T10:31:58Z",
       "channel": "Sport TV"
+    },
+    {
+      "id": "QUkvLBuVlZo",
+      "title": "Konyaspor - Beşiktaş | Trabzonspor - Eyüpspor Maçlarının Tartışmalı Pozisyonları | Trio",
+      "publishedUtc": "2026-11-23T09:28:34Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "rrq3HBWMSqI",
+      "title": "Marsilya - Le Mans | 11. Hafta MAÇ ÖZETİ | Ligue 1 McDonald's - 2026/2027",
+      "publishedUtc": "2026-11-23T09:24:57Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "zVlOw8cHGmk",
+      "title": "BIG win in Doetinchem! 👊 | Highlights De Graafschap Vrouwen - Ajax Vrouwen | Vrouwen Eredivisie",
+      "publishedUtc": "2026-11-23T09:00:35Z",
+      "channel": "AFC Ajax"
     },
     {
       "id": "KgnLPDco0PU",
@@ -1157,6 +1389,12 @@
       "channel": "Ligue 1"
     },
     {
+      "id": "1uwFhl5mAO0",
+      "title": "Three points secured in Amsterdam! ✅ | Highlights Ajax - ADO Den Haag | VriendenLoterij Eredivisie",
+      "publishedUtc": "2026-11-22T22:59:15Z",
+      "channel": "AFC Ajax"
+    },
+    {
       "id": "s1blwgqVDZc",
       "title": "Il Diavolo Domina A San Siro | MILAN-FROSINONE | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
       "publishedUtc": "2026-11-22T22:59:08Z",
@@ -1205,6 +1443,12 @@
       "channel": "Premier League"
     },
     {
+      "id": "2nashWp86kY",
+      "title": "ÖZET | Beşiktaş Fuzul - Fenerbahçe Tarfin | Türkiye Sigorta Basketbol Süper Ligi",
+      "publishedUtc": "2026-11-22T20:50:24Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
       "id": "q5jtg5semBI",
       "title": "Resumo: Estrela Amadora 1-0 Portimonense - Taça de Portugal | sport tv",
       "publishedUtc": "2026-11-22T20:15:40Z",
@@ -1241,10 +1485,28 @@
       "channel": "LaLiga"
     },
     {
+      "id": "hjdM8BLf8aw",
+      "title": "Liverpool - Manchester United | 11. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "publishedUtc": "2026-11-22T19:14:06Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
       "id": "VOt39j8oo8A",
       "title": "Resumo | Werder Bremen 4-0 Hamburger SV | Bundesliga 26/27",
       "publishedUtc": "2026-11-22T18:51:59Z",
       "channel": "DAZN Portugal"
+    },
+    {
+      "id": "KE_f5J-1I7M",
+      "title": "Trabzonspor - Eyüpspor Maç Sonu Teknik Direktör Mustafa Dalcı'nın Açıklamaları",
+      "publishedUtc": "2026-11-22T18:51:22Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "CILof8r3aI0",
+      "title": "Trabzonspor - Eyüpspor Maç Sonu Teknik Direktör Thomas Reis'in Açıklamaları",
+      "publishedUtc": "2026-11-22T18:49:48Z",
+      "channel": "beIN SPORTS Türkiye"
     },
     {
       "id": "AQEA8anG-5k",
@@ -1265,6 +1527,12 @@
       "channel": "Bundesliga"
     },
     {
+      "id": "r3KqJcyj_gI",
+      "title": "Lorient - Rennes | 11. Hafta MAÇ ÖZETİ | Ligue 1 McDonald's - 2026/2027",
+      "publishedUtc": "2026-11-22T18:35:31Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
       "id": "87qkwTzF9NU",
       "title": "Resumo | Liverpool 4-0 Man United | Premier League 26/27",
       "publishedUtc": "2026-11-22T18:34:38Z",
@@ -1277,10 +1545,34 @@
       "channel": "DAZN Portugal"
     },
     {
+      "id": "q8b6kZ-VfZ8",
+      "title": "Bursaspor - Sivasspor | 15. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
+      "publishedUtc": "2026-11-22T18:18:24Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "8vtrhYu86TM",
+      "title": "Trabzonspor - Eyüpspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+      "publishedUtc": "2026-11-22T18:15:17Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
       "id": "4GMOTPyqS9g",
       "title": "Golo de Rio Ngumoha | Liverpool 3-0 Man United | Premier League 26/27",
       "publishedUtc": "2026-11-22T18:08:17Z",
       "channel": "DAZN Portugal"
+    },
+    {
+      "id": "QfiT2BsZ-W0",
+      "title": "Ozan Tufan'dan Harika Kafa Golü! | Trabzonspor - Eyüpspor",
+      "publishedUtc": "2026-11-22T17:51:13Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "4goG8ZCqSlg",
+      "title": "ÖZET | Galatasaray MCT Technic - Aliağa Petkimspor | Türkiye Sigorta Basketbol Süper Ligi",
+      "publishedUtc": "2026-11-22T17:44:10Z",
+      "channel": "beIN SPORTS Türkiye"
     },
     {
       "id": "eba6SwiJn8c",
@@ -1293,6 +1585,12 @@
       "title": "R. RACING CLUB 3 - 2 REAL SOCIEDAD | RESUMEN LALIGA EA SPORTS",
       "publishedUtc": "2026-11-22T17:23:41Z",
       "channel": "LaLiga"
+    },
+    {
+      "id": "7JqoSimzbSU",
+      "title": "Hull City - Brighton | 11. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "publishedUtc": "2026-11-22T17:07:41Z",
+      "channel": "beIN SPORTS Türkiye"
     },
     {
       "id": "tAgMwaMOKnk",
@@ -1325,6 +1623,12 @@
       "channel": "Bundesliga"
     },
     {
+      "id": "Q2eV0bFRagI",
+      "title": "Paris FC - Angers | 11. Hafta MAÇ ÖZETİ | Ligue 1 McDonald's - 2026/2027",
+      "publishedUtc": "2026-11-22T16:35:50Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
       "id": "gsfWRdtDexM",
       "title": "Resumo | Hull City 2-0 Brighton | Premier League 26/27",
       "publishedUtc": "2026-11-22T16:26:05Z",
@@ -1337,16 +1641,76 @@
       "channel": "Sport TV"
     },
     {
+      "id": "m3NUspzGprc",
+      "title": "Konyaspor - Beşiktaş Maç Sonu Teknik Direktör Vincenzo Italiano'nun Açıklamaları",
+      "publishedUtc": "2026-11-22T15:52:34Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "n0UPD9RJeWo",
+      "title": "Konyaspor - Beşiktaş Maç Sonu Teknik Direktör İlhan Palut'un Açıklamaları",
+      "publishedUtc": "2026-11-22T15:51:14Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
       "id": "KQGPCgRfohs",
       "title": "Resumo | Barcelona 3-2 Villarreal | LALIGA 26/27",
       "publishedUtc": "2026-11-22T15:48:57Z",
       "channel": "DAZN Portugal"
     },
     {
+      "id": "MdKVf1CjC5E",
+      "title": "ÖZET | Trabzonspor - Anadolu Efes | Türkiye Sigorta Basketbol Süper Ligi",
+      "publishedUtc": "2026-11-22T15:45:17Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "sqcfFd7nbOk",
+      "title": "Kasımpaşa - Alanyaspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+      "publishedUtc": "2026-11-22T15:39:18Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "JAELvhWqpZY",
+      "title": "Konyaspor - Beşiktaş - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+      "publishedUtc": "2026-11-22T15:37:39Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "eIAVeBcHZiE",
+      "title": "Esenler Erokspor - Antalyaspor | 15. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
+      "publishedUtc": "2026-11-22T15:31:29Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "q-uQ8KPPvkE",
+      "title": "Manisa FK - Pendikspor | 15. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
+      "publishedUtc": "2026-11-22T15:31:26Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
       "id": "Ngrd58fZSVA",
       "title": "FC BARCELONA 3 - 2 VILLARREAL CF | RESUMEN LALIGA EA SPORTS",
       "publishedUtc": "2026-11-22T15:13:10Z",
       "channel": "LaLiga"
+    },
+    {
+      "id": "jEb2w0YJ0QU",
+      "title": "⚫⚪ Leandro Trossard, enfes bir vuruşla golü buluyor! | Konyaspor - Beşiktaş",
+      "publishedUtc": "2026-11-22T14:54:30Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "rtFSk9hGmXg",
+      "title": "🟢⚪ Jean-Luc Dompe'nin muazzam şutu ağlarla buluşuyor! | Konyaspor - Beşiktaş",
+      "publishedUtc": "2026-11-22T14:54:28Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "HzdzOAiQsTs",
+      "title": "Dusan Vlahovic, kaleden başlayan hücumu zor bir vuruş ile golle bitiriyor! | Konyaspor - Beşiktaş",
+      "publishedUtc": "2026-11-22T14:54:26Z",
+      "channel": "beIN SPORTS Türkiye"
     },
     {
       "id": "-R4_XXvNWPw",
@@ -1365,6 +1729,24 @@
       "title": "Golo de Gerard Martin | Barcelona 1-2 Villarreal | LALIGA 26/27",
       "publishedUtc": "2026-11-22T14:44:00Z",
       "channel": "DAZN Portugal"
+    },
+    {
+      "id": "tkDlEqIk1Ic",
+      "title": "Erzurumspor FK - Göztepe - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+      "publishedUtc": "2026-11-22T14:41:51Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "9doJuxKL7RE",
+      "title": "Batman Petrolspor - Muğlaspor | 15. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
+      "publishedUtc": "2026-11-22T14:39:43Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "rjorCVX8NNQ",
+      "title": "ÖZET | Glint Çayırova Belediyespor - Esenler Erokspor | Türkiye Sigorta Basketbol Süper Ligi",
+      "publishedUtc": "2026-11-22T14:37:59Z",
+      "channel": "beIN SPORTS Türkiye"
     },
     {
       "id": "qSa3PFh2Q24",
@@ -1389,6 +1771,42 @@
       "title": "QUEM É O PRO? com André Martins e Diogo Viana | sport tv",
       "publishedUtc": "2026-11-22T11:02:24Z",
       "channel": "Sport TV"
+    },
+    {
+      "id": "D4mNqFVBq20",
+      "title": "Lens - Toulouse | 11. Hafta MAÇ ÖZETİ | Ligue 1 McDonald's - 2026/2027",
+      "publishedUtc": "2026-11-22T10:31:10Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "jKVyjJu6TyI",
+      "title": "Strasbourg - Brest | 11. Hafta MAÇ ÖZETİ | Ligue 1 McDonald's - 2026/2027",
+      "publishedUtc": "2026-11-22T10:26:34Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "LsG7BNJgRmI",
+      "title": "Monaco - Auxerre | 11. Hafta MAÇ ÖZETİ | Ligue 1 McDonald's - 2026/2027",
+      "publishedUtc": "2026-11-22T10:24:24Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "1xVakoWPGR4",
+      "title": "Lille - Lyon | 11. Hafta MAÇ ÖZETİ | Ligue 1 McDonald's - 2026/2027",
+      "publishedUtc": "2026-11-22T10:19:20Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "5YTNU6tsenU",
+      "title": "Galatasaray - Samsunspor | Kocaelispor - Fenerbahçe Maçlarının Tartışmalı Pozisyonları | Trio",
+      "publishedUtc": "2026-11-22T09:47:40Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "hzbADqLBH00",
+      "title": "Sezonun En İyi Yarışı! | Formula 1 Las Vegas GP 2026 Yarış Özeti",
+      "publishedUtc": "2026-11-22T09:13:35Z",
+      "channel": "beIN SPORTS Türkiye"
     },
     {
       "id": "YvOZHTeUowU",
@@ -1499,6 +1917,12 @@
       "channel": "Sport TV"
     },
     {
+      "id": "HgkD3JzP6Hs",
+      "title": "Diego Pugno & Emre Ünüvar ⚽️ | Highlights FC Volendam - Jong Ajax | Keuken Kampioen Divisie",
+      "publishedUtc": "2026-11-21T22:59:37Z",
+      "channel": "AFC Ajax"
+    },
+    {
       "id": "fqd9Nn8oXkk",
       "title": "MALEN CALA IL POKER! | PARMA-ROMA | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
       "publishedUtc": "2026-11-21T22:59:10Z",
@@ -1547,6 +1971,12 @@
       "channel": "DAZN Portugal"
     },
     {
+      "id": "US5RAplFjlk",
+      "title": "ÖZET | Bursaspor - Pizzabulls Bordo Bandırma | Türkiye Sigorta Basketbol Süper Ligi",
+      "publishedUtc": "2026-11-21T20:53:12Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
       "id": "2curBOQ8Las",
       "title": "Taça de Portugal (4ª Eliminatória) | Sporting 4-0 UD da Serra: Flash Interview Pedro Emanuel",
       "publishedUtc": "2026-11-21T20:50:47Z",
@@ -1575,6 +2005,18 @@
       "title": "Resumo: Sporting 4-0 UD da Serra - Taça de Portugal | sport tv",
       "publishedUtc": "2026-11-21T20:49:36Z",
       "channel": "Sport TV"
+    },
+    {
+      "id": "62jhXo_3cug",
+      "title": "Newcastle United - Arsenal | 11. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "publishedUtc": "2026-11-21T20:22:55Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "wFwlDgwuTLw",
+      "title": "Bournemouth - Nottingham Forest | 11. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "publishedUtc": "2026-11-21T20:17:37Z",
+      "channel": "beIN SPORTS Türkiye"
     },
     {
       "id": "hztMyA7SY9k",
@@ -1619,6 +2061,12 @@
       "channel": "LaLiga"
     },
     {
+      "id": "QWvyW9fXz6A",
+      "title": "Coventry - Crystal Palace | 11. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "publishedUtc": "2026-11-21T19:38:40Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
       "id": "e0EPYGwXEZw",
       "title": "Golo de Harvey Barnes | Newcastle 1-1 Arsenal | Premier League 26/27",
       "publishedUtc": "2026-11-21T19:38:14Z",
@@ -1631,10 +2079,40 @@
       "channel": "Serie A"
     },
     {
+      "id": "U3nZUU97sOM",
+      "title": "Nice - Paris Saint-Germain | 11. Hafta MAÇ ÖZETİ | Ligue 1 McDonald's - 2026/2027",
+      "publishedUtc": "2026-11-21T19:04:25Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "7iPIjB1bBO8",
+      "title": "Kocaelispor - Fenerbahçe Maç Sonu Teknik Direktör Selçuk İnan'ın Açıklamaları",
+      "publishedUtc": "2026-11-21T18:49:28Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "IrN6sGPPc3k",
+      "title": "Kocaelispor - Fenerbahçe Maç Sonu Teknik Direktör Emre Belözoğlu'nun Açıklamaları",
+      "publishedUtc": "2026-11-21T18:47:56Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "DWd0gOXtnQ8",
+      "title": "Fatih Karagümrük - Boluspor | 15. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
+      "publishedUtc": "2026-11-21T18:39:45Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
       "id": "6tTZL08AVrw",
       "title": "Resumo | Frankfurt 1-0 Hoffenheim | Bundesliga 26/27",
       "publishedUtc": "2026-11-21T18:32:42Z",
       "channel": "DAZN Portugal"
+    },
+    {
+      "id": "Rt-0VTbWzUo",
+      "title": "Kocaelispor - Fenerbahçe - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+      "publishedUtc": "2026-11-21T18:29:27Z",
+      "channel": "beIN SPORTS Türkiye"
     },
     {
       "id": "3QZNfY35Qjw",
@@ -1649,16 +2127,40 @@
       "channel": "DAZN Portugal"
     },
     {
+      "id": "0ekO6w1tksY",
+      "title": "Mason Greenwood'dan Beraberliği Getiren Kafa Golü! | Kocaelispor - Fenerbahçe | Trendyol Süper Lig",
+      "publishedUtc": "2026-11-21T18:03:29Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "fW3N_PUvJyo",
+      "title": "Matej Maglica, Sert Vuruşla Ağları Havalandırıyor! | Kocaelispor - Fenerbahçe | Trendyol Süper Lig",
+      "publishedUtc": "2026-11-21T18:02:04Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
       "id": "tzR2pe3V51s",
       "title": "Resumo | Aston Villa 0-0 Sunderland | Premier League 26/27",
       "publishedUtc": "2026-11-21T17:51:08Z",
       "channel": "DAZN Portugal"
     },
     {
+      "id": "M2ouEnFCep0",
+      "title": "ÖZET | Bahçeşehir Koleji - Biotekno Körfez Basket | Türkiye Sigorta Basketbol Süper Ligi",
+      "publishedUtc": "2026-11-21T17:48:51Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
       "id": "Jvqv6rmnUo8",
       "title": "Resumo | Tottenham 2-0 Ipwitch | Premier League 26/27",
       "publishedUtc": "2026-11-21T17:44:16Z",
       "channel": "DAZN Portugal"
+    },
+    {
+      "id": "Lolsd7DI2t8",
+      "title": "Tottenham - Ipswich Town | 11. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "publishedUtc": "2026-11-21T17:42:57Z",
+      "channel": "beIN SPORTS Türkiye"
     },
     {
       "id": "WLjr5X6L4rs",
@@ -1673,10 +2175,22 @@
       "channel": "DAZN Portugal"
     },
     {
+      "id": "HvvlkgcMF8k",
+      "title": "Chelsea - Leeds United | 11. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "publishedUtc": "2026-11-21T17:29:21Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
       "id": "AFtt31mdI68",
       "title": "RAYO VALLECANO 0 - 1 VALENCIA CF | RESUMEN LALIGA EA SPORTS",
       "publishedUtc": "2026-11-21T17:24:59Z",
       "channel": "LaLiga"
+    },
+    {
+      "id": "RCbHHpsNctY",
+      "title": "Aston Villa - Sunderland | 11. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "publishedUtc": "2026-11-21T17:17:59Z",
+      "channel": "beIN SPORTS Türkiye"
     },
     {
       "id": "Q6nFh3GTRdg",
@@ -1691,10 +2205,40 @@
       "channel": "Serie A"
     },
     {
+      "id": "uiVRb9gnKTY",
+      "title": "Fenerbahçe'de Lukaku'nun İptal Edilen Golü! | Kocaelispor - Fenerbahçe | Trendyol Süper Lig",
+      "publishedUtc": "2026-11-21T16:50:25Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
       "id": "I9zCBwd5ywU",
       "title": "(N)MATCHWINNER NMECHA! | BORUSSIA M'GLADBACH - BORUSSIA DORTMUND | Highlights | MD 10 – Bundesliga",
       "publishedUtc": "2026-11-21T16:38:48Z",
       "channel": "Bundesliga"
+    },
+    {
+      "id": "9TS-OSwNU_Y",
+      "title": "Galatasaray - Samsunspor Maç Sonu Teknik Direktör Nenad Bjelica'nın Açıklamaları",
+      "publishedUtc": "2026-11-21T16:06:52Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "HNCJM8LK6QU",
+      "title": "Galatasaray - Samsunspor Maç Sonu Yardımcı Antrenör İrfan Saraloğlu'nun Açıklamaları",
+      "publishedUtc": "2026-11-21T16:02:45Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "rztlFsRSb_8",
+      "title": "ÖZET | Türk Telekom - TOFAŞ | Türkiye Sigorta Basketbol Süper Ligi",
+      "publishedUtc": "2026-11-21T15:55:40Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "dg9Ez1WenDY",
+      "title": "Kayserispor - Sarıyer | 15. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
+      "publishedUtc": "2026-11-21T15:51:49Z",
+      "channel": "beIN SPORTS Türkiye"
     },
     {
       "id": "ocBBt0yhtAE",
@@ -1709,10 +2253,34 @@
       "channel": "DAZN Portugal"
     },
     {
+      "id": "CK058_bUGA4",
+      "title": "Amed SF - Çaykur Rizespor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+      "publishedUtc": "2026-11-21T15:30:37Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "2nTTdLj7L_4",
+      "title": "Galatasaray - Samsunspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+      "publishedUtc": "2026-11-21T15:26:48Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "rjlmpfNKzuw",
+      "title": "Okan Buruk'un Kırmızı Kart Gördüğü An! | Galatasaray - Samsunspor | Trendyol Süper Lig",
+      "publishedUtc": "2026-11-21T15:17:31Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
       "id": "IYM7UXWv3tE",
       "title": "DEPORTIVO ALAVÉS 3 - 1 RC DEPORTIVO | RESUMEN LALIGA EA SPORTS",
       "publishedUtc": "2026-11-21T15:09:02Z",
       "channel": "LaLiga"
+    },
+    {
+      "id": "oh3JMUJThk4",
+      "title": "Ali Sowe, Şık Paslaşmaları Golle Taçlandırıyor! | Amed SF - Çaykur Rizespor | Trendyol Süper Lig",
+      "publishedUtc": "2026-11-21T15:03:47Z",
+      "channel": "beIN SPORTS Türkiye"
     },
     {
       "id": "Cm3hbzDpsak",
@@ -1721,16 +2289,58 @@
       "channel": "UEFA"
     },
     {
+      "id": "Ylk4x4dnSsI",
+      "title": "Yunus Akgün'ün Aşırtma Golü! | Galatasaray - Samsunspor | Trendyol Süper Lig",
+      "publishedUtc": "2026-11-21T14:54:14Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "plhIp79WHKA",
+      "title": "Manchester City - Fulham | 11. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "publishedUtc": "2026-11-21T14:54:02Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "WJIO902S7q0",
+      "title": "Dominant display from Ajax Under-17s 🤩 | Highlights Ajax O17 - Feyenoord O17",
+      "publishedUtc": "2026-11-21T14:46:13Z",
+      "channel": "AFC Ajax"
+    },
+    {
       "id": "ogAYPDvgqIo",
       "title": "Resumo | Man City 1-1 Fullham | Premier League 26/27",
       "publishedUtc": "2026-11-21T14:34:36Z",
       "channel": "DAZN Portugal"
     },
     {
+      "id": "OBWFm2XraKs",
+      "title": "ÖZET | Karşıyaka - Yukatel Denizli Basket | Türkiye Sigorta Basketbol Süper Ligi",
+      "publishedUtc": "2026-11-21T14:20:42Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "APIxtC9R8jo",
+      "title": "İstanbulspor - Keçiörengücü | 15. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
+      "publishedUtc": "2026-11-21T14:10:57Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "BZ4cttEdq0Q",
+      "title": "Mardin 1969 Spor - Bandırmaspor | 15. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
+      "publishedUtc": "2026-11-21T14:02:27Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
       "id": "myQp3YPiBgQ",
       "title": "Golo de Anderson | Man City 1-1 Fulham | Premier League 26/27",
       "publishedUtc": "2026-11-21T13:59:10Z",
       "channel": "DAZN Portugal"
+    },
+    {
+      "id": "yXlVPEBNKi0",
+      "title": "Gençlerbirliği - Gaziantep FK - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+      "publishedUtc": "2026-11-21T13:56:32Z",
+      "channel": "beIN SPORTS Türkiye"
     },
     {
       "id": "mXTFZ_Yo-DY",
@@ -1749,6 +2359,18 @@
       "title": "Maguire's Late Heroics! | Liverpool v Manchester United 2025/26",
       "publishedUtc": "2026-11-21T10:01:04Z",
       "channel": "Premier League"
+    },
+    {
+      "id": "w-N2Eco6DlM",
+      "title": "Troyes - Le Havre | 11. Hafta MAÇ ÖZETİ | Ligue 1 McDonald's - 2026/2027",
+      "publishedUtc": "2026-11-21T08:09:53Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "IX0KHBdt0e0",
+      "title": "2026 Formula 1 Las Vegas Grand Prix Sıralama Turları Özeti",
+      "publishedUtc": "2026-11-21T08:06:08Z",
+      "channel": "beIN SPORTS Türkiye"
     },
     {
       "id": "yW7zuC45NfU",
@@ -1817,6 +2439,12 @@
       "channel": "DAZN Portugal"
     },
     {
+      "id": "9n6ncwxUv1A",
+      "title": "Iğdır FK - Ümraniyespor | 15. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
+      "publishedUtc": "2026-11-20T19:29:36Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
       "id": "kt1nYJm8WOI",
       "title": "CARLOS VICENS : L'INCROYABLE PARCOURS DU NOUVEAU COACH DE L'OL",
       "publishedUtc": "2026-11-20T19:27:55Z",
@@ -1839,6 +2467,12 @@
       "title": "Há contas a acertar 😂 - Jogo a Jogo | sport tv",
       "publishedUtc": "2026-11-20T17:34:26Z",
       "channel": "Sport TV"
+    },
+    {
+      "id": "9Xg1dChxMPU",
+      "title": "\"Where's the VAR!?\" 😤 | Abdalla & Ouazane in Know Your Teammates",
+      "publishedUtc": "2026-11-20T17:00:02Z",
+      "channel": "AFC Ajax"
     },
     {
       "id": "idxAm_toTx0",
@@ -1889,6 +2523,12 @@
       "channel": "Sport TV"
     },
     {
+      "id": "ijTrMOpi_20",
+      "title": "Renault Boreal İncelemesi | beIN GARAJ",
+      "publishedUtc": "2026-11-20T06:00:24Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
       "id": "i-NTzyO5OHE",
       "title": "How To Prepare For BUSY Few Weeks | FPL Podcast 2026/27",
       "publishedUtc": "2026-11-19T19:55:49Z",
@@ -1911,6 +2551,24 @@
       "title": "Mateus Fernandes Names Player He NEEDS in His Chemistry Squad",
       "publishedUtc": "2026-11-19T14:01:18Z",
       "channel": "Premier League"
+    },
+    {
+      "id": "kHoO28PganA",
+      "title": "Geçmişten Günümüze Konyaspor - Beşiktaş Maçlarının Golleri | Trendyol Süper Lig",
+      "publishedUtc": "2026-11-19T13:57:58Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "BHNc2I2C8_0",
+      "title": "Geçmişten Günümüze Galatasaray - Samsunspor Maçlarının Golleri | Trendyol Süper Lig",
+      "publishedUtc": "2026-11-19T13:54:47Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "gqTyAPFI-tQ",
+      "title": "Bursasporlu Amigo Ardiles, Gaziantep toplu taşımasında beIN CONNECT dönemi! | Taraftar 2026/2027 #16",
+      "publishedUtc": "2026-11-19T11:55:25Z",
+      "channel": "beIN SPORTS Türkiye"
     },
     {
       "id": "5JQltC3OGAg",
@@ -1937,10 +2595,28 @@
       "channel": "DAZN Portugal"
     },
     {
+      "id": "KQt2Ib4gYgA",
+      "title": "ALL UNSEEN FOOTAGE of the Legacy Match between Ajax and Barça Legends! ♾️",
+      "publishedUtc": "2026-11-18T17:30:06Z",
+      "channel": "AFC Ajax"
+    },
+    {
       "id": "3tkMYSnY280",
       "title": "TODOS LOS GOLES vistos desde la REFCAM",
       "publishedUtc": "2026-11-18T17:00:21Z",
       "channel": "LaLiga"
+    },
+    {
+      "id": "HzfL4aLHe1I",
+      "title": "Geçmişten Günümüze Trabzonspor - Eyüpspor Maçlarının Golleri | Trendyol Süper Lig",
+      "publishedUtc": "2026-11-18T13:47:17Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "Rx_U_8zV_C0",
+      "title": "Geçmişten Günümüze Kocaelispor - Fenerbahçe Maçlarının Golleri | Trendyol Süper Lig",
+      "publishedUtc": "2026-11-18T13:44:37Z",
+      "channel": "beIN SPORTS Türkiye"
     },
     {
       "id": "69ls1Q31Teo",
@@ -1979,6 +2655,12 @@
       "channel": "Bundesliga"
     },
     {
+      "id": "B9qzSXGPwI0",
+      "title": "Mic'd Up - Ryan Babel during Ajax vs. Barça Legends! 🧏‍♂️",
+      "publishedUtc": "2026-11-17T22:54:52Z",
+      "channel": "AFC Ajax"
+    },
+    {
       "id": "FuoH9KcnK7c",
       "title": "DAZN F1 - 2027 com luta nunca vista?",
       "publishedUtc": "2026-11-17T21:00:10Z",
@@ -2009,10 +2691,22 @@
       "channel": "LaLiga"
     },
     {
+      "id": "5iR9oFtmXlw",
+      "title": "Haftanın otomobili: Chery Tiggo 8 İncelemesi | beIN GARAJ",
+      "publishedUtc": "2026-11-17T12:15:25Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
       "id": "xmiZUO_xLU8",
       "title": "¡1 HORA del MEJOR FÚTBOL de CRISTIANO RONALDO!",
       "publishedUtc": "2026-11-17T11:00:25Z",
       "channel": "LaLiga"
+    },
+    {
+      "id": "AkLRI2lIdHA",
+      "title": "Haftanın otomobili: DS No8 İncelemesi | beIN GARAJ",
+      "publishedUtc": "2026-11-17T10:15:22Z",
+      "channel": "beIN SPORTS Türkiye"
     },
     {
       "id": "6tVRW4KgAA4",
@@ -2051,16 +2745,52 @@
       "channel": "Sport TV"
     },
     {
+      "id": "PArrRmGgTeo",
+      "title": "İngiliz Efsane Golcü Alan Shearer Röportajı",
+      "publishedUtc": "2026-11-16T16:23:37Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "EkBRbOcw7Zo",
+      "title": "WTA Finalleri'nde Neler Yaşandı? Sabalenka'nın Düşüşü, ATP Finalleri Başladı | beIN Tenis",
+      "publishedUtc": "2026-11-16T16:15:05Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "QfCfJX9SGuU",
+      "title": "Four goals for Ajax O16 🙌 | Highlights Ajax O16 - ADO Den Haag O16",
+      "publishedUtc": "2026-11-16T14:29:44Z",
+      "channel": "AFC Ajax"
+    },
+    {
+      "id": "bhLCra7cNW0",
+      "title": "Derbide Kazanan Fenerbahçe Tarfin, Lider Bahçeşehir Koleji, Aliağa Petkimspor | Taktik Tahtası #8",
+      "publishedUtc": "2026-11-16T14:03:23Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
       "id": "BrNI_ZmSk7c",
       "title": "Scottish Football Round-Up | 16th Nov 2026 | William Hill SPFL",
       "publishedUtc": "2026-11-16T12:00:26Z",
       "channel": "SPFL"
     },
     {
+      "id": "2YGn2mRJVj4",
+      "title": "Haftanın otomobili: Toyota Hilux İncelemesi | beIN GARAJ",
+      "publishedUtc": "2026-11-16T12:00:04Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
       "id": "aMuoywySLOQ",
       "title": "Lo MEJOR de GRIMALDO en LALIGA EA SPORTS 🏌️‍♂️",
       "publishedUtc": "2026-11-16T11:00:03Z",
       "channel": "LaLiga"
+    },
+    {
+      "id": "3SF0DE3bPdo",
+      "title": "Haftanın otomobili: Chery TIGGO 7 İncelemesi | beIN GARAJ",
+      "publishedUtc": "2026-11-16T10:15:05Z",
+      "channel": "beIN SPORTS Türkiye"
     },
     {
       "id": "Fw2PjtGKfFc",
@@ -2081,10 +2811,34 @@
       "channel": "DAZN Portugal"
     },
     {
+      "id": "sHGv7i6U6q8",
+      "title": "Highlights AZ Vrouwen - Ajax Vrouwen | Vrouwen Eredivisie",
+      "publishedUtc": "2026-11-15T22:59:13Z",
+      "channel": "AFC Ajax"
+    },
+    {
       "id": "sfh9WRt1Tqo",
       "title": "Resumo: Leixões 2-0 Chaves - Liga Portugal Meu Super | sport tv",
       "publishedUtc": "2026-11-15T20:40:18Z",
       "channel": "Sport TV"
+    },
+    {
+      "id": "FYZ8i_DGkQ8",
+      "title": "ÖZET | Fenerbahçe Tarfin - Anadolu Efes | Türkiye Sigorta Basketbol Süper Ligi",
+      "publishedUtc": "2026-11-15T20:20:40Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "pT36JTf_TPk",
+      "title": "Honouring Johan Cruijff in the Legacy Match! ❤️ | Highlights Ajax Legends - Barça Legends",
+      "publishedUtc": "2026-11-15T18:38:35Z",
+      "channel": "AFC Ajax"
+    },
+    {
+      "id": "6mft9ywEd9Y",
+      "title": "ÖZET | Beşiktaş - Bursaspor | Türkiye Sigorta Basketbol Süper Ligi",
+      "publishedUtc": "2026-11-15T18:03:51Z",
+      "channel": "beIN SPORTS Türkiye"
     },
     {
       "id": "G5S1fEHR4oQ",
@@ -2105,10 +2859,22 @@
       "channel": "Sport TV"
     },
     {
+      "id": "-XxzQYDQtec",
+      "title": "ÖZET | Yukatel Denizli Basket - Glitnt Çayırova Belediyesi | Türkiye Sigorta Basketbol Süper Ligi",
+      "publishedUtc": "2026-11-15T16:17:10Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
       "id": "Teqio7Xm0qc",
       "title": "Europa League Goals of the Season So Far! 😱",
       "publishedUtc": "2026-11-15T15:00:15Z",
       "channel": "UEFA"
+    },
+    {
+      "id": "H_eCcZhCFyk",
+      "title": "ÖZET | Esenler Erokspor - Bahçeşehir Koleji | Türkiye Sigorta Basketbol Süper Ligi",
+      "publishedUtc": "2026-11-15T14:02:02Z",
+      "channel": "beIN SPORTS Türkiye"
     },
     {
       "id": "OrSzkQYsIbc",
@@ -2147,6 +2913,18 @@
       "channel": "LaLiga"
     },
     {
+      "id": "aipxelNxlWI",
+      "title": "Haftanın otomobili: Jeep Avenger 4xe Hibrit İncelemesi | beIN GARAJ",
+      "publishedUtc": "2026-11-15T10:30:23Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "T7gmYhZGam8",
+      "title": "Haftanın otomobili: OMODA 7 İncelemesi | beIN GARAJ",
+      "publishedUtc": "2026-11-15T10:00:39Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
       "id": "jk_mTQTJaUU",
       "title": "UDINESE-MILAN 0-2 | EXTENDED HIGHLIGHTS | SERIE A 2026/27",
       "publishedUtc": "2026-11-15T10:00:24Z",
@@ -2165,16 +2943,52 @@
       "channel": "Serie A"
     },
     {
+      "id": "MeY5bwbHtX8",
+      "title": "ÖZET | Pizzabulls Bordo Bandırma - Karşıyaka | Türkiye Sigorta Basketbol Süper Ligi",
+      "publishedUtc": "2026-11-14T20:30:16Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "Pu6Hqo_oI1k",
+      "title": "ÖZET | Biotekno Körfez Basket - Galatasaray MCT Technic  | Türkiye Sigorta Basketbol Süper Ligi",
+      "publishedUtc": "2026-11-14T18:08:45Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
       "id": "8zNaR2UcWsU",
       "title": "Los 20 GOLAZOS con más POTENCIA de LALIGA 🚀",
       "publishedUtc": "2026-11-14T17:00:20Z",
       "channel": "LaLiga"
     },
     {
+      "id": "njbPNRdmL4I",
+      "title": "ÖZET | TOFAŞ - Trabzonspor | Türkiye Sigorta Basketbol Süper Ligi | 8. HAFTA",
+      "publishedUtc": "2026-11-14T15:25:27Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "MdCls7Uzr1A",
+      "title": "Fenerbahçe'nin İlk 11 Haftada Attığı Tüm Goller | Trendyol Süper Lig",
+      "publishedUtc": "2026-11-14T15:00:05Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
       "id": "X-kEx207oVg",
       "title": "De Gea, Stankovic, Perri & MORE | Best Saves of October | Serie A 2026/27",
       "publishedUtc": "2026-11-14T14:00:33Z",
       "channel": "Serie A"
+    },
+    {
+      "id": "4z3kq5oCiBI",
+      "title": "ÖZET | Aliağa Petkimspor - Türk Telekom | Türkiye Sigorta Basketbol Süper Ligi | 8. HAFTA",
+      "publishedUtc": "2026-11-14T13:51:21Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "tH6BO6fZsI0",
+      "title": "Beşiktaş'ın İlk 11 Haftada Attığı Tüm Goller | Trendyol Süper Lig",
+      "publishedUtc": "2026-11-14T12:00:37Z",
+      "channel": "beIN SPORTS Türkiye"
     },
     {
       "id": "Iamg24mX5gI",
@@ -2187,6 +3001,24 @@
       "title": "Paz, Esposito, Modric & MORE | The Best Assists of October | Serie A 2026/27",
       "publishedUtc": "2026-11-14T10:00:27Z",
       "channel": "Serie A"
+    },
+    {
+      "id": "20mzCkNYi8o",
+      "title": "Amed SF'nin İlk 11 Haftada Attığı Tüm Goller | Trendyol Süper Lig",
+      "publishedUtc": "2026-11-14T10:00:06Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "SDGBYdATuRg",
+      "title": "Haftanın otomobili: Peugeot 408 İncelemesi | beIN GARAJ",
+      "publishedUtc": "2026-11-14T09:00:26Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "xa6wHK5hL6c",
+      "title": "Haftanın otomobili: Ford Capri İncelemesi | beIN GARAJ",
+      "publishedUtc": "2026-11-14T08:30:04Z",
+      "channel": "beIN SPORTS Türkiye"
     },
     {
       "id": "-VESxNyZMH4",
@@ -2207,6 +3039,24 @@
       "channel": "Premier League"
     },
     {
+      "id": "Xv0OYEwuWLY",
+      "title": "Trabzonspor'un İlk 11 Haftada Attığı Tüm Goller | Trendyol Süper Lig",
+      "publishedUtc": "2026-11-13T17:15:05Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "U9xxoouFTrE",
+      "title": "Haftanın otomobili: Jeep Compass İncelemesi | beIN GARAJ",
+      "publishedUtc": "2026-11-13T16:57:52Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "z8zdKQN_uxQ",
+      "title": "Haftanın otomobili: KIA EV2 İncelemesi | beIN GARAJ",
+      "publishedUtc": "2026-11-13T16:45:10Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
       "id": "Ndlt7jqwPmk",
       "title": "Atlético de Madrid 7 - 1 Granada CF 2016/17 PARTIDO COMPLETO",
       "publishedUtc": "2026-11-13T16:38:31Z",
@@ -2225,6 +3075,12 @@
       "channel": "Ligue 1"
     },
     {
+      "id": "00hPKj7Yzs0",
+      "title": "Galatasaray'ın İlk 11 Haftada Attığı Tüm Goller | Trendyol Süper Lig",
+      "publishedUtc": "2026-11-13T15:00:07Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
       "id": "-P5ZYITth50",
       "title": "EVERY Women's Champions League Goal From Matchday 4! | Highlights",
       "publishedUtc": "2026-11-13T14:04:32Z",
@@ -2241,6 +3097,18 @@
       "title": "Noslin, Castro, McTominay & MORE! | The Best Goals of October | Serie A 2026/27",
       "publishedUtc": "2026-11-13T14:00:04Z",
       "channel": "Serie A"
+    },
+    {
+      "id": "KtUkLSZfq7E",
+      "title": "Haftanın otomobili: Mercedes GLC 400e İncelemesi | beIN GARAJ",
+      "publishedUtc": "2026-11-13T12:55:50Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "Qu2cJCz5JbU",
+      "title": "Haftanın Otomobilleri: Mercedes VLE | Yeni Toyota Hilux | Yeni Toyota RAV4 Hybrid  | beIN GARAJ",
+      "publishedUtc": "2026-11-13T12:49:54Z",
+      "channel": "beIN SPORTS Türkiye"
     },
     {
       "id": "LQakcxisfc4",
