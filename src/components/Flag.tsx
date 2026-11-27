@@ -1,13 +1,13 @@
 import type { ReactNode } from "react";
 
 /** The ring of 12 stars of the European flag, as small dots around the centre. */
-function euDots(): ReactNode[] {
+function euDots(color = "#ffcc00"): ReactNode[] {
   const dots: ReactNode[] = [];
   for (let i = 0; i < 12; i++) {
     const angle = (i * 30 * Math.PI) / 180;
     const cx = 12 + 5 * Math.sin(angle);
     const cy = 8 - 5 * Math.cos(angle);
-    dots.push(<circle key={i} cx={cx.toFixed(2)} cy={cy.toFixed(2)} r="0.9" fill="#ffcc00" />);
+    dots.push(<circle key={i} cx={cx.toFixed(2)} cy={cy.toFixed(2)} r="0.9" fill={color} />);
   }
   return dots;
 }
@@ -575,6 +575,27 @@ function shapes(code: string): ReactNode | undefined {
         <>
           <rect width="24" height="16" fill="#003399" />
           {euDots()}
+        </>
+      );
+    case "eu-ucl":
+      return (
+        <>
+          <rect width="24" height="16" fill="#0b1a4a" />
+          {euDots("#ffffff")}
+        </>
+      );
+    case "eu-uel":
+      return (
+        <>
+          <rect width="24" height="16" fill="#f26f21" />
+          {euDots("#000000")}
+        </>
+      );
+    case "eu-uecl":
+      return (
+        <>
+          <rect width="24" height="16" fill="#00be14" />
+          {euDots("#ffffff")}
         </>
       );
     default:

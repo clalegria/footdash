@@ -1,5 +1,6 @@
 import * as DropdownMenu from "@radix-ui/react-dropdown-menu";
 import { pickTableLines } from "../../lib/dashboard.js";
+import { isEuropeanFlag } from "../../lib/flags.js";
 import { MAX_MAIN } from "../../lib/tablesView.js";
 import type { Competition, ResultLetter, StandingRow, Team } from "../../model.js";
 import { Flag, hasFlag } from "../Flag.js";
@@ -155,7 +156,7 @@ export function LeagueTable({
   // Why the move item is off, shown under its label.
   const moveReason = moveTo === "main" ? t.mainFull(MAX_MAIN) : t.mainLast;
   // The cups button is for domestic leagues only, never European ones.
-  const showCups = competition.type === "league" && competition.flag !== "eu";
+  const showCups = competition.type === "league" && !isEuropeanFlag(competition.flag);
   const allLines = pickTableLines(rows, competition.cutLines);
   const lines = compact ? allLines.slice(0, COMPACT_ROWS) : allLines;
 
@@ -269,7 +270,7 @@ export function LeagueTable({
                       aria-label={selected ? t.clearTeamFilter : t.showTeamMatches(teamName)}
                       onClick={() => onSelectTeam(row.teamId)}
                     >
-                      {competition.flag === "eu" && hasFlag(team?.country) ? (
+                      {isEuropeanFlag(competition.flag) && hasFlag(team?.country) ? (
                         <Flag
                           code={team.country}
                           title={t.countryName[team.country] ?? team.country}

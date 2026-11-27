@@ -8,6 +8,7 @@ import { InterestRail, ViewRail } from "../components/dashboard/Rail.js";
 import { Header } from "../components/Header.js";
 import { useLang } from "../components/LangProvider.js";
 import { type InterestFilter, matchDayRange, teamMatches } from "../lib/dashboard.js";
+import { isEuropeanFlag } from "../lib/flags.js";
 import { readGoalsOpen, saveGoalsOpen } from "../lib/goalsToggle.js";
 import { readInterestFilter, saveInterestFilter } from "../lib/interestFilter.js";
 import { loadSnapshot } from "../lib/snapshot.js";
@@ -239,7 +240,7 @@ function Dashboard() {
         ) : null}
         {fullColumns.map((competition, index) => (
           <section
-            className={competition.flag === "eu" ? "lg eu" : "lg"}
+            className={isEuropeanFlag(competition.flag) ? "lg eu" : "lg"}
             key={competition.id}
             aria-label={competition.name}
           >

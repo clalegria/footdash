@@ -4,6 +4,7 @@
  * Pure. Every ingest mode ends here, so config is applied in one place; `--local` is
  * this and nothing else.
  */
+import { isEuropeanFlag } from "../../src/lib/flags.js";
 import type { Competition, Snapshot, StandingRow, Team } from "../../src/model.js";
 import type { CompetitionConfig } from "../lib/config.js";
 import { defaultViewOf } from "./build.js";
@@ -56,7 +57,7 @@ function withConfig(old: Competition, config: CompetitionConfig): Competition {
 /**
  * Each team with its country: the override if there is one, else the flag of the first
  * competition (in `competitions` order) where it has a standing row and that has a flag
- * other than "eu", else none. Teams are rebuilt, so a stale value goes.
+ * other than "eu" or "eu-*", else none. Teams are rebuilt, so a stale value goes.
  */
 export function resolveCountries(
   teams: Team[],
@@ -70,7 +71,7 @@ export function resolveCountries(
     if (override !== undefined) return { ...rest, country: override };
     for (const competition of competitions) {
       const flag = competition.flag;
-      if (flag === undefined || flag === "eu") continue;
+      if (flag === undefined || isEuropeanFlag(flag)) continue;
       const inTable = standings.some(
         (row) => row.competitionId === competition.id && row.teamId === team.id,
       );
@@ -86,7 +87,7 @@ function euTeamsWithoutCountry(
   competitions: Competition[],
   standings: StandingRow[],
 ): string[] {
-  const euIds = new Set(competitions.filter((c) => c.flag === "eu").map((c) => c.id));
+  const euIds = new Set(competitions.filter((c) => isEuropeanFlag(c.flag)).map((c) => c.id));
   const inEuTable = new Set(
     standings.filter((row) => euIds.has(row.competitionId)).map((row) => row.teamId),
   );
