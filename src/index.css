@@ -688,8 +688,7 @@ button {
   gap: 3px;
   align-items: center;
   height: 16px;
-  /* 7px on the right keeps the channel clear of the day column's scrollbar. */
-  padding: 0 7px 0 4px;
+  padding: 0 4px;
   font-size: 11px;
   white-space: nowrap;
 }
@@ -730,6 +729,8 @@ button {
   overflow: hidden;
   text-overflow: ellipsis;
   text-align: right;
+  /* Room for the slant of an italic (likely) channel, which overflow would clip. */
+  padding-right: 2px;
   font-family: var(--font-mono);
   font-size: 9.5px;
   color: var(--color-muted-foreground);
