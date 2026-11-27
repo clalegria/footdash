@@ -122,6 +122,44 @@ describe("normalizeText", () => {
   it("splits on apostrophes and dashes", () => {
     expect(normalizeText("M'GLADBACH - DORTMUND")).toBe("m gladbach dortmund");
   });
+
+  it("folds Turkish letters, the dotless i included", () => {
+    expect(normalizeText("Kasımpaşa - Beşiktaş | MAÇ ÖZETİ")).toBe("kasimpasa besiktas mac ozeti");
+  });
+});
+
+describe("classifyTitle on beIN Türkiye and club channels", () => {
+  it("is highlight for Özet, excluded for statements, goal reels, panels, women and reserves", () => {
+    expect(
+      classifyTitle("Konyaspor - Beşiktaş - Highlights/Özet | Trendyol Süper Lig - 2026/27"),
+    ).toBe("highlight");
+    expect(
+      classifyTitle("Konyaspor - Beşiktaş | 12. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27"),
+    ).toBe("highlight");
+    expect(
+      classifyTitle("Konyaspor - Beşiktaş Maç Sonu Teknik Direktör İlhan Palut'un Açıklamaları"),
+    ).toBe("excluded");
+    expect(classifyTitle("Geçmişten Günümüze Beşiktaş - Galatasaray Maçlarının Golleri")).toBe(
+      "excluded",
+    );
+    expect(
+      classifyTitle(
+        "Konyaspor - Beşiktaş | Trabzonspor - Eyüpspor Maçlarının Tartışmalı Pozisyonları | Trio",
+      ),
+    ).toBe("excluded");
+    expect(classifyTitle("Taraftar Bu Hafta Konyaspor - Beşiktaş Maçında")).toBe("excluded");
+    expect(classifyTitle("Highlights Ajax Vrouwen - ADO Den Haag | Vrouwen Eredivisie")).toBe(
+      "excluded",
+    );
+    expect(classifyTitle("Highlights Jong Ajax - Jong AZ | Keuken Kampioen Divisie")).toBe(
+      "excluded",
+    );
+    expect(
+      classifyTitle(
+        "ÖZET | Beşiktaş Fuzul - Fenerbahçe Tarfin | Türkiye Sigorta Basketbol Süper Ligi",
+      ),
+    ).toBe("excluded");
+  });
 });
 
 describe("classifyTitle", () => {

@@ -55,3 +55,13 @@ channels:
     handle: SPFL # verify: channel_id is from the Data API
     channel_id: UCakRszbIjjGYtFrDPeg5Ieg
     competitions: [scottish-premiership]
+  # Busy (other leagues, basketball, talk shows): only its Süper Lig "Highlights/Özet".
+  - name: beIN SPORTS Türkiye
+    handle: beINSPORTSTurkiye # verify: channel_id is from the Data API
+    channel_id: UCPe9vNjHF1kEExT5kHwc7aw
+    competitions: [super-lig]
+  # The club's own channel: Ajax matches only. Its women's and Jong Ajax videos are skipped.
+  - name: AFC Ajax
+    handle: AFCAjax # verify: channel_id is from the Data API
+    channel_id: UCGpf7WX7R1one-NwOvg_PbQ
+    competitions: [eredivisie]

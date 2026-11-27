@@ -342,3 +342,19 @@ teams:
     name: Slavia Prague
     aliases: [Slavia Prague, Slavia Praha, Slavia Praga, Slavia]
     providers: { espn: 494 } # verify: from ESPN's crest URL
+  istanbul-basaksehir:
+    name: Istanbul Basaksehir
+    aliases: [Istanbul Basaksehir, Başakşehir, Basaksehir]
+    providers: { espn: 7914 } # verify: from ESPN's crest URL
+  erzurum-bb:
+    name: Erzurum BB
+    aliases: [Erzurum BB, Erzurumspor]
+    providers: { espn: 19267 } # verify: from ESPN's crest URL
+  amed-sfk:
+    name: Amed SFK
+    aliases: [Amed SFK, Amed SF, Amedspor]
+    providers: { espn: 132335 } # verify: from ESPN's crest URL
+  gaziantep-fk:
+    name: Gaziantep FK
+    aliases: [Gaziantep FK, Gaziantep, Gazintep FK]
+    providers: { espn: 20070 } # verify: from ESPN's crest URL

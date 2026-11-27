@@ -82,6 +82,8 @@ becomes the primary source, API-Football may not be needed at all.
 | Bundesliga, UEFA | 1 of 15; mostly Shorts. |
 | Premier League, Ligue 1 | 0 of 15. PL highlights come from DAZN Portugal instead. |
 | SPFL | **Clean**: `Rangers 3-2 Aberdeen \| HIGHLIGHTS \| William Hill Premiership`, one per match plus a weekly round-up; plays in PT. |
+| beIN SPORTS Türkiye | Süper Lig `Konyaspor - Beşiktaş - Highlights/Özet` right after full time, then a `MAÇ ÖZETİ`; ~13 uploads a day (other leagues, basketball, talk shows), so it needs the Data API. |
+| AFC Ajax | Club channel: `… \| Highlights Ajax - ADO Den Haag \| VriendenLoterij Eredivisie`, also women's and Jong Ajax (skipped). |
 | Liga Portugal official | Magazines only; dropped from config. |
 
 - **A feed holds only the latest 15 uploads**, which on a matchday can span ~7 h (DAZN

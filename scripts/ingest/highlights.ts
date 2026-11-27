@@ -39,6 +39,8 @@ const HIGHLIGHT_WORDS = [
   "resume",
   "zusammenfassung",
   "extended highlights",
+  "ozet",
+  "ozeti",
 ];
 
 /** Words that mark something else about a match (interviews, previews, single goals), normalised. */
@@ -60,11 +62,23 @@ const EXCLUDED_WORDS = [
   "goals",
   "treino",
   "training",
+  // Turkish (beIN): post-match statements, goals compilations, refereeing panels, fan shows.
+  "aciklamalari",
+  "golleri",
+  "pozisyonlari",
+  "taraftar",
 ];
+
+/**
+ * Words that mark another team or sport with the same club names: excluded even when the
+ * title also has a highlight word ("Highlights Ajax Vrouwen - ADO Den Haag").
+ */
+const OTHER_TEAM_WORDS = ["vrouwen", "women", "jong", "basketbol"];
 
 /** Lowercase, no diacritics, every run of other characters one space: "Résumé!" → "resume". */
 export function normalizeText(text: string): string {
   return text
+    .replace(/ı/g, "i") // Turkish dotless i has no accent for NFD to strip: "Kasımpaşa"
     .normalize("NFD")
     .replace(/[̀-ͯ]/g, "")
     .toLowerCase()
@@ -81,10 +95,11 @@ export type TitleClass = "highlight" | "excluded" | "plain";
 
 /**
  * "highlight" has a highlight word; "excluded" has an interview/preview/goal word and no
- * highlight word; "plain" has neither (Ligue 1 titles are just `A - B (2-3) | Week 11`).
+ * highlight word, or any other-team word; "plain" has neither (Ligue 1 titles are just `A - B (2-3) | Week 11`).
  */
 export function classifyTitle(title: string): TitleClass {
   const normalized = normalizeText(title);
+  if (OTHER_TEAM_WORDS.some((word) => containsWords(normalized, word))) return "excluded";
   if (HIGHLIGHT_WORDS.some((word) => containsWords(normalized, word))) return "highlight";
   if (EXCLUDED_WORDS.some((word) => containsWords(normalized, word))) return "excluded";
   return "plain";
