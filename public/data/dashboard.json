@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-11-27T19:17:44Z",
+  "generatedUtc": "2026-11-27T21:17:47Z",
   "competitions": [
     {
       "id": "liga-portugal",
@@ -2605,21 +2605,21 @@
       "country": "at"
     },
     {
-      "id": "austria-lustenau",
-      "name": "Austria Lustenau",
-      "shortName": "Austria Lustenau",
-      "abbreviation": "ALU",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/21540.png",
-      "country": "at"
-    },
-    {
       "id": "sc-rheindorf-altach",
       "name": "SC Rheindorf Altach",
       "shortName": "SC Rheindorf",
       "abbreviation": "SCR",
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/4405.png",
+      "country": "at"
+    },
+    {
+      "id": "austria-lustenau",
+      "name": "Austria Lustenau",
+      "shortName": "Austria Lustenau",
+      "abbreviation": "ALU",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/21540.png",
       "country": "at"
     },
     {
@@ -7815,20 +7815,20 @@
       "competitionId": "eredivisie",
       "position": 10,
       "teamId": "fc-groningen",
-      "played": 13,
+      "played": 14,
       "won": 4,
-      "drawn": 3,
+      "drawn": 4,
       "lost": 6,
-      "gf": 30,
-      "ga": 31,
+      "gf": 31,
+      "ga": 32,
       "gd": -1,
-      "points": 15,
+      "points": 16,
       "form": [
-        "L",
         "D",
         "L",
         "L",
-        "L"
+        "L",
+        "D"
       ]
     },
     {
@@ -7975,20 +7975,20 @@
       "competitionId": "eredivisie",
       "position": 18,
       "teamId": "willem-ii",
-      "played": 13,
+      "played": 14,
       "won": 0,
-      "drawn": 3,
+      "drawn": 4,
       "lost": 10,
-      "gf": 12,
-      "ga": 42,
+      "gf": 13,
+      "ga": 43,
       "gd": -30,
-      "points": 3,
+      "points": 4,
       "form": [
         "L",
         "L",
-        "L",
         "D",
-        "L"
+        "L",
+        "D"
       ]
     },
     {
@@ -9754,6 +9754,26 @@
     {
       "competitionId": "austrian-bundesliga",
       "position": 7,
+      "teamId": "sc-rheindorf-altach",
+      "played": 14,
+      "won": 5,
+      "drawn": 1,
+      "lost": 8,
+      "gf": 15,
+      "ga": 22,
+      "gd": -7,
+      "points": 16,
+      "form": [
+        "W",
+        "D",
+        "L",
+        "W",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "austrian-bundesliga",
+      "position": 8,
       "teamId": "austria-lustenau",
       "played": 13,
       "won": 4,
@@ -9768,26 +9788,6 @@
         "L",
         "L",
         "W",
-        "W"
-      ]
-    },
-    {
-      "competitionId": "austrian-bundesliga",
-      "position": 8,
-      "teamId": "sc-rheindorf-altach",
-      "played": 13,
-      "won": 4,
-      "drawn": 1,
-      "lost": 8,
-      "gf": 12,
-      "ga": 20,
-      "gd": -8,
-      "points": 13,
-      "form": [
-        "L",
-        "W",
-        "D",
-        "L",
         "W"
       ]
     },
@@ -9835,17 +9835,17 @@
       "competitionId": "austrian-bundesliga",
       "position": 11,
       "teamId": "grazer-ak",
-      "played": 13,
+      "played": 14,
       "won": 2,
       "drawn": 4,
-      "lost": 7,
-      "gf": 9,
-      "ga": 32,
-      "gd": -23,
+      "lost": 8,
+      "gf": 11,
+      "ga": 35,
+      "gd": -24,
       "points": 10,
       "form": [
-        "L",
         "D",
+        "L",
         "L",
         "L",
         "L"
@@ -22407,7 +22407,7 @@
       "id": "espn-401875536",
       "competitionId": "eredivisie",
       "kickoffUtc": "2026-11-27T19:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "fc-groningen",
         "name": "FC Groningen"
@@ -22418,6 +22418,27 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "goals": [
+        {
+          "minute": "38'",
+          "side": "away",
+          "scorer": "Calvin Twigt",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "90+3'",
+          "side": "home",
+          "scorer": "Thom Van Bergen",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "DAZN"
@@ -22636,6 +22657,28 @@
           "confidence": "confirmed"
         }
       ]
+    },
+    {
+      "id": "espn-401875522",
+      "competitionId": "eredivisie",
+      "kickoffUtc": "2026-12-04T19:00:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "telstar",
+        "name": "Telstar"
+      },
+      "away": {
+        "id": "fc-groningen",
+        "name": "FC Groningen"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      }
     },
     {
       "id": "espn-401878338",
@@ -26561,7 +26604,7 @@
       "id": "espn-401881739",
       "competitionId": "austrian-bundesliga",
       "kickoffUtc": "2026-11-27T18:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "grazer-ak",
         "name": "Grazer AK"
@@ -26571,7 +26614,49 @@
         "name": "SC Rheindorf Altach"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "score": {
+        "home": 2,
+        "away": 3
+      },
+      "goals": [
+        {
+          "minute": "27'",
+          "side": "away",
+          "scorer": "Rodney Elongo-Yombo",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "44'",
+          "side": "away",
+          "scorer": "Yann Litawumba",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "51'",
+          "side": "home",
+          "scorer": "Jacob Italiano",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "86'",
+          "side": "away",
+          "scorer": "Ousmane Diawara",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "90+2'",
+          "side": "home",
+          "scorer": "Alexander Hofleitner",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401881740",
@@ -26649,6 +26734,22 @@
       "away": {
         "id": "lask-linz",
         "name": "LASK Linz"
+      },
+      "importance": 0,
+      "source": "espn"
+    },
+    {
+      "id": "espn-401881732",
+      "competitionId": "austrian-bundesliga",
+      "kickoffUtc": "2026-12-04T18:30:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "sc-rheindorf-altach",
+        "name": "SC Rheindorf Altach"
+      },
+      "away": {
+        "id": "rb-salzburg",
+        "name": "RB Salzburg"
       },
       "importance": 0,
       "source": "espn"
@@ -32656,7 +32757,7 @@
     {
       "competitionId": "eredivisie",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-27T15:34:44Z",
+      "lastSuccessUtc": "2026-11-27T21:17:47Z",
       "stale": false
     },
     {
@@ -32692,7 +32793,7 @@
     {
       "competitionId": "austrian-bundesliga",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-27T15:34:44Z",
+      "lastSuccessUtc": "2026-11-27T21:17:47Z",
       "stale": false
     },
     {
