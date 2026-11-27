@@ -242,7 +242,7 @@ teams:
     providers: { espn: 167 }
   marseille:
     name: Marseille
-    aliases: [Marseille, Olympique de Marseille]
+    aliases: [Marseille, Olympique de Marseille, Marselha]
     providers: { espn: 176 }
   as-monaco:
     name: AS Monaco
@@ -326,3 +326,19 @@ teams:
     name: Real Betis
     aliases: [Real Betis, Betis]
     providers: { espn: 244 } # verify: from ESPN's crest URL
+  viking-fk:
+    name: Viking FK
+    aliases: [Viking FK, Viking]
+    providers: { espn: 510 } # verify: from ESPN's crest URL
+  kups-kuopio:
+    name: KuPS Kuopio
+    aliases: [KuPS Kuopio, KuPS]
+    providers: { espn: 8169 } # verify: from ESPN's crest URL
+  viktoria-plzen:
+    name: Viktoria Plzen
+    aliases: [Viktoria Plzen, Viktoria Plzeň, Plzen, Plzeň]
+    providers: { espn: 11706 } # verify: from ESPN's crest URL
+  slavia-prague:
+    name: Slavia Prague
+    aliases: [Slavia Prague, Slavia Praha, Slavia Praga, Slavia]
+    providers: { espn: 494 } # verify: from ESPN's crest URL
