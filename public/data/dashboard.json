@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-11-27T05:41:54Z",
+  "generatedUtc": "2026-11-27T15:34:44Z",
   "competitions": [
     {
       "id": "liga-portugal",
@@ -10353,7 +10353,6 @@
     },
     {
       "competitionId": "libertadores",
-      "group": "Group A",
       "position": 1,
       "teamId": "flamengo",
       "played": 6,
@@ -10370,11 +10369,11 @@
         "D",
         "D",
         "D"
-      ]
+      ],
+      "group": "Group A"
     },
     {
       "competitionId": "libertadores",
-      "group": "Group A",
       "position": 2,
       "teamId": "estudiantes-de-la-plata",
       "played": 6,
@@ -10391,11 +10390,11 @@
         "W",
         "D",
         "D"
-      ]
+      ],
+      "group": "Group A"
     },
     {
       "competitionId": "libertadores",
-      "group": "Group A",
       "position": 3,
       "teamId": "independiente-medellin",
       "played": 6,
@@ -10412,11 +10411,11 @@
         "L",
         "W",
         "L"
-      ]
+      ],
+      "group": "Group A"
     },
     {
       "competitionId": "libertadores",
-      "group": "Group A",
       "position": 4,
       "teamId": "cusco-fc",
       "played": 6,
@@ -10433,11 +10432,11 @@
         "D",
         "L",
         "L"
-      ]
+      ],
+      "group": "Group A"
     },
     {
       "competitionId": "libertadores",
-      "group": "Group B",
       "position": 1,
       "teamId": "coquimbo-unido",
       "played": 6,
@@ -10454,11 +10453,11 @@
         "L",
         "D",
         "D"
-      ]
+      ],
+      "group": "Group B"
     },
     {
       "competitionId": "libertadores",
-      "group": "Group B",
       "position": 2,
       "teamId": "deportes-tolima",
       "played": 6,
@@ -10475,11 +10474,11 @@
         "D",
         "L",
         "L"
-      ]
+      ],
+      "group": "Group B"
     },
     {
       "competitionId": "libertadores",
-      "group": "Group B",
       "position": 3,
       "teamId": "nacional",
       "played": 6,
@@ -10496,11 +10495,11 @@
         "L",
         "D",
         "W"
-      ]
+      ],
+      "group": "Group B"
     },
     {
       "competitionId": "libertadores",
-      "group": "Group B",
       "position": 4,
       "teamId": "universitario",
       "played": 6,
@@ -10517,11 +10516,11 @@
         "L",
         "D",
         "D"
-      ]
+      ],
+      "group": "Group B"
     },
     {
       "competitionId": "libertadores",
-      "group": "Group C",
       "position": 1,
       "teamId": "independiente-rivadavia",
       "played": 6,
@@ -10538,11 +10537,11 @@
         "W",
         "D",
         "D"
-      ]
+      ],
+      "group": "Group C"
     },
     {
       "competitionId": "libertadores",
-      "group": "Group C",
       "position": 2,
       "teamId": "fluminense",
       "played": 6,
@@ -10559,11 +10558,11 @@
         "L",
         "L",
         "W"
-      ]
+      ],
+      "group": "Group C"
     },
     {
       "competitionId": "libertadores",
-      "group": "Group C",
       "position": 3,
       "teamId": "bolivar",
       "played": 6,
@@ -10580,11 +10579,11 @@
         "D",
         "L",
         "L"
-      ]
+      ],
+      "group": "Group C"
     },
     {
       "competitionId": "libertadores",
-      "group": "Group C",
       "position": 4,
       "teamId": "deportivo-la-guaira",
       "played": 6,
@@ -10601,11 +10600,11 @@
         "D",
         "L",
         "L"
-      ]
+      ],
+      "group": "Group C"
     },
     {
       "competitionId": "libertadores",
-      "group": "Group D",
       "position": 1,
       "teamId": "universidad-catolica",
       "played": 6,
@@ -10622,11 +10621,11 @@
         "W",
         "D",
         "L"
-      ]
+      ],
+      "group": "Group D"
     },
     {
       "competitionId": "libertadores",
-      "group": "Group D",
       "position": 2,
       "teamId": "cruzeiro",
       "played": 6,
@@ -10643,11 +10642,11 @@
         "W",
         "D",
         "L"
-      ]
+      ],
+      "group": "Group D"
     },
     {
       "competitionId": "libertadores",
-      "group": "Group D",
       "position": 3,
       "teamId": "boca-juniors",
       "played": 6,
@@ -10664,11 +10663,11 @@
         "L",
         "D",
         "L"
-      ]
+      ],
+      "group": "Group D"
     },
     {
       "competitionId": "libertadores",
-      "group": "Group D",
       "position": 4,
       "teamId": "barcelona-sc",
       "played": 6,
@@ -10685,11 +10684,11 @@
         "W",
         "L",
         "L"
-      ]
+      ],
+      "group": "Group D"
     },
     {
       "competitionId": "libertadores",
-      "group": "Group E",
       "position": 1,
       "teamId": "corinthians",
       "played": 6,
@@ -10706,11 +10705,11 @@
         "W",
         "D",
         "L"
-      ]
+      ],
+      "group": "Group E"
     },
     {
       "competitionId": "libertadores",
-      "group": "Group E",
       "position": 2,
       "teamId": "platense",
       "played": 6,
@@ -10727,11 +10726,11 @@
         "D",
         "L",
         "W"
-      ]
+      ],
+      "group": "Group E"
     },
     {
       "competitionId": "libertadores",
-      "group": "Group E",
       "position": 3,
       "teamId": "independiente-santa-fe",
       "played": 6,
@@ -10748,11 +10747,11 @@
         "D",
         "W",
         "W"
-      ]
+      ],
+      "group": "Group E"
     },
     {
       "competitionId": "libertadores",
-      "group": "Group E",
       "position": 4,
       "teamId": "penarol",
       "played": 6,
@@ -10769,11 +10768,11 @@
         "D",
         "D",
         "L"
-      ]
+      ],
+      "group": "Group E"
     },
     {
       "competitionId": "libertadores",
-      "group": "Group F",
       "position": 1,
       "teamId": "cerro-porteno",
       "played": 6,
@@ -10790,11 +10789,11 @@
         "W",
         "D",
         "L"
-      ]
+      ],
+      "group": "Group F"
     },
     {
       "competitionId": "libertadores",
-      "group": "Group F",
       "position": 2,
       "teamId": "palmeiras",
       "played": 6,
@@ -10811,11 +10810,11 @@
         "L",
         "W",
         "L"
-      ]
+      ],
+      "group": "Group F"
     },
     {
       "competitionId": "libertadores",
-      "group": "Group F",
       "position": 3,
       "teamId": "sporting-cristal",
       "played": 6,
@@ -10832,11 +10831,11 @@
         "L",
         "L",
         "L"
-      ]
+      ],
+      "group": "Group F"
     },
     {
       "competitionId": "libertadores",
-      "group": "Group F",
       "position": 4,
       "teamId": "atletico-junior",
       "played": 6,
@@ -10853,11 +10852,11 @@
         "L",
         "W",
         "L"
-      ]
+      ],
+      "group": "Group F"
     },
     {
       "competitionId": "libertadores",
-      "group": "Group G",
       "position": 1,
       "teamId": "liga-de-quito",
       "played": 6,
@@ -10874,11 +10873,11 @@
         "D",
         "L",
         "W"
-      ]
+      ],
+      "group": "Group G"
     },
     {
       "competitionId": "libertadores",
-      "group": "Group G",
       "position": 2,
       "teamId": "mirassol",
       "played": 6,
@@ -10895,11 +10894,11 @@
         "L",
         "D",
         "D"
-      ]
+      ],
+      "group": "Group G"
     },
     {
       "competitionId": "libertadores",
-      "group": "Group G",
       "position": 3,
       "teamId": "lanus",
       "played": 6,
@@ -10916,11 +10915,11 @@
         "L",
         "L",
         "W"
-      ]
+      ],
+      "group": "Group G"
     },
     {
       "competitionId": "libertadores",
-      "group": "Group G",
       "position": 4,
       "teamId": "always-ready",
       "played": 6,
@@ -10937,11 +10936,11 @@
         "W",
         "L",
         "L"
-      ]
+      ],
+      "group": "Group G"
     },
     {
       "competitionId": "libertadores",
-      "group": "Group H",
       "position": 1,
       "teamId": "independiente-del-valle",
       "played": 6,
@@ -10958,11 +10957,11 @@
         "W",
         "L",
         "D"
-      ]
+      ],
+      "group": "Group H"
     },
     {
       "competitionId": "libertadores",
-      "group": "Group H",
       "position": 2,
       "teamId": "rosario-central",
       "played": 6,
@@ -10979,11 +10978,11 @@
         "L",
         "D",
         "L"
-      ]
+      ],
+      "group": "Group H"
     },
     {
       "competitionId": "libertadores",
-      "group": "Group H",
       "position": 3,
       "teamId": "ucv-fc",
       "played": 6,
@@ -11000,11 +10999,11 @@
         "W",
         "L",
         "W"
-      ]
+      ],
+      "group": "Group H"
     },
     {
       "competitionId": "libertadores",
-      "group": "Group H",
       "position": 4,
       "teamId": "libertad",
       "played": 6,
@@ -11021,7 +11020,8 @@
         "L",
         "L",
         "L"
-      ]
+      ],
+      "group": "Group H"
     }
   ],
   "matches": [
@@ -30379,6 +30379,15 @@
           "importance": 0,
           "source": "espn",
           "leg": 1,
+          "tvAbroad": [
+            {
+              "country": "us",
+              "channels": [
+                "beIn Sports"
+              ],
+              "confidence": "confirmed"
+            }
+          ],
           "score": {
             "home": 1,
             "away": 2
@@ -30406,16 +30415,7 @@
               "penalty": false
             }
           ],
-          "goalDetail": "scorers",
-          "tvAbroad": [
-            {
-              "country": "us",
-              "channels": [
-                "beIn Sports"
-              ],
-              "confidence": "confirmed"
-            }
-          ]
+          "goalDetail": "scorers"
         },
         {
           "id": "espn-401912523",
@@ -30433,12 +30433,6 @@
           "importance": 0,
           "source": "espn",
           "leg": 1,
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "goals": [],
-          "goalDetail": "scorers",
           "tvAbroad": [
             {
               "country": "us",
@@ -30447,7 +30441,13 @@
               ],
               "confidence": "confirmed"
             }
-          ]
+          ],
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "goals": [],
+          "goalDetail": "scorers"
         },
         {
           "id": "espn-401912520",
@@ -30466,6 +30466,15 @@
           "source": "espn",
           "leg": 2,
           "tieWinnerId": "palmeiras",
+          "tvAbroad": [
+            {
+              "country": "us",
+              "channels": [
+                "beIn Sports"
+              ],
+              "confidence": "confirmed"
+            }
+          ],
           "score": {
             "home": 0,
             "away": 1,
@@ -30483,16 +30492,7 @@
               "penalty": false
             }
           ],
-          "goalDetail": "scorers",
-          "tvAbroad": [
-            {
-              "country": "us",
-              "channels": [
-                "beIn Sports"
-              ],
-              "confidence": "confirmed"
-            }
-          ]
+          "goalDetail": "scorers"
         },
         {
           "id": "espn-401912521",
@@ -30511,6 +30511,15 @@
           "source": "espn",
           "leg": 2,
           "tieWinnerId": "estudiantes-de-la-plata",
+          "tvAbroad": [
+            {
+              "country": "us",
+              "channels": [
+                "beIn Sports"
+              ],
+              "confidence": "confirmed"
+            }
+          ],
           "score": {
             "home": 0,
             "away": 0,
@@ -30520,16 +30529,7 @@
             }
           },
           "goals": [],
-          "goalDetail": "scorers",
-          "tvAbroad": [
-            {
-              "country": "us",
-              "channels": [
-                "beIn Sports"
-              ],
-              "confidence": "confirmed"
-            }
-          ]
+          "goalDetail": "scorers"
         }
       ]
     },
@@ -31324,6 +31324,26 @@
         {
           "playerName": "Bryan Linssen",
           "teamId": "nec-nijmegen",
+          "value": 5
+        },
+        {
+          "playerName": "Alphadjo Cissè",
+          "teamId": "ac-milan",
+          "value": 4
+        },
+        {
+          "playerName": "Camilo Durán",
+          "teamId": "celtic",
+          "value": 4
+        },
+        {
+          "playerName": "Oumar Diakité",
+          "teamId": "sk-sturm-graz",
+          "value": 4
+        },
+        {
+          "playerName": "Rayan",
+          "teamId": "afc-bournemouth",
           "value": 4
         },
         {
@@ -31332,18 +31352,13 @@
           "value": 4
         },
         {
-          "playerName": "Sergio Gómez",
-          "teamId": "real-sociedad",
-          "value": 3
-        },
-        {
           "playerName": "Kristoffer Zachariassen",
           "teamId": "ferencvaros",
           "value": 3
         },
         {
-          "playerName": "Nick Woltemade",
-          "teamId": "juventus",
+          "playerName": "Tjaronn Chery",
+          "teamId": "nec-nijmegen",
           "value": 3
         },
         {
@@ -31352,27 +31367,17 @@
           "value": 3
         },
         {
-          "playerName": "Camilo Durán",
-          "teamId": "celtic",
-          "value": 3
-        },
-        {
-          "playerName": "Alphadjo Cissè",
-          "teamId": "ac-milan",
-          "value": 3
-        },
-        {
-          "playerName": "Mexx Meerdink",
-          "teamId": "az-alkmaar",
-          "value": 3
-        },
-        {
-          "playerName": "Randal Kolo Muani",
-          "teamId": "juventus",
+          "playerName": "Clement Bischoff",
+          "teamId": "nec-nijmegen",
           "value": 3
         }
       ],
       "assists": [
+        {
+          "playerName": "Louis Patris",
+          "teamId": "union-st-gilloise",
+          "value": 3
+        },
         {
           "playerName": "Javier Vazquez",
           "teamId": "torreense",
@@ -31389,6 +31394,21 @@
           "value": 3
         },
         {
+          "playerName": "Omari Hutchinson",
+          "teamId": "ac-milan",
+          "value": 3
+        },
+        {
+          "playerName": "Tim Lemperle",
+          "teamId": "tsg-hoffenheim",
+          "value": 3
+        },
+        {
+          "playerName": "Andrej Kramaric",
+          "teamId": "tsg-hoffenheim",
+          "value": 3
+        },
+        {
           "playerName": "Junior Olaitan",
           "teamId": "besiktas",
           "value": 3
@@ -31399,28 +31419,8 @@
           "value": 2
         },
         {
-          "playerName": "Adam Wharton",
-          "teamId": "crystal-palace",
-          "value": 2
-        },
-        {
-          "playerName": "Nick Woltemade",
-          "teamId": "juventus",
-          "value": 2
-        },
-        {
           "playerName": "Keito Nakamura",
           "teamId": "lyon",
-          "value": 2
-        },
-        {
-          "playerName": "Andrej Kramaric",
-          "teamId": "tsg-hoffenheim",
-          "value": 2
-        },
-        {
-          "playerName": "Tim Lemperle",
-          "teamId": "tsg-hoffenheim",
           "value": 2
         }
       ]
@@ -31431,11 +31431,11 @@
         {
           "playerName": "Niklas Castro",
           "teamId": "sk-brann",
-          "value": 3
+          "value": 4
         },
         {
-          "playerName": "Noah Holm",
-          "teamId": "sk-brann",
+          "playerName": "Mohamed Salah",
+          "teamId": "trabzonspor",
           "value": 3
         },
         {
@@ -31444,8 +31444,8 @@
           "value": 3
         },
         {
-          "playerName": "Tolu Arokodare",
-          "teamId": "ajax-amsterdam",
+          "playerName": "Noah Holm",
+          "teamId": "sk-brann",
           "value": 3
         },
         {
@@ -31454,28 +31454,28 @@
           "value": 3
         },
         {
+          "playerName": "Tolu Arokodare",
+          "teamId": "ajax-amsterdam",
+          "value": 3
+        },
+        {
           "playerName": "Franculino Djú",
           "teamId": "trabzonspor",
           "value": 3
         },
         {
-          "playerName": "Jacob Bergstrom",
-          "teamId": "mjallby-aif",
-          "value": 2
-        },
-        {
-          "playerName": "Timi Elsnik",
-          "teamId": "red-star-belgrade",
-          "value": 2
-        },
-        {
-          "playerName": "Georginio Rutter",
-          "teamId": "brighton-hove-albion",
-          "value": 2
-        },
-        {
           "playerName": "Santiago Godoy",
           "teamId": "cska-sofia",
+          "value": 2
+        },
+        {
+          "playerName": "Marc Gual",
+          "teamId": "kairat-almaty",
+          "value": 2
+        },
+        {
+          "playerName": "Ibrahim Adel",
+          "teamId": "fc-nordsj-lland",
           "value": 2
         }
       ],
@@ -31483,6 +31483,16 @@
         {
           "playerName": "Stefano Sensi",
           "teamId": "cska-sofia",
+          "value": 3
+        },
+        {
+          "playerName": "Pau Víctor",
+          "teamId": "braga",
+          "value": 3
+        },
+        {
+          "playerName": "Ibrahim Osman",
+          "teamId": "brighton-hove-albion",
           "value": 3
         },
         {
@@ -31501,28 +31511,18 @@
           "value": 2
         },
         {
-          "playerName": "Daniel Correia",
-          "teamId": "fc-lugano",
-          "value": 2
-        },
-        {
-          "playerName": "Tolu Arokodare",
-          "teamId": "ajax-amsterdam",
-          "value": 2
-        },
-        {
           "playerName": "Daouda Weidmann",
           "teamId": "fc-twente",
           "value": 2
         },
         {
-          "playerName": "Ibrahim Osman",
-          "teamId": "brighton-hove-albion",
+          "playerName": "Abdellah Ouazane",
+          "teamId": "ajax-amsterdam",
           "value": 2
         },
         {
-          "playerName": "Oscar Gloukh",
-          "teamId": "ajax-amsterdam",
+          "playerName": "Daniel Correia",
+          "teamId": "fc-lugano",
           "value": 2
         },
         {
@@ -31882,6 +31882,11 @@
           "value": 13
         },
         {
+          "playerName": "Jonathan Calleri",
+          "teamId": "sao-paulo",
+          "value": 12
+        },
+        {
           "playerName": "Renê",
           "teamId": "vitoria",
           "value": 12
@@ -31900,11 +31905,6 @@
           "playerName": "Luciano Juba",
           "teamId": "bahia",
           "value": 11
-        },
-        {
-          "playerName": "José Manuel López",
-          "teamId": "palmeiras",
-          "value": 10
         }
       ],
       "assists": [
@@ -32500,109 +32500,109 @@
     {
       "competitionId": "liga-portugal",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-27T05:41:54Z",
+      "lastSuccessUtc": "2026-11-27T15:34:44Z",
       "stale": false
     },
     {
       "competitionId": "premier-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-27T05:41:54Z",
+      "lastSuccessUtc": "2026-11-27T15:34:44Z",
       "stale": false
     },
     {
       "competitionId": "la-liga",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-27T05:41:54Z",
+      "lastSuccessUtc": "2026-11-27T15:34:44Z",
       "stale": false
     },
     {
       "competitionId": "serie-a",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-27T05:41:54Z",
+      "lastSuccessUtc": "2026-11-27T15:34:44Z",
       "stale": false
     },
     {
       "competitionId": "bundesliga",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-27T05:41:54Z",
+      "lastSuccessUtc": "2026-11-27T15:34:44Z",
       "stale": false
     },
     {
       "competitionId": "ligue-1",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-27T05:41:54Z",
+      "lastSuccessUtc": "2026-11-27T15:34:44Z",
       "stale": false
     },
     {
       "competitionId": "champions-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-27T05:41:54Z",
+      "lastSuccessUtc": "2026-11-27T15:34:44Z",
       "stale": false
     },
     {
       "competitionId": "europa-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-27T05:41:54Z",
+      "lastSuccessUtc": "2026-11-27T15:34:44Z",
       "stale": false
     },
     {
       "competitionId": "conference-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-27T05:41:54Z",
+      "lastSuccessUtc": "2026-11-27T15:34:44Z",
       "stale": false
     },
     {
       "competitionId": "eredivisie",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-27T05:41:54Z",
+      "lastSuccessUtc": "2026-11-27T15:34:44Z",
       "stale": false
     },
     {
       "competitionId": "scottish-premiership",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-27T05:41:54Z",
+      "lastSuccessUtc": "2026-11-27T15:34:44Z",
       "stale": false
     },
     {
       "competitionId": "belgian-pro-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-27T05:41:54Z",
+      "lastSuccessUtc": "2026-11-27T15:34:44Z",
       "stale": false
     },
     {
       "competitionId": "brasileirao",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-27T05:41:54Z",
+      "lastSuccessUtc": "2026-11-27T15:34:44Z",
       "stale": false
     },
     {
       "competitionId": "super-lig",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-27T05:41:54Z",
+      "lastSuccessUtc": "2026-11-27T15:34:44Z",
       "stale": false
     },
     {
       "competitionId": "greek-super-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-27T05:41:54Z",
+      "lastSuccessUtc": "2026-11-27T15:34:44Z",
       "stale": false
     },
     {
       "competitionId": "austrian-bundesliga",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-27T05:41:54Z",
+      "lastSuccessUtc": "2026-11-27T15:34:44Z",
       "stale": false
     },
     {
       "competitionId": "championship",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-27T05:41:54Z",
+      "lastSuccessUtc": "2026-11-27T15:34:44Z",
       "stale": false
     },
     {
       "competitionId": "libertadores",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-27T05:41:54Z",
+      "lastSuccessUtc": "2026-11-27T15:34:44Z",
       "stale": false
     }
   ],
