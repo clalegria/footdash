@@ -74,9 +74,15 @@ body,
  * The whole page at 107%, the same as the browser's zoom: every px size below
  * scales together, so fixed row heights still fit their text. Percentage heights
  * still resolve against the viewport, so the page fills the screen as before.
+ * The zoom sits on #root, not body: Radix places a menu in body in real screen
+ * pixels, and a zoomed body would scale that offset too and push the menu off
+ * the screen. So the menu takes the same zoom itself (.menu).
  */
-body {
+#root,
+.menu {
   zoom: 1.07;
+}
+body {
   margin: 0;
   background-color: var(--color-background);
   color: var(--color-foreground);
