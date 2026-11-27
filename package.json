@@ -15,13 +15,14 @@
     "test": "vitest run",
     "test:changed": "vitest run --changed --passWithNoTests",
     "test:watch": "vitest",
-    "typecheck": "tsc --noEmit && tsc --noEmit -p scripts && tsc --noEmit -p workers/ingest-trigger",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p scripts && tsc --noEmit -p workers/ingest-trigger && tsc --noEmit -p scripts/screenshots",
     "lint": "biome check .",
     "format": "biome check --write .",
     "probe": "tsx scripts/probe/index.ts",
     "ingest": "tsx scripts/ingest/index.ts",
     "plan": "tsx scripts/schedule/index.ts",
-    "tunnel": "tsx scripts/tunnel/index.ts"
+    "tunnel": "tsx scripts/tunnel/index.ts",
+    "screenshots": "playwright install --only-shell chromium && tsx scripts/screenshots/main.ts"
   },
   "dependencies": {
     "@date-fns/tz": "^1.5.0",
@@ -43,6 +44,7 @@
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.0",
+    "playwright": "1.63.0",
     "tailwindcss": "^4.3.5",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",

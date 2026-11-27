@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json.schemastore.org/tsconfig",
+  // The screenshots tool: Node code, plus the DOM types for the callbacks Playwright
+  // runs inside the page (`page.evaluate`).
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "lib": ["ES2023", "DOM"]
+  },
+  "include": ["**/*.ts"],
+  // The parent excludes this folder; without this the exclude is inherited.
+  "exclude": ["out"]
+}

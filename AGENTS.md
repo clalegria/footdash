@@ -34,10 +34,11 @@ two, a doc tweak): any real implementation, even a small feature, goes to a Sonn
 | Focused correctness and convention review | Sonnet 5.5 | medium | `reviewer` |
 | Searches, call sites, doc summaries | Haiku 5.5 | medium; low for a plain lookup | `Explore` |
 | Bulk mechanical edit across many files | Haiku 5.5 | low | `implementer` with `model: "haiku"` |
+| A finished layout or CSS change, once, before the commit; never per tweak, nor for text, logic or data (the main agent never loads the PNGs) | Sonnet 5.5 | medium | `screenshot-checker` |
 | Small, explicit edit | — | — | Main agent inline: a spawn costs more than the edit |
 
-An Agent call's `model` and `effort` override the agent's defaults; pass them where a row
-says so. Never hand architectural or data-contract work to Haiku to save cost.
+An Agent call's `model` and `effort` override the agent's defaults. Never hand
+architectural or data-contract work to Haiku to save cost.
 
 ## When to delegate
 Delegate when the work is self-contained, big enough to repay a cold start (a subagent
@@ -96,5 +97,4 @@ Every call re-sends the whole context, so cost grows with calls × context size.
   5.5; other providers may map them to older models, and an unsupported effort level falls
   back to the highest one below it. If a model is missing, keep the order (strongest for
   main, middle for implementation and review, lightest for search) and record the
-  substitution here.
-- Substitutions in effect: none.
+  substitution here. Substitutions in effect: none.

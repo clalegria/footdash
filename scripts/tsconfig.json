@@ -9,5 +9,6 @@
     "jsx": "preserve",
     "types": ["node"]
   },
-  "include": ["**/*.ts", "../src/model.ts"]
+  "include": ["**/*.ts", "../src/model.ts"],
+  "exclude": ["screenshots/**"]
 }

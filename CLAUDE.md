@@ -25,6 +25,7 @@ pnpm typecheck     # tsc for the app and for scripts/
 pnpm lint          # biome check .
 pnpm format        # biome check --write .
 pnpm build         # vite build
+pnpm screenshots [steps] [--phone --desktop --laptop --wide --light]  # the dashboard to PNGs in scripts/screenshots/out
 ```
 `pnpm ingest` fetches ESPN into `public/data/dashboard.json` (the `Snapshot` in `src/model.ts`);
 `--competitions a,b` fetches only those, `--only goals` only one kind of data, and `--local`
