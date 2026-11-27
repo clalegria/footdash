@@ -26,6 +26,8 @@ export type Dictionary = {
   colForm: string;
   goals: string;
   assists: string;
+  /** The unabbreviated heading, shown when the leaders column is wide enough. */
+  assistsLong: string;
   form: Record<ResultLetter, string>;
   calendar: string;
   today: string;
@@ -120,6 +122,7 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     colForm: "Forma",
     goals: "Golos",
     assists: "Assist.",
+    assistsLong: "Assistências",
     form: { W: "V", D: "E", L: "D" },
     calendar: "Calendário, últimos 3 e próximos 3 dias",
     today: "hoje",
@@ -268,6 +271,7 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     colForm: "Form",
     goals: "Goals",
     assists: "Assists",
+    assistsLong: "Assists",
     form: { W: "W", D: "D", L: "L" },
     calendar: "Calendar, last 3 and next 3 days",
     today: "today",

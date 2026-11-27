@@ -7,12 +7,15 @@ const DEFAULT_LIMIT = 3;
 
 function LeaderList({
   title,
+  longTitle,
   countLabel,
   leaders,
   teams,
   limit,
 }: {
   title: string;
+  /** Shown instead of `title` when the column has room (a CSS container query). */
+  longTitle?: string;
   countLabel: (n: number) => string;
   leaders: Leader[];
   teams: Map<string, Team>;
@@ -20,7 +23,14 @@ function LeaderList({
 }) {
   return (
     <div>
-      <h3>{title}</h3>
+      {longTitle === undefined || longTitle === title ? (
+        <h3>{title}</h3>
+      ) : (
+        <h3>
+          <span className="short">{title}</span>
+          <span className="long">{longTitle}</span>
+        </h3>
+      )}
       {leaders.slice(0, limit).map((leader) => {
         const team = teams.get(leader.teamId);
         // The abbreviation fits the narrow column; the row's tooltip has the full names.
@@ -59,6 +69,7 @@ export function Leaders({
       />
       <LeaderList
         title={t.assists}
+        longTitle={t.assistsLong}
         countLabel={t.assistsCount}
         leaders={leaders?.assists ?? []}
         teams={teams}
