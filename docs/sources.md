@@ -81,6 +81,7 @@ becomes the primary source, API-Football may not be needed at all.
 | VSPORTS (Liga Portugal) | Posts per-match `Resumo: FC Porto 3-1 Benfica (Liga 26/27 #7)`, but 5+ flash interviews per match push it out of the feed: 0 of 15. |
 | Bundesliga, UEFA | 1 of 15; mostly Shorts. |
 | Premier League, Ligue 1 | 0 of 15. PL highlights come from DAZN Portugal instead. |
+| SPFL | **Clean**: `Rangers 3-2 Aberdeen \| HIGHLIGHTS \| William Hill Premiership`, one per match plus a weekly round-up; plays in PT. |
 | Liga Portugal official | Magazines only; dropped from config. |
 
 - **A feed holds only the latest 15 uploads**, which on a matchday can span ~7 h (DAZN

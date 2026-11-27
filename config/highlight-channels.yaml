@@ -50,3 +50,8 @@ channels:
     handle: premierleague
     channel_id: UCG5qGWdu8nIRZqJ_GgDwQ-w
     competitions: [premier-league]
+  # One "HIGHLIGHTS" video per match, a few hours after full time. Plays in Portugal.
+  - name: SPFL
+    handle: SPFL # verify: channel_id is from the Data API
+    channel_id: UCakRszbIjjGYtFrDPeg5Ieg
+    competitions: [scottish-premiership]
