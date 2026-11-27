@@ -2,47 +2,52 @@
   "channels": [
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-11-27T01:25:06.933Z",
+      "lastSuccessUtc": "2026-11-27T01:30:36.159Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-11-27T01:25:06.933Z",
+      "lastSuccessUtc": "2026-11-27T01:30:36.159Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-11-27T01:25:06.933Z",
+      "lastSuccessUtc": "2026-11-27T01:30:36.159Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-11-27T01:25:06.933Z",
+      "lastSuccessUtc": "2026-11-27T01:30:36.159Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-11-27T01:25:06.933Z",
+      "lastSuccessUtc": "2026-11-27T01:30:36.159Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-11-27T01:25:06.933Z",
+      "lastSuccessUtc": "2026-11-27T01:30:36.159Z",
+      "stale": false
+    },
+    {
+      "name": "SPFL",
+      "lastSuccessUtc": "2026-11-27T01:30:36.159Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-11-27T01:25:06.933Z",
+      "lastSuccessUtc": "2026-11-27T01:30:36.159Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-11-27T01:25:06.933Z",
+      "lastSuccessUtc": "2026-11-27T01:30:36.159Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-11-27T01:25:06.933Z",
+      "lastSuccessUtc": "2026-11-27T01:30:36.159Z",
       "stale": false
     }
   ],
@@ -558,6 +563,18 @@
       "channel": "Serie A"
     },
     {
+      "id": "qb7aiNR2Dxk",
+      "title": "Hibernian 2-1 Dundee | HIGHLIGHTS | William Hill Premiership",
+      "publishedUtc": "2026-11-25T00:26:08Z",
+      "channel": "SPFL"
+    },
+    {
+      "id": "nfYvuB_mVjY",
+      "title": "Rangers 3-2 Aberdeen | HIGHLIGHTS | William Hill Premiership",
+      "publishedUtc": "2026-11-25T00:22:11Z",
+      "channel": "SPFL"
+    },
+    {
       "id": "6evkX9pQ03o",
       "title": "Golos da Noite | terça-feira, Matchday 5 | Champions League 26/27",
       "publishedUtc": "2026-11-24T22:37:41Z",
@@ -886,6 +903,12 @@
       "title": "FROM 2-4 TO 4-4 IN 10 MINUTES 🤯 | Atalanta-Inter | Serie A Enilive 2026/27",
       "publishedUtc": "2026-11-23T14:00:15Z",
       "channel": "Serie A"
+    },
+    {
+      "id": "VvJAR0RH_yI",
+      "title": "Scottish Football Round-Up | 23rd Nov 2026 | William Hill SPFL",
+      "publishedUtc": "2026-11-23T12:00:13Z",
+      "channel": "SPFL"
     },
     {
       "id": "UprOtVike3A",
@@ -1410,10 +1433,46 @@
       "channel": "DAZN Portugal"
     },
     {
+      "id": "46XACP4CF-c",
+      "title": "Dundee 0-8 Heart of Midlothian | HIGHLIGHTS | William Hill Premiership",
+      "publishedUtc": "2026-11-22T00:43:08Z",
+      "channel": "SPFL"
+    },
+    {
       "id": "1OoSOdksVbo",
       "title": "Resumo | Real Madrid 2-1 Celta de Vigo c/ Homossensual e Nuno1706 | LALIGA 26/27",
       "publishedUtc": "2026-11-22T00:22:42Z",
       "channel": "DAZN Portugal"
+    },
+    {
+      "id": "fYyvM4kloAA",
+      "title": "Kilmarnock 2-4 Aberdeen | HIGHLIGHTS | William Hill Premiership",
+      "publishedUtc": "2026-11-22T00:00:12Z",
+      "channel": "SPFL"
+    },
+    {
+      "id": "gGnLPxF-oE8",
+      "title": "Falkirk 2-1 St. Johnstone | HIGHLIGHTS | William Hill Premiership",
+      "publishedUtc": "2026-11-22T00:00:09Z",
+      "channel": "SPFL"
+    },
+    {
+      "id": "3Rn1ZfmMDsc",
+      "title": "Celtic 4-1 St. Mirren | HIGHLIGHTS | William Hill Premiership",
+      "publishedUtc": "2026-11-22T00:00:03Z",
+      "channel": "SPFL"
+    },
+    {
+      "id": "1syt0D16NmQ",
+      "title": "Hibernian 0-4 Dundee United | HIGHLIGHTS | William Hill Premiership",
+      "publishedUtc": "2026-11-22T00:00:01Z",
+      "channel": "SPFL"
+    },
+    {
+      "id": "ELWjQAf-fNk",
+      "title": "Motherwell 1-2 Rangers | HIGHLIGHTS | William Hill Premiership",
+      "publishedUtc": "2026-11-22T00:00:00Z",
+      "channel": "SPFL"
     },
     {
       "id": "fgMSzfqyRLU",
@@ -1990,6 +2049,12 @@
       "title": "ANTEVISÃO: P. GALES X PORTUGAL - RÚBEN NEVES | sport tv",
       "publishedUtc": "2026-11-16T16:33:40Z",
       "channel": "Sport TV"
+    },
+    {
+      "id": "BrNI_ZmSk7c",
+      "title": "Scottish Football Round-Up | 16th Nov 2026 | William Hill SPFL",
+      "publishedUtc": "2026-11-16T12:00:26Z",
+      "channel": "SPFL"
     },
     {
       "id": "aMuoywySLOQ",
