@@ -2,66 +2,72 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-11-27T10:17:47.865Z",
+      "lastSuccessUtc": "2026-11-27T11:17:48.663Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-11-27T10:17:47.865Z",
+      "lastSuccessUtc": "2026-11-27T11:17:48.663Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-11-27T10:17:47.865Z",
+      "lastSuccessUtc": "2026-11-27T11:17:48.663Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-11-27T10:17:47.865Z",
+      "lastSuccessUtc": "2026-11-27T11:17:48.663Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-11-27T10:17:47.865Z",
+      "lastSuccessUtc": "2026-11-27T11:17:48.663Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-11-27T10:17:47.865Z",
+      "lastSuccessUtc": "2026-11-27T11:17:48.663Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-11-27T10:17:47.865Z",
+      "lastSuccessUtc": "2026-11-27T11:17:48.663Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-11-27T10:17:47.865Z",
+      "lastSuccessUtc": "2026-11-27T11:17:48.663Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-11-27T10:17:47.865Z",
+      "lastSuccessUtc": "2026-11-27T11:17:48.663Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-11-27T10:17:47.865Z",
+      "lastSuccessUtc": "2026-11-27T11:17:48.663Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-11-27T10:17:47.865Z",
+      "lastSuccessUtc": "2026-11-27T11:17:48.663Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-11-27T10:17:47.865Z",
+      "lastSuccessUtc": "2026-11-27T11:17:48.663Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "cXhQ8wK7ECE",
+      "title": "RC DEPORTIVO 2-4 FC BARCELONA 2017/18 | Resumen ampliado",
+      "publishedUtc": "2026-11-27T11:00:09Z",
+      "channel": "LaLiga"
+    },
     {
       "id": "HxW3Mv39fHw",
       "title": "Héroes de El Plantío Burgos CF – 42 LEGADOS | Capitulo 6",
@@ -3121,18 +3127,6 @@
       "title": "Haftanın Otomobilleri: Mercedes VLE | Yeni Toyota Hilux | Yeni Toyota RAV4 Hybrid  | beIN GARAJ",
       "publishedUtc": "2026-11-13T12:49:54Z",
       "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "LQakcxisfc4",
-      "title": "BEST REACTIONS From This Season's Biggest Moments",
-      "publishedUtc": "2026-11-13T11:02:48Z",
-      "channel": "Premier League"
-    },
-    {
-      "id": "D-5FNo0Gr50",
-      "title": "RAPHINHA: el ‘9’ del FC BARCELONA y su GRAN IMPACTO ⚽",
-      "publishedUtc": "2026-11-13T11:00:01Z",
-      "channel": "LaLiga"
     }
   ]
 }
