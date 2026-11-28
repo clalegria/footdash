@@ -1,6 +1,8 @@
 // Cloudflare's config for the site, as in alt-hist-race-sim: a Worker serving only the built
 // web app (Vite's dist/, which includes public/data/*.json), no server code. Any address that
 // isn't a file gets index.html, so a deep link like /competition/pl opens the app.
+// Set in the dashboard, not here: Build watch paths exclude `data/*`, so a push touching
+// only data/ (highlights, history; not served) skips the build. 20+ commits build anyway.
 {
   "name": "footdash",
   "compatibility_date": "2026-11-01",

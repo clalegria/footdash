@@ -2,15 +2,10 @@
 Today git is the database: every `data:` commit makes Cloudflare rebuild and redeploy the
 site, and the hourly highlights refresh commits almost every hour (videos age out of the
 store), though nothing on the page changes. "Updated" also only moves on an ESPN fetch,
-so it reads as stale on a quiet day. Two steps: stop the wasted deploys now, then move the
-live snapshot out of git so data updates never deploy.
+so it reads as stale on a quiet day. Commits touching only `data/` already skip the build
+(see `wrangler.jsonc`); next, move the live snapshot out of git so data updates never deploy.
 
-## Step 1: stop wasted deploys (a dashboard setting)
-- DECIDED: the owner sets Workers → footdash → Settings → Build → Build watch paths to
-  include `*`, exclude `data/*`. A push touching only `data/` (not served) skips the build;
-  one with 20+ commits builds anyway. Free plan: 3,000 build minutes a month.
-
-## Step 2: the snapshot lives in R2
+## The snapshot lives in R2
 - PROPOSED: the Ingest workflow uploads `dashboard.json` to an R2 bucket instead of
   committing it; a deploy happens only for code or config commits.
 - PROPOSED: the site Worker gets a small script that serves `/data/*` from the R2 binding
@@ -20,7 +15,7 @@ live snapshot out of git so data updates never deploy.
 - PROPOSED: every run writes a `checkedUtc` beside `generatedUtc` (last data change) and
   uploads, since an upload is free; the header shows the check time. Wording OPEN.
 - PROPOSED: `data/history/` (daily, feeds trends) and `data/highlights.json` stay in git;
-  with step 1 their commits don't deploy.
+  their commits already skip the build.
 - DECIDED: a failed provider still never loses data: upload only after a good write, and
   `pnpm plan` and the ingest read the previous snapshot from R2 before running.
 - PROPOSED: a Cloudflare API token scoped to write that one bucket, as an Actions secret
