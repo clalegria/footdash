@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-11-28T15:17:43Z",
+  "generatedUtc": "2026-11-28T16:17:42Z",
   "competitions": [
     {
       "id": "liga-portugal",
@@ -814,21 +814,21 @@
       "country": "it"
     },
     {
-      "id": "juventus",
-      "name": "Juventus",
-      "shortName": "Juventus",
-      "abbreviation": "JUV",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
-      "country": "it"
-    },
-    {
       "id": "frosinone",
       "name": "Frosinone",
       "shortName": "Frosinone",
       "abbreviation": "FRO",
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
+      "country": "it"
+    },
+    {
+      "id": "juventus",
+      "name": "Juventus",
+      "shortName": "Juventus",
+      "abbreviation": "JUV",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
       "country": "it"
     },
     {
@@ -913,21 +913,21 @@
       "country": "it"
     },
     {
-      "id": "parma",
-      "name": "Parma",
-      "shortName": "Parma",
-      "abbreviation": "PAR",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
-      "country": "it"
-    },
-    {
       "id": "sassuolo",
       "name": "Sassuolo",
       "shortName": "Sassuolo",
       "abbreviation": "SAS",
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
+      "country": "it"
+    },
+    {
+      "id": "parma",
+      "name": "Parma",
+      "shortName": "Parma",
+      "abbreviation": "PAR",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
       "country": "it"
     },
     {
@@ -4490,6 +4490,26 @@
     {
       "competitionId": "serie-a",
       "position": 6,
+      "teamId": "frosinone",
+      "played": 13,
+      "won": 7,
+      "drawn": 2,
+      "lost": 4,
+      "gf": 28,
+      "ga": 20,
+      "gd": 8,
+      "points": 23,
+      "form": [
+        "W",
+        "W",
+        "L",
+        "L",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "serie-a",
+      "position": 7,
       "teamId": "juventus",
       "played": 12,
       "won": 6,
@@ -4505,26 +4525,6 @@
         "W",
         "D",
         "W"
-      ]
-    },
-    {
-      "competitionId": "serie-a",
-      "position": 7,
-      "teamId": "frosinone",
-      "played": 12,
-      "won": 6,
-      "drawn": 2,
-      "lost": 4,
-      "gf": 25,
-      "ga": 20,
-      "gd": 5,
-      "points": 20,
-      "form": [
-        "D",
-        "W",
-        "W",
-        "L",
-        "L"
       ]
     },
     {
@@ -4710,26 +4710,6 @@
     {
       "competitionId": "serie-a",
       "position": 17,
-      "teamId": "parma",
-      "played": 12,
-      "won": 2,
-      "drawn": 2,
-      "lost": 8,
-      "gf": 10,
-      "ga": 22,
-      "gd": -12,
-      "points": 8,
-      "form": [
-        "L",
-        "D",
-        "W",
-        "L",
-        "L"
-      ]
-    },
-    {
-      "competitionId": "serie-a",
-      "position": 18,
       "teamId": "sassuolo",
       "played": 12,
       "won": 2,
@@ -4742,6 +4722,26 @@
       "form": [
         "L",
         "L",
+        "L",
+        "L",
+        "L"
+      ]
+    },
+    {
+      "competitionId": "serie-a",
+      "position": 18,
+      "teamId": "parma",
+      "played": 13,
+      "won": 2,
+      "drawn": 2,
+      "lost": 9,
+      "gf": 10,
+      "ga": 25,
+      "gd": -15,
+      "points": 8,
+      "form": [
+        "D",
+        "W",
         "L",
         "L",
         "L"
@@ -15097,7 +15097,7 @@
       "id": "espn-401875081",
       "competitionId": "serie-a",
       "kickoffUtc": "2026-11-28T14:00:00Z",
-      "status": "LIVE",
+      "status": "FINISHED",
       "home": {
         "id": "frosinone",
         "name": "Frosinone"
@@ -15109,9 +15109,35 @@
       "importance": 0,
       "source": "espn",
       "score": {
-        "home": 0,
+        "home": 3,
         "away": 0
       },
+      "goals": [
+        {
+          "minute": "55'",
+          "side": "home",
+          "scorer": "Tomas Bobcek",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "61'",
+          "side": "home",
+          "scorer": "Tomas Bobcek",
+          "assist": "Patrizio Masini",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "79'",
+          "side": "home",
+          "scorer": "Tomas Bobcek",
+          "assist": "Alessio Zerbin",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "Sport TV"
@@ -32546,7 +32572,7 @@
     {
       "competitionId": "serie-a",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-28T14:30:17Z",
+      "lastSuccessUtc": "2026-11-28T16:17:42Z",
       "stale": false
     },
     {

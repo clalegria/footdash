@@ -2,66 +2,90 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-11-28T15:17:52.230Z",
+      "lastSuccessUtc": "2026-11-28T16:17:47.095Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-11-28T15:17:52.230Z",
+      "lastSuccessUtc": "2026-11-28T16:17:47.095Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-11-28T15:17:52.230Z",
+      "lastSuccessUtc": "2026-11-28T16:17:47.095Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-11-28T15:17:52.230Z",
+      "lastSuccessUtc": "2026-11-28T16:17:47.095Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-11-28T15:17:52.230Z",
+      "lastSuccessUtc": "2026-11-28T16:17:47.095Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-11-28T15:17:52.230Z",
+      "lastSuccessUtc": "2026-11-28T16:17:47.095Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-11-28T15:17:52.230Z",
+      "lastSuccessUtc": "2026-11-28T16:17:47.095Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-11-28T15:17:52.230Z",
+      "lastSuccessUtc": "2026-11-28T16:17:47.095Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-11-28T15:17:52.230Z",
+      "lastSuccessUtc": "2026-11-28T16:17:47.095Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-11-28T15:17:52.230Z",
+      "lastSuccessUtc": "2026-11-28T16:17:47.095Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-11-28T15:17:52.230Z",
+      "lastSuccessUtc": "2026-11-28T16:17:47.095Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-11-28T15:17:52.230Z",
+      "lastSuccessUtc": "2026-11-28T16:17:47.095Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "FisXaHy-wT4",
+      "title": "Golo de Callum Wilson | Man United 0-2 Brentford | Premier League 26/27",
+      "publishedUtc": "2026-11-28T16:06:18Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "ZF0AHTGMDdw",
+      "title": "Golo de Callum Wilson | Man United 0-1 Brentford | Premier League 26/27",
+      "publishedUtc": "2026-11-28T16:04:32Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "Hom-XERzguk",
+      "title": "Vanspor FK - Bursaspor | 16. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
+      "publishedUtc": "2026-11-28T15:25:55Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "C3mbgA07vfU",
+      "title": "GERAÇÃO NFL - NFC Leste desperta e tudo sobre a semana do Thanksgiving",
+      "publishedUtc": "2026-11-28T15:17:55Z",
+      "channel": "DAZN Portugal"
+    },
     {
       "id": "EqazNEB4Sqc",
       "title": "Samsunspor - Gençlerbirliği - Highlights/Özet | Trendyol Süper Lig - 2026/27",
@@ -3253,12 +3277,6 @@
       "title": "Los 20 GOLAZOS con más POTENCIA de LALIGA 🚀",
       "publishedUtc": "2026-11-14T17:00:20Z",
       "channel": "LaLiga"
-    },
-    {
-      "id": "njbPNRdmL4I",
-      "title": "ÖZET | TOFAŞ - Trabzonspor | Türkiye Sigorta Basketbol Süper Ligi | 8. HAFTA",
-      "publishedUtc": "2026-11-14T15:25:27Z",
-      "channel": "beIN SPORTS Türkiye"
     }
   ]
 }
