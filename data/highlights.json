@@ -2,66 +2,120 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-11-28T17:18:14.015Z",
+      "lastSuccessUtc": "2026-11-28T18:18:01.965Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-11-28T17:18:14.015Z",
+      "lastSuccessUtc": "2026-11-28T18:18:01.965Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-11-28T17:18:14.015Z",
+      "lastSuccessUtc": "2026-11-28T18:18:01.965Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-11-28T17:18:14.015Z",
+      "lastSuccessUtc": "2026-11-28T18:18:01.965Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-11-28T17:18:14.015Z",
+      "lastSuccessUtc": "2026-11-28T18:18:01.965Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-11-28T17:18:14.015Z",
+      "lastSuccessUtc": "2026-11-28T18:18:01.965Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-11-28T17:18:14.015Z",
+      "lastSuccessUtc": "2026-11-28T18:18:01.965Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-11-28T17:18:14.015Z",
+      "lastSuccessUtc": "2026-11-28T18:18:01.965Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-11-28T17:18:14.015Z",
+      "lastSuccessUtc": "2026-11-28T18:18:01.965Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-11-28T17:18:14.015Z",
+      "lastSuccessUtc": "2026-11-28T18:18:01.965Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-11-28T17:18:14.015Z",
+      "lastSuccessUtc": "2026-11-28T18:18:01.965Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-11-28T17:18:14.015Z",
+      "lastSuccessUtc": "2026-11-28T18:18:01.965Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "-7Pwur6Sd0c",
+      "title": "Gaziantep FK - Amed SF Highlights/Özet | Trendyol Süper Lig - 2026/27",
+      "publishedUtc": "2026-11-28T18:15:21Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "Lh53F4_-WxI",
+      "title": "Muğlaspor - Mardin 1969 Spor | 16. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
+      "publishedUtc": "2026-11-28T18:09:59Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "q5LWGOfhtd8",
+      "title": "Resumo: Arouca 0-0 Rio Ave (Liga 26/27 #12)",
+      "publishedUtc": "2026-11-28T17:55:59Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "_9INoxCswM0",
+      "title": "Gift Orban'dan Klas Gol | Gaziantep FK - Amed SF | Trendyol Süper Lig",
+      "publishedUtc": "2026-11-28T17:52:13Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "DdmKB63sCs4",
+      "title": "Resumo: Farense 1-0 U. Leiria - Liga Portugal Meu Super | sport tv",
+      "publishedUtc": "2026-11-28T17:50:44Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "GcSX5WUGQQU",
+      "title": "8 GOALS! Paderborn Go Crazy! | SC PADERBORN - SCHALKE 04 | Highlights | Matchday 11 – Bundesliga",
+      "publishedUtc": "2026-11-28T17:34:15Z",
+      "channel": "Bundesliga"
+    },
+    {
+      "id": "6lDY1Jrldt8",
+      "title": "MÁLAGA CF 3 - 4 ATHLETIC CLUB | RESUMEN LALIGA EA SPORTS",
+      "publishedUtc": "2026-11-28T17:25:57Z",
+      "channel": "LaLiga"
+    },
+    {
+      "id": "un8iM1o2T4g",
+      "title": "Resumo: Chaves 1-1 Tondela - Liga Portugal Meu Super | sport tv",
+      "publishedUtc": "2026-11-28T17:23:01Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "l_a92okU7vg",
+      "title": "Manchester United - Brentford | 12. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "publishedUtc": "2026-11-28T17:19:58Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
     {
       "id": "kwUT3y040-g",
       "title": "Resumo | Leeds 3-0 Coventry | Premier League 26/27",
@@ -370,7 +424,7 @@
     },
     {
       "id": "dHZJ2ziKvSU",
-      "title": "Incredible Premier League Pre-Assists!",
+      "title": "Incredible Passes That Set Up An Assist",
       "publishedUtc": "2026-11-27T17:45:03Z",
       "channel": "Premier League"
     },
@@ -3318,12 +3372,6 @@
       "id": "MeY5bwbHtX8",
       "title": "ÖZET | Pizzabulls Bordo Bandırma - Karşıyaka | Türkiye Sigorta Basketbol Süper Ligi",
       "publishedUtc": "2026-11-14T20:30:16Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "Pu6Hqo_oI1k",
-      "title": "ÖZET | Biotekno Körfez Basket - Galatasaray MCT Technic  | Türkiye Sigorta Basketbol Süper Ligi",
-      "publishedUtc": "2026-11-14T18:08:45Z",
       "channel": "beIN SPORTS Türkiye"
     }
   ]
