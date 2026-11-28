@@ -2,66 +2,120 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-11-28T05:41:56.403Z",
+      "lastSuccessUtc": "2026-11-28T14:30:17.646Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-11-28T05:41:56.403Z",
+      "lastSuccessUtc": "2026-11-28T14:30:17.646Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-11-28T05:41:56.403Z",
+      "lastSuccessUtc": "2026-11-28T14:30:17.646Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-11-28T05:41:56.403Z",
+      "lastSuccessUtc": "2026-11-28T14:30:17.646Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-11-28T05:41:56.403Z",
+      "lastSuccessUtc": "2026-11-28T14:30:17.646Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-11-28T05:41:56.403Z",
+      "lastSuccessUtc": "2026-11-28T14:30:17.646Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-11-28T05:41:56.403Z",
+      "lastSuccessUtc": "2026-11-28T14:30:17.646Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-11-28T05:41:56.403Z",
+      "lastSuccessUtc": "2026-11-28T14:30:17.646Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-11-28T05:41:56.403Z",
+      "lastSuccessUtc": "2026-11-28T14:30:17.646Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-11-28T05:41:56.403Z",
+      "lastSuccessUtc": "2026-11-28T14:30:17.646Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-11-28T05:41:56.403Z",
+      "lastSuccessUtc": "2026-11-28T14:30:17.646Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-11-28T05:41:56.403Z",
+      "lastSuccessUtc": "2026-11-28T14:30:17.646Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "V6f-xI2HZcQ",
+      "title": "Resumo: AFS 3-3 Leixões - Liga Portugal Meu Super | sport tv",
+      "publishedUtc": "2026-11-28T13:56:13Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "Y5Q29kltuWI",
+      "title": "Sivasspor - Bodrum FK | 16. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
+      "publishedUtc": "2026-11-28T13:43:11Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "qAkPhTuyFaE",
+      "title": "Bandırmaspor - Batman Petrolspor | 16. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
+      "publishedUtc": "2026-11-28T13:41:27Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "RLazyUZMNmw",
+      "title": "The BEST Goals From Matchweek 5 (UCL, UEL, UECL)",
+      "publishedUtc": "2026-11-28T13:00:15Z",
+      "channel": "UEFA"
+    },
+    {
+      "id": "fjYEtx5HfWc",
+      "title": "Melhores Momentos: FC Porto x Sporting no Dragão (2004-2026) | sport tv",
+      "publishedUtc": "2026-11-28T11:00:13Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "rEgG4pCfjhU",
+      "title": "COMMENT ARRÊTER LES TIRS COMME ANTHONY LOPES ? 🧤 | ATELIER GARDIEN AVEC SMAÏL BOUABDELLAH",
+      "publishedUtc": "2026-11-28T11:00:05Z",
+      "channel": "Ligue 1"
+    },
+    {
+      "id": "T7b7XkTh2cw",
+      "title": "Brest - Paris FC | 12. Hafta MAÇ ÖZETİ | Ligue 1 McDonald's - 2026/2027",
+      "publishedUtc": "2026-11-28T09:19:34Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "ppisKpEa3Dc",
+      "title": "Nottingham Forest - Chelsea | 12. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "publishedUtc": "2026-11-28T09:17:54Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "iHknNXk1Kmk",
+      "title": "Alanyaspor - Konyaspor | Çaykur Rizespor - Kasımpaşa Maçlarının Tartışmalı Pozisyonları | Trio",
+      "publishedUtc": "2026-11-28T06:30:33Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
     {
       "id": "ltgAnrT1A3c",
       "title": "Portieri Decisivi al Penzo | VENEZIA-BOLOGNA | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
@@ -3174,54 +3228,6 @@
       "id": "MdCls7Uzr1A",
       "title": "Fenerbahçe'nin İlk 11 Haftada Attığı Tüm Goller | Trendyol Süper Lig",
       "publishedUtc": "2026-11-14T15:00:05Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "X-kEx207oVg",
-      "title": "De Gea, Stankovic, Perri & MORE | Best Saves of October | Serie A 2026/27",
-      "publishedUtc": "2026-11-14T14:00:33Z",
-      "channel": "Serie A"
-    },
-    {
-      "id": "4z3kq5oCiBI",
-      "title": "ÖZET | Aliağa Petkimspor - Türk Telekom | Türkiye Sigorta Basketbol Süper Ligi | 8. HAFTA",
-      "publishedUtc": "2026-11-14T13:51:21Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "tH6BO6fZsI0",
-      "title": "Beşiktaş'ın İlk 11 Haftada Attığı Tüm Goller | Trendyol Süper Lig",
-      "publishedUtc": "2026-11-14T12:00:37Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "Iamg24mX5gI",
-      "title": "ESPAÑA vs INGLATERRA: las ESTRELLAS de LALIGA cara a cara",
-      "publishedUtc": "2026-11-14T11:00:14Z",
-      "channel": "LaLiga"
-    },
-    {
-      "id": "ly13T79y57Y",
-      "title": "Paz, Esposito, Modric & MORE | The Best Assists of October | Serie A 2026/27",
-      "publishedUtc": "2026-11-14T10:00:27Z",
-      "channel": "Serie A"
-    },
-    {
-      "id": "20mzCkNYi8o",
-      "title": "Amed SF'nin İlk 11 Haftada Attığı Tüm Goller | Trendyol Süper Lig",
-      "publishedUtc": "2026-11-14T10:00:06Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "SDGBYdATuRg",
-      "title": "Haftanın otomobili: Peugeot 408 İncelemesi | beIN GARAJ",
-      "publishedUtc": "2026-11-14T09:00:26Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "xa6wHK5hL6c",
-      "title": "Haftanın otomobili: Ford Capri İncelemesi | beIN GARAJ",
-      "publishedUtc": "2026-11-14T08:30:04Z",
       "channel": "beIN SPORTS Türkiye"
     }
   ]

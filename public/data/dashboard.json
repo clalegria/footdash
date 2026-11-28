@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-11-28T05:41:56Z",
+  "generatedUtc": "2026-11-28T14:30:17Z",
   "competitions": [
     {
       "id": "liga-portugal",
@@ -2668,21 +2668,21 @@
       "country": "gb-eng"
     },
     {
-      "id": "stoke-city",
-      "name": "Stoke City",
-      "shortName": "Stoke",
-      "abbreviation": "STK",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/336.png",
-      "country": "gb-eng"
-    },
-    {
       "id": "wolverhampton-wanderers",
       "name": "Wolverhampton Wanderers",
       "shortName": "Wolves",
       "abbreviation": "WOL",
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/380.png",
+      "country": "gb-eng"
+    },
+    {
+      "id": "stoke-city",
+      "name": "Stoke City",
+      "shortName": "Stoke",
+      "abbreviation": "STK",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/336.png",
       "country": "gb-eng"
     },
     {
@@ -2722,6 +2722,15 @@
       "country": "gb-eng"
     },
     {
+      "id": "blackburn-rovers",
+      "name": "Blackburn Rovers",
+      "shortName": "Blackburn",
+      "abbreviation": "BLK",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/365.png",
+      "country": "gb-eng"
+    },
+    {
       "id": "swansea-city",
       "name": "Swansea City",
       "shortName": "Swansea",
@@ -2755,15 +2764,6 @@
       "abbreviation": "NOR",
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/381.png",
-      "country": "gb-eng"
-    },
-    {
-      "id": "blackburn-rovers",
-      "name": "Blackburn Rovers",
-      "shortName": "Blackburn",
-      "abbreviation": "BLK",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/365.png",
       "country": "gb-eng"
     },
     {
@@ -2830,21 +2830,21 @@
       "country": "gb-eng"
     },
     {
-      "id": "watford",
-      "name": "Watford",
-      "shortName": "Watford",
-      "abbreviation": "WAT",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/395.png",
-      "country": "gb-eng"
-    },
-    {
       "id": "lincoln-city",
       "name": "Lincoln City",
       "shortName": "Lincoln City",
       "abbreviation": "LCN",
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/314.png",
+      "country": "gb-eng"
+    },
+    {
+      "id": "watford",
+      "name": "Watford",
+      "shortName": "Watford",
+      "abbreviation": "WAT",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/395.png",
       "country": "gb-eng"
     },
     {
@@ -9894,6 +9894,26 @@
     {
       "competitionId": "championship",
       "position": 2,
+      "teamId": "wolverhampton-wanderers",
+      "played": 18,
+      "won": 10,
+      "drawn": 5,
+      "lost": 3,
+      "gf": 31,
+      "ga": 19,
+      "gd": 12,
+      "points": 35,
+      "form": [
+        "W",
+        "D",
+        "W",
+        "W",
+        "D"
+      ]
+    },
+    {
+      "competitionId": "championship",
+      "position": 3,
       "teamId": "stoke-city",
       "played": 17,
       "won": 11,
@@ -9907,26 +9927,6 @@
         "W",
         "W",
         "W",
-        "W",
-        "W"
-      ]
-    },
-    {
-      "competitionId": "championship",
-      "position": 3,
-      "teamId": "wolverhampton-wanderers",
-      "played": 17,
-      "won": 10,
-      "drawn": 4,
-      "lost": 3,
-      "gf": 31,
-      "ga": 19,
-      "gd": 12,
-      "points": 34,
-      "form": [
-        "W",
-        "W",
-        "D",
         "W",
         "W"
       ]
@@ -10014,6 +10014,26 @@
     {
       "competitionId": "championship",
       "position": 8,
+      "teamId": "blackburn-rovers",
+      "played": 18,
+      "won": 8,
+      "drawn": 4,
+      "lost": 6,
+      "gf": 26,
+      "ga": 25,
+      "gd": 1,
+      "points": 28,
+      "form": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "championship",
+      "position": 9,
       "teamId": "swansea-city",
       "played": 17,
       "won": 8,
@@ -10033,7 +10053,7 @@
     },
     {
       "competitionId": "championship",
-      "position": 9,
+      "position": 10,
       "teamId": "sheffield-united",
       "played": 17,
       "won": 7,
@@ -10053,7 +10073,7 @@
     },
     {
       "competitionId": "championship",
-      "position": 10,
+      "position": 11,
       "teamId": "portsmouth",
       "played": 17,
       "won": 7,
@@ -10073,7 +10093,7 @@
     },
     {
       "competitionId": "championship",
-      "position": 11,
+      "position": 12,
       "teamId": "norwich-city",
       "played": 17,
       "won": 8,
@@ -10087,28 +10107,8 @@
         "W",
         "W",
         "W",
-        "W",
-        "D"
-      ]
-    },
-    {
-      "competitionId": "championship",
-      "position": 12,
-      "teamId": "blackburn-rovers",
-      "played": 17,
-      "won": 7,
-      "drawn": 4,
-      "lost": 6,
-      "gf": 25,
-      "ga": 25,
-      "gd": 0,
-      "points": 25,
-      "form": [
-        "L",
-        "L",
-        "W",
         "D",
-        "W"
+        "D"
       ]
     },
     {
@@ -10155,20 +10155,20 @@
       "competitionId": "championship",
       "position": 15,
       "teamId": "charlton-athletic",
-      "played": 17,
+      "played": 18,
       "won": 5,
       "drawn": 5,
-      "lost": 7,
+      "lost": 8,
       "gf": 18,
-      "ga": 25,
-      "gd": -7,
+      "ga": 26,
+      "gd": -8,
       "points": 20,
       "form": [
         "L",
-        "L",
         "W",
         "L",
-        "W"
+        "W",
+        "L"
       ]
     },
     {
@@ -10254,6 +10254,26 @@
     {
       "competitionId": "championship",
       "position": 20,
+      "teamId": "lincoln-city",
+      "played": 18,
+      "won": 4,
+      "drawn": 4,
+      "lost": 10,
+      "gf": 15,
+      "ga": 31,
+      "gd": -16,
+      "points": 16,
+      "form": [
+        "L",
+        "L",
+        "L",
+        "L",
+        "D"
+      ]
+    },
+    {
+      "competitionId": "championship",
+      "position": 21,
       "teamId": "watford",
       "played": 17,
       "won": 4,
@@ -10273,26 +10293,6 @@
     },
     {
       "competitionId": "championship",
-      "position": 21,
-      "teamId": "lincoln-city",
-      "played": 17,
-      "won": 4,
-      "drawn": 3,
-      "lost": 10,
-      "gf": 15,
-      "ga": 31,
-      "gd": -16,
-      "points": 15,
-      "form": [
-        "L",
-        "L",
-        "L",
-        "L",
-        "L"
-      ]
-    },
-    {
-      "competitionId": "championship",
       "position": 22,
       "teamId": "preston-north-end",
       "played": 17,
@@ -10305,10 +10305,10 @@
       "points": 12,
       "form": [
         "L",
-        "L",
         "W",
         "D",
-        "W"
+        "W",
+        "D"
       ]
     },
     {
@@ -11279,80 +11279,6 @@
           "Sport TV"
         ],
         "confidence": "likely"
-      }
-    },
-    {
-      "id": "espn-401879233",
-      "competitionId": "premier-league",
-      "kickoffUtc": "2026-11-21T12:30:00Z",
-      "status": "FINISHED",
-      "home": {
-        "id": "manchester-city",
-        "name": "Manchester City"
-      },
-      "away": {
-        "id": "fulham",
-        "name": "Fulham"
-      },
-      "importance": 0,
-      "source": "espn",
-      "score": {
-        "home": 1,
-        "away": 1
-      },
-      "goals": [
-        {
-          "minute": "16'",
-          "side": "away",
-          "scorer": "Rodrigo Muniz",
-          "assist": "Oscar Bobb",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "57'",
-          "side": "home",
-          "scorer": "Elliot Anderson",
-          "ownGoal": false,
-          "penalty": false
-        }
-      ],
-      "goalDetail": "full",
-      "tvPt": {
-        "channels": [
-          "DAZN"
-        ],
-        "confidence": "likely"
-      },
-      "tvAbroad": [
-        {
-          "country": "gb",
-          "channels": [
-            "Sky Sports",
-            "TNT Sports"
-          ],
-          "confidence": "likely"
-        },
-        {
-          "country": "es",
-          "channels": [
-            "DAZN"
-          ],
-          "confidence": "likely"
-        },
-        {
-          "country": "us",
-          "channels": [
-            "USA Net",
-            "Universo"
-          ],
-          "confidence": "confirmed"
-        }
-      ],
-      "highlight": {
-        "url": "https://www.youtube.com/watch?v=ogAYPDvgqIo",
-        "title": "Resumo | Man City 1-1 Fullham | Premier League 26/27",
-        "channel": "DAZN Portugal"
       }
     },
     {
@@ -13005,58 +12931,20 @@
       ]
     },
     {
-      "id": "espn-401882806",
-      "competitionId": "la-liga",
-      "kickoffUtc": "2026-11-21T13:00:00Z",
-      "status": "FINISHED",
+      "id": "espn-401879213",
+      "competitionId": "premier-league",
+      "kickoffUtc": "2026-12-05T12:30:00Z",
+      "status": "SCHEDULED",
       "home": {
-        "id": "alaves",
-        "name": "Alavés"
+        "id": "chelsea",
+        "name": "Chelsea"
       },
       "away": {
-        "id": "deportivo",
-        "name": "Deportivo"
+        "id": "liverpool",
+        "name": "Liverpool"
       },
       "importance": 0,
       "source": "espn",
-      "score": {
-        "home": 3,
-        "away": 1
-      },
-      "goals": [
-        {
-          "minute": "2'",
-          "side": "home",
-          "scorer": "Ángel Pérez",
-          "assist": "Antonio Blanco",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "41'",
-          "side": "away",
-          "scorer": "Nahuel Tenaglia",
-          "ownGoal": true,
-          "penalty": false
-        },
-        {
-          "minute": "62'",
-          "side": "home",
-          "scorer": "Lucas Boyé",
-          "assist": "Ángel Pérez",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "90'",
-          "side": "home",
-          "scorer": "Denis Suárez",
-          "assist": "Lucas Boyé",
-          "ownGoal": false,
-          "penalty": false
-        }
-      ],
-      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "DAZN"
@@ -13067,33 +12955,19 @@
         {
           "country": "gb",
           "channels": [
-            "Premier Sports",
-            "Disney+"
+            "Sky Sports",
+            "TNT Sports"
           ],
           "confidence": "likely"
         },
         {
           "country": "es",
           "channels": [
-            "Movistar Plus+",
             "DAZN"
           ],
           "confidence": "likely"
-        },
-        {
-          "country": "us",
-          "channels": [
-            "ESPN Deportes",
-            "ESPN+"
-          ],
-          "confidence": "confirmed"
         }
-      ],
-      "highlight": {
-        "url": "https://www.youtube.com/watch?v=HcIrfmHOl9w",
-        "title": "Resumo | Alavés 3-1 Deportivo | LALIGA 26/27",
-        "channel": "DAZN Portugal"
-      }
+      ]
     },
     {
       "id": "espn-401882799",
@@ -13841,7 +13715,7 @@
       "id": "espn-401882796",
       "competitionId": "la-liga",
       "kickoffUtc": "2026-11-28T13:00:00Z",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "home": {
         "id": "real-betis",
         "name": "Real Betis"
@@ -13852,6 +13726,10 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
       "tvPt": {
         "channels": [
           "DAZN"
@@ -14415,46 +14293,23 @@
       ]
     },
     {
-      "id": "espn-401875056",
-      "competitionId": "serie-a",
-      "kickoffUtc": "2026-11-21T14:00:00Z",
-      "status": "FINISHED",
+      "id": "espn-401882780",
+      "competitionId": "la-liga",
+      "kickoffUtc": "2026-12-05T13:00:00Z",
+      "status": "SCHEDULED",
       "home": {
-        "id": "como",
-        "name": "Como"
+        "id": "racing-santander",
+        "name": "Racing Santander"
       },
       "away": {
-        "id": "cagliari",
-        "name": "Cagliari"
+        "id": "deportivo",
+        "name": "Deportivo"
       },
       "importance": 0,
       "source": "espn",
-      "score": {
-        "home": 2,
-        "away": 0
-      },
-      "goals": [
-        {
-          "minute": "24'",
-          "side": "home",
-          "scorer": "Jacobo Ramón",
-          "assist": "Yan Couto",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "56'",
-          "side": "home",
-          "scorer": "Lucas Da Cunha",
-          "assist": "Yan Couto",
-          "ownGoal": false,
-          "penalty": false
-        }
-      ],
-      "goalDetail": "full",
       "tvPt": {
         "channels": [
-          "Sport TV"
+          "DAZN"
         ],
         "confidence": "likely"
       },
@@ -14462,13 +14317,15 @@
         {
           "country": "gb",
           "channels": [
-            "TNT Sports"
+            "Premier Sports",
+            "Disney+"
           ],
           "confidence": "likely"
         },
         {
           "country": "es",
           "channels": [
+            "Movistar Plus+",
             "DAZN"
           ],
           "confidence": "likely"
@@ -14476,97 +14333,11 @@
         {
           "country": "us",
           "channels": [
-            "Paramount+"
+            "ESPN+"
           ],
           "confidence": "confirmed"
         }
-      ],
-      "highlight": {
-        "url": "https://www.youtube.com/watch?v=jx_IzHIRrps",
-        "title": "Como Back To Winning Ways | COMO-CAGLIARI | HIGHLIGHTS | Serie A 2026/27",
-        "channel": "Serie A"
-      }
-    },
-    {
-      "id": "espn-401874981",
-      "competitionId": "serie-a",
-      "kickoffUtc": "2026-11-21T14:00:00Z",
-      "status": "FINISHED",
-      "home": {
-        "id": "lazio",
-        "name": "Lazio"
-      },
-      "away": {
-        "id": "lecce",
-        "name": "Lecce"
-      },
-      "importance": 0,
-      "source": "espn",
-      "score": {
-        "home": 3,
-        "away": 0
-      },
-      "goals": [
-        {
-          "minute": "25'",
-          "side": "home",
-          "scorer": "Tijjani Noslin",
-          "assist": "Gustav Isaksen",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "68'",
-          "side": "home",
-          "scorer": "Tijjani Noslin",
-          "assist": "Kenneth Taylor",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "90'",
-          "side": "home",
-          "scorer": "Davide Frattesi",
-          "assist": "Matteo Cancellieri",
-          "ownGoal": false,
-          "penalty": false
-        }
-      ],
-      "goalDetail": "full",
-      "tvPt": {
-        "channels": [
-          "Sport TV"
-        ],
-        "confidence": "likely"
-      },
-      "tvAbroad": [
-        {
-          "country": "gb",
-          "channels": [
-            "TNT Sports"
-          ],
-          "confidence": "likely"
-        },
-        {
-          "country": "es",
-          "channels": [
-            "DAZN"
-          ],
-          "confidence": "likely"
-        },
-        {
-          "country": "us",
-          "channels": [
-            "Paramount+"
-          ],
-          "confidence": "confirmed"
-        }
-      ],
-      "highlight": {
-        "url": "https://www.youtube.com/watch?v=Q6nFh3GTRdg",
-        "title": "Noslin Shines In Lazio Dominant Win | LAZIO-LECCE | HIGHLIGHTS | Serie A 2026/27",
-        "channel": "Serie A"
-      }
+      ]
     },
     {
       "id": "espn-401874967",
@@ -15327,7 +15098,7 @@
       "id": "espn-401875081",
       "competitionId": "serie-a",
       "kickoffUtc": "2026-11-28T14:00:00Z",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "home": {
         "id": "frosinone",
         "name": "Frosinone"
@@ -15338,6 +15109,10 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
       "tvPt": {
         "channels": [
           "Sport TV"
@@ -15776,76 +15551,23 @@
       ]
     },
     {
-      "id": "espn-401884732",
-      "competitionId": "bundesliga",
-      "kickoffUtc": "2026-11-21T14:30:00Z",
-      "status": "FINISHED",
+      "id": "espn-401874975",
+      "competitionId": "serie-a",
+      "kickoffUtc": "2026-12-05T14:00:00Z",
+      "status": "SCHEDULED",
       "home": {
-        "id": "1-fc-union-berlin",
-        "name": "1. FC Union Berlin"
+        "id": "monza",
+        "name": "Monza"
       },
       "away": {
-        "id": "rb-leipzig",
-        "name": "RB Leipzig"
+        "id": "como",
+        "name": "Como"
       },
       "importance": 0,
       "source": "espn",
-      "score": {
-        "home": 1,
-        "away": 5
-      },
-      "goals": [
-        {
-          "minute": "18'",
-          "side": "away",
-          "scorer": "Antonio Nusa",
-          "ownGoal": false,
-          "penalty": true
-        },
-        {
-          "minute": "41'",
-          "side": "home",
-          "scorer": "Michel Aebischer",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "50'",
-          "side": "away",
-          "scorer": "Rômulo",
-          "assist": "Brajan Gruda",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "72'",
-          "side": "away",
-          "scorer": "Brajan Gruda",
-          "assist": "Christopher Nkunku",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "76'",
-          "side": "away",
-          "scorer": "Rocco Reitz",
-          "assist": "David Raum",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "89'",
-          "side": "away",
-          "scorer": "Ridle Baku",
-          "assist": "Tidiam Gomis",
-          "ownGoal": false,
-          "penalty": false
-        }
-      ],
-      "goalDetail": "full",
       "tvPt": {
         "channels": [
-          "DAZN"
+          "Sport TV"
         ],
         "confidence": "likely"
       },
@@ -15853,313 +15575,25 @@
         {
           "country": "gb",
           "channels": [
-            "Sky Sports"
+            "TNT Sports"
           ],
           "confidence": "likely"
         },
         {
           "country": "es",
           "channels": [
-            "Movistar Plus+"
+            "DAZN"
           ],
           "confidence": "likely"
         },
         {
           "country": "us",
           "channels": [
-            "Fandango"
+            "Paramount+"
           ],
           "confidence": "confirmed"
         }
-      ],
-      "highlight": {
-        "url": "https://www.youtube.com/watch?v=TIeusIZuHr4",
-        "title": "RB Shows No Mercy! | UNION BERLIN - RB LEIPZIG | Highlights | Matchday 10 – Bundesliga 2026/27",
-        "channel": "Bundesliga"
-      }
-    },
-    {
-      "id": "espn-401884735",
-      "competitionId": "bundesliga",
-      "kickoffUtc": "2026-11-21T14:30:00Z",
-      "status": "FINISHED",
-      "home": {
-        "id": "bayer-leverkusen",
-        "name": "Bayer Leverkusen"
-      },
-      "away": {
-        "id": "sc-paderborn-07",
-        "name": "SC Paderborn 07"
-      },
-      "importance": 0,
-      "source": "espn",
-      "score": {
-        "home": 4,
-        "away": 0
-      },
-      "goals": [
-        {
-          "minute": "14'",
-          "side": "home",
-          "scorer": "Afonso Moreira",
-          "assist": "Malik Tillman",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "47'",
-          "side": "home",
-          "scorer": "Afonso Moreira",
-          "assist": "Nathan Tella",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "51'",
-          "side": "home",
-          "scorer": "Patrik Schick",
-          "assist": "Nathan Tella",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "59'",
-          "side": "home",
-          "scorer": "Ezequiel Fernández",
-          "assist": "Afonso Moreira",
-          "ownGoal": false,
-          "penalty": false
-        }
-      ],
-      "goalDetail": "full",
-      "tvPt": {
-        "channels": [
-          "DAZN"
-        ],
-        "confidence": "likely"
-      },
-      "tvAbroad": [
-        {
-          "country": "gb",
-          "channels": [
-            "Sky Sports"
-          ],
-          "confidence": "likely"
-        },
-        {
-          "country": "es",
-          "channels": [
-            "Movistar Plus+"
-          ],
-          "confidence": "likely"
-        },
-        {
-          "country": "us",
-          "channels": [
-            "Fandango"
-          ],
-          "confidence": "confirmed"
-        }
-      ],
-      "highlight": {
-        "url": "https://www.youtube.com/watch?v=SiEqo0jnp7Q",
-        "title": "Magical Performance! | BAYER 04 LEVERKUSEN - SC PADERBORN | Highlights | Matchday 10 – Bundesliga",
-        "channel": "Bundesliga"
-      }
-    },
-    {
-      "id": "espn-401884731",
-      "competitionId": "bundesliga",
-      "kickoffUtc": "2026-11-21T14:30:00Z",
-      "status": "FINISHED",
-      "home": {
-        "id": "borussia-monchengladbach",
-        "name": "Borussia Mönchengladbach"
-      },
-      "away": {
-        "id": "borussia-dortmund",
-        "name": "Borussia Dortmund"
-      },
-      "importance": 0,
-      "source": "espn",
-      "score": {
-        "home": 0,
-        "away": 1
-      },
-      "goals": [
-        {
-          "minute": "80'",
-          "side": "away",
-          "scorer": "Felix Nmecha",
-          "ownGoal": false,
-          "penalty": false
-        }
-      ],
-      "goalDetail": "full",
-      "tvPt": {
-        "channels": [
-          "DAZN"
-        ],
-        "confidence": "likely"
-      },
-      "tvAbroad": [
-        {
-          "country": "gb",
-          "channels": [
-            "Sky Sports"
-          ],
-          "confidence": "likely"
-        },
-        {
-          "country": "es",
-          "channels": [
-            "Movistar Plus+"
-          ],
-          "confidence": "likely"
-        },
-        {
-          "country": "us",
-          "channels": [
-            "Fandango"
-          ],
-          "confidence": "confirmed"
-        }
-      ],
-      "highlight": {
-        "url": "https://www.youtube.com/watch?v=I9zCBwd5ywU",
-        "title": "(N)MATCHWINNER NMECHA! | BORUSSIA M'GLADBACH - BORUSSIA DORTMUND | Highlights | MD 10 – Bundesliga",
-        "channel": "Bundesliga"
-      }
-    },
-    {
-      "id": "espn-401884734",
-      "competitionId": "bundesliga",
-      "kickoffUtc": "2026-11-21T14:30:00Z",
-      "status": "FINISHED",
-      "home": {
-        "id": "eintracht-frankfurt",
-        "name": "Eintracht Frankfurt"
-      },
-      "away": {
-        "id": "tsg-hoffenheim",
-        "name": "TSG Hoffenheim"
-      },
-      "importance": 0,
-      "source": "espn",
-      "score": {
-        "home": 1,
-        "away": 0
-      },
-      "goals": [
-        {
-          "minute": "25'",
-          "side": "home",
-          "scorer": "Jonathan Burkardt",
-          "assist": "Ansgar Knauff",
-          "ownGoal": false,
-          "penalty": false
-        }
-      ],
-      "goalDetail": "full",
-      "tvPt": {
-        "channels": [
-          "DAZN"
-        ],
-        "confidence": "likely"
-      },
-      "tvAbroad": [
-        {
-          "country": "gb",
-          "channels": [
-            "Sky Sports"
-          ],
-          "confidence": "likely"
-        },
-        {
-          "country": "es",
-          "channels": [
-            "Movistar Plus+"
-          ],
-          "confidence": "likely"
-        },
-        {
-          "country": "us",
-          "channels": [
-            "Fandango"
-          ],
-          "confidence": "confirmed"
-        }
-      ],
-      "highlight": {
-        "url": "https://www.youtube.com/watch?v=YxsFVuJQNag",
-        "title": "TWO Missed Penalties! | EINTRACHT FRANKFURT - HOFFENHEIM | Highlights | Matchday 10 – Bundesliga",
-        "channel": "Bundesliga"
-      }
-    },
-    {
-      "id": "espn-401884728",
-      "competitionId": "bundesliga",
-      "kickoffUtc": "2026-11-21T14:30:00Z",
-      "status": "FINISHED",
-      "home": {
-        "id": "sv-elversberg",
-        "name": "SV Elversberg"
-      },
-      "away": {
-        "id": "sc-freiburg",
-        "name": "SC Freiburg"
-      },
-      "importance": 0,
-      "source": "espn",
-      "score": {
-        "home": 0,
-        "away": 1
-      },
-      "goals": [
-        {
-          "minute": "68'",
-          "side": "away",
-          "scorer": "Igor Matanovic",
-          "assist": "Niklas Beste",
-          "ownGoal": false,
-          "penalty": false
-        }
-      ],
-      "goalDetail": "full",
-      "tvPt": {
-        "channels": [
-          "DAZN"
-        ],
-        "confidence": "likely"
-      },
-      "tvAbroad": [
-        {
-          "country": "gb",
-          "channels": [
-            "Sky Sports"
-          ],
-          "confidence": "likely"
-        },
-        {
-          "country": "es",
-          "channels": [
-            "Movistar Plus+"
-          ],
-          "confidence": "likely"
-        },
-        {
-          "country": "us",
-          "channels": [
-            "Fandango"
-          ],
-          "confidence": "confirmed"
-        }
-      ],
-      "highlight": {
-        "url": "https://www.youtube.com/watch?v=SlfD9fhbfK0",
-        "title": "Third Win In A Row! | SV ELVERSBERG - SC FREIBURG | Highlights | Matchday 10 – Bundesliga 2026/27",
-        "channel": "Bundesliga"
-      }
+      ]
     },
     {
       "id": "espn-401884729",
@@ -16863,6 +16297,196 @@
       "away": {
         "id": "sc-paderborn-07",
         "name": "SC Paderborn 07"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        }
+      ]
+    },
+    {
+      "id": "espn-401884712",
+      "competitionId": "bundesliga",
+      "kickoffUtc": "2026-12-05T14:30:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "1-fc-union-berlin",
+        "name": "1. FC Union Berlin"
+      },
+      "away": {
+        "id": "hamburg-sv",
+        "name": "Hamburg SV"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        }
+      ]
+    },
+    {
+      "id": "espn-401884716",
+      "competitionId": "bundesliga",
+      "kickoffUtc": "2026-12-05T14:30:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "bayer-leverkusen",
+        "name": "Bayer Leverkusen"
+      },
+      "away": {
+        "id": "borussia-monchengladbach",
+        "name": "Borussia Mönchengladbach"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        }
+      ]
+    },
+    {
+      "id": "espn-401884713",
+      "competitionId": "bundesliga",
+      "kickoffUtc": "2026-12-05T14:30:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "fc-augsburg",
+        "name": "FC Augsburg"
+      },
+      "away": {
+        "id": "fc-cologne",
+        "name": "FC Cologne"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        }
+      ]
+    },
+    {
+      "id": "espn-401884717",
+      "competitionId": "bundesliga",
+      "kickoffUtc": "2026-12-05T14:30:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "rb-leipzig",
+        "name": "RB Leipzig"
+      },
+      "away": {
+        "id": "mainz",
+        "name": "Mainz"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "DAZN"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        }
+      ]
+    },
+    {
+      "id": "espn-401884715",
+      "competitionId": "bundesliga",
+      "kickoffUtc": "2026-12-05T14:30:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "sc-freiburg",
+        "name": "SC Freiburg"
+      },
+      "away": {
+        "id": "tsg-hoffenheim",
+        "name": "TSG Hoffenheim"
       },
       "importance": 0,
       "source": "espn",
@@ -25379,150 +25003,6 @@
       }
     },
     {
-      "id": "espn-401888247",
-      "competitionId": "super-lig",
-      "kickoffUtc": "2026-11-21T10:30:00Z",
-      "status": "FINISHED",
-      "home": {
-        "id": "genclerbirligi",
-        "name": "Genclerbirligi"
-      },
-      "away": {
-        "id": "gaziantep-fk",
-        "name": "Gaziantep FK"
-      },
-      "importance": 0,
-      "source": "espn",
-      "score": {
-        "home": 1,
-        "away": 0
-      },
-      "goals": [
-        {
-          "minute": "9'",
-          "side": "home",
-          "scorer": "Adama Traoré",
-          "ownGoal": false,
-          "penalty": false
-        }
-      ],
-      "goalDetail": "full",
-      "tvPt": {
-        "channels": [
-          "Sport TV"
-        ],
-        "confidence": "likely"
-      },
-      "highlight": {
-        "url": "https://www.youtube.com/watch?v=yXlVPEBNKi0",
-        "title": "Gençlerbirliği - Gaziantep FK - Highlights/Özet | Trendyol Süper Lig - 2026/27",
-        "channel": "beIN SPORTS Türkiye"
-      }
-    },
-    {
-      "id": "espn-401888369",
-      "competitionId": "super-lig",
-      "kickoffUtc": "2026-11-21T13:00:00Z",
-      "status": "FINISHED",
-      "home": {
-        "id": "amed-sfk",
-        "name": "Amed SFK"
-      },
-      "away": {
-        "id": "caykur-rizespor",
-        "name": "Caykur Rizespor"
-      },
-      "importance": 0,
-      "source": "espn",
-      "score": {
-        "home": 0,
-        "away": 2
-      },
-      "goals": [
-        {
-          "minute": "19'",
-          "side": "away",
-          "scorer": "Ali Sowe",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "54'",
-          "side": "away",
-          "scorer": "Ali Sowe",
-          "ownGoal": false,
-          "penalty": false
-        }
-      ],
-      "goalDetail": "full",
-      "tvPt": {
-        "channels": [
-          "Sport TV"
-        ],
-        "confidence": "likely"
-      },
-      "highlight": {
-        "url": "https://www.youtube.com/watch?v=CK058_bUGA4",
-        "title": "Amed SF - Çaykur Rizespor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
-        "channel": "beIN SPORTS Türkiye"
-      }
-    },
-    {
-      "id": "espn-401888245",
-      "competitionId": "super-lig",
-      "kickoffUtc": "2026-11-21T13:00:00Z",
-      "status": "FINISHED",
-      "home": {
-        "id": "galatasaray",
-        "name": "Galatasaray"
-      },
-      "away": {
-        "id": "samsunspor",
-        "name": "Samsunspor"
-      },
-      "importance": 0,
-      "source": "espn",
-      "score": {
-        "home": 2,
-        "away": 1
-      },
-      "goals": [
-        {
-          "minute": "4'",
-          "side": "home",
-          "scorer": "Lucas Torreira",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "53'",
-          "side": "home",
-          "scorer": "Yunus Akgün",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "57'",
-          "side": "away",
-          "scorer": "Mohamed Bayo",
-          "ownGoal": false,
-          "penalty": false
-        }
-      ],
-      "goalDetail": "full",
-      "tvPt": {
-        "channels": [
-          "Sport TV"
-        ],
-        "confidence": "likely"
-      },
-      "highlight": {
-        "url": "https://www.youtube.com/watch?v=2nTTdLj7L_4",
-        "title": "Galatasaray - Samsunspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
-        "channel": "beIN SPORTS Türkiye"
-      }
-    },
-    {
       "id": "espn-401888244",
       "competitionId": "super-lig",
       "kickoffUtc": "2026-11-21T16:00:00Z",
@@ -26001,7 +25481,7 @@
       "id": "espn-401888236",
       "competitionId": "super-lig",
       "kickoffUtc": "2026-11-28T13:00:00Z",
-      "status": "SCHEDULED",
+      "status": "LIVE",
       "home": {
         "id": "samsunspor",
         "name": "Samsunspor"
@@ -26012,6 +25492,10 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
       "tvPt": {
         "channels": [
           "Sport TV"
@@ -26163,6 +25647,50 @@
       "away": {
         "id": "caykur-rizespor",
         "name": "Caykur Rizespor"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      }
+    },
+    {
+      "id": "espn-401888232",
+      "competitionId": "super-lig",
+      "kickoffUtc": "2026-12-05T10:30:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "konyaspor",
+        "name": "Konyaspor"
+      },
+      "away": {
+        "id": "gaziantep-fk",
+        "name": "Gaziantep FK"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      }
+    },
+    {
+      "id": "espn-401888365",
+      "competitionId": "super-lig",
+      "kickoffUtc": "2026-12-05T13:00:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "amed-sfk",
+        "name": "Amed SFK"
+      },
+      "away": {
+        "id": "alanyaspor",
+        "name": "Alanyaspor"
       },
       "importance": 0,
       "source": "espn",
@@ -26954,162 +26482,6 @@
       },
       "importance": 0,
       "source": "espn"
-    },
-    {
-      "id": "espn-401880156",
-      "competitionId": "championship",
-      "kickoffUtc": "2026-11-21T12:30:00Z",
-      "status": "FINISHED",
-      "home": {
-        "id": "millwall",
-        "name": "Millwall"
-      },
-      "away": {
-        "id": "queens-park-rangers",
-        "name": "Queens Park Rangers"
-      },
-      "importance": 0,
-      "source": "espn",
-      "score": {
-        "home": 0,
-        "away": 1
-      },
-      "goals": [
-        {
-          "minute": "45+1'",
-          "side": "away",
-          "scorer": "Nicolas Madsen",
-          "ownGoal": false,
-          "penalty": false
-        }
-      ],
-      "goalDetail": "full",
-      "tvAbroad": [
-        {
-          "country": "gb",
-          "channels": [
-            "Sky Sports"
-          ],
-          "confidence": "likely"
-        },
-        {
-          "country": "us",
-          "channels": [
-            "Paramount+"
-          ],
-          "confidence": "confirmed"
-        }
-      ]
-    },
-    {
-      "id": "espn-401880155",
-      "competitionId": "championship",
-      "kickoffUtc": "2026-11-21T12:30:00Z",
-      "status": "FINISHED",
-      "home": {
-        "id": "norwich-city",
-        "name": "Norwich City"
-      },
-      "away": {
-        "id": "cardiff-city",
-        "name": "Cardiff City"
-      },
-      "importance": 0,
-      "source": "espn",
-      "score": {
-        "home": 2,
-        "away": 1
-      },
-      "goals": [
-        {
-          "minute": "48'",
-          "side": "away",
-          "scorer": "Yousef Salech",
-          "assist": "Alex Robertson",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "62'",
-          "side": "home",
-          "scorer": "Paris Maghoma",
-          "assist": "Anthony Musaba",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "68'",
-          "side": "home",
-          "scorer": "Mathias Kvistgaarden",
-          "ownGoal": false,
-          "penalty": false
-        }
-      ],
-      "goalDetail": "full",
-      "tvAbroad": [
-        {
-          "country": "gb",
-          "channels": [
-            "Sky Sports"
-          ],
-          "confidence": "likely"
-        },
-        {
-          "country": "us",
-          "channels": [
-            "Paramount+"
-          ],
-          "confidence": "confirmed"
-        }
-      ]
-    },
-    {
-      "id": "espn-401880153",
-      "competitionId": "championship",
-      "kickoffUtc": "2026-11-21T12:30:00Z",
-      "status": "FINISHED",
-      "home": {
-        "id": "southampton",
-        "name": "Southampton"
-      },
-      "away": {
-        "id": "derby-county",
-        "name": "Derby County"
-      },
-      "importance": 0,
-      "source": "espn",
-      "score": {
-        "home": 2,
-        "away": 0
-      },
-      "goals": [
-        {
-          "minute": "57'",
-          "side": "home",
-          "scorer": "Cyle Larin",
-          "assist": "Finn Azaz",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "90+5'",
-          "side": "home",
-          "scorer": "Divin Mubama",
-          "assist": "Lewis Dobbin",
-          "ownGoal": false,
-          "penalty": false
-        }
-      ],
-      "goalDetail": "full",
-      "tvAbroad": [
-        {
-          "country": "gb",
-          "channels": [
-            "Sky Sports"
-          ],
-          "confidence": "likely"
-        }
-      ]
     },
     {
       "id": "espn-401880160",
@@ -28321,7 +27693,7 @@
       "id": "espn-401880135",
       "competitionId": "championship",
       "kickoffUtc": "2026-11-28T12:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "blackburn-rovers",
         "name": "Blackburn Rovers"
@@ -28332,6 +27704,21 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "goals": [
+        {
+          "minute": "77'",
+          "side": "home",
+          "scorer": "Kristi Montgomery",
+          "ownGoal": false,
+          "penalty": false,
+          "assist": "Todd Cantwell"
+        }
+      ],
+      "goalDetail": "full",
       "tvAbroad": [
         {
           "country": "gb",
@@ -28346,7 +27733,7 @@
       "id": "espn-401880133",
       "competitionId": "championship",
       "kickoffUtc": "2026-11-28T12:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "lincoln-city",
         "name": "Lincoln City"
@@ -28357,6 +27744,12 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "goals": [],
+      "goalDetail": "full",
       "tvAbroad": [
         {
           "country": "gb",
@@ -28378,7 +27771,7 @@
       "id": "espn-401880131",
       "competitionId": "championship",
       "kickoffUtc": "2026-11-28T12:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "preston-north-end",
         "name": "Preston North End"
@@ -28389,6 +27782,27 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "goals": [
+        {
+          "minute": "74'",
+          "side": "home",
+          "scorer": "Delano Burgzorg",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "minute": "86'",
+          "side": "away",
+          "scorer": "Sam Field",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvAbroad": [
         {
           "country": "gb",
@@ -28670,6 +28084,127 @@
             "Paramount+"
           ],
           "confidence": "confirmed"
+        }
+      ]
+    },
+    {
+      "id": "espn-401880124",
+      "competitionId": "championship",
+      "kickoffUtc": "2026-12-05T12:30:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "bolton-wanderers",
+        "name": "Bolton Wanderers"
+      },
+      "away": {
+        "id": "blackburn-rovers",
+        "name": "Blackburn Rovers"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
+    },
+    {
+      "id": "espn-401880123",
+      "competitionId": "championship",
+      "kickoffUtc": "2026-12-05T12:30:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "bristol-city",
+        "name": "Bristol City"
+      },
+      "away": {
+        "id": "swansea-city",
+        "name": "Swansea City"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
+    },
+    {
+      "id": "espn-401880119",
+      "competitionId": "championship",
+      "kickoffUtc": "2026-12-05T12:30:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "middlesbrough",
+        "name": "Middlesbrough"
+      },
+      "away": {
+        "id": "derby-county",
+        "name": "Derby County"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
+    },
+    {
+      "id": "espn-401880114",
+      "competitionId": "championship",
+      "kickoffUtc": "2026-12-05T12:30:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "watford",
+        "name": "Watford"
+      },
+      "away": {
+        "id": "millwall",
+        "name": "Millwall"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "Sky Sports"
+          ],
+          "confidence": "likely"
         }
       ]
     },
@@ -31225,18 +30760,18 @@
           "value": 4
         },
         {
-          "playerName": "Daichi Kamada",
-          "teamId": "crystal-palace",
-          "value": 3
-        },
-        {
           "playerName": "Cole Palmer",
           "teamId": "chelsea",
           "value": 3
         },
         {
-          "playerName": "Maxim De Cuyper",
-          "teamId": "brighton-hove-albion",
+          "playerName": "Morgan Gibbs-White",
+          "teamId": "nottingham-forest",
+          "value": 3
+        },
+        {
+          "playerName": "Daichi Kamada",
+          "teamId": "crystal-palace",
           "value": 3
         }
       ]
@@ -31257,7 +30792,7 @@
         {
           "playerName": "Yassir Zabiri",
           "teamId": "racing-santander",
-          "value": 11
+          "value": 12
         },
         {
           "playerName": "Lamine Yamal",
@@ -31317,6 +30852,11 @@
           "value": 5
         },
         {
+          "playerName": "Iñigo Vicente",
+          "teamId": "racing-santander",
+          "value": 4
+        },
+        {
           "playerName": "Álex Berenguer",
           "teamId": "athletic-club",
           "value": 4
@@ -31339,11 +30879,6 @@
         {
           "playerName": "Anthony Gordon",
           "teamId": "fc-barcelona",
-          "value": 4
-        },
-        {
-          "playerName": "Julián Álvarez",
-          "teamId": "atletico-madrid",
           "value": 4
         }
       ]
@@ -31461,7 +30996,7 @@
         {
           "playerName": "Niclas Füllkrug",
           "teamId": "werder-bremen",
-          "value": 10
+          "value": 11
         },
         {
           "playerName": "Patrik Schick",
@@ -31638,6 +31173,11 @@
           "value": 4
         },
         {
+          "playerName": "Pablo Pagis",
+          "teamId": "paris-fc",
+          "value": 3
+        },
+        {
           "playerName": "Zachary Athekame",
           "teamId": "lyon",
           "value": 3
@@ -31653,18 +31193,13 @@
           "value": 3
         },
         {
-          "playerName": "Pablo Pagis",
-          "teamId": "paris-fc",
+          "playerName": "Kamory Doumbia",
+          "teamId": "brest",
           "value": 3
         },
         {
           "playerName": "Corentin Tolisso",
           "teamId": "lyon",
-          "value": 3
-        },
-        {
-          "playerName": "Romain Faivre",
-          "teamId": "aj-auxerre",
           "value": 3
         }
       ]
@@ -31996,6 +31531,11 @@
         {
           "playerName": "Thom Van Bergen",
           "teamId": "fc-groningen",
+          "value": 10
+        },
+        {
+          "playerName": "Brynjólfur Willumsson",
+          "teamId": "fc-groningen",
           "value": 9
         },
         {
@@ -32006,11 +31546,6 @@
         {
           "playerName": "Sören Tengstedt",
           "teamId": "go-ahead-eagles",
-          "value": 9
-        },
-        {
-          "playerName": "Brynjólfur Willumsson",
-          "teamId": "fc-groningen",
           "value": 9
         },
         {
@@ -32332,7 +31867,7 @@
         {
           "playerName": "Kaio Jorge",
           "teamId": "cruzeiro",
-          "value": 14
+          "value": 15
         },
         {
           "playerName": "Samuel Lino",
@@ -32397,13 +31932,13 @@
           "value": 7
         },
         {
-          "playerName": "José Manuel López",
-          "teamId": "palmeiras",
+          "playerName": "Matheus Pereira",
+          "teamId": "cruzeiro",
           "value": 7
         },
         {
-          "playerName": "Matheus Pereira",
-          "teamId": "cruzeiro",
+          "playerName": "José Manuel López",
+          "teamId": "palmeiras",
           "value": 7
         },
         {
@@ -32514,13 +32049,13 @@
           "value": 4
         },
         {
-          "playerName": "Rayan Raveloson",
-          "teamId": "amed-sfk",
-          "value": 3
+          "playerName": "Haris Hajradinovic",
+          "teamId": "kasimpasa",
+          "value": 4
         },
         {
-          "playerName": "Mohamed Salah",
-          "teamId": "trabzonspor",
+          "playerName": "Rayan Raveloson",
+          "teamId": "amed-sfk",
           "value": 3
         }
       ]
@@ -32681,8 +32216,8 @@
           "value": 6
         },
         {
-          "playerName": "Tonni Adamsen",
-          "teamId": "rapid-vienna",
+          "playerName": "Alexander Hofleitner",
+          "teamId": "grazer-ak",
           "value": 5
         }
       ],
@@ -32703,6 +32238,11 @@
           "value": 3
         },
         {
+          "playerName": "Niklas Niehoff",
+          "teamId": "sc-rheindorf-altach",
+          "value": 2
+        },
+        {
           "playerName": "Danilo Soares",
           "teamId": "austria-lustenau",
           "value": 2
@@ -32720,11 +32260,6 @@
         {
           "playerName": "Melayro Bogarde",
           "teamId": "lask-linz",
-          "value": 2
-        },
-        {
-          "playerName": "Niklas Niehoff",
-          "teamId": "sc-rheindorf-altach",
           "value": 2
         },
         {
@@ -32958,109 +32493,109 @@
     {
       "competitionId": "liga-portugal",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-28T05:41:56Z",
+      "lastSuccessUtc": "2026-11-28T14:30:17Z",
       "stale": false
     },
     {
       "competitionId": "premier-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-28T05:41:56Z",
+      "lastSuccessUtc": "2026-11-28T14:30:17Z",
       "stale": false
     },
     {
       "competitionId": "la-liga",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-28T05:41:56Z",
+      "lastSuccessUtc": "2026-11-28T14:30:17Z",
       "stale": false
     },
     {
       "competitionId": "serie-a",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-28T05:41:56Z",
+      "lastSuccessUtc": "2026-11-28T14:30:17Z",
       "stale": false
     },
     {
       "competitionId": "bundesliga",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-28T05:41:56Z",
+      "lastSuccessUtc": "2026-11-28T14:30:17Z",
       "stale": false
     },
     {
       "competitionId": "ligue-1",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-28T05:41:56Z",
+      "lastSuccessUtc": "2026-11-28T14:30:17Z",
       "stale": false
     },
     {
       "competitionId": "champions-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-28T05:41:56Z",
+      "lastSuccessUtc": "2026-11-28T14:30:17Z",
       "stale": false
     },
     {
       "competitionId": "europa-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-28T05:41:56Z",
+      "lastSuccessUtc": "2026-11-28T14:30:17Z",
       "stale": false
     },
     {
       "competitionId": "conference-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-28T05:41:56Z",
+      "lastSuccessUtc": "2026-11-28T14:30:17Z",
       "stale": false
     },
     {
       "competitionId": "eredivisie",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-28T05:41:56Z",
+      "lastSuccessUtc": "2026-11-28T14:30:17Z",
       "stale": false
     },
     {
       "competitionId": "scottish-premiership",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-28T05:41:56Z",
+      "lastSuccessUtc": "2026-11-28T14:30:17Z",
       "stale": false
     },
     {
       "competitionId": "belgian-pro-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-28T05:41:56Z",
+      "lastSuccessUtc": "2026-11-28T14:30:17Z",
       "stale": false
     },
     {
       "competitionId": "brasileirao",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-28T05:41:56Z",
+      "lastSuccessUtc": "2026-11-28T14:30:17Z",
       "stale": false
     },
     {
       "competitionId": "super-lig",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-28T05:41:56Z",
+      "lastSuccessUtc": "2026-11-28T14:30:17Z",
       "stale": false
     },
     {
       "competitionId": "greek-super-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-28T05:41:56Z",
+      "lastSuccessUtc": "2026-11-28T14:30:17Z",
       "stale": false
     },
     {
       "competitionId": "austrian-bundesliga",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-28T05:41:56Z",
+      "lastSuccessUtc": "2026-11-28T14:30:17Z",
       "stale": false
     },
     {
       "competitionId": "championship",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-28T05:41:56Z",
+      "lastSuccessUtc": "2026-11-28T14:30:17Z",
       "stale": false
     },
     {
       "competitionId": "libertadores",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-28T05:41:56Z",
+      "lastSuccessUtc": "2026-11-28T14:30:17Z",
       "stale": false
     }
   ],
