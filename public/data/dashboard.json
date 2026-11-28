@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-11-28T18:17:44Z",
+  "generatedUtc": "2026-11-28T19:17:46Z",
   "competitions": [
     {
       "id": "liga-portugal",
@@ -2101,6 +2101,15 @@
       "country": "be"
     },
     {
+      "id": "cercle-brugge-ksv",
+      "name": "Cercle Brugge KSV",
+      "shortName": "Cercle Brugge",
+      "abbreviation": "CBK",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3610.png",
+      "country": "be"
+    },
+    {
       "id": "kvc-westerlo",
       "name": "KVC Westerlo",
       "shortName": "Westerlo",
@@ -2134,15 +2143,6 @@
       "abbreviation": "ANT",
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/17544.png",
-      "country": "be"
-    },
-    {
-      "id": "cercle-brugge-ksv",
-      "name": "Cercle Brugge KSV",
-      "shortName": "Cercle Brugge",
-      "abbreviation": "CBK",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3610.png",
       "country": "be"
     },
     {
@@ -4391,19 +4391,19 @@
       "competitionId": "serie-a",
       "position": 1,
       "teamId": "lazio",
-      "played": 12,
-      "won": 10,
+      "played": 13,
+      "won": 11,
       "drawn": 2,
       "lost": 0,
-      "gf": 28,
-      "ga": 9,
-      "gd": 19,
-      "points": 32,
+      "gf": 30,
+      "ga": 10,
+      "gd": 20,
+      "points": 35,
       "form": [
         "W",
         "W",
-        "W",
         "D",
+        "W",
         "W"
       ]
     },
@@ -4631,19 +4631,19 @@
       "competitionId": "serie-a",
       "position": 13,
       "teamId": "torino",
-      "played": 12,
+      "played": 13,
       "won": 4,
       "drawn": 2,
-      "lost": 6,
-      "gf": 15,
-      "ga": 18,
-      "gd": -3,
+      "lost": 7,
+      "gf": 16,
+      "ga": 20,
+      "gd": -4,
       "points": 14,
       "form": [
-        "W",
         "L",
         "L",
         "D",
+        "L",
         "L"
       ]
     },
@@ -8394,6 +8394,26 @@
     {
       "competitionId": "belgian-pro-league",
       "position": 9,
+      "teamId": "cercle-brugge-ksv",
+      "played": 13,
+      "won": 4,
+      "drawn": 3,
+      "lost": 6,
+      "gf": 18,
+      "ga": 23,
+      "gd": -5,
+      "points": 15,
+      "form": [
+        "L",
+        "W",
+        "W",
+        "W",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "belgian-pro-league",
+      "position": 10,
       "teamId": "kvc-westerlo",
       "played": 13,
       "won": 4,
@@ -8413,7 +8433,7 @@
     },
     {
       "competitionId": "belgian-pro-league",
-      "position": 10,
+      "position": 11,
       "teamId": "waasland-beveren",
       "played": 12,
       "won": 4,
@@ -8433,7 +8453,7 @@
     },
     {
       "competitionId": "belgian-pro-league",
-      "position": 11,
+      "position": 12,
       "teamId": "oh-leuven",
       "played": 13,
       "won": 3,
@@ -8453,7 +8473,7 @@
     },
     {
       "competitionId": "belgian-pro-league",
-      "position": 12,
+      "position": 13,
       "teamId": "sint-truidense",
       "played": 12,
       "won": 3,
@@ -8473,7 +8493,7 @@
     },
     {
       "competitionId": "belgian-pro-league",
-      "position": 13,
+      "position": 14,
       "teamId": "antwerp",
       "played": 12,
       "won": 3,
@@ -8489,26 +8509,6 @@
         "L",
         "D",
         "D"
-      ]
-    },
-    {
-      "competitionId": "belgian-pro-league",
-      "position": 14,
-      "teamId": "cercle-brugge-ksv",
-      "played": 12,
-      "won": 3,
-      "drawn": 3,
-      "lost": 6,
-      "gf": 15,
-      "ga": 22,
-      "gd": -7,
-      "points": 12,
-      "form": [
-        "L",
-        "L",
-        "W",
-        "W",
-        "W"
       ]
     },
     {
@@ -8535,18 +8535,18 @@
       "competitionId": "belgian-pro-league",
       "position": 16,
       "teamId": "kv-mechelen",
-      "played": 12,
+      "played": 13,
       "won": 3,
       "drawn": 3,
-      "lost": 6,
-      "gf": 14,
-      "ga": 25,
-      "gd": -11,
+      "lost": 7,
+      "gf": 15,
+      "ga": 28,
+      "gd": -13,
       "points": 12,
       "form": [
         "W",
         "W",
-        "W",
+        "L",
         "L",
         "L"
       ]
@@ -13737,9 +13737,9 @@
         }
       ],
       "highlight": {
-        "url": "https://www.youtube.com/watch?v=6lDY1Jrldt8",
-        "title": "MÁLAGA CF 3 - 4 ATHLETIC CLUB | RESUMEN LALIGA EA SPORTS",
-        "channel": "LaLiga"
+        "url": "https://www.youtube.com/watch?v=JmNpD5tHVnE",
+        "title": "Resumo | Malaga 3-4 Athletic Bilbao | LALIGA 26/27",
+        "channel": "DAZN Portugal"
       }
     },
     {
@@ -14316,109 +14316,6 @@
           "confidence": "confirmed"
         }
       ]
-    },
-    {
-      "id": "espn-401874967",
-      "competitionId": "serie-a",
-      "kickoffUtc": "2026-11-21T17:00:00Z",
-      "status": "FINISHED",
-      "home": {
-        "id": "parma",
-        "name": "Parma"
-      },
-      "away": {
-        "id": "as-roma",
-        "name": "AS Roma"
-      },
-      "importance": 0,
-      "source": "espn",
-      "score": {
-        "home": 1,
-        "away": 5
-      },
-      "goals": [
-        {
-          "minute": "39'",
-          "side": "away",
-          "scorer": "Donyell Malen",
-          "assist": "Emanuele Lulli",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "54'",
-          "side": "home",
-          "scorer": "Nesta Elphege",
-          "assist": "Mariano Troilo",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "68'",
-          "side": "away",
-          "scorer": "Donyell Malen",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "71'",
-          "side": "away",
-          "scorer": "Rodrigo Mora",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "77'",
-          "side": "away",
-          "scorer": "Donyell Malen",
-          "assist": "Wesley",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "90'",
-          "side": "away",
-          "scorer": "Donyell Malen",
-          "assist": "Wesley",
-          "ownGoal": false,
-          "penalty": false
-        }
-      ],
-      "goalDetail": "full",
-      "tvPt": {
-        "channels": [
-          "Sport TV"
-        ],
-        "confidence": "likely"
-      },
-      "tvAbroad": [
-        {
-          "country": "gb",
-          "channels": [
-            "TNT Sports"
-          ],
-          "confidence": "likely"
-        },
-        {
-          "country": "es",
-          "channels": [
-            "DAZN"
-          ],
-          "confidence": "likely"
-        },
-        {
-          "country": "us",
-          "channels": [
-            "Paramount+"
-          ],
-          "confidence": "confirmed"
-        }
-      ],
-      "highlight": {
-        "url": "https://www.youtube.com/watch?v=njM0-6hREPM",
-        "title": "Malen Scores FOUR! | PARMA-ROMA | HIGHLIGHTS | Serie A 2026/27",
-        "channel": "Serie A"
-      }
     },
     {
       "id": "espn-401875067",
@@ -15156,7 +15053,7 @@
       "id": "espn-401874826",
       "competitionId": "serie-a",
       "kickoffUtc": "2026-11-28T17:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "torino",
         "name": "Torino"
@@ -15167,6 +15064,37 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "goals": [
+        {
+          "minute": "42'",
+          "side": "away",
+          "scorer": "Oliver Provstgaard",
+          "assist": "Mattia Zaccagni",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "44'",
+          "side": "away",
+          "scorer": "Gustav Isaksen",
+          "assist": "Mattia Zaccagni",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "62'",
+          "side": "home",
+          "scorer": "Ché Adams",
+          "assist": "Gvidas Gineitis",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "Sport TV"
@@ -15571,6 +15499,51 @@
       "away": {
         "id": "como",
         "name": "Como"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
+    },
+    {
+      "id": "espn-401875023",
+      "competitionId": "serie-a",
+      "kickoffUtc": "2026-12-05T17:00:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "frosinone",
+        "name": "Frosinone"
+      },
+      "away": {
+        "id": "internazionale",
+        "name": "Internazionale"
       },
       "importance": 0,
       "source": "espn",
@@ -23841,7 +23814,7 @@
       "id": "espn-401878932",
       "competitionId": "belgian-pro-league",
       "kickoffUtc": "2026-11-28T17:15:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "cercle-brugge-ksv",
         "name": "Cercle Brugge KSV"
@@ -23851,7 +23824,42 @@
         "name": "KV Mechelen"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "goals": [
+        {
+          "minute": "3'",
+          "side": "home",
+          "scorer": "Steve Ngoura",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "9'",
+          "side": "away",
+          "scorer": "Myron van Brederode",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "34'",
+          "side": "home",
+          "scorer": "Steve Ngoura",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "76'",
+          "side": "home",
+          "scorer": "Steve Ngoura",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401878931",
@@ -32411,7 +32419,7 @@
     {
       "competitionId": "serie-a",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-28T16:17:42Z",
+      "lastSuccessUtc": "2026-11-28T19:17:46Z",
       "stale": false
     },
     {
@@ -32459,7 +32467,7 @@
     {
       "competitionId": "belgian-pro-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-28T17:17:44Z",
+      "lastSuccessUtc": "2026-11-28T19:17:46Z",
       "stale": false
     },
     {
