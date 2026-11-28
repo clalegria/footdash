@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-11-27T22:17:45Z",
+  "generatedUtc": "2026-11-28T01:17:43Z",
   "competitions": [
     {
       "id": "liga-portugal",
@@ -8635,14 +8635,14 @@
       "competitionId": "brasileirao",
       "position": 3,
       "teamId": "cruzeiro",
-      "played": 36,
-      "won": 20,
+      "played": 37,
+      "won": 21,
       "drawn": 6,
       "lost": 10,
-      "gf": 59,
+      "gf": 60,
       "ga": 50,
-      "gd": 9,
-      "points": 66,
+      "gd": 10,
+      "points": 69,
       "form": [
         "W",
         "W",
@@ -8655,20 +8655,20 @@
       "competitionId": "brasileirao",
       "position": 4,
       "teamId": "fluminense",
-      "played": 36,
+      "played": 37,
       "won": 18,
       "drawn": 9,
-      "lost": 9,
+      "lost": 10,
       "gf": 57,
-      "ga": 42,
-      "gd": 15,
+      "ga": 43,
+      "gd": 14,
       "points": 63,
       "form": [
-        "L",
         "W",
         "W",
         "W",
-        "W"
+        "W",
+        "L"
       ]
     },
     {
@@ -24971,7 +24971,7 @@
       "id": "espn-401841337",
       "competitionId": "brasileirao",
       "kickoffUtc": "2026-11-27T23:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "fluminense",
         "name": "Fluminense"
@@ -24982,6 +24982,21 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "goals": [
+        {
+          "minute": "3'",
+          "side": "away",
+          "scorer": "Kaio Jorge",
+          "assist": "Bruno Rodrigues",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "Canal 11"
@@ -33015,7 +33030,7 @@
     {
       "competitionId": "brasileirao",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-27T15:34:44Z",
+      "lastSuccessUtc": "2026-11-28T01:17:43Z",
       "stale": false
     },
     {
