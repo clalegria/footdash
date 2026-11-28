@@ -4,6 +4,6 @@ import { defineConfig } from "vitest/config";
 // tests/fixtures/. No test touches the network.
 export default defineConfig({
   test: {
-    include: ["src/**/*.test.{ts,tsx}", "scripts/**/*.test.ts"],
+    include: ["src/**/*.test.{ts,tsx}", "scripts/**/*.test.ts", "workers/**/*.test.ts"],
   },
 });

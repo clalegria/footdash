@@ -7,15 +7,16 @@ competitions, at `footdash.clalegria.dev`. One user: Cláudio (`clalegria`).
   jobs, a beginner in TypeScript and web tooling, who vibe-codes and reviews lightly. Write
   boring, explicit code (no clever abstractions, no deep generics) and explain an
   architectural choice in 1–3 sentences when you make it.
-- **Static snapshot site**: a GitHub Actions cron ingests providers into committed JSON
-  (`public/data/`, `data/history/`); Cloudflare serves it publicly (shared with friends; `noindex`). No
-  server, no database: git is the database. Design: `docs/design/product.md`.
+- **Static snapshot site**: a GitHub Actions cron ingests providers into one JSON snapshot in
+  Cloudflare R2, which a tiny Worker serves at `/data/` beside the static app, publicly
+  (shared with friends; `noindex`). No server, no database; `data/` (history, highlights) is in git. Design: `docs/design/product.md`.
 - **Out of scope**: live scores, player/squad/transfer data, match stats (beyond a finished
   match's scorers and assists), betting, accounts.
   Link out to Zerozero or Transfermarkt instead.
 
 ## Commands
 ```
+pnpm pull-data     # the live snapshot into public/data/dashboard.json (gitignored)
 pnpm dev           # Vite dev server on whatever is in public/data
 pnpm probe         # provider coverage check → docs/probe/latest.md
 pnpm tunnel        # the dev server on a public trycloudflare.com address (needs cloudflared)
@@ -36,7 +37,8 @@ fetches nothing and re-applies `config/` (TV, favourites, follow, competition se
 any other ingest.
 
 ## Invariants
-- **Only providers touch the network** (`scripts/*/providers/`, `scripts/probe/`);
+- **Only providers touch the network** (`scripts/*/providers/`, `scripts/probe/`, R2 in
+  `scripts/lib/r2.ts` and `scripts/data/`);
   everything else is pure and tested against recorded fixtures.
 - **The UI reads only the canonical model** (`src/model.ts`); provider quirks never leave
   `providers/`.

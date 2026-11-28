@@ -200,7 +200,10 @@ export type SourceStatus = {
 
 /** The whole of public/data/dashboard.json: everything the dashboard reads. */
 export type Snapshot = {
+  /** The last run that changed any data. */
   generatedUtc: string;
+  /** The last run that checked, even if nothing changed. Absent in older snapshots. */
+  checkedUtc?: string;
   /** In config order, which is the dashboard's left-to-right order. */
   competitions: Competition[];
   teams: Team[];

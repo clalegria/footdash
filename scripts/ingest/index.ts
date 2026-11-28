@@ -5,7 +5,9 @@
  * Modes (args.ts): no flags = full fetch; `--local` = no network, re-apply config to the
  * previous snapshot; `--competitions a,b` = fetch only those, carry the rest over;
  * `--only goals` / `--only highlights` = fetch one kind of data on the previous snapshot.
- * Every mode ends in applyConfig (local.ts), the one place that applies config.
+ * Every mode ends in applyConfig (local.ts), the one place that applies config, then in
+ * stampSnapshot (stamp.ts): checkedUtc is this run, generatedUtc the last data change.
+ * pnpm push-data uploads the result to R2; pnpm pull-data fetches it back.
  *
  * YouTube highlight videos go to data/highlights.json: a full fetch and `--only highlights`
  * refresh it, other modes only read it. Every mode matches its videos to finished matches.
@@ -41,6 +43,7 @@ import { mergeWithPrevious, type Outcome } from "./merge.js";
 import { fetchEspnCompetition, fetchEspnGoalDetails } from "./providers/espn/index.js";
 import { fetchChannelFeeds } from "./providers/youtube/index.js";
 import { parseSnapshot } from "./snapshotSchema.js";
+import { stampSnapshot } from "./stamp.js";
 import { createTeamResolver, type TeamResolver } from "./teamIdentity.js";
 import type { TvConfig } from "./tv.js";
 import type { CompetitionResult } from "./types.js";
@@ -348,6 +351,8 @@ async function main(): Promise<void> {
     return fail("every competition failed and there is no previous data: nothing written");
   }
 
+  // Every run, even --local with nothing due, stamps checkedUtc; generatedUtc moves only on a data change.
+  snapshot = stampSnapshot(snapshot, previous, now);
   mkdirSync(dirname(SNAPSHOT_PATH), { recursive: true });
   writeFileSync(SNAPSHOT_PATH, `${JSON.stringify(snapshot, null, 2)}\n`);
   console.log(

@@ -96,6 +96,7 @@ const leaderSchema = z.object({ playerName: z.string(), teamId: z.string(), valu
 
 export const snapshotSchema = z.object({
   generatedUtc: z.string(),
+  checkedUtc: z.string().optional(),
   competitions: z.array(
     z.object({
       id: z.string(),

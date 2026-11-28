@@ -41,6 +41,7 @@ export type Dictionary = {
   updatedAt: (when: string) => string;
   /** "verificado de hora a hora": the ingest runs hourly, so an old time isn't broken. */
   checkedHourly: string;
+  checkedHourlyAt: (time: string) => string;
   moveToSecondary: string;
   moveToMain: string;
   mainFull: (max: number) => string;
@@ -122,7 +123,7 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     htmlLang: "pt-PT",
     loading: "A carregar…",
     loadFailed: "Não foi possível carregar os dados.",
-    loadFailedHint: "Corre pnpm ingest para gerar public/data/dashboard.json.",
+    loadFailedHint: "Corre pnpm pull-data (ou pnpm ingest) para gerar public/data/dashboard.json.",
     themeToLight: "Mudar para tema claro",
     themeToDark: "Mudar para tema escuro",
     langGroup: "Idioma",
@@ -149,6 +150,7 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     },
     updatedAt: (when) => `Atualizado ${when}`,
     checkedHourly: "verificado de hora a hora",
+    checkedHourlyAt: (time) => `verificado de hora a hora, último às ${time}`,
     dayEarlier: "Dia anterior",
     dayLater: "Dia seguinte",
     centerToday: "Centrar no dia de hoje",
@@ -300,7 +302,7 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     htmlLang: "en",
     loading: "Loading…",
     loadFailed: "Could not load the data.",
-    loadFailedHint: "Run pnpm ingest to generate public/data/dashboard.json.",
+    loadFailedHint: "Run pnpm pull-data (or pnpm ingest) to generate public/data/dashboard.json.",
     themeToLight: "Switch to light theme",
     themeToDark: "Switch to dark theme",
     langGroup: "Language",
@@ -327,6 +329,7 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     },
     updatedAt: (when) => `Updated ${when}`,
     checkedHourly: "checked hourly",
+    checkedHourlyAt: (time) => `checked hourly, last at ${time}`,
     dayEarlier: "Earlier day",
     dayLater: "Later day",
     centerToday: "Centre on today",

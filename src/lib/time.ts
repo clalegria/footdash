@@ -38,6 +38,11 @@ export function formatUpdated(utc: string, lang: TimeLang = "pt"): string {
   );
 }
 
+/** "15:17": 24-hour time in Madeira time, for when the data was last checked. */
+export function formatCheckTime(utc: string): string {
+  return format(new TZDate(utc, DISPLAY_TIME_ZONE), "HH:mm");
+}
+
 /** "20:45": 24-hour kick-off time in Madeira time. */
 export function formatKickoffTime(kickoffUtc: string): string {
   return format(new TZDate(kickoffUtc, DISPLAY_TIME_ZONE), "HH:mm");

@@ -233,7 +233,7 @@ function Dashboard() {
 
   return (
     <div className="app dash">
-      <Header generatedUtc={snapshot.generatedUtc} />
+      <Header generatedUtc={snapshot.generatedUtc} checkedUtc={snapshot.checkedUtc} />
       <ViewRail value={view} onChange={chooseView} />
       <main className={compact ? "leagues compact" : "leagues"} style={leaguesStyle}>
         {view === "national" && columnCount === 0 ? (

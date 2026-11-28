@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json.schemastore.org/tsconfig",
+  // The site Worker. Cloudflare's runtime has the browser's fetch API, so the DOM lib
+  // types Request and Response; `pnpm typecheck` checks this too.
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "lib": ["ES2023", "DOM"],
+    "jsx": "preserve",
+    "types": []
+  },
+  "include": ["*.ts"]
+}

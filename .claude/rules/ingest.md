@@ -6,8 +6,11 @@ paths:
 # Ingestion and providers
 Node scripts (run with `tsx`) that fetch providers and write the snapshot the UI reads.
 
-- **Only `scripts/*/providers/` and `scripts/probe/` touch the network.** Everything else
-  is a pure function of its inputs and is tested.
+- **Only `scripts/*/providers/`, `scripts/probe/` and R2 (`scripts/lib/r2.ts`,
+  `scripts/data/`) touch the network.** Everything else is pure and tested.
+- **The live snapshot is in R2**, not git: CI runs `pull-data` first and fails without it
+  (an ingest with no previous snapshot would lose stale data), then `push-data` only after a
+  good write. `generatedUtc` moves only when data changes; `checkedUtc` on every run.
 - **Provider quirks stay in `providers/`**: they return the canonical model in
   `src/model.ts`; nothing downstream sees a provider's JSON shape.
 - **Validate every response with zod.** A failed validation is a provider failure, never

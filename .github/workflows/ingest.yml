@@ -1,7 +1,12 @@
-# Keeps the site's data fresh. Every hour `pnpm plan` reads the committed snapshot and
-# says what is due (a competition whose match should have ended, or a favourite/follow
-# match still without highlights); nothing due = a one-minute run with no commit.
-# Once a day, a full ingest. Each `data:` commit makes Cloudflare redeploy the site.
+# Keeps the site's data fresh. The live snapshot (dashboard.json) lives in Cloudflare R2,
+# not in git: every run first downloads it (`pnpm pull-data`), updates it, and uploads it
+# again (`pnpm push-data`) only after a good write. Every hour `pnpm plan` says what is
+# due (a competition whose match should have ended, or a favourite/follow match still
+# without highlights); nothing due still stamps `checkedUtc` with a local re-apply.
+# Once a day, a full ingest. A push to main that touches config/ runs a local re-apply
+# (no ESPN call), so a config change reaches R2 without waiting for the next hour.
+# Only data/highlights.json and data/history/ are committed; `data:` commits skip the
+# site build (Build watch paths) and CI.
 # GitHub's `schedule` has not fired for private repos since about 2026-11-10 (community
 # discussion #212710), so the Worker in workers/ingest-trigger/ dispatches this workflow
 # at the same times (mode plan or full). Keep the crons here as a fallback; `concurrency`
@@ -9,6 +14,9 @@
 name: Ingest
 
 on:
+  push:
+    branches: [main]
+    paths: ["config/**"]
   schedule:
     - cron: "17 * * * *" # hourly check
     - cron: "41 5 * * *" # daily full ingest (05:41 UTC)
@@ -34,6 +42,8 @@ jobs:
     timeout-minutes: 20
     env:
       YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      CLOUDFLARE_R2_TOKEN: ${{ secrets.CLOUDFLARE_R2_TOKEN }}
     steps:
       - uses: actions/checkout@v5
       - uses: pnpm/action-setup@v4
@@ -43,12 +53,21 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
 
+      # Never ingest without the live snapshot: a failure here stops the job.
+      - name: Download the live snapshot
+        run: pnpm pull-data
+
       - name: Decide what to fetch
         id: plan
         env:
           FULL: ${{ github.event.schedule == '41 5 * * *' || inputs.mode == 'full' }}
+          EVENT: ${{ github.event_name }}
         run: |
-          if [ "$FULL" = "true" ]; then
+          if [ "$EVENT" = "push" ]; then
+            # A config change: re-apply it locally, no ESPN call.
+            echo "full=false" >> "$GITHUB_OUTPUT"
+            echo "local=true" >> "$GITHUB_OUTPUT"
+          elif [ "$FULL" = "true" ]; then
             echo "full=true" >> "$GITHUB_OUTPUT"
           else
             echo "full=false" >> "$GITHUB_OUTPUT"
@@ -69,10 +88,23 @@ jobs:
         if: steps.plan.outputs.full != 'true' && steps.plan.outputs.highlights == 'true'
         run: pnpm ingest --only highlights
 
-      # A run that only moved timestamps is not worth a commit (or a redeploy).
-      - name: Commit the snapshot
+      # A config push, or a plan with nothing due: re-apply config/ and stamp checkedUtc.
+      - name: Re-apply config and stamp the check
+        if: >-
+          steps.plan.outputs.local == 'true' ||
+          (steps.plan.outputs.full != 'true' &&
+          steps.plan.outputs.competitions == '' &&
+          steps.plan.outputs.highlights != 'true')
+        run: pnpm ingest --local
+
+      # Runs only if every step above succeeded: upload only after a good write.
+      - name: Upload the snapshot
+        run: pnpm push-data
+
+      # A run that only moved timestamps is not worth a commit. data/ is highlights and history.
+      - name: Commit the data
         run: |
-          git add data public/data
+          git add data
           if git diff --cached --quiet -I'"(generatedUtc|lastSuccessUtc)"'; then
             echo "nothing new"
             exit 0

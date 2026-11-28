@@ -1,13 +1,18 @@
-// Cloudflare's config for the site, as in alt-hist-race-sim: a Worker serving only the built
-// web app (Vite's dist/, which includes public/data/*.json), no server code. Any address that
-// isn't a file gets index.html, so a deep link like /competition/pl opens the app.
+// Cloudflare's config for the site, as in alt-hist-race-sim: a Worker that serves the built
+// web app (Vite's dist/) and, for /data/* only, the live snapshot from the R2 bucket
+// footdash-data (workers/site/index.ts). Any other address that isn't a file gets index.html,
+// so a deep link like /competition/pl opens the app.
 // Set in the dashboard, not here: Build watch paths exclude `data/*`, so a push touching
 // only data/ (highlights, history; not served) skips the build. 20+ commits build anyway.
 {
   "name": "footdash",
+  "main": "workers/site/index.ts",
   "compatibility_date": "2026-11-01",
   "assets": {
     "directory": "./dist",
-    "not_found_handling": "single-page-application"
-  }
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/data/*"]
+  },
+  "r2_buckets": [{ "binding": "DATA", "bucket_name": "footdash-data" }]
 }

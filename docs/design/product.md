@@ -23,11 +23,11 @@ Tiers live in `config/competitions.yaml`; this is what each tier shows.
 
 ## Architecture
 - DECIDED: static snapshot site. `.github/workflows/ingest.yml` runs a full `pnpm ingest`
-  daily and, hourly, only what `pnpm plan` finds due in the calendar → `public/data/*.json`,
-  commits with `data:` (not for timestamp-only changes), and Cloudflare deploys it. Git is the database; a failed run leaves the last
-  good snapshot live.
+  daily and, hourly, only what `pnpm plan` finds due in the calendar, and uploads `dashboard.json` to R2, which
+  the site Worker serves at `/data/`; a data update never deploys. A failed run uploads
+  nothing, so the last good snapshot stays live.
 - DECIDED: the GitHub repo is private (snapshots republish third-party data). Deploys go
-  through Cloudflare's Git integration: every push to `main` goes live, `data:` included.
+  through Cloudflare's Git integration: every push to `main` goes live, except one touching only `data/`.
 - DECIDED (2026-11-24): the site is public, no Cloudflare Access: the owner shares it with
   friends. `noindex` keeps it out of search engines.
 - DECIDED: `config/teams.yaml` holds the defaults, edited in GitHub's web editor (commit →
