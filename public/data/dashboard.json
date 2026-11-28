@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-11-28T21:17:45Z",
+  "generatedUtc": "2026-11-28T22:17:48Z",
   "competitions": [
     {
       "id": "liga-portugal",
@@ -652,21 +652,21 @@
       "country": "es"
     },
     {
-      "id": "sevilla",
-      "name": "Sevilla",
-      "shortName": "Sevilla",
-      "abbreviation": "SEV",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-      "country": "es"
-    },
-    {
       "id": "alaves",
       "name": "Alavés",
       "shortName": "Alavés",
       "abbreviation": "ALA",
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+      "country": "es"
+    },
+    {
+      "id": "sevilla",
+      "name": "Sevilla",
+      "shortName": "Sevilla",
+      "abbreviation": "SEV",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
       "country": "es"
     },
     {
@@ -778,21 +778,21 @@
       "country": "it"
     },
     {
-      "id": "as-roma",
-      "name": "AS Roma",
-      "shortName": "AS Roma",
-      "abbreviation": "ROMA",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
-      "country": "it"
-    },
-    {
       "id": "internazionale",
       "name": "Internazionale",
       "shortName": "Inter Milan",
       "abbreviation": "INT",
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+      "country": "it"
+    },
+    {
+      "id": "as-roma",
+      "name": "AS Roma",
+      "shortName": "AS Roma",
+      "abbreviation": "ROMA",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
       "country": "it"
     },
     {
@@ -850,21 +850,21 @@
       "country": "it"
     },
     {
-      "id": "genoa",
-      "name": "Genoa",
-      "shortName": "Genoa",
-      "abbreviation": "GEN",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
-      "country": "it"
-    },
-    {
       "id": "cagliari",
       "name": "Cagliari",
       "shortName": "Cagliari",
       "abbreviation": "CAG",
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+      "country": "it"
+    },
+    {
+      "id": "genoa",
+      "name": "Genoa",
+      "shortName": "Genoa",
+      "abbreviation": "GEN",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
       "country": "it"
     },
     {
@@ -1156,6 +1156,15 @@
       "country": "fr"
     },
     {
+      "id": "nice",
+      "name": "Nice",
+      "shortName": "Nice",
+      "abbreviation": "NICE",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
+      "country": "fr"
+    },
+    {
       "id": "marseille",
       "name": "Marseille",
       "shortName": "Marseille",
@@ -1171,15 +1180,6 @@
       "abbreviation": "RCL",
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
-      "country": "fr"
-    },
-    {
-      "id": "nice",
-      "name": "Nice",
-      "shortName": "Nice",
-      "abbreviation": "NICE",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
       "country": "fr"
     },
     {
@@ -1228,12 +1228,12 @@
       "country": "fr"
     },
     {
-      "id": "troyes",
-      "name": "Troyes",
-      "shortName": "Troyes",
-      "abbreviation": "TRY",
+      "id": "strasbourg",
+      "name": "Strasbourg",
+      "shortName": "Strasbourg",
+      "abbreviation": "STR",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
       "country": "fr"
     },
     {
@@ -1246,12 +1246,12 @@
       "country": "fr"
     },
     {
-      "id": "strasbourg",
-      "name": "Strasbourg",
-      "shortName": "Strasbourg",
-      "abbreviation": "STR",
+      "id": "troyes",
+      "name": "Troyes",
+      "shortName": "Troyes",
+      "abbreviation": "TRY",
       "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
       "country": "fr"
     },
     {
@@ -2110,6 +2110,15 @@
       "country": "be"
     },
     {
+      "id": "zulte-waregem",
+      "name": "Zulte-Waregem",
+      "shortName": "Zulte-Waregem",
+      "abbreviation": "ZUL",
+      "links": {},
+      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/4691.png",
+      "country": "be"
+    },
+    {
       "id": "kvc-westerlo",
       "name": "KVC Westerlo",
       "shortName": "Westerlo",
@@ -2143,15 +2152,6 @@
       "abbreviation": "ANT",
       "links": {},
       "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/17544.png",
-      "country": "be"
-    },
-    {
-      "id": "zulte-waregem",
-      "name": "Zulte-Waregem",
-      "shortName": "Zulte-Waregem",
-      "abbreviation": "ZUL",
-      "links": {},
-      "crestUrl": "https://a.espncdn.com/i/teamlogos/soccer/500/4691.png",
       "country": "be"
     },
     {
@@ -4031,20 +4031,20 @@
       "competitionId": "la-liga",
       "position": 3,
       "teamId": "real-madrid",
-      "played": 13,
+      "played": 14,
       "won": 11,
       "drawn": 0,
-      "lost": 2,
-      "gf": 33,
-      "ga": 11,
-      "gd": 22,
+      "lost": 3,
+      "gf": 34,
+      "ga": 13,
+      "gd": 21,
       "points": 33,
       "form": [
         "W",
         "W",
         "W",
         "W",
-        "W"
+        "L"
       ]
     },
     {
@@ -4130,6 +4130,26 @@
     {
       "competitionId": "la-liga",
       "position": 8,
+      "teamId": "alaves",
+      "played": 14,
+      "won": 5,
+      "drawn": 4,
+      "lost": 5,
+      "gf": 20,
+      "ga": 19,
+      "gd": 1,
+      "points": 19,
+      "form": [
+        "D",
+        "L",
+        "D",
+        "W",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "la-liga",
+      "position": 9,
       "teamId": "sevilla",
       "played": 13,
       "won": 5,
@@ -4145,26 +4165,6 @@
         "L",
         "D",
         "D"
-      ]
-    },
-    {
-      "competitionId": "la-liga",
-      "position": 9,
-      "teamId": "alaves",
-      "played": 13,
-      "won": 4,
-      "drawn": 4,
-      "lost": 5,
-      "gf": 18,
-      "ga": 18,
-      "gd": 0,
-      "points": 16,
-      "form": [
-        "L",
-        "D",
-        "L",
-        "D",
-        "W"
       ]
     },
     {
@@ -4410,6 +4410,26 @@
     {
       "competitionId": "serie-a",
       "position": 2,
+      "teamId": "internazionale",
+      "played": 13,
+      "won": 10,
+      "drawn": 2,
+      "lost": 1,
+      "gf": 36,
+      "ga": 17,
+      "gd": 19,
+      "points": 32,
+      "form": [
+        "W",
+        "L",
+        "W",
+        "D",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "serie-a",
+      "position": 3,
       "teamId": "as-roma",
       "played": 12,
       "won": 9,
@@ -4425,26 +4445,6 @@
         "W",
         "W",
         "W"
-      ]
-    },
-    {
-      "competitionId": "serie-a",
-      "position": 3,
-      "teamId": "internazionale",
-      "played": 12,
-      "won": 9,
-      "drawn": 2,
-      "lost": 1,
-      "gf": 32,
-      "ga": 17,
-      "gd": 15,
-      "points": 29,
-      "form": [
-        "W",
-        "W",
-        "L",
-        "W",
-        "D"
       ]
     },
     {
@@ -4570,26 +4570,6 @@
     {
       "competitionId": "serie-a",
       "position": 10,
-      "teamId": "genoa",
-      "played": 12,
-      "won": 5,
-      "drawn": 1,
-      "lost": 6,
-      "gf": 13,
-      "ga": 16,
-      "gd": -3,
-      "points": 16,
-      "form": [
-        "W",
-        "W",
-        "W",
-        "L",
-        "W"
-      ]
-    },
-    {
-      "competitionId": "serie-a",
-      "position": 11,
       "teamId": "cagliari",
       "played": 12,
       "won": 5,
@@ -4602,6 +4582,26 @@
       "form": [
         "L",
         "L",
+        "L",
+        "W",
+        "L"
+      ]
+    },
+    {
+      "competitionId": "serie-a",
+      "position": 11,
+      "teamId": "genoa",
+      "played": 13,
+      "won": 5,
+      "drawn": 1,
+      "lost": 7,
+      "gf": 13,
+      "ga": 20,
+      "gd": -7,
+      "points": 16,
+      "form": [
+        "W",
+        "W",
         "L",
         "W",
         "L"
@@ -5151,14 +5151,14 @@
       "competitionId": "ligue-1",
       "position": 1,
       "teamId": "paris-saint-germain",
-      "played": 11,
-      "won": 8,
+      "played": 12,
+      "won": 9,
       "drawn": 2,
       "lost": 1,
-      "gf": 25,
+      "gf": 27,
       "ga": 12,
-      "gd": 13,
-      "points": 26,
+      "gd": 15,
+      "points": 29,
       "form": [
         "W",
         "W",
@@ -5211,19 +5211,19 @@
       "competitionId": "ligue-1",
       "position": 4,
       "teamId": "lille",
-      "played": 11,
+      "played": 12,
       "won": 6,
       "drawn": 3,
-      "lost": 2,
-      "gf": 14,
-      "ga": 8,
-      "gd": 6,
+      "lost": 3,
+      "gf": 15,
+      "ga": 10,
+      "gd": 5,
       "points": 21,
       "form": [
         "D",
-        "D",
         "W",
         "W",
+        "L",
         "L"
       ]
     },
@@ -5250,6 +5250,26 @@
     {
       "competitionId": "ligue-1",
       "position": 6,
+      "teamId": "nice",
+      "played": 12,
+      "won": 6,
+      "drawn": 2,
+      "lost": 4,
+      "gf": 21,
+      "ga": 16,
+      "gd": 5,
+      "points": 20,
+      "form": [
+        "W",
+        "W",
+        "W",
+        "L",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "ligue-1",
+      "position": 7,
       "teamId": "marseille",
       "played": 11,
       "won": 6,
@@ -5269,7 +5289,7 @@
     },
     {
       "competitionId": "ligue-1",
-      "position": 7,
+      "position": 8,
       "teamId": "lens",
       "played": 12,
       "won": 5,
@@ -5285,26 +5305,6 @@
         "L",
         "D",
         "W"
-      ]
-    },
-    {
-      "competitionId": "ligue-1",
-      "position": 8,
-      "teamId": "nice",
-      "played": 11,
-      "won": 5,
-      "drawn": 2,
-      "lost": 4,
-      "gf": 17,
-      "ga": 15,
-      "gd": 2,
-      "points": 17,
-      "form": [
-        "L",
-        "W",
-        "W",
-        "W",
-        "L"
       ]
     },
     {
@@ -5351,20 +5351,20 @@
       "competitionId": "ligue-1",
       "position": 11,
       "teamId": "lorient",
-      "played": 11,
+      "played": 12,
       "won": 4,
       "drawn": 4,
-      "lost": 3,
+      "lost": 4,
       "gf": 10,
-      "ga": 9,
-      "gd": 1,
+      "ga": 11,
+      "gd": -1,
       "points": 16,
       "form": [
-        "W",
         "D",
         "L",
         "W",
-        "D"
+        "D",
+        "L"
       ]
     },
     {
@@ -5391,38 +5391,38 @@
       "competitionId": "ligue-1",
       "position": 13,
       "teamId": "le-mans",
-      "played": 11,
-      "won": 2,
+      "played": 12,
+      "won": 3,
       "drawn": 5,
       "lost": 4,
-      "gf": 15,
-      "ga": 21,
-      "gd": -6,
-      "points": 11,
+      "gf": 17,
+      "ga": 22,
+      "gd": -5,
+      "points": 14,
       "form": [
-        "L",
         "D",
         "L",
         "D",
+        "W",
         "W"
       ]
     },
     {
       "competitionId": "ligue-1",
       "position": 14,
-      "teamId": "troyes",
-      "played": 11,
-      "won": 3,
-      "drawn": 2,
-      "lost": 6,
-      "gf": 10,
-      "ga": 18,
-      "gd": -8,
-      "points": 11,
+      "teamId": "strasbourg",
+      "played": 12,
+      "won": 4,
+      "drawn": 1,
+      "lost": 7,
+      "gf": 21,
+      "ga": 24,
+      "gd": -3,
+      "points": 13,
       "form": [
         "L",
-        "D",
         "W",
+        "L",
         "L",
         "W"
       ]
@@ -5450,20 +5450,20 @@
     {
       "competitionId": "ligue-1",
       "position": 16,
-      "teamId": "strasbourg",
-      "played": 11,
+      "teamId": "troyes",
+      "played": 12,
       "won": 3,
-      "drawn": 1,
+      "drawn": 2,
       "lost": 7,
-      "gf": 18,
-      "ga": 23,
-      "gd": -5,
-      "points": 10,
+      "gf": 11,
+      "ga": 22,
+      "gd": -11,
+      "points": 11,
       "form": [
-        "L",
-        "L",
+        "D",
         "W",
         "L",
+        "W",
         "L"
       ]
     },
@@ -5491,13 +5491,13 @@
       "competitionId": "ligue-1",
       "position": 18,
       "teamId": "le-havre-ac",
-      "played": 11,
+      "played": 12,
       "won": 0,
       "drawn": 2,
-      "lost": 9,
-      "gf": 10,
-      "ga": 25,
-      "gd": -15,
+      "lost": 10,
+      "gf": 11,
+      "ga": 28,
+      "gd": -17,
       "points": 2,
       "form": [
         "L",
@@ -7775,20 +7775,20 @@
       "competitionId": "eredivisie",
       "position": 8,
       "teamId": "sc-cambuur",
-      "played": 13,
+      "played": 14,
       "won": 5,
-      "drawn": 3,
+      "drawn": 4,
       "lost": 5,
-      "gf": 28,
-      "ga": 29,
+      "gf": 30,
+      "ga": 31,
       "gd": -1,
-      "points": 18,
+      "points": 19,
       "form": [
-        "D",
         "W",
         "W",
         "L",
-        "W"
+        "W",
+        "D"
       ]
     },
     {
@@ -7895,20 +7895,20 @@
       "competitionId": "eredivisie",
       "position": 14,
       "teamId": "sparta-rotterdam",
-      "played": 13,
+      "played": 14,
       "won": 3,
-      "drawn": 3,
+      "drawn": 4,
       "lost": 7,
-      "gf": 22,
-      "ga": 34,
+      "gf": 24,
+      "ga": 36,
       "gd": -12,
-      "points": 12,
+      "points": 13,
       "form": [
-        "W",
         "L",
         "W",
         "L",
-        "L"
+        "L",
+        "D"
       ]
     },
     {
@@ -8275,19 +8275,19 @@
       "competitionId": "belgian-pro-league",
       "position": 3,
       "teamId": "royal-charleroi-sc",
-      "played": 12,
+      "played": 13,
       "won": 9,
-      "drawn": 1,
+      "drawn": 2,
       "lost": 2,
       "gf": 28,
       "ga": 15,
       "gd": 13,
-      "points": 28,
+      "points": 29,
       "form": [
-        "W",
         "L",
         "W",
         "W",
+        "D",
         "D"
       ]
     },
@@ -8375,19 +8375,19 @@
       "competitionId": "belgian-pro-league",
       "position": 8,
       "teamId": "lommel-sk",
-      "played": 12,
+      "played": 13,
       "won": 4,
       "drawn": 4,
-      "lost": 4,
+      "lost": 5,
       "gf": 16,
-      "ga": 15,
-      "gd": 1,
+      "ga": 16,
+      "gd": 0,
       "points": 16,
       "form": [
-        "W",
         "D",
         "W",
         "D",
+        "L",
         "L"
       ]
     },
@@ -8414,6 +8414,26 @@
     {
       "competitionId": "belgian-pro-league",
       "position": 10,
+      "teamId": "zulte-waregem",
+      "played": 13,
+      "won": 4,
+      "drawn": 3,
+      "lost": 6,
+      "gf": 16,
+      "ga": 22,
+      "gd": -6,
+      "points": 15,
+      "form": [
+        "L",
+        "L",
+        "L",
+        "D",
+        "W"
+      ]
+    },
+    {
+      "competitionId": "belgian-pro-league",
+      "position": 11,
       "teamId": "kvc-westerlo",
       "played": 13,
       "won": 4,
@@ -8433,27 +8453,27 @@
     },
     {
       "competitionId": "belgian-pro-league",
-      "position": 11,
+      "position": 12,
       "teamId": "waasland-beveren",
-      "played": 12,
+      "played": 13,
       "won": 4,
-      "drawn": 1,
+      "drawn": 2,
       "lost": 7,
       "gf": 14,
       "ga": 23,
       "gd": -9,
-      "points": 13,
+      "points": 14,
       "form": [
-        "L",
         "D",
         "L",
         "L",
-        "W"
+        "W",
+        "D"
       ]
     },
     {
       "competitionId": "belgian-pro-league",
-      "position": 12,
+      "position": 13,
       "teamId": "oh-leuven",
       "played": 13,
       "won": 3,
@@ -8473,7 +8493,7 @@
     },
     {
       "competitionId": "belgian-pro-league",
-      "position": 13,
+      "position": 14,
       "teamId": "sint-truidense",
       "played": 12,
       "won": 3,
@@ -8493,7 +8513,7 @@
     },
     {
       "competitionId": "belgian-pro-league",
-      "position": 14,
+      "position": 15,
       "teamId": "antwerp",
       "played": 12,
       "won": 3,
@@ -8508,26 +8528,6 @@
         "W",
         "L",
         "D",
-        "D"
-      ]
-    },
-    {
-      "competitionId": "belgian-pro-league",
-      "position": 15,
-      "teamId": "zulte-waregem",
-      "played": 12,
-      "won": 3,
-      "drawn": 3,
-      "lost": 6,
-      "gf": 15,
-      "ga": 22,
-      "gd": -7,
-      "points": 12,
-      "form": [
-        "L",
-        "L",
-        "L",
-        "L",
         "D"
       ]
     },
@@ -10386,11 +10386,11 @@
       "gd": 1,
       "points": 9,
       "form": [
-        "W",
         "D",
         "W",
         "D",
-        "D"
+        "D",
+        "L"
       ]
     },
     {
@@ -10807,10 +10807,10 @@
       "points": 11,
       "form": [
         "W",
-        "W",
         "L",
         "W",
-        "L"
+        "L",
+        "W"
       ]
     },
     {
@@ -13744,7 +13744,7 @@
       "id": "espn-401882789",
       "competitionId": "la-liga",
       "kickoffUtc": "2026-11-28T20:00:00Z",
-      "status": "LIVE",
+      "status": "FINISHED",
       "home": {
         "id": "real-madrid",
         "name": "Real Madrid"
@@ -13756,9 +13756,35 @@
       "importance": 0,
       "source": "espn",
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 1,
+        "away": 2
       },
+      "goals": [
+        {
+          "minute": "22'",
+          "side": "away",
+          "scorer": "Toni Martínez",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "61'",
+          "side": "away",
+          "scorer": "Ángel Pérez",
+          "assist": "Mariano Díaz",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "69'",
+          "side": "home",
+          "scorer": "Kylian Mbappé",
+          "assist": "Jude Bellingham",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "DAZN"
@@ -13790,7 +13816,12 @@
           ],
           "confidence": "confirmed"
         }
-      ]
+      ],
+      "highlight": {
+        "url": "https://www.youtube.com/watch?v=JnZOUELX244",
+        "title": "Resumo | Real Madrid 1-2 Alavés | LALIGA 26/27",
+        "channel": "DAZN Portugal"
+      }
     },
     {
       "id": "espn-401882787",
@@ -14364,71 +14395,6 @@
           "confidence": "confirmed"
         }
       ]
-    },
-    {
-      "id": "espn-401875067",
-      "competitionId": "serie-a",
-      "kickoffUtc": "2026-11-21T19:45:00Z",
-      "status": "FINISHED",
-      "home": {
-        "id": "napoli",
-        "name": "Napoli"
-      },
-      "away": {
-        "id": "torino",
-        "name": "Torino"
-      },
-      "importance": 0,
-      "source": "espn",
-      "score": {
-        "home": 1,
-        "away": 0
-      },
-      "goals": [
-        {
-          "minute": "73'",
-          "side": "home",
-          "scorer": "Scott McTominay",
-          "assist": "Noa Lang",
-          "ownGoal": false,
-          "penalty": false
-        }
-      ],
-      "goalDetail": "full",
-      "tvPt": {
-        "channels": [
-          "Sport TV"
-        ],
-        "confidence": "likely"
-      },
-      "tvAbroad": [
-        {
-          "country": "gb",
-          "channels": [
-            "TNT Sports"
-          ],
-          "confidence": "likely"
-        },
-        {
-          "country": "es",
-          "channels": [
-            "DAZN"
-          ],
-          "confidence": "likely"
-        },
-        {
-          "country": "us",
-          "channels": [
-            "Paramount+"
-          ],
-          "confidence": "confirmed"
-        }
-      ],
-      "highlight": {
-        "url": "https://www.youtube.com/watch?v=hIn0YqsC8Cg",
-        "title": "McTominay Does It For Napoli | NAPOLI-TORINO | HIGHLIGHTS | Serie A 2026/27",
-        "channel": "Serie A"
-      }
     },
     {
       "id": "espn-401875008",
@@ -15182,7 +15148,7 @@
       "id": "espn-401874977",
       "competitionId": "serie-a",
       "kickoffUtc": "2026-11-28T19:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "internazionale",
         "name": "Internazionale"
@@ -15193,6 +15159,42 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 4,
+        "away": 0
+      },
+      "goals": [
+        {
+          "minute": "29'",
+          "side": "home",
+          "scorer": "Lautaro Martínez",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "40'",
+          "side": "home",
+          "scorer": "Marcus Thuram",
+          "assist": "Lautaro Martínez",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "45+3'",
+          "side": "home",
+          "scorer": "Petar Sucic",
+          "ownGoal": false,
+          "penalty": true
+        },
+        {
+          "minute": "54'",
+          "side": "home",
+          "scorer": "Marcus Thuram",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "Sport TV"
@@ -15597,6 +15599,51 @@
       "away": {
         "id": "internazionale",
         "name": "Internazionale"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "gb",
+          "channels": [
+            "TNT Sports"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "es",
+          "channels": [
+            "DAZN"
+          ],
+          "confidence": "likely"
+        },
+        {
+          "country": "us",
+          "channels": [
+            "Paramount+"
+          ],
+          "confidence": "confirmed"
+        }
+      ]
+    },
+    {
+      "id": "espn-401874788",
+      "competitionId": "serie-a",
+      "kickoffUtc": "2026-12-05T19:45:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "napoli",
+        "name": "Napoli"
+      },
+      "away": {
+        "id": "lecce",
+        "name": "Lecce"
       },
       "importance": 0,
       "source": "espn",
@@ -16745,230 +16792,6 @@
       ]
     },
     {
-      "id": "espn-401876399",
-      "competitionId": "ligue-1",
-      "kickoffUtc": "2026-11-21T19:45:00Z",
-      "status": "FINISHED",
-      "home": {
-        "id": "as-monaco",
-        "name": "AS Monaco"
-      },
-      "away": {
-        "id": "aj-auxerre",
-        "name": "AJ Auxerre"
-      },
-      "importance": 0,
-      "source": "espn",
-      "score": {
-        "home": 1,
-        "away": 1
-      },
-      "goals": [
-        {
-          "minute": "29'",
-          "side": "away",
-          "scorer": "Romain Faivre",
-          "assist": "Marvin Senaya",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "82'",
-          "side": "home",
-          "scorer": "Edan Diop",
-          "assist": "Vanderson",
-          "ownGoal": false,
-          "penalty": false
-        }
-      ],
-      "goalDetail": "full",
-      "tvPt": {
-        "channels": [
-          "Sport TV"
-        ],
-        "confidence": "likely"
-      },
-      "tvAbroad": [
-        {
-          "country": "es",
-          "channels": [
-            "Movistar Plus+"
-          ],
-          "confidence": "likely"
-        },
-        {
-          "country": "us",
-          "channels": [
-            "beIn Sports"
-          ],
-          "confidence": "confirmed"
-        }
-      ],
-      "highlight": {
-        "url": "https://www.youtube.com/watch?v=h61q0zXeVMc",
-        "title": "Diop RÉPOND au MISSILE de Faivre, Auxerre PIÈGE Monaco | 11ème journée - Ligue 1 McDonald's 26/27",
-        "channel": "Ligue 1"
-      }
-    },
-    {
-      "id": "espn-401876403",
-      "competitionId": "ligue-1",
-      "kickoffUtc": "2026-11-21T19:45:00Z",
-      "status": "FINISHED",
-      "home": {
-        "id": "lens",
-        "name": "Lens"
-      },
-      "away": {
-        "id": "toulouse",
-        "name": "Toulouse"
-      },
-      "importance": 0,
-      "source": "espn",
-      "score": {
-        "home": 1,
-        "away": 1
-      },
-      "goals": [
-        {
-          "minute": "39'",
-          "side": "away",
-          "scorer": "Jacen Russell-Rowe",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "47'",
-          "side": "home",
-          "scorer": "Michaël Cuisance",
-          "ownGoal": false,
-          "penalty": false
-        }
-      ],
-      "goalDetail": "full",
-      "tvPt": {
-        "channels": [
-          "Sport TV"
-        ],
-        "confidence": "likely"
-      },
-      "tvAbroad": [
-        {
-          "country": "es",
-          "channels": [
-            "Movistar Plus+"
-          ],
-          "confidence": "likely"
-        }
-      ],
-      "highlight": {
-        "url": "https://www.youtube.com/watch?v=iNBCIFNUxOQ",
-        "title": "RC LENS - TOULOUSE FC (1-1) | Week 11 - Ligue 1 McDonald's 26/27",
-        "channel": "Ligue 1"
-      }
-    },
-    {
-      "id": "espn-401876402",
-      "competitionId": "ligue-1",
-      "kickoffUtc": "2026-11-21T19:45:00Z",
-      "status": "FINISHED",
-      "home": {
-        "id": "lille",
-        "name": "Lille"
-      },
-      "away": {
-        "id": "lyon",
-        "name": "Lyon"
-      },
-      "importance": 0,
-      "source": "espn",
-      "score": {
-        "home": 0,
-        "away": 1
-      },
-      "goals": [
-        {
-          "minute": "40'",
-          "side": "away",
-          "scorer": "Mads Bidstrup",
-          "ownGoal": false,
-          "penalty": false
-        }
-      ],
-      "goalDetail": "full",
-      "tvPt": {
-        "channels": [
-          "Sport TV"
-        ],
-        "confidence": "likely"
-      },
-      "tvAbroad": [
-        {
-          "country": "es",
-          "channels": [
-            "Movistar Plus+"
-          ],
-          "confidence": "likely"
-        }
-      ],
-      "highlight": {
-        "url": "https://www.youtube.com/watch?v=Fo67e3Sz7vI",
-        "title": "LOSC LILLE - OLYMPIQUE LYONNAIS (0-1) | Week 11 - Ligue 1 McDonald's 26/27",
-        "channel": "Ligue 1"
-      }
-    },
-    {
-      "id": "espn-401876396",
-      "competitionId": "ligue-1",
-      "kickoffUtc": "2026-11-21T19:45:00Z",
-      "status": "FINISHED",
-      "home": {
-        "id": "strasbourg",
-        "name": "Strasbourg"
-      },
-      "away": {
-        "id": "brest",
-        "name": "Brest"
-      },
-      "importance": 0,
-      "source": "espn",
-      "score": {
-        "home": 0,
-        "away": 1
-      },
-      "goals": [
-        {
-          "minute": "22'",
-          "side": "away",
-          "scorer": "Noah Edjouma",
-          "assist": "Joseph Nonge",
-          "ownGoal": false,
-          "penalty": false
-        }
-      ],
-      "goalDetail": "full",
-      "tvPt": {
-        "channels": [
-          "Sport TV"
-        ],
-        "confidence": "likely"
-      },
-      "tvAbroad": [
-        {
-          "country": "es",
-          "channels": [
-            "Movistar Plus+"
-          ],
-          "confidence": "likely"
-        }
-      ],
-      "highlight": {
-        "url": "https://www.youtube.com/watch?v=fkLnpeHiBgI",
-        "title": "Grâce à Selvik & Edjouma, Brest REÇU 3 SUR 3 à Strasbourg | 11ème journée - Ligue 1 McDonald's 26/27",
-        "channel": "Ligue 1"
-      }
-    },
-    {
       "id": "espn-401876397",
       "competitionId": "ligue-1",
       "kickoffUtc": "2026-11-22T14:00:00Z",
@@ -17358,7 +17181,7 @@
       "id": "espn-401876391",
       "competitionId": "ligue-1",
       "kickoffUtc": "2026-11-28T19:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "le-havre-ac",
         "name": "Le Havre AC"
@@ -17369,6 +17192,44 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 1,
+        "away": 3
+      },
+      "goals": [
+        {
+          "minute": "7'",
+          "side": "away",
+          "scorer": "Conrad Harder",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "58'",
+          "side": "away",
+          "scorer": "Sebastian Nanasi",
+          "assist": "Gessime Yassine",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "88'",
+          "side": "away",
+          "scorer": "Samir El Mourabet",
+          "assist": "Samuel Amo-Ameyaw",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "90'",
+          "side": "home",
+          "scorer": "Sota Nakamura",
+          "assist": "Ayumu Seko",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "Sport TV"
@@ -17389,7 +17250,7 @@
       "id": "espn-401876390",
       "competitionId": "ligue-1",
       "kickoffUtc": "2026-11-28T19:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "le-mans",
         "name": "Le Mans"
@@ -17400,6 +17261,36 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "goals": [
+        {
+          "minute": "45+2'",
+          "side": "home",
+          "scorer": "Louis Mafouta",
+          "assist": "Lucas Buades",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "61'",
+          "side": "away",
+          "scorer": "Ayase Ueda",
+          "assist": "Nathan Ngoy",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "88'",
+          "side": "home",
+          "scorer": "Antoine Rabillard",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "Sport TV"
@@ -17420,7 +17311,7 @@
       "id": "espn-401876388",
       "competitionId": "ligue-1",
       "kickoffUtc": "2026-11-28T19:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "nice",
         "name": "Nice"
@@ -17431,6 +17322,53 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 4,
+        "away": 1
+      },
+      "goals": [
+        {
+          "minute": "8'",
+          "side": "home",
+          "scorer": "Youssouf Ndayishimiye",
+          "assist": "Jonathan Clauss",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "24'",
+          "side": "away",
+          "scorer": "Mouhamed Diop",
+          "assist": "Kandet Diawara",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "36'",
+          "side": "home",
+          "scorer": "Elye Wahi",
+          "assist": "Mohamed Amoura",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "65'",
+          "side": "home",
+          "scorer": "Elye Wahi",
+          "assist": "Niels Nkounkou",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "69'",
+          "side": "home",
+          "scorer": "Elye Wahi",
+          "assist": "Niels Nkounkou",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "Sport TV"
@@ -17451,7 +17389,7 @@
       "id": "espn-401876387",
       "competitionId": "ligue-1",
       "kickoffUtc": "2026-11-28T19:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "paris-saint-germain",
         "name": "Paris Saint-Germain"
@@ -17462,6 +17400,29 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "goals": [
+        {
+          "minute": "32'",
+          "side": "home",
+          "scorer": "Senny Mayulu",
+          "assist": "Dro Fernández",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "67'",
+          "side": "home",
+          "scorer": "Ousmane Dembélé",
+          "assist": "Mika Godts",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "Sport TV"
@@ -17635,6 +17596,130 @@
       "away": {
         "id": "aj-auxerre",
         "name": "AJ Auxerre"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        }
+      ]
+    },
+    {
+      "id": "espn-401876382",
+      "competitionId": "ligue-1",
+      "kickoffUtc": "2026-12-05T19:45:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "as-monaco",
+        "name": "AS Monaco"
+      },
+      "away": {
+        "id": "angers",
+        "name": "Angers"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        }
+      ]
+    },
+    {
+      "id": "espn-401876385",
+      "competitionId": "ligue-1",
+      "kickoffUtc": "2026-12-05T19:45:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "lens",
+        "name": "Lens"
+      },
+      "away": {
+        "id": "le-havre-ac",
+        "name": "Le Havre AC"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        }
+      ]
+    },
+    {
+      "id": "espn-401876381",
+      "competitionId": "ligue-1",
+      "kickoffUtc": "2026-12-05T19:45:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "paris-fc",
+        "name": "Paris FC"
+      },
+      "away": {
+        "id": "le-mans",
+        "name": "Le Mans"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      },
+      "tvAbroad": [
+        {
+          "country": "es",
+          "channels": [
+            "Movistar Plus+"
+          ],
+          "confidence": "likely"
+        }
+      ]
+    },
+    {
+      "id": "espn-401876379",
+      "competitionId": "ligue-1",
+      "kickoffUtc": "2026-12-05T19:45:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "strasbourg",
+        "name": "Strasbourg"
+      },
+      "away": {
+        "id": "lorient",
+        "name": "Lorient"
       },
       "importance": 0,
       "source": "espn",
@@ -22273,7 +22358,7 @@
       "id": "espn-401875530",
       "competitionId": "eredivisie",
       "kickoffUtc": "2026-11-28T20:00:00Z",
-      "status": "LIVE",
+      "status": "FINISHED",
       "home": {
         "id": "sc-cambuur",
         "name": "SC Cambuur"
@@ -22285,9 +22370,44 @@
       "importance": 0,
       "source": "espn",
       "score": {
-        "home": 0,
-        "away": 0
+        "home": 2,
+        "away": 2
       },
+      "goals": [
+        {
+          "minute": "16'",
+          "side": "home",
+          "scorer": "Ilyes Hamache",
+          "assist": "Morgan Costarelli",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "47'",
+          "side": "away",
+          "scorer": "Milan Zonneveld",
+          "assist": "Julian Baas",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "50'",
+          "side": "home",
+          "scorer": "Rafik El Arguioui",
+          "assist": "Ilyes Hamache",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "64'",
+          "side": "away",
+          "scorer": "Joel Ideho",
+          "assist": "Mitchell van Bergen",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "DAZN"
@@ -23419,122 +23539,6 @@
       ]
     },
     {
-      "id": "espn-401878935",
-      "competitionId": "belgian-pro-league",
-      "kickoffUtc": "2026-11-21T19:45:00Z",
-      "status": "FINISHED",
-      "home": {
-        "id": "kv-mechelen",
-        "name": "KV Mechelen"
-      },
-      "away": {
-        "id": "club-brugge",
-        "name": "Club Brugge"
-      },
-      "importance": 0,
-      "source": "espn",
-      "score": {
-        "home": 1,
-        "away": 5
-      },
-      "goals": [
-        {
-          "minute": "31'",
-          "side": "away",
-          "scorer": "Felix Lemarechal",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "36'",
-          "side": "away",
-          "scorer": "Nicolo Tresoldi",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "61'",
-          "side": "away",
-          "scorer": "Nicolo Tresoldi",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "76'",
-          "side": "away",
-          "scorer": "Hugo Siquet",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "83'",
-          "side": "away",
-          "scorer": "Romeo Vermant",
-          "ownGoal": false,
-          "penalty": true
-        },
-        {
-          "minute": "84'",
-          "side": "home",
-          "scorer": "Gora Diouf",
-          "ownGoal": false,
-          "penalty": false
-        }
-      ],
-      "goalDetail": "full"
-    },
-    {
-      "id": "espn-401878938",
-      "competitionId": "belgian-pro-league",
-      "kickoffUtc": "2026-11-21T19:45:00Z",
-      "status": "FINISHED",
-      "home": {
-        "id": "zulte-waregem",
-        "name": "Zulte-Waregem"
-      },
-      "away": {
-        "id": "antwerp",
-        "name": "Antwerp"
-      },
-      "importance": 0,
-      "source": "espn",
-      "score": {
-        "home": 2,
-        "away": 2
-      },
-      "goals": [
-        {
-          "minute": "8'",
-          "side": "away",
-          "scorer": "Arthur Vermeeren",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "45+1'",
-          "side": "away",
-          "scorer": "Modibo Fofana",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "54'",
-          "side": "home",
-          "scorer": "Tobias Hedl",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "64'",
-          "side": "home",
-          "scorer": "Malick Mbaye",
-          "ownGoal": false,
-          "penalty": false
-        }
-      ],
-      "goalDetail": "full"
-    },
-    {
       "id": "espn-401878942",
       "competitionId": "belgian-pro-league",
       "kickoffUtc": "2026-11-22T12:30:00Z",
@@ -23811,7 +23815,7 @@
       "id": "espn-401878931",
       "competitionId": "belgian-pro-league",
       "kickoffUtc": "2026-11-28T19:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "lommel-sk",
         "name": "Lommel SK"
@@ -23821,13 +23825,27 @@
         "name": "Zulte-Waregem"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "goals": [
+        {
+          "minute": "48'",
+          "side": "away",
+          "scorer": "Anosike Ementa",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401878933",
       "competitionId": "belgian-pro-league",
       "kickoffUtc": "2026-11-28T19:45:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "royal-charleroi-sc",
         "name": "Royal Charleroi SC"
@@ -23837,7 +23855,13 @@
         "name": "Waasland-Beveren"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "goals": [],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401878926",
@@ -28101,7 +28125,7 @@
       "id": "espn-401912519",
       "competitionId": "libertadores",
       "kickoffUtc": "2026-11-28T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "palmeiras",
         "name": "Palmeiras"
@@ -28112,6 +28136,21 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "goals": [
+        {
+          "minute": "52'",
+          "side": "home",
+          "scorer": "Ramón Sosa",
+          "assist": "Jhon Arias",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full",
       "tvAbroad": [
         {
           "country": "us",
@@ -30426,7 +30465,7 @@
           "id": "espn-401912519",
           "competitionId": "libertadores",
           "kickoffUtc": "2026-11-28T20:00:00Z",
-          "status": "SCHEDULED",
+          "status": "FINISHED",
           "home": {
             "id": "palmeiras",
             "name": "Palmeiras"
@@ -30437,6 +30476,20 @@
           },
           "importance": 0,
           "source": "espn",
+          "score": {
+            "home": 1,
+            "away": 0
+          },
+          "goals": [
+            {
+              "minute": "52'",
+              "side": "home",
+              "scorer": "Ramón Sosa",
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "goalDetail": "scorers",
           "tvAbroad": [
             {
               "country": "us",
@@ -32394,13 +32447,13 @@
     {
       "competitionId": "la-liga",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-28T20:17:41Z",
+      "lastSuccessUtc": "2026-11-28T22:17:48Z",
       "stale": false
     },
     {
       "competitionId": "serie-a",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-28T19:17:46Z",
+      "lastSuccessUtc": "2026-11-28T22:17:48Z",
       "stale": false
     },
     {
@@ -32412,7 +32465,7 @@
     {
       "competitionId": "ligue-1",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-28T18:17:44Z",
+      "lastSuccessUtc": "2026-11-28T22:17:48Z",
       "stale": false
     },
     {
@@ -32436,7 +32489,7 @@
     {
       "competitionId": "eredivisie",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-28T20:17:41Z",
+      "lastSuccessUtc": "2026-11-28T22:17:48Z",
       "stale": false
     },
     {
@@ -32448,7 +32501,7 @@
     {
       "competitionId": "belgian-pro-league",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-28T19:17:46Z",
+      "lastSuccessUtc": "2026-11-28T22:17:48Z",
       "stale": false
     },
     {
@@ -32484,7 +32537,7 @@
     {
       "competitionId": "libertadores",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-28T14:30:17Z",
+      "lastSuccessUtc": "2026-11-28T22:17:48Z",
       "stale": false
     }
   ],
