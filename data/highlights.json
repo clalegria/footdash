@@ -2,66 +2,114 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-11-28T20:18:08.064Z",
+      "lastSuccessUtc": "2026-11-28T21:17:49.641Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-11-28T20:18:08.064Z",
+      "lastSuccessUtc": "2026-11-28T21:17:49.641Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-11-28T20:18:08.064Z",
+      "lastSuccessUtc": "2026-11-28T21:17:49.641Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-11-28T20:18:08.064Z",
+      "lastSuccessUtc": "2026-11-28T21:17:49.641Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-11-28T20:18:08.064Z",
+      "lastSuccessUtc": "2026-11-28T21:17:49.641Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-11-28T20:18:08.064Z",
+      "lastSuccessUtc": "2026-11-28T21:17:49.641Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-11-28T20:18:08.064Z",
+      "lastSuccessUtc": "2026-11-28T21:17:49.641Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-11-28T20:18:08.064Z",
+      "lastSuccessUtc": "2026-11-28T21:17:49.641Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-11-28T20:18:08.064Z",
+      "lastSuccessUtc": "2026-11-28T21:17:49.641Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-11-28T20:18:08.064Z",
+      "lastSuccessUtc": "2026-11-28T21:17:49.641Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-11-28T20:18:08.064Z",
+      "lastSuccessUtc": "2026-11-28T21:17:49.641Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-11-28T20:18:08.064Z",
+      "lastSuccessUtc": "2026-11-28T21:17:49.641Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "RgcAi-zPkn8",
+      "title": "2026 Formula 1 Katar Grand Prix Sıralama Turları Özeti",
+      "publishedUtc": "2026-11-28T21:07:05Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "4DRIlA8wlI8",
+      "title": "Golo de Toni Martinez | Real Madrid 0-1 Alavés | LALIGA 26/27",
+      "publishedUtc": "2026-11-28T21:04:25Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "56LZDCQI4nM",
+      "title": "Ipswich Town - Aston Villa | 12. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "publishedUtc": "2026-11-28T21:03:32Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "t3Z9b-GbuIM",
+      "title": "Resumo | Qualificação Grande Prémio Qatar | Formula 1 2026",
+      "publishedUtc": "2026-11-28T20:51:24Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "71gHDQAfKoA",
+      "title": "Resumo: Académico 1-2 Alverca - Liga Portugal Betclic | sport tv",
+      "publishedUtc": "2026-11-28T20:39:16Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "fP2jfT5qP9A",
+      "title": "Resumo: Académico 1-2 Alverca (Liga 26/27 #12)",
+      "publishedUtc": "2026-11-28T20:29:25Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "NgEHuRuJ_X4",
+      "title": "Resumo: Lourosa FC 2-1 Vizela - Liga Portugal Meu Super | sport tv",
+      "publishedUtc": "2026-11-28T20:29:12Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "VA3sJx5kkGg",
+      "title": "Golo Paulinho: Académico (1)-2 Alverca (Liga 26/27 #12)",
+      "publishedUtc": "2026-11-28T20:17:48Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
     {
       "id": "JlDmWFFBxKo",
       "title": "Golo Ian Luccas: Académico 0-(2) Alverca (Liga 26/27 #12)",
@@ -3487,12 +3535,6 @@
       "title": "MAXI SINTESI UDINESE-MILAN 0-2 | EXTENDED HIGHLIGHTS | SERIE A ENILIVE 2026/27",
       "publishedUtc": "2026-11-15T10:00:05Z",
       "channel": "Serie A"
-    },
-    {
-      "id": "MeY5bwbHtX8",
-      "title": "ÖZET | Pizzabulls Bordo Bandırma - Karşıyaka | Türkiye Sigorta Basketbol Süper Ligi",
-      "publishedUtc": "2026-11-14T20:30:16Z",
-      "channel": "beIN SPORTS Türkiye"
     }
   ]
 }

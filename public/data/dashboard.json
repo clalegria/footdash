@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-11-28T20:17:41Z",
+  "generatedUtc": "2026-11-28T21:17:45Z",
   "competitions": [
     {
       "id": "liga-portugal",
@@ -9635,14 +9635,14 @@
       "competitionId": "austrian-bundesliga",
       "position": 1,
       "teamId": "rapid-vienna",
-      "played": 13,
-      "won": 12,
+      "played": 14,
+      "won": 13,
       "drawn": 0,
       "lost": 1,
-      "gf": 42,
-      "ga": 9,
-      "gd": 33,
-      "points": 36,
+      "gf": 45,
+      "ga": 11,
+      "gd": 34,
+      "points": 39,
       "form": [
         "W",
         "W",
@@ -9795,20 +9795,20 @@
       "competitionId": "austrian-bundesliga",
       "position": 9,
       "teamId": "austria-lustenau",
-      "played": 13,
+      "played": 14,
       "won": 4,
       "drawn": 2,
-      "lost": 7,
-      "gf": 16,
-      "ga": 30,
-      "gd": -14,
+      "lost": 8,
+      "gf": 18,
+      "ga": 33,
+      "gd": -15,
       "points": 14,
       "form": [
         "L",
         "L",
-        "L",
         "W",
-        "W"
+        "W",
+        "L"
       ]
     },
     {
@@ -11212,9 +11212,9 @@
         "confidence": "likely"
       },
       "highlight": {
-        "url": "https://www.youtube.com/watch?v=AcnQyd583zU",
-        "title": "Académico, Jogada, João Guilherme, 47m | Académico - Alverca (Liga 26/27 #12)",
-        "channel": "VSPORTS - Liga Portugal"
+        "url": "https://www.youtube.com/watch?v=71gHDQAfKoA",
+        "title": "Resumo: Académico 1-2 Alverca - Liga Portugal Betclic | sport tv",
+        "channel": "Sport TV"
       }
     },
     {
@@ -26111,50 +26111,6 @@
       "source": "espn"
     },
     {
-      "id": "espn-401881746",
-      "competitionId": "austrian-bundesliga",
-      "kickoffUtc": "2026-11-21T18:30:00Z",
-      "status": "FINISHED",
-      "home": {
-        "id": "grazer-ak",
-        "name": "Grazer AK"
-      },
-      "away": {
-        "id": "rapid-vienna",
-        "name": "Rapid Vienna"
-      },
-      "importance": 0,
-      "source": "espn",
-      "score": {
-        "home": 0,
-        "away": 3
-      },
-      "goals": [
-        {
-          "minute": "3'",
-          "side": "away",
-          "scorer": "Ercan Kara",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "50'",
-          "side": "away",
-          "scorer": "Yusuf Demir",
-          "ownGoal": false,
-          "penalty": false
-        },
-        {
-          "minute": "62'",
-          "side": "away",
-          "scorer": "Yusuf Demir",
-          "ownGoal": false,
-          "penalty": false
-        }
-      ],
-      "goalDetail": "full"
-    },
-    {
       "id": "espn-401881745",
       "competitionId": "austrian-bundesliga",
       "kickoffUtc": "2026-11-22T13:30:00Z",
@@ -26378,7 +26334,7 @@
       "id": "espn-401881738",
       "competitionId": "austrian-bundesliga",
       "kickoffUtc": "2026-11-28T18:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "austria-lustenau",
         "name": "Austria Lustenau"
@@ -26388,7 +26344,49 @@
         "name": "Rapid Vienna"
       },
       "importance": 0,
-      "source": "espn"
+      "source": "espn",
+      "score": {
+        "home": 2,
+        "away": 3
+      },
+      "goals": [
+        {
+          "minute": "29'",
+          "side": "away",
+          "scorer": "Tonni Adamsen",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "33'",
+          "side": "home",
+          "scorer": "Dominik Weixelbraun",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "45'",
+          "side": "away",
+          "scorer": "Petter Dahl",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "48'",
+          "side": "away",
+          "scorer": "Tonni Adamsen",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "60'",
+          "side": "home",
+          "scorer": "Seydou Diarra",
+          "ownGoal": false,
+          "penalty": false
+        }
+      ],
+      "goalDetail": "full"
     },
     {
       "id": "espn-401881743",
@@ -26466,6 +26464,22 @@
       "away": {
         "id": "grazer-ak",
         "name": "Grazer AK"
+      },
+      "importance": 0,
+      "source": "espn"
+    },
+    {
+      "id": "espn-401881736",
+      "competitionId": "austrian-bundesliga",
+      "kickoffUtc": "2026-12-05T18:30:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "rapid-vienna",
+        "name": "Rapid Vienna"
+      },
+      "away": {
+        "id": "lask-linz",
+        "name": "LASK Linz"
       },
       "importance": 0,
       "source": "espn"
@@ -32458,7 +32472,7 @@
     {
       "competitionId": "austrian-bundesliga",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-28T18:17:44Z",
+      "lastSuccessUtc": "2026-11-28T21:17:45Z",
       "stale": false
     },
     {
