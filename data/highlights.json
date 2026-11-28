@@ -2,66 +2,756 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-11-27T01:40:20.051Z",
+      "lastSuccessUtc": "2026-11-28T23:17:52.982Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-11-27T01:40:20.051Z",
+      "lastSuccessUtc": "2026-11-28T23:17:52.982Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-11-27T01:40:20.051Z",
+      "lastSuccessUtc": "2026-11-28T23:17:52.982Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-11-27T01:40:20.051Z",
+      "lastSuccessUtc": "2026-11-28T23:17:52.982Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-11-27T01:40:20.051Z",
+      "lastSuccessUtc": "2026-11-28T23:17:52.982Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-11-27T01:40:20.051Z",
+      "lastSuccessUtc": "2026-11-28T23:17:52.982Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-11-27T01:40:20.051Z",
+      "lastSuccessUtc": "2026-11-28T23:17:52.982Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-11-27T01:40:20.051Z",
+      "lastSuccessUtc": "2026-11-28T23:17:52.982Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-11-27T01:40:20.051Z",
+      "lastSuccessUtc": "2026-11-28T23:17:52.982Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-11-27T01:40:20.051Z",
+      "lastSuccessUtc": "2026-11-28T23:17:52.982Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-11-27T01:40:20.051Z",
+      "lastSuccessUtc": "2026-11-28T23:17:52.982Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-11-27T01:40:20.051Z",
+      "lastSuccessUtc": "2026-11-28T23:17:52.982Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "GgzFSemEvMo",
+      "title": "Resumo: Vitória SC 1-1 Estrela Amadora (Liga 26/27 #12)",
+      "publishedUtc": "2026-11-28T23:01:13Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "X_J7XZpGtPE",
+      "title": "Provstgaard e Isaksen a Segno in Due Minuti | TORINO-LAZIO | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
+      "publishedUtc": "2026-11-28T22:59:08Z",
+      "channel": "Serie A"
+    },
+    {
+      "id": "nKWj97DLsvg",
+      "title": "Estrela Amadora, Expulsão, B. Souza, 96m | Vitória SC - Estrela Amadora (Liga 26/27 #12)",
+      "publishedUtc": "2026-11-28T22:44:25Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "S2yWfGG8604",
+      "title": "Vitória SC, Golo Anulado, A. Ndoye (VAR), 78m | Vitória SC - Estrela Amadora (Liga 26/27 #12)",
+      "publishedUtc": "2026-11-28T22:41:39Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "xWz2xe_UOeo",
+      "title": "Poker Casalingo per Chivu | INTER-GENOA | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
+      "publishedUtc": "2026-11-28T22:39:39Z",
+      "channel": "Serie A"
+    },
+    {
+      "id": "uOZ5I51XWFU",
+      "title": "Vitória SC, Golo Anulado, Samu, 66m | Vitória SC - Estrela Amadora (Liga 26/27 #12)",
+      "publishedUtc": "2026-11-28T22:38:46Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "3ixBm9foRas",
+      "title": "Thuram Scores Twice in Inter Haul! | INTER-GENOA | HIGHLIGHTS | Serie A 2026/27",
+      "publishedUtc": "2026-11-28T22:36:55Z",
+      "channel": "Serie A"
+    },
+    {
+      "id": "9onedlzOQ90",
+      "title": "Paris Saint-Germain - Lorient | 12. Hafta MAÇ ÖZETİ | Ligue 1 McDonald's - 2026/2027",
+      "publishedUtc": "2026-11-28T22:27:33Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "98PLsDkE6k4",
+      "title": "Resumo | Real Madrid 1-2 Alavés c/ Ricardo Maria e António Coutinho | LALIGA 26/27",
+      "publishedUtc": "2026-11-28T22:25:17Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "JnZOUELX244",
+      "title": "Resumo | Real Madrid 1-2 Alavés | LALIGA 26/27",
+      "publishedUtc": "2026-11-28T22:08:21Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "QLSuj3IriN8",
+      "title": "REAL MADRID 1 - 2 DEPORTIVO ALAVÉS | RESUMEN LALIGA EA SPORTS",
+      "publishedUtc": "2026-11-28T22:07:26Z",
+      "channel": "LaLiga"
+    },
+    {
+      "id": "qZQ2iYro6gU",
+      "title": "Golo Joan Jordán: Vitória SC 1-(1) Estrela Amadora (Liga 26/27 #12)",
+      "publishedUtc": "2026-11-28T21:50:36Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "fi6VLluDy-Q",
+      "title": "Estrela Amadora, Penálti, K. Höög Jansson, 33m | Vitória SC - Estrela Amadora (Liga 26/27 #12)",
+      "publishedUtc": "2026-11-28T21:47:10Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "fQuQhodQeQ4",
+      "title": "Vitória SC, Jogada, A. Jakupovic, 19m | Vitória SC - Estrela Amadora (Liga 26/27 #12)",
+      "publishedUtc": "2026-11-28T21:35:29Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "TjAwHH7aE78",
+      "title": "Golo de Mbappé | Real Madrid 1-2 Alavés | LALIGA 26/27",
+      "publishedUtc": "2026-11-28T21:35:16Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "MSvPacOlN5w",
+      "title": "Golo de Angel Perez | Real Madrid 0-2 Alavés | LALIGA 26/27",
+      "publishedUtc": "2026-11-28T21:34:24Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "qpYXUD5WxUo",
+      "title": "Golo Gustavo Silva: Vitória SC (1)-0 Estrela Amadora (Liga 26/27 #12)",
+      "publishedUtc": "2026-11-28T21:33:06Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "RgcAi-zPkn8",
+      "title": "2026 Formula 1 Katar Grand Prix Sıralama Turları Özeti",
+      "publishedUtc": "2026-11-28T21:07:05Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "4DRIlA8wlI8",
+      "title": "Golo de Toni Martinez | Real Madrid 0-1 Alavés | LALIGA 26/27",
+      "publishedUtc": "2026-11-28T21:04:25Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "56LZDCQI4nM",
+      "title": "Ipswich Town - Aston Villa | 12. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "publishedUtc": "2026-11-28T21:03:32Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "t3Z9b-GbuIM",
+      "title": "Resumo | Qualificação Grande Prémio Qatar | Formula 1 2026",
+      "publishedUtc": "2026-11-28T20:51:24Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "71gHDQAfKoA",
+      "title": "Resumo: Académico 1-2 Alverca - Liga Portugal Betclic | sport tv",
+      "publishedUtc": "2026-11-28T20:39:16Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "fP2jfT5qP9A",
+      "title": "Resumo: Académico 1-2 Alverca (Liga 26/27 #12)",
+      "publishedUtc": "2026-11-28T20:29:25Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "NgEHuRuJ_X4",
+      "title": "Resumo: Lourosa FC 2-1 Vizela - Liga Portugal Meu Super | sport tv",
+      "publishedUtc": "2026-11-28T20:29:12Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "VA3sJx5kkGg",
+      "title": "Golo Paulinho: Académico (1)-2 Alverca (Liga 26/27 #12)",
+      "publishedUtc": "2026-11-28T20:17:48Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "JlDmWFFBxKo",
+      "title": "Golo Ian Luccas: Académico 0-(2) Alverca (Liga 26/27 #12)",
+      "publishedUtc": "2026-11-28T20:06:59Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "REYkBRDaBFw",
+      "title": "Resumo | Stuttgart 2-2 Frankfurt | Bundesliga 26/27",
+      "publishedUtc": "2026-11-28T20:01:43Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "nahlvM-i9Kc",
+      "title": "Resumo | Elche 2-3 Atl Madrid | LALIGA 26/27",
+      "publishedUtc": "2026-11-28T19:59:47Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "w1ejb_MRML8",
+      "title": "Bobcek Cala il Tris alla Prima! | FROSINONE-PARMA | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
+      "publishedUtc": "2026-11-28T19:59:10Z",
+      "channel": "Serie A"
+    },
+    {
+      "id": "Kx8yAshMcJI",
+      "title": "Resumo | Ipswich 2-2 Aston Villa | Premier League 26/27",
+      "publishedUtc": "2026-11-28T19:56:52Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "QOGRLUDveF4",
+      "title": "Two Quick Responses! | VFB STUTTGART - EINTRACHT FRANKFURT | Highlights | Matchday 11 – Bundesliga",
+      "publishedUtc": "2026-11-28T19:51:59Z",
+      "channel": "Bundesliga"
+    },
+    {
+      "id": "2QVacqZb27k",
+      "title": "Lazio Score Two in Two Minutes! | TORINO-LAZIO | HIGHLIGHTS | Serie A 2026/27",
+      "publishedUtc": "2026-11-28T19:44:54Z",
+      "channel": "Serie A"
+    },
+    {
+      "id": "1IktJVxcz6M",
+      "title": "ELCHE CF 2 - 3 ATLÉTICO DE MADRID | RESUMEN LALIGA EA SPORTS",
+      "publishedUtc": "2026-11-28T19:41:46Z",
+      "channel": "LaLiga"
+    },
+    {
+      "id": "AcnQyd583zU",
+      "title": "Académico, Jogada, João Guilherme, 47m | Académico - Alverca (Liga 26/27 #12)",
+      "publishedUtc": "2026-11-28T19:36:42Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "95UqK3B84yw",
+      "title": "Golo D. Camara: Académico 0-(1) Alverca (Liga 26/27 #12)",
+      "publishedUtc": "2026-11-28T19:33:34Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "JmNpD5tHVnE",
+      "title": "Resumo | Malaga 3-4 Athletic Bilbao | LALIGA 26/27",
+      "publishedUtc": "2026-11-28T18:58:29Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "DvYI-lCiD8s",
+      "title": "Golo de Buba Sangare | Elche 2-3 Atl Madrid | LALIGA 26/27",
+      "publishedUtc": "2026-11-28T18:49:24Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "-rXfbEKr4Ro",
+      "title": "Resumo | Mainz 2-1 Union Berlin | Bundesliga 26/27",
+      "publishedUtc": "2026-11-28T18:44:39Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "T_cR26ehmD8",
+      "title": "Resumo | Paderborn 8-1 Schalke | Bundesliga 26/27",
+      "publishedUtc": "2026-11-28T18:42:15Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "_2jvbijmgCU",
+      "title": "Angers - Lens | 12. Hafta MAÇ ÖZETİ | Ligue 1 McDonald's - 2026/2027",
+      "publishedUtc": "2026-11-28T18:41:33Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "oX9Q0h9CxBk",
+      "title": "Golo de Alvarez | Elche 1-3 Atl Madrid | LALIGA 26/27",
+      "publishedUtc": "2026-11-28T18:35:33Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "lsqRfsbp2OQ",
+      "title": "Golo de Martim Neto | Elche 1-2 Atl Madrid | LALIGA 26/27",
+      "publishedUtc": "2026-11-28T18:34:01Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "24hGOZQVAvw",
+      "title": "Golo de Lee Kang-In | Elche 0-2 Atl Madrid | LALIGA 26/27",
+      "publishedUtc": "2026-11-28T18:28:54Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "RKyjPMwAPbc",
+      "title": "Golo de Grimaldo | Elche 0-1 Atl Madrid | LALIGA 26/27",
+      "publishedUtc": "2026-11-28T18:24:48Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "7NyIls68W0Q",
+      "title": "Resumo: Arouca 0-0 Rio Ave - Liga Portugal Betclic | sport tv",
+      "publishedUtc": "2026-11-28T18:23:57Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "-7Pwur6Sd0c",
+      "title": "Gaziantep FK - Amed SF Highlights/Özet | Trendyol Süper Lig - 2026/27",
+      "publishedUtc": "2026-11-28T18:15:21Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "Lh53F4_-WxI",
+      "title": "Muğlaspor - Mardin 1969 Spor | 16. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
+      "publishedUtc": "2026-11-28T18:09:59Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "q5LWGOfhtd8",
+      "title": "Resumo: Arouca 0-0 Rio Ave (Liga 26/27 #12)",
+      "publishedUtc": "2026-11-28T17:55:59Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "_9INoxCswM0",
+      "title": "Gift Orban'dan Klas Gol | Gaziantep FK - Amed SF | Trendyol Süper Lig",
+      "publishedUtc": "2026-11-28T17:52:13Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "DdmKB63sCs4",
+      "title": "Resumo: Farense 1-0 U. Leiria - Liga Portugal Meu Super | sport tv",
+      "publishedUtc": "2026-11-28T17:50:44Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "GcSX5WUGQQU",
+      "title": "8 GOALS! Paderborn Go Crazy! | SC PADERBORN - SCHALKE 04 | Highlights | Matchday 11 – Bundesliga",
+      "publishedUtc": "2026-11-28T17:34:15Z",
+      "channel": "Bundesliga"
+    },
+    {
+      "id": "6lDY1Jrldt8",
+      "title": "MÁLAGA CF 3 - 4 ATHLETIC CLUB | RESUMEN LALIGA EA SPORTS",
+      "publishedUtc": "2026-11-28T17:25:57Z",
+      "channel": "LaLiga"
+    },
+    {
+      "id": "un8iM1o2T4g",
+      "title": "Resumo: Chaves 1-1 Tondela - Liga Portugal Meu Super | sport tv",
+      "publishedUtc": "2026-11-28T17:23:01Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "l_a92okU7vg",
+      "title": "Manchester United - Brentford | 12. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "publishedUtc": "2026-11-28T17:19:58Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "kwUT3y040-g",
+      "title": "Resumo | Leeds 3-0 Coventry | Premier League 26/27",
+      "publishedUtc": "2026-11-28T17:17:15Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "zZgcpI78uZA",
+      "title": "Leeds United - Coventry | 12. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "publishedUtc": "2026-11-28T17:11:39Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "v7Lh-EFs6lo",
+      "title": "Resumo | Man United 0-4 Brentford | Premier League 26/27",
+      "publishedUtc": "2026-11-28T17:10:25Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "W3H69zrIv1A",
+      "title": "Resumo | Hamburgo 0-0 Bayern | Bundesliga 26/27",
+      "publishedUtc": "2026-11-28T17:04:58Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "Jdo8rQnR0Ec",
+      "title": "Golo de Kevin Schade | Man United 0-4 Brentford | Premier League 26/27",
+      "publishedUtc": "2026-11-28T16:58:18Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "s-9TFGqpHS8",
+      "title": "Bobcek Fires Three in First Start! | FROSINONE-PARMA | HIGHLIGHTS | Serie A 2026/27",
+      "publishedUtc": "2026-11-28T16:57:38Z",
+      "channel": "Serie A"
+    },
+    {
+      "id": "-WT59V6lVhY",
+      "title": "Golo de Ajer | Man United 0-3 Brentford | Premier League 26/27",
+      "publishedUtc": "2026-11-28T16:52:53Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "Lsggpr_RNCU",
+      "title": "Massive Draw At Home! | HAMBURGER SV - FC BAYERN | Highlights | Matchday 11 – Bundesliga 2026/27",
+      "publishedUtc": "2026-11-28T16:52:01Z",
+      "channel": "Bundesliga"
+    },
+    {
+      "id": "FisXaHy-wT4",
+      "title": "Golo de Callum Wilson | Man United 0-2 Brentford | Premier League 26/27",
+      "publishedUtc": "2026-11-28T16:06:18Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "ZF0AHTGMDdw",
+      "title": "Golo de Callum Wilson | Man United 0-1 Brentford | Premier League 26/27",
+      "publishedUtc": "2026-11-28T16:04:32Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "Hom-XERzguk",
+      "title": "Vanspor FK - Bursaspor | 16. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
+      "publishedUtc": "2026-11-28T15:25:55Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "C3mbgA07vfU",
+      "title": "GERAÇÃO NFL - NFC Leste desperta e tudo sobre a semana do Thanksgiving",
+      "publishedUtc": "2026-11-28T15:17:55Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "EqazNEB4Sqc",
+      "title": "Samsunspor - Gençlerbirliği - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+      "publishedUtc": "2026-11-28T15:16:16Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "je6sJ-2EzZo",
+      "title": "Resumo | Betis 0-1 Rayo Vallecano | LALIGA 26/27",
+      "publishedUtc": "2026-11-28T15:14:32Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "4U1IOIvERUE",
+      "title": "REAL BETIS 0 - 1 RAYO VALLECANO | RESUMEN LALIGA EA SPORTS",
+      "publishedUtc": "2026-11-28T15:12:34Z",
+      "channel": "LaLiga"
+    },
+    {
+      "id": "xxFITKELqtE",
+      "title": "Resumo | Levante 1-3 Racing | LALIGA 26/27",
+      "publishedUtc": "2026-11-28T15:07:20Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "vC4VN9t7Udc",
+      "title": "STILL UNBEATEN! 4 Goals At Home! | HERTHA BSC - KARLSRUHER SC | Highlights | MD 13 – Bundesliga 2",
+      "publishedUtc": "2026-11-28T14:57:36Z",
+      "channel": "Bundesliga"
+    },
+    {
+      "id": "ZA2-_zaiPEI",
+      "title": "Resumo: Marítimo 1-2 Nacional - Liga Portugal Betclic | sport tv",
+      "publishedUtc": "2026-11-28T14:44:18Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "V6f-xI2HZcQ",
+      "title": "Resumo: AFS 3-3 Leixões - Liga Portugal Meu Super | sport tv",
+      "publishedUtc": "2026-11-28T13:56:13Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "Y5Q29kltuWI",
+      "title": "Sivasspor - Bodrum FK | 16. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
+      "publishedUtc": "2026-11-28T13:43:11Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "qAkPhTuyFaE",
+      "title": "Bandırmaspor - Batman Petrolspor | 16. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
+      "publishedUtc": "2026-11-28T13:41:27Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "RLazyUZMNmw",
+      "title": "The BEST Goals From Matchweek 5 (UCL, UEL, UECL)",
+      "publishedUtc": "2026-11-28T13:00:15Z",
+      "channel": "UEFA"
+    },
+    {
+      "id": "fjYEtx5HfWc",
+      "title": "Melhores Momentos: FC Porto x Sporting no Dragão (2004-2026) | sport tv",
+      "publishedUtc": "2026-11-28T11:00:13Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "rEgG4pCfjhU",
+      "title": "COMMENT ARRÊTER LES TIRS COMME ANTHONY LOPES ? 🧤 | ATELIER GARDIEN AVEC SMAÏL BOUABDELLAH",
+      "publishedUtc": "2026-11-28T11:00:05Z",
+      "channel": "Ligue 1"
+    },
+    {
+      "id": "T7b7XkTh2cw",
+      "title": "Brest - Paris FC | 12. Hafta MAÇ ÖZETİ | Ligue 1 McDonald's - 2026/2027",
+      "publishedUtc": "2026-11-28T09:19:34Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "ppisKpEa3Dc",
+      "title": "Nottingham Forest - Chelsea | 12. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "publishedUtc": "2026-11-28T09:17:54Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "iHknNXk1Kmk",
+      "title": "Alanyaspor - Konyaspor | Çaykur Rizespor - Kasımpaşa Maçlarının Tartışmalı Pozisyonları | Trio",
+      "publishedUtc": "2026-11-28T06:30:33Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "ltgAnrT1A3c",
+      "title": "Portieri Decisivi al Penzo | VENEZIA-BOLOGNA | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
+      "publishedUtc": "2026-11-28T01:44:11Z",
+      "channel": "Serie A"
+    },
+    {
+      "id": "gxvls8Nxi0w",
+      "title": "Resumo: Marítimo 1-2 Nacional (Liga 26/27 #12)",
+      "publishedUtc": "2026-11-27T22:50:49Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "2EyNu576Bc0",
+      "title": "The Goalies Decide It All | VENEZIA-BOLOGNA | HIGHLIGHTS | Serie A 2026/27",
+      "publishedUtc": "2026-11-27T22:48:43Z",
+      "channel": "Serie A"
+    },
+    {
+      "id": "_I2utlV5vUw",
+      "title": "Golo S. Bamba: Marítimo (1)-2 Nacional (Liga 26/27 #12)",
+      "publishedUtc": "2026-11-27T22:28:53Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "ivE_ReeHS_E",
+      "title": "Marítimo, Expulsão, Romain Correia, 89m | Marítimo - Nacional (Liga 26/27 #12)",
+      "publishedUtc": "2026-11-27T22:28:16Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "t3BiEKJuNhc",
+      "title": "Resumo | Nottm 3-2 Chelsea | Premier League 26/27",
+      "publishedUtc": "2026-11-27T22:26:13Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "bpCtUyLXPuc",
+      "title": "LEVANTE UD 1 - 3 R. RACING CLUB | RESUMEN LALIGA EA SPORTS",
+      "publishedUtc": "2026-11-27T22:06:42Z",
+      "channel": "LaLiga"
+    },
+    {
+      "id": "c6sfikikhiw",
+      "title": "Golo M. Jensen: Marítimo 0-(2) Nacional (Liga 26/27 #12)",
+      "publishedUtc": "2026-11-27T22:05:16Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "KmpkfJIF0FI",
+      "title": "Golo de Emmanuel Emegha | Nottingham Forest 3-2 Chelsea | Premier League 26/27",
+      "publishedUtc": "2026-11-27T21:56:18Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "hPq2fZNXbuc",
+      "title": "Füllkrug Does It AGAIN! | WERDER BREMEN - BORUSSIA M'GLADBACH | Highlights | MD 11 – Bundesliga",
+      "publishedUtc": "2026-11-27T21:43:57Z",
+      "channel": "Bundesliga"
+    },
+    {
+      "id": "BB32LFF92AQ",
+      "title": "Golo de Gibbs-White | Nottingham Forest 3-1 Chelsea | Premier League 26/27",
+      "publishedUtc": "2026-11-27T21:38:58Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "nLup44Cl8_E",
+      "title": "Golo Song Min-Kyu: Marítimo 0-(1) Nacional (Liga 26/27 #12)",
+      "publishedUtc": "2026-11-27T21:31:52Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "KkDQcuyYdGc",
+      "title": "Golo de Emmanuel Emegha | Nottingham Forest 2-1 Chelsea | Premier League 26/27",
+      "publishedUtc": "2026-11-27T21:27:01Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "biWZ2xbqMf4",
+      "title": "Golo de Gibbs-White | Nottingham Forest 2-0 Chelsea | Premier League 26/27",
+      "publishedUtc": "2026-11-27T21:23:55Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "6_xABwBLDH8",
+      "title": "Resumo: Feirense 1-2 Portimonense - Liga Portugal Meu Super | sport tv",
+      "publishedUtc": "2026-11-27T20:41:53Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "ukm0K3KRcdI",
+      "title": "McLaren'in Şampiyon Pilotu Lando Norris, beIN SPORTS'a Konuştu!",
+      "publishedUtc": "2026-11-27T20:33:39Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "quHjeLbw_5Q",
+      "title": "Golo de Igor Jesus | Nottingham Forest 1-0 Chelsea | Premier League 26/27",
+      "publishedUtc": "2026-11-27T20:24:54Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "pXbXD4DnQNs",
+      "title": "Sarıyer - İstanbulspor | 16. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
+      "publishedUtc": "2026-11-27T19:45:00Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "25a1WHMPLi0",
+      "title": "Ümraniyespor - Manisa FK | 16. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
+      "publishedUtc": "2026-11-27T19:43:04Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "s5xJFz-isTc",
+      "title": "Çaykur Rizespor - Kasımpaşa - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+      "publishedUtc": "2026-11-27T19:41:24Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "ItOMfYu5uFs",
+      "title": "Alanyaspor - Konyaspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+      "publishedUtc": "2026-11-27T19:39:31Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "9UEcJUqAk60",
+      "title": "Ianis Hagi'den Muhteşem Frikik Golü | Alanyaspor - Konyaspor | Trendyol Süper Lig",
+      "publishedUtc": "2026-11-27T18:55:16Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "MEUQhLjTYB4",
+      "title": "BUREL FC : LE PETIT CLUB MARSEILLAIS QUI A FORMÉ 4 JOUEURS DE LIGUE 1 !",
+      "publishedUtc": "2026-11-27T18:17:31Z",
+      "channel": "Ligue 1"
+    },
+    {
+      "id": "dHZJ2ziKvSU",
+      "title": "Incredible Passes That Set Up An Assist",
+      "publishedUtc": "2026-11-27T17:45:03Z",
+      "channel": "Premier League"
+    },
+    {
+      "id": "p4-gXy4DnaM",
+      "title": "REFCAM FC Barcelona vs Villarreal CF",
+      "publishedUtc": "2026-11-27T17:30:12Z",
+      "channel": "LaLiga"
+    },
+    {
+      "id": "ISJW4vxiF_I",
+      "title": "🤨 Why Teams Have STOPPED Pressing COMO | Serie A Enilive 2026/27",
+      "publishedUtc": "2026-11-27T16:30:32Z",
+      "channel": "Serie A"
+    },
+    {
+      "id": "h8LY4UvAi6g",
+      "title": "Beşiktaş - Galatasaray Derbisi Öncesi Görüntülü Analiz | Abdullah Avcı & İsmail Şenol | beIN Teknik",
+      "publishedUtc": "2026-11-27T16:23:50Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "1WcSzXPDC4A",
+      "title": "Beşiktaş - Galatasaray Derbilerinin EN UNUTULMAZ MAÇLARI | Trendyol Süper Lig",
+      "publishedUtc": "2026-11-27T16:04:52Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "_rnWfuTJiKw",
+      "title": "Beşiktaş - Galatasaray Derbisinde Akılda Kalan Performanslar | Trendyol Süper Lig",
+      "publishedUtc": "2026-11-27T16:00:36Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "wLsKZ3esrP4",
+      "title": "Real Madrid 4 - 0 Deportivo Alavés 2017/18 PARTIDO COMPLETO",
+      "publishedUtc": "2026-11-27T15:12:49Z",
+      "channel": "LaLiga"
+    },
+    {
+      "id": "RlL526udGag",
+      "title": "LAST-GASP Equaliser! | Arsenal v Manchester City 2025/26",
+      "publishedUtc": "2026-11-27T12:00:12Z",
+      "channel": "Premier League"
+    },
+    {
+      "id": "cXhQ8wK7ECE",
+      "title": "RC DEPORTIVO 2-4 FC BARCELONA 2017/18 | Resumen ampliado",
+      "publishedUtc": "2026-11-27T11:00:09Z",
+      "channel": "LaLiga"
+    },
+    {
+      "id": "HxW3Mv39fHw",
+      "title": "Héroes de El Plantío Burgos CF – 42 LEGADOS | Capitulo 6",
+      "publishedUtc": "2026-11-27T10:05:32Z",
+      "channel": "LaLiga"
+    },
+    {
+      "id": "KWTioY9rZ4k",
+      "title": "COMO-JUVENTUS 2-0 | CLASSIC HIGHLIGHTS SERIE A 2025/26",
+      "publishedUtc": "2026-11-27T10:00:32Z",
+      "channel": "Serie A"
+    },
     {
       "id": "s7t-CRG1Y78",
       "title": "Golos da noite | quinta-feira, Matchday 5 | Europa League 26/27",
@@ -346,7 +1036,7 @@
     },
     {
       "id": "BYmTEhHddIM",
-      "title": "Rayan Cherki Rates His BEST Attacking Moments for Man City",
+      "title": "Rayan Cherki Reveals How He Learned to Use BOTH Feet",
       "publishedUtc": "2026-11-26T14:01:32Z",
       "channel": "Premier League"
     },
@@ -2941,204 +3631,6 @@
       "title": "MAXI SINTESI UDINESE-MILAN 0-2 | EXTENDED HIGHLIGHTS | SERIE A ENILIVE 2026/27",
       "publishedUtc": "2026-11-15T10:00:05Z",
       "channel": "Serie A"
-    },
-    {
-      "id": "MeY5bwbHtX8",
-      "title": "ÖZET | Pizzabulls Bordo Bandırma - Karşıyaka | Türkiye Sigorta Basketbol Süper Ligi",
-      "publishedUtc": "2026-11-14T20:30:16Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "Pu6Hqo_oI1k",
-      "title": "ÖZET | Biotekno Körfez Basket - Galatasaray MCT Technic  | Türkiye Sigorta Basketbol Süper Ligi",
-      "publishedUtc": "2026-11-14T18:08:45Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "8zNaR2UcWsU",
-      "title": "Los 20 GOLAZOS con más POTENCIA de LALIGA 🚀",
-      "publishedUtc": "2026-11-14T17:00:20Z",
-      "channel": "LaLiga"
-    },
-    {
-      "id": "njbPNRdmL4I",
-      "title": "ÖZET | TOFAŞ - Trabzonspor | Türkiye Sigorta Basketbol Süper Ligi | 8. HAFTA",
-      "publishedUtc": "2026-11-14T15:25:27Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "MdCls7Uzr1A",
-      "title": "Fenerbahçe'nin İlk 11 Haftada Attığı Tüm Goller | Trendyol Süper Lig",
-      "publishedUtc": "2026-11-14T15:00:05Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "X-kEx207oVg",
-      "title": "De Gea, Stankovic, Perri & MORE | Best Saves of October | Serie A 2026/27",
-      "publishedUtc": "2026-11-14T14:00:33Z",
-      "channel": "Serie A"
-    },
-    {
-      "id": "4z3kq5oCiBI",
-      "title": "ÖZET | Aliağa Petkimspor - Türk Telekom | Türkiye Sigorta Basketbol Süper Ligi | 8. HAFTA",
-      "publishedUtc": "2026-11-14T13:51:21Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "tH6BO6fZsI0",
-      "title": "Beşiktaş'ın İlk 11 Haftada Attığı Tüm Goller | Trendyol Süper Lig",
-      "publishedUtc": "2026-11-14T12:00:37Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "Iamg24mX5gI",
-      "title": "ESPAÑA vs INGLATERRA: las ESTRELLAS de LALIGA cara a cara",
-      "publishedUtc": "2026-11-14T11:00:14Z",
-      "channel": "LaLiga"
-    },
-    {
-      "id": "ly13T79y57Y",
-      "title": "Paz, Esposito, Modric & MORE | The Best Assists of October | Serie A 2026/27",
-      "publishedUtc": "2026-11-14T10:00:27Z",
-      "channel": "Serie A"
-    },
-    {
-      "id": "20mzCkNYi8o",
-      "title": "Amed SF'nin İlk 11 Haftada Attığı Tüm Goller | Trendyol Süper Lig",
-      "publishedUtc": "2026-11-14T10:00:06Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "SDGBYdATuRg",
-      "title": "Haftanın otomobili: Peugeot 408 İncelemesi | beIN GARAJ",
-      "publishedUtc": "2026-11-14T09:00:26Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "xa6wHK5hL6c",
-      "title": "Haftanın otomobili: Ford Capri İncelemesi | beIN GARAJ",
-      "publishedUtc": "2026-11-14T08:30:04Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "-VESxNyZMH4",
-      "title": "GOLOS E REVIRAVOLTAS nos últimos minutos de jogo | DAZN Portugal",
-      "publishedUtc": "2026-11-14T03:07:41Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "Dj6rD3UyTCk",
-      "title": "Geração NFL | Melhores e piores a meio da temporada e as últimas Trades na NFL",
-      "publishedUtc": "2026-11-13T23:00:34Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "21l_SBFfYog",
-      "title": "We Asked Managers About Their Day-To-Day Lives | On The Spot",
-      "publishedUtc": "2026-11-13T17:41:06Z",
-      "channel": "Premier League"
-    },
-    {
-      "id": "Xv0OYEwuWLY",
-      "title": "Trabzonspor'un İlk 11 Haftada Attığı Tüm Goller | Trendyol Süper Lig",
-      "publishedUtc": "2026-11-13T17:15:05Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "U9xxoouFTrE",
-      "title": "Haftanın otomobili: Jeep Compass İncelemesi | beIN GARAJ",
-      "publishedUtc": "2026-11-13T16:57:52Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "z8zdKQN_uxQ",
-      "title": "Haftanın otomobili: KIA EV2 İncelemesi | beIN GARAJ",
-      "publishedUtc": "2026-11-13T16:45:10Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "Ndlt7jqwPmk",
-      "title": "Atlético de Madrid 7 - 1 Granada CF 2016/17 PARTIDO COMPLETO",
-      "publishedUtc": "2026-11-13T16:38:31Z",
-      "channel": "LaLiga"
-    },
-    {
-      "id": "UFutv65Y-rU",
-      "title": "What If RB Leipzig Had Kept ALL Of THESE Star Players? 🤔🤯",
-      "publishedUtc": "2026-11-13T16:26:43Z",
-      "channel": "Bundesliga"
-    },
-    {
-      "id": "psB7fgLhGpE",
-      "title": "LIAM ROSENIOR FACE À SON PÈRE : UN ENTRETIEN EXCEPTIONNEL !",
-      "publishedUtc": "2026-11-13T16:00:34Z",
-      "channel": "Ligue 1"
-    },
-    {
-      "id": "00hPKj7Yzs0",
-      "title": "Galatasaray'ın İlk 11 Haftada Attığı Tüm Goller | Trendyol Süper Lig",
-      "publishedUtc": "2026-11-13T15:00:07Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "-P5ZYITth50",
-      "title": "EVERY Women's Champions League Goal From Matchday 4! | Highlights",
-      "publishedUtc": "2026-11-13T14:04:32Z",
-      "channel": "UEFA"
-    },
-    {
-      "id": "RmYiohLZ-1w",
-      "title": "Gustavo Hamer RATES Coventry City's Best Premier League Goals",
-      "publishedUtc": "2026-11-13T14:01:12Z",
-      "channel": "Premier League"
-    },
-    {
-      "id": "E5qO9BfV3a8",
-      "title": "Noslin, Castro, McTominay & MORE! | The Best Goals of October | Serie A 2026/27",
-      "publishedUtc": "2026-11-13T14:00:04Z",
-      "channel": "Serie A"
-    },
-    {
-      "id": "KtUkLSZfq7E",
-      "title": "Haftanın otomobili: Mercedes GLC 400e İncelemesi | beIN GARAJ",
-      "publishedUtc": "2026-11-13T12:55:50Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "Qu2cJCz5JbU",
-      "title": "Haftanın Otomobilleri: Mercedes VLE | Yeni Toyota Hilux | Yeni Toyota RAV4 Hybrid  | beIN GARAJ",
-      "publishedUtc": "2026-11-13T12:49:54Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "LQakcxisfc4",
-      "title": "BEST REACTIONS From This Season's Biggest Moments",
-      "publishedUtc": "2026-11-13T11:02:48Z",
-      "channel": "Premier League"
-    },
-    {
-      "id": "D-5FNo0Gr50",
-      "title": "RAPHINHA: el ‘9’ del FC BARCELONA y su GRAN IMPACTO ⚽",
-      "publishedUtc": "2026-11-13T11:00:01Z",
-      "channel": "LaLiga"
-    },
-    {
-      "id": "rqPyoNii7iw",
-      "title": "Best of Santiago Castro | iliad Goal Of The Month: October 2026 | Serie A 2026/27",
-      "publishedUtc": "2026-11-13T10:00:16Z",
-      "channel": "Serie A"
-    },
-    {
-      "id": "mZhTCxyAdJ8",
-      "title": "¡EL BARÇA SE QUEDA CON LA CIMA! Fermín brilla ante el Atlético | JORNADA DE TRES",
-      "publishedUtc": "2026-11-13T08:47:37Z",
-      "channel": "LaLiga"
-    },
-    {
-      "id": "-YGIt7vKTAM",
-      "title": "Iñigo Sainz-Maza | Capitán de un solo club | CAPITANES #18",
-      "publishedUtc": "2026-11-13T07:00:20Z",
-      "channel": "LaLiga"
     }
   ]
 }
