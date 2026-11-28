@@ -1,5 +1,5 @@
 {
-  "generatedUtc": "2026-11-28T22:17:48Z",
+  "generatedUtc": "2026-11-28T23:17:47Z",
   "competitions": [
     {
       "id": "liga-portugal",
@@ -3471,40 +3471,40 @@
       "competitionId": "liga-portugal",
       "position": 13,
       "teamId": "estrela",
-      "played": 11,
+      "played": 12,
       "won": 2,
-      "drawn": 4,
+      "drawn": 5,
       "lost": 5,
-      "gf": 17,
-      "ga": 22,
+      "gf": 18,
+      "ga": 23,
       "gd": -5,
-      "points": 10,
+      "points": 11,
       "form": [
         "L",
         "L",
         "L",
         "L",
-        "L"
+        "D"
       ]
     },
     {
       "competitionId": "liga-portugal",
       "position": 14,
       "teamId": "vitoria-de-guimaraes",
-      "played": 11,
+      "played": 12,
       "won": 2,
-      "drawn": 3,
+      "drawn": 4,
       "lost": 6,
-      "gf": 11,
-      "ga": 12,
+      "gf": 12,
+      "ga": 13,
       "gd": -1,
-      "points": 9,
+      "points": 10,
       "form": [
-        "D",
         "L",
         "W",
         "D",
-        "L"
+        "L",
+        "D"
       ]
     },
     {
@@ -11221,7 +11221,7 @@
       "id": "espn-401885385",
       "competitionId": "liga-portugal",
       "kickoffUtc": "2026-11-28T20:30:00Z",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "home": {
         "id": "vitoria-de-guimaraes",
         "name": "Vitória de Guimaraes"
@@ -11232,11 +11232,38 @@
       },
       "importance": 0,
       "source": "espn",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "goals": [
+        {
+          "minute": "14'",
+          "side": "home",
+          "scorer": "Gustavo da Silva",
+          "assist": "Thiago Balieiro",
+          "ownGoal": false,
+          "penalty": false
+        },
+        {
+          "minute": "38'",
+          "side": "away",
+          "scorer": "Joan Jordán",
+          "ownGoal": false,
+          "penalty": true
+        }
+      ],
+      "goalDetail": "full",
       "tvPt": {
         "channels": [
           "Sport TV"
         ],
         "confidence": "likely"
+      },
+      "highlight": {
+        "url": "https://www.youtube.com/watch?v=GgzFSemEvMo",
+        "title": "Resumo: Vitória SC 1-1 Estrela Amadora (Liga 26/27 #12)",
+        "channel": "VSPORTS - Liga Portugal"
       }
     },
     {
@@ -11383,6 +11410,28 @@
       "away": {
         "id": "fc-porto",
         "name": "FC Porto"
+      },
+      "importance": 0,
+      "source": "espn",
+      "tvPt": {
+        "channels": [
+          "Sport TV"
+        ],
+        "confidence": "likely"
+      }
+    },
+    {
+      "id": "espn-401885382",
+      "competitionId": "liga-portugal",
+      "kickoffUtc": "2026-12-05T20:30:00Z",
+      "status": "SCHEDULED",
+      "home": {
+        "id": "braga",
+        "name": "Braga"
+      },
+      "away": {
+        "id": "arouca",
+        "name": "Arouca"
       },
       "importance": 0,
       "source": "espn",
@@ -15223,7 +15272,12 @@
           ],
           "confidence": "confirmed"
         }
-      ]
+      ],
+      "highlight": {
+        "url": "https://www.youtube.com/watch?v=3ixBm9foRas",
+        "title": "Thuram Scores Twice in Inter Haul! | INTER-GENOA | HIGHLIGHTS | Serie A 2026/27",
+        "channel": "Serie A"
+      }
     },
     {
       "id": "espn-401875031",
@@ -32435,7 +32489,7 @@
     {
       "competitionId": "liga-portugal",
       "provider": "espn",
-      "lastSuccessUtc": "2026-11-28T20:17:41Z",
+      "lastSuccessUtc": "2026-11-28T23:17:47Z",
       "stale": false
     },
     {

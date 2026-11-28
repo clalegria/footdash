@@ -2,66 +2,120 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-11-28T22:18:14.271Z",
+      "lastSuccessUtc": "2026-11-28T23:17:52.982Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-11-28T22:18:14.271Z",
+      "lastSuccessUtc": "2026-11-28T23:17:52.982Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-11-28T22:18:14.271Z",
+      "lastSuccessUtc": "2026-11-28T23:17:52.982Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-11-28T22:18:14.271Z",
+      "lastSuccessUtc": "2026-11-28T23:17:52.982Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-11-28T22:18:14.271Z",
+      "lastSuccessUtc": "2026-11-28T23:17:52.982Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-11-28T22:18:14.271Z",
+      "lastSuccessUtc": "2026-11-28T23:17:52.982Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-11-28T22:18:14.271Z",
+      "lastSuccessUtc": "2026-11-28T23:17:52.982Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-11-28T22:18:14.271Z",
+      "lastSuccessUtc": "2026-11-28T23:17:52.982Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-11-28T22:18:14.271Z",
+      "lastSuccessUtc": "2026-11-28T23:17:52.982Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-11-28T22:18:14.271Z",
+      "lastSuccessUtc": "2026-11-28T23:17:52.982Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-11-28T22:18:14.271Z",
+      "lastSuccessUtc": "2026-11-28T23:17:52.982Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-11-28T22:18:14.271Z",
+      "lastSuccessUtc": "2026-11-28T23:17:52.982Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "GgzFSemEvMo",
+      "title": "Resumo: Vitória SC 1-1 Estrela Amadora (Liga 26/27 #12)",
+      "publishedUtc": "2026-11-28T23:01:13Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "X_J7XZpGtPE",
+      "title": "Provstgaard e Isaksen a Segno in Due Minuti | TORINO-LAZIO | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
+      "publishedUtc": "2026-11-28T22:59:08Z",
+      "channel": "Serie A"
+    },
+    {
+      "id": "nKWj97DLsvg",
+      "title": "Estrela Amadora, Expulsão, B. Souza, 96m | Vitória SC - Estrela Amadora (Liga 26/27 #12)",
+      "publishedUtc": "2026-11-28T22:44:25Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "S2yWfGG8604",
+      "title": "Vitória SC, Golo Anulado, A. Ndoye (VAR), 78m | Vitória SC - Estrela Amadora (Liga 26/27 #12)",
+      "publishedUtc": "2026-11-28T22:41:39Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "xWz2xe_UOeo",
+      "title": "Poker Casalingo per Chivu | INTER-GENOA | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
+      "publishedUtc": "2026-11-28T22:39:39Z",
+      "channel": "Serie A"
+    },
+    {
+      "id": "uOZ5I51XWFU",
+      "title": "Vitória SC, Golo Anulado, Samu, 66m | Vitória SC - Estrela Amadora (Liga 26/27 #12)",
+      "publishedUtc": "2026-11-28T22:38:46Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "3ixBm9foRas",
+      "title": "Thuram Scores Twice in Inter Haul! | INTER-GENOA | HIGHLIGHTS | Serie A 2026/27",
+      "publishedUtc": "2026-11-28T22:36:55Z",
+      "channel": "Serie A"
+    },
+    {
+      "id": "9onedlzOQ90",
+      "title": "Paris Saint-Germain - Lorient | 12. Hafta MAÇ ÖZETİ | Ligue 1 McDonald's - 2026/2027",
+      "publishedUtc": "2026-11-28T22:27:33Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "98PLsDkE6k4",
+      "title": "Resumo | Real Madrid 1-2 Alavés c/ Ricardo Maria e António Coutinho | LALIGA 26/27",
+      "publishedUtc": "2026-11-28T22:25:17Z",
+      "channel": "DAZN Portugal"
+    },
     {
       "id": "JnZOUELX244",
       "title": "Resumo | Real Madrid 1-2 Alavés | LALIGA 26/27",
@@ -193,12 +247,6 @@
       "title": "Two Quick Responses! | VFB STUTTGART - EINTRACHT FRANKFURT | Highlights | Matchday 11 – Bundesliga",
       "publishedUtc": "2026-11-28T19:51:59Z",
       "channel": "Bundesliga"
-    },
-    {
-      "id": "X_J7XZpGtPE",
-      "title": "Provstgaard e Isaksen a Segno in Due Minuti | TORINO-LAZIO | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
-      "publishedUtc": "2026-11-28T19:50:40Z",
-      "channel": "Serie A"
     },
     {
       "id": "2QVacqZb27k",
