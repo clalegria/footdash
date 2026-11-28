@@ -5,13 +5,10 @@ store), though nothing on the page changes. "Updated" also only moves on an ESPN
 so it reads as stale on a quiet day. Two steps: stop the wasted deploys now, then move the
 live snapshot out of git so data updates never deploy.
 
-## Step 1: stop wasted deploys (no code)
-- PROPOSED: in Workers Builds → footdash → build watch paths, exclude `data/**`. A commit
-  touching only `data/highlights.json` or `data/history/` (not served) no longer deploys;
-  `public/data/`, `src/`, `config/` still do. The owner sets it in the dashboard. Check the
-  setting exists under that name, and the plan's build-minute limit.
-- PROPOSED: header says the site checks hourly, e.g. `Atualizado Sex 27 Nov, 05:41 ·
-  verificado de hora a hora`, so an old time on a quiet day doesn't look broken.
+## Step 1: stop wasted deploys (a dashboard setting)
+- DECIDED: the owner sets Workers → footdash → Settings → Build → Build watch paths to
+  include `*`, exclude `data/*`. A push touching only `data/` (not served) skips the build;
+  one with 20+ commits builds anyway. Free plan: 3,000 build minutes a month.
 
 ## Step 2: the snapshot lives in R2
 - PROPOSED: the Ingest workflow uploads `dashboard.json` to an R2 bucket instead of

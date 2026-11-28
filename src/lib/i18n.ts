@@ -39,6 +39,8 @@ export type Dictionary = {
   statusLong: Record<MatchStatus, string>;
   /** "Atualizado sáb 21 nov, 14:05". */
   updatedAt: (when: string) => string;
+  /** "verificado de hora a hora": the ingest runs hourly, so an old time isn't broken. */
+  checkedHourly: string;
   moveToSecondary: string;
   moveToMain: string;
   mainFull: (max: number) => string;
@@ -146,6 +148,7 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
       CANCELLED: "Cancelado",
     },
     updatedAt: (when) => `Atualizado ${when}`,
+    checkedHourly: "verificado de hora a hora",
     dayEarlier: "Dia anterior",
     dayLater: "Dia seguinte",
     centerToday: "Centrar no dia de hoje",
@@ -323,6 +326,7 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
       CANCELLED: "Cancelled",
     },
     updatedAt: (when) => `Updated ${when}`,
+    checkedHourly: "checked hourly",
     dayEarlier: "Earlier day",
     dayLater: "Later day",
     centerToday: "Centre on today",

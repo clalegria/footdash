@@ -42,7 +42,7 @@ https://claude.ai/artifact/5Jwv5ouwc2r1HKWSTwM1At (sample data, frozen at Sun 22
   one league header plus 5 rows, in any view. Mini cards hide their leaders; a stack of
   minis shares that height equally and each table shows only the rows that fit (the leader), with no scroll.
 - The top bar shows "Atualizado Sáb 21 Nov, 14:05" (the snapshot's `generatedUtc`, Madeira
-  time). No refresh button for now. A leader row's tooltip reads
+  time), with "verificado de hora a hora" under it. No refresh button for now. A leader row's tooltip reads
   "Kylian Mbappé (Real Madrid), 13 golos".
 - Under each table, **top-3 scorers and top-3 assists** side by side.
 - **Bottom half**: a calendar of **−3 … +3 days** (today in the middle, with a "now"

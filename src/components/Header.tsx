@@ -67,7 +67,10 @@ export function Header({ generatedUtc }: HeaderProps) {
         footdash
       </Link>
       {generatedUtc === undefined ? null : (
-        <span className="updated">{t.updatedAt(formatUpdated(generatedUtc, lang))}</span>
+        <span className="updated">
+          {t.updatedAt(formatUpdated(generatedUtc, lang))}
+          <span className="checked">{t.checkedHourly}</span>
+        </span>
       )}
       <div className="toggles">
         <LangToggle />
