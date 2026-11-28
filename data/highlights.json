@@ -2,77 +2,77 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-11-28T01:17:50.333Z",
+      "lastSuccessUtc": "2026-11-28T05:41:56.403Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-11-28T01:17:50.333Z",
+      "lastSuccessUtc": "2026-11-28T05:41:56.403Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-11-28T01:17:50.333Z",
+      "lastSuccessUtc": "2026-11-28T05:41:56.403Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-11-28T01:17:50.333Z",
+      "lastSuccessUtc": "2026-11-28T05:41:56.403Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-11-28T01:17:50.333Z",
+      "lastSuccessUtc": "2026-11-28T05:41:56.403Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-11-28T01:17:50.333Z",
+      "lastSuccessUtc": "2026-11-28T05:41:56.403Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-11-28T01:17:50.333Z",
+      "lastSuccessUtc": "2026-11-28T05:41:56.403Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-11-28T01:17:50.333Z",
+      "lastSuccessUtc": "2026-11-28T05:41:56.403Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-11-28T01:17:50.333Z",
+      "lastSuccessUtc": "2026-11-28T05:41:56.403Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-11-28T01:17:50.333Z",
+      "lastSuccessUtc": "2026-11-28T05:41:56.403Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-11-28T01:17:50.333Z",
+      "lastSuccessUtc": "2026-11-28T05:41:56.403Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-11-28T01:17:50.333Z",
+      "lastSuccessUtc": "2026-11-28T05:41:56.403Z",
       "stale": false
     }
   ],
   "videos": [
     {
+      "id": "ltgAnrT1A3c",
+      "title": "Portieri Decisivi al Penzo | VENEZIA-BOLOGNA | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
+      "publishedUtc": "2026-11-28T01:44:11Z",
+      "channel": "Serie A"
+    },
+    {
       "id": "gxvls8Nxi0w",
       "title": "Resumo: Marítimo 1-2 Nacional (Liga 26/27 #12)",
       "publishedUtc": "2026-11-27T22:50:49Z",
       "channel": "VSPORTS - Liga Portugal"
-    },
-    {
-      "id": "ltgAnrT1A3c",
-      "title": "Portieri Decisivi al Penzo | VENEZIA-BOLOGNA | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
-      "publishedUtc": "2026-11-27T22:49:38Z",
-      "channel": "Serie A"
     },
     {
       "id": "2EyNu576Bc0",
@@ -3223,12 +3223,6 @@
       "title": "Haftanın otomobili: Ford Capri İncelemesi | beIN GARAJ",
       "publishedUtc": "2026-11-14T08:30:04Z",
       "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "-VESxNyZMH4",
-      "title": "GOLOS E REVIRAVOLTAS nos últimos minutos de jogo | DAZN Portugal",
-      "publishedUtc": "2026-11-14T03:07:41Z",
-      "channel": "DAZN Portugal"
     }
   ]
 }
