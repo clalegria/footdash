@@ -58,10 +58,14 @@ const EXCLUDED_WORDS = [
   "golo",
   "golos",
   "gol",
+  "gols",
   "goal",
   "goals",
   "treino",
   "training",
+  // CONMEBOL: shoot-out clips ("DISPUTA DE PÊNALTIS | A X B").
+  "penaltis",
+  "penales",
   // Turkish (beIN): post-match statements, goals compilations, refereeing panels, fan shows.
   "aciklamalari",
   "golleri",
@@ -73,7 +77,18 @@ const EXCLUDED_WORDS = [
  * Words that mark another team or sport with the same club names: excluded even when the
  * title also has a highlight word ("Highlights Ajax Vrouwen - ADO Den Haag").
  */
-const OTHER_TEAM_WORDS = ["vrouwen", "women", "jong", "basketbol"];
+const OTHER_TEAM_WORDS = [
+  "vrouwen",
+  "women",
+  "jong",
+  "basketbol",
+  // CONMEBOL Libertadores Feminina (PT and ES spellings) and futsal, same club names.
+  "feminina",
+  "femenina",
+  "feminino",
+  "femenino",
+  "futsal",
+];
 
 /** Lowercase, no diacritics, every run of other characters one space: "Résumé!" → "resume". */
 export function normalizeText(text: string): string {

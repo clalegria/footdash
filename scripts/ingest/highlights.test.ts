@@ -162,6 +162,45 @@ describe("classifyTitle on beIN Türkiye and club channels", () => {
   });
 });
 
+// Real titles from the CONMEBOL Libertadores channel (@libertadoresbr), 2026-09 to 2026-11.
+describe("classifyTitle on CONMEBOL Libertadores", () => {
+  it("keeps the men's MELHORES MOMENTOS", () => {
+    expect(
+      classifyTitle("PALMEIRAS X ESTUDIANTES | MELHORES MOMENTOS | CONMEBOL LIBERTADORES 2026"),
+    ).toBe("highlight");
+  });
+
+  it("excludes goal and shoot-out clips that name both teams", () => {
+    expect(
+      classifyTitle("GOLS | LDU QUITO X PALMEIRAS | QUARTAS DE FINAL | CONMEBOL LIBERTADORES 2026"),
+    ).toBe("excluded");
+    expect(
+      classifyTitle("GOL | PALMEIRAS X ESTUDIANTES | FINAL | CONMEBOL LIBERTADORES 2026"),
+    ).toBe("excluded");
+    expect(
+      classifyTitle("DISPUTA DE PÊNALTIS | PALMEIRAS X FLUMINENSE | CONMEBOL LIBERTADORES 2026"),
+    ).toBe("excluded");
+  });
+
+  it("excludes the women's competition and futsal, in both spellings", () => {
+    expect(
+      classifyTitle(
+        "PALMEIRAS X SANTA FE | MELHORES MOMENTOS | CONMEBOL LIBERTADORES FEMININA 2026",
+      ),
+    ).toBe("excluded");
+    expect(
+      classifyTitle(
+        "CORINTHIANS X CARACAS FC | MELHORES MOMENTOS | CONMEBOL LIBERTADORES FEMENINA 2026",
+      ),
+    ).toBe("excluded");
+    expect(
+      classifyTitle(
+        "STEIN CASCAVEL TRICAMPEÃO: O FILME DAS CAMPEÃS DA CONMEBOL LIBERTADORES DE FUTSAL FEMININO",
+      ),
+    ).toBe("excluded");
+  });
+});
+
 describe("classifyTitle", () => {
   it("is highlight for a highlight word in any language", () => {
     expect(classifyTitle("Resumo | Osasuna 1-0 Malaga | LALIGA 26/27")).toBe("highlight");
