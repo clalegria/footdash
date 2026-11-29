@@ -155,6 +155,12 @@ button {
   background: var(--color-primary);
   border-color: var(--color-primary);
 }
+/* The interest filter while a competition or team filter overrides it: still chosen, but grey. */
+.rail-btn.rail-overridden[aria-pressed="true"] {
+  color: var(--color-muted-foreground);
+  background: var(--color-muted);
+  border-color: var(--color-muted);
+}
 
 /* ── Header ── */
 .bar {

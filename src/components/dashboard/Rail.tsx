@@ -165,6 +165,8 @@ function BallIcon() {
 
 type InterestRailProps = {
   value: InterestFilter;
+  /** A competition or team filter is on and shows every match, so the chosen button greys out. */
+  overridden: boolean;
   onChange: (value: InterestFilter) => void;
   /** Whether every finished match's goals are open. */
   goalsOpen: boolean;
@@ -172,7 +174,13 @@ type InterestRailProps = {
 };
 
 /** The left rail's bottom part: three icon buttons choosing which matches the calendar shows. */
-export function InterestRail({ value, onChange, goalsOpen, onToggleGoals }: InterestRailProps) {
+export function InterestRail({
+  value,
+  overridden,
+  onChange,
+  goalsOpen,
+  onToggleGoals,
+}: InterestRailProps) {
   const { t } = useLang();
   const options: Array<{ value: InterestFilter; label: string; icon: ReactNode }> = [
     { value: "all", label: t.interestAll, icon: <AllIcon /> },
@@ -185,10 +193,10 @@ export function InterestRail({ value, onChange, goalsOpen, onToggleGoals }: Inte
         <button
           key={option.value}
           type="button"
-          className="icon-btn rail-btn"
+          className={overridden ? "icon-btn rail-btn rail-overridden" : "icon-btn rail-btn"}
           aria-pressed={value === option.value}
           aria-label={option.label}
-          title={option.label}
+          title={overridden ? `${option.label} (${t.interestOverridden})` : option.label}
           onClick={() => onChange(option.value)}
         >
           {option.icon}

@@ -192,6 +192,8 @@ function Dashboard() {
           roundMatchIds,
         )
       : teamMatches(snapshot.matches, teamId);
+  // A chosen competition or team shows all its matches, whatever the interest filter says.
+  const interestOverridden = teamId !== null || filterId !== null;
   const teams = new Map(snapshot.teams.map((team) => [team.id, team]));
   // Config order, with the saved order of the owner applied on top.
   const orderedCompetitions = orderCompetitions(snapshot.competitions, order);
@@ -431,6 +433,7 @@ function Dashboard() {
       )}
       <InterestRail
         value={interestFilter}
+        overridden={interestOverridden}
         onChange={chooseInterest}
         goalsOpen={goalsOpen}
         onToggleGoals={toggleGoals}
@@ -445,7 +448,7 @@ function Dashboard() {
           follow={tiers.secondary}
           now={now}
           competitionFilter={teamId === null ? filterId : null}
-          interestFilter={teamId === null ? interestFilter : "all"}
+          interestFilter={interestOverridden ? "all" : interestFilter}
           dayRange={dayRange}
           goalsOpen={goalsOpen}
           flippedGoals={flippedGoals}
