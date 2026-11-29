@@ -3,6 +3,7 @@ import {
   calendarDays,
   formatDayKey,
   formatKickoffTime,
+  formatLongDay,
   formatMatchDay,
   formatUpdated,
   madeiraDayKey,
@@ -139,5 +140,12 @@ describe("formatUpdated", () => {
 
   it("adds an hour in summer (UTC+1)", () => {
     expect(formatUpdated("2026-08-22T23:30:00Z")).toBe("Dom 23 Ago, 00:30");
+  });
+});
+
+describe("formatLongDay", () => {
+  it("writes the whole date, in either language", () => {
+    expect(formatLongDay("2026-11-29", "en")).toBe("29 November 2026");
+    expect(formatLongDay("2026-11-29", "pt")).toBe("29 de novembro de 2026");
   });
 });

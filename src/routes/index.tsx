@@ -1,10 +1,10 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { type CSSProperties, useEffect, useState } from "react";
 import { Calendar } from "../components/dashboard/Calendar.js";
-import { Footer } from "../components/dashboard/Footer.js";
 import { Leaders } from "../components/dashboard/Leaders.js";
 import { LeagueTable } from "../components/dashboard/LeagueTable.js";
 import { InterestRail, ViewRail } from "../components/dashboard/Rail.js";
+import { Footer } from "../components/Footer.js";
 import { Header } from "../components/Header.js";
 import { useLang } from "../components/LangProvider.js";
 import {

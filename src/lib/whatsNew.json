@@ -1,0 +1,48 @@
+[
+  {
+    "date": "2026-11-29",
+    "items": [
+      {
+        "en": "The data now refreshes properly about once an hour, without the site having to be rebuilt.",
+        "pt": "Os dados passam a atualizar-se corretamente mais ou menos de hora a hora, sem ser preciso reconstruir o site."
+      },
+      {
+        "en": "Simplified how the time of the last data refresh is shown: it now appears only in the footer, unless something is wrong.",
+        "pt": "Simplificada a indicação da última atualização dos dados: passa a aparecer só no rodapé, a não ser que haja algum problema."
+      },
+      {
+        "en": "New settings for how many table columns and calendar days to show, plus a zoom slider, so the dashboard can be adjusted to different screens and text sizes.",
+        "pt": "Novas definições para o número de colunas de classificações e de dias do calendário a mostrar, e um controlo de zoom, para ajustar o painel a diferentes ecrãs e tamanhos de letra."
+      },
+      {
+        "en": "You can now choose, cup by cup, which knockout rounds count as main or secondary matches.",
+        "pt": "Pode agora escolher, taça a taça, que eliminatórias contam como jogos principais ou secundários."
+      },
+      {
+        "en": "Added a gold header band for South American (CONMEBOL) competitions, and Copa Libertadores highlights from its official channel.",
+        "pt": "Uma faixa dourada no cabeçalho das competições sul-americanas (CONMEBOL), e resumos da Copa Libertadores a partir do seu canal oficial."
+      },
+      {
+        "en": "Fixed a bug where browsing to the Libertadores quarter-finals or earlier rounds would mess up the size of the other league tables.",
+        "pt": "Corrigido um erro em que navegar até aos quartos de final da Libertadores, ou a fases anteriores, desarrumava o tamanho das outras classificações."
+      },
+      {
+        "en": "Fixed how a match in progress is shown: it now says \"now\" as soon as it kicks off, without waiting for the next hourly update.",
+        "pt": "Corrigida a indicação de jogo a decorrer: passa a mostrar \"agora\" assim que o jogo começa, sem esperar pela atualização seguinte."
+      },
+      {
+        "en": "Added this About page, and a footer with a link to report a bug.",
+        "pt": "Nova página Sobre, e um rodapé com uma ligação para reportar erros."
+      }
+    ]
+  },
+  {
+    "date": "2026-11-27",
+    "items": [
+      {
+        "en": "First semi-public release, shared with friends for the first time.",
+        "pt": "Primeira versão semipública, partilhada com amigos pela primeira vez."
+      }
+    ]
+  }
+]

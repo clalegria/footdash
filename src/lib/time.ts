@@ -83,3 +83,12 @@ export function formatDayKey(key: string, lang: TimeLang = "pt"): string {
   const date = new Date(year ?? 1970, (month ?? 1) - 1, day ?? 1, 12);
   return capitalizeWords(format(date, "EEE d MMM", { locale: localeFor(lang) }));
 }
+
+/** "29 November 2026" (en) or "29 de novembro de 2026" (pt) for a day key. */
+export function formatLongDay(key: string, lang: TimeLang = "pt"): string {
+  const [year, month, day] = key.split("-").map(Number);
+  // Built at noon in the machine's own zone: the date parts then print back unchanged.
+  const date = new Date(year ?? 1970, (month ?? 1) - 1, day ?? 1, 12);
+  const pattern = lang === "pt" ? "d 'de' MMMM 'de' yyyy" : "d MMMM yyyy";
+  return format(date, pattern, { locale: localeFor(lang) });
+}

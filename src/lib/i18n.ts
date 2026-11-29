@@ -7,6 +7,9 @@ import type { KnockoutStage, MatchStatus, ResultLetter, TvCountry } from "../mod
 
 export type Lang = "pt" | "en";
 
+/** The About page's tabs, as the `?tab=` search param names them (also in src/lib/aboutTabs.ts). */
+type AboutTabKey = "about" | "whats-new" | "known-issues" | "submit-bug";
+
 export const DEFAULT_LANG: Lang = "pt";
 
 /** Where the choice is remembered between visits. */
@@ -97,6 +100,14 @@ export type Dictionary = {
   /** The ▶ link on a finished match. */
   watchHighlights: string;
   settings: string;
+  /** The footer: the credit line and its two links. */
+  creditLine: string;
+  aboutLink: string;
+  bugLink: string;
+  /** The About page: tab names, and the heading shown on each tab. */
+  aboutTabs: Record<AboutTabKey, string>;
+  aboutHeadings: Record<AboutTabKey, string>;
+  aboutTabsLabel: string;
   teamsSection: string;
   roundsSection: string;
   roundsHint: string;
@@ -283,6 +294,23 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     tvPanel: "Canais de televisão",
     watchHighlights: "Ver resumo",
     settings: "Definições",
+    creditLine:
+      "Desenvolvido por Cláudio Alegria, 2026, em colaboração com o Anthropic Claude Code.",
+    aboutLink: "Sobre este projeto",
+    bugLink: "Reportar um erro",
+    aboutTabs: {
+      about: "Sobre",
+      "whats-new": "Novidades",
+      "known-issues": "Problemas conhecidos",
+      "submit-bug": "Reportar um erro",
+    },
+    aboutHeadings: {
+      about: "Sobre este projeto",
+      "whats-new": "Novidades",
+      "known-issues": "Problemas conhecidos e limitações",
+      "submit-bug": "Reportar um erro",
+    },
+    aboutTabsLabel: "Sobre",
     teamsSection: "Equipas",
     roundsSection: "Fases das taças",
     roundsHint: "Rondas que contam como jogos principais ou secundários, joguem quem jogarem",
@@ -471,6 +499,22 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     tvPanel: "TV channels",
     watchHighlights: "Watch highlights",
     settings: "Settings",
+    creditLine: "Developed by Cláudio Alegria, 2026, in collaboration with Anthropic Claude Code.",
+    aboutLink: "About this project",
+    bugLink: "Submit a bug report",
+    aboutTabs: {
+      about: "About",
+      "whats-new": "What's new",
+      "known-issues": "Known issues",
+      "submit-bug": "Submit bug",
+    },
+    aboutHeadings: {
+      about: "About this project",
+      "whats-new": "Changelog",
+      "known-issues": "Known issues and limitations",
+      "submit-bug": "Submit a bug report",
+    },
+    aboutTabsLabel: "About",
     teamsSection: "Teams",
     roundsSection: "Cup rounds",
     roundsHint: "Rounds that count as main or secondary matches, whoever plays",

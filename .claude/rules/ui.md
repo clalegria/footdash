@@ -22,5 +22,6 @@ The Vite React app that reads `public/data/*.json`. Page design: `docs/design/pr
   never opens a fixture's TV panel.
 - Show staleness: a `stale` source, or a check over 2 h old, puts one warning in the header (never names a provider).
 - Charts stay minimal: load the `dataviz` skill before writing one.
+- A user-visible change adds a plain line to `src/lib/whatsNew.json` (newest day first, one entry per day; each item has `en` and `pt`); the About page shows it.
 - Routes are TanStack Router file routes in `src/routes/`; `routeTree.gen.ts` is generated,
   never edited.

@@ -43,6 +43,8 @@ const VIEW_SECONDARY = "Clubes (secundária)";
 const MORE_ROOM_FOR_MATCHES = "Mais espaço para os jogos";
 const FULL_TABLES = "Classificações completas";
 const SETTINGS_HEADING = "Definições";
+const ABOUT_HEADING = "Sobre este projeto";
+const WHATS_NEW_HEADING = "Novidades";
 
 /** Waits for `locator`, or fails naming the step and what it looked for. */
 async function need(step: string, what: string, locator: Locator): Promise<Locator> {
@@ -143,6 +145,30 @@ export const STEPS: readonly Step[] = [
         "settings",
         `the "${SETTINGS_HEADING}" heading`,
         page.getByRole("heading", { name: SETTINGS_HEADING, level: 1 }),
+      );
+      return undefined;
+    },
+  },
+  {
+    name: "about",
+    reach: async (page) => {
+      await page.goto("/about");
+      await need(
+        "about",
+        `the "${ABOUT_HEADING}" heading`,
+        page.getByRole("heading", { name: ABOUT_HEADING, level: 1 }),
+      );
+      return undefined;
+    },
+  },
+  {
+    name: "whats-new",
+    reach: async (page) => {
+      await page.goto("/about?tab=whats-new");
+      await need(
+        "whats-new",
+        `the "${WHATS_NEW_HEADING}" heading`,
+        page.getByRole("heading", { name: WHATS_NEW_HEADING, level: 1 }),
       );
       return undefined;
     },

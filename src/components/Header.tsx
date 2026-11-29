@@ -46,8 +46,8 @@ function BackIcon() {
 /** The top bar of every page: brand (a link home), then the page's extras, then the toggles. */
 export function Header({ warning }: HeaderProps) {
   const { t } = useLang();
-  // On the settings page the gear's place holds the way back to the dashboard.
-  const onSettings = useLocation().pathname === "/settings";
+  // On every page but the dashboard the gear's place holds the way back to the dashboard.
+  const notDashboard = useLocation().pathname !== "/";
   return (
     <header className="bar">
       <Link to="/" className="brand">
@@ -69,7 +69,7 @@ export function Header({ warning }: HeaderProps) {
       <div className="toggles">
         <LangToggle />
         <ThemeToggle />
-        {onSettings ? (
+        {notDashboard ? (
           <Link to="/" className="icon-btn" aria-label={t.back} title={t.back}>
             <BackIcon />
           </Link>

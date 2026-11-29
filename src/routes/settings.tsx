@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { Flag, hasFlag } from "../components/Flag.js";
+import { Footer } from "../components/Footer.js";
 import { Header } from "../components/Header.js";
 import { useLang } from "../components/LangProvider.js";
 import { ZoomControl } from "../components/ZoomControl.js";
@@ -85,6 +86,7 @@ function Settings() {
         {state.status === "ready" ? <RoundsSection snapshot={state.snapshot} /> : null}
         {state.status === "ready" ? <TeamsSection snapshot={state.snapshot} /> : null}
       </main>
+      <Footer />
     </div>
   );
 }
