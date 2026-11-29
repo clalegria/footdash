@@ -2,71 +2,293 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-11-29T22:17:59.686Z",
+      "lastSuccessUtc": "2026-11-29T23:17:49.544Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-11-29T22:17:59.686Z",
+      "lastSuccessUtc": "2026-11-29T23:17:49.544Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-11-29T22:17:59.686Z",
+      "lastSuccessUtc": "2026-11-29T23:17:49.544Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-11-29T22:17:59.686Z",
+      "lastSuccessUtc": "2026-11-29T23:17:49.544Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-11-29T22:17:59.686Z",
+      "lastSuccessUtc": "2026-11-29T23:17:49.544Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-11-29T22:17:59.686Z",
+      "lastSuccessUtc": "2026-11-29T23:17:49.544Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-11-29T22:17:59.686Z",
+      "lastSuccessUtc": "2026-11-29T23:17:49.544Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-11-29T22:17:59.686Z",
+      "lastSuccessUtc": "2026-11-29T23:17:49.544Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-11-29T22:17:59.686Z",
+      "lastSuccessUtc": "2026-11-29T23:17:49.544Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-11-29T22:17:59.686Z",
+      "lastSuccessUtc": "2026-11-29T23:17:49.544Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-11-29T22:17:59.686Z",
+      "lastSuccessUtc": "2026-11-29T23:17:49.544Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-11-29T22:17:59.686Z",
+      "lastSuccessUtc": "2026-11-29T23:17:49.544Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-11-29T22:17:59.686Z",
+      "lastSuccessUtc": "2026-11-29T23:17:49.544Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "23G2P_U7TuQ",
+      "title": "Highlights Jong Ajax - Heracles Almelo | Keuken Kampioen Divisie",
+      "publishedUtc": "2026-11-29T23:15:03Z",
+      "channel": "AFC Ajax"
+    },
+    {
+      "id": "p41l9RfN8fM",
+      "title": "Resumo: FC Porto 2-0 Sporting (Liga 26/27 #12)",
+      "publishedUtc": "2026-11-29T23:05:55Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "PrnPqZIpJtk",
+      "title": "OGC NICE - ESTAC TROYES (4-1) | Week 12 - Ligue 1 McDonald's 26/27",
+      "publishedUtc": "2026-11-29T23:00:40Z",
+      "channel": "Ligue 1"
+    },
+    {
+      "id": "hug_ugdnQq8",
+      "title": "BIJOU de Mayulu, le PSG PREND de l'AVANCE après Lorient | 12ème journée - Ligue 1 McDonald's 26/27",
+      "publishedUtc": "2026-11-29T23:00:37Z",
+      "channel": "Ligue 1"
+    },
+    {
+      "id": "7MUfKiPJkso",
+      "title": "AJ AUXERRE - OLYMPIQUE DE MARSEILLE (0-2) | Week 12 - Ligue 1 McDonald's 26/27",
+      "publishedUtc": "2026-11-29T23:00:34Z",
+      "channel": "Ligue 1"
+    },
+    {
+      "id": "HKTGZkYpux8",
+      "title": "STADE BRESTOIS 29 - PARIS FC (1-0) | Week 12 - Ligue 1 McDonald's 26/27",
+      "publishedUtc": "2026-11-29T23:00:34Z",
+      "channel": "Ligue 1"
+    },
+    {
+      "id": "HuWqPTcxKHQ",
+      "title": "Restes XXL, Toulouse DOUBLE Rennes qui CONTINUE sa CHUTE | 12ème journée - Ligue 1 McDonald's 26/27",
+      "publishedUtc": "2026-11-29T23:00:34Z",
+      "channel": "Ligue 1"
+    },
+    {
+      "id": "I86iW6g7Olc",
+      "title": "PARIS SAINT-GERMAIN - FC LORIENT (2-0) | Week 12 - Ligue 1 McDonald's 26/27",
+      "publishedUtc": "2026-11-29T23:00:33Z",
+      "channel": "Ligue 1"
+    },
+    {
+      "id": "qFmMSWumfBk",
+      "title": "TRIPLÉ de Wahi pour son 150e match, Nice CORRIGE Troyes | 12ème journée - Ligue 1 McDonald's 26/27",
+      "publishedUtc": "2026-11-29T23:00:31Z",
+      "channel": "Ligue 1"
+    },
+    {
+      "id": "rL8-kwMYDt0",
+      "title": "Highlights Feyenoord - Ajax | VriendenLoterij Eredivisie",
+      "publishedUtc": "2026-11-29T23:00:29Z",
+      "channel": "AFC Ajax"
+    },
+    {
+      "id": "CP991Yoj3FQ",
+      "title": "LE MANS FC - LOSC LILLE (2-1) | Week 12 - Ligue 1 McDonald's 26/27",
+      "publishedUtc": "2026-11-29T23:00:26Z",
+      "channel": "Ligue 1"
+    },
+    {
+      "id": "gOwCDEkdALo",
+      "title": "Comeback In Stoppage Time! | MAINZ 05 - UNION BERLIN | Highlights | Matchday 11 – Bundesliga 2026/27",
+      "publishedUtc": "2026-11-29T23:00:24Z",
+      "channel": "Bundesliga"
+    },
+    {
+      "id": "Ap_RK76WKG0",
+      "title": "Zogbé PIÈGE le PFC, 4 SUCCÈS et 4 CLEAN SHEET pour Brest | 12ème journée - Ligue 1 McDonald's 26/27",
+      "publishedUtc": "2026-11-29T23:00:23Z",
+      "channel": "Ligue 1"
+    },
+    {
+      "id": "u4kDg56XBwk",
+      "title": "Strasbourg se DONNE DE L'AIR en PLOMBANT Le Havre | 12ème journée - Ligue 1 McDonald's 26/27",
+      "publishedUtc": "2026-11-29T23:00:22Z",
+      "channel": "Ligue 1"
+    },
+    {
+      "id": "WVzVgxt09DY",
+      "title": "Le TOP ARRÊTS de la 12ème journée | Ligue 1 McDonald's 26/27",
+      "publishedUtc": "2026-11-29T23:00:21Z",
+      "channel": "Ligue 1"
+    },
+    {
+      "id": "LFoI6dq-n0Y",
+      "title": "Twice Pegged Back! | VFB STUTTGART - EINTRACHT FRANKFURT | Highlights | Matchday 11 – Bundesliga",
+      "publishedUtc": "2026-11-29T23:00:20Z",
+      "channel": "Bundesliga"
+    },
+    {
+      "id": "tVlC7DCIzsM",
+      "title": "All Highlights | Bundesliga | Matchday 11",
+      "publishedUtc": "2026-11-29T23:00:14Z",
+      "channel": "Bundesliga"
+    },
+    {
+      "id": "9xzWALcUvhI",
+      "title": "Un MISSILE de Rabillard et Le Mans ENCHAINE face au LOSC | 12ème journée - Ligue 1 McDonald's 26/27",
+      "publishedUtc": "2026-11-29T23:00:11Z",
+      "channel": "Ligue 1"
+    },
+    {
+      "id": "RHQBhxlG2I0",
+      "title": "Floodlight Thriller! | WERDER BREMEN - BORUSSIA M'GLADBACH | Highlights | MD 11 – Bundesliga",
+      "publishedUtc": "2026-11-29T23:00:11Z",
+      "channel": "Bundesliga"
+    },
+    {
+      "id": "Lq3VX1Ezsm4",
+      "title": "Vanderson et Balogun DOUCHENT l'OL, l'ASM GAGNE à nouveau | 12ème journée - Ligue 1 McDonald's 26/27",
+      "publishedUtc": "2026-11-29T23:00:09Z",
+      "channel": "Ligue 1"
+    },
+    {
+      "id": "bzGBgblTMb4",
+      "title": "TOULOUSE FC - STADE RENNAIS (3-2) | Week 12 - Ligue 1 McDonald's 26/27",
+      "publishedUtc": "2026-11-29T23:00:09Z",
+      "channel": "Ligue 1"
+    },
+    {
+      "id": "f1CC6wsCRbA",
+      "title": "Gouiri et Paixao DÉCISIFS, l'OM se RELANCE à Auxerre | 12ème journée - Ligue 1 McDonald's 26/27",
+      "publishedUtc": "2026-11-29T23:00:09Z",
+      "channel": "Ligue 1"
+    },
+    {
+      "id": "0VgtEwZ2yzU",
+      "title": "Historic Win For Paderborn! | SC PADERBORN - SCHALKE 04 | Highlights | Matchday 11 – Bundesliga",
+      "publishedUtc": "2026-11-29T23:00:08Z",
+      "channel": "Bundesliga"
+    },
+    {
+      "id": "RjrTWLNDR9w",
+      "title": "ANGERS SCO - RC LENS (2-5) | Week 12 - Ligue 1 McDonald's 26/27",
+      "publishedUtc": "2026-11-29T23:00:08Z",
+      "channel": "Ligue 1"
+    },
+    {
+      "id": "kPYmdPIVjc8",
+      "title": "FIVE GOALS, HAT-TRICK AND A BRACE! | 1. FC KÖLN - SV ELVERSBERG | Highlights | MD 11 – Bundesliga",
+      "publishedUtc": "2026-11-29T23:00:07Z",
+      "channel": "Bundesliga"
+    },
+    {
+      "id": "OyCnjqpszYU",
+      "title": "LE HAVRE AC - RC STRASBOURG ALSACE (1-3) | Week 12 - Ligue 1 McDonald's 26/27",
+      "publishedUtc": "2026-11-29T23:00:06Z",
+      "channel": "Ligue 1"
+    },
+    {
+      "id": "m9vD0ZXFaS8",
+      "title": "Sima ASSOMME Angers avec un QUINTUPLÉ, Lens REPART | 12ème journée - Ligue 1 McDonald's 26/27",
+      "publishedUtc": "2026-11-29T23:00:06Z",
+      "channel": "Ligue 1"
+    },
+    {
+      "id": "0eCSlRuTsP8",
+      "title": "Huge Point Against Bayern! | HAMBURGER SV - FC BAYERN | Highlights | Matchday 11 – Bundesliga 26/27",
+      "publishedUtc": "2026-11-29T23:00:05Z",
+      "channel": "Bundesliga"
+    },
+    {
+      "id": "H7124DPsEsI",
+      "title": "What A Comeback! | BORUSSIA DORTMUND - BAYER 04 LEVERKUSEN | Highlights | Matchday 11 – Bundesliga",
+      "publishedUtc": "2026-11-29T23:00:04Z",
+      "channel": "Bundesliga"
+    },
+    {
+      "id": "qjh9ed1f5ns",
+      "title": "RB Strikes Back LATE! | SC FREIBURG - RB LEIPZIG | Highlights | Matchday 11 – Bundesliga 2026/27",
+      "publishedUtc": "2026-11-29T23:00:03Z",
+      "channel": "Bundesliga"
+    },
+    {
+      "id": "mgIRsDGRsI4",
+      "title": "Altro Poker Giallorosso! | ROMA-MONZA | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
+      "publishedUtc": "2026-11-29T22:59:08Z",
+      "channel": "Serie A"
+    },
+    {
+      "id": "SbFJ4imPonU",
+      "title": "William Gomes esteve perto do golo, 56m | FC Porto - Sporting (Liga 26/27 #12)",
+      "publishedUtc": "2026-11-29T22:57:51Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "PF3DQTmXb4o",
+      "title": "Paz e Douvikas Affondano Spalletti | COMO-JUVENTUS | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
+      "publishedUtc": "2026-11-29T22:49:35Z",
+      "channel": "Serie A"
+    },
+    {
+      "id": "DgSRgqRUeks",
+      "title": "Todos os Golos da Jornada 12 | Premier League 26/27",
+      "publishedUtc": "2026-11-29T22:33:23Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "xYcxQAEYObU",
+      "title": "Resumo | Real Sociedad 2-4 Sevilla | LALIGA 26/27",
+      "publishedUtc": "2026-11-29T22:27:56Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "2anjAgq_ajE",
+      "title": "Paz and Douvikas Sink Juve | COMO-JUVENTUS | HIGHLIGHTS | Serie A 2026/27",
+      "publishedUtc": "2026-11-29T22:25:12Z",
+      "channel": "Serie A"
+    },
+    {
+      "id": "-zW0kje6suk",
+      "title": "Gabri Veiga foi com tudo para cima de Geny, 50m | FC Porto - Sporting (Liga 26/27 #12)",
+      "publishedUtc": "2026-11-29T22:24:51Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
     {
       "id": "XaGGchlw-Kw",
       "title": "Gabri Veiga foi com tudo para cima de Geny, 50m | FC Porto - Sporting (Liga 26/27 #12)",
@@ -144,12 +366,6 @@
       "title": "Resumo: Gil Vicente 4-1 Estoril - Liga Portugal Betclic | sport tv",
       "publishedUtc": "2026-11-29T20:33:35Z",
       "channel": "Sport TV"
-    },
-    {
-      "id": "mgIRsDGRsI4",
-      "title": "Altro Poker Giallorosso! | ROMA-MONZA | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
-      "publishedUtc": "2026-11-29T20:20:09Z",
-      "channel": "Serie A"
     },
     {
       "id": "4EyXVDoCWAI",
@@ -4152,12 +4368,6 @@
       "title": "Momentos de Maior Tensão no Futebol | Premier League, LALIGA & Champions League",
       "publishedUtc": "2026-11-16T02:17:23Z",
       "channel": "DAZN Portugal"
-    },
-    {
-      "id": "sHGv7i6U6q8",
-      "title": "Highlights AZ Vrouwen - Ajax Vrouwen | Vrouwen Eredivisie",
-      "publishedUtc": "2026-11-15T22:59:13Z",
-      "channel": "AFC Ajax"
     }
   ]
 }
