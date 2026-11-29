@@ -2,7 +2,6 @@ import { Link, useLocation } from "@tanstack/react-router";
 import { useLang } from "./LangProvider.js";
 import { LangToggle } from "./LangToggle.js";
 import { ThemeToggle } from "./ThemeToggle.js";
-import { ZoomControl } from "./ZoomControl.js";
 
 type HeaderProps = {
   /** Already translated; shown in amber only when the data is stale or the check is overdue. */
@@ -68,7 +67,6 @@ export function Header({ warning }: HeaderProps) {
       </Link>
       {warning === undefined ? null : <span className="warning">{warning}</span>}
       <div className="toggles">
-        <ZoomControl />
         <LangToggle />
         <ThemeToggle />
         {onSettings ? (

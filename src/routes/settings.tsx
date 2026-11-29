@@ -3,6 +3,17 @@ import { useEffect, useState } from "react";
 import { Flag, hasFlag } from "../components/Flag.js";
 import { Header } from "../components/Header.js";
 import { useLang } from "../components/LangProvider.js";
+import { ZoomControl } from "../components/ZoomControl.js";
+import {
+  CALENDAR_DAYS_MAX,
+  CALENDAR_DAYS_MIN,
+  readCalendarDays,
+  readTopColumns,
+  saveCalendarDays,
+  saveTopColumns,
+  TOP_COLUMNS_MAX,
+  TOP_COLUMNS_MIN,
+} from "../lib/layout.js";
 import { loadSnapshot } from "../lib/snapshot.js";
 import {
   clearTeamTiers,
@@ -18,7 +29,7 @@ import {
 } from "../lib/teamTiers.js";
 import type { Snapshot, Team } from "../model.js";
 
-/** Settings: a list of sections; for now just which teams are main and secondary. */
+/** Settings: a list of sections: display (zoom, columns, days) and which teams are main and secondary. */
 export const Route = createFileRoute("/settings")({ component: Settings });
 
 type LoadState =
@@ -52,6 +63,7 @@ function Settings() {
         <div className="settings-top">
           <h1>{t.settings}</h1>
         </div>
+        <DisplaySection />
         {state.status === "loading" ? <p>{t.loading}</p> : null}
         {state.status === "failed" ? (
           <>
@@ -62,6 +74,84 @@ function Settings() {
         {state.status === "ready" ? <TeamsSection snapshot={state.snapshot} /> : null}
       </main>
     </div>
+  );
+}
+
+/** A row of buttons for choosing a whole number from min to max; the current one is pressed. */
+function NumberChoice({
+  label,
+  min,
+  max,
+  value,
+  onChoose,
+}: {
+  label: string;
+  min: number;
+  max: number;
+  value: number;
+  onChoose: (value: number) => void;
+}) {
+  const options = Array.from({ length: max - min + 1 }, (_, i) => min + i);
+  return (
+    <fieldset className="interest" aria-label={label}>
+      {options.map((option) => (
+        <button
+          key={option}
+          type="button"
+          className="interest-btn"
+          aria-pressed={value === option}
+          onClick={() => onChoose(option)}
+        >
+          {option}
+        </button>
+      ))}
+    </fieldset>
+  );
+}
+
+/** Zoom, table columns and calendar days; per computer, needs no data. */
+function DisplaySection() {
+  const { t } = useLang();
+  const [topColumns, setTopColumns] = useState(readTopColumns);
+  const [calendarDays, setCalendarDays] = useState(readCalendarDays);
+
+  return (
+    <section className="settings-section" aria-labelledby="display-heading">
+      <div className="section-head">
+        <h2 id="display-heading">{t.displaySection}</h2>
+      </div>
+      <div className="setting-row">
+        <span>{t.zoom}</span>
+        <ZoomControl />
+      </div>
+      <div className="setting-row">
+        <span>{t.topColumns}</span>
+        <NumberChoice
+          label={t.topColumns}
+          min={TOP_COLUMNS_MIN}
+          max={TOP_COLUMNS_MAX}
+          value={topColumns}
+          onChoose={(value) => {
+            setTopColumns(value);
+            saveTopColumns(value);
+          }}
+        />
+      </div>
+      <p className="hint">{t.topColumnsHint}</p>
+      <div className="setting-row">
+        <span>{t.calendarDays}</span>
+        <NumberChoice
+          label={t.calendarDays}
+          min={CALENDAR_DAYS_MIN}
+          max={CALENDAR_DAYS_MAX}
+          value={calendarDays}
+          onChoose={(value) => {
+            setCalendarDays(value);
+            saveCalendarDays(value);
+          }}
+        />
+      </div>
+    </section>
   );
 }
 

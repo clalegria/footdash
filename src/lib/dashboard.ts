@@ -206,7 +206,7 @@ function compareMatches(a: Match, b: Match): number {
 }
 
 /**
- * Splits matches into the calendar's days (today minus 3 to plus 3) in Madeira time.
+ * Splits matches into the calendar's days (`before` days ago to `after` days ahead) in Madeira time.
  * `shift` slides the window; today, past and the "now" marker still follow the real date.
  */
 export function bucketMatches(

@@ -31,7 +31,7 @@ export type Dictionary = {
   /** The unabbreviated heading, shown when the leaders column is wide enough. */
   assistsLong: string;
   form: Record<ResultLetter, string>;
-  calendar: string;
+  calendar: (before: number, after: number) => string;
   today: string;
   now: string;
   noMatches: string;
@@ -48,6 +48,8 @@ export type Dictionary = {
   moveToMain: string;
   mainFull: (max: number) => string;
   mainLast: string;
+  /** Why an overflowed card cannot be moved to main: main shows only `n` columns. */
+  mainColumns: (n: number) => string;
   moveLeft: string;
   moveRight: string;
   cupsSoon: string;
@@ -96,6 +98,10 @@ export type Dictionary = {
   watchHighlights: string;
   settings: string;
   teamsSection: string;
+  displaySection: string;
+  topColumns: string;
+  topColumnsHint: string;
+  calendarDays: string;
   tierMain: string;
   tierSecondary: string;
   tierNone: string;
@@ -130,7 +136,7 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     assists: "Assist.",
     assistsLong: "Assistências",
     form: { W: "V", D: "E", L: "D" },
-    calendar: "Calendário, últimos 3 e próximos 3 dias",
+    calendar: (before, after) => `Calendário, últimos ${before} e próximos ${after} dias`,
     today: "hoje",
     now: "agora",
     noMatches: "sem jogos",
@@ -153,6 +159,7 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     moveToMain: "Passar para a principal",
     mainFull: (max) => `A principal já tem ${max} ligas`,
     mainLast: "A principal precisa de pelo menos 1 liga",
+    mainColumns: (n) => `A principal mostra ${n} colunas — muda em Definições`,
     moveLeft: "Mover para a esquerda",
     moveRight: "Mover para a direita",
     cupsSoon: "Taças do país (em breve)",
@@ -271,6 +278,10 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     watchHighlights: "Ver resumo",
     settings: "Definições",
     teamsSection: "Equipas",
+    displaySection: "Ecrã",
+    topColumns: "Colunas de tabelas",
+    topColumnsHint: "O que não couber na principal passa para a secundária.",
+    calendarDays: "Dias no calendário",
     tierMain: "Principal",
     tierSecondary: "Secundária",
     tierNone: "Nenhuma",
@@ -303,7 +314,7 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     assists: "Assists",
     assistsLong: "Assists",
     form: { W: "W", D: "D", L: "L" },
-    calendar: "Calendar, last 3 and next 3 days",
+    calendar: (before, after) => `Calendar, last ${before} and next ${after} days`,
     today: "today",
     now: "now",
     noMatches: "no matches",
@@ -326,6 +337,7 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     moveToMain: "Move to main",
     mainFull: (max) => `Main already has ${max} leagues`,
     mainLast: "Main needs at least 1 league",
+    mainColumns: (n) => `Main shows ${n} columns — change it in Settings`,
     moveLeft: "Move left",
     moveRight: "Move right",
     cupsSoon: "Domestic cups (coming soon)",
@@ -444,6 +456,10 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     watchHighlights: "Watch highlights",
     settings: "Settings",
     teamsSection: "Teams",
+    displaySection: "Display",
+    topColumns: "Table columns",
+    topColumnsHint: "Whatever doesn't fit in main moves to secondary.",
+    calendarDays: "Calendar days",
     tierMain: "Main",
     tierSecondary: "Secondary",
     tierNone: "None",

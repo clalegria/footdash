@@ -16,6 +16,7 @@ import {
 import { isEuropeanFlag } from "../lib/flags.js";
 import { readGoalsOpen, saveGoalsOpen } from "../lib/goalsToggle.js";
 import { readInterestFilter, saveInterestFilter } from "../lib/interestFilter.js";
+import { readCalendarDays, readTopColumns } from "../lib/layout.js";
 import { phasesOf } from "../lib/phases.js";
 import { loadSnapshot } from "../lib/snapshot.js";
 import { readCompact, saveCompact } from "../lib/tableMode.js";
@@ -26,6 +27,7 @@ import {
   mainCount,
   miniColumnCount,
   orderCompetitions,
+  orderForMoveToMain,
   readOrder,
   readOverrides,
   readView,
@@ -40,7 +42,7 @@ import { effectiveTiers, readTeamTiers } from "../lib/teamTiers.js";
 import { formatUpdated } from "../lib/time.js";
 import type { Competition, Snapshot, TablesView } from "../model.js";
 
-/** Home: the desktop dashboard (tables on top, a 7-day calendar below). */
+/** Home: the desktop dashboard (tables on top, the day calendar below). */
 export const Route = createFileRoute("/")({ component: Dashboard });
 
 type LoadState =
@@ -66,6 +68,10 @@ function Dashboard() {
   // Main/secondary teams chosen on /settings, if any; read once, on mount.
   const [storedTiers] = useState(readTeamTiers);
   const [compact, setCompact] = useState<boolean>(readCompact);
+  // Table columns and calendar days chosen on /settings; read once, on mount (settings is
+  // another route, so the dashboard remounts when the owner comes back).
+  const [topColumns] = useState(readTopColumns);
+  const [calendarDays] = useState(readCalendarDays);
 
   // Which matches the calendar shows by team interest. Remembered.
   const [interestFilter, setInterestFilter] = useState<InterestFilter>(readInterestFilter);
@@ -162,19 +168,29 @@ function Dashboard() {
   const teams = new Map(snapshot.teams.map((team) => [team.id, team]));
   // Config order, with the saved order of the owner applied on top.
   const orderedCompetitions = orderCompetitions(snapshot.competitions, order);
-  const split = splitForView(orderedCompetitions, overrides, view);
+  const split = splitForView(orderedCompetitions, overrides, view, topColumns);
   const inMain = mainCount(snapshot.competitions, overrides);
   const fullColumns = split.full;
   const miniColumns = stackMinis(
     split.minis,
-    miniColumnCount(fullColumns.length, split.minis.length),
+    miniColumnCount(fullColumns.length, split.minis.length, topColumns),
   );
   const columnCount = fullColumns.length + miniColumns.length;
+  // Main competitions that did not fit in the main view and show first in secondary.
+  const overflowIds = new Set(view === "secondary" ? split.overflow.map((c) => c.id) : []);
   // The calendar's arrows stop at the snapshot's own first and last day, before any filter.
   const dayRange = matchDayRange(snapshot.matches);
-  // A CSS variable rather than gridTemplateColumns itself, so the narrow-screen media
-  // queries in index.css can still override the column count.
-  const leaguesStyle = { "--cols": Math.max(1, columnCount) } as CSSProperties;
+  // CSS variables rather than gridTemplateColumns itself, so the narrow-screen media
+  // queries in index.css can still override the column count. --cols is the columns drawn;
+  // --fit is how many of them share the width, the rest run off to the right (scroll).
+  const leaguesStyle = {
+    "--cols": Math.max(1, columnCount),
+    "--fit": Math.max(1, Math.min(topColumns, columnCount)),
+  } as CSSProperties;
+  const leaguesClass = ["leagues"];
+  if (compact) leaguesClass.push("compact");
+  if (columnCount > topColumns) leaguesClass.push("scroll");
+  if (fullColumns.length > 0 && miniColumns.length > 0) leaguesClass.push("has-full");
   // The other view a competition can be moved to; national ones cannot be moved.
   const moveTarget = view === "main" ? "secondary" : view === "secondary" ? "main" : undefined;
 
@@ -182,6 +198,13 @@ function Dashboard() {
     // Main holds between MIN_MAIN and MAX_MAIN competitions.
     if (to === "main" && inMain >= MAX_MAIN) return;
     if (to === "secondary" && inMain <= MIN_MAIN) return;
+    // Main already fills its columns: the moved one becomes the last column shown, and the
+    // one that was last drops into overflow.
+    if (to === "main" && inMain >= topColumns) {
+      const nextOrder = orderForMoveToMain(orderedCompetitions, overrides, id, topColumns);
+      setOrder(nextOrder);
+      saveOrder(nextOrder);
+    }
     const next = { ...overrides, [id]: to };
     setOverrides(next);
     saveOverrides(next);
@@ -197,6 +220,13 @@ function Dashboard() {
   }
 
   // The left and right handlers for the competition at index of group; none at an end.
+  // Overflow always shows first, so its cards only swap among themselves, and the rest likewise.
+  function reorderWithin(shown: Competition[], competition: Competition) {
+    const overflowed = overflowIds.has(competition.id);
+    const group = shown.filter((c) => overflowIds.has(c.id) === overflowed);
+    return reorderHandlers(group, group.indexOf(competition));
+  }
+
   function reorderHandlers(group: Competition[], index: number) {
     const competition = group[index];
     const left = group[index - 1];
@@ -254,11 +284,11 @@ function Dashboard() {
     <div className="app dash">
       <Header warning={warningText} />
       <ViewRail value={view} onChange={chooseView} />
-      <main className={compact ? "leagues compact" : "leagues"} style={leaguesStyle}>
+      <main className={leaguesClass.join(" ")} style={leaguesStyle}>
         {view === "national" && columnCount === 0 ? (
           <p className="empty-view">{t.nationalSoon}</p>
         ) : null}
-        {fullColumns.map((competition, index) => (
+        {fullColumns.map((competition) => (
           <section
             className={isEuropeanFlag(competition.flag) ? "lg eu" : "lg"}
             key={competition.id}
@@ -275,8 +305,9 @@ function Dashboard() {
               selectedTeamId={teamId}
               onSelectTeam={toggleTeam}
               moveTo={moveTarget}
-              moveDisabled={moveDisabled}
-              {...reorderHandlers(fullColumns, index)}
+              moveDisabled={moveDisabled || overflowIds.has(competition.id)}
+              moveReason={overflowIds.has(competition.id) ? t.mainColumns(topColumns) : undefined}
+              {...reorderWithin(fullColumns, competition)}
               onMove={() =>
                 moveTarget === undefined ? undefined : moveCompetition(competition.id, moveTarget)
               }
@@ -304,8 +335,11 @@ function Dashboard() {
                   selectedTeamId={teamId}
                   onSelectTeam={toggleTeam}
                   moveTo={moveTarget}
-                  moveDisabled={moveDisabled}
-                  {...reorderHandlers(split.minis, split.minis.indexOf(competition))}
+                  moveDisabled={moveDisabled || overflowIds.has(competition.id)}
+                  moveReason={
+                    overflowIds.has(competition.id) ? t.mainColumns(topColumns) : undefined
+                  }
+                  {...reorderWithin(split.minis, competition)}
                   onMove={() =>
                     moveTarget === undefined
                       ? undefined
@@ -385,6 +419,7 @@ function Dashboard() {
           goalsOpen={goalsOpen}
           flippedGoals={flippedGoals}
           onFlipGoals={flipGoals}
+          days={calendarDays}
         />
       </div>
       <Footer utc={snapshot.checkedUtc ?? snapshot.generatedUtc} />

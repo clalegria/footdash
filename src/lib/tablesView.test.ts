@@ -5,6 +5,7 @@ import {
   mainCount,
   miniColumnCount,
   orderCompetitions,
+  orderForMoveToMain,
   parseLegacyHidden,
   parseOrder,
   parseOverrides,
@@ -98,44 +99,131 @@ describe("splitForView", () => {
   const all = [premier, uel, eredivisie, worldCup];
 
   it("makes secondary leagues mini cards and cups full columns, in config order", () => {
-    expect(splitForView(all, {}, "secondary")).toEqual({ full: [uel], minis: [eredivisie] });
+    expect(splitForView(all, {}, "secondary", 7)).toEqual({
+      full: [uel],
+      minis: [eredivisie],
+      overflow: [],
+    });
   });
 
   it("makes everything in the main view a full column", () => {
-    expect(splitForView(all, {}, "main")).toEqual({ full: [premier], minis: [] });
+    expect(splitForView(all, {}, "main", 7)).toEqual({
+      full: [premier],
+      minis: [],
+      overflow: [],
+    });
   });
 
   it("follows the overrides: the view decides, not the tier", () => {
     const moved = { eredivisie: "main", "premier-league": "secondary" } as const;
     // A Tier B league moved to main is a full column; a Tier A league moved down is a mini.
-    expect(splitForView(all, moved, "main")).toEqual({ full: [eredivisie], minis: [] });
-    expect(splitForView(all, moved, "secondary")).toEqual({
+    expect(splitForView(all, moved, "main", 7)).toEqual({
+      full: [eredivisie],
+      minis: [],
+      overflow: [],
+    });
+    expect(splitForView(all, moved, "secondary", 7)).toEqual({
       full: [uel],
       minis: [premier],
+      overflow: [],
     });
   });
 
   it("lists national competitions as full columns, only in the national view", () => {
-    expect(splitForView(all, {}, "national")).toEqual({ full: [worldCup], minis: [] });
-    expect(splitForView(all, {}, "main").full).not.toContain(worldCup);
+    expect(splitForView(all, {}, "national", 7)).toEqual({
+      full: [worldCup],
+      minis: [],
+      overflow: [],
+    });
+    expect(splitForView(all, {}, "main", 7).full).not.toContain(worldCup);
+  });
+
+  describe("with more main competitions than columns", () => {
+    const mains = Array.from({ length: 7 }, (_, i) => competition(`m${i}`, "A", "main"));
+    const cup: Competition = { ...competition("cup", "A", "secondary"), type: "cup" };
+    const league = competition("minor", "B", "secondary");
+    const list = [...mains, cup, league];
+
+    it("shows the first `columns` in main and overflows the rest", () => {
+      const split = splitForView(list, {}, "main", 5);
+      expect(split.full).toEqual(mains.slice(0, 5));
+      expect(split.overflow).toEqual(mains.slice(5));
+    });
+
+    it("puts overflowed leagues first among the minis in secondary", () => {
+      const split = splitForView(list, {}, "secondary", 5);
+      expect(split.full).toEqual([cup]);
+      expect(split.minis).toEqual([...mains.slice(5), league]);
+      expect(split.overflow).toEqual(mains.slice(5));
+    });
+
+    it("keeps an overflowed cup a full column, first", () => {
+      const mainCup: Competition = { ...competition("ucl", "A", "main"), type: "tournament" };
+      const split = splitForView([...mains.slice(0, 5), mainCup, cup, league], {}, "secondary", 5);
+      expect(split.full).toEqual([mainCup, cup]);
+      expect(split.minis).toEqual([league]);
+    });
+
+    it("has no overflow when the columns fit every main competition", () => {
+      expect(splitForView(list, {}, "main", 7).overflow).toEqual([]);
+      expect(splitForView(list, {}, "secondary", 7).full).toEqual([cup]);
+    });
   });
 });
 
 describe("miniColumnCount", () => {
   it("is 0 without minis", () => {
-    expect(miniColumnCount(2, 0)).toBe(0);
+    expect(miniColumnCount(2, 0, 7)).toBe(0);
   });
 
-  it("takes the 7 columns the full tables leave", () => {
-    expect(miniColumnCount(2, 9)).toBe(5);
+  it("takes the columns the full tables leave", () => {
+    expect(miniColumnCount(2, 9, 7)).toBe(5);
+    expect(miniColumnCount(2, 9, 6)).toBe(4);
+  });
+
+  it("stacks 2 high in extra columns when stacks of 3 don't fit (the view scrolls)", () => {
+    expect(miniColumnCount(2, 9, 4)).toBe(5);
+    expect(miniColumnCount(4, 9, 5)).toBe(5);
   });
 
   it("is never more than the number of minis", () => {
-    expect(miniColumnCount(2, 3)).toBe(3);
+    expect(miniColumnCount(2, 3, 7)).toBe(3);
   });
 
-  it("is at least 1 even when the full tables fill 7", () => {
-    expect(miniColumnCount(7, 2)).toBe(1);
+  it("is at least 1 even when the full tables fill the columns", () => {
+    expect(miniColumnCount(7, 2, 7)).toBe(1);
+    expect(miniColumnCount(5, 2, 3)).toBe(1);
+  });
+});
+
+describe("orderForMoveToMain", () => {
+  const a = competition("a", "A", "main");
+  const b = competition("b", "A", "main");
+  const c = competition("c", "A", "main");
+  const d = competition("d", "B", "secondary");
+  const e = competition("e", "B", "secondary");
+  const ordered = [a, b, c, d, e];
+
+  it("puts the moved competition just before the last shown main column", () => {
+    // Main shows 3 (a, b, c); e becomes the third column and c drops to overflow.
+    expect(orderForMoveToMain(ordered, {}, "e", 3)).toEqual(["a", "b", "e", "c", "d"]);
+  });
+
+  it("works when main already overflows", () => {
+    expect(orderForMoveToMain(ordered, {}, "e", 2)).toEqual(["a", "e", "b", "c", "d"]);
+  });
+
+  it("leaves the order alone when main has room", () => {
+    expect(orderForMoveToMain(ordered, {}, "e", 4)).toEqual(["a", "b", "c", "d", "e"]);
+  });
+
+  it("follows overrides when deciding what is in main", () => {
+    // d was moved to main: main is a, b, c, d; e goes before the third (c).
+    expect(orderForMoveToMain(ordered, { d: "main" }, "e", 3)).toEqual(["a", "b", "e", "c", "d"]);
+  });
+
+  it("ignores an unknown id", () => {
+    expect(orderForMoveToMain(ordered, {}, "zzz", 3)).toEqual(["a", "b", "c", "d", "e"]);
   });
 });
 

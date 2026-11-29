@@ -10,9 +10,6 @@ const LEGACY_HIDDEN_KEY = "footdash.hiddenCompetitions";
 /** Where the owner put a club competition, over its default: id to "main" or "secondary". */
 export type ViewOverrides = Record<string, "main" | "secondary">;
 
-/** At most this many columns across the top half. */
-export const MAX_COLUMNS = 7;
-
 /** The main view holds at most this many competitions. */
 export const MAX_MAIN = 8;
 
@@ -235,35 +232,89 @@ export function calendarMatches(
 /**
  * What one view shows. The view decides, not the tier: main and national show every
  * competition as a full column; secondary shows leagues as mini cards and cups (UEL, UECL)
- * as full columns.
+ * as full columns. `overflow` is the main competitions beyond the column setting; the
+ * secondary view shows them first, leagues as minis and cups as full columns.
  */
 export type ViewSplit = {
   full: Competition[];
   minis: Competition[];
+  overflow: Competition[];
 };
 
-/** The competitions of one view, in config order, split into full columns and mini cards. */
+/**
+ * The competitions of one view, in the given order, split into full columns and mini cards.
+ * Main shows its first `columns` competitions; the rest overflow into the secondary view.
+ */
 export function splitForView(
   competitions: Competition[],
   overrides: ViewOverrides,
   view: TablesView,
+  columns: number,
 ): ViewSplit {
+  const inMain = competitions.filter((c) => viewOf(c, overrides) === "main");
+  const shownMain = inMain.slice(0, columns);
+  const overflow = inMain.slice(columns);
+  if (view === "main") {
+    return { full: shownMain, minis: [], overflow };
+  }
   const inView = competitions.filter((c) => viewOf(c, overrides) === view);
   if (view !== "secondary") {
-    return { full: inView, minis: [] };
+    return { full: inView, minis: [], overflow };
   }
+  // Overflowed competitions go first, and like the rest: leagues as minis, cups as full columns.
+  const shown = [...overflow, ...inView];
   return {
-    full: inView.filter((c) => c.type !== "league"),
-    minis: inView.filter((c) => c.type === "league"),
+    full: shown.filter((c) => c.type !== "league"),
+    minis: shown.filter((c) => c.type === "league"),
+    overflow,
   };
 }
 
-/** Columns left for mini cards: what the full tables leave of 7, at least 1, at most one per mini. */
-export function miniColumnCount(fullCount: number, miniCount: number): number {
+/** A column stacks at most this many mini cards when the view fits its columns. */
+export const MAX_STACK = 3;
+
+/** When the view scrolls sideways anyway, stacks this short, so they are no taller than a full table. */
+export const SCROLL_STACK = 2;
+
+/**
+ * Columns for mini cards, at most one per mini. When stacks of MAX_STACK fit in what the full
+ * tables leave of `columns`, minis share those columns; otherwise the view scrolls sideways
+ * and minis take as many columns as stacks of SCROLL_STACK need.
+ */
+export function miniColumnCount(fullCount: number, miniCount: number, columns: number): number {
   if (miniCount === 0) {
     return 0;
   }
-  return Math.min(miniCount, Math.max(1, MAX_COLUMNS - fullCount));
+  const left = columns - fullCount;
+  if (left >= Math.ceil(miniCount / MAX_STACK)) {
+    return Math.min(miniCount, left);
+  }
+  return Math.min(miniCount, Math.ceil(miniCount / SCROLL_STACK));
+}
+
+/**
+ * The saved order after moving `id` to main when main is already full: the competition is
+ * put just before the `columns`-th main competition, so it becomes the last column shown
+ * (and the one that was last drops into overflow). `overrides` are those before the move.
+ * When main has room, the order is unchanged.
+ */
+export function orderForMoveToMain(
+  ordered: Competition[],
+  overrides: ViewOverrides,
+  id: string,
+  columns: number,
+): string[] {
+  const ids = ordered.map((c) => c.id);
+  const mainIds = ordered
+    .filter((c) => c.id !== id && viewOf(c, overrides) === "main")
+    .map((c) => c.id);
+  const anchor = mainIds[columns - 1];
+  if (anchor === undefined || !ids.includes(id)) {
+    return ids;
+  }
+  const without = ids.filter((other) => other !== id);
+  without.splice(without.indexOf(anchor), 0, id);
+  return without;
 }
 
 /** Deals minis into columns in order, column by column: 9 over 5 gives 2,2,2,2,1. */

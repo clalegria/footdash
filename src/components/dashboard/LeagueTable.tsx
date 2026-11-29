@@ -59,6 +59,8 @@ type Props = {
   onMove?: () => void;
   /** The move button is off: main is full (moving up) or would be left empty (moving down). */
   moveDisabled?: boolean;
+  /** Replaces the usual reason shown under a disabled move item. */
+  moveReason?: string | undefined;
   /** Swap with the neighbour on the left; absent at the left end, where the button is disabled. */
   onMoveLeft?: (() => void) | undefined;
   /** Swap with the neighbour on the right; absent at the right end, where the button is disabled. */
@@ -162,13 +164,14 @@ export function LeagueTable({
   moveTo,
   onMove,
   moveDisabled = false,
+  moveReason: moveReasonOverride,
   onMoveLeft,
   onMoveRight,
 }: Props) {
   const { t } = useLang();
   const moveLabel = moveTo === "secondary" ? t.moveToSecondary : t.moveToMain;
   // Why the move item is off, shown under its label.
-  const moveReason = moveTo === "main" ? t.mainFull(MAX_MAIN) : t.mainLast;
+  const moveReason = moveReasonOverride ?? (moveTo === "main" ? t.mainFull(MAX_MAIN) : t.mainLast);
   // The cups button is for domestic leagues only, never European ones.
   const showCups = competition.type === "league" && !isEuropeanFlag(competition.flag);
   const grouped = rows.some((r) => r.group !== undefined);

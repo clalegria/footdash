@@ -1,4 +1,4 @@
-import { type KeyboardEvent, type ReactNode, useState } from "react";
+import { type CSSProperties, type KeyboardEvent, type ReactNode, useState } from "react";
 import {
   bigMatchIds,
   bucketMatches,
@@ -19,6 +19,7 @@ import {
   sortByInterest,
   tvTitle,
 } from "../../lib/dashboard.js";
+import { daysAround } from "../../lib/layout.js";
 import { formatDayKey, formatKickoffTime } from "../../lib/time.js";
 import type { Competition, Match, Phase, Team, TvCountry, TvInfo } from "../../model.js";
 import { Flag, hasFlag } from "../Flag.js";
@@ -375,9 +376,11 @@ type Props = {
   goalsOpen: boolean;
   flippedGoals: ReadonlySet<string>;
   onFlipGoals: (matchId: string) => void;
+  /** How many day columns to show (a setting); today sits in the middle, or one left of it for an even count. */
+  days: number;
 };
 
-/** Seven day columns, today in the middle at first, one line per match; arrows move the window. */
+/** The day columns, today in the middle at first, one line per match; arrows move the window. */
 export function Calendar({
   matches,
   competitions,
@@ -392,8 +395,10 @@ export function Calendar({
   goalsOpen,
   flippedGoals,
   onFlipGoals,
+  days,
 }: Props) {
   const { t } = useLang();
+  const { before, after } = daysAround(days);
   // Days the window is moved from today in the middle; not remembered.
   const [shift, setShift] = useState(0);
   const lookups: Lookups = {
@@ -410,13 +415,13 @@ export function Calendar({
         passesInterestFilter(m, interestFilter, lookups.main, lookups.secondary, lookups.big),
     ),
     now,
-    3,
-    3,
+    before,
+    after,
     shift,
   );
   // Days before today read as results, so the most interesting come first; today and
   // later stay in kick-off order around the "now" marker.
-  const days = buckets.map((bucket) =>
+  const dayColumns = buckets.map((bucket) =>
     bucket.isPast
       ? {
           ...bucket,
@@ -425,10 +430,10 @@ export function Calendar({
       : bucket,
   );
   const nowTime = formatKickoffTime(now.toISOString());
-  const lastIndex = days.length - 1;
+  const lastIndex = dayColumns.length - 1;
   // Once the window is moved, the centre button sits on today; if today has left the
   // window, on the edge column nearest to it.
-  const todayShown = days.some((bucket) => bucket.isToday);
+  const todayShown = dayColumns.some((bucket) => bucket.isToday);
   function showsCenter(bucket: DayBucket, i: number): boolean {
     if (shift === 0) return false;
     if (todayShown) return bucket.isToday;
@@ -436,9 +441,9 @@ export function Calendar({
   }
 
   return (
-    <section className="cal" aria-label={t.calendar}>
-      <div className="days">
-        {days.map((bucket, i) => (
+    <section className="cal" aria-label={t.calendar(before, after)}>
+      <div className="days" style={{ "--days": days } as CSSProperties}>
+        {dayColumns.map((bucket, i) => (
           <DayColumn
             key={bucket.key}
             bucket={bucket}

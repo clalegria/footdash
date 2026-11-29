@@ -118,6 +118,8 @@ button {
 }
 /* The dashboard only: a narrow rail of icon buttons left of the leagues and the calendar. */
 .app.dash {
+  /* The leagues row is max-content: a scrolling .leagues would otherwise shrink to fit. */
+  grid-template-rows: auto max-content auto minmax(240px, 1fr) auto;
   grid-template-columns: 28px minmax(0, 1fr);
   grid-template-areas:
     "bar bar"
@@ -259,9 +261,26 @@ button {
 /* ── Top band: 7 league columns ── */
 .leagues {
   display: grid;
-  /* --cols is the number of visible leagues, set inline by the dashboard. */
-  grid-template-columns: repeat(var(--cols, 7), minmax(0, 1fr));
+  /*
+   * Set inline by the dashboard: --cols is the number of columns drawn, --fit how many of
+   * them share the width (the 8px is the gap). Columns past --fit run off to the right.
+   */
+  grid-template-columns: repeat(
+      var(--cols, 7),
+      calc((100% - (var(--fit, 7) - 1) * 8px) / var(--fit, 7))
+    );
   gap: 8px;
+}
+/*
+ * More columns than the setting allows: a horizontal scroll bar, in a colour that shows
+ * there is more to the right. The box never scrolls vertically (its grid row is
+ * max-content, see .app.dash).
+ */
+.leagues.scroll {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-bottom: 4px;
+  scrollbar-color: var(--color-muted-foreground) transparent;
 }
 .leagues > * {
   min-width: 0;
@@ -285,6 +304,22 @@ button {
     --compact-h: calc(2px + 27px + 14px + 5 * 15px + 3px);
     height: var(--compact-h);
     grid-template-rows: minmax(0, 1fr);
+  }
+  /* The fixed height holds here; the scroll bar sits in the padding below it. */
+  .leagues.compact.scroll {
+    height: calc(var(--compact-h) + 21px);
+  }
+  /*
+   * Beside full tables, a column of mini cards never sets the row's height (contain: size):
+   * it takes the full tables' height and scrolls inside if its cards need more.
+   */
+  .leagues.has-full .lg-stack {
+    contain: size;
+    align-self: stretch;
+    min-height: 0;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-border) transparent;
   }
   .leagues.compact .lg-stack {
     align-self: stretch;
@@ -438,6 +473,14 @@ button {
   overflow-y: auto;
   scrollbar-width: thin;
   scrollbar-color: var(--color-border) transparent;
+}
+/*
+ * The bar and its padding (about 21px with a Windows scroll bar) must not make the band
+ * taller than without them, or the calendar is squeezed and the page scrolls: so long
+ * tables show 2 rows fewer (30px) before they scroll inside.
+ */
+.leagues.scroll:not(.compact) .tbl-scroll {
+  max-height: calc(14px + 18 * 15px + 5px);
 }
 
 .tbl {
@@ -692,7 +735,8 @@ button {
   flex: 1;
   min-height: 0;
   display: grid;
-  grid-template-columns: repeat(7, minmax(0, 1fr));
+  /* --days is set inline by the calendar. */
+  grid-template-columns: repeat(var(--days, 7), minmax(0, 1fr));
   gap: 4px;
 }
 .day {
@@ -1034,6 +1078,10 @@ button {
   .leagues {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
+  /* The columns wrap here, so there is nothing to scroll sideways. */
+  .leagues.scroll {
+    overflow-x: visible;
+  }
   .days {
     grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
   }
@@ -1047,10 +1095,6 @@ button {
   }
 }
 @media (max-width: 559px) {
-  /* Phones have pinch zoom, and the header is narrow. */
-  .zoom {
-    display: none;
-  }
   .app.dash {
     grid-template-columns: minmax(0, 1fr);
     grid-template-rows: auto auto auto auto auto minmax(240px, 1fr) auto;
@@ -1179,6 +1223,30 @@ button {
   height: 24px;
   padding: 0 8px;
   font-size: 11px;
+}
+/* A display setting: label on the left, its control on the right. */
+.setting-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  padding: 3px 6px;
+}
+.setting-row:nth-of-type(even) {
+  background: var(--color-row-alt);
+}
+.setting-row .interest {
+  margin: 0;
+}
+.setting-row .interest-btn {
+  height: 24px;
+  min-width: 26px;
+  padding: 0 8px;
+  font-size: 11px;
+}
+.setting-row .zoom input {
+  width: 140px;
 }
 .team-search {
   width: 100%;

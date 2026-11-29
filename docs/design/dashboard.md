@@ -32,7 +32,8 @@ https://claude.ai/artifact/5Jwv5ouwc2r1HKWSTwM1At (sample data, frozen at Sun 22
 - DECIDED (2026-11-23): the tables area has three views, switched from the top of the left
   rail and remembered: **main clubs** (Tier A by default), **secondary clubs** (UEL and
   UECL as full columns, then Tier B as mini cards: top 5, one scorer, one assister,
-  stacked, at most 7 columns in all) and **national teams** (Tier N; empty until ingested).
+  stacked, as many columns as the "table columns" setting, 7 by default; main competitions
+  beyond it overflow here, first) and **national teams** (Tier N; empty until ingested).
   The starting view per competition is `view` in config.
 - DECIDED (2026-11-23): the view decides the shape, not the tier. In the main and national
   views every competition is a full table with top-3 leaders (a Tier B league moved to

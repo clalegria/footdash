@@ -1,5 +1,5 @@
 /**
- * How big the whole interface is drawn, chosen per computer with the header slider.
+ * How big the whole interface is drawn, chosen per computer with the slider on the settings page.
  *
  * The value is a CSS `zoom` factor, kept in the `--zoom` custom property on the
  * document element (read by `#root` and `.menu` in `index.css`). The default is the
