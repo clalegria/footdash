@@ -123,7 +123,7 @@ function MatchLine({
   const classes = ["m"];
   if (!showLeft) classes.push("notime");
   if (match.status === "FINISHED") classes.push("done");
-  // On a past day the status column is hidden, so the live layout (an extra column) must not apply.
+  // "agora" / "now" sits in the kick-off column, coloured; on a past day that column is hidden.
   if (match.status === "LIVE" && showLeft) classes.push("live");
   if (isOff) classes.push("off");
   if (competition?.tier === "B") classes.push("b");
