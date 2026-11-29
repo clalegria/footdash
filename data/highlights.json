@@ -2,71 +2,95 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-11-29T17:45:29.001Z",
+      "lastSuccessUtc": "2026-11-29T18:17:57.690Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-11-29T17:45:29.001Z",
+      "lastSuccessUtc": "2026-11-29T18:17:57.690Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-11-29T17:45:29.001Z",
+      "lastSuccessUtc": "2026-11-29T18:17:57.690Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-11-29T17:45:29.001Z",
+      "lastSuccessUtc": "2026-11-29T18:17:57.690Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-11-29T17:45:29.001Z",
+      "lastSuccessUtc": "2026-11-29T18:17:57.690Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-11-29T17:45:29.001Z",
+      "lastSuccessUtc": "2026-11-29T18:17:57.690Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-11-29T17:45:29.001Z",
+      "lastSuccessUtc": "2026-11-29T18:17:57.690Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-11-29T17:45:29.001Z",
+      "lastSuccessUtc": "2026-11-29T18:17:57.690Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-11-29T17:45:29.001Z",
+      "lastSuccessUtc": "2026-11-29T18:17:57.690Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-11-29T17:45:29.001Z",
+      "lastSuccessUtc": "2026-11-29T18:17:57.690Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-11-29T17:45:29.001Z",
+      "lastSuccessUtc": "2026-11-29T18:17:57.690Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-11-29T17:45:29.001Z",
+      "lastSuccessUtc": "2026-11-29T18:17:57.690Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-11-29T17:45:29.001Z",
+      "lastSuccessUtc": "2026-11-29T18:17:57.690Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "clejf53_clQ",
+      "title": "İrfan Can Kahveci'nin Harika Pasında Mason Greenwood Klas Bitiriyor! | Fenerbahçe - Erzurumspor",
+      "publishedUtc": "2026-11-29T18:01:05Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "DUDCjB8_Ti8",
+      "title": "Oğuz Aydın'ın Uzaklardan Müthiş Golü! | Fenerbahçe - Erzurumspor | Trendyol Süper Lig",
+      "publishedUtc": "2026-11-29T17:58:56Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "9MUcBQqG2p8",
+      "title": "Resumo | Freiburg 2-2 Leipzig | Bundesliga 26/27",
+      "publishedUtc": "2026-11-29T17:48:54Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "AxyfwKvkMLk",
+      "title": "Golo de Enzo Fernandez | Arsenal 1-2 Man City | Premier League 26/27",
+      "publishedUtc": "2026-11-29T17:45:28Z",
+      "channel": "DAZN Portugal"
+    },
     {
       "id": "v-mcSpNyC4o",
       "title": "Brighton - Newcastle United | 12. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
@@ -3948,18 +3972,6 @@
       "title": "Honouring Johan Cruijff in the Legacy Match! ❤️ | Highlights Ajax Legends - Barça Legends",
       "publishedUtc": "2026-11-15T18:38:35Z",
       "channel": "AFC Ajax"
-    },
-    {
-      "id": "6mft9ywEd9Y",
-      "title": "ÖZET | Beşiktaş - Bursaspor | Türkiye Sigorta Basketbol Süper Ligi",
-      "publishedUtc": "2026-11-15T18:03:51Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "G5S1fEHR4oQ",
-      "title": "Resumo: Penafiel 1-2 Lourosa FC - Liga Portugal Meu Super | sport tv",
-      "publishedUtc": "2026-11-15T17:48:16Z",
-      "channel": "Sport TV"
     }
   ]
 }
