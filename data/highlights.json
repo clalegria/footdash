@@ -2,71 +2,95 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-11-29T14:32:35.013Z",
+      "lastSuccessUtc": "2026-11-29T15:17:58.567Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-11-29T14:32:35.013Z",
+      "lastSuccessUtc": "2026-11-29T15:17:58.567Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-11-29T14:32:35.013Z",
+      "lastSuccessUtc": "2026-11-29T15:17:58.567Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-11-29T14:32:35.013Z",
+      "lastSuccessUtc": "2026-11-29T15:17:58.567Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-11-29T14:32:35.013Z",
+      "lastSuccessUtc": "2026-11-29T15:17:58.567Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-11-29T14:32:35.013Z",
+      "lastSuccessUtc": "2026-11-29T15:17:58.567Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-11-29T14:32:35.013Z",
+      "lastSuccessUtc": "2026-11-29T15:17:58.567Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-11-29T14:32:35.013Z",
+      "lastSuccessUtc": "2026-11-29T15:17:58.567Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-11-29T14:32:35.013Z",
+      "lastSuccessUtc": "2026-11-29T15:17:58.567Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-11-29T14:32:35.013Z",
+      "lastSuccessUtc": "2026-11-29T15:17:58.567Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-11-29T14:32:35.013Z",
+      "lastSuccessUtc": "2026-11-29T15:17:58.567Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-11-29T14:32:35.013Z",
+      "lastSuccessUtc": "2026-11-29T15:17:58.567Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-11-29T14:32:35.013Z",
+      "lastSuccessUtc": "2026-11-29T15:17:58.567Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "0cbK4WQ7XCE",
+      "title": "VALENCIA CF 1 - 1 CA OSASUNA | RESUMEN LALIGA EA SPORTS",
+      "publishedUtc": "2026-11-29T15:07:20Z",
+      "channel": "LaLiga"
+    },
+    {
+      "id": "d2p0_a5Ap2k",
+      "title": "INCREDIBLE Champions League Volleys From Outside The Box 😱",
+      "publishedUtc": "2026-11-29T15:00:25Z",
+      "channel": "UEFA"
+    },
+    {
+      "id": "NyqIOyfIz3g",
+      "title": "These Europa League & Conference League Saves Will Leave You Shocked | Matchday 5",
+      "publishedUtc": "2026-11-29T15:00:10Z",
+      "channel": "UEFA"
+    },
+    {
+      "id": "hgM6EK__EgA",
+      "title": "Everton - Liverpool | 12. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "publishedUtc": "2026-11-29T14:52:35Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
     {
       "id": "AVTaRsRCtR8",
       "title": "Resumo | Everton 1-1 Liverpool | Premier League 26/27",
@@ -3810,12 +3834,6 @@
       "title": "ÖZET | Yukatel Denizli Basket - Glitnt Çayırova Belediyesi | Türkiye Sigorta Basketbol Süper Ligi",
       "publishedUtc": "2026-11-15T16:17:10Z",
       "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "Teqio7Xm0qc",
-      "title": "Europa League Goals of the Season So Far! 😱",
-      "publishedUtc": "2026-11-15T15:00:15Z",
-      "channel": "UEFA"
     }
   ]
 }
