@@ -38,5 +38,7 @@ try {
     `uploaded ${key} (generatedUtc ${snapshot.generatedUtc}, checkedUtc ${snapshot.checkedUtc})`,
   );
 } catch (error) {
-  fail(error instanceof Error ? error.message : String(error));
+  // Not fail(): process.exit() with a fetch still closing crashes Node on Windows.
+  console.error(`push-data: ${error instanceof Error ? error.message : String(error)}`);
+  process.exitCode = 1;
 }
