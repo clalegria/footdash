@@ -14,6 +14,17 @@ import {
   TOP_COLUMNS_MAX,
   TOP_COLUMNS_MIN,
 } from "../lib/layout.js";
+import {
+  clearRoundTiers,
+  effectiveRoundTiers,
+  offeredCompetitions,
+  offeredStages,
+  type RoundTiers,
+  readRoundTiers,
+  roundTierOf,
+  saveRoundTiers,
+  setRoundTier,
+} from "../lib/roundTiers.js";
 import { loadSnapshot } from "../lib/snapshot.js";
 import {
   clearTeamTiers,
@@ -27,9 +38,9 @@ import {
   type Tier,
   tierOf,
 } from "../lib/teamTiers.js";
-import type { Snapshot, Team } from "../model.js";
+import type { KnockoutStage, RoundTier, Snapshot, Team } from "../model.js";
 
-/** Settings: a list of sections: display (zoom, columns, days) and which teams are main and secondary. */
+/** Settings: a list of sections: display (zoom, columns, days) and which cup rounds and which teams are main and secondary. */
 export const Route = createFileRoute("/settings")({ component: Settings });
 
 type LoadState =
@@ -71,6 +82,7 @@ function Settings() {
             <p className="hint">{t.loadFailedHint}</p>
           </>
         ) : null}
+        {state.status === "ready" ? <RoundsSection snapshot={state.snapshot} /> : null}
         {state.status === "ready" ? <TeamsSection snapshot={state.snapshot} /> : null}
       </main>
     </div>
@@ -228,12 +240,13 @@ function TeamsSection({ snapshot }: { snapshot: Snapshot }) {
   );
 }
 
-function TeamRow({
-  team,
+/** The main / secondary / none buttons, for a team or a round; `label` names what it picks for. */
+function TierPicker({
+  label,
   tier,
   onChoose,
 }: {
-  team: Team;
+  label: string;
   tier: Tier;
   onChoose: (tier: Tier) => void;
 }) {
@@ -244,6 +257,35 @@ function TeamRow({
     { value: "none", label: t.tierNone, text: "—" },
   ];
   return (
+    <fieldset className="interest" aria-label={label}>
+      {options.map((option) => (
+        <button
+          key={option.value}
+          type="button"
+          className={option.value === "none" ? "interest-btn tier-none" : "interest-btn"}
+          aria-label={option.label}
+          title={option.label}
+          aria-pressed={tier === option.value}
+          onClick={() => onChoose(option.value)}
+        >
+          {option.text}
+        </button>
+      ))}
+    </fieldset>
+  );
+}
+
+function TeamRow({
+  team,
+  tier,
+  onChoose,
+}: {
+  team: Team;
+  tier: Tier;
+  onChoose: (tier: Tier) => void;
+}) {
+  const { t } = useLang();
+  return (
     <li className="team-row">
       <span className="team-name">
         {team.crestUrl === undefined ? (
@@ -253,21 +295,65 @@ function TeamRow({
         )}
         {team.name}
       </span>
-      <fieldset className="interest" aria-label={t.tierGroup(team.name)}>
-        {options.map((option) => (
-          <button
-            key={option.value}
-            type="button"
-            className={option.value === "none" ? "interest-btn tier-none" : "interest-btn"}
-            aria-label={option.label}
-            title={option.label}
-            aria-pressed={tier === option.value}
-            onClick={() => onChoose(option.value)}
-          >
-            {option.text}
-          </button>
-        ))}
-      </fieldset>
+      <TierPicker label={t.tierGroup(team.name)} tier={tier} onChoose={onChoose} />
     </li>
+  );
+}
+
+/** Per cup: which knockout rounds count as main or secondary matches whoever plays. */
+function RoundsSection({ snapshot }: { snapshot: Snapshot }) {
+  const { t } = useLang();
+  const [tiers, setTiers] = useState<RoundTiers>(() =>
+    effectiveRoundTiers(readRoundTiers(), snapshot.competitions),
+  );
+
+  function choose(competitionId: string, stage: KnockoutStage, tier: RoundTier | "none") {
+    const next = setRoundTier(tiers, competitionId, stage, tier);
+    setTiers(next);
+    saveRoundTiers(next);
+  }
+
+  function reset() {
+    clearRoundTiers();
+    setTiers(effectiveRoundTiers(null, snapshot.competitions));
+  }
+
+  const competitions = offeredCompetitions(snapshot.competitions, snapshot.phases);
+  if (competitions.length === 0) {
+    return null;
+  }
+
+  return (
+    <section className="settings-section" aria-labelledby="rounds-heading">
+      <div className="section-head">
+        <h2 id="rounds-heading">{t.roundsSection}</h2>
+        <button type="button" className="interest-btn reset-btn" onClick={reset}>
+          {t.resetDefaults}
+        </button>
+      </div>
+      <p className="hint">{t.roundsHint}</p>
+      {competitions.map((competition) => (
+        <div className="team-group" key={competition.id}>
+          <h3>
+            {hasFlag(competition.flag) ? (
+              <Flag code={competition.flag} title={competition.name} />
+            ) : null}
+            {competition.name}
+          </h3>
+          <ul>
+            {offeredStages(competition, snapshot.phases).map((stage) => (
+              <li className="team-row" key={stage}>
+                <span className="team-name">{t.stageNames[stage]}</span>
+                <TierPicker
+                  label={t.roundGroup(`${competition.name} ${t.stageNames[stage]}`)}
+                  tier={roundTierOf(tiers, competition.id, stage)}
+                  onChoose={(tier) => choose(competition.id, stage, tier)}
+                />
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </section>
   );
 }

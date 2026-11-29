@@ -11,7 +11,9 @@ const CONFIG_DIR = join(import.meta.dirname, "..", "..", "config");
 
 const tierSchema = z.enum(["A", "B", "C", "N"]);
 
-const competitionSchema = z.object({
+const roundTierSchema = z.enum(["main", "secondary"]);
+
+export const competitionSchema = z.object({
   id: z.string(),
   name: z.string(),
   /** Short label for calendar lines, e.g. "LP". */
@@ -22,6 +24,17 @@ const competitionSchema = z.object({
   type: z.enum(["league", "cup", "tournament"]),
   /** The tables view it starts in; omitted = main for Tier A, secondary for B, national for N. */
   view: z.enum(["main", "secondary", "national"]).optional(),
+  /** Knockout rounds that count as main or secondary matches whoever plays; strict, so a typo fails. */
+  rounds: z
+    .object({
+      playoff: roundTierSchema.optional(),
+      "round-of-16": roundTierSchema.optional(),
+      "quarter-final": roundTierSchema.optional(),
+      "semi-final": roundTierSchema.optional(),
+      final: roundTierSchema.optional(),
+    })
+    .strict()
+    .optional(),
   /** A line is drawn under each of these table positions; empty when none. */
   cut_lines: z.array(z.number().int()).default([]),
   providers: z.object({

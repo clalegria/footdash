@@ -2,8 +2,10 @@
  * Pure layout logic for the dashboard: which table rows to show, how matches fall
  * into the calendar's days, and the wording of data freshness. No React here.
  */
-import type { Highlight, Match, Phase, SourceStatus, StandingRow, TvInfo } from "../model.js";
+
+import type { Highlight, Match, SourceStatus, StandingRow, TvInfo } from "../model.js";
 import { DICTIONARY, type Lang } from "./i18n.js";
+import type { RoundMatches } from "./roundTiers.js";
 import { calendarDays, madeiraDayKey } from "./time.js";
 
 // ── Tables ──
@@ -320,37 +322,25 @@ export function freshnessWarning(
 /** How much a match matters to the owner, 0 (none) to 4 (two main teams). */
 export type Interest = 0 | 1 | 2 | 3 | 4;
 
-/** Competitions whose semi-finals and final are main matches, whoever plays. Hardcoded for now; to become a setting. */
-export const BIG_KNOCKOUT_COMPETITIONS = ["libertadores", "europa-league", "conference-league"];
-
-/** Ids of the matches in the semi-final and final phases of BIG_KNOCKOUT_COMPETITIONS. */
-export function bigMatchIds(phases: Phase[]): Set<string> {
-  const ids = new Set<string>();
-  for (const phase of phases) {
-    if (phase.stage === undefined || !BIG_KNOCKOUT_COMPETITIONS.includes(phase.competitionId)) {
-      continue;
-    }
-    for (const match of phase.matches) ids.add(match.id);
-  }
-  return ids;
-}
+const NO_ROUNDS: RoundMatches = { main: new Set(), secondary: new Set() };
 
 /**
  * Each side scores 2 if its team is a main-interest team, 1 if secondary, else 0;
  * the match gets the sum:
  *   4 main v main        3 main v secondary      2 main v other
  *   2 secondary v secondary   1 secondary v other   0 other v other
- * A match in `big` (a semi-final or final of a big knockout) counts at least 2, as if a
- * main team played.
+ * A match in `rounds.main` (a round set to main in settings) counts at least 2, as if a main
+ * team played; one in `rounds.secondary` counts at least 1.
  */
 export function matchInterest(
   match: Match,
   main: Set<string>,
   secondary: Set<string>,
-  big: Set<string> = new Set(),
+  rounds: RoundMatches = NO_ROUNDS,
 ): Interest {
   const score = (teamId: string): number => (main.has(teamId) ? 2 : secondary.has(teamId) ? 1 : 0);
-  const total = Math.max(score(match.home.id) + score(match.away.id), big.has(match.id) ? 2 : 0);
+  const roundScore = rounds.main.has(match.id) ? 2 : rounds.secondary.has(match.id) ? 1 : 0;
+  const total = Math.max(score(match.home.id) + score(match.away.id), roundScore);
   switch (total) {
     case 4:
       return 4;
@@ -373,24 +363,30 @@ export function sortByInterest(
   matches: Match[],
   main: Set<string>,
   secondary: Set<string>,
-  big: Set<string> = new Set(),
+  rounds: RoundMatches = NO_ROUNDS,
 ): Match[] {
   return [...matches].sort(
-    (a, b) => matchInterest(b, main, secondary, big) - matchInterest(a, main, secondary, big),
+    (a, b) => matchInterest(b, main, secondary, rounds) - matchInterest(a, main, secondary, rounds),
   );
 }
 
 export type InterestFilter = "all" | "main" | "mainSecondary";
 
-/** Whether the calendar shows this match under the chosen interest filter. */
+/**
+ * Whether the calendar shows this match under the chosen interest filter. A match in a main
+ * round passes "main"; one in a main or secondary round passes "mainSecondary".
+ */
 export function passesInterestFilter(
   match: Match,
   filter: InterestFilter,
   main: Set<string>,
   secondary: Set<string>,
-  big: Set<string> = new Set(),
+  rounds: RoundMatches = NO_ROUNDS,
 ): boolean {
-  if (filter === "all" || big.has(match.id)) {
+  if (filter === "all") {
+    return true;
+  }
+  if (rounds.main.has(match.id) || (filter === "mainSecondary" && rounds.secondary.has(match.id))) {
     return true;
   }
   const ids = [match.home.id, match.away.id];

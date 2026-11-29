@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import {
+  competitionSchema,
   loadBroadcastersAbroad,
   loadBroadcastersPt,
   loadCompetitions,
@@ -24,6 +25,27 @@ describe("config files", () => {
         expect(known, `${channel.name} → ${competitionId}`).toContain(competitionId);
       }
     }
+  });
+
+  it("rounds parse for the four cups and nowhere else is required", () => {
+    const { competitions } = loadCompetitions();
+    const rounds = (id: string) => competitions.find((c) => c.id === id)?.rounds;
+    expect(rounds("champions-league")?.playoff).toBe("main");
+    expect(rounds("europa-league")?.["round-of-16"]).toBe("secondary");
+    expect(rounds("conference-league")?.final).toBe("main");
+    expect(rounds("libertadores")?.["quarter-final"]).toBe("secondary");
+    expect(rounds("liga-portugal")).toBeUndefined();
+  });
+
+  it("a misspelt rounds key or value fails", () => {
+    const base = { id: "x", name: "X", code: "X", tier: "A", type: "cup", providers: {} };
+    expect(competitionSchema.safeParse({ ...base, rounds: { final: "main" } }).success).toBe(true);
+    expect(competitionSchema.safeParse({ ...base, rounds: { quarterfinal: "main" } }).success).toBe(
+      false,
+    );
+    expect(competitionSchema.safeParse({ ...base, rounds: { final: "primary" } }).success).toBe(
+      false,
+    );
   });
 
   it("highlight-channels.yaml has positive keep_days and max_hours_after_kickoff", () => {

@@ -7,7 +7,7 @@
 import { isContinentalFlag } from "../../src/lib/flags.js";
 import type { Competition, Snapshot, StandingRow, Team } from "../../src/model.js";
 import type { CompetitionConfig } from "../lib/config.js";
-import { defaultViewOf } from "./build.js";
+import { defaultViewOf, roundInterestField } from "./build.js";
 import { applyHighlights, type HighlightReport, type HighlightsInput } from "./highlights.js";
 import { referencedTeamIds } from "./merge.js";
 import { applyTv, type TvConfig } from "./tv.js";
@@ -51,6 +51,7 @@ function withConfig(old: Competition, config: CompetitionConfig): Competition {
     ...(config.flag !== undefined ? { flag: config.flag } : {}),
     cutLines: config.cut_lines,
     defaultView: defaultViewOf(config),
+    ...roundInterestField(config),
   };
 }
 

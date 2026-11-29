@@ -30,7 +30,18 @@ export type Competition = {
   cutLines: number[];
   /** Which tables view shows it by default: main clubs, secondary clubs or national teams; from config. The owner can move a club competition between main and secondary. */
   defaultView: TablesView;
+  /** Knockout rounds that count as main or secondary matches whoever plays; from config, the owner can change them in settings. Absent = none. */
+  roundInterest?: RoundInterest;
 };
+
+/** A knockout round the app knows, in playing order. Earlier ties (e.g. qualifying stages) have none. */
+export type KnockoutStage = "playoff" | "round-of-16" | "quarter-final" | "semi-final" | "final";
+
+/** How much a round matters whoever plays: like a main or a secondary team. */
+export type RoundTier = "main" | "secondary";
+
+/** The rounds of one competition that count as main or secondary; a round left out counts as neither. */
+export type RoundInterest = Partial<Record<KnockoutStage, RoundTier>>;
 
 export type TeamLinks = {
   zerozero?: string;
@@ -138,8 +149,8 @@ export type Phase = {
   name: string;
   /** "table": a group or league phase, shown as the standings; "ties": knockout, shown as its matches. */
   kind: "table" | "ties";
-  /** "semi-final" or "final" for those knockout phases; absent for the others. */
-  stage?: "semi-final" | "final";
+  /** The knockout round this phase is; absent for a table phase and for ties before the group stage. */
+  stage?: KnockoutStage;
   /** The phase's matches, oldest first; always empty for a table phase. */
   matches: Match[];
 };

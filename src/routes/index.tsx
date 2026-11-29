@@ -18,6 +18,7 @@ import { readGoalsOpen, saveGoalsOpen } from "../lib/goalsToggle.js";
 import { readInterestFilter, saveInterestFilter } from "../lib/interestFilter.js";
 import { readCalendarDays, readTopColumns } from "../lib/layout.js";
 import { phasesOf } from "../lib/phases.js";
+import { effectiveRoundTiers, readRoundTiers, roundMatches } from "../lib/roundTiers.js";
 import { loadSnapshot } from "../lib/snapshot.js";
 import { readCompact, saveCompact } from "../lib/tableMode.js";
 import {
@@ -74,6 +75,7 @@ function Dashboard() {
   // Matches mode: short tables, no Leaders, more room for the calendar. Remembered.
   // Main/secondary teams chosen on /settings, if any; read once, on mount.
   const [storedTiers] = useState(readTeamTiers);
+  const [storedRoundTiers] = useState(readRoundTiers);
   const [compact, setCompact] = useState<boolean>(readCompact);
   // Table columns and calendar days chosen on /settings; read once, on mount (settings is
   // another route, so the dashboard remounts when the owner comes back).
@@ -167,10 +169,23 @@ function Dashboard() {
   const snapshot = state.snapshot;
   const tiers = effectiveTiers(storedTiers, snapshot);
   const chosenTeamIds = [...tiers.main, ...tiers.secondary];
+  // Rounds the owner counts as main or secondary; their matches skip the secondary-view rule.
+  const rounds = roundMatches(
+    snapshot.phases,
+    effectiveRoundTiers(storedRoundTiers, snapshot.competitions),
+  );
+  const roundMatchIds = new Set([...rounds.main, ...rounds.secondary]);
   // A chosen team shows all its matches, ignoring the secondary-view rule.
   const shownMatches =
     teamId === null
-      ? calendarMatches(snapshot.matches, snapshot.competitions, overrides, chosenTeamIds, filterId)
+      ? calendarMatches(
+          snapshot.matches,
+          snapshot.competitions,
+          overrides,
+          chosenTeamIds,
+          filterId,
+          roundMatchIds,
+        )
       : teamMatches(snapshot.matches, teamId);
   const teams = new Map(snapshot.teams.map((team) => [team.id, team]));
   // Config order, with the saved order of the owner applied on top.
@@ -420,7 +435,7 @@ function Dashboard() {
           matches={shownMatches}
           competitions={snapshot.competitions}
           teams={snapshot.teams}
-          phases={snapshot.phases}
+          rounds={rounds}
           favourites={tiers.main}
           follow={tiers.secondary}
           now={now}

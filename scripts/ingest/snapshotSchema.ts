@@ -63,7 +63,7 @@ const phaseSchema = z.object({
   order: z.number(),
   name: z.string(),
   kind: z.enum(["table", "ties"]),
-  stage: z.enum(["semi-final", "final"]).optional(),
+  stage: z.enum(["playoff", "round-of-16", "quarter-final", "semi-final", "final"]).optional(),
   matches: z.array(matchSchema),
 });
 

@@ -21,6 +21,9 @@ active_window_days: { past: 14, future: 14 }
 #              the code is shown
 #   view:      main | secondary | national, the tables view it starts in;
 #              omitted = main for Tier A, secondary for Tier B, national for Tier N
+#   rounds:    knockout rounds that count as main or secondary matches whoever
+#              plays (playoff, round-of-16, quarter-final, semi-final, final);
+#              the owner can change them in settings
 #   cut_lines: a line is drawn under each of these table positions (the last
 #              European place, the last safe place)
 # The dashboard shows Tier A left to right in the order listed here.
@@ -81,6 +84,7 @@ competitions:
     tier: A
     type: tournament
     cut_lines: [8, 24] # top 8 to the last 16, 9-24 to the play-offs
+    rounds: { playoff: main, round-of-16: main, quarter-final: main, semi-final: main, final: main }
     providers: { footballData: CL, espn: uefa.champions }
   - id: europa-league
     name: UEFA Europa League
@@ -90,6 +94,14 @@ competitions:
     view: secondary
     type: tournament
     cut_lines: [8, 24] # verify
+    rounds:
+      {
+        playoff: secondary,
+        round-of-16: secondary,
+        quarter-final: main,
+        semi-final: main,
+        final: main,
+      }
     providers: { apiFootball: null, espn: uefa.europa }
     apiFootballSearch: { name: "UEFA Europa League", country: World } # verify
   - id: conference-league
@@ -100,6 +112,7 @@ competitions:
     view: secondary
     type: tournament
     cut_lines: [8, 24] # verify
+    rounds: { quarter-final: secondary, semi-final: main, final: main }
     providers: { apiFootball: null, espn: uefa.europa.conf }
     apiFootballSearch: { name: "Conference League", country: World } # verify
 
@@ -217,6 +230,7 @@ competitions:
     flag: conmebol
     tier: B
     type: tournament
+    rounds: { round-of-16: secondary, quarter-final: secondary, semi-final: main, final: main }
     providers: { apiFootball: null, espn: conmebol.libertadores }
     apiFootballSearch: { name: "Libertadores", country: World } # verify
   # Optional: League Cup, Taça da Liga. Add here when wanted.

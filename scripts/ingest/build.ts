@@ -3,7 +3,15 @@
  * keeps the week window's matches, fills in form, decides whether the competition
  * is active. Pure: "now" is always passed in.
  */
-import type { Match, Phase, StandingRow, TablesView, Team } from "../../src/model.js";
+import type {
+  KnockoutStage,
+  Match,
+  Phase,
+  RoundInterest,
+  StandingRow,
+  TablesView,
+  Team,
+} from "../../src/model.js";
 import type { CompetitionConfig } from "../lib/config.js";
 import { isInWindow, windowAround } from "../probe/window.js";
 import { computeForm } from "./form.js";
@@ -21,6 +29,25 @@ export type Windows = {
 function matchesInWindow(matches: Match[], now: Date, days: DayWindow): Match[] {
   const window = windowAround(now, days.past, days.future);
   return matches.filter((match) => isInWindow(match.kickoffUtc, window));
+}
+
+const KNOCKOUT_STAGES: KnockoutStage[] = [
+  "playoff",
+  "round-of-16",
+  "quarter-final",
+  "semi-final",
+  "final",
+];
+
+/** Config's `rounds` as a field for Competition: `{ roundInterest }` with the stages it sets, or nothing. */
+export function roundInterestField(config: CompetitionConfig): { roundInterest?: RoundInterest } {
+  if (config.rounds === undefined) return {};
+  const roundInterest: RoundInterest = {};
+  for (const stage of KNOCKOUT_STAGES) {
+    const tier = config.rounds[stage];
+    if (tier !== undefined) roundInterest[stage] = tier;
+  }
+  return { roundInterest };
 }
 
 /** The tables view a competition starts in: config's `view`, else by tier. */
@@ -92,6 +119,7 @@ export function buildCompetitionData(
       ...(config.flag !== undefined ? { flag: config.flag } : {}),
       cutLines: config.cut_lines,
       defaultView: defaultViewOf(config),
+      ...roundInterestField(config),
     },
     teams,
     standings,

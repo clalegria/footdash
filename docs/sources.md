@@ -43,7 +43,9 @@ is the fallback for its 12 competitions when ESPN fails; API-Football only if a 
   `post` with `completed: false` and a fake 0-0. `score` is "0" before kick-off. No
   round or matchday on events. Cups have phases: `leagues[0].calendar[0].entries` (label,
   value, startDate, endDate) when `calendarType` is "list"; knockout events carry `leg`
-  and `series` (`winner` once completed).
+  and `series` (`winner` once completed). Labels seen: "Knockout Round Playoffs", "Rd of 16",
+  "Quarterfinals", "Semifinals", "Final" (mapped to a `Phase.stage`); Libertadores'
+  "First/Second/Third Stage" and the table phases ("Group", "League Phase") have none.
 - **Standings stats**: `gamesPlayed wins ties losses pointsFor pointsAgainst
   pointDifferential points rank`. **Leaders**: the team is on `athlete.team` (no short name).
 - `broadcasts` are US-only (`[{market, names}]`, e.g. "USA Net"); used as the US channel.

@@ -3,7 +3,7 @@
  * hold a literal label: they read `DICTIONARY[lang]`. Dates and times follow the
  * language through src/lib/time.ts.
  */
-import type { MatchStatus, ResultLetter, TvCountry } from "../model.js";
+import type { KnockoutStage, MatchStatus, ResultLetter, TvCountry } from "../model.js";
 
 export type Lang = "pt" | "en";
 
@@ -98,6 +98,12 @@ export type Dictionary = {
   watchHighlights: string;
   settings: string;
   teamsSection: string;
+  roundsSection: string;
+  roundsHint: string;
+  /** Names of the knockout rounds. */
+  stageNames: Record<KnockoutStage, string>;
+  /** Aria label of the main / secondary / none picker of one round. */
+  roundGroup: (round: string) => string;
   displaySection: string;
   topColumns: string;
   topColumnsHint: string;
@@ -278,6 +284,16 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     watchHighlights: "Ver resumo",
     settings: "Definições",
     teamsSection: "Equipas",
+    roundsSection: "Fases das taças",
+    roundsHint: "Rondas que contam como jogos principais ou secundários, joguem quem jogarem",
+    stageNames: {
+      playoff: "Play-off",
+      "round-of-16": "Oitavos de final",
+      "quarter-final": "Quartos de final",
+      "semi-final": "Meias-finais",
+      final: "Final",
+    },
+    roundGroup: (round) => `Interesse em ${round}`,
     displaySection: "Ecrã",
     topColumns: "Colunas de tabelas",
     topColumnsHint: "O que não couber na principal passa para a secundária.",
@@ -456,6 +472,16 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     watchHighlights: "Watch highlights",
     settings: "Settings",
     teamsSection: "Teams",
+    roundsSection: "Cup rounds",
+    roundsHint: "Rounds that count as main or secondary matches, whoever plays",
+    stageNames: {
+      playoff: "Play-offs",
+      "round-of-16": "Round of 16",
+      "quarter-final": "Quarter-finals",
+      "semi-final": "Semi-finals",
+      final: "Final",
+    },
+    roundGroup: (round) => `Interest in ${round}`,
     displaySection: "Display",
     topColumns: "Table columns",
     topColumnsHint: "Whatever doesn't fit in main moves to secondary.",

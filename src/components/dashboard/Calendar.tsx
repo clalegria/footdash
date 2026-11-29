@@ -1,6 +1,5 @@
 import { type CSSProperties, type KeyboardEvent, type ReactNode, useState } from "react";
 import {
-  bigMatchIds,
   bucketMatches,
   canShiftWindow,
   channelsText,
@@ -20,8 +19,9 @@ import {
   tvTitle,
 } from "../../lib/dashboard.js";
 import { daysAround } from "../../lib/layout.js";
+import type { RoundMatches } from "../../lib/roundTiers.js";
 import { formatDayKey, formatKickoffTime } from "../../lib/time.js";
-import type { Competition, Match, Phase, Team, TvCountry, TvInfo } from "../../model.js";
+import type { Competition, Match, Team, TvCountry, TvInfo } from "../../model.js";
 import { Flag, hasFlag } from "../Flag.js";
 import { useLang } from "../LangProvider.js";
 
@@ -30,8 +30,8 @@ type Lookups = {
   teams: Map<string, Team>;
   main: Set<string>;
   secondary: Set<string>;
-  /** Ids of the matches that count as main whoever plays (see bigMatchIds). */
-  big: Set<string>;
+  /** Ids of the matches in rounds that count as main or secondary whoever plays. */
+  rounds: RoundMatches;
 };
 
 /** The goals under a finished match: minute, scorer and assist; away goals are indented. */
@@ -126,7 +126,7 @@ function MatchLine({
   if (match.status === "LIVE" && showLeft) classes.push("live");
   if (isOff) classes.push("off");
   if (competition?.tier === "B") classes.push("b");
-  classes.push(`i${matchInterest(match, lookups.main, lookups.secondary, lookups.big)}`);
+  classes.push(`i${matchInterest(match, lookups.main, lookups.secondary, lookups.rounds)}`);
 
   const title = [
     score === undefined
@@ -361,8 +361,8 @@ type Props = {
   matches: Match[];
   competitions: Competition[];
   teams: Team[];
-  /** The snapshot's phases; their semi-finals and final of the big knockouts count as main. */
-  phases: Phase[];
+  /** Matches of the rounds chosen in settings as main or secondary, whoever plays. */
+  rounds: RoundMatches;
   favourites: string[];
   follow: string[];
   now: Date;
@@ -385,7 +385,7 @@ export function Calendar({
   matches,
   competitions,
   teams,
-  phases,
+  rounds,
   favourites,
   follow,
   now,
@@ -406,13 +406,13 @@ export function Calendar({
     teams: new Map(teams.map((team) => [team.id, team])),
     main: new Set(favourites),
     secondary: new Set(follow),
-    big: bigMatchIds(phases),
+    rounds,
   };
   const buckets = bucketMatches(
     matches.filter(
       (m) =>
         (competitionFilter === null || m.competitionId === competitionFilter) &&
-        passesInterestFilter(m, interestFilter, lookups.main, lookups.secondary, lookups.big),
+        passesInterestFilter(m, interestFilter, lookups.main, lookups.secondary, lookups.rounds),
     ),
     now,
     before,
@@ -425,7 +425,7 @@ export function Calendar({
     bucket.isPast
       ? {
           ...bucket,
-          matches: sortByInterest(bucket.matches, lookups.main, lookups.secondary, lookups.big),
+          matches: sortByInterest(bucket.matches, lookups.main, lookups.secondary, lookups.rounds),
         }
       : bucket,
   );

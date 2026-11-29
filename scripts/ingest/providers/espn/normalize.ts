@@ -263,8 +263,15 @@ function normalizeEvent(
 /** Phase names that are a table, not a knockout: "Group", "League Phase". ESPN quirk. */
 const TABLE_PHASE = /group|league/i;
 
-/** The stage of a knockout phase from ESPN's label ("Semifinals", "Final"); "Quarterfinals" is neither. */
+/**
+ * The stage of a knockout phase from ESPN's label ("Knockout Round Playoffs", "Rd of 16",
+ * "Quarterfinals", "Semifinals", "Final"). Libertadores' "First/Second/Third Stage" are
+ * qualifying rounds and have none.
+ */
 function stageOf(label: string): Phase["stage"] {
+  if (/^knockout round playoffs$/i.test(label)) return "playoff";
+  if (/^(rd|round) of 16$/i.test(label)) return "round-of-16";
+  if (/^quarter/i.test(label)) return "quarter-final";
   if (/^semi/i.test(label)) return "semi-final";
   if (/^final$/i.test(label)) return "final";
   return undefined;

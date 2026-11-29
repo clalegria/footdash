@@ -199,8 +199,9 @@ export function swapInOrder(ordered: Competition[], aId: string, bId: string): s
 
 /**
  * The matches the calendar starts from. A match of a competition in the "secondary" view is
- * left out, unless one of its teams is a chosen team (main or secondary tier) or the calendar
- * is filtered to that competition. Main and national competitions are never left out.
+ * left out, unless one of its teams is a chosen team (main or secondary tier), the match is in
+ * a round counted as main or secondary (`roundMatchIds`) or the calendar is filtered to that
+ * competition. Main and national competitions are never left out.
  */
 export function calendarMatches(
   matches: Match[],
@@ -208,6 +209,7 @@ export function calendarMatches(
   overrides: ViewOverrides,
   chosenTeamIds: string[],
   filterId: string | null,
+  roundMatchIds: Set<string> = new Set(),
 ): Match[] {
   const secondaryIds = new Set<string>();
   for (const competition of competitions) {
@@ -220,6 +222,7 @@ export function calendarMatches(
     const hidden =
       secondaryIds.has(match.competitionId) &&
       match.competitionId !== filterId &&
+      !roundMatchIds.has(match.id) &&
       !chosenTeamIds.includes(match.home.id) &&
       !chosenTeamIds.includes(match.away.id);
     if (!hidden) {

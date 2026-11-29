@@ -281,6 +281,11 @@ describe("calendarMatches", () => {
     expect(ids(calendarMatches([m], all, {}, ["porto", "benfica"], null))).toEqual(["s"]);
   });
 
+  it("shows a match in a round counted as main or secondary", () => {
+    expect(ids(calendarMatches([inUel], all, {}, [], null, new Set(["m1"])))).toEqual(["m1"]);
+    expect(ids(calendarMatches([inUel], all, {}, [], null, new Set(["other"])))).toEqual([]);
+  });
+
   it("shows it when the calendar is filtered to that competition", () => {
     expect(ids(calendarMatches([inUel], all, {}, [], "uel"))).toEqual(["m1"]);
   });

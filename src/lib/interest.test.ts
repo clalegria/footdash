@@ -79,3 +79,17 @@ describe("passesInterestFilter", () => {
     expect(shown("mainSecondary", "other-1", "other-2")).toBe(false);
   });
 });
+
+describe("matchInterest with rounds", () => {
+  const none = new Set<string>();
+  const m = { ...between("x", "y"), id: "round-match" };
+
+  it("a main round counts as a main team, a secondary round as a secondary one", () => {
+    expect(matchInterest(m, none, none, { main: new Set(["round-match"]), secondary: none })).toBe(
+      2,
+    );
+    expect(matchInterest(m, none, none, { main: none, secondary: new Set(["round-match"]) })).toBe(
+      1,
+    );
+  });
+});

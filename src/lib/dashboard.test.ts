@@ -1,8 +1,7 @@
 import { describe, expect, it } from "vitest";
-import type { Match, Phase, SourceStatus, StandingRow } from "../model.js";
+import type { Match, SourceStatus, StandingRow } from "../model.js";
 import {
   ageMinutes,
-  bigMatchIds,
   bucketMatches,
   CHECK_LATE_MINUTES,
   canShiftWindow,
@@ -454,44 +453,37 @@ describe("TV detail", () => {
   });
 });
 
-describe("big knockout matches", () => {
-  function phaseOf(competitionId: string, stage: Phase["stage"], matches: Match[]): Phase {
-    const phase: Phase = { competitionId, order: 1, name: "Phase", kind: "ties", matches };
-    return stage === undefined ? phase : { ...phase, stage };
-  }
+describe("round matches", () => {
   const final = makeMatch("final", "2026-11-28T20:00:00Z");
-  const quarter = makeMatch("quarter", "2026-10-01T20:00:00Z");
   const other = makeMatch("other", "2026-11-28T20:00:00Z");
   const none = new Set<string>();
+  const mainRound = { main: new Set(["final"]), secondary: new Set<string>() };
+  const secondaryRound = { main: new Set<string>(), secondary: new Set(["final"]) };
 
-  it("collects the matches of a semi-final or final phase of a big competition", () => {
-    const phases = [
-      phaseOf("libertadores", "final", [final]),
-      phaseOf("libertadores", undefined, [quarter]),
-      phaseOf("liga-portugal", "final", [other]),
-    ];
-    expect([...bigMatchIds(phases)]).toEqual(["final"]);
-  });
-
-  it("lifts a match with no main team to interest 2, and never lowers one", () => {
-    const big = new Set(["final"]);
-    expect(matchInterest(final, none, none, big)).toBe(2);
+  it("lifts a match in a main round to interest 2, and never lowers one", () => {
+    expect(matchInterest(final, none, none, mainRound)).toBe(2);
     expect(matchInterest(final, none, none)).toBe(0);
-    expect(matchInterest(final, new Set(["a", "b"]), none, big)).toBe(4);
-    expect(matchInterest(final, none, new Set(["a"]), big)).toBe(2);
-    expect(matchInterest(final, new Set(["a"]), new Set(["b"]), big)).toBe(3);
+    expect(matchInterest(final, new Set(["a", "b"]), none, mainRound)).toBe(4);
+    expect(matchInterest(final, none, new Set(["a"]), mainRound)).toBe(2);
+    expect(matchInterest(final, new Set(["a"]), new Set(["b"]), mainRound)).toBe(3);
   });
 
-  it("lets a big match through the main and mainSecondary filters", () => {
-    const big = new Set(["final"]);
-    expect(passesInterestFilter(final, "main", none, none, big)).toBe(true);
-    expect(passesInterestFilter(final, "mainSecondary", none, none, big)).toBe(true);
-    expect(passesInterestFilter(other, "main", none, none, big)).toBe(false);
-    expect(passesInterestFilter(other, "mainSecondary", none, none, big)).toBe(false);
+  it("lifts a match in a secondary round to interest 1, and never lowers one", () => {
+    expect(matchInterest(final, none, none, secondaryRound)).toBe(1);
+    expect(matchInterest(final, new Set(["a"]), none, secondaryRound)).toBe(2);
   });
 
-  it("sorts a big match above a plain one", () => {
-    const sorted = sortByInterest([other, final], none, none, new Set(["final"]));
+  it("lets a main round through both filters, a secondary round only through mainSecondary", () => {
+    expect(passesInterestFilter(final, "main", none, none, mainRound)).toBe(true);
+    expect(passesInterestFilter(final, "mainSecondary", none, none, mainRound)).toBe(true);
+    expect(passesInterestFilter(final, "main", none, none, secondaryRound)).toBe(false);
+    expect(passesInterestFilter(final, "mainSecondary", none, none, secondaryRound)).toBe(true);
+    expect(passesInterestFilter(other, "main", none, none, mainRound)).toBe(false);
+    expect(passesInterestFilter(other, "mainSecondary", none, none, mainRound)).toBe(false);
+  });
+
+  it("sorts a round match above a plain one", () => {
+    const sorted = sortByInterest([other, final], none, none, secondaryRound);
     expect(sorted.map((m) => m.id)).toEqual(["final", "other"]);
   });
 });
