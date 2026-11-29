@@ -31,6 +31,25 @@ describe("parseSnapshot", () => {
     expect(parseSnapshot(text)).toEqual(snapshot);
   });
 
+  it("reads a phase's legacy stage as its round, and a new round as it is", () => {
+    const phase = { competitionId: "x", order: 1, name: "Final", kind: "ties", matches: [] };
+    const read = (phases: unknown[]) => parseSnapshot(JSON.stringify({ ...snapshot, phases }));
+    expect(read([{ ...phase, stage: "quarter-final" }])?.phases[0]?.round).toBe("quarter-final");
+    expect(read([{ ...phase, round: "4th-round" }])?.phases[0]?.round).toBe("4th-round");
+    expect(read([phase])?.phases[0]).toEqual(phase);
+    const legacy = read([{ ...phase, stage: "final" }])?.phases[0];
+    expect(legacy !== undefined && "stage" in legacy).toBe(false);
+  });
+
+  it("reads a competition's rounds and hostId back", () => {
+    const [first, ...rest] = snapshot.competitions;
+    if (first === undefined) throw new Error("no competition");
+    const rounds = [{ id: "final", name: "Final" }];
+    const withRounds = { ...snapshot, competitions: [{ ...first, rounds, hostId: "h" }, ...rest] };
+    const parsed = parseSnapshot(JSON.stringify(withRounds));
+    expect(parsed?.competitions[0]).toMatchObject({ rounds, hostId: "h" });
+  });
+
   it("reads goals and goal detail back, and a snapshot without them", () => {
     const first = snapshot.matches[0];
     if (first === undefined) throw new Error("no match in the fixture snapshot");

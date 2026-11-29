@@ -1,4 +1,5 @@
 import type { Competition, Match, TablesView } from "../model.js";
+import { isHosted } from "./cups.js";
 
 /** The view the owner chose, remembered between visits. */
 const VIEW_KEY = "footdash.tablesView";
@@ -126,9 +127,9 @@ export function viewOf(competition: Competition, overrides: ViewOverrides): Tabl
   return overrides[competition.id] ?? competition.defaultView;
 }
 
-/** How many competitions show in the main view. */
+/** How many competitions show in the main view; a cup hosted by a league is no column. */
 export function mainCount(competitions: Competition[], overrides: ViewOverrides): number {
-  return competitions.filter((c) => viewOf(c, overrides) === "main").length;
+  return competitions.filter((c) => !isHosted(c) && viewOf(c, overrides) === "main").length;
 }
 
 /** Reads the stored order; anything that is not a list gives [], and non-strings are dropped. */
@@ -171,16 +172,20 @@ export function saveOrder(order: string[]): void {
   }
 }
 
-/** Competitions in the saved order; ids not in it follow in config order. Ids not in the list are ignored. */
+/**
+ * Competitions in the saved order; ids not in it follow in config order. Ids not in the list
+ * are ignored. A cup hosted by a league is left out: it has no column to place.
+ */
 export function orderCompetitions(competitions: Competition[], order: string[]): Competition[] {
+  const columns = competitions.filter((c) => !isHosted(c));
   const placed: Competition[] = [];
   for (const id of order) {
-    const found = competitions.find((c) => c.id === id);
+    const found = columns.find((c) => c.id === id);
     if (found !== undefined && !placed.includes(found)) {
       placed.push(found);
     }
   }
-  const rest = competitions.filter((c) => !placed.includes(c));
+  const rest = columns.filter((c) => !placed.includes(c));
   return [...placed, ...rest];
 }
 
@@ -201,7 +206,8 @@ export function swapInOrder(ordered: Competition[], aId: string, bId: string): s
  * The matches the calendar starts from. A match of a competition in the "secondary" view is
  * left out, unless one of its teams is a chosen team (main or secondary tier), the match is in
  * a round counted as main or secondary (`roundMatchIds`) or the calendar is filtered to that
- * competition. Main and national competitions are never left out.
+ * competition. Main and national competitions are never left out. A cup hosted by a league
+ * follows its host's view.
  */
 export function calendarMatches(
   matches: Match[],
@@ -211,9 +217,11 @@ export function calendarMatches(
   filterId: string | null,
   roundMatchIds: Set<string> = new Set(),
 ): Match[] {
+  const byId = new Map(competitions.map((c) => [c.id, c]));
   const secondaryIds = new Set<string>();
   for (const competition of competitions) {
-    if (viewOf(competition, overrides) === "secondary") {
+    const host = competition.hostId === undefined ? undefined : byId.get(competition.hostId);
+    if (viewOf(host ?? competition, overrides) === "secondary") {
       secondaryIds.add(competition.id);
     }
   }
@@ -254,13 +262,15 @@ export function splitForView(
   view: TablesView,
   columns: number,
 ): ViewSplit {
-  const inMain = competitions.filter((c) => viewOf(c, overrides) === "main");
+  // A cup hosted by a league has no column or mini card of its own.
+  const own = competitions.filter((c) => !isHosted(c));
+  const inMain = own.filter((c) => viewOf(c, overrides) === "main");
   const shownMain = inMain.slice(0, columns);
   const overflow = inMain.slice(columns);
   if (view === "main") {
     return { full: shownMain, minis: [], overflow };
   }
-  const inView = competitions.filter((c) => viewOf(c, overrides) === view);
+  const inView = own.filter((c) => viewOf(c, overrides) === view);
   if (view !== "secondary") {
     return { full: inView, minis: [], overflow };
   }

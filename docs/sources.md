@@ -41,11 +41,22 @@ is the fallback for its 12 competitions when ESPN fails; API-Football only if a 
   can read "League Phase". Event dates have no seconds (`2026-11-01T15:30Z`).
 - **Status** is `status.type` {name, state pre/in/post, completed}. `STATUS_SUSPENDED` is
   `post` with `completed: false` and a fake 0-0. `score` is "0" before kick-off. No
-  round or matchday on events. Cups have phases: `leagues[0].calendar[0].entries` (label,
+  matchday on events. Cups have phases: `leagues[0].calendar[0].entries` (label,
   value, startDate, endDate) when `calendarType` is "list"; knockout events carry `leg`
-  and `series` (`winner` once completed). Labels seen: "Knockout Round Playoffs", "Rd of 16",
-  "Quarterfinals", "Semifinals", "Final" (mapped to a `Phase.stage`); Libertadores'
-  "First/Second/Third Stage" and the table phases ("Group", "League Phase") have none.
+  and `series` (`winner` once completed). Table phases: "Group", "League Phase".
+- **Rounds** (probe 2026-11-29): every event has `season.slug`, its round ("4th-round",
+  "first-round", "round-of-16", "round-of-32", "quarterfinals", "semifinals", "final",
+  "knockout-round-playoffs", "league-phase"). Calendar labels name the same rounds ("4th Round",
+  "Rd of 16", "Quarterfinals", "Knockout Round Playoffs", "Preliminary Round", "Qualifying
+  Round", "First Stage"); `roundIdOf` (normalize.ts) turns label and slug into one id.
+  **The Taça de Portugal's windows overlap** (Quarterfinals, Semifinals and Final all run
+  to July), so a match goes to the phase of its slug; dates only place an event with no slug.
+- **One-match supercups**: eng.charity, ger.super_cup and fra.super_cup have
+  `calendarType` "day" and no calendar list (one "Final" phase holds every match); ita.super_cup
+  has a single entry "2026 Italian Supercoppa". Their slug is the edition ("2026-italian-supercoppa"),
+  read as the final.
+- **Not on ESPN**: the Taça da Liga and the Supertaça Cândido de Oliveira are not among its
+  220 leagues (`sports.core.api.espn.com/v2/sports/soccer/leagues`, checked 2026-11-29).
 - **Standings stats**: `gamesPlayed wins ties losses pointsFor pointsAgainst
   pointDifferential points rank`. **Leaders**: the team is on `athlete.team` (no short name).
 - `broadcasts` are US-only (`[{market, names}]`, e.g. "USA Net"); used as the US channel.

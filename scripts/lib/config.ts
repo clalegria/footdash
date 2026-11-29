@@ -24,17 +24,10 @@ export const competitionSchema = z.object({
   type: z.enum(["league", "cup", "tournament"]),
   /** The tables view it starts in; omitted = main for Tier A, secondary for B, national for N. */
   view: z.enum(["main", "secondary", "national"]).optional(),
-  /** Knockout rounds that count as main or secondary matches whoever plays; strict, so a typo fails. */
-  rounds: z
-    .object({
-      playoff: roundTierSchema.optional(),
-      "round-of-16": roundTierSchema.optional(),
-      "quarter-final": roundTierSchema.optional(),
-      "semi-final": roundTierSchema.optional(),
-      final: roundTierSchema.optional(),
-    })
-    .strict()
-    .optional(),
+  /** Knockout rounds that count as main or secondary matches whoever plays, by round id ("final", "4th-round"); a value other than main or secondary fails. */
+  rounds: z.record(z.string(), roundTierSchema).optional(),
+  /** On a league: the cups shown inside its card (ids of `type: cup` competitions). */
+  cups: z.array(z.string()).optional(),
   /** A line is drawn under each of these table positions; empty when none. */
   cut_lines: z.array(z.number().int()).default([]),
   providers: z.object({
@@ -49,10 +42,38 @@ export const competitionSchema = z.object({
   apiFootballSearch: z.object({ name: z.string(), country: z.string() }).optional(),
 });
 
-const competitionsFileSchema = z.object({
-  active_window_days: z.object({ past: z.number().int(), future: z.number().int() }),
-  competitions: z.array(competitionSchema),
-});
+/** Every `cups:` entry must be a known competition of type cup, and listed by one league only. */
+export function cupProblems(competitions: CompetitionConfig[]): string[] {
+  const problems: string[] = [];
+  const listedBy = new Map<string, string>();
+  for (const league of competitions) {
+    for (const cupId of league.cups ?? []) {
+      const cup = competitions.find((c) => c.id === cupId);
+      if (cup === undefined) {
+        problems.push(`${league.id}: cups lists "${cupId}", which is not a competition`);
+      } else if (cup.type !== "cup") {
+        problems.push(`${league.id}: cups lists "${cupId}", which is a ${cup.type}, not a cup`);
+      }
+      const other = listedBy.get(cupId);
+      if (other !== undefined) {
+        problems.push(`"${cupId}" is listed in cups by both ${other} and ${league.id}`);
+      }
+      listedBy.set(cupId, league.id);
+    }
+  }
+  return problems;
+}
+
+const competitionsFileSchema = z
+  .object({
+    active_window_days: z.object({ past: z.number().int(), future: z.number().int() }),
+    competitions: z.array(competitionSchema),
+  })
+  .superRefine((file, context) => {
+    for (const problem of cupProblems(file.competitions)) {
+      context.addIssue({ code: "custom", message: problem, path: ["competitions"] });
+    }
+  });
 
 const highlightChannelsFileSchema = z.object({
   /** Videos older than this many days are dropped from data/highlights.json. */

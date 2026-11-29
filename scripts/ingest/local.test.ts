@@ -72,6 +72,24 @@ describe("applyConfig", () => {
     expect(notInSnapshot).toEqual([]);
   });
 
+  it("sets hostId from the league's cups, in the host's view, and keeps the cup's rounds", () => {
+    const host: CompetitionConfig = { ...configOf("liga-portugal"), cups: ["champions-league"] };
+    const before = snapshotOf();
+    const cupBefore = before.competitions.find((c) => c.id === "champions-league");
+    if (cupBefore === undefined) throw new Error("no champions-league in the test snapshot");
+    cupBefore.rounds = [{ id: "final", name: "Final" }];
+    const { snapshot } = applyConfig(
+      before,
+      options({ competitions: [host, configOf("champions-league")] }),
+    );
+    const cup = snapshot.competitions.find((c) => c.id === "champions-league");
+    expect(cup?.hostId).toBe("liga-portugal");
+    expect(cup?.defaultView).toBe("main");
+    expect(cup?.rounds).toEqual([{ id: "final", name: "Final" }]);
+    const league = snapshot.competitions.find((c) => c.id === "liga-portugal");
+    expect(league !== undefined && "hostId" in league).toBe(false);
+  });
+
   it("takes favourites and follow from config", () => {
     const { snapshot } = applyConfig(
       snapshotOf(),
@@ -164,8 +182,8 @@ describe("applyConfig", () => {
     }
   });
 
-  it("drops a competition whose tier is no longer A or B", () => {
-    const demoted: CompetitionConfig = { ...configOf("champions-league"), tier: "C" };
+  it("drops a competition whose tier is now N", () => {
+    const demoted: CompetitionConfig = { ...configOf("champions-league"), tier: "N" };
     const { dropped } = applyConfig(
       snapshotOf(),
       options({ competitions: [configOf("liga-portugal"), demoted] }),

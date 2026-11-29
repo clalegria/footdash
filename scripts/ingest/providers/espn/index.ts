@@ -2,13 +2,15 @@
  * ESPN's site API (no key): the only file of the ingest that talks to the network.
  * Per competition it fetches the scoreboard for every month from the season's
  * start (so form can be computed), the standings and the leaders, validates each
- * response and hands back the canonical model. Any failure comes back as a value.
+ * response and hands back the canonical model. A Tier C cup has no table and no form:
+ * it fetches only the months of the active window (all months while it has no phases), and no
+ * standings or leaders. Any failure comes back as a value.
  * A second function reads match summaries for the goals and assists of finished matches.
  */
 import type { Goal, Match } from "../../../../src/model.js";
 import type { CompetitionConfig } from "../../../lib/config.js";
 import { httpGet, parseJson, sleep } from "../../../probe/http.js";
-import { monthOf, monthsToFetch } from "../../months.js";
+import { cupMonths, monthOf, monthsToFetch } from "../../months.js";
 import { type TeamResolver, uniqueTeams } from "../../teamIdentity.js";
 import type { Parsed, ProviderCompetition } from "../../types.js";
 import {
@@ -33,13 +35,16 @@ async function getJson(url: string): Promise<Parsed<unknown>> {
 
 /**
  * Fetches one competition. `futureDays` is how far ahead matches matter, so the
- * months fetched run to now + futureDays.
+ * months fetched run to now + futureDays; `pastDays` is how far back a Tier C cup goes once
+ * it has phases; `fullHistory` (a Tier C cup with no phases yet) fetches from the season start.
  */
 export async function fetchEspnCompetition(
   config: CompetitionConfig,
   now: Date,
+  pastDays: number,
   futureDays: number,
   resolver: TeamResolver,
+  fullHistory = false,
 ): Promise<Parsed<ProviderCompetition>> {
   const slug = config.providers.espn;
   if (slug === undefined) return { ok: false, error: "no ESPN slug in config" };
@@ -48,19 +53,22 @@ export async function fetchEspnCompetition(
   const currentMonth = monthOf(now);
   const current = await getJson(`${SITE}/${slug}/scoreboard?dates=${currentMonth}`);
   if (!current.ok) return { ok: false, error: `scoreboard ${currentMonth}: ${current.error}` };
-  const firstBoard = normalizeScoreboard(current.data, config.id, resolver);
+  const firstBoard = normalizeScoreboard(current.data, config.id, resolver, config.type);
   if (!firstBoard.ok) return firstBoard;
   const boards = [firstBoard.data];
 
   const matches: Match[] = [...firstBoard.data.matches];
   const matchTeams = [...firstBoard.data.teams];
-  const otherMonths = monthsToFetch(firstBoard.data.seasonStartUtc, now, futureDays).filter(
-    (month) => month !== currentMonth,
-  );
+  // A cup has no form to compute: the window's months, unless it still needs its earlier rounds.
+  const isCup = config.tier === "C";
+  const months = isCup
+    ? cupMonths(firstBoard.data.seasonStartUtc, now, pastDays, futureDays, fullHistory)
+    : monthsToFetch(firstBoard.data.seasonStartUtc, now, futureDays);
+  const otherMonths = months.filter((month) => month !== currentMonth);
   for (const month of otherMonths) {
     const response = await getJson(`${SITE}/${slug}/scoreboard?dates=${month}`);
     if (!response.ok) return { ok: false, error: `scoreboard ${month}: ${response.error}` };
-    const board = normalizeScoreboard(response.data, config.id, resolver);
+    const board = normalizeScoreboard(response.data, config.id, resolver, config.type);
     if (!board.ok) return board;
     boards.push(board.data);
     matches.push(...board.data.matches);
@@ -68,6 +76,27 @@ export async function fetchEspnCompetition(
   }
 
   const phases = mergePhases(boards.map((board) => board.phases));
+
+  // One match per ESPN event, oldest first.
+  const matchesById = new Map<string, Match>();
+  for (const match of matches) matchesById.set(match.id, match);
+  const sortedMatches = [...matchesById.values()].sort((a, b) =>
+    a.kickoffUtc.localeCompare(b.kickoffUtc),
+  );
+
+  if (isCup) {
+    return {
+      ok: true,
+      data: {
+        season: firstBoard.data.season,
+        matches: sortedMatches,
+        phases,
+        standings: [],
+        leaders: { competitionId: config.id, goals: [], assists: [] },
+        teams: uniqueTeams(matchTeams),
+      },
+    };
+  }
 
   const standingsResponse = await getJson(`${STANDINGS}/${slug}/standings`);
   if (!standingsResponse.ok) {
@@ -82,13 +111,6 @@ export async function fetchEspnCompetition(
   }
   const leaders = normalizeLeaders(statisticsResponse.data, config.id, resolver);
   if (!leaders.ok) return leaders;
-
-  // One match per ESPN event, oldest first.
-  const matchesById = new Map<string, Match>();
-  for (const match of matches) matchesById.set(match.id, match);
-  const sortedMatches = [...matchesById.values()].sort((a, b) =>
-    a.kickoffUtc.localeCompare(b.kickoffUtc),
-  );
 
   return {
     ok: true,

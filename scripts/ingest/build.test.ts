@@ -1,9 +1,16 @@
 import { describe, expect, it } from "vitest";
-import type { Phase } from "../../src/model.js";
+import type { Match, Phase } from "../../src/model.js";
 import { loadCompetitions, loadTeams } from "../lib/config.js";
-import { buildCompetitionData, defaultViewOf, type Windows } from "./build.js";
+import {
+  buildCompetitionData,
+  carryOverPhases,
+  defaultViewOf,
+  hostOf,
+  type Windows,
+} from "./build.js";
 import { createTeamResolver } from "./teamIdentity.js";
 import { libertadoresFromFixtures, providerCompetitionFromFixtures } from "./testFixtures.js";
+import type { ProviderCompetition } from "./types.js";
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 const NOW = new Date("2026-11-22T12:00:00Z");
@@ -204,7 +211,9 @@ describe("buildCompetitionData phases", () => {
     const old = oldPhases();
     const fresh = libertadoresFromFixtures(resolver(), "unplayed");
     for (const phase of fresh.phases) phase.matches = [];
-    const data = buildCompetitionData(configOf("libertadores"), fresh, beforeFinal, windows, old);
+    const data = buildCompetitionData(configOf("libertadores"), fresh, beforeFinal, windows, {
+      phases: old,
+    });
     expect(data.phases).toEqual(old);
   });
 
@@ -213,7 +222,9 @@ describe("buildCompetitionData phases", () => {
       { competitionId: "libertadores", order: 99, name: "Old", kind: "ties", matches: [] },
     ];
     const fetched = libertadoresFromFixtures(resolver(), "unplayed");
-    const data = buildCompetitionData(configOf("libertadores"), fetched, beforeFinal, windows, old);
+    const data = buildCompetitionData(configOf("libertadores"), fetched, beforeFinal, windows, {
+      phases: old,
+    });
     expect(data.phases.map((p) => p.name)).not.toContain("Old");
     expect(data.phases.length).toBeGreaterThan(0);
   });
@@ -226,5 +237,147 @@ describe("buildCompetitionData phases", () => {
       windows,
     );
     expect(data.phases).toEqual([]);
+  });
+});
+
+describe("rounds and host of a cup", () => {
+  const resolver = () => createTeamResolver(teamsFile.teams);
+  const beforeFinal = new Date("2026-11-26T12:00:00Z");
+
+  it("lists every round of the calendar, played or not, while phases keep only played ones", () => {
+    const provider = libertadoresFromFixtures(resolver(), "none");
+    const data = buildCompetitionData(configOf("libertadores"), provider, beforeFinal, windows);
+    expect(data.competition.rounds?.map((r) => r.id)).toEqual([
+      "first-stage",
+      "second-stage",
+      "third-stage",
+      "round-of-16",
+      "quarter-final",
+      "semi-final",
+      "final",
+    ]);
+    expect(data.competition.rounds?.find((r) => r.id === "round-of-16")?.name).toBe("Rd of 16");
+    expect(data.phases.length).toBeLessThan(data.competition.rounds?.length ?? 0);
+  });
+
+  it("has no rounds for a league", () => {
+    const data = buildCompetitionData(
+      configOf("liga-portugal"),
+      ligaPortugalProvider(),
+      NOW,
+      windows,
+    );
+    expect("rounds" in data.competition).toBe(false);
+  });
+
+  it("keeps the previous rounds along with the previous phases", () => {
+    const fresh = libertadoresFromFixtures(resolver(), "unplayed");
+    for (const phase of fresh.phases) phase.matches = [];
+    const rounds = [{ id: "final", name: "Final" }];
+    const phases: Phase[] = [
+      { competitionId: "libertadores", order: 1, name: "Final", kind: "ties", matches: [] },
+    ];
+    const data = buildCompetitionData(configOf("libertadores"), fresh, beforeFinal, windows, {
+      phases,
+      rounds,
+    });
+    expect(data.phases).toEqual(phases);
+    expect(data.competition.rounds).toEqual(rounds);
+  });
+
+  it("finds a cup's host and takes the host's default view", () => {
+    const host = configOf("premier-league");
+    const cup = configOf("fa-cup");
+    expect(host.cups).toContain("fa-cup");
+    expect(hostOf(cup, competitionsFile.competitions)?.id).toBe("premier-league");
+    expect(hostOf(host, competitionsFile.competitions)).toBeUndefined();
+    expect(defaultViewOf(cup)).toBe("secondary");
+    expect(defaultViewOf(cup, host)).toBe(defaultViewOf(host));
+  });
+});
+
+describe("carryOverPhases", () => {
+  const matchOf = (id: string, kickoffUtc: string, extra: Partial<Match> = {}): Match => ({
+    id,
+    competitionId: "fa-cup",
+    kickoffUtc,
+    status: "FINISHED",
+    home: { id: "a", name: "A" },
+    away: { id: "b", name: "B" },
+    importance: 0,
+    source: "espn",
+    ...extra,
+  });
+  const phaseOf = (order: number, round: string, matches: Match[]): Phase => ({
+    competitionId: "fa-cup",
+    order,
+    name: round,
+    kind: "ties",
+    round,
+    matches,
+  });
+
+  it("keeps earlier rounds' matches and adds them to the fetched phases by round id", () => {
+    const fetched = [
+      phaseOf(1, "first-round", []),
+      phaseOf(2, "second-round", [matchOf("n", "2026-11-30T15:00:00Z")]),
+    ];
+    const previous = [phaseOf(1, "first-round", [matchOf("o", "2026-11-01T15:00:00Z")])];
+    const merged = carryOverPhases(fetched, previous, true);
+    expect(merged.map((p) => [p.round, p.matches.map((m) => m.id)])).toEqual([
+      ["first-round", ["o"]],
+      ["second-round", ["n"]],
+    ]);
+  });
+
+  it("lets a fetched match replace the previous one with the same id", () => {
+    const old = matchOf("m", "2026-11-30T15:00:00Z", { status: "SCHEDULED" });
+    const fresh = matchOf("m", "2026-11-30T15:00:00Z", { score: { home: 1, away: 0 } });
+    const merged = carryOverPhases(
+      [phaseOf(2, "second-round", [fresh])],
+      [phaseOf(2, "second-round", [old])],
+      true,
+    );
+    expect(merged[0]?.matches).toEqual([fresh]);
+  });
+
+  it("keeps a previous phase whose round the fetch does not know", () => {
+    const previous = [phaseOf(1, "preliminary-round", [matchOf("o", "2026-08-01T15:00:00Z")])];
+    const merged = carryOverPhases([phaseOf(2, "final", [])], previous, true);
+    expect(merged.map((p) => p.round)).toEqual(["preliminary-round", "final"]);
+  });
+
+  it("carries nothing over into a new edition", () => {
+    const fetched = [phaseOf(1, "first-round", [])];
+    const previous = [phaseOf(1, "first-round", [matchOf("o", "2025-11-01T15:00:00Z")])];
+    expect(carryOverPhases(fetched, previous, false)).toBe(fetched);
+  });
+
+  it("applies to a Tier C cup in buildCompetitionData, only for the same season label", () => {
+    const config = configOf("fa-cup");
+    const provider: ProviderCompetition = {
+      season: "2026-27",
+      matches: [],
+      phases: [
+        phaseOf(1, "first-round", []),
+        phaseOf(2, "final", [matchOf("n", "2026-11-22T15:00:00Z")]),
+      ],
+      standings: [],
+      leaders: { competitionId: "fa-cup", goals: [], assists: [] },
+      teams: [],
+    };
+    const old = [phaseOf(1, "first-round", [matchOf("o", "2026-11-01T15:00:00Z")])];
+    const same = buildCompetitionData(config, provider, NOW, windows, {
+      phases: old,
+      season: "2026-27",
+      teams: [{ id: "a", name: "A", shortName: "A", abbreviation: "AAA", links: {} }],
+    });
+    expect(same.phases.map((p) => p.matches.map((m) => m.id))).toEqual([["o"], ["n"]]);
+    expect(same.teams.map((t) => t.id)).toEqual(["a"]);
+    const next = buildCompetitionData(config, provider, NOW, windows, {
+      phases: old,
+      season: "2025-26",
+    });
+    expect(next.phases.flatMap((p) => p.matches.map((m) => m.id))).toEqual(["n"]);
   });
 });

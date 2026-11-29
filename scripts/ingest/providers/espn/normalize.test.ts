@@ -12,6 +12,7 @@ import {
   normalizeScoreboard,
   normalizeStandings,
   normalizeSummaryGoals,
+  roundIdOf,
   seasonLabel,
   toUtcIso,
 } from "./normalize.js";
@@ -480,12 +481,12 @@ describe("phases of a cup", () => {
     }
   });
 
-  it("marks the knockout rounds with a stage, no other phase", () => {
+  it("gives every knockout phase a round id, and a table phase none", () => {
     const { phases } = libertadoresBoard("202611");
-    expect(phases.map((p) => p.stage)).toEqual([
-      undefined,
-      undefined,
-      undefined,
+    expect(phases.map((p) => p.round)).toEqual([
+      "first-stage",
+      "second-stage",
+      "third-stage",
       undefined,
       "round-of-16",
       "quarter-final",
@@ -493,7 +494,12 @@ describe("phases of a cup", () => {
       "final",
     ]);
     // The key is absent, not undefined, so the JSON snapshot stays clean.
-    expect("stage" in (phases.find((p) => p.name === "Group") ?? {})).toBe(false);
+    expect("round" in (phases.find((p) => p.name === "Group") ?? {})).toBe(false);
+  });
+
+  it("names each match's round after its phase", () => {
+    const { matches } = libertadoresBoard("202610");
+    for (const match of matches) expect(match.round).toBe("Semifinals");
   });
 
   it("puts each match in the phase whose window holds its kickoff", () => {
@@ -603,5 +609,170 @@ describe("mergePhases", () => {
     const other: Match = { ...firstLeg, leg: 1 };
     const merged = mergePhases([twoPhases([other], [single])]);
     expect(merged[1]?.matches.map((m) => m.id)).toEqual(["single-tie"]);
+  });
+});
+
+describe("roundIdOf", () => {
+  // Each entry is ESPN's calendar label and the season.slug of that round's events.
+  const pairs: { label: string; slug: string; id: string }[] = [
+    { label: "4th Round", slug: "4th-round", id: "4th-round" },
+    { label: "First Round", slug: "first-round", id: "first-round" },
+    { label: "Seventh Round", slug: "seventh-round", id: "seventh-round" },
+    { label: "Rd of 16", slug: "round-of-16", id: "round-of-16" },
+    { label: "Round of 16", slug: "round-of-16", id: "round-of-16" },
+    { label: "Round of 32", slug: "round-of-32", id: "round-of-32" },
+    { label: "Quarterfinals", slug: "quarterfinals", id: "quarter-final" },
+    { label: "Semifinals", slug: "semifinals", id: "semi-final" },
+    { label: "Final", slug: "final", id: "final" },
+    { label: "Knockout Round Playoffs", slug: "knockout-round-playoffs", id: "playoff" },
+    { label: "Preliminary Round", slug: "preliminary-round", id: "preliminary-round" },
+    { label: "First Stage", slug: "first-stage", id: "first-stage" },
+    { label: "League Phase", slug: "league-phase", id: "league-phase" },
+  ];
+
+  it("gives a label and its slug the same id", () => {
+    for (const { label, slug, id } of pairs) {
+      expect(roundIdOf(label), label).toBe(id);
+      expect(roundIdOf(slug), slug).toBe(id);
+    }
+  });
+
+  it("makes an edition name (a supercup's single match) the final", () => {
+    expect(roundIdOf("2026 Italian Supercoppa")).toBe("final");
+    expect(roundIdOf("2026-english-fa-community-shield")).toBe("final");
+    expect(roundIdOf("2026-franz-beckenbauer-supercup")).toBe("final");
+    expect(roundIdOf("2026-italian-supercoppa")).toBe("final");
+  });
+});
+
+/** A bare ESPN event, with as much as the normalizer reads. */
+function cupEvent(id: string, date: string, slug?: string) {
+  return {
+    id,
+    date,
+    ...(slug === undefined ? {} : { season: { slug } }),
+    status: { type: { name: "STATUS_SCHEDULED", state: "pre", completed: false } },
+    competitions: [
+      {
+        competitors: [
+          { homeAway: "home", score: "0", team: { id: `${id}1`, displayName: `Home ${id}` } },
+          { homeAway: "away", score: "0", team: { id: `${id}2`, displayName: `Away ${id}` } },
+        ],
+      },
+    ],
+  };
+}
+
+function cupBoard(calendarType: string, entries: unknown[] | undefined, events: unknown[]) {
+  return {
+    leagues: [
+      {
+        season: { startDate: "2026-07-01T04:00Z", displayName: "2026-27 Test Cup" },
+        calendarType,
+        ...(entries === undefined ? {} : { calendar: [{ entries }] }),
+      },
+    ],
+    events,
+  };
+}
+
+function entry(label: string, value: number, startDate: string, endDate: string) {
+  return { label, value: String(value), detail: "", startDate, endDate };
+}
+
+function cupBoardData(json: unknown, type: "cup" | "league" = "cup") {
+  const result = normalizeScoreboard(json, "taca", newResolver(), type);
+  if (!result.ok) throw new Error(result.error);
+  return result.data;
+}
+
+describe("rounds of a cup from the event's season.slug", () => {
+  // Taça de Portugal: the windows of the late rounds overlap, so dates cannot place a match.
+  const overlapping = [
+    entry("Quarterfinals", 1, "2026-12-26T00:00Z", "2027-07-01T00:00Z"),
+    entry("Semifinals", 2, "2026-12-27T00:00Z", "2027-07-01T00:00Z"),
+    entry("Final", 3, "2026-12-28T00:00Z", "2027-07-01T00:00Z"),
+  ];
+
+  it("assigns each match to the phase of its slug, whatever the dates say", () => {
+    const board = cupBoard("list", overlapping, [
+      cupEvent("1", "2027-01-10T20:00Z", "quarterfinals"),
+      cupEvent("2", "2027-02-10T20:00Z", "semifinals"),
+      cupEvent("3", "2027-05-30T20:00Z", "final"),
+    ]);
+    const { phases } = cupBoardData(board);
+    expect(phases.map((p) => [p.round, p.matches.map((m) => m.id)])).toEqual([
+      ["quarter-final", ["espn-1"]],
+      ["semi-final", ["espn-2"]],
+      ["final", ["espn-3"]],
+    ]);
+  });
+
+  it("falls back to the date window for an event with no slug", () => {
+    const board = cupBoard(
+      "list",
+      [entry("Final", 1, "2026-12-28T00:00Z", "2027-07-01T00:00Z")],
+      [cupEvent("1", "2027-05-30T20:00Z"), cupEvent("2", "2026-11-01T20:00Z")],
+    );
+    const { phases } = cupBoardData(board);
+    expect(phases[0]?.matches.map((m) => m.id)).toEqual(["espn-1"]);
+  });
+
+  it("sets each match's round to the provider's name, in the snapshot's field order", () => {
+    const board = cupBoard("list", overlapping, [
+      cupEvent("1", "2027-01-10T20:00Z", "quarterfinals"),
+    ]);
+    const { matches, phases } = cupBoardData(board);
+    expect(matches[0]?.round).toBe("Quarterfinals");
+    expect(Object.keys(matches[0] ?? {}).slice(0, 3)).toEqual(["id", "competitionId", "round"]);
+    expect(phases[0]?.matches[0]).toBe(matches[0]);
+  });
+
+  it("gives a league match no round and no phases", () => {
+    const board = cupBoard("day", undefined, [
+      cupEvent("1", "2026-11-10T20:00Z", "regular-season"),
+    ]);
+    const { matches, phases } = cupBoardData(board, "league");
+    expect(phases).toEqual([]);
+    expect(matches[0]?.round).toBeUndefined();
+  });
+
+  it("puts a league-phase match in no knockout phase, with its table phase's name as round", () => {
+    const board = cupBoard(
+      "list",
+      [
+        entry("League Phase", 1, "2026-09-01T00:00Z", "2027-02-01T00:00Z"),
+        entry("Final", 2, "2026-12-28T00:00Z", "2027-07-01T00:00Z"),
+      ],
+      [cupEvent("1", "2026-11-10T20:00Z", "league-phase")],
+    );
+    const { matches, phases } = cupBoardData(board);
+    expect(phases.map((p) => p.matches.length)).toEqual([0, 0]);
+    expect(matches[0]?.round).toBe("League Phase");
+  });
+});
+
+describe("a supercup", () => {
+  it("with calendarType day has one Final phase holding every match", () => {
+    const board = cupBoard("day", undefined, [
+      cupEvent("1", "2026-08-09T15:00Z", "2026-english-fa-community-shield"),
+    ]);
+    const { phases, matches } = cupBoardData(board);
+    expect(phases).toHaveLength(1);
+    expect(phases[0]).toMatchObject({ order: 1, name: "Final", kind: "ties", round: "final" });
+    expect(phases[0]?.matches.map((m) => m.id)).toEqual(["espn-1"]);
+    expect(matches[0]?.round).toBe("Final");
+  });
+
+  it("with one edition entry in its calendar is the final, named Final", () => {
+    const board = cupBoard(
+      "list",
+      [entry("2026 Italian Supercoppa", 1, "2026-12-01T00:00Z", "2027-01-31T00:00Z")],
+      [cupEvent("1", "2027-01-05T20:00Z", "2026-italian-supercoppa")],
+    );
+    const { phases, matches } = cupBoardData(board);
+    expect(phases[0]).toMatchObject({ name: "Final", round: "final", kind: "ties" });
+    expect(phases[0]?.matches).toHaveLength(1);
+    expect(matches[0]?.round).toBe("Final");
   });
 });

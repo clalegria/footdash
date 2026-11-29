@@ -58,14 +58,23 @@ const matchSchema = z.object({
   highlight: z.object({ url: z.string(), title: z.string(), channel: z.string() }).optional(),
 });
 
-const phaseSchema = z.object({
-  competitionId: z.string(),
-  order: z.number(),
-  name: z.string(),
-  kind: z.enum(["table", "ties"]),
-  stage: z.enum(["playoff", "round-of-16", "quarter-final", "semi-final", "final"]).optional(),
-  matches: z.array(matchSchema),
-});
+// A snapshot written before round ids has the round as `stage` ("quarter-final"): same ids, so
+// it becomes `round`. Field order is the order the run writes them in.
+const phaseSchema = z.preprocess(
+  (value) => {
+    if (typeof value !== "object" || value === null || !("stage" in value)) return value;
+    const { stage, ...rest } = value as Record<string, unknown>;
+    return "round" in rest ? rest : { ...rest, round: stage };
+  },
+  z.object({
+    competitionId: z.string(),
+    order: z.number(),
+    name: z.string(),
+    kind: z.enum(["table", "ties"]),
+    round: z.string().optional(),
+    matches: z.array(matchSchema),
+  }),
+);
 
 const standingRowSchema = z.object({
   competitionId: z.string(),
@@ -109,6 +118,8 @@ export const snapshotSchema = z.object({
       flag: z.string().optional(),
       cutLines: z.array(z.number()),
       defaultView: z.enum(["main", "secondary", "national"]),
+      rounds: z.array(z.object({ id: z.string(), name: z.string() })).optional(),
+      hostId: z.string().optional(),
     }),
   ),
   teams: z.array(

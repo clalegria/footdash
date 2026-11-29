@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { MAX_MONTHS, monthOf, monthsToFetch } from "./months.js";
+import { cupMonths, MAX_MONTHS, monthOf, monthsToFetch } from "./months.js";
 
 describe("monthOf", () => {
   it("is the UTC year and month", () => {
@@ -53,5 +53,19 @@ describe("monthsToFetch", () => {
   it("falls back to the last window month when the season starts after the window", () => {
     const now = new Date("2026-05-20T12:00:00Z");
     expect(monthsToFetch(seasonStart, now, 7)).toEqual(["202605"]);
+  });
+});
+
+describe("cupMonths", () => {
+  const seasonStart = "2026-07-01T04:00Z";
+  const now = new Date("2026-11-22T12:00:00Z");
+
+  it("is only the window's months once the cup has phases", () => {
+    expect(cupMonths(seasonStart, now, 14, 14, false)).toEqual(["202611", "202612"]);
+  });
+
+  it("is every month from the season start while the cup has no phases", () => {
+    expect(cupMonths(seasonStart, now, 14, 14, true)).toEqual(monthsToFetch(seasonStart, now, 14));
+    expect(cupMonths(seasonStart, now, 14, 14, true)[0]).toBe("202607");
   });
 });

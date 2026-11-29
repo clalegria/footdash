@@ -3,7 +3,7 @@
  * (`?dates=YYYYMM`), and the "form" column needs the last five results, so we go
  * back to the start of the season. Pure: "now" is always passed in.
  */
-import { monthsCovering } from "../probe/window.js";
+import { monthsCovering, windowAround } from "../probe/window.js";
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 
@@ -25,4 +25,20 @@ export function monthsToFetch(seasonStartUtc: string, now: Date, futureDays: num
   // A season that starts after the end of the window: just the last month.
   if (months.length === 0) return [monthOf(end)];
   return months.slice(-MAX_MONTHS);
+}
+
+/**
+ * The months a Tier C cup fetches (no form to compute): the window's months, or, while the
+ * snapshot has no phases for it yet (`fullHistory`), every month from the season's start
+ * so its earlier rounds are found. Once it has phases the carried-over matches cover those.
+ */
+export function cupMonths(
+  seasonStartUtc: string,
+  now: Date,
+  pastDays: number,
+  futureDays: number,
+  fullHistory: boolean,
+): string[] {
+  if (fullHistory) return monthsToFetch(seasonStartUtc, now, futureDays);
+  return monthsCovering(windowAround(now, pastDays, futureDays));
 }

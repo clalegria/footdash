@@ -2,8 +2,9 @@ import { describe, expect, it } from "vitest";
 import type { Competition, Match, Phase } from "../model.js";
 import {
   effectiveRoundTiers,
+  groupOfferedCompetitions,
   offeredCompetitions,
-  offeredStages,
+  offeredRounds,
   parseRoundTiers,
   roundMatches,
   roundTierOf,
@@ -44,9 +45,9 @@ function match(id: string): Match {
   };
 }
 
-function phase(competitionId: string, stage: Phase["stage"], matches: Match[]): Phase {
+function phase(competitionId: string, round: Phase["round"], matches: Match[]): Phase {
   const base: Phase = { competitionId, order: 1, name: "Phase", kind: "ties", matches };
-  return stage === undefined ? base : { ...base, stage };
+  return round === undefined ? base : { ...base, round };
 }
 
 describe("parseRoundTiers", () => {
@@ -61,13 +62,13 @@ describe("parseRoundTiers", () => {
     expect(parseRoundTiers('{"libertadores":{}}')).toEqual({ libertadores: {} });
   });
 
-  it("drops unknown stages, bad tiers and non-object entries", () => {
+  it("keeps any round id with a valid tier, drops bad tiers and non-object entries", () => {
     const raw = JSON.stringify({
       a: { final: "main", "third-place": "main", playoff: "none", "round-of-16": 3 },
       b: "x",
       c: ["final"],
     });
-    expect(parseRoundTiers(raw)).toEqual({ a: { final: "main" } });
+    expect(parseRoundTiers(raw)).toEqual({ a: { final: "main", "third-place": "main" } });
   });
 
   it("gives null for nothing, broken JSON and non-objects", () => {
@@ -131,7 +132,7 @@ describe("roundMatches", () => {
   ];
   const tiers = { libertadores: { final: "main" as const, "semi-final": "secondary" as const } };
 
-  it("collects match ids by the tier of their phase's stage, per competition", () => {
+  it("collects match ids by the tier of their phase's round, per competition", () => {
     const result = roundMatches(phases, tiers);
     expect([...result.main]).toEqual(["final"]);
     expect([...result.secondary]).toEqual(["semi1", "semi2"]);
@@ -144,19 +145,44 @@ describe("roundMatches", () => {
   });
 });
 
-describe("offeredStages and offeredCompetitions", () => {
+describe("offeredRounds and offeredCompetitions", () => {
   const phases = [
     phase("libertadores", "semi-final", []),
     phase("libertadores", "round-of-16", []),
     phase("libertadores", undefined, []),
   ];
 
-  it("lists stages from the phases and the defaults, in playing order, once", () => {
+  it("lists the competition's rounds in their order, then extras, shared ones in playing order", () => {
     const lib = competition("libertadores", "cup", "A", { final: "main", "semi-final": "main" });
-    expect(offeredStages(lib, phases)).toEqual(["round-of-16", "semi-final", "final"]);
+    expect(offeredRounds(lib, phases).map((r) => r.id)).toEqual([
+      "round-of-16",
+      "semi-final",
+      "final",
+    ]);
   });
 
-  it("offers cups and tournaments of tier A to C with a stage, in snapshot order", () => {
+  it("uses rounds as given, and adds a phase round it leaves out", () => {
+    const cup: Competition = {
+      ...competition("taca", "cup", "A"),
+      rounds: [
+        { id: "first-round", name: "First Round" },
+        { id: "final", name: "Final" },
+      ],
+    };
+    const result = offeredRounds(cup, [phase("taca", "semi-final", [])]);
+    expect(result.map((r) => r.id)).toEqual(["first-round", "final", "semi-final"]);
+  });
+
+  it("names an extra round from its phase, or the shared name, once", () => {
+    const lib = competition("lib", "cup", "A", { final: "main" });
+    const named = { ...phase("lib", "final", []), name: "The Final" };
+    expect(offeredRounds(lib, [named])).toEqual([{ id: "final", name: "Final" }]);
+    expect(offeredRounds(competition("lib", "cup", "A"), [named])).toEqual([
+      { id: "final", name: "The Final" },
+    ]);
+  });
+
+  it("offers cups and tournaments of tier A to C with a round, in snapshot order", () => {
     const competitions = [
       competition("premier-league", "league", "A", { final: "main" }),
       competition("libertadores", "cup", "A"),
@@ -168,5 +194,36 @@ describe("offeredStages and offeredCompetitions", () => {
       "libertadores",
       "world-cup",
     ]);
+  });
+});
+
+describe("groupOfferedCompetitions", () => {
+  function flagged(c: Competition, flag: string, hostId?: string): Competition {
+    const base = { ...c, flag };
+    return hostId === undefined ? base : { ...base, hostId };
+  }
+  const all = [
+    flagged(competition("liga", "league", "A"), "pt"),
+    flagged(competition("premier", "league", "A"), "gb-eng"),
+    flagged(competition("other-league", "league", "B"), "de"),
+    flagged(competition("libertadores", "cup", "A"), "conmebol"),
+    flagged(competition("taca", "cup", "A"), "pt", "liga"),
+    flagged(competition("fa-cup", "cup", "A"), "gb-eng", "premier"),
+    flagged(competition("ucl", "cup", "A"), "eu-ucl"),
+    flagged(competition("world-cup", "tournament", "A"), "world"),
+  ];
+  const offered = all.filter((c) => c.type !== "league");
+
+  it("puts UEFA first, then host countries in league order, then CONMEBOL, then the rest", () => {
+    const groups = groupOfferedCompetitions(offered, all);
+    expect(groups.map((g) => g.key)).toEqual(["uefa", "liga", "premier", "conmebol", "other"]);
+    expect(groups[1]?.flag).toBe("pt");
+    expect(groups[1]?.competitions.map((c) => c.id)).toEqual(["taca"]);
+    expect(groups[4]?.competitions.map((c) => c.id)).toEqual(["world-cup"]);
+  });
+
+  it("leaves out empty groups", () => {
+    const groups = groupOfferedCompetitions([offered[0] as Competition], all);
+    expect(groups.map((g) => g.key)).toEqual(["conmebol"]);
   });
 });

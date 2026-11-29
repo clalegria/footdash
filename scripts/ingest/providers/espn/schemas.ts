@@ -53,6 +53,8 @@ const eventSchema = z.object({
   id: z.string(),
   /** "2026-11-01T15:30Z": no seconds. */
   date: z.string(),
+  /** The round the match belongs to: "quarterfinals", "4th-round", or an edition name for a one-match supercup. */
+  season: z.object({ slug: z.string().optional() }).optional(),
   status: z.object({
     type: z.object({ name: z.string(), state: z.string(), completed: z.boolean() }),
   }),

@@ -27,7 +27,11 @@ Node scripts (run with `tsx`) that fetch providers and write the snapshot the UI
   and aliases in `config/teams.yaml`; others get a slug from the normalized name. Log every
   unresolved or ambiguous name to `docs/unmatched-teams.md`; never fuzzy-match silently.
 - **Form is computed from matches** (`form.ts`), so ESPN is fetched month by month from the
-  season start; never read a provider's `form` field.
+  season start; never read a provider's `form` field. A Tier C cup has no table or form: no
+  standings or leaders, and once it has phases only the window's months (`cupMonths`); earlier
+  rounds carry over from the previous snapshot within the same season label (`carryOverPhases`).
+- **Rounds**: a match's round is its event's `season.slug`, not its date (`roundIdOf`); a
+  round id (`quarter-final`, `4th-round`) is the key of config `rounds:` and of settings.
 - **TV** (`tv.ts`, run on every match of the snapshot, carried-over ones too): PT is
   `tv-overrides.yaml` (confirmed) → `broadcasters-pt.yaml` (likely) → none; UK/ES/US is the
   provider's own listing (confirmed; ESPN's are US-only) → `broadcasters-abroad.yaml` (likely).

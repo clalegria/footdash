@@ -3,6 +3,7 @@
  * network, no clock. Every ESPN quirk lives in this folder (docs/sources.md).
  */
 import type {
+  Competition,
   CompetitionLeaders,
   Goal,
   Leader,
@@ -264,35 +265,74 @@ function normalizeEvent(
 const TABLE_PHASE = /group|league/i;
 
 /**
- * The stage of a knockout phase from ESPN's label ("Knockout Round Playoffs", "Rd of 16",
- * "Quarterfinals", "Semifinals", "Final"). Libertadores' "First/Second/Third Stage" are
- * qualifying rounds and have none.
+ * The round id of an ESPN calendar label ("Rd of 16", "Quarterfinals") or an event's
+ * `season.slug` ("round-of-16", "quarterfinals"): both give the same id. The five rounds
+ * every cup shares get the model's ids; any other round keeps its own kebab-case name
+ * ("first-round", "4th-round", "round-of-32", "first-stage"). A name starting with a year
+ * is a one-match supercup's edition ("2026 Italian Supercoppa"): its match is the final.
  */
-function stageOf(label: string): Phase["stage"] {
-  if (/^knockout round playoffs$/i.test(label)) return "playoff";
-  if (/^(rd|round) of 16$/i.test(label)) return "round-of-16";
-  if (/^quarter/i.test(label)) return "quarter-final";
-  if (/^semi/i.test(label)) return "semi-final";
-  if (/^final$/i.test(label)) return "final";
-  return undefined;
+export function roundIdOf(text: string): string {
+  const kebab = text
+    .trim()
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "")
+    .replace(/^rd-of-/, "round-of-");
+  if (/^\d{4}(-|$)/.test(kebab)) return "final";
+  if (kebab === "knockout-round-playoffs") return "playoff";
+  if (kebab === "quarterfinals") return "quarter-final";
+  if (kebab === "semifinals") return "semi-final";
+  return kebab;
+}
+
+/** The round's name as ESPN writes it; an edition name becomes "Final". */
+function roundNameOf(label: string): string {
+  return roundIdOf(label) === "final" ? "Final" : label;
+}
+
+/** A match with its round name, keeping the field order the snapshot schema writes. */
+function withRound(match: Match, name: string): Match {
+  const { id, competitionId, ...rest } = match;
+  return { id, competitionId, round: name, ...rest };
 }
 
 /**
- * The phases of a competition from `leagues[0].calendar`, each knockout phase holding
- * the matches whose kickoff falls in [startDate, endDate). Domestic leagues have another
- * calendarType and no phases. A table phase never holds matches.
+ * The phases of a cup or tournament from `leagues[0].calendar`, each knockout phase holding
+ * its matches, and the matches with their round name. A match goes to the phase whose round
+ * id equals its event's season.slug: the Taça de Portugal's calendar windows overlap, so
+ * dates cannot tell the rounds apart. Only a match with no slug (or one the calendar does
+ * not know) falls back to the phase whose [startDate, endDate) holds its kickoff. A cup
+ * whose calendar is not a list (a one-match supercup, calendarType "day") has a single
+ * "Final" phase with every match. Leagues have no phases. A table phase never holds matches.
  */
 function buildPhases(
   calendarType: string | undefined,
   calendar: unknown[] | undefined,
   competitionId: string,
+  competitionType: Competition["type"],
   matches: Match[],
-): Parsed<Phase[]> {
-  if (calendarType !== "list" || calendar === undefined) return { ok: true, data: [] };
+  slugs: Map<string, string>,
+): Parsed<{ phases: Phase[]; matches: Match[] }> {
+  if (calendarType !== "list" || calendar === undefined) {
+    if (competitionType === "league") return { ok: true, data: { phases: [], matches } };
+    const finalMatches = matches.map((match) => withRound(match, "Final"));
+    const phase: Phase = {
+      competitionId,
+      order: 1,
+      name: "Final",
+      kind: "ties",
+      round: "final",
+      matches: finalMatches,
+    };
+    return { ok: true, data: { phases: [phase], matches: finalMatches } };
+  }
   const parsed = calendarSchema.safeParse(calendar);
   if (!parsed.success) return { ok: false, error: `calendar: ${describeZodError(parsed.error)}` };
 
+  type Window = { phase: Phase; start: number; end: number };
   const phases: Phase[] = [];
+  const windows: Window[] = [];
+  const tableNames = new Map<string, string>();
   for (const entry of parsed.data[0]?.entries ?? []) {
     const order = Number.parseInt(entry.value, 10);
     const start = Date.parse(entry.startDate);
@@ -300,25 +340,46 @@ function buildPhases(
     if (Number.isNaN(order) || Number.isNaN(start) || Number.isNaN(end)) {
       return { ok: false, error: `calendar: bad phase "${entry.label}"` };
     }
-    const kind = TABLE_PHASE.test(entry.label) ? "table" : "ties";
-    const inPhase =
-      kind === "ties"
-        ? matches.filter((match) => {
-            const kickoff = Date.parse(match.kickoffUtc);
-            return kickoff >= start && kickoff < end;
-          })
-        : [];
-    const stage = stageOf(entry.label);
-    phases.push({
-      competitionId,
-      order,
-      name: entry.label,
-      kind,
-      ...(stage === undefined ? {} : { stage }),
-      matches: inPhase,
-    });
+    if (TABLE_PHASE.test(entry.label)) {
+      tableNames.set(roundIdOf(entry.label), entry.label);
+      phases.push({ competitionId, order, name: entry.label, kind: "table", matches: [] });
+    } else {
+      const phase: Phase = {
+        competitionId,
+        order,
+        name: roundNameOf(entry.label),
+        kind: "ties",
+        round: roundIdOf(entry.label),
+        matches: [],
+      };
+      phases.push(phase);
+      windows.push({ phase, start, end });
+    }
   }
-  return { ok: true, data: phases };
+
+  const rounded: Match[] = [];
+  for (const match of matches) {
+    const slug = slugs.get(match.id);
+    const id = slug === undefined ? undefined : roundIdOf(slug);
+    let target: Phase | undefined = windows.find((w) => w.phase.round === id)?.phase;
+    const tableName = id === undefined ? undefined : tableNames.get(id);
+    if (target === undefined && tableName !== undefined) {
+      rounded.push(withRound(match, tableName));
+      continue;
+    }
+    if (target === undefined) {
+      const kickoff = Date.parse(match.kickoffUtc);
+      target = windows.find((w) => kickoff >= w.start && kickoff < w.end)?.phase;
+    }
+    if (target === undefined) {
+      rounded.push(match);
+      continue;
+    }
+    const withName = withRound(match, target.name);
+    target.matches.push(withName);
+    rounded.push(withName);
+  }
+  return { ok: true, data: { phases, matches: rounded } };
 }
 
 /** One month of the scoreboard: its matches, the teams in them, and the season's start and label. */
@@ -326,6 +387,8 @@ export function normalizeScoreboard(
   json: unknown,
   competitionId: string,
   resolver: TeamResolver,
+  /** A cup's matches get a round and phases even when ESPN's calendar is not a list. */
+  competitionType: Competition["type"] = "league",
 ): Parsed<ScoreboardData> {
   const parsed = scoreboardSchema.safeParse(json);
   if (!parsed.success) {
@@ -338,17 +401,27 @@ export function normalizeScoreboard(
     return { ok: false, error: `scoreboard: bad season start "${league.season.startDate}"` };
   }
 
-  const matches: Match[] = [];
+  let matches: Match[] = [];
   const teams: Team[] = [];
+  const slugs = new Map<string, string>();
   for (const event of parsed.data.events) {
     const result = normalizeEvent(event, competitionId, resolver);
     if (!result.ok) return { ok: false, error: `scoreboard: ${result.error}` };
     matches.push(result.data.match);
     teams.push(...result.data.teams);
+    if (event.season?.slug !== undefined) slugs.set(result.data.match.id, event.season.slug);
   }
 
-  const phases = buildPhases(league.calendarType, league.calendar, competitionId, matches);
+  const phases = buildPhases(
+    league.calendarType,
+    league.calendar,
+    competitionId,
+    competitionType,
+    matches,
+    slugs,
+  );
   if (!phases.ok) return { ok: false, error: `scoreboard: ${phases.error}` };
+  matches = phases.data.matches;
 
   return {
     ok: true,
@@ -356,7 +429,7 @@ export function normalizeScoreboard(
       seasonStartUtc,
       season: seasonLabel(league.season.displayName, league.season.type?.abbreviation),
       matches,
-      phases: phases.data,
+      phases: phases.data.phases,
       teams: uniqueTeams(teams),
     },
   };

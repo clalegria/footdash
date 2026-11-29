@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { Flag, hasFlag } from "../components/Flag.js";
 import { Footer } from "../components/Footer.js";
@@ -18,14 +18,16 @@ import {
 import {
   clearRoundTiers,
   effectiveRoundTiers,
+  groupOfferedCompetitions,
   offeredCompetitions,
-  offeredStages,
+  offeredRounds,
   type RoundTiers,
   readRoundTiers,
   roundTierOf,
   saveRoundTiers,
   setRoundTier,
 } from "../lib/roundTiers.js";
+import { SETTINGS_TABS, settingsSearch } from "../lib/settingsTabs.js";
 import { loadSnapshot } from "../lib/snapshot.js";
 import {
   clearTeamTiers,
@@ -39,10 +41,13 @@ import {
   type Tier,
   tierOf,
 } from "../lib/teamTiers.js";
-import type { KnockoutStage, RoundTier, Snapshot, Team } from "../model.js";
+import type { Competition, RoundId, RoundTier, Snapshot, Team } from "../model.js";
 
-/** Settings: a list of sections: display (zoom, columns, days) and which cup rounds and which teams are main and secondary. */
-export const Route = createFileRoute("/settings")({ component: Settings });
+/** `/settings?tab=teams`: tabs for display (zoom, columns, days), which teams and which cup rounds are main and secondary. */
+export const Route = createFileRoute("/settings")({
+  validateSearch: settingsSearch,
+  component: Settings,
+});
 
 type LoadState =
   | { status: "loading" }
@@ -51,6 +56,8 @@ type LoadState =
 
 function Settings() {
   const { t } = useLang();
+  const { tab } = Route.useSearch();
+  const current = tab ?? "display";
   const [state, setState] = useState<LoadState>({ status: "loading" });
 
   useEffect(() => {
@@ -75,16 +82,33 @@ function Settings() {
         <div className="settings-top">
           <h1>{t.settings}</h1>
         </div>
-        <DisplaySection />
-        {state.status === "loading" ? <p>{t.loading}</p> : null}
-        {state.status === "failed" ? (
+        <nav className="about-tabs" aria-label={t.settingsTabsLabel}>
+          {SETTINGS_TABS.map((one) => (
+            <Link
+              key={one}
+              to="/settings"
+              search={{ tab: one }}
+              className="about-tab"
+              aria-current={one === current ? "page" : undefined}
+            >
+              {t.settingsTabs[one]}
+            </Link>
+          ))}
+        </nav>
+        {current === "display" ? <DisplaySection /> : null}
+        {current !== "display" && state.status === "loading" ? <p>{t.loading}</p> : null}
+        {current !== "display" && state.status === "failed" ? (
           <>
             <p>{t.loadFailed}</p>
             <p className="hint">{t.loadFailedHint}</p>
           </>
         ) : null}
-        {state.status === "ready" ? <RoundsSection snapshot={state.snapshot} /> : null}
-        {state.status === "ready" ? <TeamsSection snapshot={state.snapshot} /> : null}
+        {current === "teams" && state.status === "ready" ? (
+          <TeamsSection snapshot={state.snapshot} />
+        ) : null}
+        {current === "rounds" && state.status === "ready" ? (
+          <RoundsSection snapshot={state.snapshot} />
+        ) : null}
       </main>
       <Footer />
     </div>
@@ -302,6 +326,56 @@ function TeamRow({
   );
 }
 
+/** none, then secondary, then main, then none again. */
+function nextRoundTier(tier: RoundTier | "none"): RoundTier | "none" {
+  if (tier === "none") return "secondary";
+  if (tier === "secondary") return "main";
+  return "none";
+}
+
+/** One competition's line: its name, then a chip per round that cycles none, secondary, main. */
+function CompetitionRounds({
+  competition,
+  snapshot,
+  tiers,
+  onChoose,
+}: {
+  competition: Competition;
+  snapshot: Snapshot;
+  tiers: RoundTiers;
+  onChoose: (competitionId: string, roundId: RoundId, tier: RoundTier | "none") => void;
+}) {
+  const { t } = useLang();
+  const tierText: Record<RoundTier | "none", string> = {
+    main: t.tierMain,
+    secondary: t.tierSecondary,
+    none: t.tierNone,
+  };
+  return (
+    <li className="round-line">
+      <span className="round-comp">{competition.name}</span>
+      <span className="round-chips">
+        {offeredRounds(competition, snapshot.phases).map((round) => {
+          const tier = roundTierOf(tiers, competition.id, round.id);
+          const name = t.phaseName[round.name] ?? round.name;
+          return (
+            <button
+              key={round.id}
+              type="button"
+              className={`round-chip ${tier}`}
+              aria-label={t.roundChip(competition.name, name, tierText[tier])}
+              aria-pressed={tier !== "none"}
+              onClick={() => onChoose(competition.id, round.id, nextRoundTier(tier))}
+            >
+              {name}
+            </button>
+          );
+        })}
+      </span>
+    </li>
+  );
+}
+
 /** Per cup: which knockout rounds count as main or secondary matches whoever plays. */
 function RoundsSection({ snapshot }: { snapshot: Snapshot }) {
   const { t } = useLang();
@@ -309,8 +383,8 @@ function RoundsSection({ snapshot }: { snapshot: Snapshot }) {
     effectiveRoundTiers(readRoundTiers(), snapshot.competitions),
   );
 
-  function choose(competitionId: string, stage: KnockoutStage, tier: RoundTier | "none") {
-    const next = setRoundTier(tiers, competitionId, stage, tier);
+  function choose(competitionId: string, roundId: RoundId, tier: RoundTier | "none") {
+    const next = setRoundTier(tiers, competitionId, roundId, tier);
     setTiers(next);
     saveRoundTiers(next);
   }
@@ -324,6 +398,7 @@ function RoundsSection({ snapshot }: { snapshot: Snapshot }) {
   if (competitions.length === 0) {
     return null;
   }
+  const groups = groupOfferedCompetitions(competitions, snapshot.competitions);
 
   return (
     <section className="settings-section" aria-labelledby="rounds-heading">
@@ -334,28 +409,39 @@ function RoundsSection({ snapshot }: { snapshot: Snapshot }) {
         </button>
       </div>
       <p className="hint">{t.roundsHint}</p>
-      {competitions.map((competition) => (
-        <div className="team-group" key={competition.id}>
-          <h3>
-            {hasFlag(competition.flag) ? (
-              <Flag code={competition.flag} title={competition.name} />
-            ) : null}
-            {competition.name}
-          </h3>
-          <ul>
-            {offeredStages(competition, snapshot.phases).map((stage) => (
-              <li className="team-row" key={stage}>
-                <span className="team-name">{t.stageNames[stage]}</span>
-                <TierPicker
-                  label={t.roundGroup(`${competition.name} ${t.stageNames[stage]}`)}
-                  tier={roundTierOf(tiers, competition.id, stage)}
-                  onChoose={(tier) => choose(competition.id, stage, tier)}
+      <p className="hint">{t.roundsLegend}</p>
+      {groups.map((group) => {
+        const flag = group.flag;
+        const country = flag === undefined ? undefined : t.countryName[flag];
+        return (
+          <div className="team-group" key={group.key}>
+            <h3>
+              {group.kind === "uefa" ? t.groupUefa : null}
+              {group.kind === "conmebol" ? t.groupConmebol : null}
+              {group.kind === "other" ? t.groupOther : null}
+              {group.kind === "host" ? (
+                <>
+                  {flag !== undefined && hasFlag(flag) ? (
+                    <Flag code={flag} title={country ?? flag} />
+                  ) : null}
+                  {country ?? flag}
+                </>
+              ) : null}
+            </h3>
+            <ul>
+              {group.competitions.map((competition) => (
+                <CompetitionRounds
+                  key={competition.id}
+                  competition={competition}
+                  snapshot={snapshot}
+                  tiers={tiers}
+                  onChoose={choose}
                 />
-              </li>
-            ))}
-          </ul>
-        </div>
-      ))}
+              ))}
+            </ul>
+          </div>
+        );
+      })}
     </section>
   );
 }

@@ -373,3 +373,36 @@ describe("swapInOrder", () => {
     expect(swapInOrder(all, "premier-league", "gone")).toEqual(all.map((c) => c.id));
   });
 });
+
+describe("a cup hosted by a league", () => {
+  const faCup: Competition = {
+    ...competition("fa-cup", "A", "main"),
+    type: "cup",
+    hostId: "premier-league",
+  };
+  const all = [premier, faCup, eredivisie];
+
+  it("is no column, mini card or overflow", () => {
+    const split = splitForView(all, {}, "main", 7);
+    expect(split.full.map((c) => c.id)).toEqual(["premier-league"]);
+    const secondary = splitForView(all, {}, "secondary", 7);
+    expect(secondary.full).toEqual([]);
+    expect(secondary.minis.map((c) => c.id)).toEqual(["eredivisie"]);
+  });
+
+  it("is not counted in main nor ordered", () => {
+    expect(mainCount(all, {})).toBe(1);
+    expect(orderCompetitions(all, ["fa-cup"]).map((c) => c.id)).toEqual([
+      "premier-league",
+      "eredivisie",
+    ]);
+  });
+
+  it("follows its host's view in the calendar", () => {
+    const m = match("m1", "fa-cup", "x", "y");
+    expect(calendarMatches([m], all, {}, [], null).map((x) => x.id)).toEqual(["m1"]);
+    expect(
+      calendarMatches([m], all, { "premier-league": "secondary" }, [], null).map((x) => x.id),
+    ).toEqual([]);
+  });
+});

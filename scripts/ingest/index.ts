@@ -1,5 +1,5 @@
 /**
- * `pnpm ingest`: fetches the Tier A and B competitions from ESPN and writes
+ * `pnpm ingest`: fetches the Tier A, B and C competitions from ESPN and writes
  * public/data/dashboard.json (the Snapshot in src/model.ts).
  *
  * Modes (args.ts): no flags = full fetch; `--local` = no network, re-apply config to the
@@ -34,7 +34,7 @@ import {
   loadTvOverrides,
 } from "../lib/config.js";
 import { type OnlyKind, parseArgs, unknownIds } from "./args.js";
-import { buildCompetitionData, type Windows } from "./build.js";
+import { buildCompetitionData, hostOf, type Windows } from "./build.js";
 import { applyFetchedGoals, planGoalDetails } from "./goals.js";
 import { type HighlightStore, mergeHighlights, parseHighlightStore } from "./highlightStore.js";
 import type { HighlightReport } from "./highlights.js";
@@ -181,13 +181,38 @@ async function fetchOne(
   futureDays: number,
   windows: Windows,
   resolver: TeamResolver,
+  allConfigs: CompetitionConfig[],
 ): Promise<CompetitionResult> {
   console.log(`fetching ${config.id} (${config.providers.espn ?? "no slug"})`);
   try {
-    const fetched = await fetchEspnCompetition(config, now, futureDays, resolver);
-    if (!fetched.ok) return { kind: "failed", competitionId: config.id, error: fetched.error };
+    // A Tier C cup goes back as far as either window does.
+    const pastDays = Math.max(windows.week.past, windows.active.past);
     const previousPhases = previous?.phases.filter((p) => p.competitionId === config.id) ?? [];
-    const data = buildCompetitionData(config, fetched.data, now, windows, previousPhases);
+    // A cup with no phases yet needs its whole season once; after that the window is enough.
+    const fullHistory = previousPhases.length === 0;
+    const fetched = await fetchEspnCompetition(
+      config,
+      now,
+      pastDays,
+      futureDays,
+      resolver,
+      fullHistory,
+    );
+    if (!fetched.ok) return { kind: "failed", competitionId: config.id, error: fetched.error };
+    const previousCompetition = previous?.competitions.find((c) => c.id === config.id);
+    const data = buildCompetitionData(
+      config,
+      fetched.data,
+      now,
+      windows,
+      {
+        phases: previousPhases,
+        rounds: previousCompetition?.rounds,
+        season: previousCompetition?.season,
+        teams: previous?.teams,
+      },
+      hostOf(config, allConfigs),
+    );
     if (config.providers.espn !== undefined) {
       data.matches = await addGoalDetails(config.providers.espn, config.id, data.matches, previous);
     }
@@ -259,15 +284,15 @@ async function main(): Promise<void> {
   // Fetch far enough ahead for both windows.
   const futureDays = Math.max(windows.week.future, windows.active.future);
 
-  const competitions = competitionsFile.competitions.filter(
-    (c) => c.tier === "A" || c.tier === "B",
-  );
+  const competitions = competitionsFile.competitions.filter((c) => c.tier !== "N");
   const unknown = unknownIds(
     args.competitions ?? [],
     competitions.map((c) => c.id),
   );
   if (unknown.length > 0) {
-    return fail(`unknown competition: ${unknown.join(", ")} (not Tier A/B in competitions.yaml)`);
+    return fail(
+      `unknown competition: ${unknown.join(", ")} (not Tier A, B or C in competitions.yaml)`,
+    );
   }
 
   const tv: TvConfig = {
@@ -298,7 +323,17 @@ async function main(): Promise<void> {
     for (const config of competitions) {
       const wanted = args.competitions === null || args.competitions.includes(config.id);
       if (wanted) {
-        results.push(await fetchOne(config, previous, now, futureDays, windows, resolver));
+        results.push(
+          await fetchOne(
+            config,
+            previous,
+            now,
+            futureDays,
+            windows,
+            resolver,
+            competitionsFile.competitions,
+          ),
+        );
       } else if (previous?.competitions.some((c) => c.id === config.id)) {
         results.push({ kind: "kept", competitionId: config.id });
       }

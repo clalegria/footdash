@@ -31,8 +31,8 @@ Tiers live in `config/competitions.yaml`; this is what each tier shows.
 - DECIDED (2026-11-24): the site is public, no Cloudflare Access: the owner shares it with
   friends. `noindex` keeps it out of search engines.
 - DECIDED: `config/teams.yaml` holds the defaults, edited in GitHub's web editor (commit →
-  rebuild). The gear at the top right opens `/settings`, which overrides the main and
-  secondary teams per browser (localStorage, like the toggles); "Repor predefinições" goes
+  rebuild). The gear at the top right opens `/settings` (tabs Display, Teams, Cup rounds: `?tab=`), which overrides the main and
+  secondary teams and cup rounds per browser (localStorage, like the toggles); "Repor predefinições" goes
   back to the yaml. Syncing across devices would need a Worker + KV: not wanted for now.
 - DECIDED (2026-11-29): `/about` has four tabs (About, What's new, Known issues, Submit bug: `?tab=`), its prose in PT and EN following the language toggle (the PT marked as AI-translated); every page ends in one footer row with the credit line and links to `/about` and `/about?tab=submit-bug` (the dashboard's also says when the data was checked). Bug reports go to a Google Form (`src/lib/bugReport.ts`).
 

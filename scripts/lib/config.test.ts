@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
   competitionSchema,
+  cupProblems,
   loadBroadcastersAbroad,
   loadBroadcastersPt,
   loadCompetitions,
@@ -37,15 +38,43 @@ describe("config files", () => {
     expect(rounds("liga-portugal")).toBeUndefined();
   });
 
-  it("a misspelt rounds key or value fails", () => {
+  it("rounds take any round id, but a value other than main or secondary fails", () => {
     const base = { id: "x", name: "X", code: "X", tier: "A", type: "cup", providers: {} };
     expect(competitionSchema.safeParse({ ...base, rounds: { final: "main" } }).success).toBe(true);
-    expect(competitionSchema.safeParse({ ...base, rounds: { quarterfinal: "main" } }).success).toBe(
-      false,
+    expect(competitionSchema.safeParse({ ...base, rounds: { "4th-round": "main" } }).success).toBe(
+      true,
     );
     expect(competitionSchema.safeParse({ ...base, rounds: { final: "primary" } }).success).toBe(
       false,
     );
+  });
+
+  it("every cups entry of competitions.yaml is a cup, listed by one league only", () => {
+    expect(cupProblems(loadCompetitions().competitions)).toEqual([]);
+  });
+
+  describe("cupProblems", () => {
+    const entry = (id: string, type: "league" | "cup" | "tournament", cups?: string[]) =>
+      competitionSchema.parse({
+        id,
+        name: id,
+        code: id,
+        tier: "A",
+        type,
+        providers: {},
+        ...(cups === undefined ? {} : { cups }),
+      });
+
+    it("accepts a cup listed by one league", () => {
+      expect(cupProblems([entry("l", "league", ["c"]), entry("c", "cup")])).toEqual([]);
+    });
+
+    it("rejects an unknown id, a non-cup and a cup listed twice", () => {
+      expect(cupProblems([entry("l", "league", ["nope"])])).toHaveLength(1);
+      expect(cupProblems([entry("l", "league", ["t"]), entry("t", "tournament")])).toHaveLength(1);
+      const twice = [entry("a", "league", ["c"]), entry("b", "league", ["c"]), entry("c", "cup")];
+      expect(cupProblems(twice)).toHaveLength(1);
+    });
   });
 
   it("highlight-channels.yaml has positive keep_days and max_hours_after_kickoff", () => {

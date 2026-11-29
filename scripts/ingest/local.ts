@@ -7,13 +7,13 @@
 import { isContinentalFlag } from "../../src/lib/flags.js";
 import type { Competition, Snapshot, StandingRow, Team } from "../../src/model.js";
 import type { CompetitionConfig } from "../lib/config.js";
-import { defaultViewOf, roundInterestField } from "./build.js";
+import { defaultViewOf, hostIdField, hostOf, roundInterestField } from "./build.js";
 import { applyHighlights, type HighlightReport, type HighlightsInput } from "./highlights.js";
 import { referencedTeamIds } from "./merge.js";
 import { applyTv, type TvConfig } from "./tv.js";
 
 export type ConfigOptions = {
-  /** Every competition in competitions.yaml; only Tier A and B are used. */
+  /** Every competition in competitions.yaml; Tier N is not used. */
   competitions: CompetitionConfig[];
   favourites: string[];
   follow: string[];
@@ -30,7 +30,7 @@ export type ConfigResult = {
   snapshot: Snapshot;
   /** Competition ids removed because config no longer ingests them. */
   dropped: string[];
-  /** Configured Tier A/B ids the snapshot has no data for (only with reportMissing). */
+  /** Configured Tier A/B/C ids the snapshot has no data for (only with reportMissing). */
   notInSnapshot: string[];
   /** Teams in a continental (UEFA or CONMEBOL) table that ended with no country: add them to teams.yaml `countries`. */
   teamsWithoutCountry: string[];
@@ -38,8 +38,12 @@ export type ConfigResult = {
   highlightReport: HighlightReport | null;
 };
 
-/** The competition with config's fields refreshed; season and active are data, so they stay. */
-function withConfig(old: Competition, config: CompetitionConfig): Competition {
+/** The competition with config's fields refreshed; season, active and rounds are data, so they stay. */
+function withConfig(
+  old: Competition,
+  config: CompetitionConfig,
+  host: CompetitionConfig | undefined,
+): Competition {
   return {
     id: old.id,
     name: config.name,
@@ -50,8 +54,10 @@ function withConfig(old: Competition, config: CompetitionConfig): Competition {
     code: config.code,
     ...(config.flag !== undefined ? { flag: config.flag } : {}),
     cutLines: config.cut_lines,
-    defaultView: defaultViewOf(config),
+    defaultView: defaultViewOf(config, host),
     ...roundInterestField(config),
+    ...(old.rounds === undefined ? {} : { rounds: old.rounds }),
+    ...hostIdField(host),
   };
 }
 
@@ -100,7 +106,7 @@ function continentalTeamsWithoutCountry(
 }
 
 export function applyConfig(snapshot: Snapshot, options: ConfigOptions): ConfigResult {
-  const wanted = options.competitions.filter((c) => c.tier === "A" || c.tier === "B");
+  const wanted = options.competitions.filter((c) => c.tier !== "N");
   const configById = new Map<string, CompetitionConfig>();
   for (const config of wanted) configById.set(config.id, config);
 
@@ -109,7 +115,7 @@ export function applyConfig(snapshot: Snapshot, options: ConfigOptions): ConfigR
   for (const competition of snapshot.competitions) {
     const config = configById.get(competition.id);
     if (config === undefined) dropped.push(competition.id);
-    else kept.push(withConfig(competition, config));
+    else kept.push(withConfig(competition, config, hostOf(config, options.competitions)));
   }
   // Config order is the dashboard's left-to-right order.
   const configOrder = wanted.map((c) => c.id);

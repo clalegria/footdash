@@ -15,9 +15,13 @@ https://claude.ai/artifact/5Jwv5ouwc2r1HKWSTwM1At (sample data, frozen at Sun 22
   (sticky header), so the 36-team UCL scrolls and 20-team leagues do not.
 - A league header is the competition flag (`flag` in config; `eu` = the European flag)
   and its name, with no season. A European competition has a blue-tinted header, a
-  CONMEBOL one a gold-tinted one. Its buttons: the country's cups (domestic leagues only,
-  not built yet); filter the calendar to that competition (one at a time, not
-  remembered); and a menu to swap it left/right in its view or move it between main and
+  CONMEBOL one a gold-tinted one. Its buttons: the country's cups (domestic leagues'
+  full cards only; the trophy turns the card into a cups view, "Ver tabela" turns it back,
+  not remembered): a small dropdown picks the cup (opening on the one with the match nearest
+  to now), under it the same phase bar and ties or table as Libertadores. A cup is a
+  competition with `hostId`: it never gets a column or mini card of its own, and its
+  matches in the calendar follow its league's view. Filter the calendar to that competition
+  (or to the cup shown; one at a time, not remembered); and a menu to swap it left/right in its view or move it between main and
   secondary (main keeps 1 to 8; remembered).
 - DECIDED (2026-11-23): every team row in a table (full tables and mini cards) is a button.
   Clicking it filters the calendar to that team's matches, home or away; clicking it again,
@@ -51,7 +55,7 @@ https://claude.ai/artifact/5Jwv5ouwc2r1HKWSTwM1At (sample data, frozen at Sun 22
   marker), one line per match: kick-off (not on past days), competition flag (the code when it has none), teams (a finished match as "Liverpool 4–0 Man Utd"; its tooltip reads "Liverpool 4–0 Man Utd · competition · round"), PT channel or
   ▶ highlight. Busy days scroll inside their cell. Each line is shaded by the pair of teams: main-interest
   teams strongest, secondary quieter, the rest near-grey (five levels, main v main to
-  neither); days before today list the highest level first; a three-way filter (three icon buttons in the left rail beside the calendar) shows all, main only, or main + secondary. Knockout rounds per cup are a setting (settings, "Cup rounds"; defaults in `config/competitions.yaml` `rounds:`): a round set to main counts as a main-interest match, one set to secondary as a secondary-interest match, whoever plays, and either bypasses the secondary-view rule below. Tier B dimmed. Matches of competitions in the secondary tables view are left out, unless a chosen team (main or secondary tier) plays, the match is in a main or secondary round, or the calendar is filtered to that competition. The calendar is full width.
+  neither); days before today list the highest level first; a three-way filter (three icon buttons in the left rail beside the calendar) shows all, main only, or main + secondary. Knockout rounds per cup are a setting (settings, "Cup rounds" tab: every round of every cup, one line per competition, a chip per round that cycles none, secondary, main; defaults in `config/competitions.yaml` `rounds:`): a round set to main counts as a main-interest match, one set to secondary as a secondary-interest match, whoever plays, and either bypasses the secondary-view rule below. Tier B dimmed. Matches of competitions in the secondary tables view are left out, unless a chosen team (main or secondary tier) plays, the match is in a main or secondary round, or the calendar is filtered to that competition. The calendar is full width.
 - DECIDED (2026-11-23): a small arrow in the first day's header moves the window one day
   earlier, one in the last day's header one day later; not remembered, a reload recentres
   on today. "Today", past days and the "now" marker follow the real date, not the window.

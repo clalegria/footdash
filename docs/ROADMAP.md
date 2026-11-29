@@ -7,7 +7,7 @@ deleted; git keeps the history.
    ingest cron committing `data:` snapshots. [dashboard](design/dashboard.md); mockup: claude.ai/artifact/5Jwv5ouwc2r1HKWSTwM1At
 2. **History and trends**: daily snapshots in `data/history/`, form, trend arrows,
    importance sort, goals and assists charts. [trends](design/trends.md)
-3. **Gaps**: Tier C (cups, Libertadores), Tier N (national teams,
+3. **Gaps**: Tier C (cups: [cups](design/cups.md)), Tier N (national teams,
    qualifiers); football-data.org as ESPN fallback; API-Football only for a real gap.
 4. **Cut lines**: replace the `# verify` guesses in `competitions.yaml` `cut_lines` with
    real European and relegation places per season (ESPN standings entries may carry a

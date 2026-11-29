@@ -4,9 +4,9 @@
  * is active. Pure: "now" is always passed in.
  */
 import type {
-  KnockoutStage,
   Match,
   Phase,
+  Round,
   RoundInterest,
   StandingRow,
   TablesView,
@@ -15,6 +15,7 @@ import type {
 import type { CompetitionConfig } from "../lib/config.js";
 import { isInWindow, windowAround } from "../probe/window.js";
 import { computeForm } from "./form.js";
+import { uniqueTeams } from "./teamIdentity.js";
 import type { CompetitionData, ProviderCompetition } from "./types.js";
 
 export type DayWindow = { past: number; future: number };
@@ -31,27 +32,28 @@ function matchesInWindow(matches: Match[], now: Date, days: DayWindow): Match[] 
   return matches.filter((match) => isInWindow(match.kickoffUtc, window));
 }
 
-const KNOCKOUT_STAGES: KnockoutStage[] = [
-  "playoff",
-  "round-of-16",
-  "quarter-final",
-  "semi-final",
-  "final",
-];
-
-/** Config's `rounds` as a field for Competition: `{ roundInterest }` with the stages it sets, or nothing. */
+/** Config's `rounds` as a field for Competition: `{ roundInterest }` with the rounds it sets, or nothing. */
 export function roundInterestField(config: CompetitionConfig): { roundInterest?: RoundInterest } {
   if (config.rounds === undefined) return {};
-  const roundInterest: RoundInterest = {};
-  for (const stage of KNOCKOUT_STAGES) {
-    const tier = config.rounds[stage];
-    if (tier !== undefined) roundInterest[stage] = tier;
-  }
-  return { roundInterest };
+  return { roundInterest: { ...config.rounds } };
 }
 
-/** The tables view a competition starts in: config's `view`, else by tier. */
-export function defaultViewOf(config: CompetitionConfig): TablesView {
+/** The league that lists this cup in its `cups:`, if any. */
+export function hostOf(
+  config: CompetitionConfig,
+  competitions: CompetitionConfig[],
+): CompetitionConfig | undefined {
+  return competitions.find((c) => c.cups?.includes(config.id) === true);
+}
+
+/** `hostId` for Competition: the id of the hosting league, or nothing. */
+export function hostIdField(host: CompetitionConfig | undefined): { hostId?: string } {
+  return host === undefined ? {} : { hostId: host.id };
+}
+
+/** The tables view a competition starts in: config's `view`, else by tier; a hosted cup takes its host's. */
+export function defaultViewOf(config: CompetitionConfig, host?: CompetitionConfig): TablesView {
+  if (host !== undefined) return defaultViewOf(host);
   if (config.view !== undefined) return config.view;
   if (config.tier === "N") return "national";
   if (config.tier === "A") return "main";
@@ -64,15 +66,72 @@ export function defaultViewOf(config: CompetitionConfig): TablesView {
  * In a new season with nothing played yet (no knockout match, no game in the table) the
  * previous phases stay, so the last final is shown until the new edition starts.
  */
-function keepPhases(fetched: Phase[], standings: StandingRow[], previousPhases: Phase[]): Phase[] {
+function keepPhases(
+  fetched: Phase[],
+  standings: StandingRow[],
+  previousPhases: Phase[],
+): { phases: Phase[]; usedPrevious: boolean } {
   const hasTies = fetched.some((phase) => phase.kind === "ties" && phase.matches.length > 0);
   const hasPlayed = standings.some((row) => row.played > 0);
   if (fetched.length > 0 && !hasTies && !hasPlayed && previousPhases.length > 0) {
-    return previousPhases;
+    return { phases: previousPhases, usedPrevious: true };
   }
-  return fetched.filter((phase) =>
+  const phases = fetched.filter((phase) =>
     phase.kind === "ties" ? phase.matches.length > 0 : standings.length > 0,
   );
+  return { phases, usedPrevious: false };
+}
+
+/** Every knockout round of the calendar in playing order, played or not; none for a league. */
+function roundsOf(fetched: Phase[]): Round[] {
+  const rounds: Round[] = [];
+  for (const phase of fetched) {
+    if (phase.kind !== "ties" || phase.round === undefined) continue;
+    if (rounds.some((round) => round.id === phase.round)) continue;
+    rounds.push({ id: phase.round, name: phase.name });
+  }
+  return rounds;
+}
+
+/** What the previous snapshot held for this competition and the next build may keep. */
+export type PreviousCompetition = {
+  phases: Phase[];
+  rounds?: Round[] | undefined;
+  /** The previous edition's label: phases carry over only into the same edition. */
+  season?: string | undefined;
+  /** The previous snapshot's teams, for the clubs of carried-over matches. */
+  teams?: Team[] | undefined;
+};
+
+/**
+ * A Tier C cup fetches only the window's months, so its earlier rounds come from the
+ * previous snapshot: its knockout matches join the fetched phases, by round id. A fetched
+ * match replaces a previous one with the same id; a previous phase whose round the fetch
+ * does not know stays. Nothing carries over into a new edition.
+ */
+export function carryOverPhases(
+  fetched: Phase[],
+  previous: Phase[],
+  sameEdition: boolean,
+): Phase[] {
+  if (!sameEdition || !fetched.some((phase) => phase.kind === "ties")) return fetched;
+  const fetchedIds = new Set(fetched.flatMap((phase) => phase.matches.map((match) => match.id)));
+  const carried = (round: string): Match[] =>
+    previous
+      .filter((phase) => phase.kind === "ties" && phase.round === round)
+      .flatMap((phase) => phase.matches)
+      .filter((match) => !fetchedIds.has(match.id));
+  const merged = fetched.map((phase) => {
+    if (phase.kind !== "ties" || phase.round === undefined) return phase;
+    const matches = [...phase.matches, ...carried(phase.round)];
+    matches.sort((a, b) => a.kickoffUtc.localeCompare(b.kickoffUtc));
+    return { ...phase, matches };
+  });
+  const knownRounds = new Set(fetched.map((phase) => phase.round));
+  const extra = previous.filter(
+    (phase) => phase.kind === "ties" && phase.round !== undefined && !knownRounds.has(phase.round),
+  );
+  return [...merged, ...extra].sort((a, b) => a.order - b.order);
 }
 
 export function buildCompetitionData(
@@ -80,8 +139,10 @@ export function buildCompetitionData(
   provider: ProviderCompetition,
   now: Date,
   windows: Windows,
-  /** This competition's phases in the previous snapshot. */
-  previousPhases: Phase[] = [],
+  /** This competition's phases and rounds in the previous snapshot. */
+  previous: PreviousCompetition = { phases: [] },
+  /** The league that lists this cup in `cups:`, if any. */
+  host?: CompetitionConfig,
 ): CompetitionData {
   const weekMatches = matchesInWindow(provider.matches, now, windows.week);
   // "Active" comes from fixtures near now, never from the season label.
@@ -93,7 +154,17 @@ export function buildCompetitionData(
     form: computeForm(provider.matches, row.teamId, now),
   }));
 
-  const phases = keepPhases(provider.phases, provider.standings, previousPhases);
+  // A Tier C cup's earlier rounds come from the previous snapshot (same edition only).
+  const fetchedPhases =
+    config.tier === "C"
+      ? carryOverPhases(provider.phases, previous.phases, previous.season === provider.season)
+      : provider.phases;
+  const kept = keepPhases(fetchedPhases, provider.standings, previous.phases);
+  const phases = kept.phases;
+  // The rounds stay with the phases: when the previous phases are kept, so are their rounds.
+  const fetchedRounds = roundsOf(fetchedPhases);
+  const rounds =
+    kept.usedPrevious && previous.rounds !== undefined ? previous.rounds : fetchedRounds;
 
   // Only teams that the snapshot actually mentions.
   const referenced = new Set<string>();
@@ -105,7 +176,8 @@ export function buildCompetitionData(
   for (const leader of [...provider.leaders.goals, ...provider.leaders.assists]) {
     referenced.add(leader.teamId);
   }
-  const teams: Team[] = provider.teams.filter((team) => referenced.has(team.id));
+  const candidates = uniqueTeams([...provider.teams, ...(previous.teams ?? [])]);
+  const teams: Team[] = candidates.filter((team) => referenced.has(team.id));
 
   return {
     competition: {
@@ -118,8 +190,10 @@ export function buildCompetitionData(
       code: config.code,
       ...(config.flag !== undefined ? { flag: config.flag } : {}),
       cutLines: config.cut_lines,
-      defaultView: defaultViewOf(config),
+      defaultView: defaultViewOf(config, host),
       ...roundInterestField(config),
+      ...(rounds.length > 0 ? { rounds } : {}),
+      ...hostIdField(host),
     },
     teams,
     standings,

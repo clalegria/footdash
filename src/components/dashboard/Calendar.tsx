@@ -134,7 +134,7 @@ function MatchLine({
       ? `${match.home.name} – ${match.away.name}`
       : `${match.home.name} ${score} ${match.away.name}`,
     competition?.name,
-    match.round,
+    match.round === undefined ? undefined : (t.phaseName[match.round] ?? match.round),
     match.status === "SCHEDULED" || match.status === "FINISHED"
       ? undefined
       : t.statusLong[match.status],

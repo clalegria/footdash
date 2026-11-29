@@ -1,4 +1,4 @@
-import type { Competition, KnockoutStage, Phase, RoundInterest, RoundTier } from "../model.js";
+import type { Competition, Phase, Round, RoundId, RoundInterest, RoundTier } from "../model.js";
 
 /**
  * Which knockout rounds of each cup count as main or secondary matches whoever plays,
@@ -13,18 +13,14 @@ export type RoundTiers = Record<string, RoundInterest>;
 /** Match ids of the rounds chosen as main and as secondary. */
 export type RoundMatches = { main: Set<string>; secondary: Set<string> };
 
-/** Every knockout round the app knows, in playing order. */
-export const STAGE_ORDER: KnockoutStage[] = [
-  "playoff",
-  "round-of-16",
-  "quarter-final",
-  "semi-final",
-  "final",
+/** The rounds every cup shares, in playing order, with the name ESPN gives them. */
+export const SHARED_ROUNDS: Round[] = [
+  { id: "playoff", name: "Knockout Round Playoffs" },
+  { id: "round-of-16", name: "Round of 16" },
+  { id: "quarter-final", name: "Quarterfinals" },
+  { id: "semi-final", name: "Semifinals" },
+  { id: "final", name: "Final" },
 ];
-
-function isStage(value: string): value is KnockoutStage {
-  return STAGE_ORDER.some((stage) => stage === value);
-}
 
 function isRoundTier(value: unknown): value is RoundTier {
   return value === "main" || value === "secondary";
@@ -46,9 +42,9 @@ export function parseRoundTiers(raw: string | null): RoundTiers | null {
         continue;
       }
       const interest: RoundInterest = {};
-      for (const [stage, tier] of Object.entries(rounds)) {
-        if (isStage(stage) && isRoundTier(tier)) {
-          interest[stage] = tier;
+      for (const [roundId, tier] of Object.entries(rounds)) {
+        if (isRoundTier(tier)) {
+          interest[roundId] = tier;
         }
       }
       tiers[competitionId] = interest;
@@ -114,35 +110,35 @@ export function effectiveRoundTiers(
 export function roundTierOf(
   tiers: RoundTiers,
   competitionId: string,
-  stage: KnockoutStage,
+  roundId: RoundId,
 ): RoundTier | "none" {
-  return tiers[competitionId]?.[stage] ?? "none";
+  return tiers[competitionId]?.[roundId] ?? "none";
 }
 
 /** A copy of the choice with one round set to `tier`; "none" removes it. */
 export function setRoundTier(
   tiers: RoundTiers,
   competitionId: string,
-  stage: KnockoutStage,
+  roundId: RoundId,
   tier: RoundTier | "none",
 ): RoundTiers {
   const rounds: RoundInterest = { ...tiers[competitionId] };
   if (tier === "none") {
-    delete rounds[stage];
+    delete rounds[roundId];
   } else {
-    rounds[stage] = tier;
+    rounds[roundId] = tier;
   }
   return { ...tiers, [competitionId]: rounds };
 }
 
-/** Ids of the matches in phases whose stage is set to main, and to secondary, for their competition. */
+/** Ids of the matches in phases whose round is set to main, and to secondary, for their competition. */
 export function roundMatches(phases: Phase[], tiers: RoundTiers): RoundMatches {
   const result: RoundMatches = { main: new Set(), secondary: new Set() };
   for (const phase of phases) {
-    if (phase.stage === undefined) {
+    if (phase.round === undefined) {
       continue;
     }
-    const tier = roundTierOf(tiers, phase.competitionId, phase.stage);
+    const tier = roundTierOf(tiers, phase.competitionId, phase.round);
     if (tier === "none") {
       continue;
     }
@@ -153,13 +149,38 @@ export function roundMatches(phases: Phase[], tiers: RoundTiers): RoundMatches {
   return result;
 }
 
-/** The rounds to offer for a competition, in playing order: those in its phases or its defaults. */
-export function offeredStages(competition: Competition, phases: Phase[]): KnockoutStage[] {
-  return STAGE_ORDER.filter(
-    (stage) =>
-      competition.roundInterest?.[stage] !== undefined ||
-      phases.some((phase) => phase.competitionId === competition.id && phase.stage === stage),
-  );
+/** Where a round id sits among the shared ones; rounds that are not shared go after them. */
+function sharedPosition(roundId: RoundId): number {
+  const index = SHARED_ROUNDS.findIndex((round) => round.id === roundId);
+  return index === -1 ? SHARED_ROUNDS.length : index;
+}
+
+/**
+ * The rounds to offer for a competition: its `rounds` in playing order, then any round in its
+ * defaults or its phases that those leave out (a snapshot without `rounds`), shared rounds first.
+ */
+export function offeredRounds(competition: Competition, phases: Phase[]): Round[] {
+  const rounds: Round[] = [...(competition.rounds ?? [])];
+  const extra: Round[] = [];
+  function add(roundId: RoundId, name: string | undefined) {
+    const known = [...rounds, ...extra].some((round) => round.id === roundId);
+    if (known) {
+      return;
+    }
+    const shared = SHARED_ROUNDS.find((round) => round.id === roundId);
+    extra.push({ id: roundId, name: name ?? shared?.name ?? roundId });
+  }
+  for (const roundId of Object.keys(competition.roundInterest ?? {})) {
+    add(roundId, undefined);
+  }
+  for (const phase of phases) {
+    if (phase.competitionId === competition.id && phase.round !== undefined) {
+      add(phase.round, phase.name);
+    }
+  }
+  // Array.prototype.sort is stable, so rounds that are not shared keep the order found.
+  extra.sort((a, b) => sharedPosition(a.id) - sharedPosition(b.id));
+  return [...rounds, ...extra];
 }
 
 /** The competitions to offer in settings: cups and tournaments, not tier N, with a round to offer; snapshot order. */
@@ -168,6 +189,70 @@ export function offeredCompetitions(competitions: Competition[], phases: Phase[]
     (competition) =>
       (competition.type === "cup" || competition.type === "tournament") &&
       competition.tier !== "N" &&
-      offeredStages(competition, phases).length > 0,
+      offeredRounds(competition, phases).length > 0,
   );
+}
+
+/** One block of the cup rounds settings: a heading and the competitions under it. */
+export type CupGroup = {
+  /** Stable key; also what the heading is looked up by. */
+  key: string;
+  kind: "uefa" | "host" | "conmebol" | "other";
+  /** The host league's flag code, for kind "host". */
+  flag?: string;
+  competitions: Competition[];
+};
+
+/**
+ * Groups the offered competitions for display: UEFA ones first, then each Tier A league's
+ * cups (under its country, in the snapshot's order of those leagues), then CONMEBOL, then the
+ * rest. `all` is every competition in the snapshot, to find the host leagues.
+ */
+export function groupOfferedCompetitions(offered: Competition[], all: Competition[]): CupGroup[] {
+  const groups: CupGroup[] = [];
+  const placed = new Set<string>();
+
+  const uefa = offered.filter((competition) => competition.flag?.startsWith("eu") === true);
+  if (uefa.length > 0) {
+    groups.push({ key: "uefa", kind: "uefa", competitions: uefa });
+  }
+  for (const competition of uefa) {
+    placed.add(competition.id);
+  }
+
+  for (const league of all) {
+    if (league.type !== "league" || league.tier !== "A") {
+      continue;
+    }
+    const cups = offered.filter(
+      (competition) => competition.hostId === league.id && !placed.has(competition.id),
+    );
+    if (cups.length === 0) {
+      continue;
+    }
+    const group: CupGroup = { key: league.id, kind: "host", competitions: cups };
+    if (league.flag !== undefined) {
+      group.flag = league.flag;
+    }
+    groups.push(group);
+    for (const cup of cups) {
+      placed.add(cup.id);
+    }
+  }
+
+  const conmebol = offered.filter(
+    (competition) => competition.flag === "conmebol" && !placed.has(competition.id),
+  );
+  if (conmebol.length > 0) {
+    groups.push({ key: "conmebol", kind: "conmebol", competitions: conmebol });
+  }
+  for (const competition of conmebol) {
+    placed.add(competition.id);
+  }
+
+  const other = offered.filter((competition) => !placed.has(competition.id));
+  if (other.length > 0) {
+    groups.push({ key: "other", kind: "other", competitions: other });
+  }
+  return groups;
 }

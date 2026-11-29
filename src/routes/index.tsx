@@ -7,6 +7,7 @@ import { InterestRail, ViewRail } from "../components/dashboard/Rail.js";
 import { Footer } from "../components/Footer.js";
 import { Header } from "../components/Header.js";
 import { useLang } from "../components/LangProvider.js";
+import { type HostedCup, hostedCups } from "../lib/cups.js";
 import {
   freshnessWarning,
   type InterestFilter,
@@ -279,8 +280,17 @@ function Dashboard() {
     return snapshot.standings.filter((s) => s.competitionId === competition.id);
   }
 
-  function toggleFilterOf(competition: Competition) {
-    setFilterId(filterId === competition.id ? null : competition.id);
+  // The domestic cups a full league card can switch to, with their phases and standings.
+  function cupsOf(host: Competition): HostedCup[] {
+    return hostedCups(snapshot.competitions, host.id).map((cup) => ({
+      competition: cup,
+      phases: phasesOf(snapshot.phases, cup.id),
+      rows: standingsOf(cup),
+    }));
+  }
+
+  function toggleFilterOf(competitionId: string) {
+    setFilterId(filterId === competitionId ? null : competitionId);
     setTeamId(null);
   }
 
@@ -327,10 +337,11 @@ function Dashboard() {
               competition={competition}
               rows={standingsOf(competition)}
               phases={phasesOf(snapshot.phases, competition.id)}
+              cups={cupsOf(competition)}
               teams={teams}
-              filtered={filterId === competition.id}
+              filterId={filterId}
               compact={compact}
-              onToggleFilter={() => toggleFilterOf(competition)}
+              onToggleFilter={toggleFilterOf}
               selectedTeamId={teamId}
               onSelectTeam={toggleTeam}
               moveTo={moveTarget}
@@ -362,9 +373,9 @@ function Dashboard() {
                   rows={standingsOf(competition)}
                   phases={phasesOf(snapshot.phases, competition.id)}
                   teams={teams}
-                  filtered={filterId === competition.id}
+                  filterId={filterId}
                   compact={true}
-                  onToggleFilter={() => toggleFilterOf(competition)}
+                  onToggleFilter={toggleFilterOf}
                   selectedTeamId={teamId}
                   onSelectTeam={toggleTeam}
                   moveTo={moveTarget}

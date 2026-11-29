@@ -1,43 +1,14 @@
 import * as DropdownMenu from "@radix-ui/react-dropdown-menu";
-import { Fragment, useState } from "react";
-import { pickTableLines, type TableLine } from "../../lib/dashboard.js";
-import { isContinentalFlag, isEuropeanFlag } from "../../lib/flags.js";
-import { currentPhaseIndex, hasPhases } from "../../lib/phases.js";
+import { useState } from "react";
+import { type HostedCup, nearestCupId } from "../../lib/cups.js";
+import { isEuropeanFlag } from "../../lib/flags.js";
+import { hasPhases } from "../../lib/phases.js";
 import { MAX_MAIN } from "../../lib/tablesView.js";
-import type { Competition, Phase, ResultLetter, StandingRow, Team } from "../../model.js";
-import { Flag, hasFlag } from "../Flag.js";
+import type { Competition, Phase, StandingRow, Team } from "../../model.js";
+import { Flag } from "../Flag.js";
 import { useLang } from "../LangProvider.js";
-import { PhaseView } from "./PhaseView.js";
-
-/**
- * Last 5 results as ticks on a baseline, oldest to newest. Shape carries the
- * meaning (tick up = win, dot = draw, tick down = loss); colour only backs it up.
- */
-function FormMarks({ form }: { form: ResultLetter[] }) {
-  const { t } = useLang();
-  const words = form.map((letter) => t.form[letter]).join(" ");
-  return (
-    <svg width="25" height="13" viewBox="0 0 25 13" role="img">
-      <title>{`${t.colForm}: ${words}`}</title>
-      <line className="fb" x1="0" x2="25" y1="6.5" y2="6.5" />
-      {form.map((letter, i) => {
-        // Right-aligned when there are fewer than 5 results.
-        const cx = (5 - form.length + i) * 5 + 2.5;
-        const key = `${i}-${letter}`;
-        if (letter === "W") {
-          return <rect key={key} className="fw" x={cx - 1.1} y={1.5} width={2.2} height={4.5} />;
-        }
-        if (letter === "L") {
-          return <rect key={key} className="fl" x={cx - 1.1} y={7} width={2.2} height={4.5} />;
-        }
-        return <circle key={key} className="fd" cx={cx} cy={6.5} r={1.5} />;
-      })}
-    </svg>
-  );
-}
-
-/** Rows shown per table in matches mode. */
-const COMPACT_ROWS = 5;
+import { LeftIcon, RightIcon } from "./icons.js";
+import { PhaseBrowser } from "./PhaseBrowser.js";
 
 type Props = {
   competition: Competition;
@@ -45,11 +16,14 @@ type Props = {
   /** This competition's phases in order; empty for a league. */
   phases: Phase[];
   teams: Map<string, Team>;
-  /** Whether the calendar is filtered to this competition. */
-  filtered: boolean;
+  /** The domestic cups this card can switch to; empty or absent on a mini card or a cup-less league. */
+  cups?: HostedCup[];
+  /** The competition id the calendar is filtered to, if any. */
+  filterId: string | null;
   /** Matches mode: only the top rows, so the table needs no scrolling. */
   compact: boolean;
-  onToggleFilter: () => void;
+  /** Filter the calendar to this competition, or to the cup shown (the same id again clears). */
+  onToggleFilter: (competitionId: string) => void;
   /** The team chosen for the calendar, if any; its row is highlighted. */
   selectedTeamId: string | null;
   /** A team row was clicked (the same team again clears the choice). */
@@ -76,7 +50,7 @@ function FilterIcon() {
   );
 }
 
-/** A trophy: the domestic cups (not built yet). */
+/** A trophy: the domestic cups. */
 function TrophyIcon() {
   return (
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
@@ -106,24 +80,6 @@ function DotsIcon() {
   );
 }
 
-/** A chevron pointing left: swap with the competition on the left. */
-function LeftIcon() {
-  return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
-      <path strokeLinecap="round" strokeLinejoin="round" d="M15 5l-7 7 7 7" />
-    </svg>
-  );
-}
-
-/** A chevron pointing right: swap with the competition on the right. */
-function RightIcon() {
-  return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
-      <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
-    </svg>
-  );
-}
-
 /** An arrow pointing down: move to the secondary view. */
 function DownIcon() {
   return (
@@ -142,21 +98,14 @@ function UpIcon() {
   );
 }
 
-/** Rows of a grouped table (a tournament's group stage): by group, then position. */
-function groupedLines(rows: StandingRow[]): TableLine[] {
-  const sorted = [...rows].sort(
-    (a, b) => (a.group ?? "").localeCompare(b.group ?? "") || a.position - b.position,
-  );
-  return sorted.map((row) => ({ row, cutAfter: false }));
-}
-
 /** One competition's header and full table: #, team, played, points, form. */
 export function LeagueTable({
   competition,
   rows,
   phases,
   teams,
-  filtered,
+  cups = [],
+  filterId,
   compact,
   onToggleFilter,
   selectedTeamId,
@@ -174,14 +123,22 @@ export function LeagueTable({
   const moveReason = moveReasonOverride ?? (moveTo === "main" ? t.mainFull(MAX_MAIN) : t.mainLast);
   // The cups button is for domestic leagues only, never European ones.
   const showCups = competition.type === "league" && !isEuropeanFlag(competition.flag);
-  const grouped = rows.some((r) => r.group !== undefined);
-  const allLines = grouped ? groupedLines(rows) : pickTableLines(rows, competition.cutLines);
-  const lines = compact && !grouped ? allLines.slice(0, COMPACT_ROWS) : allLines;
-  // Cups and tournaments with a knockout browse their phases, starting at the current one.
-  const withPhases = hasPhases(phases);
-  const [chosenPhase, setChosenPhase] = useState<number | null>(null);
-  const phaseIndex = Math.min(chosenPhase ?? currentPhaseIndex(phases), phases.length - 1);
-  const phase = withPhases ? phases[phaseIndex] : undefined;
+  // Cups view: the card shows one of the league's cups instead of its table. Not remembered.
+  const [cupsView, setCupsView] = useState(false);
+  const [cupId, setCupId] = useState<string | null>(null);
+  const cup = cupsView ? (cups.find((c) => c.competition.id === cupId) ?? cups[0]) : undefined;
+  const shown = cup === undefined ? competition : cup.competition;
+  const cupsLabel = cupsView ? t.showTable : t.cups;
+
+  function toggleCups() {
+    if (cupsView) {
+      setCupsView(false);
+      return;
+    }
+    // Open on the cup with the match nearest to now.
+    setCupId(nearestCupId(cups, new Date()) ?? null);
+    setCupsView(true);
+  }
 
   return (
     <>
@@ -196,9 +153,11 @@ export function LeagueTable({
           <button
             type="button"
             className="lg-btn"
-            aria-label={t.cupsSoon}
-            title={t.cupsSoon}
-            disabled
+            aria-label={cupsLabel}
+            title={cupsLabel}
+            aria-pressed={cupsView}
+            disabled={cups.length === 0}
+            onClick={toggleCups}
           >
             <TrophyIcon />
           </button>
@@ -206,10 +165,10 @@ export function LeagueTable({
         <button
           type="button"
           className="lg-btn"
-          aria-pressed={filtered}
-          aria-label={filtered ? t.clearFilter : t.filterLeague(competition.name)}
-          title={filtered ? t.clearFilter : t.filterLeague(competition.name)}
-          onClick={onToggleFilter}
+          aria-pressed={filterId === shown.id}
+          aria-label={filterId === shown.id ? t.clearFilter : t.filterLeague(shown.name)}
+          title={filterId === shown.id ? t.clearFilter : t.filterLeague(shown.name)}
+          onClick={() => onToggleFilter(shown.id)}
         >
           <FilterIcon />
         </button>
@@ -255,106 +214,48 @@ export function LeagueTable({
           </DropdownMenu.Root>
         )}
       </div>
-      {phase === undefined ? null : (
-        <div className="phase-bar">
-          <button
-            type="button"
-            className="lg-btn"
-            aria-label={t.prevPhase}
-            title={t.prevPhase}
-            disabled={phaseIndex <= 0}
-            onClick={() => setChosenPhase(phaseIndex - 1)}
-          >
-            <LeftIcon />
-          </button>
-          <span className="phase-name">{t.phaseName[phase.name] ?? phase.name}</span>
-          <button
-            type="button"
-            className="lg-btn"
-            aria-label={t.nextPhase}
-            title={t.nextPhase}
-            disabled={phaseIndex >= phases.length - 1}
-            onClick={() => setChosenPhase(phaseIndex + 1)}
-          >
-            <RightIcon />
-          </button>
-        </div>
-      )}
-      {phase?.kind === "ties" ? (
-        <PhaseView
-          phase={phase}
+      {cup === undefined ? (
+        <PhaseBrowser
+          competition={competition}
+          rows={rows}
+          phases={phases}
           teams={teams}
-          showClubFlags={isContinentalFlag(competition.flag)}
+          compact={compact}
           selectedTeamId={selectedTeamId}
           onSelectTeam={onSelectTeam}
         />
       ) : (
-        <div className="tbl-scroll">
-          <table className="tbl">
-            <colgroup>
-              <col className="c-pos" />
-              <col />
-              <col className="c-j" />
-              <col className="c-pts" />
-              <col className="c-form" />
-            </colgroup>
-            <thead>
-              <tr>
-                <th className="num">{t.colPosition}</th>
-                <th />
-                <th className="num">{t.colPlayed}</th>
-                <th className="num">{t.colPoints}</th>
-                <th>{t.colForm}</th>
-              </tr>
-            </thead>
-            <tbody>
-              {lines.map((line, i) => {
-                const row = line.row;
-                const newGroup = grouped && row.group !== lines[i - 1]?.row.group;
-                const team = teams.get(row.teamId);
-                const teamName = team?.name ?? row.teamId;
-                const selected = selectedTeamId === row.teamId;
-                const rowClasses = [line.cutAfter ? "cut" : "", selected ? "sel" : ""]
-                  .filter((c) => c !== "")
-                  .join(" ");
-                return (
-                  <Fragment key={row.teamId}>
-                    {newGroup && row.group !== undefined ? (
-                      <tr className="grp">
-                        <td colSpan={5}>{t.groupLabel(row.group)}</td>
-                      </tr>
-                    ) : null}
-                    <tr className={rowClasses === "" ? undefined : rowClasses}>
-                      <td className="num pos">{row.position}</td>
-                      <td title={teamName}>
-                        <button
-                          type="button"
-                          className="team-pick"
-                          aria-pressed={selected}
-                          aria-label={selected ? t.clearTeamFilter : t.showTeamMatches(teamName)}
-                          onClick={() => onSelectTeam(row.teamId)}
-                        >
-                          {isContinentalFlag(competition.flag) && hasFlag(team?.country) ? (
-                            <Flag
-                              code={team.country}
-                              title={t.countryName[team.country] ?? team.country}
-                            />
-                          ) : null}
-                          {team?.shortName ?? row.teamId}
-                        </button>
-                      </td>
-                      <td className="num">{row.played}</td>
-                      <td className="num pts">{row.points}</td>
-                      <td>
-                        <FormMarks form={row.form} />
-                      </td>
-                    </tr>
-                  </Fragment>
-                );
-              })}
-            </tbody>
-          </table>
-        </div>
+        <>
+          <div className="cup-bar">
+            <select
+              className="cup-select"
+              aria-label={t.pickCup}
+              title={t.pickCup}
+              value={cup.competition.id}
+              onChange={(event) => setCupId(event.target.value)}
+            >
+              {cups.map((c) => (
+                <option key={c.competition.id} value={c.competition.id}>
+                  {c.competition.name}
+                </option>
+              ))}
+            </select>
+          </div>
+          {hasPhases(cup.phases) ? (
+            <PhaseBrowser
+              key={cup.competition.id}
+              competition={cup.competition}
+              rows={cup.rows}
+              phases={cup.phases}
+              teams={teams}
+              compact={compact}
+              selectedTeamId={selectedTeamId}
+              onSelectTeam={onSelectTeam}
+            />
+          ) : (
+            <p className="cup-empty">{t.noCupMatches}</p>
+          )}
+        </>
       )}
     </>
   );

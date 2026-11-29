@@ -3,11 +3,12 @@
  * hold a literal label: they read `DICTIONARY[lang]`. Dates and times follow the
  * language through src/lib/time.ts.
  */
-import type { KnockoutStage, MatchStatus, ResultLetter, TvCountry } from "../model.js";
+import type { MatchStatus, ResultLetter, TvCountry } from "../model.js";
 
 export type Lang = "pt" | "en";
 
 /** The About page's tabs, as the `?tab=` search param names them (also in src/lib/aboutTabs.ts). */
+type SettingsTabKey = "display" | "teams" | "rounds";
 type AboutTabKey = "about" | "whats-new" | "known-issues" | "submit-bug";
 
 export const DEFAULT_LANG: Lang = "pt";
@@ -55,7 +56,14 @@ export type Dictionary = {
   mainColumns: (n: number) => string;
   moveLeft: string;
   moveRight: string;
-  cupsSoon: string;
+  /** The league card's trophy button: show the country's cups. */
+  cups: string;
+  /** The same button while the cups show: back to the table. */
+  showTable: string;
+  /** Label of the cup dropdown. */
+  pickCup: string;
+  /** A cup with no matches in the snapshot. */
+  noCupMatches: string;
   /** Provider phase name to label; a name not listed is shown as given. */
   phaseName: Record<string, string>;
   prevPhase: string;
@@ -113,10 +121,17 @@ export type Dictionary = {
   teamsSection: string;
   roundsSection: string;
   roundsHint: string;
-  /** Names of the knockout rounds. */
-  stageNames: Record<KnockoutStage, string>;
-  /** Aria label of the main / secondary / none picker of one round. */
-  roundGroup: (round: string) => string;
+  /** The settings page: tab names and the tab bar's label. */
+  settingsTabs: Record<SettingsTabKey, string>;
+  settingsTabsLabel: string;
+  /** Headings of the cup rounds groups that are not a country. */
+  groupUefa: string;
+  groupConmebol: string;
+  groupOther: string;
+  /** The legend under the cup rounds hint: what a chip's three states look like. */
+  roundsLegend: string;
+  /** Aria label of one round chip: competition, round, and its state (main, secondary or none). */
+  roundChip: (competition: string, round: string, tier: string) => string;
   displaySection: string;
   topColumns: string;
   topColumnsHint: string;
@@ -181,7 +196,10 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     mainColumns: (n) => `A principal mostra ${n} colunas — muda em Definições`,
     moveLeft: "Mover para a esquerda",
     moveRight: "Mover para a direita",
-    cupsSoon: "Taças do país (em breve)",
+    cups: "Taças",
+    showTable: "Ver tabela",
+    pickCup: "Escolher taça",
+    noCupMatches: "Sem jogos desta edição",
     phaseName: {
       "First Stage": "1.ª fase",
       "Second Stage": "2.ª fase",
@@ -191,6 +209,23 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
       "Knockout Round Playoffs": "Play-off",
       "Rd of 16": "Oitavos de final",
       "Round of 16": "Oitavos de final",
+      "Preliminary Round": "Eliminatória preliminar",
+      "Qualifying Round": "Qualificação",
+      "First Round": "1.ª eliminatória",
+      "Second Round": "2.ª eliminatória",
+      "Third Round": "3.ª eliminatória",
+      "Fourth Round": "4.ª eliminatória",
+      "Fifth Round": "5.ª eliminatória",
+      "Sixth Round": "6.ª eliminatória",
+      "Seventh Round": "7.ª eliminatória",
+      "Eighth Round": "8.ª eliminatória",
+      "1st Round": "1.ª eliminatória",
+      "2nd Round": "2.ª eliminatória",
+      "3rd Round": "3.ª eliminatória",
+      "4th Round": "4.ª eliminatória",
+      "5th Round": "5.ª eliminatória",
+      "Round of 32": "16 avos de final",
+      "Round of 64": "32 avos de final",
       Quarterfinals: "Quartos de final",
       Semifinals: "Meias-finais",
       Final: "Final",
@@ -317,14 +352,14 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     teamsSection: "Equipas",
     roundsSection: "Fases das taças",
     roundsHint: "Rondas que contam como jogos principais ou secundários, joguem quem jogarem",
-    stageNames: {
-      playoff: "Play-off",
-      "round-of-16": "Oitavos de final",
-      "quarter-final": "Quartos de final",
-      "semi-final": "Meias-finais",
-      final: "Final",
-    },
-    roundGroup: (round) => `Interesse em ${round}`,
+    settingsTabs: { display: "Ecrã", teams: "Equipas", rounds: "Fases das taças" },
+    settingsTabsLabel: "Secções das definições",
+    groupUefa: "UEFA",
+    groupConmebol: "CONMEBOL",
+    groupOther: "Outras",
+    roundsLegend:
+      "Clique numa fase para mudar: simples = nenhuma, linha = secundária, sombreado = principal",
+    roundChip: (competition, round, tier) => `${competition}, ${round}: ${tier}`,
     displaySection: "Ecrã",
     topColumns: "Colunas de tabelas",
     topColumnsHint: "O que não couber na principal passa para a secundária.",
@@ -387,7 +422,10 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     mainColumns: (n) => `Main shows ${n} columns — change it in Settings`,
     moveLeft: "Move left",
     moveRight: "Move right",
-    cupsSoon: "Domestic cups (coming soon)",
+    cups: "Cups",
+    showTable: "Show table",
+    pickCup: "Choose cup",
+    noCupMatches: "No matches in this edition yet",
     phaseName: {
       "First Stage": "First stage",
       "Second Stage": "Second stage",
@@ -397,6 +435,23 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
       "Knockout Round Playoffs": "Play-offs",
       "Rd of 16": "Round of 16",
       "Round of 16": "Round of 16",
+      "Preliminary Round": "Preliminary round",
+      "Qualifying Round": "Qualifying round",
+      "First Round": "First round",
+      "Second Round": "Second round",
+      "Third Round": "Third round",
+      "Fourth Round": "Fourth round",
+      "Fifth Round": "Fifth round",
+      "Sixth Round": "Sixth round",
+      "Seventh Round": "Seventh round",
+      "Eighth Round": "Eighth round",
+      "1st Round": "1st round",
+      "2nd Round": "2nd round",
+      "3rd Round": "3rd round",
+      "4th Round": "4th round",
+      "5th Round": "5th round",
+      "Round of 32": "Round of 32",
+      "Round of 64": "Round of 64",
       Quarterfinals: "Quarter-finals",
       Semifinals: "Semi-finals",
       Final: "Final",
@@ -522,14 +577,13 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     teamsSection: "Teams",
     roundsSection: "Cup rounds",
     roundsHint: "Rounds that count as main or secondary matches, whoever plays",
-    stageNames: {
-      playoff: "Play-offs",
-      "round-of-16": "Round of 16",
-      "quarter-final": "Quarter-finals",
-      "semi-final": "Semi-finals",
-      final: "Final",
-    },
-    roundGroup: (round) => `Interest in ${round}`,
+    settingsTabs: { display: "Display", teams: "Teams", rounds: "Cup rounds" },
+    settingsTabsLabel: "Settings sections",
+    groupUefa: "UEFA",
+    groupConmebol: "CONMEBOL",
+    groupOther: "Other",
+    roundsLegend: "Click a round to change it: plain = none, bar = secondary, shaded = main",
+    roundChip: (competition, round, tier) => `${competition}, ${round}: ${tier}`,
     displaySection: "Display",
     topColumns: "Table columns",
     topColumnsHint: "Whatever doesn't fit in main moves to secondary.",

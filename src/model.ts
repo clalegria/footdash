@@ -32,16 +32,31 @@ export type Competition = {
   defaultView: TablesView;
   /** Knockout rounds that count as main or secondary matches whoever plays; from config, the owner can change them in settings. Absent = none. */
   roundInterest?: RoundInterest;
+  /** Every knockout round of this edition in playing order, played or not (settings offers each); absent for a league. */
+  rounds?: Round[];
+  /** A cup shown inside this league's card (config `cups:`), not as a column of its own; absent for everything else. */
+  hostId?: string;
 };
 
-/** A knockout round the app knows, in playing order. Earlier ties (e.g. qualifying stages) have none. */
-export type KnockoutStage = "playoff" | "round-of-16" | "quarter-final" | "semi-final" | "final";
+/**
+ * A round id: "playoff", "round-of-16", "quarter-final", "semi-final" and "final" for the
+ * rounds every cup shares, else the provider's own slug ("first-round", "4th-round",
+ * "round-of-32", "first-stage"). Stable across seasons, so settings can remember it.
+ */
+export type RoundId = string;
+
+/** One knockout round of a competition. */
+export type Round = {
+  id: RoundId;
+  /** As the provider names it, e.g. "4th Round"; the UI translates the names it knows. */
+  name: string;
+};
 
 /** How much a round matters whoever plays: like a main or a secondary team. */
 export type RoundTier = "main" | "secondary";
 
 /** The rounds of one competition that count as main or secondary; a round left out counts as neither. */
-export type RoundInterest = Partial<Record<KnockoutStage, RoundTier>>;
+export type RoundInterest = Record<RoundId, RoundTier>;
 
 export type TeamLinks = {
   zerozero?: string;
@@ -149,8 +164,8 @@ export type Phase = {
   name: string;
   /** "table": a group or league phase, shown as the standings; "ties": knockout, shown as its matches. */
   kind: "table" | "ties";
-  /** The knockout round this phase is; absent for a table phase and for ties before the group stage. */
-  stage?: KnockoutStage;
+  /** The knockout round this phase is (one of the competition's `rounds`); absent for a table phase. */
+  round?: RoundId;
   /** The phase's matches, oldest first; always empty for a table phase. */
   matches: Match[];
 };
