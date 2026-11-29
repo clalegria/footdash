@@ -346,6 +346,8 @@ button {
   font-size: 14px;
 }
 .lg {
+  /* The phase bar's height, border included: the box below it is that much shorter. */
+  --phase-bar-h: 23px;
   background: var(--color-card);
   border: 1px solid var(--color-border);
   display: flex;
@@ -475,12 +477,23 @@ button {
   scrollbar-color: var(--color-border) transparent;
 }
 /*
+ * A cup's card has the phase bar above its table or ties: the box below it is shorter by
+ * the bar's height, so browsing to a long phase never makes the card taller than a full
+ * league table, which would grow the whole band and scroll the page.
+ */
+.phase-bar + .tbl-scroll {
+  max-height: calc(14px + 20 * 15px + 5px - var(--phase-bar-h));
+}
+/*
  * The bar and its padding (about 21px with a Windows scroll bar) must not make the band
  * taller than without them, or the calendar is squeezed and the page scrolls: so long
  * tables show 2 rows fewer (30px) before they scroll inside.
  */
 .leagues.scroll:not(.compact) .tbl-scroll {
   max-height: calc(14px + 18 * 15px + 5px);
+}
+.leagues.scroll:not(.compact) .phase-bar + .tbl-scroll {
+  max-height: calc(14px + 18 * 15px + 5px - var(--phase-bar-h));
 }
 
 .tbl {
@@ -1313,6 +1326,8 @@ button {
 
 /* Phase browser of a cup card: ‹ name › under the header. */
 .phase-bar {
+  box-sizing: border-box;
+  height: var(--phase-bar-h);
   display: flex;
   align-items: center;
   justify-content: space-between;
