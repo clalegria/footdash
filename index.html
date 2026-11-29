@@ -23,6 +23,16 @@
       } catch {
         // Storage can throw outright; the default theme is a fine answer.
       }
+      // The same for the interface size. The key and the 0.8 to 1.4 limits are
+      // shared with src/lib/zoom.ts; anything else leaves the CSS default.
+      try {
+        const zoom = Number(localStorage.getItem("footdash-zoom"));
+        if (Number.isFinite(zoom) && zoom >= 0.8 && zoom <= 1.4) {
+          document.documentElement.style.setProperty("--zoom", String(zoom));
+        }
+      } catch {
+        // Storage can throw outright; the default size is a fine answer.
+      }
     </script>
   </head>
   <body>

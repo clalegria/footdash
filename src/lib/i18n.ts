@@ -19,6 +19,8 @@ export type Dictionary = {
   loadFailedHint: string;
   themeToLight: string;
   themeToDark: string;
+  zoom: string;
+  zoomReset: string;
   langGroup: string;
   colPosition: string;
   colPlayed: string;
@@ -117,6 +119,8 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     loadFailedHint: "Corre pnpm pull-data (ou pnpm ingest) para gerar public/data/dashboard.json.",
     themeToLight: "Mudar para tema claro",
     themeToDark: "Mudar para tema escuro",
+    zoom: "Tamanho do texto",
+    zoomReset: "Repor tamanho",
     langGroup: "Idioma",
     colPosition: "#",
     colPlayed: "J",
@@ -288,6 +292,8 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     loadFailedHint: "Run pnpm pull-data (or pnpm ingest) to generate public/data/dashboard.json.",
     themeToLight: "Switch to light theme",
     themeToDark: "Switch to dark theme",
+    zoom: "Text size",
+    zoomReset: "Reset size",
     langGroup: "Language",
     colPosition: "#",
     colPlayed: "P",

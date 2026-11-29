@@ -71,16 +71,18 @@ body,
 }
 
 /*
- * The whole page at 107%, the same as the browser's zoom: every px size below
- * scales together, so fixed row heights still fit their text. Percentage heights
- * still resolve against the viewport, so the page fills the screen as before.
+ * The whole page at 107% by default, the same as the browser's zoom: every px size
+ * below scales together, so fixed row heights still fit their text. Percentage
+ * heights still resolve against the viewport, so the page fills the screen as
+ * before. The value comes from the --zoom custom property on the document element,
+ * set by the slider in the header and by the script in index.html.
  * The zoom sits on #root, not body: Radix places a menu in body in real screen
  * pixels, and a zoomed body would scale that offset too and push the menu off
  * the screen. So the menu takes the same zoom itself (.menu).
  */
 #root,
 .menu {
-  zoom: 1.07;
+  zoom: var(--zoom, 1.07);
 }
 body {
   margin: 0;
@@ -197,6 +199,34 @@ button {
 .icon-btn svg {
   width: 15px;
   height: 15px;
+}
+.zoom {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 28px;
+}
+.zoom input {
+  width: 72px;
+  margin: 0;
+  cursor: pointer;
+  accent-color: var(--color-primary);
+}
+.zoom button {
+  border: 1px solid var(--color-border);
+  background: transparent;
+  cursor: pointer;
+  height: 28px;
+  padding: 0 6px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-muted-foreground);
+}
+.zoom button:hover {
+  color: var(--color-foreground);
+  background: var(--color-accent);
 }
 .lang {
   margin: 0;
@@ -1017,6 +1047,10 @@ button {
   }
 }
 @media (max-width: 559px) {
+  /* Phones have pinch zoom, and the header is narrow. */
+  .zoom {
+    display: none;
+  }
   .app.dash {
     grid-template-columns: minmax(0, 1fr);
     grid-template-rows: auto auto auto auto auto minmax(240px, 1fr) auto;
@@ -1046,6 +1080,7 @@ button {
 @media (prefers-reduced-motion: no-preference) {
   .icon-btn,
   .lang button,
+  .zoom button,
   .m .r a {
     transition:
       background-color 0.12s,
