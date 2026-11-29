@@ -2,71 +2,77 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-11-29T07:17:49.003Z",
+      "lastSuccessUtc": "2026-11-29T10:17:43.451Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-11-29T07:17:49.003Z",
+      "lastSuccessUtc": "2026-11-29T10:17:43.451Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-11-29T07:17:49.003Z",
+      "lastSuccessUtc": "2026-11-29T10:17:43.451Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-11-29T07:17:49.003Z",
+      "lastSuccessUtc": "2026-11-29T10:17:43.451Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-11-29T07:17:49.003Z",
+      "lastSuccessUtc": "2026-11-29T10:17:43.451Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-11-29T07:17:49.003Z",
+      "lastSuccessUtc": "2026-11-29T10:17:43.451Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-11-29T07:17:49.003Z",
+      "lastSuccessUtc": "2026-11-29T10:17:43.451Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-11-29T07:17:49.003Z",
+      "lastSuccessUtc": "2026-11-29T10:17:43.451Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-11-29T07:17:49.003Z",
+      "lastSuccessUtc": "2026-11-29T10:17:43.451Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-11-29T07:17:49.003Z",
+      "lastSuccessUtc": "2026-11-29T10:17:43.451Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-11-29T07:17:49.003Z",
+      "lastSuccessUtc": "2026-11-29T10:17:43.451Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-11-29T07:17:49.003Z",
+      "lastSuccessUtc": "2026-11-29T10:17:43.451Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-11-29T07:17:49.003Z",
+      "lastSuccessUtc": "2026-11-29T10:17:43.451Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "QrXBQ-d-GOQ",
+      "title": "Formula 1 Audi Takım Patronu Mattia Binotto Özel Röportajı",
+      "publishedUtc": "2026-11-29T10:13:01Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
     {
       "id": "Eo5Bbk1fLHM",
       "title": "Je voelt het of je voelt het niet.",
@@ -3798,30 +3804,6 @@
       "title": "Haftanın otomobili: Jeep Avenger 4xe Hibrit İncelemesi | beIN GARAJ",
       "publishedUtc": "2026-11-15T10:30:23Z",
       "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "T7gmYhZGam8",
-      "title": "Haftanın otomobili: OMODA 7 İncelemesi | beIN GARAJ",
-      "publishedUtc": "2026-11-15T10:00:39Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "jk_mTQTJaUU",
-      "title": "UDINESE-MILAN 0-2 | EXTENDED HIGHLIGHTS | SERIE A 2026/27",
-      "publishedUtc": "2026-11-15T10:00:24Z",
-      "channel": "Serie A"
-    },
-    {
-      "id": "Iwraq62LYsg",
-      "title": "QUI EST VRAIMENT CAMERON ARCHER, LA RÉVÉLATION D'AUXERRE ?",
-      "publishedUtc": "2026-11-15T10:00:18Z",
-      "channel": "Ligue 1"
-    },
-    {
-      "id": "G16eF3U9IOo",
-      "title": "MAXI SINTESI UDINESE-MILAN 0-2 | EXTENDED HIGHLIGHTS | SERIE A ENILIVE 2026/27",
-      "publishedUtc": "2026-11-15T10:00:05Z",
-      "channel": "Serie A"
     }
   ]
 }
