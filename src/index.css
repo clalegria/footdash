@@ -74,7 +74,7 @@ body,
 }
 
 /*
- * The whole page at 107% by default, the same as the browser's zoom: every px size
+ * The whole page at 100% by default, scaled like the browser's zoom: every px size
  * below scales together, so fixed row heights still fit their text. Percentage
  * heights still resolve against the viewport, so the page fills the screen as
  * before. The value comes from the --zoom custom property on the document element,
@@ -85,7 +85,7 @@ body,
  */
 #root,
 .menu {
-  zoom: var(--zoom, 1.07);
+  zoom: var(--zoom, 1);
 }
 body {
   margin: 0;

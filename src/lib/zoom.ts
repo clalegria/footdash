@@ -3,13 +3,13 @@
  *
  * The value is a CSS `zoom` factor, kept in the `--zoom` custom property on the
  * document element (read by `#root` and `.menu` in `index.css`). The default is the
- * size the dashboard always had, so nothing changes until the slider is moved.
+ * browser's own 100%.
  */
 
 export const ZOOM_MIN = 0.8;
 export const ZOOM_MAX = 1.4;
 export const ZOOM_STEP = 0.05;
-export const DEFAULT_ZOOM = 1.07;
+export const DEFAULT_ZOOM = 1;
 
 /** Where the choice is remembered between visits. Also read, with the limits above, by the script in index.html. */
 const STORAGE_KEY = "footdash-zoom";
