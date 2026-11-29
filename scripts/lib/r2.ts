@@ -17,9 +17,9 @@ export function rollbackKey(checkedUtc: string): string {
 }
 
 /**
- * Uploads `body` as a JSON object. This is the endpoint wrangler's `r2 object put` uses
- * (verify on the first real upload). Throws with the status and response on non-2xx;
- * the token is never in the message.
+ * Uploads `body` as a JSON object, through the endpoint wrangler's `r2 object put` uses. The
+ * token is a standard API token with Workers R2 Storage: Edit; one made on the R2 page gets 403.
+ * Throws with the status and response on non-2xx; the token is never in the message.
  */
 export async function putObject(key: string, body: string): Promise<void> {
   const accountId = process.env.CLOUDFLARE_ACCOUNT_ID;
