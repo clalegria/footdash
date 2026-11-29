@@ -50,6 +50,13 @@ type LoadState =
   | { status: "failed" }
   | { status: "ready"; snapshot: Snapshot };
 
+/** A league card's classes: continental competitions get their own header colour. */
+function cardClass(flag: string | undefined): string {
+  if (isEuropeanFlag(flag)) return "lg eu";
+  if (flag === "conmebol") return "lg sa";
+  return "lg";
+}
+
 function Dashboard() {
   const { lang, t } = useLang();
   const [state, setState] = useState<LoadState>({ status: "loading" });
@@ -290,7 +297,7 @@ function Dashboard() {
         ) : null}
         {fullColumns.map((competition) => (
           <section
-            className={isEuropeanFlag(competition.flag) ? "lg eu" : "lg"}
+            className={cardClass(competition.flag)}
             key={competition.id}
             aria-label={competition.name}
           >
@@ -323,7 +330,11 @@ function Dashboard() {
         {miniColumns.map((stack) => (
           <div className="lg-stack" key={stack.map((c) => c.id).join("+")}>
             {stack.map((competition) => (
-              <section className="lg" key={competition.id} aria-label={competition.name}>
+              <section
+                className={cardClass(competition.flag)}
+                key={competition.id}
+                aria-label={competition.name}
+              >
                 <LeagueTable
                   competition={competition}
                   rows={standingsOf(competition)}

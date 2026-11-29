@@ -35,6 +35,8 @@
   --color-warn: oklch(80% 0.13 80);
   /* Header band of a European competition: a muted blue, so it reads as not national. */
   --color-card-header-eu: oklch(30% 0.06 255);
+  /* Header band of a South American (CONMEBOL) competition: a muted gold, not the EU blue. */
+  --color-card-header-sa: oklch(31% 0.055 85);
 }
 
 :root {
@@ -61,6 +63,7 @@
   --color-loss: oklch(52% 0.19 25);
   --color-warn: oklch(58% 0.14 70);
   --color-card-header-eu: oklch(88% 0.05 255);
+  --color-card-header-sa: oklch(90% 0.06 88);
   color-scheme: light;
 }
 
@@ -363,6 +366,9 @@ button {
 }
 .lg.eu .lg-head {
   background: var(--color-card-header-eu);
+}
+.lg.sa .lg-head {
+  background: var(--color-card-header-sa);
 }
 .lg-head h2 {
   flex: 1;
