@@ -388,20 +388,15 @@ button {
   font-size: 10px;
   color: var(--color-muted-foreground);
 }
-.updated {
+/* Only shown when something is wrong; pushes the toggles right like the toggles' own auto margin. */
+.warning {
   margin-left: auto;
   font-size: 11px;
-  color: var(--color-subtle);
-  white-space: nowrap;
-  text-align: right;
+  font-weight: 600;
+  color: var(--color-warn);
   line-height: 1.25;
 }
-/* Its own line, so the header still fits at phone width. */
-.updated .checked {
-  display: block;
-  font-size: 10px;
-}
-.updated + .toggles {
+.warning + .toggles {
   margin-left: 0;
 }
 /*
@@ -978,33 +973,6 @@ button {
   min-height: 18px;
   font-size: 10.5px;
   color: var(--color-subtle);
-}
-.foot .src {
-  display: inline-flex;
-  gap: 6px;
-  align-items: center;
-}
-.foot .ok {
-  width: 7px;
-  height: 7px;
-  background: var(--color-win);
-  display: inline-block;
-}
-.foot .stale {
-  width: 7px;
-  height: 7px;
-  background: var(--color-warn);
-  display: inline-block;
-}
-.foot .off {
-  width: 7px;
-  height: 7px;
-  border: 1px solid var(--color-subtle);
-  display: inline-block;
-}
-.foot .warn-text {
-  color: var(--color-warn);
-  font-weight: 600;
 }
 .foot .note {
   margin-left: auto;

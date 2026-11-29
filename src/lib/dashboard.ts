@@ -285,56 +285,34 @@ export function ageMinutes(fromUtc: string, now: string | Date): number {
   return Math.max(0, Math.floor(diff / 60000));
 }
 
-/** "35 min", "3 h" or "2 d": the largest sensible unit, rounded down. */
-export function formatAge(lang: Lang, minutes: number): string {
-  const words = DICTIONARY[lang].age;
-  if (minutes < 60) {
-    return words.minutes(minutes);
-  }
-  const hours = Math.floor(minutes / 60);
-  if (hours < 48) {
-    return words.hours(hours);
-  }
-  return words.days(Math.floor(hours / 24));
-}
+/** The hourly run has stopped: a check older than this is overdue. */
+export const CHECK_LATE_MINUTES = 120;
 
-/** "atualizado há 3 h" / "updated 3 h ago"; stale: "dados de há 9 h" / "data from 9 h ago". */
-export function freshnessText(lang: Lang, stale: boolean, minutes: number): string {
-  const words = DICTIONARY[lang];
-  const lead = stale ? words.staleLead : words.updated;
-  return `${lead} ${words.ago(formatAge(lang, minutes))}`;
-}
-
-export type ProviderFreshness = {
-  provider: string;
-  stale: boolean;
-  /** Fresh: since the snapshot was generated. Stale: since the oldest stale lastSuccessUtc. */
-  ageMinutes: number;
+export type FreshnessWarning = {
+  reason: "stale" | "late";
+  /** Stale: the oldest stale lastSuccessUtc. Late: when the data was generated. */
+  dataUtc: string;
 };
 
-/** One entry per provider, in order of first appearance in `sources`. */
-export function providerFreshness(
+/** Null when all is well; a stale source wins over a late check. */
+export function freshnessWarning(
   sources: SourceStatus[],
   generatedUtc: string,
+  checkedUtc: string | undefined,
   now: string | Date,
-): ProviderFreshness[] {
-  const order: string[] = [];
-  for (const source of sources) {
-    if (!order.includes(source.provider)) {
-      order.push(source.provider);
-    }
+): FreshnessWarning | null {
+  const stale = sources.filter((s) => s.stale);
+  const oldest = stale.reduce<SourceStatus | undefined>(
+    (a, b) => (a !== undefined && a.lastSuccessUtc <= b.lastSuccessUtc ? a : b),
+    undefined,
+  );
+  if (oldest !== undefined) {
+    return { reason: "stale", dataUtc: oldest.lastSuccessUtc };
   }
-  return order.map((provider) => {
-    const stale = sources.filter((s) => s.provider === provider && s.stale);
-    const oldest = stale.reduce<SourceStatus | undefined>(
-      (a, b) => (a !== undefined && a.lastSuccessUtc <= b.lastSuccessUtc ? a : b),
-      undefined,
-    );
-    if (oldest === undefined) {
-      return { provider, stale: false, ageMinutes: ageMinutes(generatedUtc, now) };
-    }
-    return { provider, stale: true, ageMinutes: ageMinutes(oldest.lastSuccessUtc, now) };
-  });
+  if (ageMinutes(checkedUtc ?? generatedUtc, now) > CHECK_LATE_MINUTES) {
+    return { reason: "late", dataUtc: generatedUtc };
+  }
+  return null;
 }
 
 // ── Interest ──

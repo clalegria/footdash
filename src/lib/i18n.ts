@@ -37,11 +37,11 @@ export type Dictionary = {
   /** Short label that replaces the score or kick-off for a match that is off. */
   statusShort: Record<"POSTPONED" | "CANCELLED", string>;
   statusLong: Record<MatchStatus, string>;
-  /** "Atualizado sáb 21 nov, 14:05". */
-  updatedAt: (when: string) => string;
-  /** "verificado de hora a hora": the ingest runs hourly, so an old time isn't broken. */
-  checkedHourly: string;
-  checkedHourlyAt: (time: string) => string;
+  /** "Verificado às 00:02": the footer's one line. */
+  checkedAt: (time: string) => string;
+  /** The header warning; `when` is a formatted date and time. */
+  staleWarning: (when: string) => string;
+  lateWarning: (when: string) => string;
   moveToSecondary: string;
   moveToMain: string;
   mainFull: (max: number) => string;
@@ -107,15 +107,6 @@ export type Dictionary = {
   secondaryCount: (n: number) => string;
   goalsCount: (n: number) => string;
   assistsCount: (n: number) => string;
-  /** "há 3 h" / "3 h ago". */
-  ago: (age: string) => string;
-  updated: string;
-  staleLead: string;
-  age: {
-    minutes: (n: number) => string;
-    hours: (n: number) => string;
-    days: (n: number) => string;
-  };
 };
 
 export const DICTIONARY: Record<Lang, Dictionary> = {
@@ -148,9 +139,9 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
       POSTPONED: "Adiado",
       CANCELLED: "Cancelado",
     },
-    updatedAt: (when) => `Atualizado ${when}`,
-    checkedHourly: "verificado de hora a hora",
-    checkedHourlyAt: (time) => `verificado de hora a hora, último às ${time}`,
+    checkedAt: (time) => `Verificado às ${time}`,
+    staleWarning: (when) => `Dados de ${when} · atualização falhou`,
+    lateWarning: (when) => `Dados de ${when} · verificação em atraso`,
     dayEarlier: "Dia anterior",
     dayLater: "Dia seguinte",
     centerToday: "Centrar no dia de hoje",
@@ -289,14 +280,6 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     secondaryCount: (n) => (n === 1 ? "1 secundária" : `${n} secundárias`),
     goalsCount: (n) => (n === 1 ? "1 golo" : `${n} golos`),
     assistsCount: (n) => (n === 1 ? "1 assistência" : `${n} assistências`),
-    ago: (age) => `há ${age}`,
-    updated: "atualizado",
-    staleLead: "dados de",
-    age: {
-      minutes: (n) => `${n} min`,
-      hours: (n) => `${n} h`,
-      days: (n) => `${n} d`,
-    },
   },
   en: {
     htmlLang: "en",
@@ -327,9 +310,9 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
       POSTPONED: "Postponed",
       CANCELLED: "Cancelled",
     },
-    updatedAt: (when) => `Updated ${when}`,
-    checkedHourly: "checked hourly",
-    checkedHourlyAt: (time) => `checked hourly, last at ${time}`,
+    checkedAt: (time) => `Checked at ${time}`,
+    staleWarning: (when) => `Data from ${when} · update failed`,
+    lateWarning: (when) => `Data from ${when} · check overdue`,
     dayEarlier: "Earlier day",
     dayLater: "Later day",
     centerToday: "Centre on today",
@@ -468,14 +451,6 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     secondaryCount: (n) => `${n} secondary`,
     goalsCount: (n) => (n === 1 ? "1 goal" : `${n} goals`),
     assistsCount: (n) => (n === 1 ? "1 assist" : `${n} assists`),
-    ago: (age) => `${age} ago`,
-    updated: "updated",
-    staleLead: "data from",
-    age: {
-      minutes: (n) => `${n} min`,
-      hours: (n) => `${n} h`,
-      days: (n) => `${n} d`,
-    },
   },
 };
 

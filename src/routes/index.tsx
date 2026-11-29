@@ -7,7 +7,12 @@ import { LeagueTable } from "../components/dashboard/LeagueTable.js";
 import { InterestRail, ViewRail } from "../components/dashboard/Rail.js";
 import { Header } from "../components/Header.js";
 import { useLang } from "../components/LangProvider.js";
-import { type InterestFilter, matchDayRange, teamMatches } from "../lib/dashboard.js";
+import {
+  freshnessWarning,
+  type InterestFilter,
+  matchDayRange,
+  teamMatches,
+} from "../lib/dashboard.js";
 import { isEuropeanFlag } from "../lib/flags.js";
 import { readGoalsOpen, saveGoalsOpen } from "../lib/goalsToggle.js";
 import { readInterestFilter, saveInterestFilter } from "../lib/interestFilter.js";
@@ -32,6 +37,7 @@ import {
   swapInOrder,
 } from "../lib/tablesView.js";
 import { effectiveTiers, readTeamTiers } from "../lib/teamTiers.js";
+import { formatUpdated } from "../lib/time.js";
 import type { Competition, Snapshot, TablesView } from "../model.js";
 
 /** Home: the desktop dashboard (tables on top, a 7-day calendar below). */
@@ -43,9 +49,9 @@ type LoadState =
   | { status: "ready"; snapshot: Snapshot };
 
 function Dashboard() {
-  const { t } = useLang();
+  const { lang, t } = useLang();
   const [state, setState] = useState<LoadState>({ status: "loading" });
-  // Fixed at load: the calendar and the freshness ages are measured from this moment.
+  // Fixed at load: the calendar and the freshness warning are measured from this moment.
   const [now] = useState(() => new Date());
   // Which tables the top half shows, and which club competitions the owner moved. Remembered.
   const [view, setView] = useState<TablesView>(readView);
@@ -231,9 +237,22 @@ function Dashboard() {
       ? undefined
       : snapshot.competitions.find((c) => c.id === filterId);
 
+  const warning = freshnessWarning(
+    snapshot.sources,
+    snapshot.generatedUtc,
+    snapshot.checkedUtc,
+    now,
+  );
+  const warningText =
+    warning === null
+      ? undefined
+      : warning.reason === "stale"
+        ? t.staleWarning(formatUpdated(warning.dataUtc, lang))
+        : t.lateWarning(formatUpdated(warning.dataUtc, lang));
+
   return (
     <div className="app dash">
-      <Header generatedUtc={snapshot.generatedUtc} checkedUtc={snapshot.checkedUtc} />
+      <Header warning={warningText} />
       <ViewRail value={view} onChange={chooseView} />
       <main className={compact ? "leagues compact" : "leagues"} style={leaguesStyle}>
         {view === "national" && columnCount === 0 ? (
@@ -368,7 +387,7 @@ function Dashboard() {
           onFlipGoals={flipGoals}
         />
       </div>
-      <Footer sources={snapshot.sources} generatedUtc={snapshot.generatedUtc} now={now} />
+      <Footer utc={snapshot.checkedUtc ?? snapshot.generatedUtc} />
     </div>
   );
 }

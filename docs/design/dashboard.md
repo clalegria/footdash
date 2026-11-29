@@ -5,7 +5,7 @@ https://claude.ai/artifact/5Jwv5ouwc2r1HKWSTwM1At (sample data, frozen at Sun 22
 
 ## Desktop (DECIDED, owner approved v2 as the baseline, 2026-11-22)
 - **One screen, no page scroll** at ~1440×900. Theme and PT/EN toggles top right; a
-  footer line with per-provider freshness.
+  footer line with the last check time.
 - **Top half**: 7 equal columns: Liga Portugal, PL, La Liga, Serie A, Bundesliga,
   Ligue 1, Champions League. Each is the full table with only `#`, team (short name),
   games played, points and **last-5 form** (up tick W, dot D, down tick L; shape carries
@@ -41,8 +41,8 @@ https://claude.ai/artifact/5Jwv5ouwc2r1HKWSTwM1At (sample data, frozen at Sun 22
 - DECIDED (2026-11-23): "Mais espaço para os jogos" never makes the tables area taller than
   one league header plus 5 rows, in any view. Mini cards hide their leaders; a stack of
   minis shares that height equally and each table shows only the rows that fit (the leader), with no scroll.
-- The top bar shows "Atualizado Sáb 21 Nov, 14:05" (the snapshot's `generatedUtc`, Madeira
-  time), with "verificado de hora a hora" under it. No refresh button for now. A leader row's tooltip reads
+- The top bar shows no time unless something is wrong: "Dados de Sáb 21 Nov, 14:05 · atualização falhou"
+  (a source is stale) or "· verificação em atraso" (no check for 2 h). No refresh button for now. A leader row's tooltip reads
   "Kylian Mbappé (Real Madrid), 13 golos".
 - Under each table, **top-3 scorers and top-3 assists** side by side.
 - **Bottom half**: a calendar of **−3 … +3 days** (today in the middle, with a "now"

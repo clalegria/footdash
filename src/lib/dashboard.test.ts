@@ -4,10 +4,10 @@ import {
   ageMinutes,
   bigMatchIds,
   bucketMatches,
+  CHECK_LATE_MINUTES,
   canShiftWindow,
   channelsText,
-  formatAge,
-  freshnessText,
+  freshnessWarning,
   goalLines,
   hasGoalDetail,
   hasTvDetail,
@@ -18,7 +18,6 @@ import {
   matchInterest,
   passesInterestFilter,
   pickTableLines,
-  providerFreshness,
   shortChannels,
   showsTvSlot,
   sortByInterest,
@@ -204,67 +203,69 @@ describe("matchDayRange and canShiftWindow", () => {
   });
 });
 
-describe("freshness wording", () => {
+describe("ageMinutes", () => {
   it("measures whole minutes and never goes negative", () => {
     expect(ageMinutes("2026-11-22T09:00:00Z", "2026-11-22T12:30:59Z")).toBe(210);
     expect(ageMinutes("2026-11-22T12:00:00Z", "2026-11-22T11:00:00Z")).toBe(0);
   });
-
-  it("picks minutes, hours or days", () => {
-    expect(formatAge("pt", 35)).toBe("35 min");
-    expect(formatAge("pt", 3 * 60 + 20)).toBe("3 h");
-    expect(formatAge("en", 3 * 24 * 60)).toBe("3 d");
-  });
-
-  it("says atualizado ha 3 h in Portuguese and updated 3 h ago in English", () => {
-    expect(freshnessText("pt", false, 3 * 60)).toBe("atualizado há 3 h");
-    expect(freshnessText("en", false, 3 * 60)).toBe("updated 3 h ago");
-  });
-
-  it("words stale data as dados de ha 9 h / data from 9 h ago", () => {
-    expect(freshnessText("pt", true, 9 * 60)).toBe("dados de há 9 h");
-    expect(freshnessText("en", true, 9 * 60)).toBe("data from 9 h ago");
-  });
 });
 
-describe("providerFreshness", () => {
+describe("freshnessWarning", () => {
   const generated = "2026-11-22T09:00:00Z";
-  const now = "2026-11-22T12:00:00Z";
-  const oldest = "2026-11-21T03:00:00Z";
-  const sources: SourceStatus[] = [
-    { competitionId: "a", provider: "espn", lastSuccessUtc: generated, stale: false },
-    { competitionId: "b", provider: "espn", lastSuccessUtc: generated, stale: false },
-    {
-      competitionId: "a",
-      provider: "football-data",
-      lastSuccessUtc: "2026-11-22T03:00:00Z",
-      stale: true,
-    },
-    { competitionId: "b", provider: "football-data", lastSuccessUtc: oldest, stale: true },
-  ];
-
-  it("gives one entry per provider, in order of appearance", () => {
-    const providers = [...new Set(sources.map((s) => s.provider))];
-    const result = providerFreshness(sources, generated, now);
-    expect(result.map((r) => r.provider)).toEqual(providers);
+  const now = new Date("2026-11-22T12:00:00Z");
+  const minutesBefore = (minutes: number): string =>
+    new Date(now.getTime() - minutes * 60000).toISOString();
+  const fresh = (competitionId: string): SourceStatus => ({
+    competitionId,
+    provider: "espn",
+    lastSuccessUtc: generated,
+    stale: false,
+  });
+  const stale = (competitionId: string, lastSuccessUtc: string): SourceStatus => ({
+    competitionId,
+    provider: "football-data",
+    lastSuccessUtc,
+    stale: true,
   });
 
-  it("ages a fresh provider from the generated time", () => {
-    const espn = providerFreshness(sources, generated, now)[0];
-    expect(espn).toEqual({
-      provider: "espn",
-      stale: false,
-      ageMinutes: ageMinutes(generated, now),
+  it("is null when nothing is stale and the check is recent", () => {
+    const checked = minutesBefore(CHECK_LATE_MINUTES / 2);
+    expect(freshnessWarning([fresh("a"), fresh("b")], generated, checked, now)).toBeNull();
+  });
+
+  it("says stale, with the oldest stale lastSuccessUtc", () => {
+    const sources = [
+      fresh("a"),
+      stale("b", "2026-11-22T03:00:00Z"),
+      stale("c", "2026-11-21T03:00:00Z"),
+    ];
+    expect(freshnessWarning(sources, generated, minutesBefore(5), now)).toEqual({
+      reason: "stale",
+      dataUtc: "2026-11-21T03:00:00Z",
     });
   });
 
-  it("ages a stale provider from its oldest stale success", () => {
-    const stale = providerFreshness(sources, generated, now)[1];
-    expect(stale).toEqual({
-      provider: "football-data",
-      stale: true,
-      ageMinutes: ageMinutes(oldest, now),
+  it("says late, with the generated time, when the last check is over the limit", () => {
+    const checked = minutesBefore(CHECK_LATE_MINUTES + 60);
+    expect(freshnessWarning([fresh("a")], generated, checked, now)).toEqual({
+      reason: "late",
+      dataUtc: generated,
     });
+  });
+
+  it("falls back to generatedUtc when there is no checkedUtc", () => {
+    const old = minutesBefore(CHECK_LATE_MINUTES + 1);
+    expect(freshnessWarning([fresh("a")], old, undefined, now)).toEqual({
+      reason: "late",
+      dataUtc: old,
+    });
+    expect(freshnessWarning([fresh("a")], minutesBefore(5), undefined, now)).toBeNull();
+  });
+
+  it("lets a stale source win over a late check", () => {
+    const sources = [stale("a", "2026-11-22T03:00:00Z")];
+    const checked = minutesBefore(CHECK_LATE_MINUTES + 60);
+    expect(freshnessWarning(sources, generated, checked, now)?.reason).toBe("stale");
   });
 });
 

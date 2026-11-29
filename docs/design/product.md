@@ -50,4 +50,4 @@ Mobile-first. Top-right toggles, both remembered per browser:
 - **Tournament** (C/N while active): group tables or bracket list, plus fixtures.
 - **Match actions**: ▶ highlight, ↗ Zerozero, ↗ Transfermarkt (ids from
   `teams.yaml` for priority teams, search URLs otherwise; OPEN: verify URL patterns).
-- **Footer**: per-provider "updated X ago" and stale warnings.
+- **Footer**: "Verificado às 00:02"; stale or overdue data shows a warning in the header.

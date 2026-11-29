@@ -1,14 +1,11 @@
 import { Link, useLocation } from "@tanstack/react-router";
-import { formatCheckTime, formatUpdated } from "../lib/time.js";
 import { useLang } from "./LangProvider.js";
 import { LangToggle } from "./LangToggle.js";
 import { ThemeToggle } from "./ThemeToggle.js";
 
 type HeaderProps = {
-  /** Set once the snapshot is loaded. */
-  generatedUtc?: string;
-  /** The last run that checked; without it the header only says the data is checked hourly. */
-  checkedUtc?: string | undefined;
+  /** Already translated; shown in amber only when the data is stale or the check is overdue. */
+  warning?: string | undefined;
 };
 
 /** The standard settings cog, drawn like the other icons. */
@@ -47,8 +44,8 @@ function BackIcon() {
 }
 
 /** The top bar of every page: brand (a link home), then the page's extras, then the toggles. */
-export function Header({ generatedUtc, checkedUtc }: HeaderProps) {
-  const { lang, t } = useLang();
+export function Header({ warning }: HeaderProps) {
+  const { t } = useLang();
   // On the settings page the gear's place holds the way back to the dashboard.
   const onSettings = useLocation().pathname === "/settings";
   return (
@@ -68,16 +65,7 @@ export function Header({ generatedUtc, checkedUtc }: HeaderProps) {
         </svg>
         footdash
       </Link>
-      {generatedUtc === undefined ? null : (
-        <span className="updated">
-          {t.updatedAt(formatUpdated(generatedUtc, lang))}
-          <span className="checked">
-            {checkedUtc === undefined
-              ? t.checkedHourly
-              : t.checkedHourlyAt(formatCheckTime(checkedUtc))}
-          </span>
-        </span>
-      )}
+      {warning === undefined ? null : <span className="warning">{warning}</span>}
       <div className="toggles">
         <LangToggle />
         <ThemeToggle />

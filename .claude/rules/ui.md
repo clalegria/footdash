@@ -20,7 +20,7 @@ The Vite React app that reads `public/data/*.json`. Page design: `docs/design/pr
 - A "likely" channel (rights map) renders differently from a confirmed one. UK/ES/US
   channels show on hovering the PT channel and in an opened fixture; the all-goals toggle
   never opens a fixture's TV panel.
-- Show staleness: a provider marked `stale` gets a "data from X h ago" badge.
+- Show staleness: a `stale` source, or a check over 2 h old, puts one warning in the header (never names a provider).
 - Charts stay minimal: load the `dataviz` skill before writing one.
 - Routes are TanStack Router file routes in `src/routes/`; `routeTree.gen.ts` is generated,
   never edited.
