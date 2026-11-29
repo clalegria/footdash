@@ -2,71 +2,125 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-11-29T18:17:57.690Z",
+      "lastSuccessUtc": "2026-11-29T19:18:08.335Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-11-29T18:17:57.690Z",
+      "lastSuccessUtc": "2026-11-29T19:18:08.335Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-11-29T18:17:57.690Z",
+      "lastSuccessUtc": "2026-11-29T19:18:08.335Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-11-29T18:17:57.690Z",
+      "lastSuccessUtc": "2026-11-29T19:18:08.335Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-11-29T18:17:57.690Z",
+      "lastSuccessUtc": "2026-11-29T19:18:08.335Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-11-29T18:17:57.690Z",
+      "lastSuccessUtc": "2026-11-29T19:18:08.335Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-11-29T18:17:57.690Z",
+      "lastSuccessUtc": "2026-11-29T19:18:08.335Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-11-29T18:17:57.690Z",
+      "lastSuccessUtc": "2026-11-29T19:18:08.335Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-11-29T18:17:57.690Z",
+      "lastSuccessUtc": "2026-11-29T19:18:08.335Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-11-29T18:17:57.690Z",
+      "lastSuccessUtc": "2026-11-29T19:18:08.335Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-11-29T18:17:57.690Z",
+      "lastSuccessUtc": "2026-11-29T19:18:08.335Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-11-29T18:17:57.690Z",
+      "lastSuccessUtc": "2026-11-29T19:18:08.335Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-11-29T18:17:57.690Z",
+      "lastSuccessUtc": "2026-11-29T19:18:08.335Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "LyJkQioFKAI",
+      "title": "Golo Walace: Gil Vicente (1)-0 Estoril (Liga 26/27 #12)",
+      "publishedUtc": "2026-11-29T19:10:12Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "fewTTWajioI",
+      "title": "Resumo | Arsenal 2-2 Man City | Premier League 26/27",
+      "publishedUtc": "2026-11-29T18:58:34Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "5SRHbHhTfqo",
+      "title": "Auxerre - Marsilya | 12. Hafta MAÇ ÖZETİ | Ligue 1 McDonald's - 2026/2027",
+      "publishedUtc": "2026-11-29T18:57:12Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "6amoqB9qqG8",
+      "title": "Fenerbahçe - Erzurumspor Maç Sonu Teknik Direktör Serkan Özbalta'nın Açıklamaları",
+      "publishedUtc": "2026-11-29T18:55:02Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "WRmYiAgDnIE",
+      "title": "Fenerbahçe - Erzurumspor Maç Sonu Teknik Direktör Emre Belözoğlu'nun Açıklamaları",
+      "publishedUtc": "2026-11-29T18:52:59Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "DX4tBHeCMFM",
+      "title": "The Augsburg Express Is Unstoppable! | HOFFENHEIM - FC AUGSBURG | Highlights | MD 11 – Bundesliga",
+      "publishedUtc": "2026-11-29T18:48:17Z",
+      "channel": "Bundesliga"
+    },
+    {
+      "id": "UUl3KHU8U_s",
+      "title": "Resumo | Grande Prémio do Qatar | Formula 1 2026",
+      "publishedUtc": "2026-11-29T18:37:10Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "Ws8Ae7ROk3I",
+      "title": "Golo de Timber | Arsenal 2-2 Man City | Premier League 26/27",
+      "publishedUtc": "2026-11-29T18:22:40Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "9ukKtDkau-Y",
+      "title": "Fenerbahçe - Erzurumspor FK - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+      "publishedUtc": "2026-11-29T18:21:42Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
     {
       "id": "clejf53_clQ",
       "title": "İrfan Can Kahveci'nin Harika Pasında Mason Greenwood Klas Bitiriyor! | Fenerbahçe - Erzurumspor",
@@ -3966,12 +4020,6 @@
       "title": "ÖZET | Fenerbahçe Tarfin - Anadolu Efes | Türkiye Sigorta Basketbol Süper Ligi",
       "publishedUtc": "2026-11-15T20:20:40Z",
       "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "pT36JTf_TPk",
-      "title": "Honouring Johan Cruijff in the Legacy Match! ❤️ | Highlights Ajax Legends - Barça Legends",
-      "publishedUtc": "2026-11-15T18:38:35Z",
-      "channel": "AFC Ajax"
     }
   ]
 }
