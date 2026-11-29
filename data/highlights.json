@@ -2,71 +2,113 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-11-29T17:18:13.024Z",
+      "lastSuccessUtc": "2026-11-29T17:45:29.001Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-11-29T17:18:13.024Z",
+      "lastSuccessUtc": "2026-11-29T17:45:29.001Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-11-29T17:18:13.024Z",
+      "lastSuccessUtc": "2026-11-29T17:45:29.001Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-11-29T17:18:13.024Z",
+      "lastSuccessUtc": "2026-11-29T17:45:29.001Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-11-29T17:18:13.024Z",
+      "lastSuccessUtc": "2026-11-29T17:45:29.001Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-11-29T17:18:13.024Z",
+      "lastSuccessUtc": "2026-11-29T17:45:29.001Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-11-29T17:18:13.024Z",
+      "lastSuccessUtc": "2026-11-29T17:45:29.001Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-11-29T17:18:13.024Z",
+      "lastSuccessUtc": "2026-11-29T17:45:29.001Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-11-29T17:18:13.024Z",
+      "lastSuccessUtc": "2026-11-29T17:45:29.001Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-11-29T17:18:13.024Z",
+      "lastSuccessUtc": "2026-11-29T17:45:29.001Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-11-29T17:18:13.024Z",
+      "lastSuccessUtc": "2026-11-29T17:45:29.001Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-11-29T17:18:13.024Z",
+      "lastSuccessUtc": "2026-11-29T17:45:29.001Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-11-29T17:18:13.024Z",
+      "lastSuccessUtc": "2026-11-29T17:45:29.001Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "v-mcSpNyC4o",
+      "title": "Brighton - Newcastle United | 12. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "publishedUtc": "2026-11-29T17:39:33Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "A7Lurxa-LA0",
+      "title": "Lovric Riporta i Friulani alla Vittoria | UDINESE-FIORENTINA | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
+      "publishedUtc": "2026-11-29T17:29:08Z",
+      "channel": "Serie A"
+    },
+    {
+      "id": "vraZEJwxakk",
+      "title": "Golo de Raphinha | Deportivo 1-5 Barcelona | LALIGA 26/27",
+      "publishedUtc": "2026-11-29T17:24:01Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "vs2MdiqjJkM",
+      "title": "RC DEPORTIVO 1 - 5 FC BARCELONA | RESUMEN LALIGA EA SPORTS",
+      "publishedUtc": "2026-11-29T17:22:50Z",
+      "channel": "LaLiga"
+    },
+    {
+      "id": "cemV2sckYQQ",
+      "title": "Golo de Havertz | Arsenal 1-1 Man City | Premier League 26/27",
+      "publishedUtc": "2026-11-29T17:20:37Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "dW1Nh5I3GZQ",
+      "title": "Golo de Haaland | Arsenal 0-1 Man City | Premier League 26/27",
+      "publishedUtc": "2026-11-29T17:18:42Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "9j6Vjz_sfhY",
+      "title": "Golo de Raphinha | Deportivo 1-4 Barcelona | LALIGA 26/27",
+      "publishedUtc": "2026-11-29T17:18:13Z",
+      "channel": "DAZN Portugal"
+    },
     {
       "id": "9Cr723zKuJM",
       "title": "Crystal Palace - Hull City | 12. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
@@ -204,12 +246,6 @@
       "title": "Resumo | Everton 1-1 Liverpool | Premier League 26/27",
       "publishedUtc": "2026-11-29T14:25:38Z",
       "channel": "DAZN Portugal"
-    },
-    {
-      "id": "A7Lurxa-LA0",
-      "title": "Lovric Riporta i Friulani alla Vittoria | UDINESE-FIORENTINA | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
-      "publishedUtc": "2026-11-29T14:14:57Z",
-      "channel": "Serie A"
     },
     {
       "id": "kxt_u696--Y",
