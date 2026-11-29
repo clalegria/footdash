@@ -17,6 +17,7 @@ import {
   showsTvSlot,
   sortByInterest,
   tvTitle,
+  withClockStatus,
 } from "../../lib/dashboard.js";
 import { daysAround } from "../../lib/layout.js";
 import type { RoundMatches } from "../../lib/roundTiers.js";
@@ -409,11 +410,13 @@ export function Calendar({
     rounds,
   };
   const buckets = bucketMatches(
-    matches.filter(
-      (m) =>
-        (competitionFilter === null || m.competitionId === competitionFilter) &&
-        passesInterestFilter(m, interestFilter, lookups.main, lookups.secondary, lookups.rounds),
-    ),
+    matches
+      .filter(
+        (m) =>
+          (competitionFilter === null || m.competitionId === competitionFilter) &&
+          passesInterestFilter(m, interestFilter, lookups.main, lookups.secondary, lookups.rounds),
+      )
+      .map((m) => withClockStatus(m, now)),
     now,
     before,
     after,

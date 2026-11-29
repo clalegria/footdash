@@ -61,8 +61,13 @@ function cardClass(flag: string | undefined): string {
 function Dashboard() {
   const { lang, t } = useLang();
   const [state, setState] = useState<LoadState>({ status: "loading" });
-  // Fixed at load: the calendar and the freshness warning are measured from this moment.
-  const [now] = useState(() => new Date());
+  // The calendar and the freshness warning are measured from this moment; it ticks each
+  // minute so an open tab moves the "now" marker and flips kicked-off matches to live.
+  const [now, setNow] = useState(() => new Date());
+  useEffect(() => {
+    const timer = setInterval(() => setNow(new Date()), 60000);
+    return () => clearInterval(timer);
+  }, []);
   // Which tables the top half shows, and which club competitions the owner moved. Remembered.
   const [view, setView] = useState<TablesView>(readView);
   const [overrides, setOverrides] = useState(readOverrides);

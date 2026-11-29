@@ -96,6 +96,22 @@ export function goalLines(match: Match, lang: Lang): GoalLine[] {
   });
 }
 
+// ── Clock status ──
+
+/** How long after kick-off a match still counts as being played: 90 minutes, half-time, stoppage and some spare. */
+export const LIVE_WINDOW_MINUTES = 120;
+
+/**
+ * The snapshot is refreshed hourly, so a match can kick off while it still says SCHEDULED.
+ * Shown as LIVE from kick-off until the window ends, or until the next snapshot says otherwise.
+ */
+export function withClockStatus(match: Match, now: string | Date): Match {
+  if (match.status !== "SCHEDULED") return match;
+  const sinceKickoff = new Date(now).getTime() - new Date(match.kickoffUtc).getTime();
+  if (sinceKickoff < 0 || sinceKickoff >= LIVE_WINDOW_MINUTES * 60000) return match;
+  return { ...match, status: "LIVE" };
+}
+
 /** A finished match with at least one goal has detail to open. */
 export function hasGoalDetail(match: Match): boolean {
   return match.status === "FINISHED" && (match.goals?.length ?? 0) > 0;

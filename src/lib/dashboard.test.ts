@@ -23,6 +23,7 @@ import {
   surname,
   teamMatches,
   tvTitle,
+  withClockStatus,
 } from "./dashboard.js";
 
 function makeRows(count: number): StandingRow[] {
@@ -485,5 +486,26 @@ describe("round matches", () => {
   it("sorts a round match above a plain one", () => {
     const sorted = sortByInterest([other, final], none, none, secondaryRound);
     expect(sorted.map((m) => m.id)).toEqual(["final", "other"]);
+  });
+});
+
+describe("withClockStatus", () => {
+  const match = makeMatch("c1", "2026-11-29T15:00:00Z");
+
+  it("keeps a match before kick-off scheduled", () => {
+    expect(withClockStatus(match, "2026-11-29T14:59:00Z").status).toBe("SCHEDULED");
+  });
+
+  it("shows a kicked-off scheduled match as live for two hours", () => {
+    expect(withClockStatus(match, "2026-11-29T15:00:00Z").status).toBe("LIVE");
+    expect(withClockStatus(match, "2026-11-29T16:59:00Z").status).toBe("LIVE");
+    expect(withClockStatus(match, "2026-11-29T17:00:00Z").status).toBe("SCHEDULED");
+  });
+
+  it("never changes a status the snapshot already moved on", () => {
+    const finished = { ...match, status: "FINISHED" as const };
+    expect(withClockStatus(finished, "2026-11-29T15:30:00Z")).toBe(finished);
+    const postponed = { ...match, status: "POSTPONED" as const };
+    expect(withClockStatus(postponed, "2026-11-29T15:30:00Z").status).toBe("POSTPONED");
   });
 });

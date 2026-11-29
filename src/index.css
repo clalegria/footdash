@@ -867,7 +867,7 @@ button {
   font-variant-numeric: tabular-nums;
   font-weight: 700;
 }
-/* "a decorrer" replaces the score, so the first column grows to fit it. */
+/* "agora" replaces the score, so the first column grows to fit it. */
 /* A day before today: no kick-off column. */
 .m.notime {
   grid-template-columns: 18px minmax(0, 1fr) fit-content(30px);

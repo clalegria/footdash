@@ -69,7 +69,8 @@ https://claude.ai/artifact/5Jwv5ouwc2r1HKWSTwM1At (sample data, frozen at Sun 22
   phase.
 - BUILT: `pnpm ingest` and the dashboard; it fits 1440×900 with real data.
 - DECIDED: leaders show surnames (`surname()` in `src/lib/dashboard.ts`); a live match
-  shows "a decorrer" / "in progress", never a score; team names are ESPN's.
+  shows "agora" / "now", never a score, and so does a scheduled one within 2h of
+  kick-off (the snapshot is hourly; `withClockStatus()`); team names are ESPN's.
 - OPEN: calendar team names truncate; "UEFA Champions League" wraps in its header;
   `hidden_competitions` (teams.yaml) is not applied by ingest yet.
 - DONE: private repo `clalegria/footdash`, `main` pushed (2026-11-22). No `gh` CLI on
