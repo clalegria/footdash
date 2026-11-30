@@ -77,6 +77,8 @@ export type Dictionary = {
   dayLater: string;
   centerToday: string;
   filterLeague: (name: string) => string;
+  /** The filter button of the competition the calendar is filtered to. */
+  filterActive: (name: string) => string;
   clearFilter: string;
   clearTeamFilter: string;
   showTeamMatches: (name: string) => string;
@@ -237,6 +239,8 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     groupLabel: (name) => name.replace(/^Group\s+/, "Grupo "),
     moreOptions: "Mais opções",
     filterLeague: (name) => `Mostrar só os jogos de ${name}`,
+    filterActive: (name) =>
+      `A mostrar só os jogos de ${name}; clique para mostrar todas as competições`,
     clearFilter: "Mostrar os jogos de todas as competições",
     clearTeamFilter: "Limpar filtro da equipa",
     showTeamMatches: (name) => `Mostrar só os jogos de ${name}`,
@@ -463,6 +467,7 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     groupLabel: (name) => name,
     moreOptions: "More options",
     filterLeague: (name) => `Show only ${name} matches`,
+    filterActive: (name) => `Showing only ${name} matches; click to show every competition`,
     clearFilter: "Show matches from all competitions",
     clearTeamFilter: "Clear team filter",
     showTeamMatches: (name) => `Show only ${name} matches`,

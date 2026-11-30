@@ -166,8 +166,10 @@ export function LeagueTable({
           type="button"
           className="lg-btn"
           aria-pressed={filterId === shown.id}
-          aria-label={filterId === shown.id ? t.clearFilter : t.filterLeague(shown.name)}
-          title={filterId === shown.id ? t.clearFilter : t.filterLeague(shown.name)}
+          aria-label={
+            filterId === shown.id ? t.filterActive(shown.name) : t.filterLeague(shown.name)
+          }
+          title={filterId === shown.id ? t.filterActive(shown.name) : t.filterLeague(shown.name)}
           onClick={() => onToggleFilter(shown.id)}
         >
           <FilterIcon />

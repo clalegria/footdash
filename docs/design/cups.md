@@ -1,7 +1,7 @@
 # Domestic cups
 Each Tier A league's card switches to its country's cups (a dropdown, then the same phase
 browser as Libertadores), and settings offers every round of every cup. Handoff from the
-2026-11-29 session; committed 2026-11-29 (`288ae28`).
+2026-11-29 session; pushed 2026-11-30.
 
 ## Built
 - Config: 6 new Tier C cups (EFL Cup, Community Shield, Supercopa, Supercoppa,
@@ -12,20 +12,19 @@ browser as Libertadores), and settings offers every round of every cup. Handoff 
   its whole season once, then the window, carrying earlier rounds' matches forward.
 - Settings: tabs (Display · Teams · Cup rounds); one line of round chips per competition.
 - Card: trophy button, cup `<select>`, `PhaseBrowser` shared with Libertadores; hosted cups
-  get no column and follow their host's view in the calendar.
+  get no column and count as secondary in the calendar (2026-11-30), whatever their host's view.
 
 ## To do, in order
-1. **Push** `288ae28` (the owner runs it).
-2. **Trophy button disabled until the cups are ingested**: done locally on 2026-11-30 (all 12
-   cups and the four European/Libertadores competitions); live once pushed and the cron runs.
+1. **Trophy button disabled until the cups are ingested**: done 2026-11-30 (all 12 cups and
+   the four European/Libertadores competitions).
    PROPOSED: while a league has no cup data, give the disabled button a tooltip saying so.
-3. **Check it live**: one `screenshot-checker` run (desktop + phone) on the cups view
+2. **Check it live**: one `screenshot-checker` run (desktop + phone) on the cups view
    (dropdown, phase bar, ties) and the settings rounds tab. The cup bar and phase bar take
    two bar heights from the table; check it isn't too cramped, and that the phone width has no horizontal scroll.
-4. **First-run cost**: about 50–150 `/summary` calls (assists) for cup matches in the week
+3. **First-run cost**: about 50–150 `/summary` calls (assists) for cup matches in the week
    window, mostly Coupe de France (~100 amateur matches a month). OPEN: if that's too many, skip
    summaries for Tier C in `planGoalDetails` and keep the scoreboard scorers.
-5. **PT TV and highlights for cups**: rights per cup go in `broadcasters-pt.yaml` with
+4. **PT TV and highlights for cups**: rights per cup go in `broadcasters-pt.yaml` with
    `# verify`. The owner confirms them; never guess them.
 
 ## Open

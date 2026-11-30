@@ -398,11 +398,20 @@ describe("a cup hosted by a league", () => {
     ]);
   });
 
-  it("follows its host's view in the calendar", () => {
+  it("is secondary in the calendar, even while its host is main", () => {
     const m = match("m1", "fa-cup", "x", "y");
-    expect(calendarMatches([m], all, {}, [], null).map((x) => x.id)).toEqual(["m1"]);
+    expect(calendarMatches([m], all, {}, [], null).map((x) => x.id)).toEqual([]);
     expect(
       calendarMatches([m], all, { "premier-league": "secondary" }, [], null).map((x) => x.id),
     ).toEqual([]);
+  });
+
+  it("shows in the calendar for a chosen team, a chosen round or its own filter", () => {
+    const m = match("m1", "fa-cup", "x", "y");
+    expect(calendarMatches([m], all, {}, ["x"], null).map((x) => x.id)).toEqual(["m1"]);
+    expect(calendarMatches([m], all, {}, [], null, new Set(["m1"])).map((x) => x.id)).toEqual([
+      "m1",
+    ]);
+    expect(calendarMatches([m], all, {}, [], "fa-cup").map((x) => x.id)).toEqual(["m1"]);
   });
 });
