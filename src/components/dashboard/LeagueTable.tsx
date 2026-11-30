@@ -1,7 +1,6 @@
 import * as DropdownMenu from "@radix-ui/react-dropdown-menu";
 import { useState } from "react";
 import { type HostedCup, nearestCupId } from "../../lib/cups.js";
-import { isEuropeanFlag } from "../../lib/flags.js";
 import { hasPhases } from "../../lib/phases.js";
 import { MAX_MAIN } from "../../lib/tablesView.js";
 import type { Competition, Phase, StandingRow, Team } from "../../model.js";
@@ -121,8 +120,9 @@ export function LeagueTable({
   const moveLabel = moveTo === "secondary" ? t.moveToSecondary : t.moveToMain;
   // Why the move item is off, shown under its label.
   const moveReason = moveReasonOverride ?? (moveTo === "main" ? t.mainFull(MAX_MAIN) : t.mainLast);
-  // The cups button is for domestic leagues only, never European ones.
-  const showCups = competition.type === "league" && !isEuropeanFlag(competition.flag);
+  // The cups button shows only on a league that hosts cups (config `cups:`), so the
+  // Championship has none: English cups live in the Premier League card.
+  const showCups = cups.length > 0;
   // Cups view: the card shows one of the league's cups instead of its table. Not remembered.
   const [cupsView, setCupsView] = useState(false);
   const [cupId, setCupId] = useState<string | null>(null);
@@ -156,7 +156,6 @@ export function LeagueTable({
             aria-label={cupsLabel}
             title={cupsLabel}
             aria-pressed={cupsView}
-            disabled={cups.length === 0}
             onClick={toggleCups}
           >
             <TrophyIcon />

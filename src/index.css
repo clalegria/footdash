@@ -887,9 +887,27 @@ button {
   grid-template-columns: 18px minmax(0, 1fr) fit-content(30px);
 }
 .m .c {
+  position: relative;
   font-family: var(--font-mono);
   font-size: 8.5px;
   color: var(--color-subtle);
+}
+/* A domestic cup: a small gold trophy on the flag's bottom-right corner. */
+.m .c .cup-badge {
+  position: absolute;
+  right: -2px;
+  bottom: -1px;
+  width: 9px;
+  height: 9px;
+  padding: 1px;
+  border-radius: 50%;
+  background: var(--color-background);
+  color: #d4a017;
+  line-height: 0;
+}
+.cup-badge svg {
+  width: 100%;
+  height: 100%;
 }
 .m .n {
   overflow: hidden;

@@ -1,4 +1,5 @@
 import { type CSSProperties, type KeyboardEvent, type ReactNode, useState } from "react";
+import { isHosted } from "../../lib/cups.js";
 import {
   bucketMatches,
   canShiftWindow,
@@ -165,7 +166,10 @@ function MatchLine({
       {showLeft ? <span className="t">{left}</span> : null}
       <span className="c">
         {competition !== undefined && hasFlag(competition.flag) ? (
-          <Flag code={competition.flag} title={competition.name} />
+          <>
+            <Flag code={competition.flag} title={competition.name} />
+            {isHosted(competition) ? <CupBadge /> : null}
+          </>
         ) : (
           (competition?.code ?? "")
         )}
@@ -380,6 +384,17 @@ type Props = {
   /** How many day columns to show (a setting); today sits in the middle, or one left of it for an even count. */
   days: number;
 };
+
+/** A small trophy over the flag of a domestic cup, so its lines differ from the league's. */
+function CupBadge() {
+  return (
+    <span className="cup-badge">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M6 3h12v6a6 6 0 0 1-12 0ZM10 15.5h4V18h3v3H7v-3h3Z" />
+      </svg>
+    </span>
+  );
+}
 
 /** The day columns, today in the middle at first, one line per match; arrows move the window. */
 export function Calendar({
