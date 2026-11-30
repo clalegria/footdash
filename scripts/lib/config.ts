@@ -20,6 +20,8 @@ export const competitionSchema = z.object({
   code: z.string(),
   /** Flag for the header and calendar lines: a country code ("pt", "gb-eng") or "eu" / "eu-ucl" / "eu-uel" / "eu-uecl" / "conmebol". */
   flag: z.string().optional(),
+  /** One or two characters drawn on the corner of the flag, e.g. "2" for a second tier sharing its country's flag. */
+  flag_mark: z.string().min(1).max(2).optional(),
   tier: tierSchema,
   type: z.enum(["league", "cup", "tournament"]),
   /** The tables view it starts in; omitted = main for Tier A, secondary for B, national for N. */

@@ -50,6 +50,14 @@ describe("parseSnapshot", () => {
     expect(parsed?.competitions[0]).toMatchObject({ rounds, hostId: "h" });
   });
 
+  it("reads a competition's flagMark back", () => {
+    const [first, ...rest] = snapshot.competitions;
+    if (first === undefined) throw new Error("no competition");
+    const withMark = { ...snapshot, competitions: [{ ...first, flagMark: "2" }, ...rest] };
+    const parsed = parseSnapshot(JSON.stringify(withMark));
+    expect(parsed?.competitions[0]).toMatchObject({ flagMark: "2" });
+  });
+
   it("reads goals and goal detail back, and a snapshot without them", () => {
     const first = snapshot.matches[0];
     if (first === undefined) throw new Error("no match in the fixture snapshot");

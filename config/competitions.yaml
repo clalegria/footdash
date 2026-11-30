@@ -28,6 +28,8 @@ active_window_days: { past: 14, future: 14 }
 #              match is its final; the owner can change them in settings
 #   cups:      on a league, the cups shown inside its card (a dropdown picks
 #              one); a cup listed here gets no column of its own
+#   flag_mark: one or two characters drawn on the corner of the flag, to tell
+#              apart competitions that share one ("2" = second tier)
 #   cut_lines: a line is drawn under each of these table positions (the last
 #              European place, the last safe place)
 # The dashboard shows Tier A left to right in the order listed here.
@@ -181,6 +183,7 @@ competitions:
     name: EFL Championship
     code: ELC
     flag: gb-eng
+    flag_mark: "2" # second tier: same flag as the Premier League
     tier: B
     type: league
     providers: { footballData: ELC, espn: eng.2 }

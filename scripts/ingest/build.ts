@@ -38,6 +38,11 @@ export function roundInterestField(config: CompetitionConfig): { roundInterest?:
   return { roundInterest: { ...config.rounds } };
 }
 
+/** Config's `flag_mark` as a field for Competition: `{ flagMark }` when set, or nothing. */
+export function flagMarkField(config: CompetitionConfig): { flagMark?: string } {
+  return config.flag_mark === undefined ? {} : { flagMark: config.flag_mark };
+}
+
 /** The league that lists this cup in its `cups:`, if any. */
 export function hostOf(
   config: CompetitionConfig,
@@ -189,6 +194,7 @@ export function buildCompetitionData(
       active,
       code: config.code,
       ...(config.flag !== undefined ? { flag: config.flag } : {}),
+      ...flagMarkField(config),
       cutLines: config.cut_lines,
       defaultView: defaultViewOf(config, host),
       ...roundInterestField(config),

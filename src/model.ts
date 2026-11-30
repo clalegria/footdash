@@ -26,6 +26,8 @@ export type Competition = {
   code: string;
   /** Country code ("pt", "gb-eng"), "eu" / "eu-ucl" / "eu-uel" / "eu-uecl" or "conmebol"; absent = show `code` instead. */
   flag?: string;
+  /** One or two characters drawn on the flag's corner (e.g. "2" for a second tier sharing the country's flag); from config, absent = none. */
+  flagMark?: string;
   /** A hairline is drawn under each of these table positions; from config (# verify). */
   cutLines: number[];
   /** Which tables view shows it by default: main clubs, secondary clubs or national teams; from config. The owner can move a club competition between main and secondary. */

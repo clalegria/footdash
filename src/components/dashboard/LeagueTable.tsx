@@ -145,7 +145,12 @@ export function LeagueTable({
       <div className="lg-head">
         <h2 title={competition.name}>
           {competition.flag === undefined ? null : (
-            <Flag code={competition.flag} title={competition.name} />
+            <span className="flag-box">
+              <Flag code={competition.flag} title={competition.name} />
+              {competition.flagMark === undefined ? null : (
+                <span className="flag-mark">{competition.flagMark}</span>
+              )}
+            </span>
           )}
           {competition.name}
         </h2>

@@ -90,6 +90,17 @@ describe("applyConfig", () => {
     expect(league !== undefined && "hostId" in league).toBe(false);
   });
 
+  it("carries flag_mark from config as flagMark, and leaves it out when unset", () => {
+    const marked: CompetitionConfig = { ...configOf("liga-portugal"), flag_mark: "2" };
+    const { snapshot } = applyConfig(
+      snapshotOf(),
+      options({ competitions: [marked, configOf("champions-league")] }),
+    );
+    expect(snapshot.competitions[0]?.flagMark).toBe("2");
+    const other = snapshot.competitions[1];
+    expect(other !== undefined && "flagMark" in other).toBe(false);
+  });
+
   it("takes favourites and follow from config", () => {
     const { snapshot } = applyConfig(
       snapshotOf(),

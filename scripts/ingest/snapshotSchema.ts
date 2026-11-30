@@ -116,6 +116,7 @@ export const snapshotSchema = z.object({
       active: z.boolean(),
       code: z.string(),
       flag: z.string().optional(),
+      flagMark: z.string().optional(),
       cutLines: z.array(z.number()),
       defaultView: z.enum(["main", "secondary", "national"]),
       rounds: z.array(z.object({ id: z.string(), name: z.string() })).optional(),

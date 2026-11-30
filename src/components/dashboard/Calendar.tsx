@@ -168,7 +168,11 @@ function MatchLine({
         {competition !== undefined && hasFlag(competition.flag) ? (
           <>
             <Flag code={competition.flag} title={competition.name} />
-            {isHosted(competition) ? <CupBadge /> : null}
+            {isHosted(competition) ? (
+              <CupBadge />
+            ) : competition.flagMark !== undefined ? (
+              <span className="flag-mark">{competition.flagMark}</span>
+            ) : null}
           </>
         ) : (
           (competition?.code ?? "")
