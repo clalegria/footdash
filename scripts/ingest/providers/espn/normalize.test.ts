@@ -12,10 +12,12 @@ import {
   normalizeScoreboard,
   normalizeStandings,
   normalizeSummaryGoals,
+  redCardsFromDetails,
   roundIdOf,
   seasonLabel,
   toUtcIso,
 } from "./normalize.js";
+import type { EspnDetail } from "./schemas.js";
 
 function newResolver(): TeamResolver {
   return createTeamResolver(loadTeams().teams);
@@ -371,6 +373,104 @@ describe("goals from the scoreboard", () => {
     const board = normalizeScoreboard(withShootout, "premier-league", newResolver());
     if (!board.ok) throw new Error(board.error);
     expect(board.data.matches[0]?.goals).toEqual(result.data.matches[0]?.goals);
+  });
+});
+
+describe("red cards from the scoreboard", () => {
+  const json = loadEspnFixture("eng1-scoreboard-20261129-cards");
+  const result = normalizeScoreboard(json, "premier-league", newResolver());
+  if (!result.ok) throw new Error(result.error);
+  const byId = (id: string) => result.data.matches.find((m) => m.id === id);
+
+  type RawEvent = {
+    status: { type: { name: string; state: string; completed: boolean } };
+    competitions: { details: EspnDetail[] }[];
+  };
+  const rawEvents = (json as { events: RawEvent[] }).events;
+  const fulham = rawEvents[0]; // Fulham (370, home) v Bournemouth (349, away)
+  if (fulham === undefined) throw new Error("fixture has no first event");
+  const details = fulham.competitions[0]?.details ?? [];
+  const HOME = "370";
+  const AWAY = "349";
+
+  it("reads a second yellow as one plain red card and ignores yellows", () => {
+    // Kluivert (Bournemouth, away): yellow 80', red 90'+6', plus an unnamed yellow at 90'+6'.
+    expect(byId("espn-401879228")?.redCards).toEqual([
+      { minute: "90+6'", side: "away", player: "Justin Kluivert" },
+    ]);
+  });
+
+  it("reads a straight red", () => {
+    // Meunier (Sunderland, home) at 12'.
+    expect(byId("espn-401879224")?.redCards).toEqual([
+      { minute: "12'", side: "home", player: "Thomas Meunier" },
+    ]);
+  });
+
+  it("gives a finished match without a red card an empty list", () => {
+    const clean = details.filter((d) => d.redCard !== true);
+    expect(redCardsFromDetails(clean, HOME, AWAY)).toEqual([]);
+    const board = structuredClone(json) as { events: { competitions: { details: unknown[] }[] }[] };
+    const first = board.events[0]?.competitions[0];
+    if (first === undefined) throw new Error("fixture has no first event");
+    first.details = clean;
+    const again = normalizeScoreboard(board, "premier-league", newResolver());
+    if (!again.ok) throw new Error(again.error);
+    expect(again.data.matches[0]?.status).toBe("FINISHED");
+    expect(again.data.matches[0]?.redCards).toEqual([]);
+  });
+
+  it("omits the player when the card names nobody", () => {
+    const red = details.find((d) => d.redCard === true);
+    if (red === undefined) throw new Error("fixture has no red card");
+    const { athletesInvolved: _named, ...unnamed } = red;
+    expect(redCardsFromDetails([unnamed], HOME, AWAY)).toEqual([{ minute: "90+6'", side: "away" }]);
+    const empty = { ...red, athletesInvolved: [] };
+    expect(redCardsFromDetails([empty], HOME, AWAY)).toEqual([{ minute: "90+6'", side: "away" }]);
+  });
+
+  it("skips a shoot-out entry", () => {
+    const red = details.find((d) => d.redCard === true);
+    if (red === undefined) throw new Error("fixture has no red card");
+    expect(redCardsFromDetails([{ ...red, shootout: true }], HOME, AWAY)).toEqual([]);
+  });
+
+  it("skips an entry whose team is neither side, or with no clock", () => {
+    const red = details.find((d) => d.redCard === true);
+    if (red === undefined) throw new Error("fixture has no red card");
+    expect(redCardsFromDetails([{ ...red, team: { id: "999999" } }], HOME, AWAY)).toEqual([]);
+    expect(redCardsFromDetails([{ ...red, team: undefined }], HOME, AWAY)).toEqual([]);
+    expect(redCardsFromDetails([{ ...red, clock: undefined }], HOME, AWAY)).toEqual([]);
+  });
+
+  it("keeps several reds in the order ESPN lists them, one per side", () => {
+    const red = details.find((d) => d.redCard === true);
+    if (red === undefined) throw new Error("fixture has no red card");
+    const other = { ...red, clock: { displayValue: "12'" }, team: { id: HOME } };
+    expect(redCardsFromDetails([other, red], HOME, AWAY).map((c) => [c.minute, c.side])).toEqual([
+      ["12'", "home"],
+      ["90+6'", "away"],
+    ]);
+  });
+
+  it("sets no redCards on a scheduled match", () => {
+    const board = structuredClone(json) as { events: RawEvent[] };
+    for (const event of board.events) {
+      event.status.type = { name: "STATUS_SCHEDULED", state: "pre", completed: false };
+    }
+    const again = normalizeScoreboard(board, "premier-league", newResolver());
+    if (!again.ok) throw new Error(again.error);
+    expect(again.data.matches.length).toBeGreaterThan(0);
+    for (const match of again.data.matches) {
+      expect(match.status).toBe("SCHEDULED");
+      expect(match.redCards).toBeUndefined();
+    }
+  });
+
+  it("sets redCards on every finished match", () => {
+    const finished = result.data.matches.filter((m) => m.status === "FINISHED");
+    expect(finished.length).toBeGreaterThan(0);
+    for (const match of finished) expect(Array.isArray(match.redCards)).toBe(true);
   });
 });
 

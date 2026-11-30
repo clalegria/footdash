@@ -1028,6 +1028,16 @@ button {
   font-family: var(--font-mono);
   color: var(--color-subtle);
 }
+/* A red card, drawn in CSS so it needs no asset and works in light and dark. */
+.goals .rc {
+  display: inline-block;
+  flex: none;
+  align-self: center;
+  width: 0.55em;
+  height: 0.75em;
+  border-radius: 1px;
+  background: #d92d20;
+}
 .goals .ga {
   color: var(--color-subtle);
 }

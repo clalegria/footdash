@@ -38,15 +38,18 @@ type Lookups = {
 
 /** The goals under a finished match: minute, scorer and assist; away goals are indented. */
 function GoalDetail({ match, notime }: { match: Match; notime: boolean }) {
-  const { lang } = useLang();
+  const { lang, t } = useLang();
   return (
     <div className={notime ? "goals notime" : "goals"}>
       {goalLines(match, lang).map((line) => (
         <div
-          key={`${line.minute}-${line.side}-${line.scorer}`}
+          key={`${line.kind}-${line.minute}-${line.side}-${line.scorer}`}
           className={line.side === "away" ? "g away" : "g"}
         >
           <span className="gm">{line.minute}</span>
+          {line.kind === "red" ? (
+            <span className="rc" role="img" aria-label={t.redCard} title={t.redCard} />
+          ) : null}
           <span className="gs">{line.scorer}</span>
           {line.assist === undefined ? null : <span className="ga">{` · ${line.assist}`}</span>}
         </div>

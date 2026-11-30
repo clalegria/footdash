@@ -30,6 +30,8 @@ Node scripts (run with `tsx`) that fetch providers and write the snapshot the UI
   season start; never read a provider's `form` field. A Tier C cup has no table or form: no
   standings or leaders, and once it has phases only the window's months (`cupMonths`); earlier
   rounds carry over from the previous snapshot within the same season label (`carryOverPhases`).
+  A cup also refetches its whole season once while a finished ESPN match has no `redCards`
+  (`needsFullHistory`); after that run every finished match has the field.
 - **Rounds**: a match's round is its event's `season.slug`, not its date (`roundIdOf`); a
   round id (`quarter-final`, `4th-round`) is the key of config `rounds:` and of settings.
 - **TV** (`tv.ts`, run on every match of the snapshot, carried-over ones too): PT is

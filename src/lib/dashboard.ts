@@ -70,30 +70,55 @@ export function surname(playerName: string): string {
 
 /** One row of a match's goal detail, ready to show. */
 export type GoalLine = {
+  /** "goal" for a goal, "red" for a red card (no assist, and the surname may be empty). */
+  kind: "goal" | "red";
   minute: string;
   side: "home" | "away";
-  /** Scorer surname plus a tag for an own goal or a penalty, e.g. "Salah (g.p.)". */
+  /** Scorer surname plus a tag for an own goal or a penalty, e.g. "Salah (g.p.)"; a red card's player surname. */
   scorer: string;
   /** Assist surname, when the provider gave one. */
   assist?: string;
 };
 
-/** The goal rows of a match, in match order; empty when there are no goals. */
+/**
+ * A minute as a sortable number: "45'" is 45, "45+1'" and "45'+1'" are 45.01, "90'+12'"
+ * is 90.12. Unparsable is infinity, so it sorts last.
+ */
+export function minuteOrder(minute: string): number {
+  const found = /^(\d+)'?(?:\+(\d+)'?)?$/.exec(minute.trim());
+  if (found === null) return Number.POSITIVE_INFINITY;
+  return Number(found[1]) + Number(found[2] ?? "0") / 100;
+}
+
+/**
+ * The goal and red card rows of a match, merged in match order (a goal comes before a red
+ * card in the same minute); empty when there are neither.
+ */
 export function goalLines(match: Match, lang: Lang): GoalLine[] {
   const t = DICTIONARY[lang];
-  return (match.goals ?? []).map((goal) => {
+  const goalRows = (match.goals ?? []).map((goal) => {
     let scorer = surname(goal.scorer);
     if (goal.ownGoal) {
       scorer = `${scorer} ${t.ownGoalTag}`;
     } else if (goal.penalty) {
       scorer = `${scorer} ${t.penaltyTag}`;
     }
-    const line: GoalLine = { minute: goal.minute, side: goal.side, scorer };
+    const line: GoalLine = { kind: "goal", minute: goal.minute, side: goal.side, scorer };
     if (goal.assist !== undefined && goal.assist !== "") {
       line.assist = surname(goal.assist);
     }
     return line;
   });
+  const redRows = (match.redCards ?? []).map(
+    (card): GoalLine => ({
+      kind: "red",
+      minute: card.minute,
+      side: card.side,
+      scorer: card.player === undefined ? "" : surname(card.player),
+    }),
+  );
+  // Array.sort is stable, so goals (listed first) stay before reds of the same minute.
+  return [...goalRows, ...redRows].sort((a, b) => minuteOrder(a.minute) - minuteOrder(b.minute));
 }
 
 // ── Clock status ──
@@ -112,9 +137,12 @@ export function withClockStatus(match: Match, now: string | Date): Match {
   return { ...match, status: "LIVE" };
 }
 
-/** A finished match with at least one goal has detail to open. */
+/** A finished match with at least one goal or red card has detail to open. */
 export function hasGoalDetail(match: Match): boolean {
-  return match.status === "FINISHED" && (match.goals?.length ?? 0) > 0;
+  return (
+    match.status === "FINISHED" &&
+    ((match.goals?.length ?? 0) > 0 || (match.redCards?.length ?? 0) > 0)
+  );
 }
 
 /** Open when the global state says so, unless this match was flipped on its own. */

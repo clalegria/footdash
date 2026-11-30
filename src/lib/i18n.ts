@@ -102,6 +102,8 @@ export type Dictionary = {
   goalsHideAll: string;
   /** Tags after a scorer's name. */
   ownGoalTag: string;
+  /** Label of the red card mark under a finished match. */
+  redCard: string;
   penaltyTag: string;
   /** TV channels: country names, the mark for a rights-map guess, the opened panel. */
   tvCountry: Record<"pt" | TvCountry, string>;
@@ -259,6 +261,7 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     goalsShowAll: "Mostrar golos de todos os jogos",
     goalsHideAll: "Esconder golos",
     ownGoalTag: "(a.g.)",
+    redCard: "Cartão vermelho",
     penaltyTag: "(g.p.)",
     tvCountry: { pt: "Portugal", gb: "Reino Unido", es: "Espanha", us: "EUA" },
     countryName: {
@@ -486,6 +489,7 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     goalsShowAll: "Show goals for all matches",
     goalsHideAll: "Hide goals",
     ownGoalTag: "(o.g.)",
+    redCard: "Red card",
     penaltyTag: "(pen.)",
     tvCountry: { pt: "Portugal", gb: "UK", es: "Spain", us: "US" },
     countryName: {

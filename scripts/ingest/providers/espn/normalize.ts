@@ -10,6 +10,7 @@ import type {
   Match,
   MatchStatus,
   Phase,
+  RedCard,
   Score,
   StandingRow,
   Team,
@@ -177,6 +178,34 @@ function goalsFromDetails(
   return goalsMatchScore(goals, score) ? goals : null;
 }
 
+/**
+ * The red cards of a finished match from the scoreboard's `details`, in ESPN's order.
+ * A second yellow is a red card like any other. An entry with an unknown team or no
+ * minute is skipped; the player is left out when ESPN names nobody.
+ */
+export function redCardsFromDetails(
+  details: EspnDetail[],
+  homeTeamId: string,
+  awayTeamId: string,
+): RedCard[] {
+  const cards: RedCard[] = [];
+  for (const detail of details) {
+    const isRed = detail.redCard === true || detail.type?.text === "Red Card";
+    if (!isRed || detail.shootout === true) continue;
+    const minute = formatMinute(detail.clock?.displayValue);
+    if (minute === null) continue;
+    let side: "home" | "away";
+    if (detail.team?.id === homeTeamId) side = "home";
+    else if (detail.team?.id === awayTeamId) side = "away";
+    else continue;
+    const card: RedCard = { minute, side };
+    const player = detail.athletesInvolved?.[0]?.displayName;
+    if (player !== undefined && player !== "") card.player = player;
+    cards.push(card);
+  }
+  return cards;
+}
+
 function normalizeEvent(
   event: EspnEvent,
   competitionId: string,
@@ -255,6 +284,7 @@ function normalizeEvent(
         match.goals = goals;
         match.goalDetail = "scorers";
       }
+      match.redCards = redCardsFromDetails(details, home.team.id, away.team.id);
     }
   }
 

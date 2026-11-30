@@ -34,7 +34,7 @@ import {
   loadTvOverrides,
 } from "../lib/config.js";
 import { type OnlyKind, parseArgs, unknownIds } from "./args.js";
-import { buildCompetitionData, hostOf, type Windows } from "./build.js";
+import { buildCompetitionData, hostOf, needsFullHistory, type Windows } from "./build.js";
 import { applyFetchedGoals, planGoalDetails } from "./goals.js";
 import { type HighlightStore, mergeHighlights, parseHighlightStore } from "./highlightStore.js";
 import type { HighlightReport } from "./highlights.js";
@@ -188,8 +188,10 @@ async function fetchOne(
     // A Tier C cup goes back as far as either window does.
     const pastDays = Math.max(windows.week.past, windows.active.past);
     const previousPhases = previous?.phases.filter((p) => p.competitionId === config.id) ?? [];
-    // A cup with no phases yet needs its whole season once; after that the window is enough.
-    const fullHistory = previousPhases.length === 0;
+    // A cup with no phases yet, or a finished match whose red cards were never read, needs
+    // its whole season once; after that the window is enough.
+    const previousMatches = previous?.matches.filter((m) => m.competitionId === config.id) ?? [];
+    const fullHistory = needsFullHistory(previousPhases, previousMatches);
     const fetched = await fetchEspnCompetition(
       config,
       now,

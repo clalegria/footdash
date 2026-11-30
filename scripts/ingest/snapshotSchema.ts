@@ -43,6 +43,15 @@ const matchSchema = z.object({
   score: scoreSchema.optional(),
   goals: z.array(goalSchema).optional(),
   goalDetail: z.enum(["scorers", "full"]).optional(),
+  redCards: z
+    .array(
+      z.object({
+        minute: z.string(),
+        side: z.enum(["home", "away"]),
+        player: z.string().optional(),
+      }),
+    )
+    .optional(),
   tvPt: z
     .object({ channels: z.array(z.string()), confidence: z.enum(["confirmed", "likely"]) })
     .optional(),

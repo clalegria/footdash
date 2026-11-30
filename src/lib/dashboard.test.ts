@@ -15,6 +15,7 @@ import {
   isMatchDetailOpen,
   matchDayRange,
   matchInterest,
+  minuteOrder,
   passesInterestFilter,
   pickTableLines,
   shortChannels,
@@ -64,6 +65,22 @@ describe("pickTableLines", () => {
   it("sorts by position even if the rows arrive shuffled", () => {
     const rows = makeRows(6).reverse();
     expect(pickTableLines(rows, [2, 5]).map((l) => l.row.position)).toEqual([1, 2, 3, 4, 5, 6]);
+  });
+});
+
+describe("minuteOrder", () => {
+  it("orders a minute, its stoppage time and the next minute", () => {
+    expect(minuteOrder("45'")).toBe(45);
+    expect(minuteOrder("45'+1'")).toBeCloseTo(45.01);
+    expect(minuteOrder("90'+12'")).toBeCloseTo(90.12);
+    expect(minuteOrder("45'")).toBeLessThan(minuteOrder("45'+1'"));
+    expect(minuteOrder("45'+9'")).toBeLessThan(minuteOrder("46'"));
+    expect(minuteOrder("90'+6'")).toBeGreaterThan(minuteOrder("90'"));
+  });
+
+  it("is Infinity for text it cannot read", () => {
+    expect(minuteOrder("")).toBe(Number.POSITIVE_INFINITY);
+    expect(minuteOrder("half-time")).toBe(Number.POSITIVE_INFINITY);
   });
 });
 
@@ -340,9 +357,9 @@ describe("goal detail", () => {
   it("builds one line per goal with surnames, tags and assists", () => {
     const lines = goalLines(finished, "en");
     expect(lines).toEqual([
-      { minute: "13'", side: "home", scorer: "Salah", assist: "Alexander-Arnold" },
-      { minute: "45+1'", side: "away", scorer: "Fernandes (pen.)" },
-      { minute: "80'", side: "home", scorer: "Maguire (o.g.)" },
+      { minute: "13'", side: "home", kind: "goal", scorer: "Salah", assist: "Alexander-Arnold" },
+      { minute: "45+1'", side: "away", kind: "goal", scorer: "Fernandes (pen.)" },
+      { minute: "80'", side: "home", kind: "goal", scorer: "Maguire (o.g.)" },
     ]);
   });
 
@@ -362,6 +379,79 @@ describe("goal detail", () => {
     const { goals: _goals, ...noGoals } = finished;
     expect(hasGoalDetail(noGoals)).toBe(false);
     expect(hasGoalDetail({ ...finished, status: "LIVE" })).toBe(false);
+  });
+
+  it("a 0-0 with a red card has detail", () => {
+    const redOnly: Match = {
+      ...finished,
+      score: { home: 0, away: 0 },
+      goals: [],
+      redCards: [{ minute: "12'", side: "home", player: "Thomas Meunier" }],
+    };
+    expect(hasGoalDetail(redOnly)).toBe(true);
+    expect(hasGoalDetail({ ...redOnly, redCards: [] })).toBe(false);
+    expect(hasGoalDetail({ ...redOnly, status: "LIVE" })).toBe(false);
+  });
+
+  it("merges red cards into the goals in match order, stoppage time included", () => {
+    const merged: Match = {
+      ...finished,
+      redCards: [
+        { minute: "90+6'", side: "away", player: "Justin Kluivert" },
+        { minute: "45+1'", side: "home", player: "Leny Yoro" },
+        { minute: "80'", side: "away" },
+      ],
+    };
+    const lines = goalLines(merged, "en");
+    expect(lines.map((l) => [l.minute, l.kind])).toEqual([
+      ["13'", "goal"],
+      ["45+1'", "goal"],
+      ["45+1'", "red"],
+      ["80'", "goal"],
+      ["80'", "red"],
+      ["90+6'", "red"],
+    ]);
+    expect(lines.find((l) => l.minute === "45+1'" && l.kind === "red")).toEqual({
+      minute: "45+1'",
+      side: "home",
+      kind: "red",
+      scorer: "Yoro",
+    });
+  });
+
+  it("a red line has the surname, or an empty name, and never an assist", () => {
+    const lines = goalLines(
+      {
+        ...finished,
+        goals: [],
+        redCards: [
+          { minute: "12'", side: "home", player: "Thomas Meunier" },
+          { minute: "30'", side: "away" },
+        ],
+      },
+      "pt",
+    );
+    expect(lines).toEqual([
+      { minute: "12'", side: "home", kind: "red", scorer: "Meunier" },
+      { minute: "30'", side: "away", kind: "red", scorer: "" },
+    ]);
+  });
+
+  it("puts a goal before a red card on the same minute, whichever list holds it first", () => {
+    const tie: Match = {
+      ...finished,
+      goals: [
+        { minute: "80'", side: "home", scorer: "Harry Maguire", ownGoal: false, penalty: false },
+      ],
+      redCards: [{ minute: "80'", side: "away", player: "Somebody Else" }],
+    };
+    expect(goalLines(tie, "en").map((l) => l.kind)).toEqual(["goal", "red"]);
+  });
+
+  it("a red card with no goals list still gives lines", () => {
+    const { goals: _goals, ...noGoals } = finished;
+    const lines = goalLines({ ...noGoals, redCards: [{ minute: "5'", side: "home" }] }, "en");
+    expect(lines.map((l) => l.kind)).toEqual(["red"]);
   });
 
   it("a flip inverts the global state for that match only", () => {

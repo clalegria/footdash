@@ -1,0 +1,488 @@
+{
+  "leagues": [
+    {
+      "season": {
+        "startDate": "2026-06-01T04:00Z",
+        "displayName": "2026-27 English Premier League",
+        "type": {
+          "abbreviation": "2026-27 English Premier League"
+        }
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "401879228",
+      "date": "2026-11-29T14:05Z",
+      "status": {
+        "type": {
+          "name": "STATUS_FULL_TIME",
+          "state": "post",
+          "completed": true
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "1",
+              "team": {
+                "id": "370",
+                "displayName": "Fulham",
+                "shortDisplayName": "Fulham",
+                "abbreviation": "FUL",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png"
+              }
+            },
+            {
+              "homeAway": "away",
+              "score": "2",
+              "team": {
+                "id": "349",
+                "displayName": "AFC Bournemouth",
+                "shortDisplayName": "Bournemouth",
+                "abbreviation": "BOU",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
+              }
+            }
+          ],
+          "details": [
+            {
+              "type": {
+                "text": "Goal"
+              },
+              "clock": {
+                "displayValue": "21'"
+              },
+              "team": {
+                "id": "349"
+              },
+              "scoringPlay": true,
+              "redCard": false,
+              "yellowCard": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "Marcus Tavernier"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Penalty - Scored"
+              },
+              "clock": {
+                "displayValue": "28'"
+              },
+              "team": {
+                "id": "370"
+              },
+              "scoringPlay": true,
+              "redCard": false,
+              "yellowCard": false,
+              "penaltyKick": true,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "Rodrigo Muniz"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "displayValue": "31'"
+              },
+              "team": {
+                "id": "349"
+              },
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "Tyler Adams"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "displayValue": "38'"
+              },
+              "team": {
+                "id": "370"
+              },
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "Shea Charles"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "displayValue": "41'"
+              },
+              "team": {
+                "id": "370"
+              },
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "Ryan Sessegnon"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "displayValue": "52'"
+              },
+              "team": {
+                "id": "349"
+              },
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "Junior Kroupi"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Goal"
+              },
+              "clock": {
+                "displayValue": "62'"
+              },
+              "team": {
+                "id": "349"
+              },
+              "scoringPlay": true,
+              "redCard": false,
+              "yellowCard": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "Justin Kluivert"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "displayValue": "66'"
+              },
+              "team": {
+                "id": "349"
+              },
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "Adrien Truffert"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "displayValue": "80'"
+              },
+              "team": {
+                "id": "349"
+              },
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "Justin Kluivert"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Red Card"
+              },
+              "clock": {
+                "displayValue": "90'+6'"
+              },
+              "team": {
+                "id": "349"
+              },
+              "scoringPlay": false,
+              "redCard": true,
+              "yellowCard": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "Justin Kluivert"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "displayValue": "90'+6'"
+              },
+              "team": {
+                "id": "349"
+              },
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401879224",
+      "date": "2026-11-29T14:05Z",
+      "status": {
+        "type": {
+          "name": "STATUS_FULL_TIME",
+          "state": "post",
+          "completed": true
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "0",
+              "team": {
+                "id": "366",
+                "displayName": "Sunderland",
+                "shortDisplayName": "Sunderland",
+                "abbreviation": "SUN",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
+              }
+            },
+            {
+              "homeAway": "away",
+              "score": "2",
+              "team": {
+                "id": "367",
+                "displayName": "Tottenham Hotspur",
+                "shortDisplayName": "Spurs",
+                "abbreviation": "TOT",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png"
+              }
+            }
+          ],
+          "details": [
+            {
+              "type": {
+                "text": "Red Card"
+              },
+              "clock": {
+                "displayValue": "12'"
+              },
+              "team": {
+                "id": "366"
+              },
+              "scoringPlay": false,
+              "redCard": true,
+              "yellowCard": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "Thomas Meunier"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "displayValue": "23'"
+              },
+              "team": {
+                "id": "367"
+              },
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "Micky van de Ven"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Goal"
+              },
+              "clock": {
+                "displayValue": "35'"
+              },
+              "team": {
+                "id": "367"
+              },
+              "scoringPlay": true,
+              "redCard": false,
+              "yellowCard": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "James Maddison"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "displayValue": "61'"
+              },
+              "team": {
+                "id": "367"
+              },
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "Rodrigo Bentancur"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "displayValue": "64'"
+              },
+              "team": {
+                "id": "366"
+              },
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "Enzo Le Fée"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "displayValue": "66'"
+              },
+              "team": {
+                "id": "366"
+              },
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "Trai Hume"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Goal"
+              },
+              "clock": {
+                "displayValue": "70'"
+              },
+              "team": {
+                "id": "367"
+              },
+              "scoringPlay": true,
+              "redCard": false,
+              "yellowCard": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "displayName": "James Maddison"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

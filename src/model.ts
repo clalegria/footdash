@@ -142,6 +142,20 @@ export type Match = {
    * "full" once the match summary was read (assists where the provider has them).
    */
   goalDetail?: "scorers" | "full";
+  /**
+   * A finished match's red cards, in match order (a second yellow is a red card too).
+   * Set, possibly empty, on every finished ESPN match; absent means never read.
+   */
+  redCards?: RedCard[];
+};
+
+/** One red card of a finished match. */
+export type RedCard = {
+  /** As shown, e.g. "12'" or "90'+6'". */
+  minute: string;
+  side: "home" | "away";
+  /** Full name; absent when the provider names nobody. The UI shortens it to a surname. */
+  player?: string;
 };
 
 /** One goal of a finished match. */

@@ -109,6 +109,19 @@ export type PreviousCompetition = {
 };
 
 /**
+ * Whether a competition needs its whole season fetched: it has no phases yet, or a
+ * finished ESPN match was stored before red cards were read (`redCards` absent). After
+ * one full-history run every finished match has the field, so this can't fire again.
+ */
+export function needsFullHistory(previousPhases: Phase[], previousMatches: Match[]): boolean {
+  if (previousPhases.length === 0) return true;
+  return previousMatches.some(
+    (match) =>
+      match.status === "FINISHED" && match.source === "espn" && match.redCards === undefined,
+  );
+}
+
+/**
  * A Tier C cup fetches only the window's months, so its earlier rounds come from the
  * previous snapshot: its knockout matches join the fetched phases, by round id. A fetched
  * match replaces a previous one with the same id; a previous phase whose round the fetch

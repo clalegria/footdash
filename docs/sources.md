@@ -30,6 +30,9 @@ is the fallback for its 12 competitions when ESPN fails; API-Football only if a 
   `type.text`). `team.id` is the side the goal **counts for**, so an own goal names the
   benefiting team. bel.1, tur.1, gre.1, aut.1 and sco.1 give no assists. One summary request
   per finished match, made once and reused from the previous snapshot (`goalDetail: "full"`).
+  The same `details[]` has the cards (`redCard`/`yellowCard`, the player sometimes
+  missing). A second yellow is a `Red Card` plus an unnamed `Yellow Card` at the same minute;
+  there is no second-yellow flag.
 - **Team ids are shared across competitions**: FC Porto is `437` in Liga Portugal,
   Taça de Portugal and the Champions League, with the same display name. One id space
   for every competition removes most of the cross-provider mapping work.

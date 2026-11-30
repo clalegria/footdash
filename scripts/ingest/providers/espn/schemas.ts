@@ -43,6 +43,9 @@ const detailSchema = z.object({
   penaltyKick: z.boolean().optional(),
   /** True for a penalty shoot-out kick, which is not a goal of the match. */
   shootout: z.boolean().optional(),
+  /** Cards: a second yellow arrives as a red card plus an unnamed yellow at the same minute. */
+  redCard: z.boolean().optional(),
+  yellowCard: z.boolean().optional(),
   /** The scorer first; the scoreboard has no assists. */
   athletesInvolved: z.array(z.object({ displayName: z.string().optional() })).optional(),
 });

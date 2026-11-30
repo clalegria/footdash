@@ -6,6 +6,7 @@ import {
   carryOverPhases,
   defaultViewOf,
   hostOf,
+  needsFullHistory,
   type Windows,
 } from "./build.js";
 import { createTeamResolver } from "./teamIdentity.js";
@@ -379,5 +380,50 @@ describe("carryOverPhases", () => {
       season: "2025-26",
     });
     expect(next.phases.flatMap((p) => p.matches.map((m) => m.id))).toEqual(["n"]);
+  });
+});
+
+describe("needsFullHistory", () => {
+  const matchOf = (id: string, extra: Partial<Match> = {}): Match => ({
+    id,
+    competitionId: "premier-league",
+    kickoffUtc: "2026-11-01T15:00:00Z",
+    status: "FINISHED",
+    home: { id: "a", name: "A" },
+    away: { id: "b", name: "B" },
+    importance: 0,
+    source: "espn",
+    ...extra,
+  });
+  const phaseOf = (matches: Match[]): Phase => ({
+    competitionId: "premier-league",
+    order: 1,
+    name: "League",
+    kind: "ties",
+    round: "league",
+    matches,
+  });
+
+  it("is true with no previous phases", () => {
+    expect(needsFullHistory([], [])).toBe(true);
+  });
+
+  it("is true when a finished ESPN match never had its red cards read", () => {
+    const read = matchOf("read", { redCards: [] });
+    const unread = matchOf("unread");
+    expect(needsFullHistory([phaseOf([read])], [read, unread])).toBe(true);
+  });
+
+  it("is false when every finished ESPN match has redCards, even empty", () => {
+    const read = matchOf("read", { redCards: [] });
+    const carded = matchOf("carded", { redCards: [{ minute: "12'", side: "home" }] });
+    expect(needsFullHistory([phaseOf([read])], [read, carded])).toBe(false);
+  });
+
+  it("ignores unfinished matches and other sources", () => {
+    const read = matchOf("read", { redCards: [] });
+    const scheduled = matchOf("scheduled", { status: "SCHEDULED" });
+    const fallback = matchOf("fallback", { source: "football-data" });
+    expect(needsFullHistory([phaseOf([read])], [read, scheduled, fallback])).toBe(false);
   });
 });
