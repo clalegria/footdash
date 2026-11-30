@@ -420,13 +420,13 @@ describe("red cards from the scoreboard", () => {
     expect(again.data.matches[0]?.redCards).toEqual([]);
   });
 
-  it("omits the player when the card names nobody", () => {
+  it("drops a card that names nobody (a coach's red)", () => {
     const red = details.find((d) => d.redCard === true);
     if (red === undefined) throw new Error("fixture has no red card");
     const { athletesInvolved: _named, ...unnamed } = red;
-    expect(redCardsFromDetails([unnamed], HOME, AWAY)).toEqual([{ minute: "90+6'", side: "away" }]);
+    expect(redCardsFromDetails([unnamed], HOME, AWAY)).toEqual([]);
     const empty = { ...red, athletesInvolved: [] };
-    expect(redCardsFromDetails([empty], HOME, AWAY)).toEqual([{ minute: "90+6'", side: "away" }]);
+    expect(redCardsFromDetails([empty], HOME, AWAY)).toEqual([]);
   });
 
   it("skips a shoot-out entry", () => {

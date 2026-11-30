@@ -3,7 +3,7 @@
  * into the calendar's days, and the wording of data freshness. No React here.
  */
 
-import type { Highlight, Match, SourceStatus, StandingRow, TvInfo } from "../model.js";
+import type { Highlight, Match, RedCard, SourceStatus, StandingRow, TvInfo } from "../model.js";
 import { DICTIONARY, type Lang } from "./i18n.js";
 import type { RoundMatches } from "./roundTiers.js";
 import { calendarDays, madeiraDayKey } from "./time.js";
@@ -109,12 +109,12 @@ export function goalLines(match: Match, lang: Lang): GoalLine[] {
     }
     return line;
   });
-  const redRows = (match.redCards ?? []).map(
+  const redRows = playerRedCards(match).map(
     (card): GoalLine => ({
       kind: "red",
       minute: card.minute,
       side: card.side,
-      scorer: card.player === undefined ? "" : surname(card.player),
+      scorer: surname(card.player ?? ""),
     }),
   );
   // Array.sort is stable, so goals (listed first) stay before reds of the same minute.
@@ -141,8 +141,13 @@ export function withClockStatus(match: Match, now: string | Date): Match {
 export function hasGoalDetail(match: Match): boolean {
   return (
     match.status === "FINISHED" &&
-    ((match.goals?.length ?? 0) > 0 || (match.redCards?.length ?? 0) > 0)
+    ((match.goals?.length ?? 0) > 0 || playerRedCards(match).length > 0)
   );
+}
+
+/** A match's red cards that name a player; an unnamed one is a coach's (older snapshots). */
+function playerRedCards(match: Match): RedCard[] {
+  return (match.redCards ?? []).filter((card) => card.player !== undefined && card.player !== "");
 }
 
 /** Open when the global state says so, unless this match was flipped on its own. */

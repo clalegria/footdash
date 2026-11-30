@@ -399,7 +399,7 @@ describe("goal detail", () => {
       redCards: [
         { minute: "90+6'", side: "away", player: "Justin Kluivert" },
         { minute: "45+1'", side: "home", player: "Leny Yoro" },
-        { minute: "80'", side: "away" },
+        { minute: "80'", side: "away", player: "Marcus Tavernier" },
       ],
     };
     const lines = goalLines(merged, "en");
@@ -419,22 +419,16 @@ describe("goal detail", () => {
     });
   });
 
-  it("a red line has the surname, or an empty name, and never an assist", () => {
+  it("a red line has the surname and never an assist", () => {
     const lines = goalLines(
       {
         ...finished,
         goals: [],
-        redCards: [
-          { minute: "12'", side: "home", player: "Thomas Meunier" },
-          { minute: "30'", side: "away" },
-        ],
+        redCards: [{ minute: "12'", side: "home", player: "Thomas Meunier" }],
       },
       "pt",
     );
-    expect(lines).toEqual([
-      { minute: "12'", side: "home", kind: "red", scorer: "Meunier" },
-      { minute: "30'", side: "away", kind: "red", scorer: "" },
-    ]);
+    expect(lines).toEqual([{ minute: "12'", side: "home", kind: "red", scorer: "Meunier" }]);
   });
 
   it("puts a goal before a red card on the same minute, whichever list holds it first", () => {
@@ -450,8 +444,18 @@ describe("goal detail", () => {
 
   it("a red card with no goals list still gives lines", () => {
     const { goals: _goals, ...noGoals } = finished;
-    const lines = goalLines({ ...noGoals, redCards: [{ minute: "5'", side: "home" }] }, "en");
+    const lines = goalLines(
+      { ...noGoals, redCards: [{ minute: "5'", side: "home", player: "Thomas Meunier" }] },
+      "en",
+    );
     expect(lines.map((l) => l.kind)).toEqual(["red"]);
+  });
+
+  it("skips an unnamed red card (a coach's, in an older snapshot)", () => {
+    const { goals: _goals, ...noGoals } = finished;
+    const coachOnly: Match = { ...noGoals, redCards: [{ minute: "56'", side: "home" }] };
+    expect(goalLines(coachOnly, "en")).toEqual([]);
+    expect(hasGoalDetail(coachOnly)).toBe(false);
   });
 
   it("a flip inverts the global state for that match only", () => {

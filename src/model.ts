@@ -154,7 +154,10 @@ export type RedCard = {
   /** As shown, e.g. "12'" or "90'+6'". */
   minute: string;
   side: "home" | "away";
-  /** Full name; absent when the provider names nobody. The UI shortens it to a surname. */
+  /**
+   * Full name; the UI shortens it to a surname. Ingest keeps only players' cards, but a
+   * snapshot from before 2026-11-30 can hold an unnamed (coach's) card, which the UI skips.
+   */
   player?: string;
 };
 

@@ -180,8 +180,8 @@ function goalsFromDetails(
 
 /**
  * The red cards of a finished match from the scoreboard's `details`, in ESPN's order.
- * A second yellow is a red card like any other. An entry with an unknown team or no
- * minute is skipped; the player is left out when ESPN names nobody.
+ * A second yellow is a red card like any other. An entry with an unknown team, no
+ * minute or no named player is skipped: an unnamed red is a coach's or staff's.
  */
 export function redCardsFromDetails(
   details: EspnDetail[],
@@ -198,10 +198,9 @@ export function redCardsFromDetails(
     if (detail.team?.id === homeTeamId) side = "home";
     else if (detail.team?.id === awayTeamId) side = "away";
     else continue;
-    const card: RedCard = { minute, side };
     const player = detail.athletesInvolved?.[0]?.displayName;
-    if (player !== undefined && player !== "") card.player = player;
-    cards.push(card);
+    if (player === undefined || player === "") continue;
+    cards.push({ minute, side, player });
   }
   return cards;
 }
