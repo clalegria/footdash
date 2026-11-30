@@ -2,76 +2,124 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-11-30T18:17:54.276Z",
+      "lastSuccessUtc": "2026-11-30T20:17:57.435Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-11-30T18:17:54.276Z",
+      "lastSuccessUtc": "2026-11-30T20:17:57.435Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-11-30T18:17:54.276Z",
+      "lastSuccessUtc": "2026-11-30T20:17:57.435Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-11-30T18:17:54.276Z",
+      "lastSuccessUtc": "2026-11-30T20:17:57.435Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-11-30T18:17:54.276Z",
+      "lastSuccessUtc": "2026-11-30T20:17:57.435Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-11-30T18:17:54.276Z",
+      "lastSuccessUtc": "2026-11-30T20:17:57.435Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-11-30T18:17:54.276Z",
+      "lastSuccessUtc": "2026-11-30T20:17:57.435Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-11-30T18:17:54.276Z",
+      "lastSuccessUtc": "2026-11-30T20:17:57.435Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-11-30T18:17:54.276Z",
+      "lastSuccessUtc": "2026-11-30T20:17:57.435Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-11-30T18:17:54.276Z",
+      "lastSuccessUtc": "2026-11-30T20:17:57.435Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-11-30T18:17:54.276Z",
+      "lastSuccessUtc": "2026-11-30T20:17:57.435Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-11-30T18:17:54.276Z",
+      "lastSuccessUtc": "2026-11-30T20:17:57.435Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-11-30T18:17:54.276Z",
+      "lastSuccessUtc": "2026-11-30T20:17:57.435Z",
       "stale": false
     }
   ],
   "videos": [
     {
+      "id": "sK6hDsrDAyY",
+      "title": "Crazy Start at the Via del Mare | LECCE-ATALANTA | HIGHLIGHTS | Serie A 2026/27",
+      "publishedUtc": "2026-11-30T20:14:36Z",
+      "channel": "Serie A"
+    },
+    {
+      "id": "dmVoiQ5fii0",
+      "title": "Resumo: A. Académica 0-0 Torreense - Liga Portugal Meu Super | sport tv",
+      "publishedUtc": "2026-11-30T20:10:40Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "vUjjiaetODg",
+      "title": "Dusan Vlahovic'den Muhteşem Gol | Beşiktaş - Galatasaray | Trendyol Süper Lig",
+      "publishedUtc": "2026-11-30T19:57:08Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "BZfnQ7EhNNI",
+      "title": "Derbide Sahne Barış Alper Yılmaz'ın | Beşiktaş - Galatasaray | Trendyol Süper Lig",
+      "publishedUtc": "2026-11-30T19:57:05Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "hHLywBjndJo",
+      "title": "Göztepe - Trabzonspor Maç Sonu Teknik Direktör Thomas Reis'in Açıklamaları",
+      "publishedUtc": "2026-11-30T19:11:23Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "b52W5DTPJYY",
+      "title": "Göztepe - Trabzonspor Maç Sonu Teknik Direktör Stanimir Stoilov'un Açıklamaları",
+      "publishedUtc": "2026-11-30T19:11:20Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "sK6wKmGCRLE",
+      "title": "Göztepe - Trabzonspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+      "publishedUtc": "2026-11-30T18:18:38Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
       "id": "kjj72Wdr3O4",
       "title": "Maç Öncesi Muhteşem Koreografi | Beşiktaş - Galatasaray | Trendyol Süper Lig",
       "publishedUtc": "2026-11-30T18:10:21Z",
       "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "iJl-5zo7YgY",
+      "title": "DAZN F1 Debrief – Kevlar não protegeu George Russell",
+      "publishedUtc": "2026-11-30T18:08:09Z",
+      "channel": "DAZN Portugal"
     },
     {
       "id": "OcbtTtASE74",
@@ -135,7 +183,7 @@
     },
     {
       "id": "QO2S6IyUx-k",
-      "title": "Highlights  Ajax O15 - Feyenoord O15 | KNVB Beker",
+      "title": "Highlights Ajax O15 - Feyenoord O15 | KNVB Beker",
       "publishedUtc": "2026-11-30T16:00:14Z",
       "channel": "AFC Ajax"
     },
