@@ -110,7 +110,8 @@ export type TitleClass = "highlight" | "excluded" | "plain";
 
 /**
  * "highlight" has a highlight word; "excluded" has an interview/preview/goal word and no
- * highlight word, or any other-team word; "plain" has neither (Ligue 1 titles are just `A - B (2-3) | Week 11`).
+ * highlight word, or any other-team word; "plain" has neither (Ligue 1 titles are just
+ * `A - B (2-3) | Week 11`); only a channel with `plain_titles: true` may use a plain title.
  */
 export function classifyTitle(title: string): TitleClass {
   const normalized = normalizeText(title);
@@ -188,11 +189,13 @@ export function applyHighlights(
   });
   const coveredCompetitions = new Set(input.channels.flatMap((channel) => channel.competitions));
 
-  // Videos that can be used at all: a configured channel, not an interview/preview/goal clip.
+  // Videos that can be used at all: a configured channel, not an interview/preview/goal clip,
+  // and a plain title (no highlight word) only from a channel flagged `plain_titles`.
   const usable = input.videos.flatMap((video) => {
     const index = channelIndex.get(video.channel);
     const titleClass = classifyTitle(video.title);
     if (index === undefined || titleClass === "excluded") return [];
+    if (titleClass === "plain" && input.channels[index]?.plain_titles !== true) return [];
     return [
       { video, titleClass, channelIndex: index, normalizedTitle: normalizeText(video.title) },
     ];

@@ -115,7 +115,7 @@ becomes the primary source, API-Football may not be needed at all.
   `snippet.publishedAt` is when it joined the playlist); no `videoPublishedAt` means
   private or deleted. RSS stays the fallback.
 - **Ligue 1's per-match titles have no "highlights" word** (`OGC NICE - PARIS
-  SAINT-GERMAIN (2-3) | Week 11`); DAZN's carry goal clips (`Golo de …`) with both teams.
+  SAINT-GERMAIN (2-3) | Week 11`), so only it has `plain_titles: true` in config; DAZN's carry goal clips (`Golo de …`) with both teams.
 - **Geo-blocking is not checked** (the probe runs on this PC, not a phone in Portugal).
   Check a few links by hand on the phone.
 

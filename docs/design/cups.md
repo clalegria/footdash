@@ -1,9 +1,9 @@
 # Domestic cups
 Each Tier A league's card switches to its country's cups (a dropdown, then the same phase
 browser as Libertadores), and settings offers every round of every cup. Handoff from the
-2026-11-29 session; the code below is in the working tree, **not committed yet**.
+2026-11-29 session; committed 2026-11-29 (`288ae28`).
 
-## Built (uncommitted; typecheck, 40/40 test files, lint green)
+## Built
 - Config: 6 new Tier C cups (EFL Cup, Community Shield, Supercopa, Supercoppa,
   DFL-Supercup, Trophée des Champions); `cups:` on each Tier A league; `rounds:` keyed by
   round id (finals main, QF/SF secondary; one-match supercups `final` only).
@@ -15,17 +15,10 @@ browser as Libertadores), and settings offers every round of every cup. Handoff 
   get no column and follow their host's view in the calendar.
 
 ## To do, in order
-1. **Commit and push** (the owner runs it):
-   `git add -A`, then
-   `git commit -m "feat: domestic cups and supercups in their league's card, every cup round in settings, settings tabs" -m "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"`,
-   then `git push`.
-2. **Bug: the trophy button is always disabled.** Cause: the snapshot has no Tier C cups
-   (never ingested), so every league gets `cups = []` (`LeagueTable.tsx`, `disabled={cups.length === 0}`).
-   Fix: ingest the cups. Ask the owner first, since it calls ESPN: `pnpm pull-data`, then
-   `pnpm ingest --competitions <the 12 cup ids>,champions-league,europa-league,conference-league,libertadores`
-   (the last four fill `rounds`, so settings shows the UECL play-off and last 16). Or push and
-   let the hourly cron do it. PROPOSED: while a league has no cup data, give the disabled
-   button a tooltip saying so, instead of a silent grey button.
+1. **Push** `288ae28` (the owner runs it).
+2. **Trophy button disabled until the cups are ingested**: done locally on 2026-11-30 (all 12
+   cups and the four European/Libertadores competitions); live once pushed and the cron runs.
+   PROPOSED: while a league has no cup data, give the disabled button a tooltip saying so.
 3. **Check it live**: one `screenshot-checker` run (desktop + phone) on the cups view
    (dropdown, phase bar, ties) and the settings rounds tab. The cup bar and phase bar take
    two bar heights from the table; check it isn't too cramped, and that the phone width has no horizontal scroll.

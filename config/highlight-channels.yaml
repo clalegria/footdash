@@ -4,6 +4,7 @@
 # tries to resolve it from `handle`, and ingest skips the channel. Many official
 # highlights are geo-blocked: what matters is whether they play in Portugal.
 # Findings: docs/sources.md.
+# Only a channel with plain_titles: true gets titles without a highlight word (see Ligue 1).
 
 # Videos older than this many days are forgotten.
 keep_days: 14
@@ -38,10 +39,12 @@ channels:
     handle: seriea
     channel_id: UCBJeMCIeLQos7wacox4hmLQ
     competitions: [serie-a]
+  # Its titles are just "A - B (2-3) | Week 12", with no highlight word.
   - name: Ligue 1
     handle: Ligue1
     channel_id: UCQsH5XtIc9hONE1BQjucM0g
     competitions: [ligue-1]
+    plain_titles: true
   - name: UEFA
     handle: UEFA
     channel_id: UCyGa1YEx9ST66rYrJTGIKOw

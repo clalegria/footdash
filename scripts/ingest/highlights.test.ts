@@ -348,14 +348,57 @@ describe("applyHighlights, scenarios", () => {
     const order = config.channels.map((c) => c.name);
     expect(order.indexOf(sportTv)).toBeLessThan(order.indexOf(ligue1));
     const published = iso(Date.parse(nicePsg.kickoffUtc) + HOUR_MS);
+    // Sport TV is not flagged in config, so flag it here to let its plain title compete.
+    const channels = config.channels.map((c) =>
+      c.name === sportTv ? { ...c, plain_titles: true } : c,
+    );
     const out = highlightOf(
       [
         vid("plainplain1", "Nice - Paris Saint-Germain (2-3)", published, sportTv),
         vid("highlight11", "Nice - Paris Saint-Germain | Résumé", published, ligue1),
       ],
       nicePsg,
+      { channels },
     );
     expect(out.highlight?.channel).toBe(ligue1);
+  });
+
+  describe("plain titles", () => {
+    const beIN = "beIN SPORTS Türkiye";
+    const koreografi =
+      "Maç Öncesi Muhteşem Koreografi | Beşiktaş - Galatasaray | Trendyol Süper Lig";
+    const besiktas = team("besiktas", "Beşiktaş");
+    const galatasaray = team("galatasaray", "Galatasaray");
+    const derby = match("m-bgs", "super-lig", besiktas, galatasaray, "2026-11-28T17:00:00Z");
+    const published = iso(Date.parse(derby.kickoffUtc) + 2 * HOUR_MS);
+
+    it("a plain title from a channel without plain_titles gets no highlight", () => {
+      expect(classifyTitle(koreografi)).toBe("plain");
+      expect(config.channels.find((c) => c.name === beIN)?.plain_titles).toBe(false);
+      const out = applyHighlights(
+        [derby],
+        [besiktas, galatasaray],
+        input([vid("choreo11111", koreografi, published, beIN)]),
+      );
+      expect(out.matches[0]?.highlight).toBeUndefined();
+    });
+
+    it("the same plain title from a channel with plain_titles still matches", () => {
+      const channels = config.channels.map((c) =>
+        c.name === beIN ? { ...c, plain_titles: true } : c,
+      );
+      const out = applyHighlights(
+        [derby],
+        [besiktas, galatasaray],
+        input([vid("choreo11111", koreografi, published, beIN)], { channels }),
+      );
+      expect(out.matches[0]?.highlight?.channel).toBe(beIN);
+    });
+
+    it("only Ligue 1 is flagged in config", () => {
+      const flagged = config.channels.filter((c) => c.plain_titles).map((c) => c.name);
+      expect(flagged).toEqual(["Ligue 1"]);
+    });
   });
 
   it("among equal classes the channel's place in config breaks the tie", () => {

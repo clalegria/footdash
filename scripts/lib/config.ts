@@ -87,6 +87,8 @@ const highlightChannelsFileSchema = z.object({
       handle: z.string().optional(),
       channel_id: z.string().nullable(),
       competitions: z.array(z.string()),
+      /** The channel's highlight titles may lack a highlight word, so a title with no highlight or excluded word still counts. */
+      plain_titles: z.boolean().default(false),
     }),
   ),
 });
