@@ -2,71 +2,77 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-11-30T01:17:52.886Z",
+      "lastSuccessUtc": "2026-11-30T02:17:48.311Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-11-30T01:17:52.886Z",
+      "lastSuccessUtc": "2026-11-30T02:17:48.311Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-11-30T01:17:52.886Z",
+      "lastSuccessUtc": "2026-11-30T02:17:48.311Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-11-30T01:17:52.886Z",
+      "lastSuccessUtc": "2026-11-30T02:17:48.311Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-11-30T01:17:52.886Z",
+      "lastSuccessUtc": "2026-11-30T02:17:48.311Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-11-30T01:17:52.886Z",
+      "lastSuccessUtc": "2026-11-30T02:17:48.311Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-11-30T01:17:52.886Z",
+      "lastSuccessUtc": "2026-11-30T02:17:48.311Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-11-30T01:17:52.886Z",
+      "lastSuccessUtc": "2026-11-30T02:17:48.311Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-11-30T01:17:52.886Z",
+      "lastSuccessUtc": "2026-11-30T02:17:48.311Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-11-30T01:17:52.886Z",
+      "lastSuccessUtc": "2026-11-30T02:17:48.311Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-11-30T01:17:52.886Z",
+      "lastSuccessUtc": "2026-11-30T02:17:48.311Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-11-30T01:17:52.886Z",
+      "lastSuccessUtc": "2026-11-30T02:17:48.311Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-11-30T01:17:52.886Z",
+      "lastSuccessUtc": "2026-11-30T02:17:48.311Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "PF3DQTmXb4o",
+      "title": "Paz e Douvikas Affondano Spalletti | COMO-JUVENTUS | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
+      "publishedUtc": "2026-11-30T01:44:10Z",
+      "channel": "Serie A"
+    },
     {
       "id": "HW9O6Nt-ins",
       "title": "Résumé 12ème journée | Ligue 1 McDonald's 26/27",
@@ -336,12 +342,6 @@
       "title": "William Gomes esteve perto do golo, 56m | FC Porto - Sporting (Liga 26/27 #12)",
       "publishedUtc": "2026-11-29T22:57:51Z",
       "channel": "VSPORTS - Liga Portugal"
-    },
-    {
-      "id": "PF3DQTmXb4o",
-      "title": "Paz e Douvikas Affondano Spalletti | COMO-JUVENTUS | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
-      "publishedUtc": "2026-11-29T22:49:35Z",
-      "channel": "Serie A"
     },
     {
       "id": "DgSRgqRUeks",
@@ -4440,12 +4440,6 @@
       "title": "ROMA-CAGLIARI 4-2 | EXTENDED HIGHLIGHTS | SERIE A 2026/27",
       "publishedUtc": "2026-11-16T10:00:01Z",
       "channel": "Serie A"
-    },
-    {
-      "id": "hH5jjthzsHk",
-      "title": "Momentos de Maior Tensão no Futebol | Premier League, LALIGA & Champions League",
-      "publishedUtc": "2026-11-16T02:17:23Z",
-      "channel": "DAZN Portugal"
     }
   ]
 }
