@@ -24,6 +24,8 @@ const NOW = new Date("2026-11-22T12:00:00Z");
 const HOUR_MS = 60 * 60 * 1000;
 const PRIORITY = ["arsenal", "fc-porto"];
 const COVERED = ["premier-league", "primeira-liga"];
+// Every configured competition is in the snapshot, unless a test says otherwise.
+const CONFIGURED = ["premier-league", "primeira-liga", "serie-a", "fa-cup"];
 
 // fixture[0]: Arsenal - Chelsea (premier-league), fixture[1]: Brentford - Everton
 // (premier-league), fixture[2]: FC Porto - Braga (primeira-liga), fixture[3]:
@@ -35,8 +37,15 @@ function match(index: number, hoursAgo: number, changes: Partial<Match> = {}): M
   return { ...base, kickoffUtc, ...changes };
 }
 
-function plan(matches: Match[]) {
-  return planRun({ matches, priorityTeams: PRIORITY, highlightCompetitions: COVERED, now: NOW });
+function plan(matches: Match[], snapshotCompetitions: string[] = CONFIGURED) {
+  return planRun({
+    matches,
+    priorityTeams: PRIORITY,
+    highlightCompetitions: COVERED,
+    configuredCompetitions: CONFIGURED,
+    snapshotCompetitions,
+    now: NOW,
+  });
 }
 
 const withHighlight = { highlight: { url: "https://example.com/v", title: "t", channel: "c" } };
@@ -123,5 +132,31 @@ describe("planRun highlights", () => {
 
   it("plans nothing for an empty snapshot", () => {
     expect(plan([])).toEqual({ competitions: [], highlights: false, reasons: [] });
+  });
+});
+
+describe("planRun new competitions", () => {
+  const withoutFaCup = ["premier-league", "primeira-liga", "serie-a"];
+
+  it("is due when configured but not in the snapshot, with its reason", () => {
+    const result = plan([], withoutFaCup);
+    expect(result.competitions).toEqual(["fa-cup"]);
+    expect(result.reasons).toContain("fa-cup: in config, not in the snapshot yet");
+    expect(result.highlights).toBe(true);
+  });
+
+  it("is not due for a configured competition that is in the snapshot", () => {
+    expect(plan([], CONFIGURED).competitions).toEqual([]);
+  });
+
+  it("ignores a snapshot competition that is no longer configured", () => {
+    const result = plan([], [...CONFIGURED, "old-cup"]);
+    expect(result.competitions).toEqual([]);
+    expect(result.reasons).toEqual([]);
+  });
+
+  it("lists a missing competition once, sorted, with a due match", () => {
+    const result = plan([match(1, 3), match(1, 4)], withoutFaCup);
+    expect(result.competitions).toEqual(["fa-cup", "premier-league"]);
   });
 });

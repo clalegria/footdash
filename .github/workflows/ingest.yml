@@ -1,8 +1,9 @@
 # Keeps the site's data fresh. The live snapshot (dashboard.json) lives in Cloudflare R2,
 # not in git: every run first downloads it (`pnpm pull-data`), updates it, and uploads it
 # again (`pnpm push-data`) only after a good write. Every hour `pnpm plan` says what is
-# due (a competition whose match should have ended, or a favourite/follow match still
-# without highlights); nothing due still stamps `checkedUtc` with a local re-apply.
+# due (a competition whose match should have ended, a configured competition missing from
+# the snapshot, or a favourite/follow match still without highlights); nothing due still
+# stamps `checkedUtc` with a local re-apply.
 # Once a day, a full ingest. A push to main that touches config/ runs a local re-apply
 # (no ESPN call), so a config change reaches R2 without waiting for the next hour.
 # Only data/highlights.json and data/history/ are committed; `data:` commits skip the

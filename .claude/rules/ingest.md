@@ -48,7 +48,8 @@ Node scripts (run with `tsx`) that fetch providers and write the snapshot the UI
   `--competitions <id>`; a new kind of data gets its own `--only <kind>` entry that runs on
   the previous snapshot. Never a full fetch unless the owner asks for one.
 - **Schedule** (`ingest.yml`): `scripts/schedule/plan.ts` decides each hourly run from the
-  snapshot alone (no state elsewhere); its windows are tuning, change them only if asked.
+  snapshot alone (no state elsewhere), including any configured competition missing from
+  it; its windows are tuning, change them only if asked.
 - **Idempotent**: a rerun the same day overwrites that day's `data/history/` snapshot.
 - **Timestamps are UTC ISO strings**; local time exists only in the UI.
 - **Keys** come from the environment (`.env` locally, Actions secrets in CI). Never log

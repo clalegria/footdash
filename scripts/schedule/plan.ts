@@ -1,6 +1,7 @@
 /**
  * Decides what an hourly run should ingest, from the committed snapshot alone:
- * which competitions have a match that should be over but is not FINISHED yet, and
+ * which competitions have a match that should be over but is not FINISHED yet, which
+ * configured competitions have no entry in the snapshot yet (a newly added one), and
  * whether highlights are worth fetching. Pure: no files, no clock (the caller
  * passes `now`).
  */
@@ -25,6 +26,10 @@ export type PlanInput = {
   priorityTeams: string[];
   /** Competitions covered by at least one highlight channel. */
   highlightCompetitions: string[];
+  /** Ids `pnpm ingest --competitions` accepts (Tier A, B or C in competitions.yaml). */
+  configuredCompetitions: string[];
+  /** Ids of `snapshot.competitions`. */
+  snapshotCompetitions: string[];
   now: Date;
 };
 
@@ -84,6 +89,14 @@ export function planRun(input: PlanInput): RunPlan {
       reasons.push(
         `highlights: ${label(match)} (${match.competitionId}) kicked off ${formatAge(age)} ago, no highlight yet`,
       );
+    }
+  }
+
+  // A competition added to the config has no snapshot entry until something fetches it.
+  for (const id of input.configuredCompetitions) {
+    if (!input.snapshotCompetitions.includes(id)) {
+      competitions.add(id);
+      reasons.push(`${id}: in config, not in the snapshot yet`);
     }
   }
 
