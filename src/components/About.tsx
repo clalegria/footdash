@@ -259,8 +259,12 @@ const KNOWN_ISSUES: readonly { en: string; pt: string }[] = [
     pt: "Os canais de TV vêm de listas de direitos mantidas à mão e podem estar errados ou em falta, sobretudo nas competições mais pequenas.",
   },
   {
-    en: "Highlights are matched by video title, so some matches have none; for some competitions, highlights are mostly or entirely missing.",
-    pt: "Os resumos são associados pelo título do vídeo, por isso alguns jogos não têm resumo; em algumas competições, faltam quase todos ou mesmo todos.",
+    en: "Highlights are matched by video title, so some matches have none, or may occasionally link to videos that aren’t the real highlights; for some competitions, highlights are mostly or entirely missing.",
+    pt: "Os resumos são associados pelo título do vídeo, por isso alguns jogos não têm resumo, ou podem ocasionalmente ter um vídeo que não é o verdadeiro resumo; em algumas competições, faltam quase todos ou mesmo todos.",
+  },
+  {
+    en: "Goals and assists tables often don’t update for several hours.",
+    pt: "As tabelas de golos e assistências muitas vezes demoram várias horas a atualizar.",
   },
   {
     en: "Some highlight videos may be blocked in your country.",
@@ -275,8 +279,12 @@ const KNOWN_ISSUES: readonly { en: string; pt: string }[] = [
     pt: "As linhas de corte nas classificações (lugares europeus, descida) podem não estar totalmente certas.",
   },
   {
-    en: "National-team competitions (World Cup qualifiers, Nations League, tournaments) and domestic cups aren’t shown yet.",
-    pt: "As competições de seleções (qualificação para o Mundial, Liga das Nações, torneios) e as taças nacionais ainda não aparecem.",
+    en: "National-team competitions (World Cup qualifiers, Nations League, tournaments) aren’t shown yet.",
+    pt: "As competições de seleções (qualificação para o Mundial, Liga das Nações, torneios) ainda não aparecem.",
+  },
+  {
+    en: "Some domestic cups aren’t shown yet, most notably the Portuguese Taça da Liga.",
+    pt: "Algumas taças nacionais ainda não aparecem, sobretudo a Taça da Liga portuguesa.",
   },
   {
     en: "Your settings are saved in this browser only: they don’t follow you to another device.",
