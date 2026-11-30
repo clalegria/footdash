@@ -24,8 +24,9 @@ browser as Libertadores), and settings offers every round of every cup. Handoff 
 3. **First-run cost**: about 50–150 `/summary` calls (assists) for cup matches in the week
    window, mostly Coupe de France (~100 amateur matches a month). OPEN: if that's too many, skip
    summaries for Tier C in `planGoalDetails` and keep the scoreboard scorers.
-4. **PT TV and highlights for cups**: rights per cup go in `broadcasters-pt.yaml` with
-   `# verify`. The owner confirms them; never guess them.
+4. **PT TV for cups**: researched 2026-11-30 and in `broadcasters-pt.yaml`, all `# verify`;
+   the owner confirms them. Weak: Supercopa, Supercoppa, DFB-Pokal, DFL-Supercup; none found
+   for the Trophée des Champions. **Highlights for cups**: still to do.
 
 ## Open
 - Taça da Liga and Supertaça are not on ESPN (`docs/sources.md`). OPEN: add API-Football for

@@ -35,8 +35,32 @@ competitions:
     channels: [Sport TV] # owner, 2026-27
   brasileirao:
     channels: [Canal 11] # owner, 2026-27
+  # Domestic cups, researched 2026-11-30 (eco.sapo.pt 29 Aug 2026, ondedabola.pt, TV listings).
+  # Most only show selected matches, so many cup lines will have no game on TV.
+  taca-de-portugal:
+    channels: [Sport TV, RTP, Canal 11] # verify; split per match, needs overrides for accuracy
+  fa-cup:
+    channels: [Sport TV] # verify; Sport TV to 2027-28, DAZN from 2028-29
+  efl-cup:
+    channels: [Sport TV] # verify; Sport TV has EFL rights 2024-28, selected rounds only
+  community-shield:
+    channels: [Sport TV] # verify; the Aug 2026 edition was on Sport TV
+  copa-del-rey:
+    channels: [Sport TV] # verify; exclusive per eco.sapo.pt
+  supercopa:
+    channels: [Sport TV] # verify; weak: Jan 2026 was split Sport TV / Eleven (now DAZN)
+  coppa-italia:
+    channels: [Sport TV] # verify; exclusive per eco.sapo.pt
+  supercoppa:
+    channels: [Sport TV] # verify; weak: assumed bundled with Serie A, no 2026-27 source
   dfb-pokal:
-    channels: [] # TODO verify
+    channels: [DAZN] # verify; weak: one unofficial source
+  dfl-supercup:
+    channels: [DAZN] # verify; weak: DAZN lists it for Portugal, no 2026 source
+  coupe-de-france:
+    channels: [Sport TV] # verify; the May 2026 final was on Sport TV 1
+  trophee-des-champions:
+    channels: [] # verify; no source found for Portugal
 
 national_teams:
   portugal:
