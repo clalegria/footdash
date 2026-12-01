@@ -2,71 +2,125 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-11-30T23:17:48.371Z",
+      "lastSuccessUtc": "2026-12-01T00:17:48.563Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-11-30T23:17:48.371Z",
+      "lastSuccessUtc": "2026-12-01T00:17:48.563Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-11-30T23:17:48.371Z",
+      "lastSuccessUtc": "2026-12-01T00:17:48.563Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-11-30T23:17:48.371Z",
+      "lastSuccessUtc": "2026-12-01T00:17:48.563Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-11-30T23:17:48.371Z",
+      "lastSuccessUtc": "2026-12-01T00:17:48.563Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-11-30T23:17:48.371Z",
+      "lastSuccessUtc": "2026-12-01T00:17:48.563Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-11-30T23:17:48.371Z",
+      "lastSuccessUtc": "2026-12-01T00:17:48.563Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-11-30T23:17:48.371Z",
+      "lastSuccessUtc": "2026-12-01T00:17:48.563Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-11-30T23:17:48.371Z",
+      "lastSuccessUtc": "2026-12-01T00:17:48.563Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-11-30T23:17:48.371Z",
+      "lastSuccessUtc": "2026-12-01T00:17:48.563Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-11-30T23:17:48.371Z",
+      "lastSuccessUtc": "2026-12-01T00:17:48.563Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-11-30T23:17:48.371Z",
+      "lastSuccessUtc": "2026-12-01T00:17:48.563Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-11-30T23:17:48.371Z",
+      "lastSuccessUtc": "2026-12-01T00:17:48.563Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "0F9eazDmiJM",
+      "title": "I Liga (#12) | Casa Pia 1-1 Braga: Flash Interview Alexandre Santana",
+      "publishedUtc": "2026-12-01T00:11:38Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "jaLWydcdzbo",
+      "title": "I Liga (#12) | Casa Pia 1-1 Braga: Flash Interview Franclim Carvalho",
+      "publishedUtc": "2026-12-01T00:10:55Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "_ZEYvnzMVOk",
+      "title": "I Liga (#12) | Casa Pia 1-1 Braga: Flash Interview Victor Gómez",
+      "publishedUtc": "2026-12-01T00:10:02Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "eEN3SWxmMc8",
+      "title": "I Liga (#12) | Casa Pia 1-1 Braga: Flash Interview João Rêgo",
+      "publishedUtc": "2026-12-01T00:09:12Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "2yPC8p3JHeg",
+      "title": "I Liga (#12) | Casa Pia 1-1 Braga: Flash Interview Alexandre Santana",
+      "publishedUtc": "2026-11-30T23:44:16Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "XBZAz3AH8eU",
+      "title": "I Liga (#12) | Casa Pia 1-1 Braga: Flash Interview Franclim Carvalho",
+      "publishedUtc": "2026-11-30T23:43:28Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "VtS3PapDLSw",
+      "title": "I Liga (#12) | Casa Pia 1-1 Braga: Flash Interview Victor Gómez",
+      "publishedUtc": "2026-11-30T23:42:35Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "y4u3acLpyew",
+      "title": "I Liga (#12) | Casa Pia 1-1 Braga: Flash Interview João Rêgo",
+      "publishedUtc": "2026-11-30T23:41:55Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "Fo5SOIdAiQ0",
+      "title": "Inizio Folle al Via del Mare | LECCE-ATALANTA | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
+      "publishedUtc": "2026-11-30T23:29:07Z",
+      "channel": "Serie A"
+    },
     {
       "id": "rdyVhZbFrco",
       "title": "I Liga (#12) | Benfica 4-0 Famalicão: Flash Interview Pavlidis",
@@ -204,12 +258,6 @@
       "title": "Bah acerta no poste logo a abrir a partida, 1m | Benfica - Famalicão (Liga 26/27 #12)",
       "publishedUtc": "2026-11-30T20:25:16Z",
       "channel": "VSPORTS - Liga Portugal"
-    },
-    {
-      "id": "Fo5SOIdAiQ0",
-      "title": "Inizio Folle al Via del Mare | LECCE-ATALANTA | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
-      "publishedUtc": "2026-11-30T20:19:42Z",
-      "channel": "Serie A"
     },
     {
       "id": "IXBeWPAqBGk",
