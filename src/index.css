@@ -1254,6 +1254,8 @@ button {
   width: 100%;
   max-width: 760px;
   margin-inline: auto;
+  /* Room under the site header, so the page title doesn't sit right against it. */
+  padding-top: 18px;
   display: flex;
   flex-direction: column;
   gap: 10px;
@@ -1571,6 +1573,7 @@ button {
   display: flex;
   flex-wrap: wrap;
   align-self: flex-start;
+  margin-bottom: 10px;
   border: 1px solid var(--color-border);
 }
 .about-tab {
@@ -1592,7 +1595,7 @@ button {
   max-width: 65ch;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 18px;
   font-size: 13px;
   line-height: 1.55;
   /* Justified as in alt-hist-race-sim: hyphenating (by the `lang` on .about) only words of
