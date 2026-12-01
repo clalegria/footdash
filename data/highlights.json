@@ -2,71 +2,77 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-01T20:17:48.541Z",
+      "lastSuccessUtc": "2026-12-01T21:17:56.460Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-01T20:17:48.541Z",
+      "lastSuccessUtc": "2026-12-01T21:17:56.460Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-01T20:17:48.541Z",
+      "lastSuccessUtc": "2026-12-01T21:17:56.460Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-01T20:17:48.541Z",
+      "lastSuccessUtc": "2026-12-01T21:17:56.460Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-01T20:17:48.541Z",
+      "lastSuccessUtc": "2026-12-01T21:17:56.460Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-01T20:17:48.541Z",
+      "lastSuccessUtc": "2026-12-01T21:17:56.460Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-01T20:17:48.541Z",
+      "lastSuccessUtc": "2026-12-01T21:17:56.460Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-01T20:17:48.541Z",
+      "lastSuccessUtc": "2026-12-01T21:17:56.460Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-01T20:17:48.541Z",
+      "lastSuccessUtc": "2026-12-01T21:17:56.460Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-01T20:17:48.541Z",
+      "lastSuccessUtc": "2026-12-01T21:17:56.460Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-01T20:17:48.541Z",
+      "lastSuccessUtc": "2026-12-01T21:17:56.460Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-01T20:17:48.541Z",
+      "lastSuccessUtc": "2026-12-01T21:17:56.460Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-01T20:17:48.541Z",
+      "lastSuccessUtc": "2026-12-01T21:17:56.460Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "iJl-5zo7YgY",
+      "title": "DAZN F1 Debrief – Kevlar não protegeu George Russell",
+      "publishedUtc": "2026-12-01T21:00:08Z",
+      "channel": "DAZN Portugal"
+    },
     {
       "id": "S0Hkc2E8PJU",
       "title": "Sol Campbell Reacts To Messages From Premier League Legends | Hall of Fame 2026",
@@ -450,12 +456,6 @@
       "title": "Maç Öncesi Muhteşem Koreografi | Beşiktaş - Galatasaray | Trendyol Süper Lig",
       "publishedUtc": "2026-11-30T18:10:21Z",
       "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "iJl-5zo7YgY",
-      "title": "DAZN F1 Debrief – Kevlar não protegeu George Russell",
-      "publishedUtc": "2026-11-30T18:08:09Z",
-      "channel": "DAZN Portugal"
     },
     {
       "id": "OcbtTtASE74",
@@ -4818,12 +4818,6 @@
       "title": "BATE BOLA: ELENCO DO PALMEIRAS RESPONDE A PERGUNTAS DOS TORCEDORES",
       "publishedUtc": "2026-11-17T22:00:25Z",
       "channel": "CONMEBOL Libertadores"
-    },
-    {
-      "id": "FuoH9KcnK7c",
-      "title": "DAZN F1 - 2027 com luta nunca vista?",
-      "publishedUtc": "2026-11-17T21:00:10Z",
-      "channel": "DAZN Portugal"
     }
   ]
 }
