@@ -12,10 +12,10 @@ The Vite React app that reads `public/data/*.json`. Page design: `docs/design/pr
 - **Every label comes from the PT/EN dictionary**, never a literal in a component; dates
   follow the language too. PT is the default.
 - **Theme**: dark is plain `:root`, light overrides on `:root[data-theme="light"]` (never a
-  nested `@theme`); a blocking script in `index.html` applies the stored choice before
-  first paint. Copy alt-hist-race-sim's `lib/theme.ts` and `ThemeToggle`.
+  nested `@theme`). Light is the default: a blocking script in `index.html` sets it
+  before first paint unless the stored choice is dark.
 - Remembered choices go in `localStorage`, every access in try/catch.
-- **Mobile-first, dark by default.** Check a layout at phone width before desktop.
+- **Mobile-first.** Check a layout at phone width before desktop.
 - **Never fetch a provider from the browser**: no keys, no third-party APIs at runtime.
 - A "likely" channel (rights map) renders differently from a confirmed one. UK/ES/US
   channels show on hovering the PT channel and in an opened fixture; the all-goals toggle

@@ -2,9 +2,9 @@
 
 /*
  * Design tokens in the shadcn/ui shape, as in alt-hist-race-sim: every colour is
- * a CSS variable. Dark is plain `:root` (the default); light overrides the same
+ * a CSS variable. Dark is plain `:root`; light (the default) overrides the same
  * variables on `:root[data-theme="light"]`, set by the blocking script in
- * index.html and by ThemeToggle. `static` keeps tokens that no Tailwind utility
+ * index.html unless the reader chose dark, and by ThemeToggle. `static` keeps tokens that no Tailwind utility
  * uses (the dashboard below styles itself with plain classes) in the output.
  * Graphite neutrals (hue 250) with a pitch-green primary; the dashboard classes
  * are ported from docs/design/mockups/v2.html.
@@ -14,29 +14,30 @@
   --font-mono: "Fira Mono", ui-monospace, monospace;
 
   --color-background: oklch(24% 0.012 250);
-  --color-foreground: oklch(95% 0.004 250);
+  --color-foreground: oklch(88% 0.004 250);
   --color-card: oklch(28% 0.013 250);
-  --color-card-foreground: oklch(95% 0.004 250);
-  /* The band at the top of a card, a table or the page: darker than `card`. */
-  --color-card-header: oklch(21% 0.011 250);
+  --color-card-foreground: oklch(88% 0.004 250);
+  /* The band at the top of a card, a table or the page: a touch lighter than `card` here
+     (a raised surface reads lighter in the dark), darker in light. */
+  --color-card-header: oklch(30.5% 0.012 250);
   --color-muted: oklch(33% 0.014 250);
-  --color-muted-foreground: oklch(78% 0.015 250);
-  --color-subtle: oklch(67% 0.014 250);
-  --color-row-alt: oklch(30% 0.014 250);
-  --color-border: oklch(38% 0.015 250);
+  --color-muted-foreground: oklch(72% 0.015 250);
+  --color-subtle: oklch(66% 0.014 250);
+  --color-row-alt: oklch(29% 0.013 250);
+  --color-border: oklch(34% 0.014 250);
   --color-accent: oklch(35% 0.015 250);
-  --color-primary: oklch(72% 0.15 150);
+  --color-primary: oklch(70% 0.11 150);
   --color-primary-foreground: oklch(20% 0.012 250);
-  --color-primary-soft: oklch(72% 0.15 150 / 0.14);
+  --color-primary-soft: oklch(70% 0.11 150 / 0.12);
   /* Results: win / draw / loss, always paired with a shape, never colour alone. */
-  --color-win: oklch(72% 0.15 150);
+  --color-win: oklch(70% 0.11 150);
   --color-draw: oklch(70% 0.02 250);
-  --color-loss: oklch(65% 0.18 25);
+  --color-loss: oklch(63% 0.14 25);
   --color-warn: oklch(80% 0.13 80);
   /* Header band of a European competition: a muted blue, so it reads as not national. */
-  --color-card-header-eu: oklch(30% 0.06 255);
+  --color-card-header-eu: oklch(31% 0.04 255);
   /* Header band of a South American (CONMEBOL) competition: a muted gold, not the EU blue. */
-  --color-card-header-sa: oklch(31% 0.055 85);
+  --color-card-header-sa: oklch(32% 0.035 85);
 }
 
 :root {

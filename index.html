@@ -6,22 +6,24 @@
     <title>footdash</title>
     <!-- Public but shared by link only: nothing for a search engine here. -->
     <meta name="robots" content="noindex, nofollow" />
-    <meta name="theme-color" content="#16191d" />
+    <meta name="theme-color" content="#eef0f3" />
     <!-- A plain ball, inline so there is no file to serve. -->
     <link
       rel="icon"
       href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='8' cy='8' r='7' fill='%23f5f3f0'/><path fill='%2316191d' d='M8 5l2.4 1.7-.9 2.8H6.5l-.9-2.8z'/></svg>"
     />
     <script>
-      // Runs before first paint so a reader who chose light never sees a flash of
-      // dark first. Dark is the default and needs no attribute, so this only ever
-      // has to act on the stored choice (key shared with src/lib/theme.ts).
+      // Runs before first paint so nobody sees a flash of the wrong theme. Light is
+      // the default: every reader gets it unless they chose dark (key shared with
+      // src/lib/theme.ts). Dark stays the plain CSS, so this script sets light.
+      let storedTheme = null;
       try {
-        if (localStorage.getItem("footdash-theme") === "light") {
-          document.documentElement.setAttribute("data-theme", "light");
-        }
+        storedTheme = localStorage.getItem("footdash-theme");
       } catch {
         // Storage can throw outright; the default theme is a fine answer.
+      }
+      if (storedTheme !== "dark") {
+        document.documentElement.setAttribute("data-theme", "light");
       }
       // The same for the interface size. The key and the 0.8 to 1.4 limits are
       // shared with src/lib/zoom.ts; anything else leaves the CSS default.

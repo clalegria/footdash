@@ -1,15 +1,15 @@
 /**
  * Light and dark, chosen explicitly rather than inherited from the system.
  *
- * Dark is the default and is what plain `:root` carries in `index.css`; light is
- * an override hung off `data-theme="light"` on the document element. That way
- * the common case needs no attribute at all, and a page with JavaScript disabled
- * still renders the intended theme rather than an unstyled one.
+ * Light is the default. Dark is what plain `:root` carries in `index.css` and light
+ * an override hung off `data-theme="light"` on the document element, which the
+ * script in index.html sets before first paint unless the reader chose dark. A page
+ * with JavaScript disabled renders dark, which is still a styled page.
  */
 
 export type Theme = "dark" | "light";
 
-export const DEFAULT_THEME: Theme = "dark";
+export const DEFAULT_THEME: Theme = "light";
 
 /** Where the choice is remembered between visits. Also read by the script in index.html. */
 const STORAGE_KEY = "footdash-theme";
