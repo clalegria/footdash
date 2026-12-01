@@ -2,71 +2,77 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-01T19:17:50.905Z",
+      "lastSuccessUtc": "2026-12-01T20:17:48.541Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-01T19:17:50.905Z",
+      "lastSuccessUtc": "2026-12-01T20:17:48.541Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-01T19:17:50.905Z",
+      "lastSuccessUtc": "2026-12-01T20:17:48.541Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-01T19:17:50.905Z",
+      "lastSuccessUtc": "2026-12-01T20:17:48.541Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-01T19:17:50.905Z",
+      "lastSuccessUtc": "2026-12-01T20:17:48.541Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-01T19:17:50.905Z",
+      "lastSuccessUtc": "2026-12-01T20:17:48.541Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-01T19:17:50.905Z",
+      "lastSuccessUtc": "2026-12-01T20:17:48.541Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-01T19:17:50.905Z",
+      "lastSuccessUtc": "2026-12-01T20:17:48.541Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-01T19:17:50.905Z",
+      "lastSuccessUtc": "2026-12-01T20:17:48.541Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-01T19:17:50.905Z",
+      "lastSuccessUtc": "2026-12-01T20:17:48.541Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-01T19:17:50.905Z",
+      "lastSuccessUtc": "2026-12-01T20:17:48.541Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-01T19:17:50.905Z",
+      "lastSuccessUtc": "2026-12-01T20:17:48.541Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-01T19:17:50.905Z",
+      "lastSuccessUtc": "2026-12-01T20:17:48.541Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "S0Hkc2E8PJU",
+      "title": "Sol Campbell Reacts To Messages From Premier League Legends | Hall of Fame 2026",
+      "publishedUtc": "2026-12-01T19:41:17Z",
+      "channel": "Premier League"
+    },
     {
       "id": "yBd_dKCu2OU",
       "title": "NICO WILLIAMS llega a 25 GOLES y 25 ASISTENCIAS en LALIGA EA SPORTS",
@@ -4818,12 +4824,6 @@
       "title": "DAZN F1 - 2027 com luta nunca vista?",
       "publishedUtc": "2026-11-17T21:00:10Z",
       "channel": "DAZN Portugal"
-    },
-    {
-      "id": "uZ-WhmeP4o8",
-      "title": "Los 20 GOLAZOS más LEJANOS de LALIGA 🎯",
-      "publishedUtc": "2026-11-17T20:00:24Z",
-      "channel": "LaLiga"
     }
   ]
 }
