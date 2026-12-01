@@ -2,71 +2,83 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-01T22:17:56.821Z",
+      "lastSuccessUtc": "2026-12-01T23:17:48.270Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-01T22:17:56.821Z",
+      "lastSuccessUtc": "2026-12-01T23:17:48.270Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-01T22:17:56.821Z",
+      "lastSuccessUtc": "2026-12-01T23:17:48.270Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-01T22:17:56.821Z",
+      "lastSuccessUtc": "2026-12-01T23:17:48.270Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-01T22:17:56.821Z",
+      "lastSuccessUtc": "2026-12-01T23:17:48.270Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-01T22:17:56.821Z",
+      "lastSuccessUtc": "2026-12-01T23:17:48.270Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-01T22:17:56.821Z",
+      "lastSuccessUtc": "2026-12-01T23:17:48.270Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-01T22:17:56.821Z",
+      "lastSuccessUtc": "2026-12-01T23:17:48.270Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-01T22:17:56.821Z",
+      "lastSuccessUtc": "2026-12-01T23:17:48.270Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-01T22:17:56.821Z",
+      "lastSuccessUtc": "2026-12-01T23:17:48.270Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-01T22:17:56.821Z",
+      "lastSuccessUtc": "2026-12-01T23:17:48.270Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-01T22:17:56.821Z",
+      "lastSuccessUtc": "2026-12-01T23:17:48.270Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-01T22:17:56.821Z",
+      "lastSuccessUtc": "2026-12-01T23:17:48.270Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "y501SLI7CMI",
+      "title": "Provedel Manda Chivu ai Quarti | INTER-GENOA | HIGHLIGHTS | COPPA ITALIA FRECCIAROSSA 2026/27",
+      "publishedUtc": "2026-12-01T23:12:36Z",
+      "channel": "Serie A"
+    },
+    {
+      "id": "-PD5geqXFzI",
+      "title": "Provedel Hero in Stoppage Time | INTER-GENOA | HIGHLIGHTS | Coppa Italia Frecciarossa 2026/27",
+      "publishedUtc": "2026-12-01T22:44:49Z",
+      "channel": "Serie A"
+    },
     {
       "id": "iJl-5zo7YgY",
       "title": "DAZN F1 Debrief – Kevlar não protegeu George Russell",
@@ -4806,12 +4818,6 @@
       "title": "Kevin Diks menggemparkan Bundesliga 🇮🇩🤩",
       "publishedUtc": "2026-11-18T06:00:28Z",
       "channel": "Bundesliga"
-    },
-    {
-      "id": "B9qzSXGPwI0",
-      "title": "Mic'd Up - Ryan Babel during Ajax vs. Barça Legends! 🧏‍♂️",
-      "publishedUtc": "2026-11-17T22:54:52Z",
-      "channel": "AFC Ajax"
     }
   ]
 }
