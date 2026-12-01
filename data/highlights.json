@@ -2,71 +2,101 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-01T00:17:48.563Z",
+      "lastSuccessUtc": "2026-12-01T05:41:52.909Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-01T00:17:48.563Z",
+      "lastSuccessUtc": "2026-12-01T05:41:52.909Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-01T00:17:48.563Z",
+      "lastSuccessUtc": "2026-12-01T05:41:52.909Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-01T00:17:48.563Z",
+      "lastSuccessUtc": "2026-12-01T05:41:52.909Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-01T00:17:48.563Z",
+      "lastSuccessUtc": "2026-12-01T05:41:52.909Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-01T00:17:48.563Z",
+      "lastSuccessUtc": "2026-12-01T05:41:52.909Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-01T00:17:48.563Z",
+      "lastSuccessUtc": "2026-12-01T05:41:52.909Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-01T00:17:48.563Z",
+      "lastSuccessUtc": "2026-12-01T05:41:52.909Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-01T00:17:48.563Z",
+      "lastSuccessUtc": "2026-12-01T05:41:52.909Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-01T00:17:48.563Z",
+      "lastSuccessUtc": "2026-12-01T05:41:52.909Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-01T00:17:48.563Z",
+      "lastSuccessUtc": "2026-12-01T05:41:52.909Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-01T00:17:48.563Z",
+      "lastSuccessUtc": "2026-12-01T05:41:52.909Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-01T00:17:48.563Z",
+      "lastSuccessUtc": "2026-12-01T05:41:52.909Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "JzBsk8hl6WU",
+      "title": "Derbide Puanlar Paylaşıldı, Beşiktaş - Galatasaray Derbisi Sonrası Görüntülü Analiz | beIN Teknik #7",
+      "publishedUtc": "2026-12-01T04:00:18Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "vBPSp5b1cdU",
+      "title": "Rabiot La Chiude Subito! | CAGLIARI-MILAN | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
+      "publishedUtc": "2026-12-01T01:44:07Z",
+      "channel": "Serie A"
+    },
+    {
+      "id": "4q_f2M-tm20",
+      "title": "REFCAM RC Deportivo vs FC Barcelona",
+      "publishedUtc": "2026-12-01T01:00:23Z",
+      "channel": "LaLiga"
+    },
+    {
+      "id": "n5p23DP_MKA",
+      "title": "Casa Pia - Braga | 12. Hafta Maç ÖZETİ | Portekiz Ligi - 2026/27",
+      "publishedUtc": "2026-12-01T00:42:53Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "GEObhOTiVe0",
+      "title": "Todos os Golos da Jornada 14 | LALIGA 26/27",
+      "publishedUtc": "2026-12-01T00:36:53Z",
+      "channel": "DAZN Portugal"
+    },
     {
       "id": "0F9eazDmiJM",
       "title": "I Liga (#12) | Casa Pia 1-1 Braga: Flash Interview Alexandre Santana",
@@ -156,12 +186,6 @@
       "title": "Golo G. Lagerbielke: Casa Pia  1-(1) Braga (Liga 26/27 #12)",
       "publishedUtc": "2026-11-30T22:52:39Z",
       "channel": "VSPORTS - Liga Portugal"
-    },
-    {
-      "id": "vBPSp5b1cdU",
-      "title": "Rabiot La Chiude Subito! | CAGLIARI-MILAN | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
-      "publishedUtc": "2026-11-30T22:42:52Z",
-      "channel": "Serie A"
     },
     {
       "id": "qu1Am4dtc5k",
@@ -4746,12 +4770,6 @@
       "title": "Carlos Sainz y Hugo Sánchez: La mentalidad detrás de los campeones | Con los Tacos X Delante",
       "publishedUtc": "2026-11-17T08:49:27Z",
       "channel": "LaLiga"
-    },
-    {
-      "id": "Ct4DvAqHqQM",
-      "title": "MARLON FREITAS RESPONDE A PERGUNTAS DOS PEQUENOS PALMEIRENSES",
-      "publishedUtc": "2026-11-17T00:55:33Z",
-      "channel": "CONMEBOL Libertadores"
     }
   ]
 }
