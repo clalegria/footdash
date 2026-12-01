@@ -153,7 +153,46 @@ export type Dictionary = {
   secondaryCount: (n: number) => string;
   goalsCount: (n: number) => string;
   assistsCount: (n: number) => string;
+  /** Beside a collapsed day of What's new: how many changes it holds. */
+  changesCount: (n: number) => string;
+  /** Hover text of a goal row under a finished match; names are full. */
+  goalTip: (goal: GoalTipParts) => string;
+  /** Hover text of a red card row: the full name, the player's team and the bare minute. */
+  redCardTip: (player: string, team: string, minute: string) => string;
 };
+
+/** What a goal row's hover text says. `minute` is bare, e.g. "7" or "45+1". */
+export type GoalTipParts = {
+  team: string;
+  score: string;
+  minute: string;
+  scorer: string;
+  assist: string | undefined;
+  ownGoal: boolean;
+  penalty: boolean;
+};
+
+function ptGoalTip(goal: GoalTipParts): string {
+  let by = `marcado por ${goal.scorer}`;
+  if (goal.ownGoal) {
+    by = `autogolo de ${goal.scorer}`;
+  } else if (goal.penalty) {
+    by = `marcado de penálti por ${goal.scorer}`;
+  }
+  const assist = goal.assist === undefined ? "" : `, assistência de ${goal.assist}`;
+  return `Golo: ${goal.team} (${goal.score}), minuto ${goal.minute}, ${by}${assist}`;
+}
+
+function enGoalTip(goal: GoalTipParts): string {
+  let by = `scored by ${goal.scorer}`;
+  if (goal.ownGoal) {
+    by = `own goal by ${goal.scorer}`;
+  } else if (goal.penalty) {
+    by = `penalty scored by ${goal.scorer}`;
+  }
+  const assist = goal.assist === undefined ? "" : `, assisted by ${goal.assist}`;
+  return `Goal for ${goal.team} (${goal.score}), minute ${goal.minute}, ${by}${assist}`;
+}
 
 export const DICTIONARY: Record<Lang, Dictionary> = {
   pt: {
@@ -384,6 +423,9 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     secondaryCount: (n) => (n === 1 ? "1 secundária" : `${n} secundárias`),
     goalsCount: (n) => (n === 1 ? "1 golo" : `${n} golos`),
     assistsCount: (n) => (n === 1 ? "1 assistência" : `${n} assistências`),
+    changesCount: (n) => (n === 1 ? "1 novidade" : `${n} novidades`),
+    goalTip: ptGoalTip,
+    redCardTip: (player, team, minute) => `Cartão vermelho: ${player} (${team}), minuto ${minute}`,
   },
   en: {
     htmlLang: "en",
@@ -610,6 +652,9 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     secondaryCount: (n) => `${n} secondary`,
     goalsCount: (n) => (n === 1 ? "1 goal" : `${n} goals`),
     assistsCount: (n) => (n === 1 ? "1 assist" : `${n} assists`),
+    changesCount: (n) => (n === 1 ? "1 change" : `${n} changes`),
+    goalTip: enGoalTip,
+    redCardTip: (player, team, minute) => `Red card to ${player} (${team}), minute ${minute}`,
   },
 };
 

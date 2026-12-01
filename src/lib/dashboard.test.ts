@@ -354,19 +354,62 @@ describe("goal detail", () => {
     ],
   };
 
-  it("builds one line per goal with surnames, tags and assists", () => {
-    const lines = goalLines(finished, "en");
+  const teams = { home: "Liverpool", away: "Man Utd" };
+
+  it("builds one line per goal with initial and surname, tags, assists and a tip", () => {
+    const lines = goalLines(finished, "en", teams);
     expect(lines).toEqual([
-      { minute: "13'", side: "home", kind: "goal", scorer: "Salah", assist: "Alexander-Arnold" },
-      { minute: "45+1'", side: "away", kind: "goal", scorer: "Fernandes (pen.)" },
-      { minute: "80'", side: "home", kind: "goal", scorer: "Maguire (o.g.)" },
+      {
+        minute: "13'",
+        side: "home",
+        kind: "goal",
+        scorer: "M. Salah",
+        assist: "T. Alexander-Arnold",
+        tip: "Goal for Liverpool (1-0), minute 13, scored by Mohamed Salah, assisted by Trent Alexander-Arnold",
+      },
+      {
+        minute: "45+1'",
+        side: "away",
+        kind: "goal",
+        scorer: "B. Fernandes (pen.)",
+        tip: "Goal for Man Utd (1-1), minute 45+1, penalty scored by Bruno Fernandes",
+      },
+      {
+        minute: "80'",
+        side: "home",
+        kind: "goal",
+        scorer: "H. Maguire (o.g.)",
+        tip: "Goal for Liverpool (2-1), minute 80, own goal by Harry Maguire",
+      },
     ]);
   });
 
-  it("tags follow the language", () => {
-    const lines = goalLines(finished, "pt");
-    expect(lines[1]?.scorer).toBe("Fernandes (g.p.)");
-    expect(lines[2]?.scorer).toBe("Maguire (a.g.)");
+  it("tags and tips follow the language", () => {
+    const lines = goalLines(finished, "pt", teams);
+    expect(lines[1]?.scorer).toBe("B. Fernandes (g.p.)");
+    expect(lines[2]?.scorer).toBe("H. Maguire (a.g.)");
+    expect(lines[0]?.tip).toBe(
+      "Golo: Liverpool (1-0), minuto 13, marcado por Mohamed Salah, assistência de Trent Alexander-Arnold",
+    );
+  });
+
+  it("counts the score in match order, whatever order the goals are listed in", () => {
+    const reversed: Match = { ...finished, goals: [...(finished.goals ?? [])].reverse() };
+    expect(goalLines(reversed, "en", teams).map((l) => l.tip.split(",")[0])).toEqual([
+      "Goal for Liverpool (1-0)",
+      "Goal for Man Utd (1-1)",
+      "Goal for Liverpool (2-1)",
+    ]);
+  });
+
+  it("keeps a one-word name whole and names the teams from the match by default", () => {
+    const pepe: Match = {
+      ...finished,
+      goals: [{ minute: "5'", side: "home", scorer: "Pepê", ownGoal: false, penalty: false }],
+    };
+    const [line] = goalLines(pepe, "en");
+    expect(line?.scorer).toBe("Pepê");
+    expect(line?.tip).toBe(`Goal for ${finished.home.name} (1-0), minute 5, scored by Pepê`);
   });
 
   it("has no lines without goals", () => {
@@ -415,11 +458,12 @@ describe("goal detail", () => {
       minute: "45+1'",
       side: "home",
       kind: "red",
-      scorer: "Yoro",
+      scorer: "L. Yoro",
+      tip: `Red card to Leny Yoro (${finished.home.name}), minute 45+1`,
     });
   });
 
-  it("a red line has the surname and never an assist", () => {
+  it("a red line has the initial and surname, a tip and never an assist", () => {
     const lines = goalLines(
       {
         ...finished,
@@ -427,8 +471,17 @@ describe("goal detail", () => {
         redCards: [{ minute: "12'", side: "home", player: "Thomas Meunier" }],
       },
       "pt",
+      teams,
     );
-    expect(lines).toEqual([{ minute: "12'", side: "home", kind: "red", scorer: "Meunier" }]);
+    expect(lines).toEqual([
+      {
+        minute: "12'",
+        side: "home",
+        kind: "red",
+        scorer: "T. Meunier",
+        tip: "Cartão vermelho: Thomas Meunier (Liverpool), minuto 12",
+      },
+    ]);
   });
 
   it("puts a goal before a red card on the same minute, whichever list holds it first", () => {

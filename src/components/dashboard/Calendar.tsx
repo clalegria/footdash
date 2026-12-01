@@ -37,14 +37,23 @@ type Lookups = {
 };
 
 /** The goals under a finished match: minute, scorer and assist; away goals are indented. */
-function GoalDetail({ match, notime }: { match: Match; notime: boolean }) {
+function GoalDetail({
+  match,
+  notime,
+  teams,
+}: {
+  match: Match;
+  notime: boolean;
+  teams: { home: string; away: string };
+}) {
   const { lang, t } = useLang();
   return (
     <div className={notime ? "goals notime" : "goals"}>
-      {goalLines(match, lang).map((line) => (
+      {goalLines(match, lang, teams).map((line) => (
         <div
           key={`${line.kind}-${line.minute}-${line.side}-${line.scorer}`}
           className={line.side === "away" ? "g away" : "g"}
+          title={line.tip}
         >
           <span className="gm">{line.minute}</span>
           {line.kind === "red" ? (
@@ -226,7 +235,7 @@ function MatchLine({
       {tvExpandable ? (
         <TvPanel match={match} notime={!showLeft} />
       ) : (
-        <GoalDetail match={match} notime={!showLeft} />
+        <GoalDetail match={match} notime={!showLeft} teams={{ home: homeShort, away: awayShort }} />
       )}
     </>
   );

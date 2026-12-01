@@ -66,6 +66,19 @@ export function surname(playerName: string): string {
   return words.slice(start).join(" ");
 }
 
+/**
+ * A player as "K. Mbappé": first initial and surname, so a common surname stays clear.
+ * A one-word name ("Pepê") stays whole.
+ */
+export function initialAndSurname(playerName: string): string {
+  const words = playerName.trim().split(/\s+/);
+  const last = surname(playerName);
+  if (words.length <= 1 || last === "") {
+    return last;
+  }
+  return `${words[0]?.charAt(0) ?? ""}. ${last}`;
+}
+
 // ── Goals ──
 
 /** One row of a match's goal detail, ready to show. */
@@ -78,6 +91,8 @@ export type GoalLine = {
   scorer: string;
   /** Assist surname, when the provider gave one. */
   assist?: string;
+  /** Hover text with full names, e.g. "Goal for Benfica (1-0), minute 7, scored by ...". */
+  tip: string;
 };
 
 /**
@@ -92,20 +107,46 @@ export function minuteOrder(minute: string): number {
 
 /**
  * The goal and red card rows of a match, merged in match order (a goal comes before a red
- * card in the same minute); empty when there are neither.
+ * card in the same minute); empty when there are neither. `teams` names the sides in the
+ * hover text; it defaults to the names on the match.
  */
-export function goalLines(match: Match, lang: Lang): GoalLine[] {
+export function goalLines(
+  match: Match,
+  lang: Lang,
+  teams: { home: string; away: string } = { home: match.home.name, away: match.away.name },
+): GoalLine[] {
   const t = DICTIONARY[lang];
-  const goalRows = (match.goals ?? []).map((goal) => {
-    let scorer = surname(goal.scorer);
+  // Goals in match order, so the score after each one can be counted as we go.
+  const goals = [...(match.goals ?? [])].sort(
+    (a, b) => minuteOrder(a.minute) - minuteOrder(b.minute),
+  );
+  let homeGoals = 0;
+  let awayGoals = 0;
+  const goalRows = goals.map((goal) => {
+    if (goal.side === "home") {
+      homeGoals += 1;
+    } else {
+      awayGoals += 1;
+    }
+    let scorer = initialAndSurname(goal.scorer);
     if (goal.ownGoal) {
       scorer = `${scorer} ${t.ownGoalTag}`;
     } else if (goal.penalty) {
       scorer = `${scorer} ${t.penaltyTag}`;
     }
-    const line: GoalLine = { kind: "goal", minute: goal.minute, side: goal.side, scorer };
-    if (goal.assist !== undefined && goal.assist !== "") {
-      line.assist = surname(goal.assist);
+    const hasAssist = goal.assist !== undefined && goal.assist !== "";
+    const tip = t.goalTip({
+      team: teams[goal.side],
+      score: `${homeGoals}-${awayGoals}`,
+      minute: bareMinute(goal.minute),
+      scorer: goal.scorer,
+      assist: hasAssist ? goal.assist : undefined,
+      ownGoal: goal.ownGoal,
+      penalty: goal.penalty,
+    });
+    const line: GoalLine = { kind: "goal", minute: goal.minute, side: goal.side, scorer, tip };
+    if (hasAssist && goal.assist !== undefined) {
+      line.assist = initialAndSurname(goal.assist);
     }
     return line;
   });
@@ -114,11 +155,17 @@ export function goalLines(match: Match, lang: Lang): GoalLine[] {
       kind: "red",
       minute: card.minute,
       side: card.side,
-      scorer: surname(card.player ?? ""),
+      scorer: initialAndSurname(card.player ?? ""),
+      tip: t.redCardTip(card.player ?? "", teams[card.side], bareMinute(card.minute)),
     }),
   );
   // Array.sort is stable, so goals (listed first) stay before reds of the same minute.
   return [...goalRows, ...redRows].sort((a, b) => minuteOrder(a.minute) - minuteOrder(b.minute));
+}
+
+/** A minute without its marks, for prose: "45'+1'" gives "45+1". */
+function bareMinute(minute: string): string {
+  return minute.replaceAll("'", "").trim();
 }
 
 // ── Clock status ──
