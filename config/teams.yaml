@@ -398,3 +398,7 @@ teams:
     name: Gaziantep FK
     aliases: [Gaziantep FK, Gaziantep, Gazintep FK]
     providers: { espn: 20070 } # verify: from ESPN's crest URL
+  fc-famalicao:
+    name: FC Famalicão
+    aliases: [FC Famalicão, Famalicão, Famalicao]
+    providers: { espn: 12698 } # verify: from ESPN's crest URL
