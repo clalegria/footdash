@@ -332,6 +332,12 @@ function Dashboard() {
             className={cardClass(competition.flag)}
             key={competition.id}
             aria-label={competition.name}
+            // The league's team count: its cup view fills the table's height (index.css).
+            style={
+              standingsOf(competition).length === 0
+                ? undefined
+                : ({ "--league-rows": standingsOf(competition).length } as CSSProperties)
+            }
           >
             <LeagueTable
               competition={competition}
@@ -351,13 +357,15 @@ function Dashboard() {
               onMove={() =>
                 moveTarget === undefined ? undefined : moveCompetition(competition.id, moveTarget)
               }
+              footer={
+                compact ? null : (
+                  <Leaders
+                    leaders={snapshot.leaders.find((l) => l.competitionId === competition.id)}
+                    teams={teams}
+                  />
+                )
+              }
             />
-            {compact ? null : (
-              <Leaders
-                leaders={snapshot.leaders.find((l) => l.competitionId === competition.id)}
-                teams={teams}
-              />
-            )}
           </section>
         ))}
         {miniColumns.map((stack) => (

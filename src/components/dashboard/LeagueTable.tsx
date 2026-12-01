@@ -1,5 +1,5 @@
 import * as DropdownMenu from "@radix-ui/react-dropdown-menu";
-import { useState } from "react";
+import { type ReactNode, useState } from "react";
 import { type HostedCup, nearestCupId } from "../../lib/cups.js";
 import { hasPhases } from "../../lib/phases.js";
 import { MAX_MAIN } from "../../lib/tablesView.js";
@@ -38,6 +38,8 @@ type Props = {
   onMoveLeft?: (() => void) | undefined;
   /** Swap with the neighbour on the right; absent at the right end, where the button is disabled. */
   onMoveRight?: (() => void) | undefined;
+  /** Shown under the league's table and hidden while a cup is shown: the league's scorers and assists. */
+  footer?: ReactNode;
 };
 
 /** A funnel: filter the calendar. */
@@ -115,6 +117,7 @@ export function LeagueTable({
   moveReason: moveReasonOverride,
   onMoveLeft,
   onMoveRight,
+  footer,
 }: Props) {
   const { t } = useLang();
   const moveLabel = moveTo === "secondary" ? t.moveToSecondary : t.moveToMain;
@@ -263,6 +266,7 @@ export function LeagueTable({
           )}
         </>
       )}
+      {cup === undefined ? footer : null}
     </>
   );
 }

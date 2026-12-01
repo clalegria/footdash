@@ -9,6 +9,10 @@
       {
         "en": "The site now opens in light mode. If you prefer dark, switch with the button at the top right and it will be remembered. Dark mode is also calmer: softer text, fainter lines and gentler colours.",
         "pt": "O site abre agora em modo claro. Se preferir o escuro, mude no botão no canto superior direito e a escolha fica guardada. O modo escuro está também mais calmo: texto mais suave, linhas mais discretas e cores mais tranquilas."
+      },
+      {
+        "en": "Fixed the league top scorers and top assisters being shown within the league's card and occupying needless space, when seeing the associated domestic cup competitions.",
+        "pt": "Corrigido: os melhores marcadores e assistentes da liga apareciam no cartão da liga, ocupando espaço desnecessário, ao ver as taças nacionais associadas."
       }
     ]
   },
