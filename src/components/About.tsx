@@ -79,6 +79,7 @@ function Out({ href, children }: { href: string; children: ReactNode }) {
 }
 
 /** The owner's birthday, as year, month (1-12) and day. */
+const REPOSITORY = "https://github.com/clalegria/footdash";
 const AUTHOR_BORN = { year: 1986, month: 2, day: 25 } as const;
 
 /** How old someone born on `born` is on `today`: a year older from their birthday on. */
@@ -150,14 +151,15 @@ function AboutTextEn({ age }: { age: number }) {
       <Section heading="How it was made">
         <p>
           Almost entirely vibe-coded with Claude Code, starting on 21 November 2026. It is built
-          with TypeScript, React, Vite and TanStack Router, and the data is plain JSON files.
+          with TypeScript, React, Vite and TanStack Router, and the data is plain JSON files. You
+          can check the codebase on my <Out href={REPOSITORY}>GitHub</Out>.
         </p>
       </Section>
       <Section heading="Credits">
         <p>
-          &copy; 2026 Cláudio Alegria. An unofficial fan project, not connected to any league, club,
-          broadcaster or data provider. Match data is from ESPN; highlight videos belong to their
-          YouTube channels.
+          See my <Out href={REPOSITORY}>GitHub</Out>. &copy; 2026 Cláudio Alegria, all rights
+          reserved. An unofficial fan project, not connected to any league, club, broadcaster or
+          data provider. Match data is from ESPN; highlight videos belong to their YouTube channels.
         </p>
       </Section>
     </>
@@ -213,14 +215,16 @@ function AboutTextPt({ age }: { age: number }) {
       <Section heading="Como foi feito">
         <p>
           Quase todo feito em vibe-coding com o Claude Code, a partir de 21 de novembro de 2026. Usa
-          TypeScript, React, Vite e TanStack Router, e os dados são simples ficheiros JSON.
+          TypeScript, React, Vite e TanStack Router, e os dados são simples ficheiros JSON. Pode ver
+          o código no meu <Out href={REPOSITORY}>GitHub</Out>.
         </p>
       </Section>
       <Section heading="Créditos">
         <p>
-          &copy; 2026 Cláudio Alegria. Um projeto de fã não oficial, sem ligação a qualquer liga,
-          clube, canal de televisão ou fornecedor de dados. Os dados dos jogos são da ESPN; os
-          vídeos dos resumos pertencem aos respetivos canais do YouTube.
+          Veja o meu <Out href={REPOSITORY}>GitHub</Out>. &copy; 2026 Cláudio Alegria, todos os
+          direitos reservados. Um projeto de fã não oficial, sem ligação a qualquer liga, clube,
+          canal de televisão ou fornecedor de dados. Os dados dos jogos são da ESPN; os vídeos dos
+          resumos pertencem aos respetivos canais do YouTube.
         </p>
       </Section>
     </>
