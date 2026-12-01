@@ -1606,6 +1606,39 @@ button {
   flex-direction: column;
   gap: 6px;
 }
+/* What's new: one collapsible day each, the newest open. */
+.about .release summary {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  cursor: pointer;
+  list-style: none;
+}
+.about .release summary::-webkit-details-marker {
+  display: none;
+}
+.about .release summary::before {
+  content: "▸";
+  color: var(--color-subtle);
+  font-size: 12px;
+}
+.about .release[open] summary::before {
+  content: "▾";
+}
+.about .release summary h2 {
+  margin: 0;
+}
+.about .release[open] summary {
+  margin-bottom: 6px;
+}
+.about .release-count {
+  color: var(--color-subtle);
+  font-size: 12px;
+}
+.about .release summary:focus-visible {
+  outline: 1px solid var(--color-primary);
+  outline-offset: 2px;
+}
 .about .ai-note {
   color: var(--color-subtle);
   font-size: 13px;

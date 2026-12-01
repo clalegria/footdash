@@ -2,7 +2,7 @@ import { Link } from "@tanstack/react-router";
 import type { ReactNode } from "react";
 import { ABOUT_TABS, type AboutTab } from "../lib/aboutTabs.js";
 import type { Lang } from "../lib/i18n.js";
-import { formatLongDay } from "../lib/time.js";
+import { calendarDays, formatLongDay } from "../lib/time.js";
 import type { Release } from "../lib/whatsNew.js";
 import { Flag } from "./Flag.js";
 import { useLang } from "./LangProvider.js";
@@ -52,7 +52,7 @@ export function About({
         {lang === "pt" ? <AiNote /> : null}
         {tab === "about" && lang === "en" ? <AboutTextEn age={age} /> : null}
         {tab === "about" && lang === "pt" ? <AboutTextPt age={age} /> : null}
-        {tab === "whats-new" ? <WhatsNew releases={releases} lang={lang} /> : null}
+        {tab === "whats-new" ? <WhatsNew releases={releases} lang={lang} today={today} /> : null}
         {tab === "known-issues" ? <KnownIssues lang={lang} /> : null}
         {tab === "submit-bug" ? <SubmitBug href={bugReport} lang={lang} /> : null}
       </div>
@@ -231,19 +231,42 @@ function AboutTextPt({ age }: { age: number }) {
   );
 }
 
-/** One block per day, newest first, the day written in full in the chosen language. */
-function WhatsNew({ releases, lang }: { releases: readonly Release[]; lang: Lang }) {
+/**
+ * One block per day, newest first, the day written in full in the chosen language. Days
+ * from the last week (and always the newest day) start open; older days are native
+ * <details>, collapsed to the day and its number of changes, so the list stays short and
+ * needs no script to open.
+ */
+function WhatsNew({
+  releases,
+  lang,
+  today,
+}: {
+  releases: readonly Release[];
+  lang: Lang;
+  today: Date;
+}) {
+  const { t } = useLang();
+  // The first Madeira day of the last 7, today included.
+  const firstOpenDay = calendarDays(today, 6, 0)[0]?.key ?? "";
   return (
     <>
-      {releases.map((release) => (
-        <section key={release.date}>
-          <h2>{formatLongDay(release.date, lang)}</h2>
+      {releases.map((release, index) => (
+        <details
+          key={release.date}
+          className="release"
+          open={index === 0 || release.date >= firstOpenDay}
+        >
+          <summary>
+            <h2>{formatLongDay(release.date, lang)}</h2>
+            <span className="release-count">{t.changesCount(release.items.length)}</span>
+          </summary>
           <ul>
             {release.items.map((item) => (
               <li key={item.en}>{item[lang]}</li>
             ))}
           </ul>
-        </section>
+        </details>
       ))}
     </>
   );
