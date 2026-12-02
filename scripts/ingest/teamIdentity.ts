@@ -1,7 +1,8 @@
 /**
  * Team identity (.claude/rules/ingest.md): the canonical id is a slug such as
  * "fc-porto". Teams listed in config/teams.yaml keep the slug the owner chose;
- * every other team gets a slug made from its ESPN name.
+ * every other team gets a slug made from its ESPN name. A provider with names only
+ * (TheSportsDB) is matched by name, see `resolveTeamByName`.
  *
  * If two different ESPN teams would get the same slug, the first keeps it, the
  * second gets "<slug>-<espnId>", and the clash is recorded so the owner can map
@@ -69,6 +70,78 @@ export function resolveTeamId(resolver: TeamResolver, espnId: string, displayNam
     `ESPN id ${espnId} "${displayName}" -> ${withId} (the slug "${slug}" belongs to ${ownerText})`,
   );
   return withId;
+}
+
+/** What `resolveTeamByName` found: the team, and a line for docs/unmatched-teams.md when the name was not matched. */
+export type NamedTeam = { team: Team; note: string | null };
+
+/** A Team made from a provider's name and badge only, as ESPN's normalize builds one. */
+function teamFromName(id: string, name: string, badge: string | undefined): Team {
+  const team: Team = {
+    id,
+    name,
+    shortName: name,
+    abbreviation: id
+      .replace(/[^a-z0-9]/g, "")
+      .slice(0, 3)
+      .toUpperCase(),
+    links: {},
+  };
+  if (badge !== undefined && badge !== "") team.crestUrl = badge;
+  return team;
+}
+
+/**
+ * The canonical team for a provider that gives names and no ids (TheSportsDB). Both sides are
+ * compared through `slugify`, by exact equality only:
+ * 1. a config/teams.yaml team whose slug, name or alias matches gives its slug;
+ * 2. else a known team (the previous snapshot's) whose id, name or short name matches, if
+ *    exactly one distinct id does;
+ * 3. else (no match, or more than one) the slug of the name, with a note for the owner.
+ * A known team is returned as it is, so its crest and country carry over.
+ */
+export function resolveTeamByName(
+  name: string,
+  badge: string | undefined,
+  competitionId: string,
+  teams: TeamsFile["teams"],
+  known: Team[],
+): NamedTeam {
+  const key = slugify(name);
+
+  const configSlugs = Object.entries(teams)
+    .filter(
+      ([slug, team]) =>
+        slugify(slug) === key ||
+        slugify(team.name) === key ||
+        team.aliases.some((alias) => slugify(alias) === key),
+    )
+    .map(([slug]) => slug);
+  if (configSlugs.length === 1) {
+    const slug = configSlugs[0] ?? key;
+    return {
+      team: known.find((team) => team.id === slug) ?? teamFromName(slug, name, badge),
+      note: null,
+    };
+  }
+
+  let candidates = configSlugs;
+  if (candidates.length === 0) {
+    const knownMatches = known.filter(
+      (team) =>
+        slugify(team.id) === key || slugify(team.name) === key || slugify(team.shortName) === key,
+    );
+    candidates = [...new Set(knownMatches.map((team) => team.id))];
+    const only = knownMatches[0];
+    if (candidates.length === 1 && only !== undefined) return { team: only, note: null };
+  }
+
+  const prefix = `TheSportsDB "${name}" (${competitionId}) -> ${key}:`;
+  const note =
+    candidates.length === 0
+      ? `${prefix} no team in teams.yaml or the snapshot has that name; add it as an alias in config/teams.yaml`
+      : `${prefix} the name matches more than one team (${candidates.join(", ")}); make the aliases in config/teams.yaml distinct`;
+  return { team: teamFromName(key, name, badge), note };
 }
 
 /** Keeps the first team seen for each id, in order. */

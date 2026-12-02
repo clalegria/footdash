@@ -9,8 +9,6 @@ import type { CompetitionResult } from "./types.js";
 
 export type MergeOptions = {
   now: Date;
-  /** Written into the source entry of every competition fetched successfully. */
-  provider: string;
   favourites: string[];
   follow: string[];
 };
@@ -78,7 +76,7 @@ export function mergeWithPrevious(
       snapshot.leaders.push(data.leaders);
       snapshot.sources.push({
         competitionId: id,
-        provider: options.provider,
+        provider: result.provider,
         lastSuccessUtc: nowUtc,
         stale: false,
       });
@@ -118,7 +116,7 @@ export function mergeWithPrevious(
 
     snapshot.sources.push({
       competitionId: id,
-      provider: oldSource?.provider ?? options.provider,
+      provider: oldSource?.provider ?? result.provider,
       lastSuccessUtc,
       stale: true,
     });

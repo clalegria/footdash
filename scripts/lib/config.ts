@@ -13,7 +13,7 @@ const tierSchema = z.enum(["A", "B", "C", "N"]);
 
 const roundTierSchema = z.enum(["main", "secondary"]);
 
-export const competitionSchema = z.object({
+const competitionObjectSchema = z.object({
   id: z.string(),
   name: z.string(),
   /** Short label for calendar lines, e.g. "LP". */
@@ -28,6 +28,8 @@ export const competitionSchema = z.object({
   view: z.enum(["main", "secondary", "national"]).optional(),
   /** Knockout rounds that count as main or secondary matches whoever plays, by round id ("final", "4th-round"); a value other than main or secondary fails. */
   rounds: z.record(z.string(), roundTierSchema).optional(),
+  /** How many matches each round has, in kick-off order (round id: count); needed by a provider that does not label rounds (TheSportsDB). */
+  round_sizes: z.record(z.string(), z.number().int().positive()).optional(),
   /** On a league: the cups shown inside its card (ids of `type: cup` competitions). */
   cups: z.array(z.string()).optional(),
   /** A line is drawn under each of these table positions; empty when none. */
@@ -39,9 +41,39 @@ export const competitionSchema = z.object({
     apiFootball: z.number().int().nullable().optional(),
     /** ESPN site-API league slug, e.g. "eng.1". */
     espn: z.string().optional(),
+    /** TheSportsDB league id, e.g. 4509; used only for cups ESPN lacks. */
+    thesportsdb: z.number().int().optional(),
   }),
   /** How to find the league in API-Football's list while `apiFootball` is null. */
   apiFootballSearch: z.object({ name: z.string(), country: z.string() }).optional(),
+});
+
+/** A TheSportsDB competition needs `round_sizes`, and every `rounds` key must be one of them. */
+export function roundSizeProblems(competition: {
+  id: string;
+  rounds?: Record<string, string> | undefined;
+  round_sizes?: Record<string, number> | undefined;
+  providers: { thesportsdb?: number | undefined };
+}): string[] {
+  const problems: string[] = [];
+  const sizes = competition.round_sizes;
+  if (competition.providers.thesportsdb !== undefined && sizes === undefined) {
+    problems.push(`${competition.id}: providers.thesportsdb needs round_sizes`);
+  }
+  if (sizes !== undefined && competition.rounds !== undefined) {
+    for (const roundId of Object.keys(competition.rounds)) {
+      if (!(roundId in sizes)) {
+        problems.push(`${competition.id}: rounds lists "${roundId}", which is not in round_sizes`);
+      }
+    }
+  }
+  return problems;
+}
+
+export const competitionSchema = competitionObjectSchema.superRefine((competition, context) => {
+  for (const problem of roundSizeProblems(competition)) {
+    context.addIssue({ code: "custom", message: problem, path: ["round_sizes"] });
+  }
 });
 
 /** Every `cups:` entry must be a known competition of type cup, and listed by one league only. */

@@ -8,7 +8,7 @@ deleted; git keeps the history.
 2. **History and trends**: daily snapshots in `data/history/`, form, trend arrows,
    importance sort, goals and assists charts. [trends](design/trends.md)
 3. **Gaps**: Tier C (cups: [cups](design/cups.md)), Tier N (national teams,
-   qualifiers); football-data.org as ESPN fallback; API-Football only for a real gap.
+   qualifiers); football-data.org as ESPN fallback.
 4. **Cut lines**: replace the `# verify` guesses in `competitions.yaml` `cut_lines` with
    real European and relegation places per season (ESPN standings entries may carry a
    zone note to derive them from). [dashboard](design/dashboard.md)

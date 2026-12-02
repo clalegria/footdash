@@ -1,0 +1,88 @@
+{
+  "events": [
+    {
+      "idEvent": "2533254",
+      "strTimestamp": "2026-10-27T20:15:00",
+      "dateEvent": "2026-10-27",
+      "strTime": "20:15:00",
+      "strHomeTeam": "Sporting CP",
+      "strAwayTeam": "Marítimo",
+      "intHomeScore": "2",
+      "intAwayScore": "1",
+      "strStatus": "FT",
+      "strPostponed": "no",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5hiuk71783137875.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xlr0tw1656336618.png"
+    },
+    {
+      "idEvent": "2533252",
+      "strTimestamp": "2026-10-28T20:30:00",
+      "dateEvent": "2026-10-28",
+      "strTime": "20:30:00",
+      "strHomeTeam": "Porto",
+      "strAwayTeam": "Académico de Viseu",
+      "intHomeScore": "1",
+      "intAwayScore": "0",
+      "strStatus": "FT",
+      "strPostponed": "no",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xu47rb1628855600.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/l9okbc1593020122.png"
+    },
+    {
+      "idEvent": "2533251",
+      "strTimestamp": "2026-10-29T20:45:00",
+      "dateEvent": "2026-10-29",
+      "strTime": "20:45:00",
+      "strHomeTeam": "Benfica",
+      "strAwayTeam": "Gil Vicente",
+      "intHomeScore": "4",
+      "intAwayScore": "1",
+      "strStatus": "FT",
+      "strPostponed": "no",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/s5kxf01794325225.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/88bsg41626201503.png"
+    },
+    {
+      "idEvent": "2533253",
+      "strTimestamp": "2026-10-29T18:45:00",
+      "dateEvent": "2026-10-29",
+      "strTime": "18:45:00",
+      "strHomeTeam": "Braga",
+      "strAwayTeam": "Famalicao",
+      "intHomeScore": "2",
+      "intAwayScore": "2",
+      "strStatus": "PEN",
+      "strPostponed": "no",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/hoq1s31795505850.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/a3f4er1563653256.png"
+    },
+    {
+      "idEvent": "2625174",
+      "strTimestamp": "2027-01-05T20:00:00",
+      "dateEvent": "2027-01-05",
+      "strTime": "20:00:00",
+      "strHomeTeam": "Porto",
+      "strAwayTeam": "Benfica",
+      "intHomeScore": null,
+      "intAwayScore": null,
+      "strStatus": "NS",
+      "strPostponed": "no",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xu47rb1628855600.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/s5kxf01794325225.png"
+    },
+    {
+      "idEvent": "2625175",
+      "strTimestamp": "2027-01-06T20:00:00",
+      "dateEvent": "2027-01-06",
+      "strTime": "20:00:00",
+      "strHomeTeam": "Sporting CP",
+      "strAwayTeam": "Famalicao",
+      "intHomeScore": null,
+      "intAwayScore": null,
+      "strStatus": "NS",
+      "strPostponed": "no",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5hiuk71783137875.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/a3f4er1563653256.png"
+    }
+  ]
+}

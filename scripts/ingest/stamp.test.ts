@@ -19,12 +19,15 @@ describe("stampSnapshot", () => {
     fetchedAt,
     { week: teamsFile.week_window_days, active: competitionsFile.active_window_days },
   );
-  const { snapshot } = mergeWithPrevious(null, [{ kind: "ok", competitionId: config.id, data }], {
-    now: fetchedAt,
-    provider: "espn",
-    favourites: teamsFile.favourites,
-    follow: teamsFile.follow,
-  });
+  const { snapshot } = mergeWithPrevious(
+    null,
+    [{ kind: "ok", competitionId: config.id, provider: "espn", data }],
+    {
+      now: fetchedAt,
+      favourites: teamsFile.favourites,
+      follow: teamsFile.follow,
+    },
+  );
   const now = new Date("2026-11-22T13:17:45.123Z");
 
   /** The same data as `snapshot`, as a later run would produce it: new times only. */

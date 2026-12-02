@@ -166,7 +166,7 @@ teams:
   cs-maritimo:
     name: CS Marítimo
     aliases: [Marítimo, Maritimo, CS Marítimo]
-    providers: {} # not in Liga Portugal this season (verify): no football-data coverage
+    providers: { espn: 552 } # in Liga Portugal 2026-27; football-data id unknown
   portugal:
     name: Portugal
     aliases: [Portugal]

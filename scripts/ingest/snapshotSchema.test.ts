@@ -19,12 +19,15 @@ describe("parseSnapshot", () => {
     now,
     { week: teamsFile.week_window_days, active: competitionsFile.active_window_days },
   );
-  const { snapshot } = mergeWithPrevious(null, [{ kind: "ok", competitionId: config.id, data }], {
-    now,
-    provider: "espn",
-    favourites: teamsFile.favourites,
-    follow: teamsFile.follow,
-  });
+  const { snapshot } = mergeWithPrevious(
+    null,
+    [{ kind: "ok", competitionId: config.id, provider: "espn", data }],
+    {
+      now,
+      favourites: teamsFile.favourites,
+      follow: teamsFile.follow,
+    },
+  );
 
   it("reads back exactly what the run wrote", () => {
     const text = `${JSON.stringify(snapshot, null, 2)}\n`;

@@ -1,6 +1,6 @@
 /**
- * Helpers for tests only: load a recorded ESPN response from tests/fixtures/espn/
- * and run it through the real normalizers. Never touches the network.
+ * Helpers for tests only: load a recorded ESPN (or TheSportsDB) response from
+ * tests/fixtures/ and run it through the real normalizers. Never touches the network.
  */
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
@@ -19,6 +19,13 @@ const FIXTURE_DIR = join(import.meta.dirname, "..", "..", "tests", "fixtures", "
 /** The raw JSON of tests/fixtures/espn/<name>.json. */
 export function loadEspnFixture(name: string): unknown {
   return JSON.parse(readFileSync(join(FIXTURE_DIR, `${name}.json`), "utf8"));
+}
+
+const TSDB_FIXTURE_DIR = join(import.meta.dirname, "..", "..", "tests", "fixtures", "thesportsdb");
+
+/** The raw JSON of tests/fixtures/thesportsdb/<name>.json. */
+export function loadTheSportsDbFixture(name: string): unknown {
+  return JSON.parse(readFileSync(join(TSDB_FIXTURE_DIR, `${name}.json`), "utf8"));
 }
 
 /** What the ESPN provider would return for one competition, built from fixtures. */

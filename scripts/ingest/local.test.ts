@@ -27,6 +27,7 @@ function snapshotOf(): Snapshot {
   ].map(({ id, prefix }) => ({
     kind: "ok" as const,
     competitionId: id,
+    provider: "espn",
     data: buildCompetitionData(
       configOf(id),
       providerCompetitionFromFixtures(id, prefix, resolver),
@@ -36,7 +37,6 @@ function snapshotOf(): Snapshot {
   }));
   return mergeWithPrevious(null, results, {
     now,
-    provider: "espn",
     favourites: teamsFile.favourites,
     follow: teamsFile.follow,
   }).snapshot;

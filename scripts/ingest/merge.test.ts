@@ -20,7 +20,7 @@ function utc(date: Date): string {
 }
 
 function options(now: Date): MergeOptions {
-  return { now, provider: "espn", favourites: teamsFile.favourites, follow: teamsFile.follow };
+  return { now, favourites: teamsFile.favourites, follow: teamsFile.follow };
 }
 
 function dataFor(id: "liga-portugal" | "champions-league", now: Date): CompetitionData {
@@ -34,16 +34,16 @@ function dataFor(id: "liga-portugal" | "champions-league", now: Date): Competiti
   return buildCompetitionData(config, provider, now, windows);
 }
 
-function ok(data: CompetitionData): CompetitionResult {
-  return { kind: "ok", competitionId: data.competition.id, data };
+function ok(data: CompetitionData, provider = "espn"): CompetitionResult {
+  return { kind: "ok", competitionId: data.competition.id, provider, data };
 }
 
 function kept(competitionId: string): CompetitionResult {
   return { kind: "kept", competitionId };
 }
 
-function failed(competitionId: string): CompetitionResult {
-  return { kind: "failed", competitionId, error: "HTTP 500: boom" };
+function failed(competitionId: string, provider = "espn"): CompetitionResult {
+  return { kind: "failed", competitionId, provider, error: "HTTP 500: boom" };
 }
 
 describe("mergeWithPrevious", () => {
@@ -153,6 +153,30 @@ describe("mergeWithPrevious", () => {
       options(T3),
     ).snapshot;
     expect(fresh.sources[0]).toMatchObject({ lastSuccessUtc: utc(T3), stale: false });
+  });
+
+  it("writes each competition's own provider in its source entry", () => {
+    const { snapshot } = mergeWithPrevious(
+      null,
+      [ok(dataFor("liga-portugal", T2), "thesportsdb"), ok(dataFor("champions-league", T2))],
+      options(T2),
+    );
+    expect(snapshot.sources.map((s) => s.provider)).toEqual(["thesportsdb", "espn"]);
+  });
+
+  it("a stale competition keeps the old source's provider, else the failed provider", () => {
+    const first = mergeWithPrevious(
+      null,
+      [ok(dataFor("liga-portugal", T1), "thesportsdb")],
+      options(T1),
+    ).snapshot;
+    const stale = mergeWithPrevious(first, [failed("liga-portugal", "espn")], options(T2));
+    expect(stale.snapshot.sources[0]).toMatchObject({ provider: "thesportsdb", stale: true });
+
+    // No previous source entry: the provider that failed is named.
+    const noSource = { ...first, sources: [] };
+    const again = mergeWithPrevious(noSource, [failed("liga-portugal", "espn")], options(T2));
+    expect(again.snapshot.sources[0]).toMatchObject({ provider: "espn", stale: true });
   });
 
   it("leaves a failed competition out when there is no previous data", () => {

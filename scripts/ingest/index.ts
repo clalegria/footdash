@@ -1,5 +1,6 @@
 /**
- * `pnpm ingest`: fetches the Tier A, B and C competitions from ESPN and writes
+ * `pnpm ingest`: fetches the Tier A, B and C competitions (from ESPN; TheSportsDB for the
+ * two Portuguese cups ESPN lacks, those with `providers.thesportsdb`) and writes
  * public/data/dashboard.json (the Snapshot in src/model.ts).
  *
  * Modes (args.ts): no flags = full fetch; `--local` = no network, re-apply config to the
@@ -16,7 +17,7 @@
  * A YouTube failure never fails the run or touches the ESPN data.
  *
  * This is the only ingest file that reads or writes files and reads the clock;
- * everything it calls is pure, except the ESPN and YouTube providers, which do the fetching.
+ * everything it calls is pure, except the ESPN, TheSportsDB and YouTube providers, which do the fetching.
  * Each competition is fetched as a unit: if any call fails, its previous data is
  * kept and marked stale.
  */
@@ -32,6 +33,7 @@ import {
   loadHighlightChannels,
   loadTeams,
   loadTvOverrides,
+  type TeamsFile,
 } from "../lib/config.js";
 import { type OnlyKind, parseArgs, unknownIds } from "./args.js";
 import { buildCompetitionData, hostOf, needsFullHistory, type Windows } from "./build.js";
@@ -41,6 +43,7 @@ import type { HighlightReport } from "./highlights.js";
 import { applyConfig } from "./local.js";
 import { mergeWithPrevious, type Outcome } from "./merge.js";
 import { fetchEspnCompetition, fetchEspnGoalDetails } from "./providers/espn/index.js";
+import { fetchTheSportsDbCompetition } from "./providers/thesportsdb/index.js";
 import { fetchChannelFeeds } from "./providers/youtube/index.js";
 import { parseSnapshot } from "./snapshotSchema.js";
 import { stampSnapshot } from "./stamp.js";
@@ -53,7 +56,7 @@ const SNAPSHOT_PATH = join(ROOT, "public", "data", "dashboard.json");
 const HIGHLIGHTS_PATH = join(ROOT, "data", "highlights.json");
 const UNMATCHED_PATH = join(ROOT, "docs", "unmatched-teams.md");
 const UNMATCHED_HEADER =
-  "# Unmatched teams\n\nTeams whose slug clashed with another team. Map them in config/teams.yaml.\n\n";
+  "# Unmatched teams\n\nTeams whose slug clashed with another team, and TheSportsDB team names that nothing in config/teams.yaml or the snapshot matched. Map them in config/teams.yaml.\n\n";
 
 // Keys (YOUTUBE_API_KEY) come from .env locally; CI has no file and uses Actions secrets.
 const ENV_PATH = join(ROOT, ".env");
@@ -147,15 +150,18 @@ async function addGoalDetails(
   return applyFetchedGoals(plan.matches, details.goals);
 }
 
-/** Adds each clash as one line, once: a rerun must not repeat lines. */
+/**
+ * Adds each line (a slug clash, or a TheSportsDB name nothing matched) once: a rerun must
+ * not repeat lines.
+ */
 function recordCollisions(collisions: string[]): void {
   if (collisions.length === 0) return;
   if (!existsSync(UNMATCHED_PATH)) writeFileSync(UNMATCHED_PATH, UNMATCHED_HEADER);
   const existing = readFileSync(UNMATCHED_PATH, "utf8");
-  for (const collision of collisions) {
+  for (const collision of new Set(collisions)) {
     const line = `- ${collision}`;
     if (!existing.includes(line)) appendFileSync(UNMATCHED_PATH, `${line}\n`);
-    console.warn(`team slug clash: ${collision}`);
+    console.warn(`team identity: ${collision}`);
   }
 }
 
@@ -173,7 +179,11 @@ function logOutcome(outcome: Outcome): void {
   }
 }
 
-/** Fetches and builds one competition. A failure is a value, never a crash. */
+/**
+ * Fetches and builds one competition. A failure is a value, never a crash. A competition with
+ * `providers.thesportsdb` comes from TheSportsDB (names matched to `teamConfigs` and the
+ * previous snapshot's teams); every other from ESPN, with goal details from ESPN only.
+ */
 async function fetchOne(
   config: CompetitionConfig,
   previous: Snapshot | null,
@@ -182,8 +192,14 @@ async function fetchOne(
   windows: Windows,
   resolver: TeamResolver,
   allConfigs: CompetitionConfig[],
+  teamConfigs: TeamsFile["teams"],
 ): Promise<CompetitionResult> {
-  console.log(`fetching ${config.id} (${config.providers.espn ?? "no slug"})`);
+  const useTheSportsDb = config.providers.thesportsdb !== undefined;
+  const provider = useTheSportsDb ? "thesportsdb" : "espn";
+  const providerKey = useTheSportsDb
+    ? `TheSportsDB ${config.providers.thesportsdb}`
+    : (config.providers.espn ?? "no slug");
+  console.log(`fetching ${config.id} (${providerKey})`);
   try {
     // A Tier C cup goes back as far as either window does.
     const pastDays = Math.max(windows.week.past, windows.active.past);
@@ -192,15 +208,17 @@ async function fetchOne(
     // its whole season once; after that the window is enough.
     const previousMatches = previous?.matches.filter((m) => m.competitionId === config.id) ?? [];
     const fullHistory = needsFullHistory(previousPhases, previousMatches);
-    const fetched = await fetchEspnCompetition(
-      config,
-      now,
-      pastDays,
-      futureDays,
-      resolver,
-      fullHistory,
-    );
-    if (!fetched.ok) return { kind: "failed", competitionId: config.id, error: fetched.error };
+    const fetched = useTheSportsDb
+      ? await fetchTheSportsDbCompetition(
+          config,
+          teamConfigs,
+          previous?.teams ?? [],
+          resolver.collisions,
+        )
+      : await fetchEspnCompetition(config, now, pastDays, futureDays, resolver, fullHistory);
+    if (!fetched.ok) {
+      return { kind: "failed", competitionId: config.id, provider, error: fetched.error };
+    }
     const previousCompetition = previous?.competitions.find((c) => c.id === config.id);
     const data = buildCompetitionData(
       config,
@@ -215,14 +233,15 @@ async function fetchOne(
       },
       hostOf(config, allConfigs),
     );
-    if (config.providers.espn !== undefined) {
+    // Goal details are ESPN-only: TheSportsDB's matches keep none.
+    if (!useTheSportsDb && config.providers.espn !== undefined) {
       data.matches = await addGoalDetails(config.providers.espn, config.id, data.matches, previous);
     }
-    return { kind: "ok", competitionId: config.id, data };
+    return { kind: "ok", competitionId: config.id, provider, data };
   } catch (error) {
     // A bug in one competition's code must not lose the others' data.
     const message = error instanceof Error ? error.message : String(error);
-    return { kind: "failed", competitionId: config.id, error: `unexpected: ${message}` };
+    return { kind: "failed", competitionId: config.id, provider, error: `unexpected: ${message}` };
   }
 }
 
@@ -334,6 +353,7 @@ async function main(): Promise<void> {
             windows,
             resolver,
             competitionsFile.competitions,
+            teamsFile.teams,
           ),
         );
       } else if (previous?.competitions.some((c) => c.id === config.id)) {
@@ -342,7 +362,6 @@ async function main(): Promise<void> {
     }
     const merged = mergeWithPrevious(previous, results, {
       now,
-      provider: "espn",
       favourites: teamsFile.favourites,
       follow: teamsFile.follow,
     });

@@ -20,6 +20,9 @@ Node scripts (run with `tsx`) that fetch providers and write the snapshot the UI
   an empty or partial result.
 - **Throttle**: football-data ≥ 6.5 s between calls; API-Football tracks
   `x-ratelimit-requests-remaining` and hard-stops at 90 used per UTC day.
+- **TheSportsDB** (`providers.thesportsdb`, cups ESPN lacks): 2.5 s between calls; rounds
+  from config `round_sizes` in kickoff order; teams by exact name (`resolveTeamByName`).
+  Any surprise (more matches than `round_sizes`, unknown status) fails, keeping last-good data.
 - **ESPN scoreboard ranges are by month** (`?dates=YYYYMM`); a day range returns 400.
 - **"Active" comes from fixtures in the window**, never from the season label: idle
   competitions report their last edition.

@@ -4,11 +4,12 @@ Conclusions from `pnpm probe`; the raw coverage matrix it generates is
 [probe/latest.md](probe/latest.md). Rerun the probe when a provider is added, a key
 arrives, or a season turns over, then update this file.
 
-**Status (2026-11-21):** ESPN and YouTube probed. football-data.org and API-Football
-**not probed yet** (no keys).
+**Status (2026-11-21):** ESPN and YouTube probed. football-data.org **not probed yet** (no
+key). API-Football checked by hand 2026-12-02: the free plan has no current season.
 
 **Decided (2026-11-22): ESPN is the primary source for every competition.** football-data.org
-is the fallback for its 12 competitions when ESPN fails; API-Football only if a gap appears.
+is the fallback for its 12 competitions when ESPN fails. **Decided (2026-12-02):** TheSportsDB
+for the Taça da Liga and Supertaça only; API-Football is not used.
 
 ## ESPN site API (unofficial, no key)
 
@@ -83,10 +84,28 @@ whether `form` is filled, fixtures in the window, top-15 scorers and whether
 Free plan: 100 requests/day, resets 00:00 UTC. Track `x-ratelimit-requests-remaining`
 and hard-stop at 90 used.
 
-Not probed. The probe will use ~17 of the 100 daily requests: one `/leagues?current=true`
-to resolve every `apiFootballSearch` hint to a league id, then one `/fixtures` per gap
-competition to answer whether the free plan can read the **current** season. If ESPN
-becomes the primary source, API-Football may not be needed at all.
+**Checked by hand 2026-12-02: the free plan cannot read the current season.**
+`/fixtures?league=97&season=2026` (and 550) returns HTTP 200 with
+`errors.plan: "Free plans do not have access to this season, try from 2022 to 2024."` and no
+`x-ratelimit-requests-remaining` header, so a plan refusal hides in a 200. The data is there
+on a paid plan: `/leagues?country=Portugal` lists **Taça da Liga (97)** and **Super Cup
+(550**, the Supertaça) with 2026 as the current season, plus Taça de Portugal (96) and
+Primeira Liga (94). The free plan is no use for this dashboard; `pnpm probe` would only
+confirm this.
+
+## TheSportsDB (free key `123`, no account)
+Checked 2026-12-02. Used for the Taça da Liga (league 4509) and Supertaça (5924):
+`lookupleague.php?id=` gives `strCurrentSeason` ("2026-2027", or "2026" for the Supertaça),
+then `eventsseason.php?id=&s=` the season's matches.
+- **The free key has the current season.** `strTimestamp` is UTC (its Taça de Portugal
+  kickoffs equal ESPN's).
+- **At most 15 events per season** (Taça de Portugal: 15 of 136). Fine for 7 and 1 matches.
+- **No rounds** (`intRound` "0"), so `round_sizes` in config deals matches into rounds by
+  kickoff. No shoot-out score: status `PEN` with a level score.
+- **No team ids shared with ESPN**: names ("Porto", "Famalicao") are matched to teams.yaml
+  aliases or snapshot team names, exactly.
+- **~30 requests a minute**; over it, Cloudflare answers `error code: 1015` (not JSON) for
+  a few minutes.
 
 ## YouTube highlights (channel RSS, no key)
 

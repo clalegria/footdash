@@ -1,0 +1,102 @@
+{
+  "events": [
+    {
+      "idEvent": "2283328",
+      "strTimestamp": "2025-10-28T20:15:00",
+      "dateEvent": "2025-10-28",
+      "strTime": "20:15:00",
+      "strHomeTeam": "Sporting CP",
+      "strAwayTeam": "Alverca",
+      "intHomeScore": "5",
+      "intAwayScore": "1",
+      "strStatus": "FT",
+      "strPostponed": "no",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5hiuk71783137875.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/6ljryf1691990098.png"
+    },
+    {
+      "idEvent": "2283325",
+      "strTimestamp": "2025-10-29T20:45:00",
+      "dateEvent": "2025-10-29",
+      "strTime": "20:45:00",
+      "strHomeTeam": "Benfica",
+      "strAwayTeam": "Tondela",
+      "intHomeScore": "3",
+      "intAwayScore": "0",
+      "strStatus": "FT",
+      "strPostponed": "no",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/hj4kyc1781152436.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/o7nqff1628856081.png"
+    },
+    {
+      "idEvent": "2283326",
+      "strTimestamp": "2025-10-29T19:15:00",
+      "dateEvent": "2025-10-29",
+      "strTime": "19:15:00",
+      "strHomeTeam": "Braga",
+      "strAwayTeam": "Santa Clara",
+      "intHomeScore": "5",
+      "intAwayScore": "0",
+      "strStatus": "FT",
+      "strPostponed": "no",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8g4aod1678717261.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/7337a61724860742.png"
+    },
+    {
+      "idEvent": "2283327",
+      "strTimestamp": "2025-12-04T20:15:00",
+      "dateEvent": "2025-12-04",
+      "strTime": "20:15:00",
+      "strHomeTeam": "FC Porto",
+      "strAwayTeam": "Vitória de Guimarães",
+      "intHomeScore": "1",
+      "intAwayScore": "3",
+      "strStatus": "FT",
+      "strPostponed": "no",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/xu47rb1628855600.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/af52z61628855707.png"
+    },
+    {
+      "idEvent": "2391459",
+      "strTimestamp": "2026-01-06T20:00:00",
+      "dateEvent": "2026-01-06",
+      "strTime": "20:00:00",
+      "strHomeTeam": "Sporting CP",
+      "strAwayTeam": "Vitória de Guimarães",
+      "intHomeScore": "1",
+      "intAwayScore": "2",
+      "strStatus": "FT",
+      "strPostponed": "no",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/5hiuk71783137875.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/af52z61628855707.png"
+    },
+    {
+      "idEvent": "2374203",
+      "strTimestamp": "2026-01-07T20:00:00",
+      "dateEvent": "2026-01-07",
+      "strTime": "20:00:00",
+      "strHomeTeam": "Benfica",
+      "strAwayTeam": "Braga",
+      "intHomeScore": "1",
+      "intAwayScore": "3",
+      "strStatus": "FT",
+      "strPostponed": "no",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/hj4kyc1781152436.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8g4aod1678717261.png"
+    },
+    {
+      "idEvent": "2410703",
+      "strTimestamp": "2026-01-10T20:00:00",
+      "dateEvent": "2026-01-10",
+      "strTime": "20:00:00",
+      "strHomeTeam": "Vitória de Guimarães",
+      "strAwayTeam": "Braga",
+      "intHomeScore": "2",
+      "intAwayScore": "1",
+      "strStatus": "FT",
+      "strPostponed": "no",
+      "strHomeTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/af52z61628855707.png",
+      "strAwayTeamBadge": "https://r2.thesportsdb.com/images/media/team/badge/8g4aod1678717261.png"
+    }
+  ]
+}

@@ -51,8 +51,9 @@ any other ingest.
   `public/` or `src/`. `.env.example` lists them.
 
 ## Data sources
-ESPN's site API is primary for every competition; football-data.org is the fallback for
-its 12; API-Football only for a real gap. Findings, quirks and limits: `docs/sources.md`.
+ESPN's site API is primary for every competition; TheSportsDB (free) only for the Taça da
+Liga and Supertaça, which ESPN lacks; football-data.org is the fallback for its 12; not
+API-Football (free plan has no current season). Findings, quirks and limits: `docs/sources.md`.
 
 ## Conventions
 - Conventional commits (`feat:`, `fix:`, `chore:`, `test:`, `refactor:`, `docs:`), small;

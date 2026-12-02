@@ -4,8 +4,9 @@ browser as Libertadores), and settings offers every round of every cup. Handoff 
 2026-11-29 session; pushed 2026-11-30.
 
 ## Built
-- Config: 6 new Tier C cups (EFL Cup, Community Shield, Supercopa, Supercoppa,
-  DFL-Supercup, Trophée des Champions); `cups:` on each Tier A league; `rounds:` keyed by
+- Config: 8 new Tier C cups (EFL Cup, Community Shield, Supercopa, Supercoppa,
+  DFL-Supercup, Trophée des Champions; Taça da Liga and Supertaça from TheSportsDB);
+  `cups:` on each Tier A league; `rounds:` keyed by
   round id (finals main, QF/SF secondary; one-match supercups `final` only).
 - Model: `Competition.rounds`, `Competition.hostId`, `Phase.round` (round id); `KnockoutStage` is gone.
 - Ingest: Tier C fetched; round from the event's `season.slug` (`roundIdOf`); a cup fetches
@@ -29,8 +30,6 @@ browser as Libertadores), and settings offers every round of every cup. Handoff 
    for the Trophée des Champions. **Highlights for cups**: still to do.
 
 ## Open
-- Taça da Liga and Supertaça are not on ESPN (`docs/sources.md`). OPEN: add API-Football for
-  them (needs `API_FOOTBALL_KEY`; whether its free plan reads the current season is untested).
 - Legend wording in the rounds tab ("plain = none, bar = secondary, shaded = main"); the owner may reword it.
 - A new edition with nothing played still shows the previous edition's phases (`keepPhases`), by design.
 - Calendar lines of a cup use the country flag, so they look like the league's; the

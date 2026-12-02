@@ -310,8 +310,8 @@ const KNOWN_ISSUES: readonly { en: string; pt: string }[] = [
     pt: "As competições de seleções (qualificação para o Mundial, Liga das Nações, torneios) ainda não aparecem.",
   },
   {
-    en: "Some domestic cups aren’t shown yet, most notably the Portuguese Taça da Liga.",
-    pt: "Algumas taças nacionais ainda não aparecem, sobretudo a Taça da Liga portuguesa.",
+    en: "Some domestic cups aren’t shown yet.",
+    pt: "Algumas taças nacionais ainda não aparecem.",
   },
   {
     en: "Your settings are saved in this browser only: they don’t follow you to another device.",

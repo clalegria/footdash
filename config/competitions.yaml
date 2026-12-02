@@ -8,6 +8,7 @@
 #   footballData: football-data.org v4 competition code
 #   apiFootball:  api-sports.io league id
 #   espn:         ESPN site-API league slug
+#   thesportsdb:  TheSportsDB league id (only where ESPN lacks the competition)
 
 # A Tier C/N competition counts as "active" while it has a match in this window.
 active_window_days: { past: 14, future: 14 }
@@ -41,7 +42,7 @@ competitions:
     flag: pt
     tier: A
     type: league
-    cups: [taca-de-portugal]
+    cups: [taca-de-portugal, taca-da-liga, supertaca]
     cut_lines: [4, 15] # verify
     providers: { footballData: PPL, espn: por.1 }
   - id: premier-league
@@ -300,8 +301,27 @@ competitions:
     type: cup
     rounds: { final: main }
     providers: { espn: fra.super_cup }
-  # Taça da Liga and the Supertaça Cândido de Oliveira: not on ESPN (checked
-  # 2026-11-29 against its 220 leagues); add them when a provider has them.
+  # Not on ESPN, so from TheSportsDB. It gives no round: the season's matches fill
+  # round_sizes in kick-off order (round id: number of matches), so a new format
+  # needs round_sizes changed.
+  - id: taca-da-liga
+    name: Taça da Liga
+    code: TL
+    flag: pt
+    tier: C
+    type: cup
+    rounds: { quarter-final: secondary, semi-final: secondary, final: main }
+    round_sizes: { quarter-final: 4, semi-final: 2, final: 1 } # verify each season
+    providers: { thesportsdb: 4509 } # verify
+  - id: supertaca
+    name: Supertaça Cândido de Oliveira
+    code: STP
+    flag: pt
+    tier: C
+    type: cup
+    rounds: { final: main }
+    round_sizes: { final: 1 } # verify each season
+    providers: { thesportsdb: 5924 } # verify
 
   # ── Tier N: national teams, shown only within ±14 days of a match ──
   - id: world-cup

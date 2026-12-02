@@ -8,6 +8,7 @@ import {
   loadHighlightChannels,
   loadTeams,
   loadTvOverrides,
+  roundSizeProblems,
 } from "./config.js";
 
 // These read the real files in config/, so a bad edit there fails `pnpm test`
@@ -47,6 +48,50 @@ describe("config files", () => {
     expect(competitionSchema.safeParse({ ...base, rounds: { final: "primary" } }).success).toBe(
       false,
     );
+  });
+
+  it("round_sizes and providers.thesportsdb parse, keeping the round order", () => {
+    const { competitions } = loadCompetitions();
+    const cup = competitions.find((c) => c.providers.thesportsdb !== undefined);
+    expect(cup?.providers.thesportsdb).toEqual(expect.any(Number));
+    expect(Object.keys(cup?.round_sizes ?? {})).toEqual(Object.keys(cup?.rounds ?? {}));
+  });
+
+  describe("roundSizeProblems", () => {
+    const base = { id: "x", name: "X", code: "X", tier: "C", type: "cup" };
+    const parse = (extra: object) =>
+      competitionSchema.safeParse({ ...base, providers: {}, ...extra });
+
+    it("every competition of competitions.yaml is consistent", () => {
+      for (const competition of loadCompetitions().competitions) {
+        expect(roundSizeProblems(competition), competition.id).toEqual([]);
+      }
+    });
+
+    it("a TheSportsDB competition needs round_sizes", () => {
+      expect(parse({ providers: { thesportsdb: 1 } }).success).toBe(false);
+      const ok = parse({ providers: { thesportsdb: 1 }, round_sizes: { final: 1 } });
+      expect(ok.success).toBe(true);
+    });
+
+    it("every rounds key must be a round_sizes key, and sizes are positive whole numbers", () => {
+      const sizes = { "semi-final": 2, final: 1 };
+      expect(parse({ rounds: { final: "main" }, round_sizes: sizes }).success).toBe(true);
+      expect(parse({ rounds: { "quarter-final": "main" }, round_sizes: sizes }).success).toBe(
+        false,
+      );
+      expect(parse({ round_sizes: { final: 0 } }).success).toBe(false);
+      expect(parse({ round_sizes: { final: 1.5 } }).success).toBe(false);
+    });
+
+    it("keeps the YAML key order of round_sizes", () => {
+      const result = parse({ round_sizes: { "quarter-final": 4, "semi-final": 2, final: 1 } });
+      expect(result.success && Object.keys(result.data.round_sizes ?? {})).toEqual([
+        "quarter-final",
+        "semi-final",
+        "final",
+      ]);
+    });
   });
 
   it("every cups entry of competitions.yaml is a cup, listed by one league only", () => {

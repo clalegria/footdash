@@ -42,10 +42,11 @@ export type CompetitionData = {
 };
 
 /**
- * The outcome of fetching one competition. "kept" = not fetched this run (a
- * `--competitions` run): carry it over from the previous snapshot exactly as it was.
+ * The outcome of fetching one competition. `provider` is the one that was asked ("espn",
+ * "thesportsdb"). "kept" = not fetched this run (a `--competitions` run): carry it over
+ * from the previous snapshot exactly as it was.
  */
 export type CompetitionResult =
-  | { kind: "ok"; competitionId: string; data: CompetitionData }
-  | { kind: "failed"; competitionId: string; error: string }
+  | { kind: "ok"; competitionId: string; provider: string; data: CompetitionData }
+  | { kind: "failed"; competitionId: string; provider: string; error: string }
   | { kind: "kept"; competitionId: string };
