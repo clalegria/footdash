@@ -2,8 +2,8 @@
  * How big the whole interface is drawn, chosen per computer with the slider on the settings page.
  *
  * The value is a CSS `zoom` factor, kept in the `--zoom` custom property on the
- * document element (read by `#root` and `.menu` in `index.css`). The default is the
- * browser's own 100%.
+ * document element (read by `#root` and `.menu` in `index.css`, which multiply it by the
+ * `--base-zoom` factor: 1.1, or 1.2 on a phone). The slider's 100% is that base size.
  */
 
 export const ZOOM_MIN = 0.8;

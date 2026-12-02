@@ -1,4 +1,11 @@
-import { type CSSProperties, type KeyboardEvent, type ReactNode, useState } from "react";
+import {
+  type CSSProperties,
+  type KeyboardEvent,
+  type ReactNode,
+  useLayoutEffect,
+  useRef,
+  useState,
+} from "react";
 import { isHosted } from "../../lib/cups.js";
 import {
   bucketMatches,
@@ -21,8 +28,10 @@ import {
   withClockStatus,
 } from "../../lib/dashboard.js";
 import { daysAround } from "../../lib/layout.js";
+import { dayWindow, slotAt, startIndexFor } from "../../lib/phonePager.js";
 import type { RoundMatches } from "../../lib/roundTiers.js";
-import { formatDayKey, formatKickoffTime } from "../../lib/time.js";
+import { formatDayKey, formatKickoffTime, madeiraDayKey } from "../../lib/time.js";
+import { useMouseDrag } from "../../lib/useMouseDrag.js";
 import type { Competition, Match, Team, TvCountry, TvInfo } from "../../model.js";
 import { Flag, hasFlag } from "../Flag.js";
 import { useLang } from "../LangProvider.js";
@@ -412,43 +421,33 @@ function CupBadge() {
   );
 }
 
-/** The day columns, today in the middle at first, one line per match; arrows move the window. */
-export function Calendar({
-  matches,
-  competitions,
-  teams,
-  rounds,
-  favourites,
-  follow,
-  now,
-  competitionFilter,
-  interestFilter,
-  dayRange,
-  goalsOpen,
-  flippedGoals,
-  onFlipGoals,
-  days,
-}: Props) {
-  const { t } = useLang();
-  const { before, after } = daysAround(days);
-  // Days the window is moved from today in the middle; not remembered.
-  const [shift, setShift] = useState(0);
+/** What a calendar needs to build its days; the desktop one adds how many columns. */
+type CalendarSource = Omit<Props, "days">;
+
+/** The lookups and the day buckets for a window (`before` days ago to `after` ahead), past days by interest. */
+function prepareDays(source: CalendarSource, before: number, after: number, shift: number) {
   const lookups: Lookups = {
-    competitions: new Map(competitions.map((c) => [c.id, c])),
-    teams: new Map(teams.map((team) => [team.id, team])),
-    main: new Set(favourites),
-    secondary: new Set(follow),
-    rounds,
+    competitions: new Map(source.competitions.map((c) => [c.id, c])),
+    teams: new Map(source.teams.map((team) => [team.id, team])),
+    main: new Set(source.favourites),
+    secondary: new Set(source.follow),
+    rounds: source.rounds,
   };
   const buckets = bucketMatches(
-    matches
+    source.matches
       .filter(
         (m) =>
-          (competitionFilter === null || m.competitionId === competitionFilter) &&
-          passesInterestFilter(m, interestFilter, lookups.main, lookups.secondary, lookups.rounds),
+          (source.competitionFilter === null || m.competitionId === source.competitionFilter) &&
+          passesInterestFilter(
+            m,
+            source.interestFilter,
+            lookups.main,
+            lookups.secondary,
+            lookups.rounds,
+          ),
       )
-      .map((m) => withClockStatus(m, now)),
-    now,
+      .map((m) => withClockStatus(m, source.now)),
+    source.now,
     before,
     after,
     shift,
@@ -463,7 +462,18 @@ export function Calendar({
         }
       : bucket,
   );
-  const nowTime = formatKickoffTime(now.toISOString());
+  const nowTime = formatKickoffTime(source.now.toISOString());
+  return { lookups, buckets, dayColumns, nowTime };
+}
+
+/** The day columns, today in the middle at first, one line per match; arrows move the window. */
+export function Calendar({ days, ...source }: Props) {
+  const { t } = useLang();
+  const { before, after } = daysAround(days);
+  const { dayRange, goalsOpen, flippedGoals, onFlipGoals } = source;
+  // Days the window is moved from today in the middle; not remembered.
+  const [shift, setShift] = useState(0);
+  const { lookups, buckets, dayColumns, nowTime } = prepareDays(source, before, after, shift);
   const lastIndex = dayColumns.length - 1;
   // Once the window is moved, the centre button sits on today; if today has left the
   // window, on the edge column nearest to it.
@@ -510,6 +520,102 @@ export function Calendar({
           />
         ))}
       </div>
+    </section>
+  );
+}
+
+/** The phone's day pager: one page per day, swiped sideways, opening on today. No wrap, no arrows. */
+function PhoneDayPager({ source }: { source: CalendarSource }) {
+  const { before, after } = dayWindow(source.dayRange, madeiraDayKey(source.now));
+  const { lookups, dayColumns, nowTime } = prepareDays(source, before, after, 0);
+  const stripRef = useRef<HTMLDivElement>(null);
+  useMouseDrag(stripRef);
+  // The page the strip is nearest to, kept up to date on scroll (the centre button needs it).
+  const [page, setPage] = useState(before);
+
+  // Opens on today (the page `before` days in), at once, not remembered.
+  useLayoutEffect(() => {
+    const strip = stripRef.current;
+    if (strip === null) return;
+    strip.scrollTo({ left: before * strip.clientWidth, behavior: "instant" });
+    setPage(before);
+  }, [before]);
+
+  function onScroll() {
+    const strip = stripRef.current;
+    if (strip === null) return;
+    setPage(slotAt(strip.scrollLeft, strip.clientWidth));
+  }
+
+  function backToToday() {
+    const strip = stripRef.current;
+    if (strip === null) return;
+    strip.scrollTo({ left: before * strip.clientWidth, behavior: "smooth" });
+  }
+
+  return (
+    <div className="pager" ref={stripRef} onScroll={onScroll}>
+      {dayColumns.map((bucket, i) => (
+        <div className="pager-page day-page" key={bucket.key}>
+          <DayColumn
+            bucket={bucket}
+            nowTime={nowTime}
+            lookups={lookups}
+            goalsOpen={source.goalsOpen}
+            flippedGoals={source.flippedGoals}
+            onFlipGoals={source.onFlipGoals}
+            center={i === page && i !== before ? <CenterButton onClick={backToToday} /> : undefined}
+          />
+        </div>
+      ))}
+    </div>
+  );
+}
+
+/** The phone's bottom half while a filter is on: only the days with matches, today at the top. */
+function PhoneDayList({ source }: { source: CalendarSource }) {
+  const todayKey = madeiraDayKey(source.now);
+  const { before, after } = dayWindow(source.dayRange, todayKey);
+  const { lookups, dayColumns, nowTime } = prepareDays(source, before, after, 0);
+  const shown = dayColumns.filter((bucket) => bucket.matches.length > 0);
+  const start = startIndexFor(
+    shown.map((bucket) => bucket.key),
+    todayKey,
+  );
+  const listRef = useRef<HTMLDivElement>(null);
+
+  // Scrolls so today (or the first day after it) is at the top.
+  useLayoutEffect(() => {
+    const list = listRef.current;
+    const target = list?.children[start];
+    if (list === null || !(target instanceof HTMLElement)) return;
+    list.scrollTop = target.offsetTop;
+  }, [start]);
+
+  return (
+    <div className="day-list" ref={listRef}>
+      {shown.map((bucket) => (
+        <DayColumn
+          key={bucket.key}
+          bucket={bucket}
+          nowTime={nowTime}
+          lookups={lookups}
+          goalsOpen={source.goalsOpen}
+          flippedGoals={source.flippedGoals}
+          onFlipGoals={source.onFlipGoals}
+        />
+      ))}
+    </div>
+  );
+}
+
+/** The calendar on a phone: a day pager, or with a filter on, one list of the matching days. */
+export function PhoneCalendar({ filtered, ...source }: CalendarSource & { filtered: boolean }) {
+  const { t } = useLang();
+  const { before, after } = dayWindow(source.dayRange, madeiraDayKey(source.now));
+  return (
+    <section className="cal" aria-label={t.calendar(before, after)}>
+      {filtered ? <PhoneDayList source={source} /> : <PhoneDayPager source={source} />}
     </section>
   );
 }

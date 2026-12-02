@@ -127,10 +127,7 @@ function AboutTextEn({ age }: { age: number }) {
           and highlights. I built it around my own needs, but I&rsquo;m trying to make it a bit
           flexible through the settings page.
         </p>
-        <p>
-          It&rsquo;s designed for a desktop computer. A phone layout is planned at some point, but
-          it&rsquo;s unlikely to be as useful on a phone.
-        </p>
+        <p>It&rsquo;s designed for a desktop computer and not as suitable to phones.</p>
       </Section>
       <Section heading="What it isn’t">
         <p>
@@ -189,10 +186,7 @@ function AboutTextPt({ age }: { age: number }) {
           Criei-o à medida das minhas necessidades, mas estou a tentar torná-lo um pouco flexível
           através da página de definições.
         </p>
-        <p>
-          Foi pensado para um computador. Está prevista uma versão para telemóvel, mas dificilmente
-          será tão útil num ecrã pequeno.
-        </p>
+        <p>Foi pensado para um computador e não é tão adequado a telemóveis.</p>
       </Section>
       <Section heading="O que não é">
         <p>
@@ -278,8 +272,8 @@ const KNOWN_ISSUES: readonly { en: string; pt: string }[] = [
     pt: "Não é em direto: os dados são verificados mais ou menos de hora a hora, por isso um jogo que já terminou pode ainda aparecer como a decorrer.",
   },
   {
-    en: "The phone layout isn’t finished yet; it works best on a laptop or desktop screen, and may never really suit a phone.",
-    pt: "A versão para telemóvel ainda não está pronta; funciona melhor num portátil ou computador, e pode nunca vir a adaptar-se bem a um telemóvel.",
+    en: "The phone layout is basic: one league and one day at a time. It works best on a laptop or desktop screen.",
+    pt: "A versão para telemóvel é simples: uma liga e um dia de cada vez. Funciona melhor num portátil ou computador.",
   },
   {
     en: "TV channels come from rights lists kept by hand and can be wrong or missing, especially for smaller competitions.",

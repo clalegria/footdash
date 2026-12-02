@@ -63,9 +63,28 @@ https://claude.ai/artifact/5Jwv5ouwc2r1HKWSTwM1At (sample data, frozen at Sun 22
   match day (all matches, before any filter).
 
 ## Phone
-- DECIDED: different from desktop; it can't show all this at once. OPEN: how. Propose
-  and agree before building. Note `.claude/rules/ui.md` says mobile-first: the desktop
-  dashboard comes first here by the owner's choice; the phone layout follows.
+DECIDED (2026-12-02), below 560px wide; wider screens (tablets, a phone on its side) keep
+the wrapping desktop layout.
+- **One screen, no page scroll**: the header, the top half (tables), the "Mais espaço para
+  os jogos" bar, the bottom half (one day), the footer. The top half is a bit taller; a full
+  table scrolls inside its page with its leaders pinned under it, always visible. The bar
+  shrinks the top half as on desktop.
+- DECIDED (2026-12-02): the old 110% is the new 100% everywhere, a bit more on phones; on a
+  touch screen the ▶ links and card header buttons get finger-sized hit areas.
+- A mouse drags either strip like a swipe (a desktop window narrowed to phone width).
+- **The left rail stays a vertical column**, as on desktop: the view buttons beside the top
+  half, the interest filter and goals buttons beside the bottom half.
+- **Top half: one page per column of the current view**, swiped sideways (CSS scroll
+  snap: the browser does the finger tracking and snapping). A full competition is one page
+  (its table scrolls inside it); in the secondary view minis stack two per page (one in matches mode).
+  It opens on the first one (Liga Portugal in main) and **wraps around** both ways. Dots
+  show the page. No arrows.
+- **Bottom half: one page per day**, swiped sideways, opening on today, from the snapshot's
+  first to last match day (no wrap). No arrows; away from today the header has the
+  centre-on-today button, and a reload goes back to today.
+- A team or competition filter turns the bottom half into one vertical list of that
+  filter's matches, grouped by day and scrolled to today; clearing it goes back to the days.
+- Nothing that needs hover (the UK/ES channels, leader tooltips) has a phone version for now.
 
 ## Phase 1 status (2026-11-22)
 - DECIDED, the MVP cut: 7 tables with form computed from matches, top-3 goals and

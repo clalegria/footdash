@@ -3,8 +3,12 @@
     "date": "2026-12-02",
     "items": [
       {
-        "en": "The Portuguese Taça da Liga and Supertaça Cândido de Oliveira are now available, in Liga Portugal's cups alongside the Taça de Portugal.",
-        "pt": "A Taça da Liga e a Supertaça Cândido de Oliveira estão agora disponíveis, nas taças da Liga Portugal ao lado da Taça de Portugal."
+        "en": "A semi-proper phone layout is now available, and triggers when the page size is smaller. On this layout only one league and one day is shown, and you can browse them by swiping left and right.",
+        "pt": "Já existe uma versão razoável para telemóvel, que aparece quando a página é mais estreita. Nela só se vê uma liga e um dia de cada vez, e pode passar de um para outro deslizando para a esquerda e para a direita."
+      },
+      {
+        "en": "The Portuguese Taça da Liga and Supertaça Cândido de Oliveira are now available.",
+        "pt": "A Taça da Liga e a Supertaça Cândido de Oliveira estão agora disponíveis."
       }
     ]
   },

@@ -42,6 +42,13 @@
 
 :root {
   color-scheme: dark;
+  /* The slider's 100%: everything a touch bigger, more on a phone. */
+  --base-zoom: 1.1;
+}
+@media (max-width: 559px) {
+  :root {
+    --base-zoom: 1.2;
+  }
 }
 
 :root[data-theme="light"] {
@@ -75,18 +82,20 @@ body,
 }
 
 /*
- * The whole page at 100% by default, scaled like the browser's zoom: every px size
+ * The whole page at 100% by default (a touch bigger than the raw sizes below: the
+ * --base-zoom factor, 1.1, or 1.2 on a phone), scaled like the browser's zoom: every px size
  * below scales together, so fixed row heights still fit their text. Percentage
  * heights still resolve against the viewport, so the page fills the screen as
  * before. The value comes from the --zoom custom property on the document element,
- * set by the slider in the header and by the script in index.html.
+ * set by the slider in the header and by the script in index.html; the slider's 100%
+ * is the base factor, so the effective zoom is --zoom x --base-zoom.
  * The zoom sits on #root, not body: Radix places a menu in body in real screen
  * pixels, and a zoomed body would scale that offset too and push the menu off
  * the screen. So the menu takes the same zoom itself (.menu).
  */
 #root,
 .menu {
-  zoom: var(--zoom, 1);
+  zoom: calc(var(--zoom, 1) * var(--base-zoom));
 }
 body {
   margin: 0;
@@ -1196,30 +1205,280 @@ button {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+/*
+ * Phones: one screen, no page scroll. The rails stay a 28px column; the top half (tables)
+ * and the bottom half (days) share what is left 50/50, and each is a swipe strip. The
+ * phone class on .app is set by useIsPhone, on the same width.
+ */
 @media (max-width: 559px) {
   .app.dash {
-    grid-template-columns: minmax(0, 1fr);
-    grid-template-rows: auto auto auto auto auto minmax(240px, 1fr) auto;
-    grid-template-areas:
-      "bar"
-      "rail-top"
-      "leagues"
-      "split"
-      "rail-bottom"
-      "lower"
-      "foot";
+    /* The zoom scales this length too, so divide it out: the page fills exactly the screen. */
+    height: calc(100dvh / (var(--zoom, 1) * var(--base-zoom)));
+    min-height: 0;
+    overflow: hidden;
+    /* The tables get a bit more than the days: about 55/45. */
+    grid-template-rows: auto minmax(0, 11fr) auto minmax(0, 9fr) auto;
+  }
+  /* Matches mode: the top is one league header plus the 5-row table (as on desktop), and the dots. */
+  .app.dash.phone-compact {
+    grid-template-rows: auto calc(2px + 27px + 14px + 5 * 15px + 3px + 12px + 8px) auto minmax(
+        0,
+        1fr
+      ) auto;
   }
   .rail {
-    flex-direction: row;
-  }
-  .rail:empty {
-    display: none;
-  }
-  .leagues {
-    grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
+    overflow-y: auto;
+    scrollbar-width: none;
   }
   .foot .note {
     margin-left: 0;
+  }
+  .phone-leagues {
+    grid-area: leagues;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    min-width: 0;
+  }
+  .lower,
+  .cal {
+    min-height: 0;
+    height: 100%;
+  }
+  .pager {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+  }
+  .pager::-webkit-scrollbar {
+    display: none;
+  }
+  .pager-page {
+    flex: 0 0 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-border) transparent;
+  }
+  /* A page of days: the day card fills it and scrolls inside. */
+  .pager-page.day-page {
+    overflow: hidden;
+  }
+  .pager-page.day-page > .day {
+    height: 100%;
+    overflow-x: hidden;
+  }
+  /* A stacked mini (a stack only on the phone) keeps its whole table, scrolling with the page. */
+  .app.phone .lg-stack .tbl-scroll {
+    max-height: none;
+    overflow: visible;
+  }
+  /*
+   * A league page is a column the height of the page: the header fixed, the table rows
+   * scrolling (sticky header), the leaders pinned at the bottom.
+   */
+  .app.phone .pager-page:has(> .lg) {
+    overflow-y: hidden;
+  }
+  .app.phone .pager-page > .lg {
+    height: 100%;
+    min-height: 0;
+  }
+  .app.phone :where(.pager-page) > .lg > .tbl-scroll {
+    flex: 1 1 0;
+    min-height: 0;
+    max-height: none;
+    overflow-y: auto;
+  }
+  .app.phone :where(.pager-page) > .lg > .sc {
+    flex: none;
+    margin-top: 0;
+  }
+  .lg-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .app.phone-compact .pager-page {
+    overflow-y: hidden;
+  }
+  .app.phone-compact .pager-page > .lg,
+  .app.phone-compact .pager-page > .lg-stack {
+    height: 100%;
+    min-height: 0;
+  }
+  .app.phone-compact .lg .tbl-scroll {
+    flex: 1 1 0;
+    min-height: 0;
+    overflow-y: auto;
+    /* The 5 rows fit; a longer table still scrolls, without a visible bar. */
+    scrollbar-width: none;
+  }
+  .app.phone-compact .lg .tbl-scroll::-webkit-scrollbar {
+    display: none;
+  }
+  /* Two stacked minis share the height and show only the rows that fit. */
+  .app.phone-compact .lg-stack > .lg {
+    flex: 1 1 0;
+    min-height: 0;
+  }
+  .app.phone-compact .lg-stack .tbl-scroll {
+    overflow: hidden;
+  }
+  .pager-dots {
+    flex: none;
+    height: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+  }
+  .pager-dots i {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--color-border);
+  }
+  .pager-dots i.on {
+    background: var(--color-primary);
+  }
+  /* A filter is on: one vertical list of the matching days. */
+  .day-list {
+    position: relative;
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-border) transparent;
+  }
+  .app.phone .day {
+    max-height: none;
+  }
+  .app.phone .day-list > .day {
+    flex: none;
+  }
+  /* The highlight link's touch box stays inside the day card (it stuck out 7px, so the card scrolled sideways). */
+  .app.phone .m .r a {
+    padding-right: 4px;
+    margin-right: -4px;
+  }
+}
+
+/*
+ * A mouse can drag the strips (useMouseDrag): grab cursor, and while dragging or gliding to
+ * the page the snapping is off so the strip follows the pointer.
+ */
+@media (max-width: 559px) and (pointer: fine) {
+  .pager {
+    cursor: grab;
+  }
+  .pager.dragging {
+    cursor: grabbing;
+    user-select: none;
+  }
+}
+@media (max-width: 559px) {
+  .pager.dragging,
+  .pager.gliding {
+    scroll-snap-type: none;
+  }
+  .pager.dragging {
+    scroll-behavior: auto;
+  }
+  /*
+   * The footer is two small lines: the checked time and the two links. The credit line
+   * is left out (it is on the About page); the note's links join the footer's flex line.
+   */
+  .foot {
+    gap: 0 8px;
+    min-height: 0;
+    font-size: 9px;
+    line-height: 1.25;
+  }
+  .app .foot .note {
+    display: contents;
+  }
+  .app .foot .note > span {
+    display: none;
+  }
+}
+
+/*
+ * Touch: hit areas of about 40 screen px (34 CSS px at the phone's 1.2 base zoom) without
+ * moving anything, by padding with a matching negative margin or a transparent ::after.
+ * Neighbours only extend into each other's gap, so no tap is stolen: the buttons in a
+ * row extend up and down (and left and right by half their gap), the highlight links
+ * extend sideways and, where the next or previous line has none, up or down.
+ */
+@media (pointer: coarse) {
+  .icon-btn,
+  .lg-btn,
+  .lang button,
+  .zoom button {
+    position: relative;
+  }
+  .icon-btn::after,
+  .lg-btn::after,
+  .lang button::after,
+  .zoom button::after {
+    content: "";
+    position: absolute;
+    inset: -3px;
+  }
+  /* The language and zoom buttons touch their neighbours: extend up and down only. */
+  .lang button::after,
+  .zoom button::after {
+    inset: -3px 0;
+  }
+  /* The rail buttons sit 4px apart in a column that scrolls (and so clips): up and down only. */
+  .rail-btn {
+    height: 30px;
+  }
+  .rail-btn::after {
+    inset: -2px 0;
+  }
+  /* A league header's buttons: a little bigger and further apart, 34px a step. */
+  .lg-head {
+    gap: 6px;
+  }
+  .lg-btn {
+    width: 28px;
+    height: 28px;
+  }
+  .lg-btn::after {
+    inset: -3px;
+  }
+  .lg-btn svg {
+    width: 14px;
+    height: 14px;
+  }
+  /* The highlight link: its own cell clips, so a link-only cell lets the hit box out. */
+  .m .r:has(> a) {
+    overflow: visible;
+  }
+  .m .r a {
+    padding: 12px;
+    margin: -12px;
+  }
+  .m:has(> .r > a) + .m:has(> .r > a) .r a {
+    padding-top: 0;
+    margin-top: 0;
+  }
+  .m:has(> .r > a):has(+ .m > .r > a) .r a {
+    padding-bottom: 0;
+    margin-bottom: 0;
   }
 }
 

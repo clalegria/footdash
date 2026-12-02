@@ -1,7 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { type CSSProperties, useEffect, useState } from "react";
-import { Calendar } from "../components/dashboard/Calendar.js";
+import { Calendar, PhoneCalendar } from "../components/dashboard/Calendar.js";
 import { Leaders } from "../components/dashboard/Leaders.js";
+import { LeaguePager } from "../components/dashboard/LeaguePager.js";
 import { LeagueTable } from "../components/dashboard/LeagueTable.js";
 import { InterestRail, ViewRail } from "../components/dashboard/Rail.js";
 import { Footer } from "../components/Footer.js";
@@ -42,6 +43,7 @@ import {
 } from "../lib/tablesView.js";
 import { effectiveTiers, readTeamTiers } from "../lib/teamTiers.js";
 import { formatUpdated } from "../lib/time.js";
+import { useIsPhone } from "../lib/useIsPhone.js";
 import type { Competition, Snapshot, TablesView } from "../model.js";
 
 /** Home: the desktop dashboard (tables on top, the day calendar below). */
@@ -61,6 +63,7 @@ function cardClass(flag: string | undefined): string {
 
 function Dashboard() {
   const { lang, t } = useLang();
+  const isPhone = useIsPhone();
   const [state, setState] = useState<LoadState>({ status: "loading" });
   // The calendar and the freshness warning are measured from this moment; it ticks each
   // minute so an open tab moves the "now" marker and flips kicked-off matches to live.
@@ -205,6 +208,12 @@ function Dashboard() {
     split.minis,
     miniColumnCount(fullColumns.length, split.minis.length, topColumns),
   );
+  // On a phone the minis stack two to a page, whatever the columns setting says; in
+  // matches mode one, since two would not fit even their leader rows.
+  const phoneMiniPages = stackMinis(
+    split.minis,
+    compact ? split.minis.length : Math.ceil(split.minis.length / 2),
+  );
   const columnCount = fullColumns.length + miniColumns.length;
   // Main competitions that did not fit in the main view and show first in secondary.
   const overflowIds = new Set(view === "secondary" ? split.overflow.map((c) => c.id) : []);
@@ -299,6 +308,117 @@ function Dashboard() {
     setFilterId(null);
   }
 
+  // One full competition: its table and, outside matches mode, its leaders.
+  function fullCard(competition: Competition) {
+    return (
+      <section
+        className={cardClass(competition.flag)}
+        key={competition.id}
+        aria-label={competition.name}
+        // The league's team count: its cup view fills the table's height (index.css).
+        style={
+          standingsOf(competition).length === 0
+            ? undefined
+            : ({ "--league-rows": standingsOf(competition).length } as CSSProperties)
+        }
+      >
+        <LeagueTable
+          competition={competition}
+          rows={standingsOf(competition)}
+          phases={phasesOf(snapshot.phases, competition.id)}
+          cups={cupsOf(competition)}
+          teams={teams}
+          filterId={filterId}
+          compact={compact}
+          onToggleFilter={toggleFilterOf}
+          selectedTeamId={teamId}
+          onSelectTeam={toggleTeam}
+          moveTo={moveTarget}
+          moveDisabled={moveDisabled || overflowIds.has(competition.id)}
+          moveReason={overflowIds.has(competition.id) ? t.mainColumns(topColumns) : undefined}
+          {...reorderWithin(fullColumns, competition)}
+          onMove={() =>
+            moveTarget === undefined ? undefined : moveCompetition(competition.id, moveTarget)
+          }
+          footer={
+            compact ? null : (
+              <Leaders
+                leaders={snapshot.leaders.find((l) => l.competitionId === competition.id)}
+                teams={teams}
+              />
+            )
+          }
+        />
+      </section>
+    );
+  }
+
+  // A stack of mini competitions: a desktop column, or two to a phone page.
+  function miniStack(stack: Competition[]) {
+    return (
+      <div className="lg-stack" key={stack.map((c) => c.id).join("+")}>
+        {stack.map((competition) => (
+          <section
+            className={cardClass(competition.flag)}
+            key={competition.id}
+            aria-label={competition.name}
+          >
+            <LeagueTable
+              competition={competition}
+              rows={standingsOf(competition)}
+              phases={phasesOf(snapshot.phases, competition.id)}
+              teams={teams}
+              filterId={filterId}
+              compact={true}
+              onToggleFilter={toggleFilterOf}
+              selectedTeamId={teamId}
+              onSelectTeam={toggleTeam}
+              moveTo={moveTarget}
+              moveDisabled={moveDisabled || overflowIds.has(competition.id)}
+              moveReason={overflowIds.has(competition.id) ? t.mainColumns(topColumns) : undefined}
+              {...reorderWithin(split.minis, competition)}
+              onMove={() =>
+                moveTarget === undefined ? undefined : moveCompetition(competition.id, moveTarget)
+              }
+            />
+            {compact ? null : (
+              <Leaders
+                leaders={snapshot.leaders.find((l) => l.competitionId === competition.id)}
+                teams={teams}
+                limit={1}
+              />
+            )}
+          </section>
+        ))}
+      </div>
+    );
+  }
+
+  // The phone's top half: a page per full competition, then the stacked minis.
+  const phonePages = [
+    ...fullColumns.map((competition) => ({ key: competition.id, node: fullCard(competition) })),
+    ...phoneMiniPages.map((stack) => ({
+      key: stack.map((c) => c.id).join("+"),
+      node: miniStack(stack),
+    })),
+  ];
+
+  const calendarProps = {
+    matches: shownMatches,
+    competitions: snapshot.competitions,
+    teams: snapshot.teams,
+    rounds,
+    favourites: tiers.main,
+    follow: tiers.secondary,
+    now,
+    competitionFilter: teamId === null ? filterId : null,
+    interestFilter: interestOverridden ? ("all" as const) : interestFilter,
+    dayRange,
+    goalsOpen,
+    flippedGoals,
+    onFlipGoals: flipGoals,
+  };
+
   const chosenTeam = teamId === null ? undefined : teams.get(teamId);
   // The team and competition filters are exclusive, so at most one chip shows.
   const chosenCompetition =
@@ -320,96 +440,27 @@ function Dashboard() {
         : t.lateWarning(formatUpdated(warning.dataUtc, lang));
 
   return (
-    <div className="app dash">
+    <div
+      className={
+        isPhone ? (compact ? "app dash phone phone-compact" : "app dash phone") : "app dash"
+      }
+    >
       <Header warning={warningText} />
       <ViewRail value={view} onChange={chooseView} />
-      <main className={leaguesClass.join(" ")} style={leaguesStyle}>
-        {view === "national" && columnCount === 0 ? (
-          <p className="empty-view">{t.nationalSoon}</p>
-        ) : null}
-        {fullColumns.map((competition) => (
-          <section
-            className={cardClass(competition.flag)}
-            key={competition.id}
-            aria-label={competition.name}
-            // The league's team count: its cup view fills the table's height (index.css).
-            style={
-              standingsOf(competition).length === 0
-                ? undefined
-                : ({ "--league-rows": standingsOf(competition).length } as CSSProperties)
-            }
-          >
-            <LeagueTable
-              competition={competition}
-              rows={standingsOf(competition)}
-              phases={phasesOf(snapshot.phases, competition.id)}
-              cups={cupsOf(competition)}
-              teams={teams}
-              filterId={filterId}
-              compact={compact}
-              onToggleFilter={toggleFilterOf}
-              selectedTeamId={teamId}
-              onSelectTeam={toggleTeam}
-              moveTo={moveTarget}
-              moveDisabled={moveDisabled || overflowIds.has(competition.id)}
-              moveReason={overflowIds.has(competition.id) ? t.mainColumns(topColumns) : undefined}
-              {...reorderWithin(fullColumns, competition)}
-              onMove={() =>
-                moveTarget === undefined ? undefined : moveCompetition(competition.id, moveTarget)
-              }
-              footer={
-                compact ? null : (
-                  <Leaders
-                    leaders={snapshot.leaders.find((l) => l.competitionId === competition.id)}
-                    teams={teams}
-                  />
-                )
-              }
-            />
-          </section>
-        ))}
-        {miniColumns.map((stack) => (
-          <div className="lg-stack" key={stack.map((c) => c.id).join("+")}>
-            {stack.map((competition) => (
-              <section
-                className={cardClass(competition.flag)}
-                key={competition.id}
-                aria-label={competition.name}
-              >
-                <LeagueTable
-                  competition={competition}
-                  rows={standingsOf(competition)}
-                  phases={phasesOf(snapshot.phases, competition.id)}
-                  teams={teams}
-                  filterId={filterId}
-                  compact={true}
-                  onToggleFilter={toggleFilterOf}
-                  selectedTeamId={teamId}
-                  onSelectTeam={toggleTeam}
-                  moveTo={moveTarget}
-                  moveDisabled={moveDisabled || overflowIds.has(competition.id)}
-                  moveReason={
-                    overflowIds.has(competition.id) ? t.mainColumns(topColumns) : undefined
-                  }
-                  {...reorderWithin(split.minis, competition)}
-                  onMove={() =>
-                    moveTarget === undefined
-                      ? undefined
-                      : moveCompetition(competition.id, moveTarget)
-                  }
-                />
-                {compact ? null : (
-                  <Leaders
-                    leaders={snapshot.leaders.find((l) => l.competitionId === competition.id)}
-                    teams={teams}
-                    limit={1}
-                  />
-                )}
-              </section>
-            ))}
-          </div>
-        ))}
-      </main>
+      {isPhone ? (
+        <main className="phone-leagues">
+          {phonePages.length === 0 ? <p className="empty-view">{t.nationalSoon}</p> : null}
+          <LeaguePager pages={phonePages} resetKey={view} />
+        </main>
+      ) : (
+        <main className={leaguesClass.join(" ")} style={leaguesStyle}>
+          {view === "national" && columnCount === 0 ? (
+            <p className="empty-view">{t.nationalSoon}</p>
+          ) : null}
+          {fullColumns.map(fullCard)}
+          {miniColumns.map(miniStack)}
+        </main>
+      )}
       <button type="button" className="split" onClick={toggleCompact}>
         <span className="split-label">
           <svg
@@ -458,22 +509,11 @@ function Dashboard() {
         onToggleGoals={toggleGoals}
       />
       <div className="lower">
-        <Calendar
-          matches={shownMatches}
-          competitions={snapshot.competitions}
-          teams={snapshot.teams}
-          rounds={rounds}
-          favourites={tiers.main}
-          follow={tiers.secondary}
-          now={now}
-          competitionFilter={teamId === null ? filterId : null}
-          interestFilter={interestOverridden ? "all" : interestFilter}
-          dayRange={dayRange}
-          goalsOpen={goalsOpen}
-          flippedGoals={flippedGoals}
-          onFlipGoals={flipGoals}
-          days={calendarDays}
-        />
+        {isPhone ? (
+          <PhoneCalendar {...calendarProps} filtered={interestOverridden} />
+        ) : (
+          <Calendar {...calendarProps} days={calendarDays} />
+        )}
       </div>
       <Footer utc={snapshot.checkedUtc ?? snapshot.generatedUtc} />
     </div>
