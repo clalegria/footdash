@@ -2,76 +2,160 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-02T22:18:06.489Z",
+      "lastSuccessUtc": "2026-12-02T23:17:50.187Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-02T22:18:06.489Z",
+      "lastSuccessUtc": "2026-12-02T23:17:50.187Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-02T22:18:06.489Z",
+      "lastSuccessUtc": "2026-12-02T23:17:50.187Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-02T22:18:06.489Z",
+      "lastSuccessUtc": "2026-12-02T23:17:50.187Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-02T22:18:06.489Z",
+      "lastSuccessUtc": "2026-12-02T23:17:50.187Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-02T22:18:06.489Z",
+      "lastSuccessUtc": "2026-12-02T23:17:50.187Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-02T22:18:06.489Z",
+      "lastSuccessUtc": "2026-12-02T23:17:50.187Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-02T22:18:06.489Z",
+      "lastSuccessUtc": "2026-12-02T23:17:50.187Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-02T22:18:06.489Z",
+      "lastSuccessUtc": "2026-12-02T23:17:50.187Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-02T22:18:06.489Z",
+      "lastSuccessUtc": "2026-12-02T23:17:50.187Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-02T22:18:06.489Z",
+      "lastSuccessUtc": "2026-12-02T23:17:50.187Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-02T22:18:06.489Z",
+      "lastSuccessUtc": "2026-12-02T23:17:50.187Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-02T22:18:06.489Z",
+      "lastSuccessUtc": "2026-12-02T23:17:50.187Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-02T22:18:06.489Z",
+      "lastSuccessUtc": "2026-12-02T23:17:50.187Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "IABeo6Rcxjg",
+      "title": "Bournemouth - Brighton | 13. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "publishedUtc": "2026-12-02T23:08:58Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "V5Sy2yeYyCc",
+      "title": "Brentford - Arsenal | 13. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "publishedUtc": "2026-12-02T23:02:17Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "bTuGm3-9J18",
+      "title": "Aston Villa - Everton | 13. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "publishedUtc": "2026-12-02T22:57:40Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "ed15mTyXZkI",
+      "title": "Huge Upset In Como! | COMO-CREMONESE | HIGHLIGHTS | Coppa Italia Frecciarossa 2026/27",
+      "publishedUtc": "2026-12-02T22:51:46Z",
+      "channel": "Serie A"
+    },
+    {
+      "id": "yBVS2f7UltU",
+      "title": "Resumo: U. Leiria 1-1 Sporting CP B - Liga Portugal Meu Super | sport tv",
+      "publishedUtc": "2026-12-02T22:49:01Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "9Y7fP2f4dC0",
+      "title": "Chelsea - Crystal Palace | 13. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "publishedUtc": "2026-12-02T22:44:45Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "GGx-BgAL1A4",
+      "title": "Resumo | Barcelona 2-1 Atl Madrid | LALIGA 26/27",
+      "publishedUtc": "2026-12-02T22:44:45Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "j7WR5XHyv0Q",
+      "title": "Resumo | Aston Villa 2-1 Everton | Premier League 26/27",
+      "publishedUtc": "2026-12-02T22:39:31Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "PdN0apYhzys",
+      "title": "FC BARCELONA 2 - 1 ATLÉTICO DE MADRID | RESUMEN LALIGA EA SPORTS",
+      "publishedUtc": "2026-12-02T22:38:52Z",
+      "channel": "LaLiga"
+    },
+    {
+      "id": "ZuHTpyql6Y4",
+      "title": "Resumo | Newcastle 2-1 Man United | Premier League 26/27",
+      "publishedUtc": "2026-12-02T22:36:45Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "Qy3gUsUfLII",
+      "title": "Golo de David | Barcelona 2-1 Atl Madrid | LALIGA 26/27",
+      "publishedUtc": "2026-12-02T22:29:17Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "E9mt-D2FQNk",
+      "title": "Resumo | Brentford 1-1 Arsenal | Premier League 26/27",
+      "publishedUtc": "2026-12-02T22:27:24Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "h7v7hQYkZUg",
+      "title": "Resumo | Bournemouth 0-0 Brighton | Premier League 26/27",
+      "publishedUtc": "2026-12-02T22:24:08Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "B4hsiXV67fE",
+      "title": "Golo de Shaw | Newcastle 2-1 Man United  | Premier League 26/27",
+      "publishedUtc": "2026-12-02T22:18:31Z",
+      "channel": "DAZN Portugal"
+    },
     {
       "id": "LYoJg5dK3KM",
       "title": "Hull City - Nottingham Forest | 13. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
@@ -5081,12 +5165,6 @@
       "title": "PARMA-ROMA 2-3 | CLASSIC HIGHLIGHTS SERIE A 2025/26",
       "publishedUtc": "2026-11-19T10:00:32Z",
       "channel": "Serie A"
-    },
-    {
-      "id": "XfTtkcSOtIM",
-      "title": "BEST Nations League Goals From Matchday 5 & 6! 😱",
-      "publishedUtc": "2026-11-18T23:00:13Z",
-      "channel": "UEFA"
     }
   ]
 }
