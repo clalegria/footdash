@@ -27,7 +27,7 @@ browser as Libertadores), and settings offers every round of every cup. Handoff 
    summaries for Tier C in `planGoalDetails` and keep the scoreboard scorers.
 4. **PT TV for cups**: researched 2026-11-30 and in `broadcasters-pt.yaml`, all `# verify`;
    the owner confirms them. Weak: Supercopa, Supercoppa, DFB-Pokal, DFL-Supercup; none found
-   for the Trophée des Champions. **Highlights for cups**: still to do.
+   for the Trophée des Champions. **Highlights for cups**: Coppa Italia (Serie A channel) and Bayern's DFB-Pokal (club channel) done; the other cups still to do.
 
 ## Open
 - Legend wording in the rounds tab ("plain = none, bar = secondary, shaded = main"); the owner may reword it.

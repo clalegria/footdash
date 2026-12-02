@@ -79,6 +79,7 @@ const EXCLUDED_WORDS = [
  */
 const OTHER_TEAM_WORDS = [
   "vrouwen",
+  "frauen",
   "women",
   "jong",
   "basketbol",

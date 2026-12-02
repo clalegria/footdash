@@ -38,7 +38,7 @@ channels:
   - name: Serie A
     handle: seriea
     channel_id: UCBJeMCIeLQos7wacox4hmLQ
-    competitions: [serie-a]
+    competitions: [serie-a, coppa-italia]
   # Its titles are just "A - B (2-3) | Week 12", with no highlight word.
   - name: Ligue 1
     handle: Ligue1
@@ -68,6 +68,12 @@ channels:
     handle: AFCAjax # verify: channel_id is from the Data API
     channel_id: UCGpf7WX7R1one-NwOvg_PbQ
     competitions: [eredivisie]
+  # The club's own channel, for Bayern's cup matches ("FC Bayern vs. Hertha BSC 6-1 | DFB-Pokal
+  # Highlights"); the Bundesliga channel has no Pokal. Frauen videos are skipped.
+  - name: FC Bayern München
+    handle: fcbayern # verify: channel_id is from the channel page
+    channel_id: UCZkcxFIsqW5htimoUQKA0iA
+    competitions: [dfb-pokal]
   # Official channel, in PT-BR: "A X B | MELHORES MOMENTOS | CONMEBOL LIBERTADORES 2026"
   # 1-3 h after full time. Also posts goal clips, shoot-outs, women's matches (skipped).
   - name: CONMEBOL Libertadores

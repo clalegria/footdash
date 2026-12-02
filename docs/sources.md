@@ -112,7 +112,7 @@ then `eventsseason.php?id=&s=` the season's matches.
 | Channel | Verdict |
 |---|---|
 | DAZN Portugal | **Best source.** `Resumo \| Aston Villa 0-0 Sunderland \| Premier League 26/27`, 9 of 15 entries. Covers PL and more. Titles have typos ("Ipwitch"), so aliases matter. |
-| Serie A | Good: `… \| LAZIO-LECCE \| HIGHLIGHTS \| SERIE A ENILIVE 2026/27`, 10 of 15. |
+| Serie A | Good: `… \| LAZIO-LECCE \| HIGHLIGHTS \| SERIE A ENILIVE 2026/27`, 10 of 15. Also Coppa Italia: `… \| INTER-GENOA \| HIGHLIGHTS \| Coppa Italia Frecciarossa 2026/27`. |
 | LaLiga | Good format (`RAYO VALLECANO 0 - 1 VALENCIA CF \| RESUMEN LALIGA EA SPORTS`), but only 2 of 15: Shorts and press conferences crowd the feed. |
 | Sport TV | Has `Resumo: FC Porto 1-1 Paredes (3-1 após G.P.) - Taça de Portugal`, but 1 of 15 among Shorts and interviews. |
 | VSPORTS (Liga Portugal) | Posts per-match `Resumo: FC Porto 3-1 Benfica (Liga 26/27 #7)`, but 5+ flash interviews per match push it out of the feed: 0 of 15. |
@@ -121,6 +121,7 @@ then `eventsseason.php?id=&s=` the season's matches.
 | SPFL | **Clean**: `Rangers 3-2 Aberdeen \| HIGHLIGHTS \| William Hill Premiership`, one per match plus a weekly round-up; plays in PT. |
 | beIN SPORTS Türkiye | Süper Lig `Konyaspor - Beşiktaş - Highlights/Özet` right after full time, then a `MAÇ ÖZETİ`; ~13 uploads a day (other leagues, basketball, talk shows), so it needs the Data API. |
 | AFC Ajax | Club channel: `… \| Highlights Ajax - ADO Den Haag \| VriendenLoterij Eredivisie`, also women's and Jong Ajax (skipped). |
+| FC Bayern München | Club channel, for DFB-Pokal: `… FC Bayern vs. Hertha BSC 6-1 \| DFB-Pokal Highlights`. Bayern's matches only. |
 | CONMEBOL Libertadores | **Clean**, PT-BR: `PALMEIRAS X ESTUDIANTES | MELHORES MOMENTOS | CONMEBOL LIBERTADORES 2026`, 1–3 h after full time (checked 2026-11-29, 100 uploads back to August). Same-pattern noise is filtered out: `GOL`/`GOLS` and `DISPUTA DE PÊNALTIS` clips naming both teams, and the women's `LIBERTADORES FEMININA`/`FEMENINA` with the same club names. Also round-up magazines, full old matches, and features. No region restriction listed; check playback in PT. |
 | Liga Portugal official | Magazines only; dropped from config. |
 
