@@ -2,76 +2,124 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-02T19:17:55.696Z",
+      "lastSuccessUtc": "2026-12-02T20:17:58.991Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-02T19:17:55.696Z",
+      "lastSuccessUtc": "2026-12-02T20:17:58.991Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-02T19:17:55.696Z",
+      "lastSuccessUtc": "2026-12-02T20:17:58.991Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-02T19:17:55.696Z",
+      "lastSuccessUtc": "2026-12-02T20:17:58.991Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-02T19:17:55.696Z",
+      "lastSuccessUtc": "2026-12-02T20:17:58.991Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-02T19:17:55.696Z",
+      "lastSuccessUtc": "2026-12-02T20:17:58.991Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-02T19:17:55.696Z",
+      "lastSuccessUtc": "2026-12-02T20:17:58.991Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-02T19:17:55.696Z",
+      "lastSuccessUtc": "2026-12-02T20:17:58.991Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-02T19:17:55.696Z",
+      "lastSuccessUtc": "2026-12-02T20:17:58.991Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-02T19:17:55.696Z",
+      "lastSuccessUtc": "2026-12-02T20:17:58.991Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-02T19:17:55.696Z",
+      "lastSuccessUtc": "2026-12-02T20:17:58.991Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-02T19:17:55.696Z",
+      "lastSuccessUtc": "2026-12-02T20:17:58.991Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-02T19:17:55.696Z",
+      "lastSuccessUtc": "2026-12-02T20:17:58.991Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-02T19:17:55.696Z",
+      "lastSuccessUtc": "2026-12-02T20:17:58.991Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "xmXGRN3otME",
+      "title": "Golo de Enzo | Man City 1-0 Leeds | Premier League 26/27",
+      "publishedUtc": "2026-12-02T20:15:01Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "PaT2XVOpm9Y",
+      "title": "Resumo | Real Sociedad 0-4 Barcelona | LALIGA 26/27",
+      "publishedUtc": "2026-12-02T20:13:47Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "11YDVphjAog",
+      "title": "REAL SOCIEDAD 0 - 4 REAL MADRID | RESUMEN LALIGA EA SPORTS",
+      "publishedUtc": "2026-12-02T20:05:44Z",
+      "channel": "LaLiga"
+    },
+    {
+      "id": "cuat0_NOiZI",
+      "title": "Golo de Wirtz | Liverpool 1-0 Sunderland | Premier League 26/27",
+      "publishedUtc": "2026-12-02T19:58:13Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "OC5y0UJxu44",
+      "title": "Golo de Vini Jr | Real Sociedad 0-4 Real Madrid | LALIGA 26/27",
+      "publishedUtc": "2026-12-02T19:42:58Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "UqlT0th3gW8",
+      "title": "Golo de Arda Güler | Real Sociedad 0-3 Real MAdrid | LALIGA 26/27",
+      "publishedUtc": "2026-12-02T19:41:14Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "XGPDngu2PTQ",
+      "title": "Golo de Rudiguer | Real Sociedad 0-2 Real Madrid | LALIGA 26/27",
+      "publishedUtc": "2026-12-02T19:39:40Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "LnF_XpOM02k",
+      "title": "Golo de Camavinga | Real Sociedad 0-1 Real Madrid | LALIGA 26/27",
+      "publishedUtc": "2026-12-02T19:19:46Z",
+      "channel": "DAZN Portugal"
+    },
     {
       "id": "Vrla0UBfVVQ",
       "title": "\"He played for the club of Elton John\" 🎙️ | Bouwman & Janse in Know Your Teammates",
@@ -4936,12 +4984,6 @@
       "id": "KrEE2V__gAI",
       "title": "CARLOS MIGUEL RESPONDE A PERGUNTAS DOS PEQUENOS PALMEIRENSES",
       "publishedUtc": "2026-11-18T22:00:10Z",
-      "channel": "CONMEBOL Libertadores"
-    },
-    {
-      "id": "ngCopw3Mm9U",
-      "title": "STEIN CASCAVEL TRICAMPEÃO: O FILME DAS CAMPEÃS DA CONMEBOL LIBERTADORES DE FUTSAL FEMININO",
-      "publishedUtc": "2026-11-18T20:00:37Z",
       "channel": "CONMEBOL Libertadores"
     }
   ]
