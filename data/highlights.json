@@ -2,67 +2,72 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-01T23:17:48.270Z",
+      "lastSuccessUtc": "2026-12-02T01:54:03.741Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-01T23:17:48.270Z",
+      "lastSuccessUtc": "2026-12-02T01:54:03.741Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-01T23:17:48.270Z",
+      "lastSuccessUtc": "2026-12-02T01:54:03.741Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-01T23:17:48.270Z",
+      "lastSuccessUtc": "2026-12-02T01:54:03.741Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-01T23:17:48.270Z",
+      "lastSuccessUtc": "2026-12-02T01:54:03.741Z",
+      "stale": false
+    },
+    {
+      "name": "FC Bayern München",
+      "lastSuccessUtc": "2026-12-02T01:54:03.741Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-01T23:17:48.270Z",
+      "lastSuccessUtc": "2026-12-02T01:54:03.741Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-01T23:17:48.270Z",
+      "lastSuccessUtc": "2026-12-02T01:54:03.741Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-01T23:17:48.270Z",
+      "lastSuccessUtc": "2026-12-02T01:54:03.741Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-01T23:17:48.270Z",
+      "lastSuccessUtc": "2026-12-02T01:54:03.741Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-01T23:17:48.270Z",
+      "lastSuccessUtc": "2026-12-02T01:54:03.741Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-01T23:17:48.270Z",
+      "lastSuccessUtc": "2026-12-02T01:54:03.741Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-01T23:17:48.270Z",
+      "lastSuccessUtc": "2026-12-02T01:54:03.741Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-01T23:17:48.270Z",
+      "lastSuccessUtc": "2026-12-02T01:54:03.741Z",
       "stale": false
     }
   ],
@@ -72,6 +77,12 @@
       "title": "Provedel Manda Chivu ai Quarti | INTER-GENOA | HIGHLIGHTS | COPPA ITALIA FRECCIAROSSA 2026/27",
       "publishedUtc": "2026-12-01T23:12:36Z",
       "channel": "Serie A"
+    },
+    {
+      "id": "7g3gpqTYLVg",
+      "title": "Early Olise goal and Pavlović hat-trick 💪🏆 FC Bayern vs. Hertha BSC 6-1 | DFB-Pokal Highlights",
+      "publishedUtc": "2026-12-01T23:07:31Z",
+      "channel": "FC Bayern München"
     },
     {
       "id": "-PD5geqXFzI",
@@ -828,6 +839,12 @@
       "title": "Historic Win For Paderborn! | SC PADERBORN - SCHALKE 04 | Highlights | Matchday 11 – Bundesliga",
       "publishedUtc": "2026-11-29T23:00:08Z",
       "channel": "Bundesliga"
+    },
+    {
+      "id": "OT-cWcZQ4J0",
+      "title": "Outnumbered FC Bayern earn one point! | HSV Hamburg – FC Bayern München | Highlights Bundesliga",
+      "publishedUtc": "2026-11-29T23:00:08Z",
+      "channel": "FC Bayern München"
     },
     {
       "id": "RjrTWLNDR9w",
@@ -2366,6 +2383,12 @@
       "channel": "Sport TV"
     },
     {
+      "id": "99dX6RcJZfM",
+      "title": "Inside our trip to Lille! 🎥 | Behind the Scenes vs OSC Lille | Champions League",
+      "publishedUtc": "2026-11-26T18:01:24Z",
+      "channel": "FC Bayern München"
+    },
+    {
       "id": "kPavj9F-X7o",
       "title": "Trendyol Süper Lig'de 12. Haftanın Bütün Golleri | 2026/27",
       "publishedUtc": "2026-11-26T17:45:07Z",
@@ -2496,6 +2519,12 @@
       "title": "Paddock Club - Arte ou Artificial?",
       "publishedUtc": "2026-11-26T08:30:09Z",
       "channel": "DAZN Portugal"
+    },
+    {
+      "id": "C6FnS8TeaTg",
+      "title": "Tough night in Lille | OSC Lille vs. FC Bayern 2-1 | Champions League Highlights",
+      "publishedUtc": "2026-11-25T23:01:15Z",
+      "channel": "FC Bayern München"
     },
     {
       "id": "FNfJWnV7Vjw",
@@ -2996,6 +3025,12 @@
       "channel": "Serie A"
     },
     {
+      "id": "QNQe0k7pOpk",
+      "title": "The final training before our match against OSC Lille 👀😤 | Inside Training Champions League",
+      "publishedUtc": "2026-11-24T16:32:01Z",
+      "channel": "FC Bayern München"
+    },
+    {
       "id": "pv5i0FGY36I",
       "title": "Trendyol 1. Lig'de 15. Haftanın Bütün Golleri | 2026/27",
       "publishedUtc": "2026-11-24T16:10:18Z",
@@ -3192,6 +3227,12 @@
       "title": "Bertuğ Yıldırım'dan Hat-trick | Başakşehir - Çorum FK",
       "publishedUtc": "2026-11-23T19:01:48Z",
       "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "Vsj_FAiS17M",
+      "title": "How long can Lucho lift the beer mug? 🍺 | Behind the Scenes with Díaz, Brown & Davies 🔴⚪️",
+      "publishedUtc": "2026-11-23T17:45:32Z",
+      "channel": "FC Bayern München"
     },
     {
       "id": "dKApzqqa4ik",
@@ -3524,6 +3565,12 @@
       "channel": "Ligue 1"
     },
     {
+      "id": "RAHIh08TbS0",
+      "title": "Amazing double save by Urbig | FC Bayern München – 1. FC Köln | Highlights Bundesliga",
+      "publishedUtc": "2026-11-22T23:00:00Z",
+      "channel": "FC Bayern München"
+    },
+    {
       "id": "1uwFhl5mAO0",
       "title": "Three points secured in Amsterdam! ✅ | Highlights Ajax - ADO Den Haag | VriendenLoterij Eredivisie",
       "publishedUtc": "2026-11-22T22:59:15Z",
@@ -3618,6 +3665,12 @@
       "title": "CA OSASUNA 1 - 0 MÁLAGA CF | RESUMEN LALIGA EA SPORTS",
       "publishedUtc": "2026-11-22T19:38:41Z",
       "channel": "LaLiga"
+    },
+    {
+      "id": "4-0pqf7Jnmc",
+      "title": "Festive Tradition: FC Bayern Fan Club Visits 2026 🔴⚪",
+      "publishedUtc": "2026-11-22T19:34:12Z",
+      "channel": "FC Bayern München"
     },
     {
       "id": "hjdM8BLf8aw",
