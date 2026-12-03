@@ -15,6 +15,7 @@ The owner's settings and football facts, edited by hand (often from a phone).
   (secondary) drive the calendar's highlight and filter, and must be listed under `teams:`; `derbies` the importance score.
   `countries` gives a club's flag in UEFA tables only where no ingested domestic league
   does; the ingest logs UEFA clubs still missing one.
-- `tv-overrides.yaml` keys are canonical match ids from `public/data`.
+- `tv-overrides.yaml` and `highlight-overrides.yaml` keys are canonical match ids from
+  `public/data`.
 - `broadcasters-*.yaml` keys are competition ids from `competitions.yaml`; every channel is
   `# verify` and rechecked each season (rights move). Other countries: only UK, ES, US.

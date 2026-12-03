@@ -167,7 +167,7 @@ describe("applyConfig", () => {
     expect(kept.snapshot.matches[0]?.highlight).toEqual(highlight);
     expect(kept.highlightReport).toBeNull();
 
-    const emptyStore = { videos: [], channels: [], aliases: {}, maxHours: 72 };
+    const emptyStore = { videos: [], channels: [], aliases: {}, maxHours: 72, overrides: {} };
     const cleared = applyConfig(withHighlight, options({ highlights: emptyStore }));
     expect(cleared.snapshot.matches[0]?.highlight).toBeUndefined();
     expect(cleared.highlightReport?.matched).toBe(0);

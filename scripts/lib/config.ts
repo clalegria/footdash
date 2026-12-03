@@ -190,6 +190,11 @@ const tvOverridesFileSchema = z.object({
   overrides: z.record(z.string(), z.array(z.string())),
 });
 
+const highlightOverridesFileSchema = z.object({
+  /** Canonical match id → the YouTube video id of its highlight. */
+  overrides: z.record(z.string(), z.string()),
+});
+
 export type CompetitionConfig = z.infer<typeof competitionSchema>;
 export type CompetitionsFile = z.infer<typeof competitionsFileSchema>;
 export type HighlightChannelsFile = z.infer<typeof highlightChannelsFileSchema>;
@@ -199,6 +204,7 @@ export type RightsMap = z.infer<typeof rightsMapSchema>;
 export type BroadcastersPtFile = z.infer<typeof broadcastersPtFileSchema>;
 export type BroadcastersAbroadFile = z.infer<typeof broadcastersAbroadFileSchema>;
 export type TvOverridesFile = z.infer<typeof tvOverridesFileSchema>;
+export type HighlightOverridesFile = z.infer<typeof highlightOverridesFileSchema>;
 
 function loadYaml<T>(fileName: string, schema: z.ZodType<T>): T {
   const text = readFileSync(join(CONFIG_DIR, fileName), "utf8");
@@ -231,4 +237,8 @@ export function loadBroadcastersAbroad(): BroadcastersAbroadFile {
 
 export function loadTvOverrides(): TvOverridesFile {
   return loadYaml("tv-overrides.yaml", tvOverridesFileSchema);
+}
+
+export function loadHighlightOverrides(): HighlightOverridesFile {
+  return loadYaml("highlight-overrides.yaml", highlightOverridesFileSchema);
 }

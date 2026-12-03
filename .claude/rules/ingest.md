@@ -42,7 +42,8 @@ Node scripts (run with `tsx`) that fetch providers and write the snapshot the UI
   provider's own listing (confirmed; ESPN's are US-only) → `broadcasters-abroad.yaml` (likely).
 - **Highlights**: each channel's long-form uploads feed (`UULF…`, no Shorts) is merged into
   `data/highlights.json` (`keep_days`); matching runs in `applyConfig`, so a new alias in
-  `teams.yaml` applies with `--local`. Both teams named, posted within
+  `teams.yaml` applies with `--local`; `highlight-overrides.yaml` (match id → video id) wins
+  over matching. Both teams named, posted within
   `max_hours_after_kickoff`; a video fitting two matches goes to neither. Never `search.list`.
   Data API (`playlistItems.list`) when `YOUTUBE_API_KEY` is set, paged to `keep_days`; RSS
   (15 entries) otherwise or when the API fails for a channel.

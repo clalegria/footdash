@@ -81,6 +81,7 @@ function input(videos: StoredVideo[], overrides: Partial<HighlightsInput> = {}):
     channels: config.channels,
     aliases,
     maxHours: config.max_hours_after_kickoff,
+    overrides: {},
     ...overrides,
   };
 }
@@ -432,6 +433,59 @@ describe("applyHighlights, scenarios", () => {
     const out = applyHighlights([getafeAtletico, rematch], allTeams, input([shared, own]));
     expect(byId(out.matches, "m-gea").highlight).toBeUndefined();
     expect(byId(out.matches, "m-atg").highlight?.title).toBe("RESUMEN Getafe Atlético");
+  });
+
+  describe("overrides", () => {
+    it("pins a stored video, with its title and channel, over a would-be automatic match", () => {
+      const auto = vid("aaaaaaaaaaa", resumo, iso(kickoff + HOUR_MS), dazn);
+      const pinned = vid(
+        "ppppppppppp",
+        "Resumo | Getafe 0-3 Barcelona",
+        iso(kickoff + HOUR_MS),
+        dazn,
+      );
+      const out = highlightOf([auto, pinned], getafeAtletico, {
+        overrides: { [getafeAtletico.id]: "ppppppppppp" },
+      });
+      expect(out.highlight).toEqual({
+        url: "https://www.youtube.com/watch?v=ppppppppppp",
+        title: pinned.title,
+        channel: dazn,
+      });
+      expect(out.report.matched).toBe(1);
+    });
+
+    it("falls back to the team names and YouTube when the video is not in the store", () => {
+      const out = highlightOf([], getafeAtletico, {
+        overrides: { [getafeAtletico.id]: "ppppppppppp" },
+      });
+      expect(out.highlight).toEqual({
+        url: "https://www.youtube.com/watch?v=ppppppppppp",
+        title: "Getafe - Atlético Madrid",
+        channel: "YouTube",
+      });
+      expect(out.report.matched).toBe(1);
+    });
+
+    it("applies outside the time window and replaces an old highlight", () => {
+      const late = vid("ppppppppppp", "Whatever", iso(kickoff + maxMs + 1000), "Nobody TV");
+      const out = highlightOf([late], getafeAtletico, {
+        overrides: { [getafeAtletico.id]: "ppppppppppp" },
+      });
+      expect(out.highlight?.url).toBe("https://www.youtube.com/watch?v=ppppppppppp");
+    });
+
+    it("keeps an overridden video from another match and from unmatchedTitles", () => {
+      const rematch = match("m-atg", "la-liga", atletico, getafe, iso(kickoff - 24 * HOUR_MS));
+      const shared = vid("aaaaaaaaaaa", resumo, iso(kickoff + HOUR_MS), dazn);
+      const out = applyHighlights(
+        [getafeAtletico, rematch],
+        allTeams,
+        input([shared], { overrides: { "m-xyz": "aaaaaaaaaaa" } }),
+      );
+      expect(out.matches.every((m) => m.highlight === undefined)).toBe(true);
+      expect(out.report.unmatchedTitles).toEqual([]);
+    });
   });
 
   it("gives nothing to a match that is not finished", () => {

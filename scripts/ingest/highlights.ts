@@ -18,6 +18,8 @@ export type HighlightsInput = {
   aliases: Record<string, string[]>;
   /** How long after kickoff a video can still be that match's highlight. */
   maxHours: number;
+  /** Canonical match id → YouTube video id, from highlight-overrides.yaml: wins over matching. */
+  overrides: Record<string, string>;
 };
 
 export type HighlightReport = {
@@ -192,7 +194,10 @@ export function applyHighlights(
 
   // Videos that can be used at all: a configured channel, not an interview/preview/goal clip,
   // and a plain title (no highlight word) only from a channel flagged `plain_titles`.
+  // A video pinned to a match by an override is out of the automatic pool.
+  const overriddenIds = new Set(Object.values(input.overrides));
   const usable = input.videos.flatMap((video) => {
+    if (overriddenIds.has(video.id)) return [];
     const index = channelIndex.get(video.channel);
     const titleClass = classifyTitle(video.title);
     if (index === undefined || titleClass === "excluded") return [];
@@ -236,6 +241,19 @@ export function applyHighlights(
   let matched = 0;
   const result = matches.map((match): Match => {
     const { highlight: _old, ...rest } = match;
+    const pinnedId = input.overrides[match.id];
+    if (pinnedId !== undefined) {
+      matched += 1;
+      const stored = input.videos.find((video) => video.id === pinnedId);
+      return {
+        ...rest,
+        highlight: {
+          url: `https://www.youtube.com/watch?v=${pinnedId}`,
+          title: stored?.title ?? `${match.home.name} - ${match.away.name}`,
+          channel: stored?.channel ?? "YouTube",
+        },
+      };
+    }
     const list = (candidatesByMatch.get(match.id) ?? []).filter(
       (candidate) => matchCountByVideo.get(candidate.video.id) === 1,
     );

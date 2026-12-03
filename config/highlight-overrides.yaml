@@ -1,0 +1,5 @@
+# Manual highlight per match. Wins over the automatic matching. Key: the canonical
+# match id from public/data. Value: the YouTube video id (the v= part of the link).
+overrides:
+  # Real Sociedad - Real Madrid: DAZN titled it "... 0-4 Barcelona".
+  "espn-401882698": PaT2XVOpm9Y

@@ -6,6 +6,7 @@ import {
   loadBroadcastersPt,
   loadCompetitions,
   loadHighlightChannels,
+  loadHighlightOverrides,
   loadTeams,
   loadTvOverrides,
   roundSizeProblems,
@@ -190,6 +191,7 @@ describe("config files", () => {
       }
     }
     expect(loadTvOverrides().overrides).toBeDefined();
+    expect(loadHighlightOverrides().overrides).toBeDefined();
   });
 
   it("no two teams share an ESPN id", () => {

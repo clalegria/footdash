@@ -31,6 +31,7 @@ import {
   loadBroadcastersPt,
   loadCompetitions,
   loadHighlightChannels,
+  loadHighlightOverrides,
   loadTeams,
   loadTvOverrides,
   type TeamsFile,
@@ -390,6 +391,7 @@ async function main(): Promise<void> {
             channels: highlightFile.channels,
             aliases,
             maxHours: highlightFile.max_hours_after_kickoff,
+            overrides: loadHighlightOverrides().overrides,
           },
     reportMissing: args.local,
   });
