@@ -121,7 +121,8 @@ then `eventsseason.php?id=&s=` the season's matches.
 | SPFL | **Clean**: `Rangers 3-2 Aberdeen \| HIGHLIGHTS \| William Hill Premiership`, one per match plus a weekly round-up; plays in PT. |
 | beIN SPORTS Türkiye | Süper Lig `Konyaspor - Beşiktaş - Highlights/Özet` right after full time, then a `MAÇ ÖZETİ`; ~13 uploads a day (other leagues, basketball, talk shows), so it needs the Data API. |
 | AFC Ajax | Club channel: `… \| Highlights Ajax - ADO Den Haag \| VriendenLoterij Eredivisie`, also women's and Jong Ajax (skipped). |
-| FC Bayern München | Club channel, for DFB-Pokal: `… FC Bayern vs. Hertha BSC 6-1 \| DFB-Pokal Highlights`. Bayern's matches only. |
+| German Football | The DFB's English channel, **clean**: `Catchy line! | Bayer 04 Leverkusen vs RB Leipzig | Highlights | DFB-Pokal`, every Pokal match, ~4 h after full time, plays in PT (checked 2026-12-03). Also Germany national-team highlights. |
+| FC Bayern München | Club channel, fallback for DFB-Pokal: `… FC Bayern vs. Hertha BSC 6-1 \| DFB-Pokal Highlights`. Bayern's matches only. |
 | CONMEBOL Libertadores | **Clean**, PT-BR: `PALMEIRAS X ESTUDIANTES | MELHORES MOMENTOS | CONMEBOL LIBERTADORES 2026`, 1–3 h after full time (checked 2026-11-29, 100 uploads back to August). Same-pattern noise is filtered out: `GOL`/`GOLS` and `DISPUTA DE PÊNALTIS` clips naming both teams, and the women's `LIBERTADORES FEMININA`/`FEMENINA` with the same club names. Also round-up magazines, full old matches, and features. No region restriction listed; check playback in PT. |
 | Liga Portugal official | Magazines only; dropped from config. |
 

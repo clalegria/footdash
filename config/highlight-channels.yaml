@@ -68,8 +68,14 @@ channels:
     handle: AFCAjax # verify: channel_id is from the Data API
     channel_id: UCGpf7WX7R1one-NwOvg_PbQ
     competitions: [eredivisie]
-  # The club's own channel, for Bayern's cup matches ("FC Bayern vs. Hertha BSC 6-1 | DFB-Pokal
-  # Highlights"); the Bundesliga channel has no Pokal. Frauen videos are skipped.
+  # The DFB's English channel: "Catchy line! | A vs B | Highlights | DFB-Pokal", every
+  # Pokal match, ~4 h after full time; plays in PT. The Bundesliga channel has no Pokal.
+  - name: German Football
+    handle: GermanFootball # verify: channel_id is from the video page
+    channel_id: UC7am34-1rGU_ky1vWYnoOJQ
+    competitions: [dfb-pokal]
+  # The club's own channel, a fallback for Bayern's cup matches ("FC Bayern vs. Hertha BSC
+  # 6-1 | DFB-Pokal Highlights"). Frauen videos are skipped.
   - name: FC Bayern München
     handle: fcbayern # verify: channel_id is from the channel page
     channel_id: UCZkcxFIsqW5htimoUQKA0iA
