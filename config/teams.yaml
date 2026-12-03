@@ -348,7 +348,7 @@ teams:
     providers: { espn: 373 }
   nottingham-forest:
     name: Nottingham Forest
-    aliases: [Nottingham Forest, Nottm Forest, Nottm, Forest]
+    aliases: [Nottingham Forest, Nottm Forest, Nottingham, Nottm, Forest]
     providers: { espn: 393 }
   lask-linz:
     name: LASK Linz
