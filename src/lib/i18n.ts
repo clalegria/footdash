@@ -30,6 +30,19 @@ export type Dictionary = {
   colPlayed: string;
   colPoints: string;
   colForm: string;
+  colWon: string;
+  colDrawn: string;
+  colLost: string;
+  colGoalsFor: string;
+  colGoalsAgainst: string;
+  colGoalDiff: string;
+  /** The card header button that opens the full table and leaders. */
+  expand: string;
+  closeDialog: string;
+  /** The expand popup's tabs. */
+  tabTable: string;
+  tabPlayers: string;
+  tabMatches: string;
   goals: string;
   assists: string;
   /** The unabbreviated heading, shown when the leaders column is wide enough. */
@@ -213,6 +226,17 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     colPlayed: "J",
     colPoints: "Pts",
     colForm: "Forma",
+    colWon: "V",
+    colDrawn: "E",
+    colLost: "D",
+    colGoalsFor: "GM",
+    colGoalsAgainst: "GS",
+    colGoalDiff: "DG",
+    expand: "Expandir",
+    closeDialog: "Fechar",
+    tabTable: "Classificação",
+    tabPlayers: "Jogadores",
+    tabMatches: "Jogos",
     goals: "Golos",
     assists: "Assist.",
     assistsLong: "Assistências",
@@ -449,6 +473,17 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     colPlayed: "P",
     colPoints: "Pts",
     colForm: "Form",
+    colWon: "W",
+    colDrawn: "D",
+    colLost: "L",
+    colGoalsFor: "GF",
+    colGoalsAgainst: "GA",
+    colGoalDiff: "GD",
+    expand: "Expand",
+    closeDialog: "Close",
+    tabTable: "Table",
+    tabPlayers: "Players",
+    tabMatches: "Matches",
     goals: "Goals",
     assists: "Assists",
     assistsLong: "Assists",

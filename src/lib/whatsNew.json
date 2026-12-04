@@ -3,6 +3,10 @@
     "date": "2026-12-04",
     "items": [
       {
+        "en": "Each league card has an expand button that opens a pop-up with the full table, the complete goals and assists lists, and all the competition's matches. A cup shown in a card can be expanded too.",
+        "pt": "Cada cartão de liga tem um botão para expandir, que abre uma janela com a tabela completa, as listas completas de golos e assistências e todos os jogos da competição. Uma taça mostrada num cartão também se pode expandir."
+      },
+      {
         "en": "Added club colour effects: players in the goals and assists tables are highlighted in their club's colours, the leader of each league gets a bar in its colours, and when you click a club to filter its games, it is highlighted in its colours. Club colours can be turned off in Settings if you don't like them.",
         "pt": "Agora há cores dos clubes: os jogadores nas tabelas de golos e assistências aparecem com as cores do seu clube, o líder de cada liga tem uma barra com as suas cores, e quando clica num clube para filtrar os jogos, ele fica destacado com as suas cores. As cores dos clubes podem ser desligadas nas Definições, se não gostar delas."
       }

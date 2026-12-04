@@ -9,8 +9,9 @@ type Props = {
   teams: Map<string, Team>;
   /** Show each club's country flag before its name (continental competitions). */
   showClubFlags: boolean;
-  selectedTeamId: string | null;
-  onSelectTeam: (teamId: string) => void;
+  /** Without `onSelectTeam` the teams are plain text (the expand popup). */
+  selectedTeamId?: string | null | undefined;
+  onSelectTeam?: ((teamId: string) => void) | undefined;
 };
 
 /** A knockout phase: one block per tie, one line per leg. Scrolls inside the card. */
@@ -22,6 +23,21 @@ export function PhaseView({ phase, teams, showClubFlags, selectedTeamId, onSelec
     const team = teams.get(teamId);
     const name = team?.name ?? teamId;
     const selected = selectedTeamId === teamId;
+    const flag =
+      showClubFlags && hasFlag(team?.country) ? (
+        <Flag code={team.country} title={t.countryName[team.country] ?? team.country} />
+      ) : null;
+    if (onSelectTeam === undefined) {
+      return (
+        <span
+          className={teamId === winnerId ? "team-pick plain win" : "team-pick plain"}
+          title={name}
+        >
+          {flag}
+          {team?.shortName ?? teamId}
+        </span>
+      );
+    }
     const classes = ["team-pick", teamId === winnerId ? "win" : "", selected ? "sel" : ""]
       .filter((c) => c !== "")
       .join(" ");
@@ -34,9 +50,7 @@ export function PhaseView({ phase, teams, showClubFlags, selectedTeamId, onSelec
         aria-label={selected ? t.clearTeamFilter : t.showTeamMatches(name)}
         onClick={() => onSelectTeam(teamId)}
       >
-        {showClubFlags && hasFlag(team?.country) ? (
-          <Flag code={team.country} title={t.countryName[team.country] ?? team.country} />
-        ) : null}
+        {flag}
         {team?.shortName ?? teamId}
       </button>
     );

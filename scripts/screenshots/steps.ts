@@ -42,6 +42,10 @@ const VIEW_MAIN = "Clubes (principal)";
 const VIEW_SECONDARY = "Clubes (secundária)";
 const MORE_ROOM_FOR_MATCHES = "Mais espaço para os jogos";
 const FULL_TABLES = "Classificações completas";
+const EXPAND = "Expandir";
+const TAB_PLAYERS = "Jogadores";
+const TAB_MATCHES = "Jogos";
+const SHOW_GOALS = "Mostrar golos de todos os jogos";
 const SETTINGS_HEADING = "Definições";
 const ABOUT_HEADING = "Sobre este projeto";
 const WHATS_NEW_HEADING = "Novidades";
@@ -110,8 +114,49 @@ export const STEPS: readonly Step[] = [
     },
   },
   {
+    // The last card's expand popup (a mini card in the secondary view), open; the next step closes it.
+    name: "expand",
+    reach: async (page) => {
+      const button = await need(
+        "expand",
+        `an "${EXPAND}" button`,
+        page.getByRole("button", { name: EXPAND, exact: true }).last(),
+      );
+      await button.click();
+      await need("expand", "the open dialog", page.getByRole("dialog"));
+      return undefined;
+    },
+  },
+  {
+    name: "expand-players",
+    reach: async (page) => {
+      const tab = await need(
+        "expand-players",
+        `the "${TAB_PLAYERS}" tab`,
+        page.getByRole("tab", { name: TAB_PLAYERS }),
+      );
+      await tab.click();
+      return undefined;
+    },
+  },
+  {
+    // The next step closes the popup.
+    name: "expand-matches",
+    reach: async (page) => {
+      const tab = await need(
+        "expand-matches",
+        `the "${TAB_MATCHES}" tab`,
+        page.getByRole("tab", { name: TAB_MATCHES }),
+      );
+      await tab.click();
+      return undefined;
+    },
+  },
+  {
     name: "compact",
     reach: async (page) => {
+      // Closes the popup the step before may have left open.
+      await page.keyboard.press("Escape");
       const main = await need(
         "compact",
         `the "${VIEW_MAIN}" button`,
@@ -170,6 +215,33 @@ export const STEPS: readonly Step[] = [
         `the "${WHATS_NEW_HEADING}" heading`,
         page.getByRole("heading", { name: WHATS_NEW_HEADING, level: 1 }),
       );
+      return undefined;
+    },
+  },
+  {
+    // Last, so no other picture is zoomed: the popup at the largest zoom, goals shown.
+    name: "expand-zoomed",
+    reach: async (page) => {
+      await page.evaluate(() => localStorage.setItem("footdash-zoom", "1.4"));
+      await page.goto("/");
+      const button = await need(
+        "expand-zoomed",
+        `an "${EXPAND}" button`,
+        page.getByRole("button", { name: EXPAND, exact: true }).last(),
+      );
+      await button.click();
+      const tab = await need(
+        "expand-zoomed",
+        `the "${TAB_MATCHES}" tab`,
+        page.getByRole("tab", { name: TAB_MATCHES }),
+      );
+      await tab.click();
+      const goals = await need(
+        "expand-zoomed",
+        `the "${SHOW_GOALS}" button`,
+        page.getByRole("dialog").getByRole("button", { name: SHOW_GOALS }),
+      );
+      await goals.click();
       return undefined;
     },
   },

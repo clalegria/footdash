@@ -64,7 +64,8 @@ for the Taça da Liga and Supertaça only; API-Football is not used.
 - **Not on ESPN**: the Taça da Liga and the Supertaça Cândido de Oliveira are not among its
   220 leagues (`sports.core.api.espn.com/v2/sports/soccer/leagues`, checked 2026-11-29).
 - **Standings stats**: `gamesPlayed wins ties losses pointsFor pointsAgainst
-  pointDifferential points rank`. **Leaders**: the team is on `athlete.team` (no short name).
+  pointDifferential points rank`. **Leaders**: the team is on `athlete.team` (no short name);
+  50 per list; no nationality (athlete has only id, name, headshot, jersey; checked 2026-12-04).
 - `broadcasts` are US-only (`[{market, names}]`, e.g. "USA Net"); used as the US channel.
   Another `region` returns none.
 - **Risk**: unofficial and undocumented; the range format already broke. Validate with

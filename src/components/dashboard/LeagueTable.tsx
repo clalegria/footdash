@@ -6,6 +6,7 @@ import { MAX_MAIN } from "../../lib/tablesView.js";
 import type { Competition, Phase, StandingRow, Team } from "../../model.js";
 import { Flag } from "../Flag.js";
 import { useLang } from "../LangProvider.js";
+import { ExpandDialog, type ExpandExtra } from "./ExpandDialog.js";
 import { LeftIcon, RightIcon } from "./icons.js";
 import { PhaseBrowser } from "./PhaseBrowser.js";
 
@@ -40,6 +41,8 @@ type Props = {
   onMoveRight?: (() => void) | undefined;
   /** Shown under the league's table and hidden while a cup is shown: the league's scorers and assists. */
   footer?: ReactNode;
+  /** What the league's expand popup shows besides its table (players, matches). */
+  expand?: ExpandExtra | undefined;
 };
 
 /** A funnel: filter the calendar. */
@@ -47,6 +50,19 @@ function FilterIcon() {
   return (
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
       <path strokeLinejoin="round" d="M3 4.5h18l-7 8.5v6l-4 1.5V13Z" />
+    </svg>
+  );
+}
+
+/** Four corner arrows pointing outward: open the full table. */
+function ExpandIcon() {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+      <path
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        d="M4 9V4h5M4 4l6 6M20 9V4h-5M20 4l-6 6M4 15v5h5M4 20l6-6M20 15v5h-5M20 20l-6-6"
+      />
     </svg>
   );
 }
@@ -118,6 +134,7 @@ export function LeagueTable({
   onMoveLeft,
   onMoveRight,
   footer,
+  expand,
 }: Props) {
   const { t } = useLang();
   const moveLabel = moveTo === "secondary" ? t.moveToSecondary : t.moveToMain;
@@ -128,9 +145,13 @@ export function LeagueTable({
   const showCups = cups.length > 0;
   // Cups view: the card shows one of the league's cups instead of its table. Not remembered.
   const [cupsView, setCupsView] = useState(false);
+  const [expanded, setExpanded] = useState(false);
   const [cupId, setCupId] = useState<string | null>(null);
   const cup = cupsView ? (cups.find((c) => c.competition.id === cupId) ?? cups[0]) : undefined;
   const shown = cup === undefined ? competition : cup.competition;
+  // The expand button: a league with a table or phases, or the cup shown if it has phases.
+  const canExpand =
+    cup === undefined ? rows.length > 0 || hasPhases(phases) : hasPhases(cup.phases);
   const cupsLabel = cupsView ? t.showTable : t.cups;
 
   function toggleCups() {
@@ -167,6 +188,17 @@ export function LeagueTable({
             onClick={toggleCups}
           >
             <TrophyIcon />
+          </button>
+        ) : null}
+        {canExpand ? (
+          <button
+            type="button"
+            className="lg-btn"
+            aria-label={t.expand}
+            title={t.expand}
+            onClick={() => setExpanded(true)}
+          >
+            <ExpandIcon />
           </button>
         ) : null}
         <button
@@ -267,6 +299,15 @@ export function LeagueTable({
         </>
       )}
       {cup === undefined ? footer : null}
+      <ExpandDialog
+        open={expanded}
+        onOpenChange={setExpanded}
+        competition={shown}
+        rows={cup === undefined ? rows : cup.rows}
+        phases={cup === undefined ? phases : cup.phases}
+        teams={teams}
+        extra={cup === undefined ? expand : undefined}
+      />
     </>
   );
 }

@@ -146,7 +146,7 @@ export function ViewRail({ value, onChange }: ViewRailProps) {
 }
 
 /** A ball: a circle with a pentagon in the middle. */
-function BallIcon() {
+export function BallIcon() {
   return (
     <svg
       viewBox="0 0 24 24"

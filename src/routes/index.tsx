@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { type CSSProperties, useEffect, useState } from "react";
-import { Calendar, PhoneCalendar } from "../components/dashboard/Calendar.js";
+import { buildLookups, Calendar, PhoneCalendar } from "../components/dashboard/Calendar.js";
+import type { ExpandExtra } from "../components/dashboard/ExpandDialog.js";
 import { Leaders } from "../components/dashboard/Leaders.js";
 import { LeaguePager } from "../components/dashboard/LeaguePager.js";
 import { LeagueTable } from "../components/dashboard/LeagueTable.js";
@@ -207,6 +208,15 @@ function Dashboard() {
     ? snapshot.teams
     : snapshot.teams.map(({ colour: _colour, ...team }) => team);
   const teams = new Map(shownTeams.map((team) => [team.id, team]));
+  // The expand popup's matches tab builds the calendar's lines with no club picked.
+  const popupLookups = buildLookups({
+    competitions: snapshot.competitions,
+    teams: shownTeams,
+    favourites: tiers.main,
+    follow: tiers.secondary,
+    rounds,
+    selectedTeamId: null,
+  });
   // Config order, with the saved order of the owner applied on top.
   const orderedCompetitions = orderCompetitions(snapshot.competitions, order);
   const split = splitForView(orderedCompetitions, overrides, view, topColumns);
@@ -306,6 +316,17 @@ function Dashboard() {
     }));
   }
 
+  // What a league's expand popup shows besides its table.
+  function expandOf(competition: Competition): ExpandExtra {
+    return {
+      leaders: snapshot.leaders.find((l) => l.competitionId === competition.id),
+      matches: snapshot.matches.filter((m) => m.competitionId === competition.id),
+      lookups: popupLookups,
+      now,
+      goalsOpen,
+    };
+  }
+
   function toggleFilterOf(competitionId: string) {
     setFilterId(filterId === competitionId ? null : competitionId);
     setTeamId(null);
@@ -335,6 +356,7 @@ function Dashboard() {
           rows={standingsOf(competition)}
           phases={phasesOf(snapshot.phases, competition.id)}
           cups={cupsOf(competition)}
+          expand={expandOf(competition)}
           teams={teams}
           filterId={filterId}
           compact={compact}
@@ -375,6 +397,7 @@ function Dashboard() {
               competition={competition}
               rows={standingsOf(competition)}
               phases={phasesOf(snapshot.phases, competition.id)}
+              expand={expandOf(competition)}
               teams={teams}
               filterId={filterId}
               compact={true}

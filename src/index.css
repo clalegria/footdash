@@ -94,7 +94,8 @@ body,
  * the screen. So the menu takes the same zoom itself (.menu).
  */
 #root,
-.menu {
+.menu,
+.dlg {
   zoom: calc(var(--zoom, 1) * var(--base-zoom));
 }
 body {
@@ -2054,4 +2055,212 @@ button {
   color: var(--color-primary);
   text-decoration: underline;
   text-underline-offset: 2px;
+}
+
+/* The expand popup: a card-like dialog, a fixed size anchored to the top on desktop and full
+   screen on a phone. .dlg has the page zoom (see #root), which scales its own lengths, so the
+   viewport-based ones are divided by it (--dlg-zoom). */
+.dlg-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background: rgba(0, 0, 0, 0.55);
+}
+.dlg {
+  position: fixed;
+  z-index: 61;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--color-card);
+  color: var(--color-foreground);
+  border: 1px solid var(--color-border);
+}
+@media (min-width: 768px) {
+  .dlg {
+    --dlg-zoom: calc(var(--zoom, 1) * var(--base-zoom));
+    /* A fixed size, so tabs, goals and phases never resize or move it; inset 0 with auto side
+       margins centres it across, the top margin pins it down. No percentage offsets. */
+    width: min(760px, calc(94vw / var(--dlg-zoom)));
+    height: calc(88vh / var(--dlg-zoom));
+    margin: calc(5vh / var(--dlg-zoom)) auto 0;
+    border-radius: 6px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+  }
+}
+.dlg-head {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 8px;
+  background: var(--color-card-header);
+  border-bottom: 1px solid var(--color-border);
+}
+.dlg-title {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+}
+.dlg .lg-btn {
+  width: 24px;
+  height: 24px;
+}
+.dlg .lg-btn svg {
+  width: 14px;
+  height: 14px;
+}
+.dlg-tabs {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+.dlg-tablist {
+  flex: none;
+  display: flex;
+  border-bottom: 1px solid var(--color-border);
+}
+.dlg-tab {
+  padding: 6px 12px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-muted-foreground);
+  cursor: pointer;
+}
+.dlg-tab:hover {
+  color: var(--color-foreground);
+  background: var(--color-accent);
+}
+.dlg-tab[data-state="active"] {
+  color: var(--color-foreground);
+  border-bottom-color: var(--color-primary);
+}
+.dlg-body {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+  padding: 8px;
+}
+/* The phase bar stays put as the table or ties scroll; the shadow covers the padding above it. */
+.dlg-body .phase-bar {
+  position: sticky;
+  top: -8px;
+  z-index: 2;
+  background: var(--color-card);
+  box-shadow: 0 -8px 0 var(--color-card);
+}
+/* biome-ignore lint/style/noDescendingSpecificity: the popup overrides the card table sizes */
+.dlg-body .tbl-scroll {
+  overflow-x: auto;
+  max-height: none;
+}
+/* Auto layout: the numbers take what they need and the team name gets the rest. */
+.dlg-body .tbl {
+  table-layout: auto;
+  font-size: 13px;
+}
+.dlg-body .tbl th {
+  position: static;
+  height: 20px;
+  font-size: 10px;
+}
+/* biome-ignore lint/style/noDescendingSpecificity: the popup overrides the card table sizes */
+.dlg-body .tbl td {
+  height: 22px;
+  line-height: 20px;
+}
+.dlg-body .tbl .num {
+  font-size: 12px;
+}
+/* biome-ignore lint/style/noDescendingSpecificity: the popup overrides the card table sizes */
+.dlg-body .tbl tbody tr.grp td {
+  height: 20px;
+  font-size: 10px;
+}
+.tbl-full th.num,
+.tbl-full td.num {
+  padding: 0 5px;
+}
+/* The popup's rows are not buttons. */
+.team-pick.plain {
+  cursor: default;
+}
+/* A phone has no room for form; the card already shows it. */
+@media (max-width: 767px) {
+  .tbl-full th:last-child,
+  .tbl-full tr:not(.grp) td:last-child {
+    display: none;
+  }
+  .tbl-full th.num,
+  .tbl-full td.num {
+    padding: 0 3px;
+  }
+}
+/* Players tab: goals and assists as two plain lists, side by side when there is room. */
+.plists {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+@media (min-width: 768px) {
+  .plists {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.plist h3 {
+  margin: 0 0 4px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--color-subtle);
+}
+.dlg-body .plist .tbl {
+  font-size: 12px;
+}
+/* biome-ignore lint/style/noDescendingSpecificity: the popup overrides the card table sizes */
+.dlg-body .plist .tbl td {
+  height: auto;
+  padding: 2px 3px;
+  line-height: 15px;
+  white-space: normal;
+}
+.plist .who-team {
+  font-size: 11px;
+  color: var(--color-muted-foreground);
+}
+/* Matches tab: the calendar's day blocks, one under another. */
+/* Stays at the top while the matches scroll: the tab opens scrolled to today. */
+.dlg-tools {
+  position: sticky;
+  /* Over the body's 8px padding, so no line shows above it. */
+  top: -8px;
+  z-index: 2;
+  display: flex;
+  justify-content: flex-end;
+  margin: -8px 0 2px;
+  padding: 8px 0 4px;
+  background: var(--color-card);
+}
+.dlg-days {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+/* The popup body scrolls; a day box of its own would scroll a wide line sideways. */
+.dlg-days .day,
+.dlg-days .day-body {
+  min-width: 0;
+  overflow: visible;
 }

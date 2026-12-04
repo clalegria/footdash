@@ -71,6 +71,12 @@ the wrapping desktop layout.
   shrinks the top half as on desktop.
 - DECIDED (2026-12-02): the old 110% is the new 100% everywhere, a bit more on phones; on a
   touch screen the ▶ links and card header buttons get finger-sized hit areas.
+- DECIDED (2026-12-04): a card's expand button opens a popup of a fixed size, anchored to the
+  top, so tabs, goals and phases never resize or move it. A league has tabs Table (every
+  column, phases for cups and tournaments), Players (full goals and assists lists, each line
+  with its club's edge bar) and Matches (its calendar lines by day, with the goals button); a
+  tab shows only with content. A cup shown in the card opens its phases alone. Unlike card
+  rows, popup rows are not buttons.
 - A mouse drags either strip like a swipe (a desktop window narrowed to phone width).
 - **The left rail stays a vertical column**, as on desktop: the view buttons beside the top
   half, the interest filter and goals buttons beside the bottom half.

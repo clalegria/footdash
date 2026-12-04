@@ -37,7 +37,7 @@ import type { Competition, Match, Team, TvCountry, TvInfo } from "../../model.js
 import { Flag, hasFlag } from "../Flag.js";
 import { useLang } from "../LangProvider.js";
 
-type Lookups = {
+export type Lookups = {
   competitions: Map<string, Competition>;
   teams: Map<string, Team>;
   main: Set<string>;
@@ -118,7 +118,7 @@ function ClubName({
   return wash === undefined ? name : <span {...wash}>{name}</span>;
 }
 
-function MatchLine({
+export function MatchLine({
   match,
   lookups,
   pastDay,
@@ -356,7 +356,7 @@ function CenterButton({ onClick }: { onClick: () => void }) {
   );
 }
 
-function DayColumn({
+export function DayColumn({
   bucket,
   nowTime,
   lookups,
@@ -465,9 +465,16 @@ function CupBadge() {
 /** What a calendar needs to build its days; the desktop one adds how many columns. */
 type CalendarSource = Omit<Props, "days">;
 
-/** The lookups and the day buckets for a window (`before` days ago to `after` ahead), past days by interest. */
-function prepareDays(source: CalendarSource, before: number, after: number, shift: number) {
-  const lookups: Lookups = {
+/** What a match line needs to know about the competitions, teams and tiers. */
+export function buildLookups(source: {
+  competitions: Competition[];
+  teams: Team[];
+  favourites: string[];
+  follow: string[];
+  rounds: RoundMatches;
+  selectedTeamId: string | null;
+}): Lookups {
+  return {
     competitions: new Map(source.competitions.map((c) => [c.id, c])),
     teams: new Map(source.teams.map((team) => [team.id, team])),
     main: new Set(source.favourites),
@@ -475,6 +482,11 @@ function prepareDays(source: CalendarSource, before: number, after: number, shif
     rounds: source.rounds,
     selectedTeamId: source.selectedTeamId,
   };
+}
+
+/** The lookups and the day buckets for a window (`before` days ago to `after` ahead), past days by interest. */
+function prepareDays(source: CalendarSource, before: number, after: number, shift: number) {
+  const lookups = buildLookups(source);
   const buckets = bucketMatches(
     source.matches
       .filter(

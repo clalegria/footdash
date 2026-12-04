@@ -13,7 +13,7 @@ import { PhaseView } from "./PhaseView.js";
  * Last 5 results as ticks on a baseline, oldest to newest. Shape carries the
  * meaning (tick up = win, dot = draw, tick down = loss); colour only backs it up.
  */
-function FormMarks({ form }: { form: ResultLetter[] }) {
+export function FormMarks({ form }: { form: ResultLetter[] }) {
   const { t } = useLang();
   const words = form.map((letter) => t.form[letter]).join(" ");
   return (
@@ -40,7 +40,7 @@ function FormMarks({ form }: { form: ResultLetter[] }) {
 const COMPACT_ROWS = 5;
 
 /** Rows of a grouped table (a tournament's group stage): by group, then position. */
-function groupedLines(rows: StandingRow[]): TableLine[] {
+export function groupedLines(rows: StandingRow[]): TableLine[] {
   const sorted = [...rows].sort(
     (a, b) => (a.group ?? "").localeCompare(b.group ?? "") || a.position - b.position,
   );
@@ -55,8 +55,10 @@ type Props = {
   teams: Map<string, Team>;
   /** Matches mode: only the top rows, so the table needs no scrolling. */
   compact: boolean;
-  selectedTeamId: string | null;
-  onSelectTeam: (teamId: string) => void;
+  /** The expand popup: every column, and teams as plain text when `onSelectTeam` is absent. */
+  full?: boolean;
+  selectedTeamId?: string | null | undefined;
+  onSelectTeam?: ((teamId: string) => void) | undefined;
 };
 
 /**
@@ -71,6 +73,7 @@ export function PhaseBrowser({
   phases,
   teams,
   compact,
+  full = false,
   selectedTeamId,
   onSelectTeam,
 }: Props) {
@@ -121,19 +124,31 @@ export function PhaseBrowser({
         />
       ) : (
         <div className="tbl-scroll">
-          <table className="tbl">
-            <colgroup>
-              <col className="c-pos" />
-              <col />
-              <col className="c-j" />
-              <col className="c-pts" />
-              <col className="c-form" />
-            </colgroup>
+          <table className={full ? "tbl tbl-full" : "tbl"}>
+            {full ? null : (
+              <colgroup>
+                <col className="c-pos" />
+                <col />
+                <col className="c-j" />
+                <col className="c-pts" />
+                <col className="c-form" />
+              </colgroup>
+            )}
             <thead>
               <tr>
                 <th className="num">{t.colPosition}</th>
                 <th />
                 <th className="num">{t.colPlayed}</th>
+                {full ? (
+                  <>
+                    <th className="num">{t.colWon}</th>
+                    <th className="num">{t.colDrawn}</th>
+                    <th className="num">{t.colLost}</th>
+                    <th className="num">{t.colGoalsFor}</th>
+                    <th className="num">{t.colGoalsAgainst}</th>
+                    <th className="num">{t.colGoalDiff}</th>
+                  </>
+                ) : null}
                 <th className="num">{t.colPoints}</th>
                 <th>{t.colForm}</th>
               </tr>
@@ -144,11 +159,22 @@ export function PhaseBrowser({
                 const newGroup = grouped && row.group !== lines[i - 1]?.row.group;
                 const team = teams.get(row.teamId);
                 const teamName = team?.name ?? row.teamId;
-                const selected = selectedTeamId === row.teamId;
+                const selected = onSelectTeam !== undefined && selectedTeamId === row.teamId;
                 // A picked club with a colour fills its row with it; the leader gets a thin bar of its
                 // colour; the others stay plain.
                 const picked = selected ? pickedProps(team?.colour) : undefined;
                 const leader = !selected && row.position === 1 ? rowProps(team?.colour) : undefined;
+                const teamLabel = (
+                  <>
+                    {isContinentalFlag(competition.flag) && hasFlag(team?.country) ? (
+                      <Flag
+                        code={team.country}
+                        title={t.countryName[team.country] ?? team.country}
+                      />
+                    ) : null}
+                    {team?.shortName ?? row.teamId}
+                  </>
+                );
                 const rowClasses = [
                   line.cutAfter ? "cut" : "",
                   selected ? "sel" : "",
@@ -161,7 +187,7 @@ export function PhaseBrowser({
                   <Fragment key={row.teamId}>
                     {newGroup && row.group !== undefined ? (
                       <tr className="grp">
-                        <td colSpan={5}>{t.groupLabel(row.group)}</td>
+                        <td colSpan={full ? 11 : 5}>{t.groupLabel(row.group)}</td>
                       </tr>
                     ) : null}
                     <tr
@@ -170,23 +196,31 @@ export function PhaseBrowser({
                     >
                       <td className="num pos">{row.position}</td>
                       <td title={teamName}>
-                        <button
-                          type="button"
-                          className="team-pick"
-                          aria-pressed={selected}
-                          aria-label={selected ? t.clearTeamFilter : t.showTeamMatches(teamName)}
-                          onClick={() => onSelectTeam(row.teamId)}
-                        >
-                          {isContinentalFlag(competition.flag) && hasFlag(team?.country) ? (
-                            <Flag
-                              code={team.country}
-                              title={t.countryName[team.country] ?? team.country}
-                            />
-                          ) : null}
-                          {team?.shortName ?? row.teamId}
-                        </button>
+                        {onSelectTeam === undefined ? (
+                          <span className="team-pick plain">{teamLabel}</span>
+                        ) : (
+                          <button
+                            type="button"
+                            className="team-pick"
+                            aria-pressed={selected}
+                            aria-label={selected ? t.clearTeamFilter : t.showTeamMatches(teamName)}
+                            onClick={() => onSelectTeam(row.teamId)}
+                          >
+                            {teamLabel}
+                          </button>
+                        )}
                       </td>
                       <td className="num">{row.played}</td>
+                      {full ? (
+                        <>
+                          <td className="num">{row.won}</td>
+                          <td className="num">{row.drawn}</td>
+                          <td className="num">{row.lost}</td>
+                          <td className="num">{row.gf}</td>
+                          <td className="num">{row.ga}</td>
+                          <td className="num">{row.gd}</td>
+                        </>
+                      ) : null}
                       <td className="num pts">{row.points}</td>
                       <td>
                         <FormMarks form={row.form} />
