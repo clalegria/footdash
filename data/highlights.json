@@ -2,81 +2,117 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-04T21:17:55.435Z",
+      "lastSuccessUtc": "2026-12-04T22:18:14.206Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-04T21:17:55.435Z",
+      "lastSuccessUtc": "2026-12-04T22:18:14.206Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-04T21:17:55.435Z",
+      "lastSuccessUtc": "2026-12-04T22:18:14.206Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-04T21:17:55.435Z",
+      "lastSuccessUtc": "2026-12-04T22:18:14.206Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-04T21:17:55.435Z",
+      "lastSuccessUtc": "2026-12-04T22:18:14.206Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-04T21:17:55.435Z",
+      "lastSuccessUtc": "2026-12-04T22:18:14.206Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-04T21:17:55.435Z",
+      "lastSuccessUtc": "2026-12-04T22:18:14.206Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-04T21:17:55.435Z",
+      "lastSuccessUtc": "2026-12-04T22:18:14.206Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-04T21:17:55.435Z",
+      "lastSuccessUtc": "2026-12-04T22:18:14.206Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-04T21:17:55.435Z",
+      "lastSuccessUtc": "2026-12-04T22:18:14.206Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-04T21:17:55.435Z",
+      "lastSuccessUtc": "2026-12-04T22:18:14.206Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-04T21:17:55.435Z",
+      "lastSuccessUtc": "2026-12-04T22:18:14.206Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-04T21:17:55.435Z",
+      "lastSuccessUtc": "2026-12-04T22:18:14.206Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-04T21:17:55.435Z",
+      "lastSuccessUtc": "2026-12-04T22:18:14.206Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-04T21:17:55.435Z",
+      "lastSuccessUtc": "2026-12-04T22:18:14.206Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "2YDrV77ysVA",
+      "title": "Golo Maxi Araújo: Sporting (3)-2 Marítimo (Liga 26/27 #13)",
+      "publishedUtc": "2026-12-04T22:08:13Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "29oYQFE7EjQ",
+      "title": "Golo Luis Guilherme: Sporting (2)-2 Marítimo (Liga 26/27 #13)",
+      "publishedUtc": "2026-12-04T22:07:02Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "rW5-5y7SI6w",
+      "title": "Goalie Saves The Day! | FC BAYERN - SC PADERBORN | Highlights | Matchday 12 – Bundesliga 2026/27",
+      "publishedUtc": "2026-12-04T21:42:35Z",
+      "channel": "Bundesliga"
+    },
+    {
+      "id": "cllNLDUzTvw",
+      "title": "Eduardo Quaresma é expulso | Sporting - Marítimo (Liga 26/27 #13)",
+      "publishedUtc": "2026-12-04T21:37:13Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "odvmgYpbDWQ",
+      "title": "Golo V. Danilović: Sporting 1-(2) Marítimo (Liga 26/27 #13)",
+      "publishedUtc": "2026-12-04T21:34:05Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "SefI58gwo8Y",
+      "title": "Golo Fresneda (p.b.): Sporting 1-(1) Marítimo (Liga 26/27 #13)",
+      "publishedUtc": "2026-12-04T21:30:41Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
     {
       "id": "yEcO49n1vwo",
       "title": "Golo Luis Guilherme: Sporting (1)-0 Marítimo (Liga 26/27 #13)",
@@ -5404,30 +5440,6 @@
       "title": "PARTIDA COMPLETA | FLAMENGO X ATHLETICO PARANAENSE | CONMEBOL LIBERTADORES 2022",
       "publishedUtc": "2026-11-20T23:00:09Z",
       "channel": "CONMEBOL Libertadores"
-    },
-    {
-      "id": "4S2WJBRBMnM",
-      "title": "ATHLETIC CLUB 0 - 1 RCD ESPANYOL | RESUMEN LALIGA EA SPORTS",
-      "publishedUtc": "2026-11-20T22:06:14Z",
-      "channel": "LaLiga"
-    },
-    {
-      "id": "JSYrYyJcfMA",
-      "title": "JOAQUÍN PIQUEREZ RESPONDE A PERGUNTAS DOS PEQUENOS PALMEIRENSES",
-      "publishedUtc": "2026-11-20T22:00:00Z",
-      "channel": "CONMEBOL Libertadores"
-    },
-    {
-      "id": "uBw8eTgql9I",
-      "title": "Huge Urbig Save Scrapes Bayern A Point! | FC BAYERN - 1. FC KÖLN | Highlights | MD 10 – Bundesliga",
-      "publishedUtc": "2026-11-20T21:40:52Z",
-      "channel": "Bundesliga"
-    },
-    {
-      "id": "11Gh1xz-_ZY",
-      "title": "Resumo | Bayern 1-1 Köln | Bundesliga 26/27",
-      "publishedUtc": "2026-11-20T21:40:13Z",
-      "channel": "DAZN Portugal"
     }
   ]
 }
