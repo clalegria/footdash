@@ -2,81 +2,105 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-04T19:17:50.517Z",
+      "lastSuccessUtc": "2026-12-04T21:17:55.435Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-04T19:17:50.517Z",
+      "lastSuccessUtc": "2026-12-04T21:17:55.435Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-04T19:17:50.517Z",
+      "lastSuccessUtc": "2026-12-04T21:17:55.435Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-04T19:17:50.517Z",
+      "lastSuccessUtc": "2026-12-04T21:17:55.435Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-04T19:17:50.517Z",
+      "lastSuccessUtc": "2026-12-04T21:17:55.435Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-04T19:17:50.517Z",
+      "lastSuccessUtc": "2026-12-04T21:17:55.435Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-04T19:17:50.517Z",
+      "lastSuccessUtc": "2026-12-04T21:17:55.435Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-04T19:17:50.517Z",
+      "lastSuccessUtc": "2026-12-04T21:17:55.435Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-04T19:17:50.517Z",
+      "lastSuccessUtc": "2026-12-04T21:17:55.435Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-04T19:17:50.517Z",
+      "lastSuccessUtc": "2026-12-04T21:17:55.435Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-04T19:17:50.517Z",
+      "lastSuccessUtc": "2026-12-04T21:17:55.435Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-04T19:17:50.517Z",
+      "lastSuccessUtc": "2026-12-04T21:17:55.435Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-04T19:17:50.517Z",
+      "lastSuccessUtc": "2026-12-04T21:17:55.435Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-04T19:17:50.517Z",
+      "lastSuccessUtc": "2026-12-04T21:17:55.435Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-04T19:17:50.517Z",
+      "lastSuccessUtc": "2026-12-04T21:17:55.435Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "yEcO49n1vwo",
+      "title": "Golo Luis Guilherme: Sporting (1)-0 Marítimo (Liga 26/27 #13)",
+      "publishedUtc": "2026-12-04T21:02:01Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "3xpT9ij5zxY",
+      "title": "Resumo: Leixões 0-1 Feirense - Liga Portugal Meu Super | sport tv",
+      "publishedUtc": "2026-12-04T20:16:15Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "6gJ_oIbXx4g",
+      "title": "Galatasaray - Çaykur Rizespor Maç Sonu Teknik Direktör Recep Uçar'ın Açıklamaları",
+      "publishedUtc": "2026-12-04T19:50:44Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "iksQjJ1EKB4",
+      "title": "Galatasaray - Çaykur Rizespor Maç Sonu Teknik Direktör Okan Buruk'un Açıklamaları",
+      "publishedUtc": "2026-12-04T19:48:56Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
     {
       "id": "ZZnY_snvE_A",
       "title": "Galatasaray - Çaykur Rizespor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
@@ -5404,18 +5428,6 @@
       "title": "Resumo | Bayern 1-1 Köln | Bundesliga 26/27",
       "publishedUtc": "2026-11-20T21:40:13Z",
       "channel": "DAZN Portugal"
-    },
-    {
-      "id": "9n6ncwxUv1A",
-      "title": "Iğdır FK - Ümraniyespor | 15. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
-      "publishedUtc": "2026-11-20T19:29:36Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "kt1nYJm8WOI",
-      "title": "CARLOS VICENS : L'INCROYABLE PARCOURS DU NOUVEAU COACH DE L'OL",
-      "publishedUtc": "2026-11-20T19:27:55Z",
-      "channel": "Ligue 1"
     }
   ]
 }
