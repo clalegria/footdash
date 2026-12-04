@@ -13,4 +13,6 @@ deleted; git keeps the history.
    real European and relegation places per season (ESPN standings entries may carry a
    zone note to derive them from). [dashboard](design/dashboard.md)
 5. **Calendar view and ICS feed**. [calendar-feed](design/calendar-feed.md)
-6. *(Optional)* more settings on `/settings` (teams done), season backfill for trends, extra leagues.
+6. **Club colours**: every club name on its ESPN colour, the picked club's row filled.
+   [club-colours](design/club-colours.md)
+7. *(Optional)* more settings on `/settings` (teams done), season backfill for trends, extra leagues.
