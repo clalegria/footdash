@@ -2,7 +2,12 @@ import { describe, expect, it } from "vitest";
 import type { Competition, Snapshot, StandingRow, Team } from "../../src/model.js";
 import { type CompetitionConfig, loadCompetitions, loadTeams } from "../lib/config.js";
 import { buildCompetitionData } from "./build.js";
-import { applyConfig, type ConfigOptions, resolveCountries } from "./local.js";
+import {
+  applyColourOverrides,
+  applyConfig,
+  type ConfigOptions,
+  resolveCountries,
+} from "./local.js";
 import { mergeWithPrevious } from "./merge.js";
 import { createTeamResolver } from "./teamIdentity.js";
 import { providerCompetitionFromFixtures } from "./testFixtures.js";
@@ -55,6 +60,7 @@ function options(extra: Partial<ConfigOptions> = {}): ConfigOptions {
     follow: teamsFile.follow,
     tv: noTv,
     countries: {},
+    colours: {},
     highlights: null,
     reportMissing: true,
     ...extra,
@@ -344,5 +350,17 @@ describe("resolveCountries", () => {
     const byId = new Map(result.snapshot.teams.map((t) => [t.id, t.country]));
     expect(byId.get("known")).toBe("pt");
     expect(byId.get("overridden")).toBe("ua");
+  });
+});
+
+describe("applyColourOverrides", () => {
+  it("sets or replaces the colour of a listed team and leaves the others alone", () => {
+    const teams = [
+      { ...teamOf("a"), colour: "#111111" },
+      teamOf("b"),
+      { ...teamOf("c"), colour: "#333333" },
+    ];
+    const result = applyColourOverrides(teams, { a: "#aaaaaa", b: "#bbbbbb" });
+    expect(result.map((t) => t.colour)).toEqual(["#aaaaaa", "#bbbbbb", "#333333"]);
   });
 });

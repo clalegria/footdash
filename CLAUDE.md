@@ -70,7 +70,7 @@ API-Football (free plan has no current season). Findings, quirks and limits: `do
   about, not assume. Read both when picking up a roadmap item.
 - `docs/design/` holds designs not yet built: product and UI, the dashboard (with the
   current handoff), domestic cups (handoff), trends and importance, calendar feed, live
-  data, club colours (handoff).
+  data.
 - `.claude/rules/*.md` hold subsystem rules, loaded by path. How to write any doc:
   `.claude/rules/docs.md`.
 - A change that makes a doc wrong fixes it in the same commit.

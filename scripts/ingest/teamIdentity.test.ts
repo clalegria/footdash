@@ -57,6 +57,27 @@ describe("resolveTeamId", () => {
 });
 
 describe("uniqueTeams", () => {
+  it("fills a missing colour from a later duplicate, without changing the input", () => {
+    const make = (name: string, colour?: string): Team => ({
+      id: "a",
+      name,
+      shortName: name,
+      abbreviation: "",
+      links: {},
+      ...(colour === undefined ? {} : { colour }),
+    });
+    const first = make("Standings A");
+    const result = uniqueTeams([
+      first,
+      make("Scoreboard A", "#008127"),
+      make("Later A", "#111111"),
+    ]);
+    expect(result).toHaveLength(1);
+    expect(result[0]?.name).toBe("Standings A");
+    expect(result[0]?.colour).toBe("#008127");
+    expect(first.colour).toBeUndefined();
+  });
+
   it("keeps the first team for each id", () => {
     const make = (id: string, name: string): Team => ({
       id,

@@ -144,14 +144,24 @@ export function resolveTeamByName(
   return { team: teamFromName(key, name, badge), note };
 }
 
-/** Keeps the first team seen for each id, in order. */
+/**
+ * Keeps the first team seen for each id, in order. A later duplicate's colour fills a
+ * kept team that has none (only the scoreboard carries one, and standings may come first).
+ */
 export function uniqueTeams(teams: Team[]): Team[] {
-  const seen = new Set<string>();
   const result: Team[] = [];
+  const indexById = new Map<string, number>();
   for (const team of teams) {
-    if (seen.has(team.id)) continue;
-    seen.add(team.id);
-    result.push(team);
+    const index = indexById.get(team.id);
+    if (index === undefined) {
+      indexById.set(team.id, result.length);
+      result.push(team);
+      continue;
+    }
+    const kept = result[index];
+    if (kept !== undefined && kept.colour === undefined && team.colour !== undefined) {
+      result[index] = { ...kept, colour: team.colour };
+    }
   }
   return result;
 }

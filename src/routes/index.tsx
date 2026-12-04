@@ -8,6 +8,7 @@ import { InterestRail, ViewRail } from "../components/dashboard/Rail.js";
 import { Footer } from "../components/Footer.js";
 import { Header } from "../components/Header.js";
 import { useLang } from "../components/LangProvider.js";
+import { pickedProps } from "../lib/clubColour.js";
 import { type HostedCup, hostedCups } from "../lib/cups.js";
 import {
   freshnessWarning,
@@ -411,6 +412,7 @@ function Dashboard() {
     favourites: tiers.main,
     follow: tiers.secondary,
     now,
+    selectedTeamId: teamId,
     competitionFilter: teamId === null ? filterId : null,
     interestFilter: interestOverridden ? ("all" as const) : interestFilter,
     dayRange,
@@ -420,6 +422,7 @@ function Dashboard() {
   };
 
   const chosenTeam = teamId === null ? undefined : teams.get(teamId);
+  const chosenPicked = pickedProps(chosenTeam?.colour);
   // The team and competition filters are exclusive, so at most one chip shows.
   const chosenCompetition =
     teamId !== null || filterId === null
@@ -480,7 +483,10 @@ function Dashboard() {
       {teamId === null ? null : (
         <button
           type="button"
-          className="team-chip"
+          className={
+            chosenPicked === undefined ? "team-chip" : `team-chip ${chosenPicked.className}`
+          }
+          style={chosenPicked?.style}
           aria-label={t.clearTeamFilter}
           title={t.clearTeamFilter}
           onClick={() => setTeamId(null)}

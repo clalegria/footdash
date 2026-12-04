@@ -19,6 +19,8 @@ for the Taça da Liga and Supertaça only; API-Football is not used.
 - **Fixtures**: scoreboard by **month** (`?dates=202611`). The documented day range
   (`?dates=20261114-20261128`) now returns HTTP 400, even for two days; single days
   work. A ±14-day window costs 2 calls per competition.
+- **Team colour**: the scoreboard's team has `color` / `alternateColor` (hex, no `#`);
+  standings and leaders teams have neither (checked 2026-12-04). We use `color` only.
 - **Standings**: leagues; the UCL/UEL/UECL league phase (36 rows); groups for
   Libertadores, Nations League and tournaments. Cups have none (expected).
 - **Goals and assists**: `/statistics` returns **top-50 goals and top-50 assists**

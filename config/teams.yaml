@@ -140,6 +140,10 @@ countries:
   universidad-catolica-quito: ec
   universitario: pe
 
+# Colour of a club, "#rrggbb", when ESPN's colour looks wrong to you (canonical slug: colour).
+# Clubs not listed use the colour ESPN gives.
+colours: {}
+
 # Canonical slug → provider ids, aliases (names the providers and highlight
 # titles use) and outbound link ids. Teams not listed get a slug generated from
 # their normalized name; unresolved names are logged to docs/unmatched-teams.md.

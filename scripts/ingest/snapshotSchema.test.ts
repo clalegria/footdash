@@ -34,6 +34,15 @@ describe("parseSnapshot", () => {
     expect(parseSnapshot(text)).toEqual(snapshot);
   });
 
+  it("accepts a team colour, and rejects a malformed one", () => {
+    const team = snapshot.teams[0];
+    if (team === undefined) throw new Error("no team");
+    const read = (colour: string) =>
+      parseSnapshot(JSON.stringify({ ...snapshot, teams: [{ ...team, colour }] }));
+    expect(read("#008127")?.teams[0]?.colour).toBe("#008127");
+    expect(read("008127")).toBeNull();
+  });
+
   it("reads a phase's legacy stage as its round, and a new round as it is", () => {
     const phase = { competitionId: "x", order: 1, name: "Final", kind: "ties", matches: [] };
     const read = (phases: unknown[]) => parseSnapshot(JSON.stringify({ ...snapshot, phases }));

@@ -131,6 +131,28 @@ describe("normalizeScoreboard", () => {
     expect(ids).toContain("sl-benfica");
   });
 
+  it("sets a team's colour from the scoreboard's color, and ignores a malformed one", () => {
+    type Competitor = { team: { color?: string } };
+    const copy = structuredClone(json) as {
+      events: { competitions: { competitors: Competitor[] }[] }[];
+    };
+    const competitors = copy.events[0]?.competitions[0]?.competitors;
+    if (competitors === undefined || competitors.length < 2) throw new Error("no competitors");
+    const [first, second] = competitors;
+    if (first === undefined || second === undefined) throw new Error("no competitors");
+    first.team.color = "0081AB";
+    second.team.color = "not-hex";
+    const colourResult = normalizeScoreboard(copy, "liga-portugal", newResolver());
+    if (!colourResult.ok) throw new Error(colourResult.error);
+    const match = colourResult.data.matches[0];
+    if (match === undefined) throw new Error("no match");
+    const byId = new Map(colourResult.data.teams.map((t) => [t.id, t]));
+    const sides = [match.home.id, match.away.id].map((id) => byId.get(id));
+    const colours = sides.map((t) => t?.colour);
+    expect(colours).toContain("#0081ab");
+    expect(colours.filter((c) => c === undefined)).toHaveLength(1);
+  });
+
   it("reads an empty month (before the season) as no matches, still with the season start", () => {
     const empty = normalizeScoreboard(
       loadEspnFixture("por1-scoreboard-202607"),

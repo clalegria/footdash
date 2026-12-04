@@ -78,6 +78,11 @@ export type Team = {
    * `countries` or else the team's domestic league; absent when unknown.
    */
   country?: string;
+  /**
+   * The club's colour as `#rrggbb` (lowercase): ESPN's team `color` (never `alternateColor`),
+   * or teams.yaml `colours` when set there; absent when unknown (TheSportsDB-only sides).
+   */
+  colour?: string;
   links: TeamLinks;
 };
 

@@ -383,6 +383,7 @@ async function main(): Promise<void> {
     follow: teamsFile.follow,
     tv,
     countries: teamsFile.countries,
+    colours: teamsFile.colours,
     highlights:
       store === null
         ? null

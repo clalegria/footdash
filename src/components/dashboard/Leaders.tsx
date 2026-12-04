@@ -1,3 +1,4 @@
+import { rowProps } from "../../lib/clubColour.js";
 import { surname } from "../../lib/dashboard.js";
 import type { CompetitionLeaders, Leader, Team } from "../../model.js";
 import { useLang } from "../LangProvider.js";
@@ -35,8 +36,14 @@ function LeaderList({
         const team = teams.get(leader.teamId);
         // The abbreviation fits the narrow column; the row's tooltip has the full names.
         const tip = `${leader.playerName} (${team?.shortName ?? leader.teamId}), ${countLabel(leader.value)}`;
+        const band = rowProps(team?.colour);
         return (
-          <div className="row" key={`${leader.playerName}-${leader.teamId}`} title={tip}>
+          <div
+            className={band === undefined ? "row" : `row ${band.className}`}
+            style={band?.style}
+            key={`${leader.playerName}-${leader.teamId}`}
+            title={tip}
+          >
             <span className="who">{surname(leader.playerName)}</span>
             <span className="tla">{team?.abbreviation ?? ""}</span>
             <span className="n">{leader.value}</span>

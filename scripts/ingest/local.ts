@@ -20,6 +20,8 @@ export type ConfigOptions = {
   tv: TvConfig;
   /** teams.yaml `countries`: canonical slug → flag code; wins over the domestic league. */
   countries: Record<string, string>;
+  /** teams.yaml `colours`: canonical slug → "#rrggbb"; wins over ESPN's colour. */
+  colours: Record<string, string>;
   /** The highlight store and its config; null (no readable store) leaves each match's highlight as it is. */
   highlights: HighlightsInput | null;
   /** `--local`: list the configured competitions the snapshot does not have. */
@@ -89,6 +91,14 @@ export function resolveCountries(
   });
 }
 
+/** Each team with its colour from the override map where there is one; the rest are untouched. */
+export function applyColourOverrides(teams: Team[], overrides: Record<string, string>): Team[] {
+  return teams.map((team) => {
+    const override = overrides[team.id];
+    return override === undefined ? team : { ...team, colour: override };
+  });
+}
+
 /** Ids of the teams in a continental (UEFA or CONMEBOL) competition's table that have no country. */
 function continentalTeamsWithoutCountry(
   teams: Team[],
@@ -137,6 +147,7 @@ export function applyConfig(snapshot: Snapshot, options: ConfigOptions): ConfigR
   }
 
   teams = resolveCountries(teams, kept, standings, options.countries);
+  teams = applyColourOverrides(teams, options.colours);
   const teamsWithoutCountry = continentalTeamsWithoutCountry(teams, kept, standings);
 
   const notInSnapshot = options.reportMissing

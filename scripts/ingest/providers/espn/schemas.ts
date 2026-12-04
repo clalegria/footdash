@@ -14,6 +14,8 @@ const espnTeamSchema = z.object({
   /** The scoreboard gives `logo`; standings and leaders give `logos`. */
   logo: z.string().optional(),
   logos: z.array(z.object({ href: z.string() })).optional(),
+  /** Hex without "#" ("008127"); the scoreboard only, standings and leaders have none. */
+  color: z.string().optional(),
 });
 
 export type EspnTeam = z.infer<typeof espnTeamSchema>;

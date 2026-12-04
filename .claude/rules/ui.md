@@ -21,6 +21,9 @@ The Vite React app that reads `public/data/*.json`. Page design: `docs/design/pr
   channels show on hovering the PT channel and in an opened fixture; the all-goals toggle
   never opens a fixture's TV panel.
 - Show staleness: a `stale` source, or a check over 2 h old, puts one warning in the header (never names a provider).
+- **Club colours** (`Team.colour`, ESPN's main `color` only): only the picked club (row, chip,
+  calendar pill), a table leader's edge bar and the goals/assists lines; never on every name
+  (too busy). A colour near the card (contrast < 1.6) falls back to the text colour.
 - Charts stay minimal: load the `dataviz` skill before writing one.
 - A user-visible change adds a plain line to `src/lib/whatsNew.json` (newest day first, one entry per day; each item has `en` and `pt`); the About page shows it.
 - Routes are TanStack Router file routes in `src/routes/`; `routeTree.gen.ts` is generated,

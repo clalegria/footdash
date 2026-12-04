@@ -1,4 +1,5 @@
 import { Fragment, useState } from "react";
+import { pickedProps, rowProps } from "../../lib/clubColour.js";
 import { pickTableLines, type TableLine } from "../../lib/dashboard.js";
 import { isContinentalFlag } from "../../lib/flags.js";
 import { currentPhaseIndex, hasPhases } from "../../lib/phases.js";
@@ -144,7 +145,16 @@ export function PhaseBrowser({
                 const team = teams.get(row.teamId);
                 const teamName = team?.name ?? row.teamId;
                 const selected = selectedTeamId === row.teamId;
-                const rowClasses = [line.cutAfter ? "cut" : "", selected ? "sel" : ""]
+                // A picked club with a colour fills its row with it; the leader gets a thin bar of its
+                // colour; the others stay plain.
+                const picked = selected ? pickedProps(team?.colour) : undefined;
+                const leader = !selected && row.position === 1 ? rowProps(team?.colour) : undefined;
+                const rowClasses = [
+                  line.cutAfter ? "cut" : "",
+                  selected ? "sel" : "",
+                  picked?.className ?? "",
+                  leader?.className ?? "",
+                ]
                   .filter((c) => c !== "")
                   .join(" ");
                 return (
@@ -154,7 +164,10 @@ export function PhaseBrowser({
                         <td colSpan={5}>{t.groupLabel(row.group)}</td>
                       </tr>
                     ) : null}
-                    <tr className={rowClasses === "" ? undefined : rowClasses}>
+                    <tr
+                      className={rowClasses === "" ? undefined : rowClasses}
+                      style={picked?.style ?? leader?.style}
+                    >
                       <td className="num pos">{row.position}</td>
                       <td title={teamName}>
                         <button

@@ -141,6 +141,10 @@ export const snapshotSchema = z.object({
       links: z.object({ zerozero: z.string().optional(), transfermarkt: z.string().optional() }),
       crestUrl: z.string().optional(),
       country: z.string().optional(),
+      colour: z
+        .string()
+        .regex(/^#[0-9a-f]{6}$/)
+        .optional(),
     }),
   ),
   standings: z.array(standingRowSchema),

@@ -6,6 +6,7 @@ import {
   useRef,
   useState,
 } from "react";
+import { washProps } from "../../lib/clubColour.js";
 import { isHosted } from "../../lib/cups.js";
 import {
   bucketMatches,
@@ -43,6 +44,8 @@ type Lookups = {
   secondary: Set<string>;
   /** Ids of the matches in rounds that count as main or secondary whoever plays. */
   rounds: RoundMatches;
+  /** The club picked as the team filter, or null. */
+  selectedTeamId: string | null;
 };
 
 /** The goals under a finished match: minute, scorer and assist; away goals are indented. */
@@ -99,6 +102,20 @@ function TvPanel({ match, notime }: { match: Match; notime: boolean }) {
       ))}
     </ul>
   );
+}
+
+/** A club's short name; only the picked club (the team filter) sits on a pill of its colour. */
+function ClubName({
+  name,
+  team,
+  picked,
+}: {
+  name: string;
+  team: Team | undefined;
+  picked: boolean;
+}) {
+  const wash = picked ? washProps(team?.colour) : undefined;
+  return wash === undefined ? name : <span {...wash}>{name}</span>;
 }
 
 function MatchLine({
@@ -200,10 +217,32 @@ function MatchLine({
         )}
       </span>
       {score === undefined ? (
-        <span className="n">{`${homeShort} – ${awayShort}`}</span>
+        <span className="n">
+          <ClubName
+            name={homeShort}
+            team={homeTeam}
+            picked={lookups.selectedTeamId === match.home.id}
+          />
+          {" – "}
+          <ClubName
+            name={awayShort}
+            team={awayTeam}
+            picked={lookups.selectedTeamId === match.away.id}
+          />
+        </span>
       ) : (
         <span className="n">
-          {homeShort} <b className="score">{score}</b> {awayShort}
+          <ClubName
+            name={homeShort}
+            team={homeTeam}
+            picked={lookups.selectedTeamId === match.home.id}
+          />{" "}
+          <b className="score">{score}</b>{" "}
+          <ClubName
+            name={awayShort}
+            team={awayTeam}
+            picked={lookups.selectedTeamId === match.away.id}
+          />
         </span>
       )}
       {showsTvSlot(match) ? (
@@ -396,6 +435,8 @@ type Props = {
   favourites: string[];
   follow: string[];
   now: Date;
+  /** The club picked as the team filter; its name keeps a pill of its colour. */
+  selectedTeamId: string | null;
   /** Competition id to show matches of; null shows all. */
   competitionFilter: string | null;
   /** Which matches pass: all, main teams only, or main + secondary. */
@@ -432,6 +473,7 @@ function prepareDays(source: CalendarSource, before: number, after: number, shif
     main: new Set(source.favourites),
     secondary: new Set(source.follow),
     rounds: source.rounds,
+    selectedTeamId: source.selectedTeamId,
   };
   const buckets = bucketMatches(
     source.matches

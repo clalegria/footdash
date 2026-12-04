@@ -135,6 +135,16 @@ const teamsFileSchema = z.object({
   week_window_days: z.object({ past: z.number().int(), future: z.number().int() }),
   /** Canonical slug → flag code, for clubs whose country the domestic league can't give. */
   countries: z.record(z.string(), z.string()).default({}),
+  /** Canonical slug → "#rrggbb", correcting ESPN's colour for a club; lowercased on load. */
+  colours: z
+    .record(
+      z.string(),
+      z
+        .string()
+        .regex(/^#[0-9a-fA-F]{6}$/)
+        .transform((value) => value.toLowerCase()),
+    )
+    .default({}),
   /** Canonical slug → what we know about the team. */
   teams: z.record(
     z.string(),

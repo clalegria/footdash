@@ -650,6 +650,36 @@ button {
 .tbl tbody tr.sel .pts {
   color: var(--color-primary-foreground);
 }
+/* Club colours. The picked club's name in the calendar sits on a solid pill of its colour (--c),
+   in black or white text (--on-c). Inline, so the name still truncates. A colour close to the
+   card gets a hairline (faint-*). */
+.club-wash {
+  padding: 0 6px;
+  border-radius: 5px;
+  background: var(--c);
+  color: var(--on-c);
+}
+:root[data-theme="light"] .club-wash.faint-light {
+  box-shadow: inset 0 0 0 1px rgb(0 0 0 / 0.28);
+}
+:root:not([data-theme="light"]) .club-wash.faint-dark {
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.35);
+}
+/* The picked club's row fills with its colour (--c) and the text colour on it (--on-c), bold,
+   with a 4px bar in the text colour on the first cell. A faint colour fills with the theme's
+   text colour instead, so the row never vanishes into the card. */
+.tbl tbody tr.sel-colour td {
+  background: var(--c);
+  color: var(--on-c);
+  font-weight: 700;
+}
+.tbl tbody tr.sel-colour td:first-child {
+  box-shadow: inset 4px 0 0 var(--on-c);
+}
+.tbl tbody tr.sel-colour .pos,
+.tbl tbody tr.sel-colour .pts {
+  color: var(--on-c);
+}
 .team-pick:focus-visible {
   outline: 1px solid var(--color-primary);
   outline-offset: -1px;
@@ -669,6 +699,21 @@ button {
   font-weight: 600;
   cursor: pointer;
 }
+/* A picked club with a colour: the chip fills with it, bold, with a 3px left bar. */
+.team-chip.sel-colour {
+  border-color: var(--c);
+  background: var(--c);
+  color: var(--on-c);
+  font-weight: 700;
+  box-shadow: inset 3px 0 0 var(--on-c);
+}
+:root[data-theme="light"] .team-chip.sel-colour.faint-light,
+:root:not([data-theme="light"]) .team-chip.sel-colour.faint-dark {
+  border-color: var(--color-foreground);
+  background: var(--color-foreground);
+  color: var(--color-card);
+  box-shadow: inset 3px 0 0 var(--color-card);
+}
 .fw {
   fill: var(--color-win);
 }
@@ -681,6 +726,26 @@ button {
 .fb {
   stroke: var(--color-subtle);
   stroke-width: 0.6;
+}
+/* Form marks keep their shapes but get an outline in the row's text colour, so a green or red
+   club colour never swallows a win or a loss. */
+.tbl tbody tr.sel-colour .fw,
+.tbl tbody tr.sel-colour .fd,
+.tbl tbody tr.sel-colour .fl {
+  stroke: currentColor;
+  stroke-width: 0.6;
+}
+.tbl tbody tr.sel-colour .fb {
+  stroke: currentColor;
+}
+/* The leader of a table (unpicked): only a bar of its colour at the left edge, far quieter
+   than a picked row. A colour close to the card shows the bar in the text colour. */
+.tbl tbody tr.club-row td:first-child {
+  box-shadow: inset 4px 0 0 var(--c);
+}
+:root[data-theme="light"] .tbl tbody tr.club-row.faint-light td:first-child,
+:root:not([data-theme="light"]) .tbl tbody tr.club-row.faint-dark td:first-child {
+  box-shadow: inset 4px 0 0 var(--color-foreground);
 }
 
 .sc {
@@ -741,6 +806,29 @@ button {
   font-weight: 600;
   min-width: 1.4ch;
   text-align: right;
+}
+/* A leader of a club with a colour: the whole line (name, club, count) is one band of it,
+   fading very slightly to the right. Every line has the band's padding, so all stay aligned;
+   a colour close to the card gets a hairline (faint-*). */
+.sc .row {
+  padding: 0 4px;
+  border-radius: 3px;
+}
+.sc .row + .row {
+  margin-top: 1px;
+}
+.sc .row.club-row {
+  background: linear-gradient(90deg, var(--c), color-mix(in srgb, var(--c) 85%, var(--color-card)));
+  color: var(--on-c);
+}
+.sc .row.club-row .tla {
+  color: inherit;
+}
+:root[data-theme="light"] .sc .row.club-row.faint-light {
+  box-shadow: inset 0 0 0 1px rgb(0 0 0 / 0.28);
+}
+:root:not([data-theme="light"]) .sc .row.club-row.faint-dark {
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.35);
 }
 
 /* ── Divider between the bands: toggles short tables ── */
@@ -1782,6 +1870,16 @@ button {
   font-size: 9px;
   font-weight: 600;
   text-transform: uppercase;
+}
+/* A faint picked colour (kept here so it follows the .grp rule above it in specificity). */
+:root[data-theme="light"] .tbl tbody tr.sel-colour.faint-light td,
+:root:not([data-theme="light"]) .tbl tbody tr.sel-colour.faint-dark td {
+  background: var(--color-foreground);
+  color: var(--color-card);
+}
+:root[data-theme="light"] .tbl tbody tr.sel-colour.faint-light td:first-child,
+:root:not([data-theme="light"]) .tbl tbody tr.sel-colour.faint-dark td:first-child {
+  box-shadow: inset 4px 0 0 var(--color-card);
 }
 /* Ties of a knockout phase: one block per tie, one line per leg. */
 .ties {
