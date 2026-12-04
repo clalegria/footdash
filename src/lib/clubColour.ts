@@ -6,8 +6,12 @@ import type { CSSProperties } from "react";
 /** Approximations of the card background (`--color-card`) in each theme. */
 const CARD_LIGHT = "#fdfdfe";
 const CARD_DARK = "#262b31";
-/** A colour closer than this to the card is hard to see against it. */
-const FAINT_BELOW = 1.6;
+/**
+ * A colour closer than this to the card (straight-line distance between the two in RGB, 0 to
+ * 441) disappears into it: white on the light card, black on the dark one. Yellow or light blue
+ * on white are far enough, since their hue differs even where their brightness doesn't.
+ */
+const FAINT_BELOW = 80;
 
 const TEXT_DARK = "#111418";
 const TEXT_LIGHT = "#ffffff";
@@ -31,6 +35,16 @@ export function contrastRatio(a: string, b: string): number {
   return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05);
 }
 
+/** Straight-line distance between two `#rrggbb` colours in RGB, 0 (same) to 441 (black to white). */
+export function rgbDistance(a: string, b: string): number {
+  const x = Number.parseInt(a.slice(1), 16);
+  const y = Number.parseInt(b.slice(1), 16);
+  const red = ((x >> 16) & 255) - ((y >> 16) & 255);
+  const green = ((x >> 8) & 255) - ((y >> 8) & 255);
+  const blue = (x & 255) - (y & 255);
+  return Math.sqrt(red * red + green * green + blue * blue);
+}
+
 /** Black-ish or white text, whichever has the higher contrast on this colour. */
 export function textOn(hex: string): string {
   return contrastRatio(hex, TEXT_DARK) >= contrastRatio(hex, TEXT_LIGHT) ? TEXT_DARK : TEXT_LIGHT;
@@ -39,8 +53,8 @@ export function textOn(hex: string): string {
 /** Whether the colour nearly matches the card, in the light and in the dark theme. */
 export function faintPerTheme(hex: string): { light: boolean; dark: boolean } {
   return {
-    light: contrastRatio(hex, CARD_LIGHT) < FAINT_BELOW,
-    dark: contrastRatio(hex, CARD_DARK) < FAINT_BELOW,
+    light: rgbDistance(hex, CARD_LIGHT) < FAINT_BELOW,
+    dark: rgbDistance(hex, CARD_DARK) < FAINT_BELOW,
   };
 }
 

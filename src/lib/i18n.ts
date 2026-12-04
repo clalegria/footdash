@@ -140,6 +140,10 @@ export type Dictionary = {
   topColumns: string;
   topColumnsHint: string;
   calendarDays: string;
+  clubColours: string;
+  clubColoursHint: string;
+  on: string;
+  off: string;
   tierMain: string;
   tierSecondary: string;
   tierNone: string;
@@ -410,6 +414,10 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     topColumns: "Colunas de tabelas",
     topColumnsHint: "O que não couber na principal passa para a secundária.",
     calendarDays: "Dias no calendário",
+    clubColours: "Cores dos clubes",
+    clubColoursHint: "Mostrar as cores dos clubes nas tabelas, golos e assistências e calendário",
+    on: "Sim",
+    off: "Não",
     tierMain: "Principal",
     tierSecondary: "Secundária",
     tierNone: "Nenhuma",
@@ -639,6 +647,10 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     topColumns: "Table columns",
     topColumnsHint: "Whatever doesn't fit in main moves to secondary.",
     calendarDays: "Calendar days",
+    clubColours: "Club colours",
+    clubColoursHint: "Show clubs' colours in the tables, goals and assists and calendar",
+    on: "On",
+    off: "Off",
     tierMain: "Main",
     tierSecondary: "Secondary",
     tierNone: "None",

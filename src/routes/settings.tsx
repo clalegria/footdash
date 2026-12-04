@@ -5,6 +5,7 @@ import { Footer } from "../components/Footer.js";
 import { Header } from "../components/Header.js";
 import { useLang } from "../components/LangProvider.js";
 import { ZoomControl } from "../components/ZoomControl.js";
+import { readClubColours, writeClubColours } from "../lib/clubColourSetting.js";
 import {
   CALENDAR_DAYS_MAX,
   CALENDAR_DAYS_MIN,
@@ -152,6 +153,7 @@ function DisplaySection() {
   const { t } = useLang();
   const [topColumns, setTopColumns] = useState(readTopColumns);
   const [calendarDays, setCalendarDays] = useState(readCalendarDays);
+  const [clubColours, setClubColours] = useState(readClubColours);
 
   return (
     <section className="settings-section" aria-labelledby="display-heading">
@@ -189,6 +191,34 @@ function DisplaySection() {
           }}
         />
       </div>
+      <div className="setting-row">
+        <span>{t.clubColours}</span>
+        <fieldset className="interest" aria-label={t.clubColours}>
+          <button
+            type="button"
+            className="interest-btn"
+            aria-pressed={clubColours}
+            onClick={() => {
+              setClubColours(true);
+              writeClubColours(true);
+            }}
+          >
+            {t.on}
+          </button>
+          <button
+            type="button"
+            className="interest-btn"
+            aria-pressed={!clubColours}
+            onClick={() => {
+              setClubColours(false);
+              writeClubColours(false);
+            }}
+          >
+            {t.off}
+          </button>
+        </fieldset>
+      </div>
+      <p className="hint">{t.clubColoursHint}</p>
     </section>
   );
 }

@@ -32,6 +32,9 @@ describe("faintPerTheme", () => {
 
   it("flags neither for a mid colour", () => {
     expect(faintPerTheme("#ca281d")).toEqual({ light: false, dark: false });
+    // Yellow and light blue stay themselves on the light card.
+    expect(faintPerTheme("#ffea01")).toEqual({ light: false, dark: false });
+    expect(faintPerTheme("#99c5ea")).toEqual({ light: false, dark: false });
   });
 });
 

@@ -9,6 +9,7 @@ import { Footer } from "../components/Footer.js";
 import { Header } from "../components/Header.js";
 import { useLang } from "../components/LangProvider.js";
 import { pickedProps } from "../lib/clubColour.js";
+import { readClubColours } from "../lib/clubColourSetting.js";
 import { type HostedCup, hostedCups } from "../lib/cups.js";
 import {
   freshnessWarning,
@@ -45,7 +46,7 @@ import {
 import { effectiveTiers, readTeamTiers } from "../lib/teamTiers.js";
 import { formatUpdated } from "../lib/time.js";
 import { useIsPhone } from "../lib/useIsPhone.js";
-import type { Competition, Snapshot, TablesView } from "../model.js";
+import type { Competition, Snapshot, TablesView, Team } from "../model.js";
 
 /** Home: the desktop dashboard (tables on top, the day calendar below). */
 export const Route = createFileRoute("/")({ component: Dashboard });
@@ -91,6 +92,8 @@ function Dashboard() {
   // another route, so the dashboard remounts when the owner comes back).
   const [topColumns] = useState(readTopColumns);
   const [calendarDays] = useState(readCalendarDays);
+  // Club colours on or off, chosen on /settings; read once, on mount.
+  const [clubColours] = useState(readClubColours);
 
   // Which matches the calendar shows by team interest. Remembered.
   const [interestFilter, setInterestFilter] = useState<InterestFilter>(readInterestFilter);
@@ -199,7 +202,11 @@ function Dashboard() {
       : teamMatches(snapshot.matches, teamId);
   // A chosen competition or team shows all its matches, whatever the interest filter says.
   const interestOverridden = teamId !== null || filterId !== null;
-  const teams = new Map(snapshot.teams.map((team) => [team.id, team]));
+  // With colours off every team loses its colour, so each helper falls back to the plain look.
+  const shownTeams: Team[] = clubColours
+    ? snapshot.teams
+    : snapshot.teams.map(({ colour: _colour, ...team }) => team);
+  const teams = new Map(shownTeams.map((team) => [team.id, team]));
   // Config order, with the saved order of the owner applied on top.
   const orderedCompetitions = orderCompetitions(snapshot.competitions, order);
   const split = splitForView(orderedCompetitions, overrides, view, topColumns);
@@ -407,7 +414,7 @@ function Dashboard() {
   const calendarProps = {
     matches: shownMatches,
     competitions: snapshot.competitions,
-    teams: snapshot.teams,
+    teams: shownTeams,
     rounds,
     favourites: tiers.main,
     follow: tiers.secondary,
