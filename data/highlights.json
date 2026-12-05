@@ -2,81 +2,165 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-05T17:17:54.397Z",
+      "lastSuccessUtc": "2026-12-05T18:18:05.347Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-05T17:17:54.397Z",
+      "lastSuccessUtc": "2026-12-05T18:18:05.347Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-05T17:17:54.397Z",
+      "lastSuccessUtc": "2026-12-05T18:18:05.347Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-05T17:17:54.397Z",
+      "lastSuccessUtc": "2026-12-05T18:18:05.347Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-05T17:17:54.397Z",
+      "lastSuccessUtc": "2026-12-05T18:18:05.347Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-05T17:17:54.397Z",
+      "lastSuccessUtc": "2026-12-05T18:18:05.347Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-05T17:17:54.397Z",
+      "lastSuccessUtc": "2026-12-05T18:18:05.347Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-05T17:17:54.397Z",
+      "lastSuccessUtc": "2026-12-05T18:18:05.347Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-05T17:17:54.397Z",
+      "lastSuccessUtc": "2026-12-05T18:18:05.347Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-05T17:17:54.397Z",
+      "lastSuccessUtc": "2026-12-05T18:18:05.347Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-05T17:17:54.397Z",
+      "lastSuccessUtc": "2026-12-05T18:18:05.347Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-05T17:17:54.397Z",
+      "lastSuccessUtc": "2026-12-05T18:18:05.347Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-05T17:17:54.397Z",
+      "lastSuccessUtc": "2026-12-05T18:18:05.347Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-05T17:17:54.397Z",
+      "lastSuccessUtc": "2026-12-05T18:18:05.347Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-05T17:17:54.397Z",
+      "lastSuccessUtc": "2026-12-05T18:18:05.347Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "_EXWBVIWE6I",
+      "title": "Resumo | Rayo 2-1 Levante | LALIGA 26/27",
+      "publishedUtc": "2026-12-05T18:16:02Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "43WNkD4YBZU",
+      "title": "Golo de Rudoni | Man Utd 3x1 Coventry | Premier League 26/27",
+      "publishedUtc": "2026-12-05T18:05:13Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "swqm4YAplXk",
+      "title": "Dorgeles Nene, takipçiliğini konuşturarak beraberliği sağlıyor! | Başakşehir - Fenerbahçe",
+      "publishedUtc": "2026-12-05T18:00:52Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "4cmBCz7G0cI",
+      "title": "Davie Selke'den klas kafa golü! | Başakşehir - Fenerbahçe | Trendyol Süper Lig",
+      "publishedUtc": "2026-12-05T17:58:41Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "P8PJfoV7U_M",
+      "title": "Resumo | Bournemouth 0-2 Hull | Premier League 26/27",
+      "publishedUtc": "2026-12-05T17:55:54Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "eRqEX1Ev1yI",
+      "title": "Resumo | Aston Villa 3-3 Crystal Palace | Premier League 26/27",
+      "publishedUtc": "2026-12-05T17:53:59Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "8mdHabz3EO0",
+      "title": "Resumo: Nacional 0-4 Benfica (Liga 26/27 #13)",
+      "publishedUtc": "2026-12-05T17:51:11Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "r1sITc7ftw8",
+      "title": "Resumo | Leeds 2-1 Ipswich | Premier League 26/27",
+      "publishedUtc": "2026-12-05T17:51:07Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "YUxWyKMaDWg",
+      "title": "Golo Pavlidis: Nacional 0-(4) Benfica (Liga 26/27 #13)",
+      "publishedUtc": "2026-12-05T17:35:06Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "cHZxNnUY4Kk",
+      "title": "Golo de Bruno Fernandes | Man Utd 3x0 Coventry | Premier League 26/27",
+      "publishedUtc": "2026-12-05T17:31:03Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "4jEYiPJAWAs",
+      "title": "Aston Villa - Crystal Palace | 14. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "publishedUtc": "2026-12-05T17:26:22Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "wr0rDksx2_c",
+      "title": "Leeds United - Ipswich Town | 14. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "publishedUtc": "2026-12-05T17:24:28Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "nVIz5gIplm0",
+      "title": "RAYO VALLECANO 2 - 1 LEVANTE UD | RESUMEN LALIGA EA SPORTS",
+      "publishedUtc": "2026-12-05T17:22:00Z",
+      "channel": "LaLiga"
+    },
+    {
+      "id": "jvClE7f57J4",
+      "title": "Bournemouth - Hull City | 14. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "publishedUtc": "2026-12-05T17:20:58Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
     {
       "id": "ESo3MobSfUQ",
       "title": "Golo de Matheus Cunha | Man Utd 2x0 Coventry | Premier League 26/27",
@@ -5410,78 +5494,6 @@
       "title": "Golo de Eze | Newcastle 0-1 Arsenal | Premier League 26/27",
       "publishedUtc": "2026-11-21T18:18:59Z",
       "channel": "DAZN Portugal"
-    },
-    {
-      "id": "rulyTYBS74g",
-      "title": "Resumo | Coventry 3-2 Crystal Palace | Premier League 26/27",
-      "publishedUtc": "2026-11-21T18:15:38Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "0ekO6w1tksY",
-      "title": "Mason Greenwood'dan Beraberliği Getiren Kafa Golü! | Kocaelispor - Fenerbahçe | Trendyol Süper Lig",
-      "publishedUtc": "2026-11-21T18:03:29Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "fW3N_PUvJyo",
-      "title": "Matej Maglica, Sert Vuruşla Ağları Havalandırıyor! | Kocaelispor - Fenerbahçe | Trendyol Süper Lig",
-      "publishedUtc": "2026-11-21T18:02:04Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "tzR2pe3V51s",
-      "title": "Resumo | Aston Villa 0-0 Sunderland | Premier League 26/27",
-      "publishedUtc": "2026-11-21T17:51:08Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "M2ouEnFCep0",
-      "title": "ÖZET | Bahçeşehir Koleji - Biotekno Körfez Basket | Türkiye Sigorta Basketbol Süper Ligi",
-      "publishedUtc": "2026-11-21T17:48:51Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "Jvqv6rmnUo8",
-      "title": "Resumo | Tottenham 2-0 Ipwitch | Premier League 26/27",
-      "publishedUtc": "2026-11-21T17:44:16Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "Lolsd7DI2t8",
-      "title": "Tottenham - Ipswich Town | 11. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
-      "publishedUtc": "2026-11-21T17:42:57Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "WLjr5X6L4rs",
-      "title": "Resumo | Bournemouth 2-0 Nottm | Premier League 26/27",
-      "publishedUtc": "2026-11-21T17:42:28Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "dXjHkWBi7tw",
-      "title": "Resumo | Chelsea 1-4 Leeds | Premier League 26/27",
-      "publishedUtc": "2026-11-21T17:40:02Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "HvvlkgcMF8k",
-      "title": "Chelsea - Leeds United | 11. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
-      "publishedUtc": "2026-11-21T17:29:21Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "AFtt31mdI68",
-      "title": "RAYO VALLECANO 0 - 1 VALENCIA CF | RESUMEN LALIGA EA SPORTS",
-      "publishedUtc": "2026-11-21T17:24:59Z",
-      "channel": "LaLiga"
-    },
-    {
-      "id": "RCbHHpsNctY",
-      "title": "Aston Villa - Sunderland | 11. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
-      "publishedUtc": "2026-11-21T17:17:59Z",
-      "channel": "beIN SPORTS Türkiye"
     }
   ]
 }
