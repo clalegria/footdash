@@ -2,81 +2,87 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-05T10:17:42.232Z",
+      "lastSuccessUtc": "2026-12-05T11:17:43.528Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-05T10:17:42.232Z",
+      "lastSuccessUtc": "2026-12-05T11:17:43.528Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-05T10:17:42.232Z",
+      "lastSuccessUtc": "2026-12-05T11:17:43.528Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-05T10:17:42.232Z",
+      "lastSuccessUtc": "2026-12-05T11:17:43.528Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-05T10:17:42.232Z",
+      "lastSuccessUtc": "2026-12-05T11:17:43.528Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-05T10:17:42.232Z",
+      "lastSuccessUtc": "2026-12-05T11:17:43.528Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-05T10:17:42.232Z",
+      "lastSuccessUtc": "2026-12-05T11:17:43.528Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-05T10:17:42.232Z",
+      "lastSuccessUtc": "2026-12-05T11:17:43.528Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-05T10:17:42.232Z",
+      "lastSuccessUtc": "2026-12-05T11:17:43.528Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-05T10:17:42.232Z",
+      "lastSuccessUtc": "2026-12-05T11:17:43.528Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-05T10:17:42.232Z",
+      "lastSuccessUtc": "2026-12-05T11:17:43.528Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-05T10:17:42.232Z",
+      "lastSuccessUtc": "2026-12-05T11:17:43.528Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-05T10:17:42.232Z",
+      "lastSuccessUtc": "2026-12-05T11:17:43.528Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-05T10:17:42.232Z",
+      "lastSuccessUtc": "2026-12-05T11:17:43.528Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-05T10:17:42.232Z",
+      "lastSuccessUtc": "2026-12-05T11:17:43.528Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "Q4a_Bc4QdpU",
+      "title": "A LEI DO EX: Golos contra antigas equipas | sport tv",
+      "publishedUtc": "2026-12-05T11:00:32Z",
+      "channel": "Sport TV"
+    },
     {
       "id": "CB3glp0tFuA",
       "title": "AJAX TAPES | Unfolding",
@@ -5464,12 +5470,6 @@
       "title": "Golo de Muniz | Man City 0-1 Fulham | Premier League 26/27",
       "publishedUtc": "2026-11-21T13:43:18Z",
       "channel": "DAZN Portugal"
-    },
-    {
-      "id": "IMGlvcnnZw4",
-      "title": "ON S'ENTRAÎNE AVEC JONATHAN CLAUSS : SES SECRETS POUR CENTRER ! 🎯",
-      "publishedUtc": "2026-11-21T11:00:00Z",
-      "channel": "Ligue 1"
     }
   ]
 }
