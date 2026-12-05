@@ -2,81 +2,93 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-05T14:17:51.210Z",
+      "lastSuccessUtc": "2026-12-05T14:41:31.075Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-05T14:17:51.210Z",
+      "lastSuccessUtc": "2026-12-05T14:41:31.075Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-05T14:17:51.210Z",
+      "lastSuccessUtc": "2026-12-05T14:41:31.075Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-05T14:17:51.210Z",
+      "lastSuccessUtc": "2026-12-05T14:41:31.075Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-05T14:17:51.210Z",
+      "lastSuccessUtc": "2026-12-05T14:41:31.075Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-05T14:17:51.210Z",
+      "lastSuccessUtc": "2026-12-05T14:41:31.075Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-05T14:17:51.210Z",
+      "lastSuccessUtc": "2026-12-05T14:41:31.075Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-05T14:17:51.210Z",
+      "lastSuccessUtc": "2026-12-05T14:41:31.075Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-05T14:17:51.210Z",
+      "lastSuccessUtc": "2026-12-05T14:41:31.075Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-05T14:17:51.210Z",
+      "lastSuccessUtc": "2026-12-05T14:41:31.075Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-05T14:17:51.210Z",
+      "lastSuccessUtc": "2026-12-05T14:41:31.075Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-05T14:17:51.210Z",
+      "lastSuccessUtc": "2026-12-05T14:41:31.075Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-05T14:17:51.210Z",
+      "lastSuccessUtc": "2026-12-05T14:41:31.075Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-05T14:17:51.210Z",
+      "lastSuccessUtc": "2026-12-05T14:41:31.075Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-05T14:17:51.210Z",
+      "lastSuccessUtc": "2026-12-05T14:41:31.075Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "nuDfumT3Vk0",
+      "title": "Golo de Estevão | Chelsea 3x0 Liverpool | Premier League 26/27",
+      "publishedUtc": "2026-12-05T14:41:36Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "h9Nbl9DmwzM",
+      "title": "Golo de Emegha | Chelsea 2x0 Liverpool | Premier League 26/27",
+      "publishedUtc": "2026-12-05T14:39:55Z",
+      "channel": "DAZN Portugal"
+    },
     {
       "id": "t3UBs9tf_kI",
       "title": "Sporting - Maritimo | 13. Hafta Maç ÖZETİ | Portekiz Ligi - 2026/27",
@@ -5464,18 +5476,6 @@
       "title": "Dominant display from Ajax Under-17s 🤩 | Highlights Ajax O17 - Feyenoord O17",
       "publishedUtc": "2026-11-21T14:46:13Z",
       "channel": "AFC Ajax"
-    },
-    {
-      "id": "ogAYPDvgqIo",
-      "title": "Resumo | Man City 1-1 Fullham | Premier League 26/27",
-      "publishedUtc": "2026-11-21T14:34:36Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "OBWFm2XraKs",
-      "title": "ÖZET | Karşıyaka - Yukatel Denizli Basket | Türkiye Sigorta Basketbol Süper Ligi",
-      "publishedUtc": "2026-11-21T14:20:42Z",
-      "channel": "beIN SPORTS Türkiye"
     }
   ]
 }
