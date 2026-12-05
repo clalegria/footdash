@@ -2,81 +2,201 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-05T18:18:05.347Z",
+      "lastSuccessUtc": "2026-12-05T19:17:53.024Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-05T18:18:05.347Z",
+      "lastSuccessUtc": "2026-12-05T19:17:53.024Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-05T18:18:05.347Z",
+      "lastSuccessUtc": "2026-12-05T19:17:53.024Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-05T18:18:05.347Z",
+      "lastSuccessUtc": "2026-12-05T19:17:53.024Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-05T18:18:05.347Z",
+      "lastSuccessUtc": "2026-12-05T19:17:53.024Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-05T18:18:05.347Z",
+      "lastSuccessUtc": "2026-12-05T19:17:53.024Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-05T18:18:05.347Z",
+      "lastSuccessUtc": "2026-12-05T19:17:53.024Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-05T18:18:05.347Z",
+      "lastSuccessUtc": "2026-12-05T19:17:53.024Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-05T18:18:05.347Z",
+      "lastSuccessUtc": "2026-12-05T19:17:53.024Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-05T18:18:05.347Z",
+      "lastSuccessUtc": "2026-12-05T19:17:53.024Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-05T18:18:05.347Z",
+      "lastSuccessUtc": "2026-12-05T19:17:53.024Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-05T18:18:05.347Z",
+      "lastSuccessUtc": "2026-12-05T19:17:53.024Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-05T18:18:05.347Z",
+      "lastSuccessUtc": "2026-12-05T19:17:53.024Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-05T18:18:05.347Z",
+      "lastSuccessUtc": "2026-12-05T19:17:53.024Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-05T18:18:05.347Z",
+      "lastSuccessUtc": "2026-12-05T19:17:53.024Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "rjikmuwW3es",
+      "title": "İstanbulspor - Ümraniyespor | 17. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
+      "publishedUtc": "2026-12-05T19:13:40Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "5jv7-cStL6Y",
+      "title": "Başakşehir - Fenerbahçe Maç Sonu Teknik Direktör Emre Belözoğlu'nun Açıklamaları",
+      "publishedUtc": "2026-12-05T19:11:07Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "-0zPWMeyUJk",
+      "title": "Başakşehir - Fenerbahçe Maç Sonu Teknik Direktör Nuri Şahin'in Açıklamaları",
+      "publishedUtc": "2026-12-05T19:09:29Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "RPCyLArUIl0",
+      "title": "I Liga (#13) | Nacional 0-4 Benfica: Flash Interview Marco Silva",
+      "publishedUtc": "2026-12-05T19:09:22Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "8QPaG4lVN2w",
+      "title": "I Liga (#13) | Nacional 0-4 Benfica: Flash Interview João Henriques",
+      "publishedUtc": "2026-12-05T19:09:08Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "20ntzS1GcAw",
+      "title": "I Liga (#13) | Nacional 0-4 Benfica: Flash Interview Pavlidis",
+      "publishedUtc": "2026-12-05T19:08:56Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "QCYY9RL-08E",
+      "title": "I Liga (#13) | Nacional 0-4 Benfica: Flash Interview A. Obando",
+      "publishedUtc": "2026-12-05T19:08:43Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "qrtMtuxYNYI",
+      "title": "I Liga (#13) | Nacional 0-4 Benfica: Flash Interview Marco Silva",
+      "publishedUtc": "2026-12-05T19:07:41Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "uYHheoupadU",
+      "title": "I Liga (#13) | Nacional 0-4 Benfica: Flash Interview João Henriques",
+      "publishedUtc": "2026-12-05T19:07:12Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "esVdJKcGT4M",
+      "title": "I Liga (#13) | Nacional 0-4 Benfica: Flash Interview Pavlidis",
+      "publishedUtc": "2026-12-05T19:06:35Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "p23gO4GlOm0",
+      "title": "I Liga (#13) | Nacional 0-4 Benfica: Flash Interview A. Obando",
+      "publishedUtc": "2026-12-05T19:06:04Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "jBAhOt4q7Fw",
+      "title": "Le TOP SKILLS de novembre en Ligue 1 McDonald's 🤩",
+      "publishedUtc": "2026-12-05T19:00:06Z",
+      "channel": "Ligue 1"
+    },
+    {
+      "id": "eASD9XkZg_s",
+      "title": "ÖZET | Yukatel Denizli Basket - Bursaspor | Türkiye Sigorta Basketbol Süper Ligi",
+      "publishedUtc": "2026-12-05T18:54:58Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "eje1pKgjWbU",
+      "title": "Resumo | Union Berlin 1-2 Hamburgo | Bundesliga 26/27",
+      "publishedUtc": "2026-12-05T18:46:23Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "jJMBkLs-Y6U",
+      "title": "Resumo | Leverkusen 2-1 Mönchengladbach | Bundesliga 26/27",
+      "publishedUtc": "2026-12-05T18:43:58Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "vX302HmM5WM",
+      "title": "Resumo | Freiburg 1-1 Hoffenheim | Bundesliga 26/27",
+      "publishedUtc": "2026-12-05T18:40:33Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "anB3txCIn9E",
+      "title": "Lille - Auxerre | 13. Hafta MAÇ ÖZETİ | Ligue 1 McDonald's - 2026/2027",
+      "publishedUtc": "2026-12-05T18:36:28Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "6UklpPojWbs",
+      "title": "Resumo | Leipzig 1-3 Mainz | Bundesliga 26/27",
+      "publishedUtc": "2026-12-05T18:36:14Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "nlL_O7eHbew",
+      "title": "Başakşehir - Fenerbahçe - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+      "publishedUtc": "2026-12-05T18:27:53Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "dxHEzbKN_5g",
+      "title": "Resumo: Nacional 0-4 Benfica - Liga Portugal Betclic | sport tv",
+      "publishedUtc": "2026-12-05T18:20:16Z",
+      "channel": "Sport TV"
+    },
     {
       "id": "_EXWBVIWE6I",
       "title": "Resumo | Rayo 2-1 Levante | LALIGA 26/27",
@@ -199,7 +319,7 @@
     },
     {
       "id": "rWlWhgSneTs",
-      "title": "HAT-TRICK Drama By SCHICK! | BAYER LEVERKUSEN -  M'GLADBACH | Highlights | MD 12 – Bundesliga",
+      "title": "HAT-TRICK SCHICK! | BAYER LEVERKUSEN -  M'GLADBACH | Highlights | MD 12 – Bundesliga",
       "publishedUtc": "2026-12-05T16:44:55Z",
       "channel": "Bundesliga"
     },
@@ -5452,48 +5572,6 @@
       "title": "Malen Scores FOUR! | PARMA-ROMA | HIGHLIGHTS | Serie A 2026/27",
       "publishedUtc": "2026-11-21T19:34:38Z",
       "channel": "Serie A"
-    },
-    {
-      "id": "U3nZUU97sOM",
-      "title": "Nice - Paris Saint-Germain | 11. Hafta MAÇ ÖZETİ | Ligue 1 McDonald's - 2026/2027",
-      "publishedUtc": "2026-11-21T19:04:25Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "7iPIjB1bBO8",
-      "title": "Kocaelispor - Fenerbahçe Maç Sonu Teknik Direktör Selçuk İnan'ın Açıklamaları",
-      "publishedUtc": "2026-11-21T18:49:28Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "IrN6sGPPc3k",
-      "title": "Kocaelispor - Fenerbahçe Maç Sonu Teknik Direktör Emre Belözoğlu'nun Açıklamaları",
-      "publishedUtc": "2026-11-21T18:47:56Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "DWd0gOXtnQ8",
-      "title": "Fatih Karagümrük - Boluspor | 15. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
-      "publishedUtc": "2026-11-21T18:39:45Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "6tTZL08AVrw",
-      "title": "Resumo | Frankfurt 1-0 Hoffenheim | Bundesliga 26/27",
-      "publishedUtc": "2026-11-21T18:32:42Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "Rt-0VTbWzUo",
-      "title": "Kocaelispor - Fenerbahçe - Highlights/Özet | Trendyol Süper Lig - 2026/27",
-      "publishedUtc": "2026-11-21T18:29:27Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "3QZNfY35Qjw",
-      "title": "Golo de Eze | Newcastle 0-1 Arsenal | Premier League 26/27",
-      "publishedUtc": "2026-11-21T18:18:59Z",
-      "channel": "DAZN Portugal"
     }
   ]
 }
