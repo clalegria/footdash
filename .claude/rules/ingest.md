@@ -47,7 +47,7 @@ Node scripts (run with `tsx`) that fetch providers and write the snapshot the UI
   two matches goes to neither. Never `search.list`. Data API (`playlistItems.list`) when
   `YOUTUBE_API_KEY` is set, paged to `keep_days`; RSS (15 entries) otherwise or on a failure.
 - **Leaders are counted by us** (`/statistics` lags a day+) from `data/goals/<id>.json`
-  (`goalStore.ts`); older summaries are backfilled (`BACKFILL_RUN_BUDGET` a run in all, inside the 20-min job; stops at a failed
+  (`goalStore.ts`); older summaries are backfilled (`BACKFILL_RUN_BUDGET` a run in all, inside the 30-min job; stops at a failed
   request); `espn_assists: false` skips them; `qualifying_rounds` never count; a new season starts at 0.
 - **Fetch only what changed** (`args.ts`): a config-only change is `--local` (no network;
   `applyConfig`, which every mode ends in); a new competition is `--competitions <id>`; a new

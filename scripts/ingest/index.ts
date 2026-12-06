@@ -80,7 +80,7 @@ const GOALS_DIR = join(ROOT, "data", "goals");
 const BACKFILL_BUDGET = 40;
 /**
  * And for the whole run: ~2 s each (gap plus a ~450 KB download), so ~5 min, well inside
- * the workflow's 20-minute timeout; the hourly runs on matchdays add theirs.
+ * the workflow's 30-minute timeout; the hourly runs on matchdays add theirs.
  */
 const BACKFILL_RUN_BUDGET = 150;
 /** What is left of BACKFILL_RUN_BUDGET in this run. */

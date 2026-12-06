@@ -11,6 +11,7 @@
  */
 import { z } from "zod";
 import type { CompetitionLeaders, Goal, Leader, Match, Phase } from "../../src/model.js";
+import { lacksScorerIds } from "./goals.js";
 import { LEADERS_TOP_N } from "./providers/espn/normalize.js";
 
 const storedGoalSchema = z.object({
@@ -131,7 +132,7 @@ function isFinishedWithScore(match: Match): boolean {
  * Folds one run into the store. `seasonMatches` is the whole season as the scoreboard gave
  * it ("scorers" goals); `windowMatches` the window's matches after the summaries were read
  * ("full" ones carry assists). A store of another season, or none, starts empty. An entry
- * already "full" is left alone; a "scorers" one is replaced by this run's goals, or upgraded
+ * already "full" is left alone (unless none of its goals has a scorer id: `lacksScorerIds`); a "scorers" one is replaced by this run's goals, or upgraded
  * when the window has the match "full". A finished match whose goals could not be read
  * (they did not add up to the score) is stored with no goals as "scorers", so the backfill
  * picks it up. A match in `excluded` (qualifying rounds) is never stored, and one already
@@ -157,7 +158,8 @@ export function updateGoalStore(
     if (excluded.has(match.id)) continue;
     if (!isFinishedWithScore(match) || match.score === undefined) continue;
     const existing = matches[match.id];
-    if (existing?.detail === "full") continue;
+    // A "full" entry saved before ids were read is read again, like a "scorers" one.
+    if (existing?.detail === "full" && !lacksScorerIds(existing.goals)) continue;
 
     const full = fullInWindow.get(match.id);
     if (full?.goals !== undefined) {
@@ -243,15 +245,6 @@ type Tally = { playerName: string; teamId: string; value: number };
  */
 function tally(store: GoalStore, kind: "goals" | "assists"): Leader[] {
   const ids = idsByKickoff(store);
-  // A goal saved before ids were read has only a name: it joins the id that name has elsewhere.
-  const idByName = new Map<string, string>();
-  for (const id of ids) {
-    for (const goal of store.matches[id]?.goals ?? []) {
-      const name = kind === "goals" ? goal.scorerName : goal.assistName;
-      const playerId = kind === "goals" ? goal.scorerId : goal.assistId;
-      if (name !== undefined && playerId !== undefined) idByName.set(name, playerId);
-    }
-  }
   const players = new Map<string, Tally>();
   for (const id of ids) {
     for (const goal of store.matches[id]?.goals ?? []) {
@@ -259,7 +252,7 @@ function tally(store: GoalStore, kind: "goals" | "assists"): Leader[] {
       const name = kind === "goals" ? goal.scorerName : goal.assistName;
       const playerId = kind === "goals" ? goal.scorerId : goal.assistId;
       if (name === undefined) continue;
-      const key = playerId ?? idByName.get(name) ?? `name:${name}`;
+      const key = playerId ?? `name:${name}`;
       const before = players.get(key);
       players.set(key, { playerName: name, teamId: goal.teamId, value: (before?.value ?? 0) + 1 });
     }

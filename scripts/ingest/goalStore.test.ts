@@ -292,6 +292,48 @@ describe("qualifyingMatchIds", () => {
   });
 });
 
+describe("updateGoalStore with a full entry saved before ids existed", () => {
+  const noIds = (goals: StoredGoal[]): StoredGoal[] =>
+    goals.map(({ scorerId: _scorer, assistId: _assist, ...rest }) => rest);
+
+  it("replaces it with the window's full goals", () => {
+    const full = updateGoalStore(null, SEASON, seasonMatches, [liverpoolFull()]);
+    const legacy: GoalStore = structuredClone(full);
+    const entry = legacy.matches["espn-401878755"];
+    if (entry === undefined) throw new Error("no entry");
+    entry.goals = noIds(entry.goals);
+    const store = updateGoalStore(legacy, SEASON, seasonMatches, [liverpoolFull()]);
+    expect(store.matches["espn-401878755"]).toEqual(full.matches["espn-401878755"]);
+  });
+
+  it("falls back to the scoreboard's goals as scorers, for the backfill to read again", () => {
+    const full = updateGoalStore(null, SEASON, seasonMatches, [liverpoolFull()]);
+    const legacy: GoalStore = structuredClone(full);
+    const entry = legacy.matches["espn-401878755"];
+    if (entry === undefined) throw new Error("no entry");
+    entry.goals = noIds(entry.goals);
+    const store = updateGoalStore(legacy, SEASON, seasonMatches, []);
+    const after = store.matches["espn-401878755"];
+    expect(after?.detail).toBe("scorers");
+    for (const goal of after?.goals ?? []) expect(goal.scorerId).toMatch(/^espn-\d+$/);
+  });
+
+  it("leaves a full entry with ids alone, and one where only some goals lack an id", () => {
+    const full = updateGoalStore(null, SEASON, seasonMatches, [liverpoolFull()]);
+    expect(updateGoalStore(full, SEASON, seasonMatches, []).matches["espn-401878755"]).toEqual(
+      full.matches["espn-401878755"],
+    );
+    const partial: GoalStore = structuredClone(full);
+    const entry = partial.matches["espn-401878755"];
+    const first = entry?.goals[0];
+    if (entry === undefined || first === undefined) throw new Error("no goals");
+    delete first.scorerId;
+    expect(updateGoalStore(partial, SEASON, seasonMatches, []).matches["espn-401878755"]).toEqual(
+      entry,
+    );
+  });
+});
+
 describe("updateGoalStore with excluded (qualifying) matches", () => {
   it("never stores an excluded match, and purges one already stored", () => {
     const excluded = new Set(["espn-401878755"]);
@@ -365,21 +407,24 @@ describe("countLeaders", () => {
     ]);
   });
 
-  it("counts a goal saved without an id for the player who has that name with an id", () => {
+  it("does not merge a goal with no id into a player of the same name that has one", () => {
     const leaders = countLeaders(
       storeOf([
-        { id: "m1", kickoffUtc: "2026-11-01T15:00:00Z", goals: [stored("Pavlidis", "a")] },
+        { id: "m1", kickoffUtc: "2026-11-01T15:00:00Z", goals: [stored("Silva", "a")] },
         {
           id: "m2",
           kickoffUtc: "2026-11-08T15:00:00Z",
-          goals: [stored("Pavlidis", "a", { scorerId: undefined })],
+          goals: [stored("Silva", "b", { scorerId: undefined })],
         },
       ]),
       "x",
       espn,
       true,
     );
-    expect(leaders.goals.map((l) => [l.playerName, l.value])).toEqual([["Pavlidis", 2]]);
+    expect(leaders.goals.map((l) => [l.playerName, l.teamId, l.value]).sort()).toEqual([
+      ["Silva", "a", 1],
+      ["Silva", "b", 1],
+    ]);
   });
 
   it("never counts an own goal, and gives its non-existent assist to nobody", () => {

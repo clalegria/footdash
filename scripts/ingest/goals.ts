@@ -3,9 +3,22 @@
  * applies what came back. Pure: the fetching itself is in providers/espn/index.ts.
  *
  * A match's `goalDetail` only goes up: the scoreboard gives "scorers", the summary
- * "full". Once "full" it is copied from the previous snapshot and never fetched again.
+ * "full". Once "full" it is copied from the previous snapshot and never fetched again, unless
+ * its goals were read before player ids existed (`lacksScorerIds`).
  */
 import type { Goal, Match } from "../../src/model.js";
+
+/**
+ * True for goals read before ESPN's player ids were kept: at least one goal that counts for
+ * its scorer (not an own goal) and none of those has a scorer id. Not "any id missing":
+ * a match where ESPN omits one id would be read again every run.
+ */
+export function lacksScorerIds(
+  goals: { ownGoal: boolean; scorerId?: string | undefined }[],
+): boolean {
+  const counted = goals.filter((goal) => !goal.ownGoal);
+  return counted.length > 0 && counted.every((goal) => goal.scorerId === undefined);
+}
 
 export type GoalPlan = {
   /** Same matches, same order; reused and goalless ones already filled in. */
@@ -29,7 +42,11 @@ export function planGoalDetails(matches: Match[], previousMatches: Match[]): Goa
       continue;
     }
     const before = previousById.get(match.id);
-    if (before?.goalDetail === "full" && before.goals !== undefined) {
+    if (
+      before?.goalDetail === "full" &&
+      before.goals !== undefined &&
+      !lacksScorerIds(before.goals)
+    ) {
       planned.push({ ...match, goals: before.goals, goalDetail: "full" });
       reused += 1;
     } else if (match.score.home + match.score.away === 0) {

@@ -1,9 +1,16 @@
 import { describe, expect, it } from "vitest";
 import type { Goal, Match } from "../../src/model.js";
-import { applyFetchedGoals, planGoalDetails } from "./goals.js";
+import { applyFetchedGoals, lacksScorerIds, planGoalDetails } from "./goals.js";
 
 function goal(scorer: string, assist?: string): Goal {
-  const result: Goal = { minute: "10'", side: "home", scorer, ownGoal: false, penalty: false };
+  const result: Goal = {
+    minute: "10'",
+    side: "home",
+    scorer,
+    scorerId: `espn-${scorer}`,
+    ownGoal: false,
+    penalty: false,
+  };
   if (assist !== undefined) result.assist = assist;
   return result;
 }
@@ -42,6 +49,24 @@ describe("planGoalDetails", () => {
     expect(plan.matches[0]).toMatchObject({ goals: full, goalDetail: "full" });
   });
 
+  it("fetches again a previous full match whose goals were read before ids existed", () => {
+    const { scorerId: _id, ...legacyGoal } = goal("A", "B");
+    const previous = match("a", { goals: [legacyGoal], goalDetail: "full" });
+    const fresh = match("a", { goals: [goal("A")], goalDetail: "scorers" });
+    const plan = planGoalDetails([fresh], [previous]);
+    expect(plan.toFetch).toEqual([fresh]);
+    expect(plan.reused).toBe(0);
+    expect(plan.matches[0]).toEqual(fresh);
+  });
+
+  it("reuses a previous full match where ESPN omitted only one id", () => {
+    const { scorerId: _id, ...noId } = goal("B");
+    const previous = match("a", { goals: [goal("A"), noId], goalDetail: "full" });
+    const plan = planGoalDetails([match("a", { score: { home: 2, away: 0 } })], [previous]);
+    expect(plan.toFetch).toEqual([]);
+    expect(plan.reused).toBe(1);
+  });
+
   it("does not reuse a previous match that was only scorers", () => {
     const previous = match("a", { goals: [goal("A")], goalDetail: "scorers" });
     const plan = planGoalDetails([match("a")], [previous]);
@@ -73,6 +98,24 @@ describe("planGoalDetails", () => {
   it("keeps the order of the matches", () => {
     const matches = [match("a"), match("b"), match("c")];
     expect(planGoalDetails(matches, []).matches.map((m) => m.id)).toEqual(["a", "b", "c"]);
+  });
+});
+
+describe("lacksScorerIds", () => {
+  const { scorerId: _id, ...noId } = goal("A");
+  const own: Goal = { ...goal("Own"), ownGoal: true };
+  const { scorerId: _ownId, ...ownNoId } = own;
+
+  it("is true when goals that count have no scorer id at all", () => {
+    expect(lacksScorerIds([noId, { ...noId, scorer: "B" }])).toBe(true);
+    expect(lacksScorerIds([noId, ownNoId])).toBe(true);
+  });
+
+  it("is false when any counted goal has an id, or nothing counts", () => {
+    expect(lacksScorerIds([goal("A"), noId])).toBe(false);
+    expect(lacksScorerIds([goal("A")])).toBe(false);
+    expect(lacksScorerIds([])).toBe(false);
+    expect(lacksScorerIds([ownNoId])).toBe(false);
   });
 });
 
