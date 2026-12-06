@@ -179,7 +179,7 @@
     },
     "espn-401915584": {
       "kickoffUtc": "2026-09-17T16:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-184869",
@@ -191,17 +191,21 @@
     },
     "espn-401915585": {
       "kickoffUtc": "2026-09-17T16:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-229392",
           "scorerName": "Aitor Cantalapiedra",
+          "assistId": "espn-208027",
+          "assistName": "Kenan Kodro",
           "teamId": "ofi-crete",
           "ownGoal": false
         },
         {
           "scorerId": "espn-262563",
           "scorerName": "Giorgos Kanellopoulos",
+          "assistId": "espn-231338",
+          "assistName": "Borja González",
           "teamId": "ofi-crete",
           "ownGoal": false
         }
@@ -209,7 +213,7 @@
     },
     "espn-401915569": {
       "kickoffUtc": "2026-09-17T19:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-297370",
@@ -220,6 +224,8 @@
         {
           "scorerId": "espn-272585",
           "scorerName": "Chris Richards",
+          "assistId": "espn-333419",
+          "assistName": "Adam Wharton",
           "teamId": "crystal-palace",
           "ownGoal": false
         },
@@ -232,6 +238,8 @@
         {
           "scorerId": "espn-259486",
           "scorerName": "Eddie Nketiah",
+          "assistId": "espn-273495",
+          "assistName": "Dwight McNeil",
           "teamId": "crystal-palace",
           "ownGoal": false
         }
@@ -239,23 +247,29 @@
     },
     "espn-401915570": {
       "kickoffUtc": "2026-09-17T19:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-347520",
           "scorerName": "Alejandro Alfaro",
+          "assistId": "espn-122768",
+          "assistName": "David Bruno",
           "teamId": "torreense",
           "ownGoal": false
         },
         {
           "scorerId": "espn-359742",
           "scorerName": "Manuel Pozo",
+          "assistId": "espn-266780",
+          "assistName": "Javier Vazquez",
           "teamId": "torreense",
           "ownGoal": false
         },
         {
           "scorerId": "espn-221124",
           "scorerName": "Thomas Lehne Olsen",
+          "assistId": "espn-255219",
+          "assistName": "Vá",
           "teamId": "lillestrom",
           "ownGoal": false
         }
@@ -263,23 +277,29 @@
     },
     "espn-401915580": {
       "kickoffUtc": "2026-09-17T19:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-361211",
           "scorerName": "Relebohile Mofokeng",
+          "assistId": "espn-389282",
+          "assistName": "Massiré Sylla",
           "teamId": "union-st-gilloise",
           "ownGoal": false
         },
         {
           "scorerId": "espn-345526",
           "scorerName": "Mateo Biondic",
+          "assistId": "espn-306031",
+          "assistName": "Louis Patris",
           "teamId": "union-st-gilloise",
           "ownGoal": false
         },
         {
           "scorerId": "espn-347386",
           "scorerName": "Ondrej Kricfalusi",
+          "assistId": "espn-334024",
+          "assistName": "Besfort Zeneli",
           "teamId": "union-st-gilloise",
           "ownGoal": false
         }
@@ -287,29 +307,37 @@
     },
     "espn-401915581": {
       "kickoffUtc": "2026-09-17T19:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-322421",
           "scorerName": "Bamidele Isa Yusuf",
+          "assistId": "espn-253991",
+          "assistName": "Kristoffer Zachariassen",
           "teamId": "ferencvaros",
           "ownGoal": false
         },
         {
           "scorerId": "espn-367926",
           "scorerName": "Mika Baur",
+          "assistId": "espn-214794",
+          "assistName": "Kieran Tierney",
           "teamId": "celtic",
           "ownGoal": false
         },
         {
           "scorerId": "espn-253991",
           "scorerName": "Kristoffer Zachariassen",
+          "assistId": "espn-322421",
+          "assistName": "Bamidele Isa Yusuf",
           "teamId": "ferencvaros",
           "ownGoal": false
         },
         {
           "scorerId": "espn-225510",
           "scorerName": "Daniel Arzani",
+          "assistId": "espn-322421",
+          "assistName": "Bamidele Isa Yusuf",
           "teamId": "ferencvaros",
           "ownGoal": false
         }
@@ -317,17 +345,21 @@
     },
     "espn-401915582": {
       "kickoffUtc": "2026-09-17T19:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-76017",
           "scorerName": "Nico González",
+          "assistId": "espn-259474",
+          "assistName": "Kamil Grabara",
           "teamId": "juventus",
           "ownGoal": false
         },
         {
           "scorerId": "espn-391034",
           "scorerName": "Kerim Alajbegovic",
+          "assistId": "espn-256715",
+          "assistName": "Weston McKennie",
           "teamId": "juventus",
           "ownGoal": false
         },
@@ -340,12 +372,16 @@
         {
           "scorerId": "espn-271873",
           "scorerName": "Zeki Çelik",
+          "assistId": "espn-252971",
+          "assistName": "Randal Kolo Muani",
           "teamId": "juventus",
           "ownGoal": false
         },
         {
           "scorerId": "espn-252971",
           "scorerName": "Randal Kolo Muani",
+          "assistId": "espn-227697",
+          "assistName": "Jhon Lucumí",
           "teamId": "juventus",
           "ownGoal": false
         }
@@ -353,23 +389,29 @@
     },
     "espn-401915583": {
       "kickoffUtc": "2026-09-17T19:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-245916",
           "scorerName": "Justin Kluivert",
+          "assistId": "espn-305684",
+          "assistName": "Adrien Truffert",
           "teamId": "afc-bournemouth",
           "ownGoal": false
         },
         {
           "scorerId": "espn-357719",
           "scorerName": "Rayan",
+          "assistId": "espn-314790",
+          "assistName": "Alex Scott",
           "teamId": "afc-bournemouth",
           "ownGoal": false
         },
         {
           "scorerId": "espn-265993",
           "scorerName": "Sergio Gómez",
+          "assistId": "espn-396607",
+          "assistName": "Luken Beitia",
           "teamId": "real-sociedad",
           "ownGoal": false
         }
@@ -377,35 +419,45 @@
     },
     "espn-401915591": {
       "kickoffUtc": "2026-09-17T19:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-384290",
           "scorerName": "Ilhan Fakili",
+          "assistId": "espn-319985",
+          "assistName": "Junior Olaitan",
           "teamId": "besiktas",
           "ownGoal": false
         },
         {
           "scorerId": "espn-384005",
           "scorerName": "Keyliane Abdallah",
+          "assistId": "espn-277525",
+          "assistName": "Himad Abdelli",
           "teamId": "marseille",
           "ownGoal": false
         },
         {
           "scorerId": "espn-217476",
           "scorerName": "Václav Cerný",
+          "assistId": "espn-272700",
+          "assistName": "Orkun Kökçü",
           "teamId": "besiktas",
           "ownGoal": false
         },
         {
           "scorerId": "espn-216420",
           "scorerName": "Amir Murillo",
+          "assistId": "espn-272700",
+          "assistName": "Orkun Kökçü",
           "teamId": "besiktas",
           "ownGoal": false
         },
         {
           "scorerId": "espn-318534",
           "scorerName": "Ernest Poku",
+          "assistId": "espn-319985",
+          "assistName": "Junior Olaitan",
           "teamId": "besiktas",
           "ownGoal": false
         }
@@ -413,7 +465,7 @@
     },
     "espn-401915566": {
       "kickoffUtc": "2026-10-15T16:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-192060",
@@ -424,18 +476,24 @@
         {
           "scorerId": "espn-333310",
           "scorerName": "Ernest Nuamah",
+          "assistId": "espn-265953",
+          "assistName": "Keito Nakamura",
           "teamId": "lyon",
           "ownGoal": false
         },
         {
           "scorerId": "espn-297370",
           "scorerName": "Yéremy Pino",
+          "assistId": "espn-333419",
+          "assistName": "Adam Wharton",
           "teamId": "crystal-palace",
           "ownGoal": false
         },
         {
           "scorerId": "espn-305545",
           "scorerName": "Pavel Sulc",
+          "assistId": "espn-265953",
+          "assistName": "Keito Nakamura",
           "teamId": "lyon",
           "ownGoal": false
         },
@@ -449,17 +507,21 @@
     },
     "espn-401915567": {
       "kickoffUtc": "2026-10-15T16:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-328393",
           "scorerName": "Josimar Alcócer",
+          "assistId": "espn-312933",
+          "assistName": "Jonatan Brunes",
           "teamId": "sparta-prague",
           "ownGoal": false
         },
         {
           "scorerId": "espn-221124",
           "scorerName": "Thomas Lehne Olsen",
+          "assistId": "espn-312881",
+          "assistName": "Gustav Nordh",
           "teamId": "lillestrom",
           "ownGoal": false
         }
@@ -467,23 +529,29 @@
     },
     "espn-401915568": {
       "kickoffUtc": "2026-10-15T16:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-359754",
           "scorerName": "Alphadjo Cissè",
+          "assistId": "espn-322771",
+          "assistName": "Omari Hutchinson",
           "teamId": "ac-milan",
           "ownGoal": false
         },
         {
           "scorerId": "espn-359754",
           "scorerName": "Alphadjo Cissè",
+          "assistId": "espn-345637",
+          "assistName": "Davide Bartesaghi",
           "teamId": "ac-milan",
           "ownGoal": false
         },
         {
           "scorerId": "espn-359754",
           "scorerName": "Alphadjo Cissè",
+          "assistId": "espn-176203",
+          "assistName": "Adrien Rabiot",
           "teamId": "ac-milan",
           "ownGoal": false
         },
@@ -497,17 +565,21 @@
     },
     "espn-401915573": {
       "kickoffUtc": "2026-10-15T16:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-269610",
           "scorerName": "Peer Koopmeiners",
+          "assistId": "espn-344870",
+          "assistName": "Valdemar Byskov",
           "teamId": "az-alkmaar",
           "ownGoal": false
         },
         {
           "scorerId": "espn-324191",
           "scorerName": "Forson Amankwah",
+          "assistId": "espn-365734",
+          "assistName": "Zahi Ahmed",
           "teamId": "hapoel-be-er",
           "ownGoal": false
         },
@@ -521,7 +593,7 @@
     },
     "espn-401915574": {
       "kickoffUtc": "2026-10-15T16:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-297371",
@@ -539,23 +611,29 @@
     },
     "espn-401915575": {
       "kickoffUtc": "2026-10-15T16:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-321364",
           "scorerName": "Volnei Feltes",
+          "assistId": "espn-198154",
+          "assistName": "Amine Oudrhiri",
           "teamId": "torreense",
           "ownGoal": false
         },
         {
           "scorerId": "espn-410687",
           "scorerName": "Jules Ahoka",
+          "assistId": "espn-214188",
+          "assistName": "Nordi Mukiele",
           "teamId": "sunderland",
           "ownGoal": false
         },
         {
           "scorerId": "espn-340240",
           "scorerName": "Noah Sadiki",
+          "assistId": "espn-149981",
+          "assistName": "Granit Xhaka",
           "teamId": "sunderland",
           "ownGoal": false
         }
@@ -563,7 +641,7 @@
     },
     "espn-401915576": {
       "kickoffUtc": "2026-10-15T16:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-212330",
@@ -586,6 +664,8 @@
         {
           "scorerId": "espn-361212",
           "scorerName": "Ibrahim Maza",
+          "assistId": "espn-361258",
+          "assistName": "Afonso Moreira",
           "teamId": "bayer-leverkusen",
           "ownGoal": false
         }
@@ -593,23 +673,29 @@
     },
     "espn-401915577": {
       "kickoffUtc": "2026-10-15T16:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-366131",
           "scorerName": "Jaden Montnor",
+          "assistId": "espn-199675",
+          "assistName": "Ewandro",
           "teamId": "omonia-nicosia",
           "ownGoal": false
         },
         {
           "scorerId": "espn-162424",
           "scorerName": "Muamer Tankovic",
+          "assistId": "espn-241032",
+          "assistName": "Jean-Kévin Duverne",
           "teamId": "omonia-nicosia",
           "ownGoal": false
         },
         {
           "scorerId": "espn-274954",
           "scorerName": "Senou Coulibaly",
+          "assistId": "espn-235500",
+          "assistName": "Mihlali Mayambela",
           "teamId": "omonia-nicosia",
           "ownGoal": false
         }
@@ -617,7 +703,7 @@
     },
     "espn-401915549": {
       "kickoffUtc": "2026-10-15T19:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-306647",
@@ -629,11 +715,13 @@
     },
     "espn-401915550": {
       "kickoffUtc": "2026-10-15T19:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-290539",
           "scorerName": "Santiago Hezze",
+          "assistId": "espn-275935",
+          "assistName": "Chiquinho",
           "teamId": "olympiacos",
           "ownGoal": false
         }
@@ -641,11 +729,13 @@
     },
     "espn-401915560": {
       "kickoffUtc": "2026-10-15T19:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-188391",
           "scorerName": "Hugo Álvarez",
+          "assistId": "espn-322652",
+          "assistName": "Williot Swedberg",
           "teamId": "celta-vigo",
           "ownGoal": false
         },
@@ -658,6 +748,8 @@
         {
           "scorerId": "espn-252971",
           "scorerName": "Randal Kolo Muani",
+          "assistId": "espn-308029",
+          "assistName": "Andrea Cambiaso",
           "teamId": "juventus",
           "ownGoal": false
         }
@@ -665,11 +757,13 @@
     },
     "espn-401915561": {
       "kickoffUtc": "2026-10-15T19:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-299919",
           "scorerName": "Zidane Banjaqui",
+          "assistId": "espn-260550",
+          "assistName": "Maxence Carlier",
           "teamId": "ararat-armenia",
           "ownGoal": false
         },
@@ -682,12 +776,16 @@
         {
           "scorerId": "espn-323813",
           "scorerName": "Rodrigo Conceição",
+          "assistId": "espn-303934",
+          "assistName": "Anders Klynge",
           "teamId": "jagiellonia-bialystok",
           "ownGoal": false
         },
         {
           "scorerId": "espn-345447",
           "scorerName": "Ousmane Sow",
+          "assistId": "espn-207720",
+          "assistName": "Jesus Imaz",
           "teamId": "jagiellonia-bialystok",
           "ownGoal": false
         }
@@ -695,7 +793,7 @@
     },
     "espn-401915562": {
       "kickoffUtc": "2026-10-15T19:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-285629",
@@ -706,24 +804,32 @@
         {
           "scorerId": "espn-265944",
           "scorerName": "Alexander Bah",
+          "assistId": "espn-339191",
+          "assistName": "Gianluca Prestianni",
           "teamId": "sl-benfica",
           "ownGoal": false
         },
         {
           "scorerId": "espn-285629",
           "scorerName": "Jhon Durán",
+          "assistId": "espn-339191",
+          "assistName": "Gianluca Prestianni",
           "teamId": "sl-benfica",
           "ownGoal": false
         },
         {
           "scorerId": "espn-367591",
           "scorerName": "Camilo Durán",
+          "assistId": "espn-276440",
+          "assistName": "Haissem Hassan",
           "teamId": "celtic",
           "ownGoal": false
         },
         {
           "scorerId": "espn-220819",
           "scorerName": "Vangelis Pavlidis",
+          "assistId": "espn-329691",
+          "assistName": "Tomás Araújo",
           "teamId": "sl-benfica",
           "ownGoal": false
         }
@@ -731,35 +837,45 @@
     },
     "espn-401915563": {
       "kickoffUtc": "2026-10-15T19:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-216420",
           "scorerName": "Amir Murillo",
+          "assistId": "espn-302434",
+          "assistName": "Oh Hyeon-Gyu",
           "teamId": "besiktas",
           "ownGoal": false
         },
         {
           "scorerId": "espn-331057",
           "scorerName": "Fisnik Asllani",
+          "assistId": "espn-303792",
+          "assistName": "Tim Lemperle",
           "teamId": "tsg-hoffenheim",
           "ownGoal": false
         },
         {
           "scorerId": "espn-302434",
           "scorerName": "Oh Hyeon-Gyu",
+          "assistId": "espn-319985",
+          "assistName": "Junior Olaitan",
           "teamId": "besiktas",
           "ownGoal": false
         },
         {
           "scorerId": "espn-302434",
           "scorerName": "Oh Hyeon-Gyu",
+          "assistId": "espn-384290",
+          "assistName": "Ilhan Fakili",
           "teamId": "besiktas",
           "ownGoal": false
         },
         {
           "scorerId": "espn-238025",
           "scorerName": "Koki Machida",
+          "assistId": "espn-191209",
+          "assistName": "Vladimír Coufal",
           "teamId": "tsg-hoffenheim",
           "ownGoal": false
         }
@@ -767,11 +883,13 @@
     },
     "espn-401915564": {
       "kickoffUtc": "2026-10-15T19:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-253991",
           "scorerName": "Kristoffer Zachariassen",
+          "assistId": "espn-238991",
+          "assistName": "Veljko Birmancevic",
           "teamId": "ferencvaros",
           "ownGoal": false
         },
@@ -791,11 +909,13 @@
     },
     "espn-401915565": {
       "kickoffUtc": "2026-10-15T19:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-287830",
           "scorerName": "Reinaldo",
+          "assistId": "espn-326583",
+          "assistName": "Svetoslav Vutsov",
           "teamId": "levski-sofia",
           "ownGoal": false
         },
@@ -809,11 +929,13 @@
     },
     "espn-401915571": {
       "kickoffUtc": "2026-10-15T19:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-102368",
           "scorerName": "Evanilson",
+          "assistId": "espn-122268",
+          "assistName": "Adam Smith",
           "teamId": "afc-bournemouth",
           "ownGoal": false
         },
@@ -833,11 +955,13 @@
     },
     "espn-401915572": {
       "kickoffUtc": "2026-10-15T19:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-183154",
           "scorerName": "Taxiarchis Fountas",
+          "assistId": "espn-312967",
+          "assistName": "Nicolaos Athanasiou",
           "teamId": "ofi-crete",
           "ownGoal": false
         },
@@ -857,7 +981,7 @@
     },
     "espn-401915545": {
       "kickoffUtc": "2026-10-22T16:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-344857",
@@ -868,6 +992,8 @@
         {
           "scorerId": "espn-330077",
           "scorerName": "Guilherme Smith",
+          "assistId": "espn-361211",
+          "assistName": "Relebohile Mofokeng",
           "teamId": "union-st-gilloise",
           "ownGoal": false
         },
@@ -880,6 +1006,8 @@
         {
           "scorerId": "espn-330077",
           "scorerName": "Guilherme Smith",
+          "assistId": "espn-363067",
+          "assistName": "Denzel De Roeve",
           "teamId": "union-st-gilloise",
           "ownGoal": false
         }
@@ -887,11 +1015,13 @@
     },
     "espn-401915546": {
       "kickoffUtc": "2026-10-22T16:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-387460",
           "scorerName": "Tymur Tutierov",
+          "assistId": "espn-318090",
+          "assistName": "Nilson Angulo",
           "teamId": "sunderland",
           "ownGoal": false
         },
@@ -905,17 +1035,21 @@
     },
     "espn-401915547": {
       "kickoffUtc": "2026-10-22T16:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-271873",
           "scorerName": "Zeki Çelik",
+          "assistId": "espn-298349",
+          "assistName": "Nick Woltemade",
           "teamId": "juventus",
           "ownGoal": false
         },
         {
           "scorerId": "espn-257489",
           "scorerName": "Mousa Al-Tamari",
+          "assistId": "espn-250758",
+          "assistName": "Bryan Reynolds",
           "teamId": "stade-rennais",
           "ownGoal": false
         },
@@ -935,7 +1069,7 @@
     },
     "espn-401915548": {
       "kickoffUtc": "2026-10-22T16:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-344870",
@@ -946,18 +1080,24 @@
         {
           "scorerId": "espn-338959",
           "scorerName": "Weslley Patati",
+          "assistId": "espn-333892",
+          "assistName": "Seiya Maikuma",
           "teamId": "az-alkmaar",
           "ownGoal": false
         },
         {
           "scorerId": "espn-338959",
           "scorerName": "Weslley Patati",
+          "assistId": "espn-338775",
+          "assistName": "Ro-Zangelo Daal",
           "teamId": "az-alkmaar",
           "ownGoal": false
         },
         {
           "scorerId": "espn-332465",
           "scorerName": "Mexx Meerdink",
+          "assistId": "espn-338959",
+          "assistName": "Weslley Patati",
           "teamId": "az-alkmaar",
           "ownGoal": false
         }
@@ -965,17 +1105,21 @@
     },
     "espn-401915556": {
       "kickoffUtc": "2026-10-22T16:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-372851",
           "scorerName": "Clement Bischoff",
+          "assistId": "espn-340685",
+          "assistName": "Noé Lebreton",
           "teamId": "nec-nijmegen",
           "ownGoal": false
         },
         {
           "scorerId": "espn-306647",
           "scorerName": "Dion Drena Beljo",
+          "assistId": "espn-384415",
+          "assistName": "Matteo Vinlöf",
           "teamId": "dinamo-zagreb",
           "ownGoal": false
         },
@@ -988,12 +1132,16 @@
         {
           "scorerId": "espn-122954",
           "scorerName": "Bryan Linssen",
+          "assistId": "espn-372851",
+          "assistName": "Clement Bischoff",
           "teamId": "nec-nijmegen",
           "ownGoal": false
         },
         {
           "scorerId": "espn-122954",
           "scorerName": "Bryan Linssen",
+          "assistId": "espn-276579",
+          "assistName": "Darko Nejasmic",
           "teamId": "nec-nijmegen",
           "ownGoal": false
         },
@@ -1007,11 +1155,13 @@
     },
     "espn-401915557": {
       "kickoffUtc": "2026-10-22T16:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-329483",
           "scorerName": "Oumar Diakité",
+          "assistId": "espn-411273",
+          "assistName": "Luca Weinhandl",
           "teamId": "sk-sturm-graz",
           "ownGoal": false
         }
@@ -1019,7 +1169,7 @@
     },
     "espn-401915558": {
       "kickoffUtc": "2026-10-22T16:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-322421",
@@ -1030,12 +1180,16 @@
         {
           "scorerId": "espn-359742",
           "scorerName": "Manuel Pozo",
+          "assistId": "espn-266780",
+          "assistName": "Javier Vazquez",
           "teamId": "torreense",
           "ownGoal": false
         },
         {
           "scorerId": "espn-266937",
           "scorerName": "Mariano Gómez",
+          "assistId": "espn-238991",
+          "assistName": "Veljko Birmancevic",
           "teamId": "ferencvaros",
           "ownGoal": false
         },
@@ -1048,6 +1202,8 @@
         {
           "scorerId": "espn-345485",
           "scorerName": "Krisztián Lisztes",
+          "assistId": "espn-301093",
+          "assistName": "Lenny Joseph",
           "teamId": "ferencvaros",
           "ownGoal": false
         }
@@ -1055,7 +1211,7 @@
     },
     "espn-401915559": {
       "kickoffUtc": "2026-10-22T16:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-174617",
@@ -1066,6 +1222,8 @@
         {
           "scorerId": "espn-174617",
           "scorerName": "Jonas Hofmann",
+          "assistId": "espn-301416",
+          "assistName": "Malik Tillman",
           "teamId": "bayer-leverkusen",
           "ownGoal": false
         }
@@ -1097,29 +1255,37 @@
     },
     "espn-401915540": {
       "kickoffUtc": "2026-10-22T19:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-265993",
           "scorerName": "Sergio Gómez",
+          "assistId": "espn-229018",
+          "assistName": "Mikel Oyarzabal",
           "teamId": "real-sociedad",
           "ownGoal": false
         },
         {
           "scorerId": "espn-265993",
           "scorerName": "Sergio Gómez",
+          "assistId": "espn-229018",
+          "assistName": "Mikel Oyarzabal",
           "teamId": "real-sociedad",
           "ownGoal": false
         },
         {
           "scorerId": "espn-306263",
           "scorerName": "Luka Sucic",
+          "assistId": "espn-229018",
+          "assistName": "Mikel Oyarzabal",
           "teamId": "real-sociedad",
           "ownGoal": false
         },
         {
           "scorerId": "espn-341367",
           "scorerName": "Orri Óskarsson",
+          "assistId": "espn-213141",
+          "assistName": "Gonçalo Guedes",
           "teamId": "real-sociedad",
           "ownGoal": false
         },
@@ -1132,6 +1298,8 @@
         {
           "scorerId": "espn-307487",
           "scorerName": "Arsen Zakharyan",
+          "assistId": "espn-297371",
+          "assistName": "Beñat Turrientes",
           "teamId": "real-sociedad",
           "ownGoal": false
         }
@@ -1169,7 +1337,7 @@
     },
     "espn-401915542": {
       "kickoffUtc": "2026-10-22T19:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-369978",
@@ -1180,12 +1348,16 @@
         {
           "scorerId": "espn-319271",
           "scorerName": "Marten Winkler",
+          "assistId": "espn-287172",
+          "assistName": "Enric Llansana",
           "teamId": "anderlecht",
           "ownGoal": false
         },
         {
           "scorerId": "espn-410536",
           "scorerName": "Jayden Onia-Seke",
+          "assistId": "espn-287172",
+          "assistName": "Enric Llansana",
           "teamId": "anderlecht",
           "ownGoal": false
         }
@@ -1253,7 +1425,7 @@
     },
     "espn-401915552": {
       "kickoffUtc": "2026-10-22T19:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-245916",
@@ -1277,17 +1449,21 @@
     },
     "espn-401915553": {
       "kickoffUtc": "2026-10-22T19:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-187638",
           "scorerName": "Wilfred Ndidi",
+          "assistId": "espn-225563",
+          "assistName": "Salih Özcan",
           "teamId": "besiktas",
           "ownGoal": false
         },
         {
           "scorerId": "espn-297370",
           "scorerName": "Yéremy Pino",
+          "assistId": "espn-332648",
+          "assistName": "Anan Khalaili",
           "teamId": "crystal-palace",
           "ownGoal": false
         },
@@ -1319,7 +1495,7 @@
     },
     "espn-401915555": {
       "kickoffUtc": "2026-10-22T19:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-367926",
@@ -1330,6 +1506,8 @@
         {
           "scorerId": "espn-376147",
           "scorerName": "Javi Rodríguez",
+          "assistId": "espn-188391",
+          "assistName": "Hugo Álvarez",
           "teamId": "celta-vigo",
           "ownGoal": false
         },
