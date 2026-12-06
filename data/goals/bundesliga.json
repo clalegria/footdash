@@ -3,11 +3,13 @@
   "matches": {
     "espn-401884817": {
       "kickoffUtc": "2026-08-28T18:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-222793",
           "scorerName": "Dayot Upamecano",
+          "assistId": "espn-190161",
+          "assistName": "Joshua Kimmich",
           "teamId": "bayern-munich",
           "ownGoal": false
         },
@@ -20,6 +22,8 @@
         {
           "scorerId": "espn-286831",
           "scorerName": "Michael Olise",
+          "assistId": "espn-190161",
+          "assistName": "Joshua Kimmich",
           "teamId": "bayern-munich",
           "ownGoal": false
         },
@@ -32,12 +36,16 @@
         {
           "scorerId": "espn-359370",
           "scorerName": "Aleksandar Pavlovic",
+          "assistId": "espn-304572",
+          "assistName": "Ismael Saibari",
           "teamId": "bayern-munich",
           "ownGoal": false
         },
         {
           "scorerId": "espn-257390",
           "scorerName": "Luis Díaz",
+          "assistId": "espn-304572",
+          "assistName": "Ismael Saibari",
           "teamId": "bayern-munich",
           "ownGoal": false
         }
@@ -45,11 +53,13 @@
     },
     "espn-401884809": {
       "kickoffUtc": "2026-08-29T13:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-310692",
           "scorerName": "Lukas Petkov",
+          "assistId": "espn-379180",
+          "assistName": "Francis-Ikechukwu Onyeka",
           "teamId": "sv-elversberg",
           "ownGoal": false
         },
@@ -62,12 +72,16 @@
         {
           "scorerId": "espn-398004",
           "scorerName": "David Mokwa",
+          "assistId": "espn-310692",
+          "assistName": "Lukas Petkov",
           "teamId": "sv-elversberg",
           "ownGoal": false
         },
         {
           "scorerId": "espn-212330",
           "scorerName": "Patrik Schick",
+          "assistId": "espn-361212",
+          "assistName": "Ibrahim Maza",
           "teamId": "bayer-leverkusen",
           "ownGoal": false
         },
@@ -81,11 +95,13 @@
     },
     "espn-401884810": {
       "kickoffUtc": "2026-08-29T13:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-338854",
           "scorerName": "Adam Daghim",
+          "assistId": "espn-336355",
+          "assistName": "Bambasé Conté",
           "teamId": "tsg-hoffenheim",
           "ownGoal": false
         },
@@ -98,12 +114,16 @@
         {
           "scorerId": "espn-266565",
           "scorerName": "Ozan Kabak",
+          "assistId": "espn-191209",
+          "assistName": "Vladimír Coufal",
           "teamId": "tsg-hoffenheim",
           "ownGoal": false
         },
         {
           "scorerId": "espn-266280",
           "scorerName": "Thijs Dallinga",
+          "assistId": "espn-231173",
+          "assistName": "Linton Maina",
           "teamId": "fc-cologne",
           "ownGoal": false
         },
@@ -117,11 +137,13 @@
     },
     "espn-401884811": {
       "kickoffUtc": "2026-08-29T13:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-242439",
           "scorerName": "Emmanuel Latte Lath",
+          "assistId": "espn-222567",
+          "assistName": "Josip Juranovic",
           "teamId": "1-fc-union-berlin",
           "ownGoal": false
         },
@@ -140,18 +162,24 @@
         {
           "scorerId": "espn-359793",
           "scorerName": "Younes Ebnoutalib",
+          "assistId": "espn-372788",
+          "assistName": "Elias Baum",
           "teamId": "eintracht-frankfurt",
           "ownGoal": false
         },
         {
           "scorerId": "espn-330455",
           "scorerName": "Leopold Querfeld",
+          "assistId": "espn-222567",
+          "assistName": "Josip Juranovic",
           "teamId": "1-fc-union-berlin",
           "ownGoal": false
         },
         {
           "scorerId": "espn-220796",
           "scorerName": "Tim Skarke",
+          "assistId": "espn-330455",
+          "assistName": "Leopold Querfeld",
           "teamId": "1-fc-union-berlin",
           "ownGoal": false
         }
@@ -164,23 +192,29 @@
     },
     "espn-401884815": {
       "kickoffUtc": "2026-08-29T13:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-258963",
           "scorerName": "Ridle Baku",
+          "assistId": "espn-366911",
+          "assistName": "Tidiam Gomis",
           "teamId": "rb-leipzig",
           "ownGoal": false
         },
         {
           "scorerId": "espn-319368",
           "scorerName": "Antonio Nusa",
+          "assistId": "espn-366911",
+          "assistName": "Tidiam Gomis",
           "teamId": "rb-leipzig",
           "ownGoal": false
         },
         {
           "scorerId": "espn-307364",
           "scorerName": "Rocco Reitz",
+          "assistId": "espn-222176",
+          "assistName": "Christopher Nkunku",
           "teamId": "rb-leipzig",
           "ownGoal": false
         }
@@ -188,11 +222,13 @@
     },
     "espn-401884816": {
       "kickoffUtc": "2026-08-29T16:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-186381",
           "scorerName": "Serhou Guirassy",
+          "assistId": "espn-357801",
+          "assistName": "Konstantinos Karetsas",
           "teamId": "borussia-dortmund",
           "ownGoal": false
         },
@@ -206,17 +242,21 @@
     },
     "espn-401884814": {
       "kickoffUtc": "2026-08-30T13:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-303031",
           "scorerName": "Yuito Suzuki",
+          "assistId": "espn-231190",
+          "assistName": "Niklas Beste",
           "teamId": "sc-freiburg",
           "ownGoal": false
         },
         {
           "scorerId": "espn-310883",
           "scorerName": "Igor Matanovic",
+          "assistId": "espn-170209",
+          "assistName": "Matthias Ginter",
           "teamId": "sc-freiburg",
           "ownGoal": false
         },
@@ -229,12 +269,16 @@
         {
           "scorerId": "espn-303031",
           "scorerName": "Yuito Suzuki",
+          "assistId": "espn-310883",
+          "assistName": "Igor Matanovic",
           "teamId": "sc-freiburg",
           "ownGoal": false
         },
         {
           "scorerId": "espn-399747",
           "scorerName": "Dariusz Stalmach",
+          "assistId": "espn-305853",
+          "assistName": "Marco Grüll",
           "teamId": "werder-bremen",
           "ownGoal": false
         }
@@ -242,23 +286,29 @@
     },
     "espn-401884813": {
       "kickoffUtc": "2026-08-30T15:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-146804",
           "scorerName": "Michael Gregoritsch",
+          "assistId": "espn-333837",
+          "assistName": "Anton Kade",
           "teamId": "fc-augsburg",
           "ownGoal": false
         },
         {
           "scorerId": "espn-333837",
           "scorerName": "Anton Kade",
+          "assistId": "espn-308908",
+          "assistName": "Fabian Rieder",
           "teamId": "fc-augsburg",
           "ownGoal": false
         },
         {
           "scorerId": "espn-332689",
           "scorerName": "Rodrigo Ribeiro",
+          "assistId": "espn-302793",
+          "assistName": "Seol Young-Woo",
           "teamId": "fc-augsburg",
           "ownGoal": false
         }
@@ -266,23 +316,29 @@
     },
     "espn-401884808": {
       "kickoffUtc": "2026-09-04T18:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-336595",
           "scorerName": "Bilal El Khannouss",
+          "assistId": "espn-266839",
+          "assistName": "Josha Vagnoman",
           "teamId": "vfb-stuttgart",
           "ownGoal": false
         },
         {
           "scorerId": "espn-218714",
           "scorerName": "Grischa Prömel",
+          "assistId": "espn-216225",
+          "assistName": "Maximilian Mittelstädt",
           "teamId": "vfb-stuttgart",
           "ownGoal": false
         },
         {
           "scorerId": "espn-269136",
           "scorerName": "Ermedin Demirovic",
+          "assistId": "espn-372026",
+          "assistName": "Finn Jeltsch",
           "teamId": "vfb-stuttgart",
           "ownGoal": false
         },
@@ -302,7 +358,7 @@
     },
     "espn-401884800": {
       "kickoffUtc": "2026-09-05T13:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-214203",
@@ -314,17 +370,21 @@
     },
     "espn-401884802": {
       "kickoffUtc": "2026-09-05T13:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-312112",
           "scorerName": "Eren Dinkci",
+          "assistId": "espn-371689",
+          "assistName": "Chuki",
           "teamId": "werder-bremen",
           "ownGoal": false
         },
         {
           "scorerId": "espn-170257",
           "scorerName": "Niclas Füllkrug",
+          "assistId": "espn-305853",
+          "assistName": "Marco Grüll",
           "teamId": "werder-bremen",
           "ownGoal": false
         },
@@ -337,6 +397,8 @@
         {
           "scorerId": "espn-258963",
           "scorerName": "Ridle Baku",
+          "assistId": "espn-372232",
+          "assistName": "Andrija Maksimovic",
           "teamId": "rb-leipzig",
           "ownGoal": false
         }
@@ -344,7 +406,7 @@
     },
     "espn-401884804": {
       "kickoffUtc": "2026-09-05T13:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-330239",
@@ -355,18 +417,24 @@
         {
           "scorerId": "espn-398004",
           "scorerName": "David Mokwa",
+          "assistId": "espn-341826",
+          "assistName": "Lukas Finn Pinckert",
           "teamId": "sv-elversberg",
           "ownGoal": false
         },
         {
           "scorerId": "espn-330239",
           "scorerName": "Hugo Bolin",
+          "assistId": "espn-196029",
+          "assistName": "Franck Honorat",
           "teamId": "borussia-monchengladbach",
           "ownGoal": false
         },
         {
           "scorerId": "espn-272135",
           "scorerName": "Joe Scally",
+          "assistId": "espn-196029",
+          "assistName": "Franck Honorat",
           "teamId": "borussia-monchengladbach",
           "ownGoal": false
         },
@@ -385,6 +453,8 @@
         {
           "scorerId": "espn-358496",
           "scorerName": "Maurice Krattenmacher",
+          "assistId": "espn-306991",
+          "assistName": "Noel Futkeu",
           "teamId": "sv-elversberg",
           "ownGoal": false
         }
@@ -392,29 +462,37 @@
     },
     "espn-401884806": {
       "kickoffUtc": "2026-09-05T13:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-364080",
           "scorerName": "Ezequiel Fernández",
+          "assistId": "espn-290044",
+          "assistName": "Miguel Gutiérrez",
           "teamId": "bayer-leverkusen",
           "ownGoal": false
         },
         {
           "scorerId": "espn-249663",
           "scorerName": "Facundo Medina",
+          "assistId": "espn-290044",
+          "assistName": "Miguel Gutiérrez",
           "teamId": "bayer-leverkusen",
           "ownGoal": false
         },
         {
           "scorerId": "espn-212330",
           "scorerName": "Patrik Schick",
+          "assistId": "espn-298524",
+          "assistName": "Jarell Quansah",
           "teamId": "bayer-leverkusen",
           "ownGoal": false
         },
         {
           "scorerId": "espn-361212",
           "scorerName": "Ibrahim Maza",
+          "assistId": "espn-212330",
+          "assistName": "Patrik Schick",
           "teamId": "bayer-leverkusen",
           "ownGoal": false
         }
@@ -422,29 +500,37 @@
     },
     "espn-401884807": {
       "kickoffUtc": "2026-09-05T13:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-362590",
           "scorerName": "Leon Avdullahu",
+          "assistId": "espn-191209",
+          "assistName": "Vladimír Coufal",
           "teamId": "tsg-hoffenheim",
           "ownGoal": false
         },
         {
           "scorerId": "espn-303792",
           "scorerName": "Tim Lemperle",
+          "assistId": "espn-338854",
+          "assistName": "Adam Daghim",
           "teamId": "tsg-hoffenheim",
           "ownGoal": false
         },
         {
           "scorerId": "espn-186381",
           "scorerName": "Serhou Guirassy",
+          "assistId": "espn-220714",
+          "assistName": "Waldemar Anton",
           "teamId": "borussia-dortmund",
           "ownGoal": false
         },
         {
           "scorerId": "espn-291629",
           "scorerName": "Fábio Silva",
+          "assistId": "espn-186381",
+          "assistName": "Serhou Guirassy",
           "teamId": "borussia-dortmund",
           "ownGoal": false
         },
@@ -463,35 +549,45 @@
     },
     "espn-401884803": {
       "kickoffUtc": "2026-09-06T13:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-195027",
           "scorerName": "Sheraldo Becker",
+          "assistId": "espn-357030",
+          "assistName": "Kaishu Sano",
           "teamId": "mainz",
           "ownGoal": false
         },
         {
           "scorerId": "espn-239574",
           "scorerName": "Phillipp Mwene",
+          "assistId": "espn-195027",
+          "assistName": "Sheraldo Becker",
           "teamId": "mainz",
           "ownGoal": false
         },
         {
           "scorerId": "espn-234376",
           "scorerName": "Phillip Tietz",
+          "assistId": "espn-195027",
+          "assistName": "Sheraldo Becker",
           "teamId": "mainz",
           "ownGoal": false
         },
         {
           "scorerId": "espn-234376",
           "scorerName": "Phillip Tietz",
+          "assistId": "espn-134103",
+          "assistName": "Lee Jae-Sung",
           "teamId": "mainz",
           "ownGoal": false
         },
         {
           "scorerId": "espn-300961",
           "scorerName": "Ransford-Yeboah Königsdörffer",
+          "assistId": "espn-239574",
+          "assistName": "Phillipp Mwene",
           "teamId": "mainz",
           "ownGoal": false
         }
@@ -499,11 +595,13 @@
     },
     "espn-401884805": {
       "kickoffUtc": "2026-09-06T15:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-274887",
           "scorerName": "Jonathan Burkardt",
+          "assistId": "espn-359793",
+          "assistName": "Younes Ebnoutalib",
           "teamId": "eintracht-frankfurt",
           "ownGoal": false
         },
@@ -522,6 +620,8 @@
         {
           "scorerId": "espn-228503",
           "scorerName": "Alexis Claude-Maurice",
+          "assistId": "espn-282885",
+          "assistName": "Han-Noah Massengo",
           "teamId": "fc-augsburg",
           "ownGoal": false
         },
@@ -535,7 +635,7 @@
     },
     "espn-401884793": {
       "kickoffUtc": "2026-09-11T18:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-198087",
@@ -546,18 +646,24 @@
         {
           "scorerId": "espn-290166",
           "scorerName": "Adil Aouchiche",
+          "assistId": "espn-305957",
+          "assistName": "Junior Adamu",
           "teamId": "schalke-04",
           "ownGoal": false
         },
         {
           "scorerId": "espn-220796",
           "scorerName": "Tim Skarke",
+          "assistId": "espn-324269",
+          "assistName": "Tom Rothe",
           "teamId": "1-fc-union-berlin",
           "ownGoal": false
         },
         {
           "scorerId": "espn-231674",
           "scorerName": "Maximilian Wöber",
+          "assistId": "espn-237224",
+          "assistName": "Hwang Hee-Chan",
           "teamId": "schalke-04",
           "ownGoal": false
         }
@@ -565,29 +671,37 @@
     },
     "espn-401884794": {
       "kickoffUtc": "2026-09-12T13:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-355369",
           "scorerName": "Can Uzun",
+          "assistId": "espn-274887",
+          "assistName": "Jonathan Burkardt",
           "teamId": "eintracht-frankfurt",
           "ownGoal": false
         },
         {
           "scorerId": "espn-274887",
           "scorerName": "Jonathan Burkardt",
+          "assistId": "espn-406374",
+          "assistName": "Jeremiaha Maluze",
           "teamId": "eintracht-frankfurt",
           "ownGoal": false
         },
         {
           "scorerId": "espn-355369",
           "scorerName": "Can Uzun",
+          "assistId": "espn-143020",
+          "assistName": "Mario Götze",
           "teamId": "eintracht-frankfurt",
           "ownGoal": false
         },
         {
           "scorerId": "espn-234376",
           "scorerName": "Phillip Tietz",
+          "assistId": "espn-342667",
+          "assistName": "Otto Ruoppi",
           "teamId": "mainz",
           "ownGoal": false
         }
@@ -595,29 +709,37 @@
     },
     "espn-401884795": {
       "kickoffUtc": "2026-09-12T13:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-398709",
           "scorerName": "Christian Kofane",
+          "assistId": "espn-257287",
+          "assistName": "Edmond Tapsoba",
           "teamId": "bayer-leverkusen",
           "ownGoal": false
         },
         {
           "scorerId": "espn-146804",
           "scorerName": "Michael Gregoritsch",
+          "assistId": "espn-399214",
+          "assistName": "Hennes Behrens",
           "teamId": "fc-augsburg",
           "ownGoal": false
         },
         {
           "scorerId": "espn-146804",
           "scorerName": "Michael Gregoritsch",
+          "assistId": "espn-308908",
+          "assistName": "Fabian Rieder",
           "teamId": "fc-augsburg",
           "ownGoal": false
         },
         {
           "scorerId": "espn-212330",
           "scorerName": "Patrik Schick",
+          "assistId": "espn-301416",
+          "assistName": "Malik Tillman",
           "teamId": "bayer-leverkusen",
           "ownGoal": false
         }
@@ -625,29 +747,37 @@
     },
     "espn-401884796": {
       "kickoffUtc": "2026-09-12T13:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-337079",
           "scorerName": "Yannick Engelhardt",
+          "assistId": "espn-346619",
+          "assistName": "Derry Scherhant",
           "teamId": "sc-freiburg",
           "ownGoal": false
         },
         {
           "scorerId": "espn-310883",
           "scorerName": "Igor Matanovic",
+          "assistId": "espn-170209",
+          "assistName": "Matthias Ginter",
           "teamId": "sc-freiburg",
           "ownGoal": false
         },
         {
           "scorerId": "espn-310883",
           "scorerName": "Igor Matanovic",
+          "assistId": "espn-367558",
+          "assistName": "Jordy Makengo",
           "teamId": "sc-freiburg",
           "ownGoal": false
         },
         {
           "scorerId": "espn-337079",
           "scorerName": "Yannick Engelhardt",
+          "assistId": "espn-170209",
+          "assistName": "Matthias Ginter",
           "teamId": "sc-freiburg",
           "ownGoal": false
         },
@@ -661,11 +791,13 @@
     },
     "espn-401884797": {
       "kickoffUtc": "2026-09-12T13:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-292169",
           "scorerName": "Adam Hlozek",
+          "assistId": "espn-336355",
+          "assistName": "Bambasé Conté",
           "teamId": "tsg-hoffenheim",
           "ownGoal": false
         },
@@ -678,6 +810,8 @@
         {
           "scorerId": "espn-292169",
           "scorerName": "Adam Hlozek",
+          "assistId": "espn-338854",
+          "assistName": "Adam Daghim",
           "teamId": "tsg-hoffenheim",
           "ownGoal": false
         }
@@ -685,23 +819,29 @@
     },
     "espn-401884799": {
       "kickoffUtc": "2026-09-12T13:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-291629",
           "scorerName": "Fábio Silva",
+          "assistId": "espn-186381",
+          "assistName": "Serhou Guirassy",
           "teamId": "borussia-dortmund",
           "ownGoal": false
         },
         {
           "scorerId": "espn-281122",
           "scorerName": "Felix Nmecha",
+          "assistId": "espn-290639",
+          "assistName": "Maximilian Beier",
           "teamId": "borussia-dortmund",
           "ownGoal": false
         },
         {
           "scorerId": "espn-281122",
           "scorerName": "Felix Nmecha",
+          "assistId": "espn-173907",
+          "assistName": "Marcel Sabitzer",
           "teamId": "borussia-dortmund",
           "ownGoal": false
         }
@@ -709,11 +849,13 @@
     },
     "espn-401884792": {
       "kickoffUtc": "2026-09-12T16:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-231173",
           "scorerName": "Linton Maina",
+          "assistId": "espn-209595",
+          "assistName": "Ellyes Skhiri",
           "teamId": "fc-cologne",
           "ownGoal": false
         },
@@ -727,11 +869,13 @@
     },
     "espn-401884798": {
       "kickoffUtc": "2026-09-13T13:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-366911",
           "scorerName": "Tidiam Gomis",
+          "assistId": "espn-330233",
+          "assistName": "Ezechiel Banzuzi",
           "teamId": "rb-leipzig",
           "ownGoal": false
         },
@@ -744,12 +888,16 @@
         {
           "scorerId": "espn-162162",
           "scorerName": "Willi Orbán",
+          "assistId": "espn-319368",
+          "assistName": "Antonio Nusa",
           "teamId": "rb-leipzig",
           "ownGoal": false
         },
         {
           "scorerId": "espn-222176",
           "scorerName": "Christopher Nkunku",
+          "assistId": "espn-319368",
+          "assistName": "Antonio Nusa",
           "teamId": "rb-leipzig",
           "ownGoal": false
         },
@@ -763,23 +911,29 @@
     },
     "espn-401884791": {
       "kickoffUtc": "2026-09-13T15:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-402841",
           "scorerName": "Lennart Karl",
+          "assistId": "espn-142200",
+          "assistName": "Harry Kane",
           "teamId": "bayern-munich",
           "ownGoal": false
         },
         {
           "scorerId": "espn-358496",
           "scorerName": "Maurice Krattenmacher",
+          "assistId": "espn-372032",
+          "assistName": "Noah Darvich",
           "teamId": "sv-elversberg",
           "ownGoal": false
         },
         {
           "scorerId": "espn-142200",
           "scorerName": "Harry Kane",
+          "assistId": "espn-359370",
+          "assistName": "Aleksandar Pavlovic",
           "teamId": "bayern-munich",
           "ownGoal": false
         }
@@ -787,11 +941,13 @@
     },
     "espn-401884790": {
       "kickoffUtc": "2026-09-18T18:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-303821",
           "scorerName": "Jamal Musiala",
+          "assistId": "espn-236721",
+          "assistName": "Alphonso Davies",
           "teamId": "bayern-munich",
           "ownGoal": false
         },
@@ -804,30 +960,40 @@
         {
           "scorerId": "espn-286831",
           "scorerName": "Michael Olise",
+          "assistId": "espn-303821",
+          "assistName": "Jamal Musiala",
           "teamId": "bayern-munich",
           "ownGoal": false
         },
         {
           "scorerId": "espn-142200",
           "scorerName": "Harry Kane",
+          "assistId": "espn-286831",
+          "assistName": "Michael Olise",
           "teamId": "bayern-munich",
           "ownGoal": false
         },
         {
           "scorerId": "espn-304572",
           "scorerName": "Ismael Saibari",
+          "assistId": "espn-236721",
+          "assistName": "Alphonso Davies",
           "teamId": "bayern-munich",
           "ownGoal": false
         },
         {
           "scorerId": "espn-286831",
           "scorerName": "Michael Olise",
+          "assistId": "espn-324660",
+          "assistName": "Tom Bischof",
           "teamId": "bayern-munich",
           "ownGoal": false
         },
         {
           "scorerId": "espn-286831",
           "scorerName": "Michael Olise",
+          "assistId": "espn-324660",
+          "assistName": "Tom Bischof",
           "teamId": "bayern-munich",
           "ownGoal": false
         }
