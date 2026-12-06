@@ -1950,6 +1950,24 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401896714": {
+      "kickoffUtc": "2026-12-06T17:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-193282",
+          "scorerName": "Andrija Zivkovic",
+          "teamId": "paok",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-407474",
+          "scorerName": "Anestis Mythou",
+          "teamId": "paok",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

@@ -4087,6 +4087,34 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401882782": {
+      "kickoffUtc": "2026-12-06T17:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-231603",
+          "scorerName": "Pepelu",
+          "teamId": "valencia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231618",
+          "scorerName": "Arnaut Danjuma",
+          "assistId": "espn-16340",
+          "assistName": "Javier Guerra",
+          "teamId": "valencia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231618",
+          "scorerName": "Arnaut Danjuma",
+          "assistId": "espn-16340",
+          "assistName": "Javier Guerra",
+          "teamId": "valencia",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
