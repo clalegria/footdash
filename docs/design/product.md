@@ -10,18 +10,14 @@ What footdash shows and how it is put together. DECIDED unless marked.
   by the snapshot: score, minute, goals, assists and red cards, and added to the league
   tables. No polling.
 
-## Competition tiers
-Tiers live in `config/competitions.yaml`; this is what each tier shows.
-
-| Tier | Competitions | Shown |
-|---|---|---|
-| A | PL, La Liga, Serie A, Bundesliga, Ligue 1, Liga Portugal, UCL, UEL, UECL | Table + trends + week view + goals/assists + TV + highlights |
-| B | Eredivisie, Scottish Prem, Belgium, Brasileirão, Turkey, Greece, Austria, Switzerland, Championship (+ config) | Top 5 + top scorer and assister + last/next round |
-| C | Domestic cups, Libertadores | Week view with round name |
-| N | World Cup, Euros, Nations League, Copa América, AFCON, WC/Euro qualifiers | Only while active; tournament table/bracket |
-
-- DECIDED: "active" = a match inside `active_window_days` (±14). Inactive competitions
-  leave the home view but stay in the nav.
+## Competitions
+What the owner sees is the **tables view** a competition starts in (`view` in
+`config/competitions.yaml`, movable in the dashboard): main, secondary or national. A
+domestic cup belongs to its league (the league's `cups:`) and follows that league's view.
+- `tier` in the config is a leftover from the first plan (A top leagues and UCL, B other
+  leagues, C cups, N national teams). The code still reads it as a default view and to
+  tell cups and national teams apart. OPEN: replace it with `view`, `type` and `hostId`.
+- DECIDED: "active" = a match inside `active_window_days` (±14).
 - DECIDED: never hardcode a season; Europe is Aug–May, Brazil and Libertadores the
   calendar year. Resolve the current season from the provider.
 
@@ -44,15 +40,8 @@ Tiers live in `config/competitions.yaml`; this is what each tier shows.
 Mobile-first. Top-right toggles, both remembered per browser:
 - DECIDED: **theme**, light by default, dark on request.
 - DECIDED: **language**, Portuguese (default) or English; dates follow it (`Sáb 21 Nov` /
-  `Sat 21 Nov`). Team and competition names stay as the provider gives them, except
-  national teams (`Polónia` / `Poland`).
-- **Home**: being redesigned as a one-screen desktop dashboard: `dashboard.md`. v1 was
-  *Last 7 days* (results, ▶ highlight) and *Next 7 days* (fixtures, PT
-  channel), grouped by day, sorted by importance; chips per tier and "favourites only".
-- **Calendar**: Mon–Sun grid with prev/next week; each cell a chip (time, teams, channel).
-- **Competition**: table with form dots, trend arrow, Δpos; goals and assists bar charts
-  (Recharts, top 15); last/next round. Tier B: table and round only.
-- **Tournament** (C/N while active): group tables or bracket list, plus fixtures.
-- **Match actions**: ▶ highlight, ↗ Zerozero, ↗ Transfermarkt (ids from
-  `teams.yaml` for priority teams, search URLs otherwise; OPEN: verify URL patterns).
-- **Footer**: "Verificado às 00:02"; stale or overdue data shows a warning in the header.
+  `Sat 21 Nov`). Team and competition names are the provider's (English), except national teams
+  (`Polónia` / `Poland`); Portuguese club names are on the roadmap.
+- **Home**: the one-screen dashboard, desktop and phone: `dashboard.md`. Competition detail
+  lives in its card's popup; there are no separate competition, calendar or tournament pages.
+- **Footer**: the credit line; stale or overdue data shows a warning in the header.

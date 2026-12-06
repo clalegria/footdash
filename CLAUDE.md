@@ -54,8 +54,8 @@ any other ingest.
 
 ## Data sources
 ESPN's site API is primary for every competition; TheSportsDB (free) only for the Taça da
-Liga and Supertaça, which ESPN lacks; football-data.org is the fallback for its 12; not
-API-Football (free plan has no current season). Findings, quirks and limits: `docs/sources.md`.
+Liga and Supertaça, which ESPN lacks; no fallback provider (a failed run keeps the last
+snapshot); not API-Football (free plan has no current season). Findings, quirks and limits: `docs/sources.md`.
 
 ## Conventions
 - Conventional commits (`feat:`, `fix:`, `chore:`, `test:`, `refactor:`, `docs:`), small;
@@ -71,9 +71,8 @@ API-Football (free plan has no current season). Findings, quirks and limits: `do
 ## Docs
 - `docs/ROADMAP.md` is what to build next; `docs/DECISIONS.md` is what to ask the owner
   about, not assume. Read both when picking up a roadmap item.
-- `docs/design/` holds designs not yet built: product and UI, the dashboard (with the
-  current handoff), domestic cups (handoff), trends and importance, calendar feed, live
-  data.
+- `docs/design/` holds the product and dashboard specs, and the unbuilt parts of the cups
+  and trend arrows.
 - `.claude/rules/*.md` hold subsystem rules, loaded by path. How to write any doc:
   `.claude/rules/docs.md`.
 - A change that makes a doc wrong fixes it in the same commit.

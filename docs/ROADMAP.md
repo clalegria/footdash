@@ -2,15 +2,10 @@
 What to build next, in order. Each phase ends deployed and usable. A finished item is
 deleted; git keeps the history.
 
-1. **MVP** (minimum viable product: the first usable release): ESPN → the desktop dashboard,
-   theme and PT/EN toggles, live at `footdash.clalegria.dev`, with the
-   ingest cron committing `data:` snapshots. [dashboard](design/dashboard.md); mockup: claude.ai/artifact/5Jwv5ouwc2r1HKWSTwM1At
-2. **History and trends**: daily snapshots in `data/history/`, form, trend arrows,
-   importance sort, goals and assists charts. [trends](design/trends.md)
-3. **Gaps**: Tier C (cups: [cups](design/cups.md)), Tier N (national teams,
-   qualifiers); football-data.org as ESPN fallback.
-4. **Cut lines**: replace the `# verify` guesses in `competitions.yaml` `cut_lines` with
-   real European and relegation places per season (ESPN standings entries may carry a
-   zone note to derive them from). [dashboard](design/dashboard.md)
-5. **Calendar view and ICS feed**. [calendar-feed](design/calendar-feed.md)
-6. *(Optional)* more settings on `/settings` (teams done), season backfill for trends, extra leagues.
+1. **National teams** (Tier N): ingest the national competitions already in
+   `config/competitions.yaml` into the national teams view, keeping ESPN calls to a minimum.
+2. **Trend arrows**: daily table positions in `data/history/`, a ▲ ▼ ▬ beside each team's
+   form. [trends](design/trends.md)
+3. **Portuguese team names**: show clubs by their Portuguese names in PT (`Bayern Munique`,
+   `Estrela Vermelha`), a name map in config; English stays the provider's.
+4. **Cups, what's left**: the to-do list in [cups](design/cups.md).

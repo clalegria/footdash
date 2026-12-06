@@ -1,6 +1,5 @@
 # Dashboard layout
-The home page. Supersedes the "Home" list layout in `product.md` for desktop. Baseline:
-mockup v2, `docs/design/mockups/v2.html`, live at
+The home page, as built. Baseline: mockup v2, `docs/design/mockups/v2.html`, live at
 https://claude.ai/artifact/5Jwv5ouwc2r1HKWSTwM1At (sample data, frozen at Sun 22 Nov 09:00).
 
 ## Desktop (DECIDED, owner approved v2 as the baseline, 2026-11-22)
@@ -92,20 +91,5 @@ the wrapping desktop layout.
   filter's matches, grouped by day and scrolled to today; clearing it goes back to the days.
 - Nothing that needs hover (the UK/ES channels, leader tooltips) has a phone version for now.
 
-## Phase 1 status (2026-11-22)
-- DECIDED, the MVP cut: 7 tables with form computed from matches, top-3 goals and
-  assists, the calendar with scores and kick-offs. Tier B slots stay empty until their
-  phase.
-- BUILT: `pnpm ingest` and the dashboard; it fits 1440×900 with real data.
-- DECIDED: leaders show surnames (`surname()` in `src/lib/dashboard.ts`); a live match
-  shows "agora" / "now", never a score, and so does a scheduled one within 2h of
-  kick-off (the snapshot is hourly; `withClockStatus()`); team names are ESPN's.
-- OPEN: calendar team names truncate; "UEFA Champions League" wraps in its header;
-  `hidden_competitions` (teams.yaml) is not applied by ingest yet.
-- DONE: private repo `clalegria/footdash`, `main` pushed (2026-11-22). No `gh` CLI on
-  the owner's PC; the repo was created through the GitHub API.
-- NEXT (handoff), main agent only, ask before creating anything outside the repo:
-  1. DONE (not yet run): `ingest.yml` and `wrangler.jsonc`. First run by hand (Actions →
-     Ingest → Run workflow, mode full) to check ESPN answers from a GitHub runner.
-  2. DONE (2026-11-24): Cloudflare Workers Git integration, live and public (no Access) at
-     `footdash.clalegria.dev`.
+## Open
+- `hidden_competitions` (teams.yaml) is not applied by ingest yet.

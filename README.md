@@ -39,7 +39,7 @@ Other commands are listed in `CLAUDE.md`.
 
 ## Data
 Match data comes from ESPN's public site API, which is unofficial and undocumented, with
-football-data.org as a fallback and YouTube for highlights. This is a non-commercial
+TheSportsDB for two Portuguese cups and YouTube for highlights. This is a non-commercial
 personal project and isn't affiliated with any of them. All match data belongs to its
 respective owners.
 

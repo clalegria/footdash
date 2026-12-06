@@ -7,8 +7,8 @@ arrives, or a season turns over, then update this file.
 **Status (2026-11-21):** ESPN and YouTube probed. football-data.org **not probed yet** (no
 key). API-Football checked by hand 2026-12-02: the free plan has no current season.
 
-**Decided (2026-11-22): ESPN is the primary source for every competition.** football-data.org
-is the fallback for its 12 competitions when ESPN fails. **Decided (2026-12-02):** TheSportsDB
+**Decided (2026-11-22): ESPN is the primary source for every competition.** No fallback
+provider (2026-12-06): a failed run keeps the last good snapshot. **Decided (2026-12-02):** TheSportsDB
 for the Taça da Liga and Supertaça only; API-Football is not used.
 
 ## ESPN site API (unofficial, no key)

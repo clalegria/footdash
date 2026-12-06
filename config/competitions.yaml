@@ -37,7 +37,8 @@ active_window_days: { past: 14, future: 14 }
 #   flag_mark: one or two characters drawn on the corner of the flag, to tell
 #              apart competitions that share one ("2" = second tier)
 #   cut_lines: a line is drawn under each of these table positions (the last
-#              European place, the last safe place)
+#              European place, the last safe place); approximate on purpose,
+#              cup winners shift the real European places every season
 #   tiebreak:  how a league orders teams level on points: goal-difference (the
 #              default), head-to-head (results between them) or wins
 # The dashboard shows Tier A left to right in the order listed here.
@@ -51,7 +52,7 @@ competitions:
     type: league
     tiebreak: head-to-head # verify
     cups: [taca-de-portugal, taca-da-liga, supertaca]
-    cut_lines: [4, 15] # verify
+    cut_lines: [4, 15]
     providers: { footballData: PPL, espn: por.1 }
   - id: premier-league
     name: Premier League
@@ -60,7 +61,7 @@ competitions:
     tier: A
     type: league
     cups: [fa-cup, efl-cup, community-shield]
-    cut_lines: [7, 17] # verify
+    cut_lines: [7, 17]
     providers: { footballData: PL, espn: eng.1 }
   - id: la-liga
     name: La Liga
@@ -70,7 +71,7 @@ competitions:
     type: league
     tiebreak: head-to-head # verify
     cups: [copa-del-rey, supercopa]
-    cut_lines: [7, 17] # verify
+    cut_lines: [7, 17]
     providers: { footballData: PD, espn: esp.1 }
   - id: serie-a
     name: Serie A
@@ -80,7 +81,7 @@ competitions:
     type: league
     tiebreak: head-to-head # verify
     cups: [coppa-italia, supercoppa]
-    cut_lines: [6, 17] # verify
+    cut_lines: [6, 17]
     providers: { footballData: SA, espn: ita.1 }
   - id: bundesliga
     name: Bundesliga
@@ -89,7 +90,7 @@ competitions:
     tier: A
     type: league
     cups: [dfb-pokal, dfl-supercup]
-    cut_lines: [6, 15] # verify
+    cut_lines: [6, 15]
     providers: { footballData: BL1, espn: ger.1 }
   - id: ligue-1
     name: Ligue 1
@@ -98,7 +99,7 @@ competitions:
     tier: A
     type: league
     cups: [coupe-de-france, trophee-des-champions]
-    cut_lines: [6, 15] # verify
+    cut_lines: [6, 15]
     providers: { footballData: FL1, espn: fra.1 }
   - id: champions-league
     name: UEFA Champions League
@@ -116,7 +117,7 @@ competitions:
     tier: A
     view: secondary
     type: tournament
-    cut_lines: [8, 24] # verify
+    cut_lines: [8, 24]
     rounds:
       {
         playoff: secondary,
@@ -134,7 +135,7 @@ competitions:
     tier: A
     view: secondary
     type: tournament
-    cut_lines: [8, 24] # verify
+    cut_lines: [8, 24]
     rounds: { quarter-final: secondary, semi-final: main, final: main }
     providers: { apiFootball: null, espn: uefa.europa.conf, espn_qualifying: uefa.europa.conf_qual }
     apiFootballSearch: { name: "Conference League", country: World } # verify
