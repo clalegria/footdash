@@ -3533,43 +3533,57 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-124891",
           "scorerName": "Nordin Amrabat",
+          "assistId": "espn-159252",
           "assistName": "Joris van Overeem",
           "teamId": "fc-utrecht",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-357092",
           "scorerName": "Yannick Eduardo",
+          "assistId": "espn-338244",
           "assistName": "Juho Kilo",
           "teamId": "ado-den-haag",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-390471",
           "scorerName": "Artem Stepanov",
+          "assistId": "espn-305670",
           "assistName": "Yoann Cathline",
           "teamId": "fc-utrecht",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-305670",
           "scorerName": "Yoann Cathline",
+          "assistId": "espn-250528",
           "assistName": "Dani de Wit",
           "teamId": "fc-utrecht",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-304576",
           "scorerName": "Evan Rottier",
+          "assistId": "espn-338244",
           "assistName": "Juho Kilo",
           "teamId": "ado-den-haag",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-390471",
           "scorerName": "Artem Stepanov",
+          "assistId": "espn-365391",
           "assistName": "Per Kloosterboer",
           "teamId": "fc-utrecht",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-357092",
           "scorerName": "Yannick Eduardo",
+          "assistId": "espn-297069",
           "assistName": "Cameron Peupion",
           "teamId": "ado-den-haag",
           "ownGoal": false
@@ -3581,17 +3595,21 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-346817",
           "scorerName": "Justin Hubner",
+          "assistId": "espn-338120",
           "assistName": "Shiloh ’t Zand",
           "teamId": "fortuna-sittard",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-266669",
           "scorerName": "Rodrigo Guth",
           "teamId": "heerenveen",
           "ownGoal": true
         },
         {
+          "scorerId": "espn-303548",
           "scorerName": "Luca Oyen",
           "teamId": "heerenveen",
           "ownGoal": false
@@ -3603,12 +3621,15 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-197628",
           "scorerName": "Julian Brandt",
+          "assistId": "espn-149577",
           "assistName": "Steven Berghuis",
           "teamId": "ajax-amsterdam",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-319296",
           "scorerName": "Luciano Valente",
           "teamId": "feyenoord-rotterdam",
           "ownGoal": false
@@ -3620,13 +3641,17 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-276819",
           "scorerName": "Sydney van Hooijdonk",
+          "assistId": "espn-333760",
           "assistName": "Damian Van Der Haar",
           "teamId": "pec-zwolle",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-150199",
           "scorerName": "Jordy Clasie",
+          "assistId": "espn-408528",
           "assistName": "Bendegúz Kovács",
           "teamId": "az-alkmaar",
           "ownGoal": false
@@ -3638,7 +3663,9 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-379956",
           "scorerName": "Sondre Ørjasaeter",
+          "assistId": "espn-177042",
           "assistName": "Wout Weghorst",
           "teamId": "fc-twente",
           "ownGoal": false
@@ -3650,13 +3677,17 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-289883",
           "scorerName": "Brynjólfur Willumsson",
+          "assistId": "espn-218947",
           "assistName": "Pelle Clement",
           "teamId": "fc-groningen",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-324448",
           "scorerName": "Rui Mendes",
+          "assistId": "espn-356706",
           "assistName": "Abdelnour Soualhia",
           "teamId": "telstar",
           "ownGoal": false
@@ -3668,7 +3699,9 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-315631",
           "scorerName": "Devin Haen",
+          "assistId": "espn-170327",
           "assistName": "Tonny Vilhena",
           "teamId": "willem-ii",
           "ownGoal": false
@@ -3680,17 +3713,21 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-372851",
           "scorerName": "Clement Bischoff",
           "teamId": "nec-nijmegen",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-372851",
           "scorerName": "Clement Bischoff",
           "teamId": "nec-nijmegen",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-227441",
           "scorerName": "Jamiro Monteiro",
+          "assistId": "espn-122575",
           "assistName": "Dusan Tadic",
           "teamId": "nec-nijmegen",
           "ownGoal": false
@@ -3702,22 +3739,26 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-287279",
           "scorerName": "Sven Mijnans",
+          "assistId": "espn-340252",
           "assistName": "Ruben Van Bommel",
           "teamId": "psv-eindhoven",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-332465",
           "scorerName": "Mexx Meerdink",
+          "assistId": "espn-269610",
           "assistName": "Peer Koopmeiners",
           "teamId": "az-alkmaar",
           "ownGoal": false
         },
         {
-          "scorerName": "Lutsharel Geertruida",
-          "assistName": "Esmir Bajraktarevic",
+          "scorerId": "espn-248677",
+          "scorerName": "Calvin Stengs",
           "teamId": "psv-eindhoven",
-          "ownGoal": false
+          "ownGoal": true
         }
       ]
     },

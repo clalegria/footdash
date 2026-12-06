@@ -4937,19 +4937,25 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-406203",
           "scorerName": "Joseph Opoku",
+          "assistId": "espn-251936",
           "assistName": "Ross Stewart",
           "teamId": "swansea-city",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-275596",
           "scorerName": "Ben Cabango",
+          "assistId": "espn-367446",
           "assistName": "Filip Lissah",
           "teamId": "swansea-city",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-322158",
           "scorerName": "Zan Vipotnik",
+          "assistId": "espn-150603",
           "assistName": "Jay Fulton",
           "teamId": "swansea-city",
           "ownGoal": false
@@ -4961,13 +4967,17 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-167114",
           "scorerName": "Patrick Bamford",
+          "assistId": "espn-251701",
           "assistName": "Ben Brereton Díaz",
           "teamId": "sheffield-united",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-230666",
           "scorerName": "Tomás Soucek",
+          "assistId": "espn-314177",
           "assistName": "Arne Engels",
           "teamId": "west-ham-united",
           "ownGoal": false
@@ -4979,17 +4989,21 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-308737",
           "scorerName": "Edoardo Bove",
+          "assistId": "espn-330242",
           "assistName": "Iker Bravo",
           "teamId": "watford",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-316109",
           "scorerName": "Josh Coburn",
           "teamId": "millwall",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-316109",
           "scorerName": "Josh Coburn",
           "teamId": "millwall",
           "ownGoal": false
@@ -5001,12 +5015,15 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-255765",
           "scorerName": "Rhian Brewster",
+          "assistId": "espn-330607",
           "assistName": "Bobby Clark",
           "teamId": "derby-county",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-349181",
           "scorerName": "Will Lankshear",
           "teamId": "middlesbrough",
           "ownGoal": false
@@ -5018,37 +5035,49 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-297791",
           "scorerName": "Eom Ji-Sung",
+          "assistId": "espn-270505",
           "assistName": "Stephen Eustáquio",
           "teamId": "swansea-city",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-169337",
           "scorerName": "Jed Wallace",
+          "assistId": "espn-236014",
           "assistName": "Scott Twine",
           "teamId": "bristol-city",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-330240",
           "scorerName": "Melker Widell",
+          "assistId": "espn-406203",
           "assistName": "Joseph Opoku",
           "teamId": "swansea-city",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-322158",
           "scorerName": "Zan Vipotnik",
+          "assistId": "espn-406203",
           "assistName": "Joseph Opoku",
           "teamId": "swansea-city",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-363444",
           "scorerName": "Rio Cardines",
+          "assistId": "espn-328040",
           "assistName": "Dominic Ballard",
           "teamId": "bristol-city",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-297791",
           "scorerName": "Eom Ji-Sung",
+          "assistId": "espn-233348",
           "assistName": "Josh Tymon",
           "teamId": "swansea-city",
           "ownGoal": false
@@ -5060,23 +5089,29 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-341273",
           "scorerName": "Samuel Iling-Junior",
+          "assistId": "espn-248860",
           "assistName": "Gaizka Larrazabal",
           "teamId": "bolton-wanderers",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-12669",
           "scorerName": "Ruben Rodrigues",
           "teamId": "bolton-wanderers",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-326207",
           "scorerName": "Christian Forino Joseph",
+          "assistId": "espn-12669",
           "assistName": "Ruben Rodrigues",
           "teamId": "bolton-wanderers",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-243380",
           "scorerName": "Todd Cantwell",
           "teamId": "blackburn-rovers",
           "ownGoal": false
@@ -5088,29 +5123,37 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-152475",
           "scorerName": "Jack Stephens",
           "teamId": "wolverhampton-wanderers",
           "ownGoal": true
         },
         {
+          "scorerId": "espn-380196",
           "scorerName": "Mateus Mané",
+          "assistId": "espn-194116",
           "assistName": "Adam Armstrong",
           "teamId": "wolverhampton-wanderers",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-194116",
           "scorerName": "Adam Armstrong",
+          "assistId": "espn-284641",
           "assistName": "Tommy Doyle",
           "teamId": "wolverhampton-wanderers",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-395625",
           "scorerName": "Fernando López",
+          "assistId": "espn-304216",
           "assistName": "André",
           "teamId": "wolverhampton-wanderers",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-251631",
           "scorerName": "Finn Azaz",
           "teamId": "southampton",
           "ownGoal": false
@@ -5122,6 +5165,7 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-241325",
           "scorerName": "George Hirst",
           "teamId": "stoke-city",
           "ownGoal": false
@@ -5133,13 +5177,17 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-347415",
           "scorerName": "Jimmy Morgan",
+          "assistId": "espn-251618",
           "assistName": "Felix Horn Myhre",
           "teamId": "west-bromwich-albion",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-82568",
           "scorerName": "Michael Johnston",
+          "assistId": "espn-347415",
           "assistName": "Jimmy Morgan",
           "teamId": "west-bromwich-albion",
           "ownGoal": false
@@ -5151,13 +5199,17 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-269288",
           "scorerName": "Lewis O'Brien",
+          "assistId": "espn-189605",
           "assistName": "Kieffer Moore",
           "teamId": "wrexham",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-328008",
           "scorerName": "Ruairi McConville",
+          "assistId": "espn-246922",
           "assistName": "Harry Darling",
           "teamId": "norwich-city",
           "ownGoal": false
@@ -5169,19 +5221,25 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-291434",
           "scorerName": "Ethan Laird",
+          "assistId": "espn-251627",
           "assistName": "Alex Cochrane",
           "teamId": "birmingham-city",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-212520",
           "scorerName": "Karlan Grant",
+          "assistId": "espn-261448",
           "assistName": "Oliver Skipp",
           "teamId": "charlton-athletic",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-367427",
           "scorerName": "Tyler Bindon",
+          "assistId": "espn-336361",
           "assistName": "Tyreece Campbell",
           "teamId": "charlton-athletic",
           "ownGoal": false
@@ -5193,29 +5251,37 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-378638",
           "scorerName": "Jack Moylan",
+          "assistId": "espn-313225",
           "assistName": "Rubin Colwill",
           "teamId": "cardiff-city",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-378638",
           "scorerName": "Jack Moylan",
+          "assistId": "espn-367502",
           "assistName": "Cian Ashford",
           "teamId": "cardiff-city",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-313225",
           "scorerName": "Rubin Colwill",
           "teamId": "cardiff-city",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-245522",
           "scorerName": "Recco Hackett-Fairchild",
           "teamId": "lincoln-city",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-245522",
           "scorerName": "Recco Hackett-Fairchild",
+          "assistId": "espn-376823",
           "assistName": "Ivan Varfolomeev",
           "teamId": "lincoln-city",
           "ownGoal": false

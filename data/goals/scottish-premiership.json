@@ -2167,24 +2167,28 @@
     },
     "espn-401878330": {
       "kickoffUtc": "2026-11-29T15:00:00Z",
-      "detail": "full",
+      "detail": "scorers",
       "goals": [
         {
+          "scorerId": "espn-367591",
           "scorerName": "Camilo Durán",
           "teamId": "celtic",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-315335",
           "scorerName": "Pierre Landry Kabore",
           "teamId": "heart-of-midlothian",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-405624",
           "scorerName": "Cláudio Braga",
           "teamId": "heart-of-midlothian",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-271194",
           "scorerName": "Joshua McPake",
           "teamId": "heart-of-midlothian",
           "ownGoal": false
@@ -2193,29 +2197,34 @@
     },
     "espn-401878321": {
       "kickoffUtc": "2026-12-02T19:45:00Z",
-      "detail": "full",
+      "detail": "scorers",
       "goals": [
         {
+          "scorerId": "espn-388850",
           "scorerName": "Eseosa Sule",
           "teamId": "st-mirren",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-133463",
           "scorerName": "Declan John",
           "teamId": "st-mirren",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-308606",
           "scorerName": "Kai Fotheringham",
           "teamId": "st-johnstone",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-304274",
           "scorerName": "Jake Young",
           "teamId": "st-mirren",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-304274",
           "scorerName": "Jake Young",
           "teamId": "st-mirren",
           "ownGoal": false
@@ -2224,19 +2233,22 @@
     },
     "espn-401878322": {
       "kickoffUtc": "2026-12-02T19:45:00Z",
-      "detail": "full",
+      "detail": "scorers",
       "goals": [
         {
+          "scorerId": "espn-260027",
           "scorerName": "Nicolas Raskin",
           "teamId": "rangers",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-345115",
           "scorerName": "Badredine Bouanani",
           "teamId": "rangers",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-388617",
           "scorerName": "Kim Min-Su",
           "teamId": "rangers",
           "ownGoal": false
@@ -2245,19 +2257,22 @@
     },
     "espn-401878323": {
       "kickoffUtc": "2026-12-02T19:45:00Z",
-      "detail": "full",
+      "detail": "scorers",
       "goals": [
         {
+          "scorerId": "espn-220683",
           "scorerName": "Jamie McGrath",
           "teamId": "hibernian",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-418350",
           "scorerName": "Owen Elding",
           "teamId": "hibernian",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-406350",
           "scorerName": "Cathal McCarthy",
           "teamId": "kilmarnock",
           "ownGoal": false
@@ -2266,29 +2281,34 @@
     },
     "espn-401878324": {
       "kickoffUtc": "2026-12-02T19:45:00Z",
-      "detail": "full",
+      "detail": "scorers",
       "goals": [
         {
+          "scorerId": "espn-405624",
           "scorerName": "Cláudio Braga",
           "teamId": "heart-of-midlothian",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-315335",
           "scorerName": "Pierre Landry Kabore",
           "teamId": "heart-of-midlothian",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-178894",
           "scorerName": "Blair Spittal",
           "teamId": "heart-of-midlothian",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-408153",
           "scorerName": "Ayoub Mouloua",
           "teamId": "aberdeen",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-405624",
           "scorerName": "Cláudio Braga",
           "teamId": "heart-of-midlothian",
           "ownGoal": false
@@ -2297,14 +2317,16 @@
     },
     "espn-401878325": {
       "kickoffUtc": "2026-12-02T19:45:00Z",
-      "detail": "full",
+      "detail": "scorers",
       "goals": [
         {
+          "scorerId": "espn-274022",
           "scorerName": "Lukas Fadinger",
           "teamId": "motherwell",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-317785",
           "scorerName": "Ethan Laidlaw",
           "teamId": "falkirk",
           "ownGoal": false
@@ -2313,24 +2335,28 @@
     },
     "espn-401878326": {
       "kickoffUtc": "2026-12-02T19:45:00Z",
-      "detail": "full",
+      "detail": "scorers",
       "goals": [
         {
+          "scorerId": "espn-348298",
           "scorerName": "Owen Bevan",
           "teamId": "dundee",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-367591",
           "scorerName": "Camilo Durán",
           "teamId": "celtic",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-367591",
           "scorerName": "Camilo Durán",
           "teamId": "celtic",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-281115",
           "scorerName": "Ryan Astley",
           "teamId": "celtic",
           "ownGoal": true
@@ -2339,9 +2365,10 @@
     },
     "espn-401878316": {
       "kickoffUtc": "2026-12-05T15:00:00Z",
-      "detail": "full",
+      "detail": "scorers",
       "goals": [
         {
+          "scorerId": "espn-198162",
           "scorerName": "Greg Kiltie",
           "teamId": "kilmarnock",
           "ownGoal": false
@@ -2350,9 +2377,10 @@
     },
     "espn-401878318": {
       "kickoffUtc": "2026-12-05T15:00:00Z",
-      "detail": "full",
+      "detail": "scorers",
       "goals": [
         {
+          "scorerId": "espn-365335",
           "scorerName": "Alfie Harrison",
           "teamId": "dundee",
           "ownGoal": false
@@ -2361,34 +2389,40 @@
     },
     "espn-401878319": {
       "kickoffUtc": "2026-12-05T15:00:00Z",
-      "detail": "full",
+      "detail": "scorers",
       "goals": [
         {
+          "scorerId": "espn-224271",
           "scorerName": "Matty Foulds",
           "teamId": "celtic",
           "ownGoal": true
         },
         {
+          "scorerId": "espn-367591",
           "scorerName": "Camilo Durán",
           "teamId": "celtic",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-321973",
           "scorerName": "Enes Alic",
           "teamId": "st-johnstone",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-288959",
           "scorerName": "Liam Scales",
           "teamId": "celtic",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-141303",
           "scorerName": "James Forrest",
           "teamId": "celtic",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-84049",
           "scorerName": "Callum McGregor",
           "teamId": "celtic",
           "ownGoal": false
@@ -2397,19 +2431,22 @@
     },
     "espn-401878320": {
       "kickoffUtc": "2026-12-05T15:00:00Z",
-      "detail": "full",
+      "detail": "scorers",
       "goals": [
         {
+          "scorerId": "espn-276581",
           "scorerName": "Ante Palaversa",
           "teamId": "aberdeen",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-325549",
           "scorerName": "Zidane Iqbal",
           "teamId": "dundee-united",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-288579",
           "scorerName": "Lyall Cameron",
           "teamId": "dundee-united",
           "ownGoal": false
@@ -2418,29 +2455,34 @@
     },
     "espn-401878315": {
       "kickoffUtc": "2026-12-05T17:30:00Z",
-      "detail": "full",
+      "detail": "scorers",
       "goals": [
         {
+          "scorerId": "espn-291353",
           "scorerName": "Calvin Ramsay",
           "teamId": "heart-of-midlothian",
           "ownGoal": true
         },
         {
+          "scorerId": "espn-315335",
           "scorerName": "Pierre Landry Kabore",
           "teamId": "heart-of-midlothian",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-405624",
           "scorerName": "Cláudio Braga",
           "teamId": "heart-of-midlothian",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-290218",
           "scorerName": "Tom Renaud",
           "teamId": "heart-of-midlothian",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-271194",
           "scorerName": "Joshua McPake",
           "teamId": "heart-of-midlothian",
           "ownGoal": false

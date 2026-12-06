@@ -2566,23 +2566,29 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-310883",
           "scorerName": "Igor Matanovic",
+          "assistId": "espn-346619",
           "assistName": "Derry Scherhant",
           "teamId": "sc-freiburg",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-214203",
           "scorerName": "Maximilian Eggestein",
           "teamId": "sc-freiburg",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-222176",
           "scorerName": "Christopher Nkunku",
           "teamId": "rb-leipzig",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-274897",
           "scorerName": "Christoph Baumgartner",
+          "assistId": "espn-366911",
           "assistName": "Tidiam Gomis",
           "teamId": "rb-leipzig",
           "ownGoal": false
@@ -2594,23 +2600,29 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-266657",
           "scorerName": "Yannik Keitel",
+          "assistId": "espn-308908",
           "assistName": "Fabian Rieder",
           "teamId": "fc-augsburg",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-308908",
           "scorerName": "Fabian Rieder",
           "teamId": "fc-augsburg",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-207623",
           "scorerName": "Marius Wolf",
           "teamId": "fc-augsburg",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-370703",
           "scorerName": "Juma Bah",
+          "assistId": "espn-228503",
           "assistName": "Alexis Claude-Maurice",
           "teamId": "fc-augsburg",
           "ownGoal": false
@@ -2622,18 +2634,23 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-281122",
           "scorerName": "Felix Nmecha",
+          "assistId": "espn-357801",
           "assistName": "Konstantinos Karetsas",
           "teamId": "borussia-dortmund",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-212330",
           "scorerName": "Patrik Schick",
+          "assistId": "espn-219294",
           "assistName": "Aleix García",
           "teamId": "bayer-leverkusen",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-364080",
           "scorerName": "Ezequiel Fernández",
           "teamId": "bayer-leverkusen",
           "ownGoal": false
@@ -2645,7 +2662,9 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-286831",
           "scorerName": "Michael Olise",
+          "assistId": "espn-402841",
           "assistName": "Lennart Karl",
           "teamId": "bayern-munich",
           "ownGoal": false
@@ -2657,18 +2676,23 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-88865",
           "scorerName": "Fabio Vieira",
           "teamId": "hamburg-sv",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-341441",
           "scorerName": "Andrej Ilić",
+          "assistId": "espn-242439",
           "assistName": "Emmanuel Latte Lath",
           "teamId": "1-fc-union-berlin",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-284835",
           "scorerName": "Nicolás Capaldo",
+          "assistId": "espn-297750",
           "assistName": "Albert Grønbaek",
           "teamId": "hamburg-sv",
           "ownGoal": false
@@ -2696,13 +2720,17 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-179571",
           "scorerName": "Vincenzo Grifo",
+          "assistId": "espn-390031",
           "assistName": "Cyriaque Irié",
           "teamId": "sc-freiburg",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-338854",
           "scorerName": "Adam Daghim",
+          "assistId": "espn-331057",
           "assistName": "Fisnik Asllani",
           "teamId": "tsg-hoffenheim",
           "ownGoal": false
@@ -2714,23 +2742,29 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-408539",
           "scorerName": "Wael Mohya",
+          "assistId": "espn-271352",
           "assistName": "Shuto Machino",
           "teamId": "borussia-monchengladbach",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-212330",
           "scorerName": "Patrik Schick",
           "teamId": "bayer-leverkusen",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-212330",
           "scorerName": "Patrik Schick",
+          "assistId": "espn-174617",
           "assistName": "Jonas Hofmann",
           "teamId": "bayer-leverkusen",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-212330",
           "scorerName": "Patrik Schick",
           "teamId": "bayer-leverkusen",
           "ownGoal": false
@@ -2742,23 +2776,29 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-234376",
           "scorerName": "Phillip Tietz",
+          "assistId": "espn-238906",
           "assistName": "Stefan Posch",
           "teamId": "mainz",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-307364",
           "scorerName": "Rocco Reitz",
+          "assistId": "espn-372232",
           "assistName": "Andrija Maksimovic",
           "teamId": "rb-leipzig",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-134103",
           "scorerName": "Lee Jae-Sung",
           "teamId": "mainz",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-368003",
           "scorerName": "Max Finkgrafe",
           "teamId": "mainz",
           "ownGoal": true
@@ -2770,18 +2810,23 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-399865",
           "scorerName": "Mick Schmetgens",
+          "assistId": "espn-371689",
           "assistName": "Chuki",
           "teamId": "werder-bremen",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-232477",
           "scorerName": "Marco Friedl",
           "teamId": "eintracht-frankfurt",
           "ownGoal": true
         },
         {
+          "scorerId": "espn-337306",
           "scorerName": "Farès Chaïbi",
+          "assistId": "espn-359793",
           "assistName": "Younes Ebnoutalib",
           "teamId": "eintracht-frankfurt",
           "ownGoal": false

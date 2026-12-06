@@ -7965,29 +7965,37 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-173621",
           "scorerName": "Willian Arão",
+          "assistId": "espn-132948",
           "assistName": "Neymar",
           "teamId": "santos",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-269852",
           "scorerName": "Gabriel Baralhas",
+          "assistId": "espn-379359",
           "assistName": "Renê",
           "teamId": "vitoria",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-132948",
           "scorerName": "Neymar",
           "teamId": "santos",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-132948",
           "scorerName": "Neymar",
           "teamId": "santos",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-379359",
           "scorerName": "Renê",
+          "assistId": "espn-227314",
           "assistName": "Renato Kayzer",
           "teamId": "vitoria",
           "ownGoal": false
@@ -7999,24 +8007,31 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-150215",
           "scorerName": "Josué Pesqueira",
+          "assistId": "espn-243831",
           "assistName": "Bruno Melo",
           "teamId": "coritiba",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-235017",
           "scorerName": "Pedro",
           "teamId": "flamengo",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-253937",
           "scorerName": "Samuel Lino",
+          "assistId": "espn-165778",
           "assistName": "Jorginho",
           "teamId": "flamengo",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-200826",
           "scorerName": "Tinga",
+          "assistId": "espn-150215",
           "assistName": "Josué Pesqueira",
           "teamId": "coritiba",
           "ownGoal": false
@@ -8028,18 +8043,23 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-174782",
           "scorerName": "Carlos Eduardo",
+          "assistId": "espn-201623",
           "assistName": "Zé Roberto",
           "teamId": "mirassol",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-94310",
           "scorerName": "Edson Carioca",
+          "assistId": "espn-299967",
           "assistName": "Igor Marques",
           "teamId": "mirassol",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-113352",
           "scorerName": "Luiz Gustavo",
           "teamId": "mirassol",
           "ownGoal": true
@@ -8051,6 +8071,7 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-304656",
           "scorerName": "Matheus Bahia",
           "teamId": "internacional",
           "ownGoal": false
@@ -8062,22 +8083,27 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-266666",
           "scorerName": "Yuri Alberto",
           "teamId": "corinthians",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-347456",
           "scorerName": "Kaio",
+          "assistId": "espn-195756",
           "assistName": "Fabrizio Angileri",
           "teamId": "corinthians",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-199101",
           "scorerName": "Fabián Balbuena",
           "teamId": "corinthians",
           "ownGoal": true
         },
         {
+          "scorerId": "espn-269079",
           "scorerName": "Francis Amuzu",
           "teamId": "gremio",
           "ownGoal": false
@@ -8089,12 +8115,15 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-292259",
           "scorerName": "Bruno Duarte",
           "teamId": "vasco-da-gama",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-336485",
           "scorerName": "Alan Lescano",
+          "assistId": "espn-318606",
           "assistName": "Loide",
           "teamId": "vasco-da-gama",
           "ownGoal": false
@@ -8106,12 +8135,15 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-340596",
           "scorerName": "Kerwin Vargas",
+          "assistId": "espn-380327",
           "assistName": "Leozinho",
           "teamId": "athletico-pr",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-287688",
           "scorerName": "Gastón Benavídez",
           "teamId": "sao-paulo",
           "ownGoal": true
@@ -8123,18 +8155,23 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-335673",
           "scorerName": "Mateo Sanabria",
           "teamId": "bahia",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-245858",
           "scorerName": "Renan Lodi",
+          "assistId": "espn-245858",
           "assistName": "Renan Lodi",
           "teamId": "atletico-mg",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-252973",
           "scorerName": "Kanu",
+          "assistId": "espn-199017",
           "assistName": "Éverton Ribeiro",
           "teamId": "bahia",
           "ownGoal": false
@@ -8146,31 +8183,41 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-270260",
           "scorerName": "Alerrando",
+          "assistId": "espn-229574",
           "assistName": "Ronaldo",
           "teamId": "internacional",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-238734",
           "scorerName": "Gabriel Rojas",
+          "assistId": "espn-280978",
           "assistName": "Kaio Jorge",
           "teamId": "cruzeiro",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-280978",
           "scorerName": "Kaio Jorge",
+          "assistId": "espn-227737",
           "assistName": "Bruno Rodrigues",
           "teamId": "cruzeiro",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-270246",
           "scorerName": "Johan Carbonero",
+          "assistId": "espn-165232",
           "assistName": "Alan Patrick",
           "teamId": "internacional",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-304533",
           "scorerName": "Wesley Ribeiro",
+          "assistId": "espn-268221",
           "assistName": "Matheus Henrique",
           "teamId": "cruzeiro",
           "ownGoal": false
@@ -8187,17 +8234,21 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-336485",
           "scorerName": "Alan Lescano",
+          "assistId": "espn-43711",
           "assistName": "José Luis Rodríguez",
           "teamId": "vasco-da-gama",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-201717",
           "scorerName": "Thiago Mendes",
           "teamId": "vasco-da-gama",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-271473",
           "scorerName": "Santiago Sosa",
           "teamId": "vasco-da-gama",
           "ownGoal": false
@@ -8209,12 +8260,15 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-236324",
           "scorerName": "Breno",
+          "assistId": "espn-150215",
           "assistName": "Josué Pesqueira",
           "teamId": "coritiba",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-210143",
           "scorerName": "Andreas Pereira",
           "teamId": "palmeiras",
           "ownGoal": false
@@ -8226,17 +8280,21 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-229555",
           "scorerName": "Juninho Capixaba",
+          "assistId": "espn-358167",
           "assistName": "Wallace Yan",
           "teamId": "red-bull-bragantino",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-248584",
           "scorerName": "Lucas Barbosa",
           "teamId": "red-bull-bragantino",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-336622",
           "scorerName": "Hércules",
           "teamId": "fluminense",
           "ownGoal": false
@@ -8248,19 +8306,25 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-287774",
           "scorerName": "Matheus Bidu",
+          "assistId": "espn-266666",
           "assistName": "Yuri Alberto",
           "teamId": "corinthians",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-266666",
           "scorerName": "Yuri Alberto",
+          "assistId": "espn-270562",
           "assistName": "Rodrigo Garro",
           "teamId": "corinthians",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-347456",
           "scorerName": "Kaio",
+          "assistId": "espn-171652",
           "assistName": "Vitinho",
           "teamId": "corinthians",
           "ownGoal": false
@@ -8272,23 +8336,29 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-198940",
           "scorerName": "Everton",
+          "assistId": "espn-182522",
           "assistName": "Gabriel Barbosa",
           "teamId": "santos",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-198940",
           "scorerName": "Everton",
           "teamId": "santos",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-198940",
           "scorerName": "Everton",
           "teamId": "santos",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-269813",
           "scorerName": "Benjamín Rollheiser",
+          "assistId": "espn-279454",
           "assistName": "Álvaro Barreal",
           "teamId": "santos",
           "ownGoal": false
@@ -8300,7 +8370,9 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-314603",
           "scorerName": "Gustavo Martins",
+          "assistId": "espn-229121",
           "assistName": "Marlon",
           "teamId": "gremio",
           "ownGoal": false

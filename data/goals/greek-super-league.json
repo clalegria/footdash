@@ -1755,24 +1755,28 @@
     },
     "espn-401896719": {
       "kickoffUtc": "2026-11-29T15:00:00Z",
-      "detail": "full",
+      "detail": "scorers",
       "goals": [
         {
+          "scorerId": "espn-212250",
           "scorerName": "Cyriel Dessers",
           "teamId": "panathinaikos",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-141443",
           "scorerName": "Stefan de Vrij",
           "teamId": "panathinaikos",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-224632",
           "scorerName": "Levi García",
           "teamId": "panathinaikos",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-365703",
           "scorerName": "Andrews Tetteh",
           "teamId": "panathinaikos",
           "ownGoal": false
@@ -1781,9 +1785,10 @@
     },
     "espn-401896722": {
       "kickoffUtc": "2026-11-29T15:30:00Z",
-      "detail": "full",
+      "detail": "scorers",
       "goals": [
         {
+          "scorerId": "espn-348126",
           "scorerName": "Giannis Theodosoulakis",
           "teamId": "ofi-crete",
           "ownGoal": false
@@ -1792,14 +1797,16 @@
     },
     "espn-401896720": {
       "kickoffUtc": "2026-11-29T17:00:00Z",
-      "detail": "full",
+      "detail": "scorers",
       "goals": [
         {
+          "scorerId": "espn-344692",
           "scorerName": "Jota Silva",
           "teamId": "olympiacos",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-344692",
           "scorerName": "Jota Silva",
           "teamId": "olympiacos",
           "ownGoal": false
@@ -1808,29 +1815,34 @@
     },
     "espn-401896721": {
       "kickoffUtc": "2026-11-29T19:00:00Z",
-      "detail": "full",
+      "detail": "scorers",
       "goals": [
         {
+          "scorerId": "espn-221332",
           "scorerName": "Luka Jovic",
           "teamId": "aek-athens",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-260026",
           "scorerName": "Aboubakary Koita",
           "teamId": "aek-athens",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-193282",
           "scorerName": "Andrija Zivkovic",
           "teamId": "paok",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-251924",
           "scorerName": "Cherif Ndiaye",
           "teamId": "paok",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-297754",
           "scorerName": "Zini",
           "teamId": "aek-athens",
           "ownGoal": false

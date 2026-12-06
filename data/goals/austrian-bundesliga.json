@@ -2076,19 +2076,22 @@
     },
     "espn-401881743": {
       "kickoffUtc": "2026-11-29T13:30:00Z",
-      "detail": "full",
+      "detail": "scorers",
       "goals": [
         {
+          "scorerId": "espn-260405",
           "scorerName": "Nikolai Baden Frederiksen",
           "teamId": "wsg-swarovski-tirol",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-260405",
           "scorerName": "Nikolai Baden Frederiksen",
           "teamId": "wsg-swarovski-tirol",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-322607",
           "scorerName": "Marco Boras",
           "teamId": "sk-sturm-graz",
           "ownGoal": true
@@ -2097,14 +2100,16 @@
     },
     "espn-401881742": {
       "kickoffUtc": "2026-11-29T16:00:00Z",
-      "detail": "full",
+      "detail": "scorers",
       "goals": [
         {
+          "scorerId": "espn-375380",
           "scorerName": "Bartosz Mazurek",
           "teamId": "rb-salzburg",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-283026",
           "scorerName": "Xavier Mbuyamba",
           "teamId": "lask-linz",
           "ownGoal": false
@@ -2113,39 +2118,46 @@
     },
     "espn-401881732": {
       "kickoffUtc": "2026-12-04T18:30:00Z",
-      "detail": "full",
+      "detail": "scorers",
       "goals": [
         {
+          "scorerId": "espn-326475",
           "scorerName": "Karim Konaté",
           "teamId": "rb-salzburg",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-319518",
           "scorerName": "Patrick Greil",
           "teamId": "sc-rheindorf-altach",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-291669",
           "scorerName": "Yorbe Vertessen",
           "teamId": "rb-salzburg",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-375380",
           "scorerName": "Bartosz Mazurek",
           "teamId": "rb-salzburg",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-159929",
           "scorerName": "Dejan Stojanovic",
           "teamId": "rb-salzburg",
           "ownGoal": true
         },
         {
+          "scorerId": "espn-375380",
           "scorerName": "Bartosz Mazurek",
           "teamId": "rb-salzburg",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-334198",
           "scorerName": "Nikolas Veratschnig",
           "teamId": "rb-salzburg",
           "ownGoal": false
@@ -2154,19 +2166,22 @@
     },
     "espn-401881735": {
       "kickoffUtc": "2026-12-05T16:00:00Z",
-      "detail": "full",
+      "detail": "scorers",
       "goals": [
         {
+          "scorerId": "espn-319397",
           "scorerName": "Angelo Gattermayer",
           "teamId": "tsv-hartberg",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-267053",
           "scorerName": "Jacob Italiano",
           "teamId": "grazer-ak",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-245592",
           "scorerName": "Donovan Pines",
           "teamId": "grazer-ak",
           "ownGoal": false
@@ -2175,9 +2190,10 @@
     },
     "espn-401881736": {
       "kickoffUtc": "2026-12-05T18:30:00Z",
-      "detail": "full",
+      "detail": "scorers",
       "goals": [
         {
+          "scorerId": "espn-354730",
           "scorerName": "Miguel Freckleton",
           "teamId": "lask-linz",
           "ownGoal": false

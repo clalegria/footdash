@@ -2514,12 +2514,15 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-259743",
           "scorerName": "Amine Gouiri",
+          "assistId": "espn-238917",
           "assistName": "Amine Harit",
           "teamId": "marseille",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-289114",
           "scorerName": "Igor Paixão",
           "teamId": "marseille",
           "ownGoal": false
@@ -2531,28 +2534,35 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-399428",
           "scorerName": "Sion Oppong",
           "teamId": "toulouse",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-306664",
           "scorerName": "Casper Tengstedt",
           "teamId": "toulouse",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-362777",
           "scorerName": "Thomas Jørgensen",
+          "assistId": "espn-306664",
           "assistName": "Casper Tengstedt",
           "teamId": "toulouse",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-323850",
           "scorerName": "Esteban Lepaul",
+          "assistId": "espn-207136",
           "assistName": "Valentin Rongier",
           "teamId": "stade-rennais",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-323850",
           "scorerName": "Esteban Lepaul",
           "teamId": "stade-rennais",
           "ownGoal": false
@@ -2564,23 +2574,29 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-265953",
           "scorerName": "Keito Nakamura",
+          "assistId": "espn-285088",
           "assistName": "Abner",
           "teamId": "lyon",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-318389",
           "scorerName": "Matthis Abline",
           "teamId": "as-monaco",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-310640",
           "scorerName": "Vanderson",
           "teamId": "as-monaco",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-282643",
           "scorerName": "Folarin Balogun",
+          "assistId": "espn-316559",
           "assistName": "Názinho",
           "teamId": "as-monaco",
           "ownGoal": false
@@ -2592,12 +2608,15 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-77072",
           "scorerName": "Mark McKenzie",
           "teamId": "paris-saint-germain",
           "ownGoal": true
         },
         {
+          "scorerId": "espn-265869",
           "scorerName": "Ferran Torres",
+          "assistId": "espn-290591",
           "assistName": "Nuno Mendes",
           "teamId": "paris-saint-germain",
           "ownGoal": false
@@ -2609,11 +2628,13 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-293347",
           "scorerName": "Cameron Archer",
           "teamId": "aj-auxerre",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-274277",
           "scorerName": "Ayase Ueda",
           "teamId": "lille",
           "ownGoal": false
@@ -2625,14 +2646,16 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-416429",
           "scorerName": "Mamadou Koné",
+          "assistId": "espn-347940",
           "assistName": "Dembo Sylla",
           "teamId": "lorient",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-416429",
           "scorerName": "Mamadou Koné",
-          "assistName": "Dembo Sylla",
           "teamId": "lorient",
           "ownGoal": false
         }
@@ -2648,19 +2671,25 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-301262",
           "scorerName": "Amine El Ouazzani",
+          "assistId": "espn-196234",
           "assistName": "Branco van den Boomen",
           "teamId": "angers",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-318389",
           "scorerName": "Matthis Abline",
+          "assistId": "espn-310640",
           "assistName": "Vanderson",
           "teamId": "as-monaco",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-318389",
           "scorerName": "Matthis Abline",
+          "assistId": "espn-356925",
           "assistName": "Stanis Idumbo",
           "teamId": "as-monaco",
           "ownGoal": false
@@ -2672,7 +2701,9 @@
       "detail": "full",
       "goals": [
         {
+          "scorerId": "espn-138563",
           "scorerName": "Vincent Sasso",
+          "assistId": "espn-325043",
           "assistName": "Kaito Mizuta",
           "teamId": "le-havre-ac",
           "ownGoal": false

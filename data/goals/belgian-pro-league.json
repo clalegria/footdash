@@ -2783,34 +2783,40 @@
     },
     "espn-401878926": {
       "kickoffUtc": "2026-11-29T12:30:00Z",
-      "detail": "full",
+      "detail": "scorers",
       "goals": [
         {
+          "scorerId": "espn-322244",
           "scorerName": "Samed Bazdar",
           "teamId": "sint-truidense",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-358249",
           "scorerName": "Rafiu Durosinmi",
           "teamId": "racing-genk",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-358249",
           "scorerName": "Rafiu Durosinmi",
           "teamId": "racing-genk",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-352660",
           "scorerName": "Benjamin Tahirovic",
           "teamId": "racing-genk",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-406299",
           "scorerName": "Ryan Merlen",
           "teamId": "sint-truidense",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-364138",
           "scorerName": "Aaron Bibout",
           "teamId": "sint-truidense",
           "ownGoal": true
@@ -2819,9 +2825,10 @@
     },
     "espn-401878928": {
       "kickoffUtc": "2026-11-29T15:00:00Z",
-      "detail": "full",
+      "detail": "scorers",
       "goals": [
         {
+          "scorerId": "espn-369978",
           "scorerName": "Mihajlo Cvetkovic",
           "teamId": "anderlecht",
           "ownGoal": false
@@ -2830,24 +2837,28 @@
     },
     "espn-401878927": {
       "kickoffUtc": "2026-11-29T17:30:00Z",
-      "detail": "full",
+      "detail": "scorers",
       "goals": [
         {
+          "scorerId": "espn-416555",
           "scorerName": "Salieu Drammeh",
           "teamId": "standard-liege",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-416555",
           "scorerName": "Salieu Drammeh",
           "teamId": "standard-liege",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-191222",
           "scorerName": "Brandon Mechele",
           "teamId": "standard-liege",
           "ownGoal": true
         },
         {
+          "scorerId": "espn-310325",
           "scorerName": "Freddie Potts",
           "teamId": "club-brugge",
           "ownGoal": false
@@ -2856,24 +2867,28 @@
     },
     "espn-401878925": {
       "kickoffUtc": "2026-11-29T18:15:00Z",
-      "detail": "full",
+      "detail": "scorers",
       "goals": [
         {
+          "scorerId": "espn-361211",
           "scorerName": "Relebohile Mofokeng",
           "teamId": "union-st-gilloise",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-157133",
           "scorerName": "Rob Schoofs",
           "teamId": "union-st-gilloise",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-3098895",
           "scorerName": "Josué Yamir Vergara Ortega",
           "teamId": "kaa-gent",
           "ownGoal": false
         },
         {
+          "scorerId": "espn-363067",
           "scorerName": "Denzel De Roeve",
           "teamId": "union-st-gilloise",
           "ownGoal": false
