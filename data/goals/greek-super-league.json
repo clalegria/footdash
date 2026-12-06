@@ -1914,6 +1914,42 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401896716": {
+      "kickoffUtc": "2026-12-06T15:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-212250",
+          "scorerName": "Cyriel Dessers",
+          "teamId": "panathinaikos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-320850",
+          "scorerName": "Elmin Rastoder",
+          "teamId": "panathinaikos",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896805": {
+      "kickoffUtc": "2026-12-06T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-229392",
+          "scorerName": "Aitor Cantalapiedra",
+          "teamId": "ofi-crete",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-183154",
+          "scorerName": "Taxiarchis Fountas",
+          "teamId": "ofi-crete",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

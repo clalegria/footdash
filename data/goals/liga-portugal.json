@@ -2850,6 +2850,56 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401885378": {
+      "kickoffUtc": "2026-12-06T15:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-156818",
+          "scorerName": "Sebastián Pérez",
+          "assistId": "espn-231196",
+          "assistName": "Jeremy Livolant",
+          "teamId": "casa-pia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-367661",
+          "scorerName": "Silvi Clua",
+          "teamId": "rio-ave",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-353127",
+          "scorerName": "Tamble",
+          "assistId": "espn-358393",
+          "assistName": "Francisco Petrasso",
+          "teamId": "rio-ave",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-301593",
+          "scorerName": "David Sousa",
+          "assistId": "espn-231196",
+          "assistName": "Jeremy Livolant",
+          "teamId": "casa-pia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401885383": {
+      "kickoffUtc": "2026-12-06T15:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-346760",
+          "scorerName": "Lovro Zvonarek",
+          "assistId": "espn-208850",
+          "assistName": "Joan Jordán",
+          "teamId": "estrela",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
