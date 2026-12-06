@@ -40,6 +40,8 @@ export type Competition = {
   hostId?: string;
   /** Where the browser's live check (src/live/) asks ESPN; absent for a competition ESPN lacks. */
   espn?: EspnLive;
+  /** How teams level on points are ordered; from config (# verify). Absent = goal difference. */
+  tiebreak?: "head-to-head" | "wins";
 };
 
 /** ESPN leagues of a competition, for the live check; from config `providers`. */
@@ -253,6 +255,11 @@ export type StandingRow = {
   form: ResultLetter[];
   /** Needs data/history; absent until roadmap phase 2. */
   trend?: Trend;
+  /**
+   * Set only in the browser, never by the ingest: the team is playing now and the numbers
+   * above include the live score (src/live/table.ts).
+   */
+  live?: true;
 };
 
 /** One line of a goals or assists leaderboard. */
@@ -279,6 +286,15 @@ export type SourceStatus = {
   stale: boolean;
 };
 
+/** One finished league match, kept for head-to-head tie-breaks. Goals exclude penalty shoot-outs. */
+export type LeagueResult = {
+  competitionId: string;
+  homeId: string;
+  awayId: string;
+  homeGoals: number;
+  awayGoals: number;
+};
+
 /** The whole of public/data/dashboard.json: everything the dashboard reads. */
 export type Snapshot = {
   /** The last run that changed any data. */
@@ -294,6 +310,8 @@ export type Snapshot = {
   /** The phases of cups and tournaments; empty for a plain league. */
   phases: Phase[];
   leaders: CompetitionLeaders[];
+  /** Every finished match of the season, only for a league whose tiebreak is "head-to-head". Absent in older snapshots. */
+  results?: LeagueResult[];
   sources: SourceStatus[];
   /** Team ids from config/teams.yaml, so the UI can tint them. */
   favourites: string[];

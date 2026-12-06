@@ -678,6 +678,38 @@ button {
 .tbl tbody tr.sel .pts {
   color: var(--color-primary-foreground);
 }
+/* A team playing now: the numbers that include the live score take the live colour, as the
+   calendar's live score does. A picked row keeps its own fill and text colour, so no green there. */
+.tbl tbody tr.live:not(.sel) td.live-n {
+  color: var(--color-primary);
+}
+/* A live row's label: flag, name (truncates) and the dot after it (always visible). */
+.team-line {
+  display: flex;
+  align-items: center;
+}
+.team-line .flag,
+.team-line .live-dot {
+  flex: none;
+}
+.team-line .team-text {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.tbl .live-dot {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  margin-left: 4px;
+  vertical-align: middle;
+  border-radius: 50%;
+  background: var(--color-primary);
+}
+.interest:disabled {
+  opacity: 0.5;
+}
 /* Club colours. The picked club's name in the calendar sits on a solid pill of its colour (--c),
    in black or white text (--on-c). Inline, so the name still truncates. A colour close to the
    card keeps it, outlined in the text colour (faint-*), as everywhere. */
@@ -1643,6 +1675,10 @@ button {
   border-radius: 50%;
   background: var(--color-primary);
 }
+/* On a picked row the dot takes the row's text colour, so it does not vanish into the fill. */
+.tbl tbody tr.sel .live-dot {
+  background: currentColor;
+}
 /* The live score between the names takes the live colour. */
 .m.live .score {
   color: var(--color-primary);
@@ -1664,7 +1700,8 @@ button {
   .spinner {
     animation: spin 0.8s linear infinite;
   }
-  .m .live-dot {
+  .m .live-dot,
+  .tbl .live-dot {
     animation: pulse 1.6s ease-in-out infinite;
   }
 }

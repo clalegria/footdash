@@ -22,6 +22,7 @@ import { isEuropeanFlag } from "../lib/flags.js";
 import { readGoalsOpen, saveGoalsOpen } from "../lib/goalsToggle.js";
 import { readInterestFilter, saveInterestFilter } from "../lib/interestFilter.js";
 import { readCalendarDays, readTopColumns } from "../lib/layout.js";
+import { readLiveScores, readLiveTables } from "../lib/liveSetting.js";
 import { phasesOf } from "../lib/phases.js";
 import { effectiveRoundTiers, readRoundTiers, roundMatches } from "../lib/roundTiers.js";
 import { loadSnapshot } from "../lib/snapshot.js";
@@ -54,6 +55,7 @@ import {
   readRecentLiveCheck,
   runLiveCheck,
 } from "../live/index.js";
+import { liveStandings } from "../live/table.js";
 import type { Competition, Snapshot, TablesView, Team } from "../model.js";
 
 /** Home: the desktop dashboard (tables on top, the day calendar below). */
@@ -106,6 +108,9 @@ function Dashboard() {
   const [calendarDays] = useState(readCalendarDays);
   // Club colours on or off, chosen on /settings; read once, on mount.
   const [clubColours] = useState(readClubColours);
+  // Live scores and live tables on or off, chosen on /settings; read once, on mount.
+  const [liveScores] = useState(readLiveScores);
+  const [liveTables] = useState(readLiveTables);
 
   // Which matches the calendar shows by team interest. Remembered.
   const [interestFilter, setInterestFilter] = useState<InterestFilter>(readInterestFilter);
@@ -176,7 +181,7 @@ function Dashboard() {
   // Once the snapshot is on screen, look for matches in play now: use a check made in the
   // last few minutes, else run one. Once per page load; there is no timer.
   useEffect(() => {
-    if (state.status !== "ready") return;
+    if (state.status !== "ready" || !liveScores) return;
     const snapshot = state.snapshot;
     const when = new Date();
     if (liveTargets(snapshot, when).length === 0) return;
@@ -193,7 +198,7 @@ function Dashboard() {
     return () => {
       cancelled = true;
     };
-  }, [state]);
+  }, [state, liveScores]);
 
   if (state.status !== "ready") {
     return (
@@ -213,9 +218,17 @@ function Dashboard() {
     );
   }
 
-  // The snapshot, with the live check laid over it once that has arrived.
-  const snapshot =
-    live.status === "done" ? applyLiveCheck(state.snapshot, live.check) : state.snapshot;
+  // The snapshot, with the live check laid over it once that has arrived, and the live
+  // results added to the tables if that is on (they are worked out from the raw snapshot).
+  const snapshot: Snapshot =
+    live.status === "done"
+      ? {
+          ...applyLiveCheck(state.snapshot, live.check),
+          standings: liveTables
+            ? liveStandings(state.snapshot, live.check)
+            : state.snapshot.standings,
+        }
+      : state.snapshot;
   const tiers = effectiveTiers(storedTiers, snapshot);
   const chosenTeamIds = [...tiers.main, ...tiers.secondary];
   // Rounds the owner counts as main or secondary; their matches skip the secondary-view rule.

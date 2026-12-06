@@ -5,6 +5,7 @@
  */
 import type {
   EspnLive,
+  LeagueResult,
   Match,
   Phase,
   Round,
@@ -64,6 +65,45 @@ export function espnLiveField(config: CompetitionConfig): { espn?: EspnLive } {
   const slugs = [slug];
   if (config.providers.espn_qualifying !== undefined) slugs.push(config.providers.espn_qualifying);
   return { espn: { slugs, assists: config.espn_assists } };
+}
+
+/** `tiebreak` for Competition: set only when config says head-to-head or wins, else nothing (goal difference). */
+export function tiebreakField(config: CompetitionConfig): { tiebreak?: "head-to-head" | "wins" } {
+  if (config.tiebreak === "head-to-head" || config.tiebreak === "wins") {
+    return { tiebreak: config.tiebreak };
+  }
+  return {};
+}
+
+/**
+ * Every finished match of the season with a score, for the browser to order a head-to-head
+ * table by when live scores change it. Only a head-to-head league has any; knockout matches
+ * (those in a "ties" phase) never count. Goals exclude penalty shoot-outs.
+ */
+export function leagueResultsOf(
+  config: CompetitionConfig,
+  matches: Match[],
+  phases: Phase[],
+): LeagueResult[] {
+  if (config.tiebreak !== "head-to-head") return [];
+  const knockoutIds = new Set(
+    phases
+      .filter((phase) => phase.kind === "ties")
+      .flatMap((phase) => phase.matches.map((m) => m.id)),
+  );
+  const results: LeagueResult[] = [];
+  for (const match of matches) {
+    if (match.status !== "FINISHED" || match.score === undefined) continue;
+    if (knockoutIds.has(match.id)) continue;
+    results.push({
+      competitionId: config.id,
+      homeId: match.home.id,
+      awayId: match.away.id,
+      homeGoals: match.score.home,
+      awayGoals: match.score.away,
+    });
+  }
+  return results;
 }
 
 /** The tables view a competition starts in: config's `view`, else by tier; a hosted cup takes its host's. */
@@ -219,6 +259,7 @@ export function buildCompetitionData(
       ...(config.flag !== undefined ? { flag: config.flag } : {}),
       ...flagMarkField(config),
       cutLines: config.cut_lines,
+      ...tiebreakField(config),
       defaultView: defaultViewOf(config, host),
       ...roundInterestField(config),
       ...(rounds.length > 0 ? { rounds } : {}),
@@ -230,5 +271,6 @@ export function buildCompetitionData(
     matches: weekMatches,
     phases,
     leaders: provider.leaders,
+    results: leagueResultsOf(config, provider.matches, provider.phases),
   };
 }

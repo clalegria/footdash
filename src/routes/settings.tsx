@@ -17,6 +17,12 @@ import {
   TOP_COLUMNS_MIN,
 } from "../lib/layout.js";
 import {
+  readLiveScores,
+  readLiveTables,
+  writeLiveScores,
+  writeLiveTables,
+} from "../lib/liveSetting.js";
+import {
   clearRoundTiers,
   effectiveRoundTiers,
   groupOfferedCompetitions,
@@ -154,6 +160,8 @@ function DisplaySection() {
   const [topColumns, setTopColumns] = useState(readTopColumns);
   const [calendarDays, setCalendarDays] = useState(readCalendarDays);
   const [clubColours, setClubColours] = useState(readClubColours);
+  const [liveScores, setLiveScores] = useState(readLiveScores);
+  const [liveTables, setLiveTables] = useState(readLiveTables);
 
   return (
     <section className="settings-section" aria-labelledby="display-heading">
@@ -219,6 +227,63 @@ function DisplaySection() {
         </fieldset>
       </div>
       <p className="hint">{t.clubColoursHint}</p>
+      <div className="setting-row">
+        <span>{t.liveScores}</span>
+        <fieldset className="interest" aria-label={t.liveScores}>
+          <button
+            type="button"
+            className="interest-btn"
+            aria-pressed={liveScores}
+            onClick={() => {
+              setLiveScores(true);
+              writeLiveScores(true);
+            }}
+          >
+            {t.on}
+          </button>
+          <button
+            type="button"
+            className="interest-btn"
+            aria-pressed={!liveScores}
+            onClick={() => {
+              setLiveScores(false);
+              writeLiveScores(false);
+            }}
+          >
+            {t.off}
+          </button>
+        </fieldset>
+      </div>
+      <p className="hint">{t.liveScoresHint}</p>
+      <div className="setting-row">
+        <span>{t.liveTables}</span>
+        {/* Live tables need the live scores; with those off the buttons are locked, the choice kept. */}
+        <fieldset className="interest" aria-label={t.liveTables} disabled={!liveScores}>
+          <button
+            type="button"
+            className="interest-btn"
+            aria-pressed={liveTables}
+            onClick={() => {
+              setLiveTables(true);
+              writeLiveTables(true);
+            }}
+          >
+            {t.on}
+          </button>
+          <button
+            type="button"
+            className="interest-btn"
+            aria-pressed={!liveTables}
+            onClick={() => {
+              setLiveTables(false);
+              writeLiveTables(false);
+            }}
+          >
+            {t.off}
+          </button>
+        </fieldset>
+      </div>
+      <p className="hint">{t.liveTablesHint}</p>
     </section>
   );
 }

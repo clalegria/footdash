@@ -38,6 +38,8 @@ const competitionObjectSchema = z.object({
   espn_assists: z.boolean().default(true),
   /** A line is drawn under each of these table positions; empty when none. */
   cut_lines: z.array(z.number().int()).default([]),
+  /** How teams level on points are ordered in a league table: goal difference (default), head-to-head, or most wins. */
+  tiebreak: z.enum(["goal-difference", "head-to-head", "wins"]).default("goal-difference"),
   providers: z.object({
     /** football-data.org competition code, e.g. "PL". */
     footballData: z.string().optional(),

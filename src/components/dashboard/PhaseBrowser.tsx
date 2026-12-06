@@ -164,19 +164,29 @@ export function PhaseBrowser({
                 // colour; the others stay plain.
                 const picked = selected ? pickedProps(team?.colour) : undefined;
                 const leader = !selected && row.position === 1 ? rowProps(team?.colour) : undefined;
-                const teamLabel = (
-                  <>
-                    {isContinentalFlag(competition.flag) && hasFlag(team?.country) ? (
-                      <Flag
-                        code={team.country}
-                        title={t.countryName[team.country] ?? team.country}
-                      />
-                    ) : null}
-                    {team?.shortName ?? row.teamId}
-                  </>
-                );
+                const flag =
+                  isContinentalFlag(competition.flag) && hasFlag(team?.country) ? (
+                    <Flag code={team.country} title={t.countryName[team.country] ?? team.country} />
+                  ) : null;
+                const shortName = team?.shortName ?? row.teamId;
+                // A live row puts the dot after the name in a flex line, so a long name truncates
+                // on its own and the dot stays visible; the other rows are plain inline text.
+                const teamLabel =
+                  row.live === true ? (
+                    <span className="team-line">
+                      {flag}
+                      <span className="team-text">{shortName}</span>
+                      <span className="live-dot" title={t.liveNow} aria-hidden="true" />
+                    </span>
+                  ) : (
+                    <>
+                      {flag}
+                      {shortName}
+                    </>
+                  );
                 const rowClasses = [
                   line.cutAfter ? "cut" : "",
+                  row.live === true ? "live" : "",
                   selected ? "sel" : "",
                   picked?.className ?? "",
                   leader?.className ?? "",
@@ -210,18 +220,18 @@ export function PhaseBrowser({
                           </button>
                         )}
                       </td>
-                      <td className="num">{row.played}</td>
+                      <td className="num live-n">{row.played}</td>
                       {full ? (
                         <>
-                          <td className="num">{row.won}</td>
-                          <td className="num">{row.drawn}</td>
-                          <td className="num">{row.lost}</td>
-                          <td className="num">{row.gf}</td>
-                          <td className="num">{row.ga}</td>
-                          <td className="num">{row.gd}</td>
+                          <td className="num live-n">{row.won}</td>
+                          <td className="num live-n">{row.drawn}</td>
+                          <td className="num live-n">{row.lost}</td>
+                          <td className="num live-n">{row.gf}</td>
+                          <td className="num live-n">{row.ga}</td>
+                          <td className="num live-n">{row.gd}</td>
                         </>
                       ) : null}
-                      <td className="num pts">{row.points}</td>
+                      <td className="num pts live-n">{row.points}</td>
                       <td>
                         <FormMarks form={row.form} />
                       </td>

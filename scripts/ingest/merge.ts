@@ -57,6 +57,7 @@ export function mergeWithPrevious(
     matches: [],
     phases: [],
     leaders: [],
+    results: [],
     sources: [],
     favourites: options.favourites,
     follow: options.follow,
@@ -74,6 +75,7 @@ export function mergeWithPrevious(
       snapshot.matches.push(...data.matches);
       snapshot.phases.push(...data.phases);
       snapshot.leaders.push(data.leaders);
+      snapshot.results?.push(...data.results);
       snapshot.sources.push({
         competitionId: id,
         provider: result.provider,
@@ -107,6 +109,7 @@ export function mergeWithPrevious(
     snapshot.matches.push(...matches);
     snapshot.phases.push(...phases);
     snapshot.leaders.push(...leaders);
+    snapshot.results?.push(...(previous.results ?? []).filter((r) => r.competitionId === id));
     if (result.kind === "kept") {
       // Not fetched on purpose: not stale, and its source entry stays as it was.
       if (oldSource !== undefined) snapshot.sources.push(oldSource);

@@ -19,6 +19,10 @@ The Vite React app that reads `public/data/*.json`. Page design: `docs/design/pr
 - **Never fetch a provider from the browser**, except `src/live/`: one keyless ESPN check per
   page load, at most every 5 minutes, whose result is applied to the snapshot as canonical
   `Match` fields; components never see ESPN's shape. No keys, no other third-party API.
+- **Live tables**: `src/live/table.ts` adds the live check's scores to the standings in the
+  browser (`StandingRow.live`); the order follows config `tiebreak` (head-to-head uses
+  `Snapshot.results`), approximately. Live scores and live tables are each switched off on
+  /settings.
 - A "likely" channel (rights map) renders differently from a confirmed one. UK/ES/US
   channels show on hovering the PT channel and in an opened fixture; the all-goals toggle
   never opens a fixture's TV panel.

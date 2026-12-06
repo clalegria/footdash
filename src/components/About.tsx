@@ -131,8 +131,9 @@ function AboutTextEn({ age }: { age: number }) {
       </Section>
       <Section heading="What it isn’t">
         <p>
-          No live scores, no player, squad or transfer data, no match stats, and no betting. For
-          that, try <Out href="https://www.zerozero.pt">Zerozero</Out> or{" "}
+          No live-score polling (scores are checked once, when the page opens), no player, squad or
+          transfer data, no match stats, and no betting. For that, try{" "}
+          <Out href="https://www.zerozero.pt">Zerozero</Out> or{" "}
           <Out href="https://www.transfermarkt.pt">Transfermarkt</Out>.
         </p>
       </Section>

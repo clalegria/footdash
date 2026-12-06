@@ -129,6 +129,7 @@ export const snapshotSchema = z.object({
       flag: z.string().optional(),
       flagMark: z.string().optional(),
       cutLines: z.array(z.number()),
+      tiebreak: z.enum(["head-to-head", "wins"]).optional(),
       defaultView: z.enum(["main", "secondary", "national"]),
       rounds: z.array(z.object({ id: z.string(), name: z.string() })).optional(),
       hostId: z.string().optional(),
@@ -161,6 +162,18 @@ export const snapshotSchema = z.object({
       assists: z.array(leaderSchema),
     }),
   ),
+  // Only head-to-head leagues; an older snapshot has none.
+  results: z
+    .array(
+      z.object({
+        competitionId: z.string(),
+        homeId: z.string(),
+        awayId: z.string(),
+        homeGoals: z.number(),
+        awayGoals: z.number(),
+      }),
+    )
+    .optional(),
   sources: z.array(
     z.object({
       competitionId: z.string(),

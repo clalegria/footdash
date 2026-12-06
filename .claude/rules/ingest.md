@@ -50,11 +50,11 @@ Node scripts (run with `tsx`) that fetch providers and write the snapshot the UI
 - **Leaders are counted by us** (`/statistics` lags a day+) from `data/goals/<id>.json`
   (`goalStore.ts`); older summaries are backfilled (`BACKFILL_RUN_BUDGET` a run in all, inside the 30-min job; stops at a failed
   request); `espn_assists: false` skips them; `qualifying_rounds` never count; a new season starts at 0.
+- **`Snapshot.results`** (finished scores) is kept only for leagues whose config `tiebreak` is
+  `head-to-head`, for the browser's live tables; stale, kept and `--local` runs carry it over.
 - **Fetch only what changed** (`args.ts`): a config-only change is `--local` (no network;
   `applyConfig`, which every mode ends in); a new competition is `--competitions <id>`; a new
   kind of data gets its own `--only <kind>` entry on the previous snapshot. Never a full fetch unasked.
-- **Schedule** (`ingest.yml`): `scripts/schedule/plan.ts` decides each hourly run from the
-  snapshot alone (no state elsewhere), including any configured competition missing from
-  it; its windows are tuning, change them only if asked. Reruns overwrite the day's `data/history/`.
-- **Keys** come from the environment (`.env` locally, Actions secrets in CI); never log them
-  or write them under `public/` or `src/`.
+- **Schedule** (`ingest.yml`): `scripts/schedule/plan.ts` decides each run from the snapshot
+  alone, including any configured competition missing from it; change its windows only if asked.
+- **Keys** come from the environment (`.env`, Actions secrets); never log them or write them under `public/` or `src/`.

@@ -173,6 +173,14 @@ describe("config files", () => {
     }
   });
 
+  it("every competition has a known tiebreak, goal difference by default", () => {
+    for (const competition of loadCompetitions().competitions) {
+      expect(["goal-difference", "head-to-head", "wins"], competition.id).toContain(
+        competition.tiebreak,
+      );
+    }
+  });
+
   it("europa-league and conference-league are Tier A in the secondary view", () => {
     const { competitions } = loadCompetitions();
     for (const id of ["europa-league", "conference-league"]) {

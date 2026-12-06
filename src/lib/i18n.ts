@@ -163,6 +163,12 @@ export type Dictionary = {
   calendarDays: string;
   clubColours: string;
   clubColoursHint: string;
+  liveScores: string;
+  liveScoresHint: string;
+  liveTables: string;
+  liveTablesHint: string;
+  /** A table row's dot while that team is playing. */
+  liveNow: string;
   on: string;
   off: string;
   tierMain: string;
@@ -457,6 +463,12 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     calendarDays: "Dias no calendário",
     clubColours: "Cores dos clubes",
     clubColoursHint: "Mostrar as cores dos clubes nas tabelas, golos e assistências e calendário",
+    liveScores: "Resultados ao vivo",
+    liveScoresHint:
+      "Consultar a ESPN para os resultados dos jogos a decorrer quando abres a página",
+    liveTables: "Tabelas ao vivo",
+    liveTablesHint: "Somar os resultados dos jogos a decorrer às tabelas",
+    liveNow: "A jogar agora",
     on: "Sim",
     off: "Não",
     tierMain: "Principal",
@@ -710,6 +722,11 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     calendarDays: "Calendar days",
     clubColours: "Club colours",
     clubColoursHint: "Show clubs' colours in the tables, goals and assists and calendar",
+    liveScores: "Live scores",
+    liveScoresHint: "Check ESPN for scores of matches in play when the page opens",
+    liveTables: "Live tables",
+    liveTablesHint: "Add the scores of matches in play to the league tables",
+    liveNow: "Playing now",
     on: "On",
     off: "Off",
     tierMain: "Main",

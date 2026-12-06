@@ -8,6 +8,7 @@ import {
   espnLiveField,
   hostOf,
   needsFullHistory,
+  tiebreakField,
   type Windows,
 } from "./build.js";
 import { createTeamResolver } from "./teamIdentity.js";
@@ -52,6 +53,7 @@ describe("buildCompetitionData", () => {
       code: config.code,
       ...(config.flag !== undefined ? { flag: config.flag } : {}),
       cutLines: config.cut_lines,
+      ...tiebreakField(config),
       defaultView: "main",
       espn: { slugs: [config.providers.espn], assists: config.espn_assists },
     });
@@ -141,6 +143,59 @@ describe("buildCompetitionData", () => {
     expect(data.competition.season).toBe("2026-27");
     expect(data.competition.cutLines).toEqual(configOf("champions-league").cut_lines);
     expect(data.standings.length).toBe(provider.standings.length);
+  });
+});
+
+describe("results and tiebreak", () => {
+  const provider = providerCompetitionFromFixtures(
+    "liga-portugal",
+    "por1",
+    createTeamResolver(teamsFile.teams),
+  );
+  const headToHead = { ...configOf("liga-portugal"), tiebreak: "head-to-head" as const };
+
+  it("a head-to-head league sets tiebreak and keeps every finished scored match", () => {
+    const data = buildCompetitionData(headToHead, provider, NOW, windows);
+    expect(data.competition.tiebreak).toBe("head-to-head");
+    const finished = provider.matches.filter((m) => m.status === "FINISHED" && m.score);
+    expect(finished.length).toBeGreaterThan(0);
+    expect(data.results.length).toBe(finished.length);
+    const first = finished[0];
+    expect(data.results[0]).toEqual({
+      competitionId: "liga-portugal",
+      homeId: first?.home.id,
+      awayId: first?.away.id,
+      homeGoals: first?.score?.home,
+      awayGoals: first?.score?.away,
+    });
+  });
+
+  it("a wins league sets tiebreak but keeps no results", () => {
+    const data = buildCompetitionData({ ...headToHead, tiebreak: "wins" }, provider, NOW, windows);
+    expect(data.competition.tiebreak).toBe("wins");
+    expect(data.results).toEqual([]);
+  });
+
+  it("goal difference leaves tiebreak absent and keeps no results", () => {
+    const config = { ...headToHead, tiebreak: "goal-difference" as const };
+    const data = buildCompetitionData(config, provider, NOW, windows);
+    expect("tiebreak" in data.competition).toBe(false);
+    expect(data.results).toEqual([]);
+  });
+
+  it("leaves out matches that sit in a knockout phase", () => {
+    const finished = provider.matches.filter((m) => m.status === "FINISHED" && m.score);
+    const knockout = finished[0];
+    if (knockout === undefined) throw new Error("fixture has no finished match");
+    const phase: Phase = {
+      competitionId: "liga-portugal",
+      name: "Play-off",
+      kind: "ties",
+      order: 1,
+      matches: [knockout],
+    };
+    const data = buildCompetitionData(headToHead, { ...provider, phases: [phase] }, NOW, windows);
+    expect(data.results.length).toBe(finished.length - 1);
   });
 });
 

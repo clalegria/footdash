@@ -5,6 +5,7 @@
 import type {
   Competition,
   CompetitionLeaders,
+  LeagueResult,
   Match,
   Phase,
   StandingRow,
@@ -39,6 +40,8 @@ export type CompetitionData = {
   /** Phases worth showing: knockout ones with matches, group ones with a table. */
   phases: Phase[];
   leaders: CompetitionLeaders;
+  /** Every finished match of the season; only for a head-to-head league, else empty. */
+  results: LeagueResult[];
 };
 
 /**

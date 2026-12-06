@@ -21,7 +21,7 @@ const RECENT_MS = 5 * 60 * 1000;
 const REQUEST_TIMEOUT_MS = 10_000;
 
 /** Every match of the snapshot, the week's and the phases', once each (by id). */
-function allMatches(snapshot: Snapshot): Match[] {
+export function allMatches(snapshot: Snapshot): Match[] {
   const byId = new Map<string, Match>();
   for (const match of [...snapshot.matches, ...snapshot.phases.flatMap((p) => p.matches)]) {
     if (!byId.has(match.id)) byId.set(match.id, match);

@@ -195,6 +195,21 @@ describe("mergeWithPrevious", () => {
     expect(snapshot.competitions).toEqual([]);
   });
 
+  it("keeps a stale or kept competition's previous results", () => {
+    const withResults = {
+      ...dataFor("liga-portugal", T1),
+      results: [
+        { competitionId: "liga-portugal", homeId: "a", awayId: "b", homeGoals: 2, awayGoals: 1 },
+      ],
+    };
+    const first = mergeWithPrevious(null, [ok(withResults)], options(T1)).snapshot;
+    expect(first.results).toEqual(withResults.results);
+    for (const result of [failed("liga-portugal"), kept("liga-portugal")]) {
+      const { snapshot } = mergeWithPrevious(first, [result], options(T2));
+      expect(snapshot.results).toEqual(withResults.results);
+    }
+  });
+
   it("does not carry over a competition the previous snapshot never had", () => {
     const first = mergeWithPrevious(null, [ok(dataFor("liga-portugal", T1))], options(T1)).snapshot;
     const { snapshot } = mergeWithPrevious(first, [failed("champions-league")], options(T2));

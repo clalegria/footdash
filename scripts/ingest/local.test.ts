@@ -129,6 +129,25 @@ describe("applyConfig", () => {
     expect(other !== undefined && "flagMark" in other).toBe(false);
   });
 
+  it("keeps results only for competitions whose config tiebreak is head-to-head", () => {
+    const results = [
+      { competitionId: "liga-portugal", homeId: "a", awayId: "b", homeGoals: 1, awayGoals: 0 },
+      { competitionId: "champions-league", homeId: "c", awayId: "d", homeGoals: 2, awayGoals: 2 },
+    ];
+    const before = { ...snapshotOf(), results };
+    const h2h = { ...configOf("liga-portugal"), tiebreak: "head-to-head" as const };
+    const plain = { ...configOf("champions-league"), tiebreak: "goal-difference" as const };
+    const kept = applyConfig(before, options({ competitions: [h2h, plain] }));
+    expect(kept.snapshot.results).toEqual([results[0]]);
+    expect(kept.snapshot.competitions[0]?.tiebreak).toBe("head-to-head");
+    const dropped = applyConfig(
+      before,
+      options({ competitions: [{ ...h2h, tiebreak: "wins" }, plain] }),
+    );
+    expect(dropped.snapshot.results).toEqual([]);
+    expect(dropped.snapshot.competitions[0]?.tiebreak).toBe("wins");
+  });
+
   it("takes favourites and follow from config", () => {
     const { snapshot } = applyConfig(
       snapshotOf(),

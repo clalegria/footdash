@@ -14,6 +14,7 @@ import {
   hostIdField,
   hostOf,
   roundInterestField,
+  tiebreakField,
 } from "./build.js";
 import { applyHighlights, type HighlightReport, type HighlightsInput } from "./highlights.js";
 import { referencedTeamIds } from "./merge.js";
@@ -64,6 +65,7 @@ function withConfig(
     ...(config.flag !== undefined ? { flag: config.flag } : {}),
     ...flagMarkField(config),
     cutLines: config.cut_lines,
+    ...tiebreakField(config),
     defaultView: defaultViewOf(config, host),
     ...roundInterestField(config),
     ...(old.rounds === undefined ? {} : { rounds: old.rounds }),
@@ -152,6 +154,10 @@ export function applyConfig(snapshot: Snapshot, options: ConfigOptions): ConfigR
   const phases = snapshot.phases.filter((phase) => isKept(phase.competitionId));
   const leaders = snapshot.leaders.filter((entry) => isKept(entry.competitionId));
   const sources = snapshot.sources.filter((source) => isKept(source.competitionId));
+  // Results are only for a head-to-head league: a config change adds or drops them.
+  const results = (snapshot.results ?? []).filter(
+    (entry) => configById.get(entry.competitionId)?.tiebreak === "head-to-head",
+  );
 
   // Teams only go when a competition does: nothing else changes who is mentioned.
   let teams = snapshot.teams;
@@ -188,6 +194,7 @@ export function applyConfig(snapshot: Snapshot, options: ConfigOptions): ConfigR
       matches: finalMatches,
       phases,
       leaders,
+      results,
       sources,
       favourites: options.favourites,
       follow: options.follow,

@@ -7,7 +7,8 @@ What footdash shows and how it is put together. DECIDED unless marked.
   lineups, betting odds, user accounts. Link out (Zerozero, Transfermarkt) instead.
 - DECIDED (2026-12-06): live scores, checked once per page load (at most every 5 minutes)
   by the browser straight from ESPN (`src/live/`), for matches in play or not yet caught up
-  by the snapshot: score, minute, goals, assists and red cards. No live tables, no polling.
+  by the snapshot: score, minute, goals, assists and red cards, and added to the league
+  tables. No polling.
 
 ## Competition tiers
 Tiers live in `config/competitions.yaml`; this is what each tier shows.
