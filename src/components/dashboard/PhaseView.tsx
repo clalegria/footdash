@@ -1,3 +1,4 @@
+import { liveMinuteLabel, withClockStatus } from "../../lib/dashboard.js";
 import { tiesOf } from "../../lib/phases.js";
 import { formatKickoffTime, formatMatchDay } from "../../lib/time.js";
 import type { Match, Phase, Team } from "../../model.js";
@@ -18,6 +19,8 @@ type Props = {
 export function PhaseView({ phase, teams, showClubFlags, selectedTeamId, onSelectTeam }: Props) {
   const { t, lang } = useLang();
   const ties = tiesOf(phase);
+  // Read when drawn: the dashboard redraws every minute, which moves a live minute on.
+  const now = new Date();
 
   function teamButton(teamId: string, winnerId: string | undefined) {
     const team = teams.get(teamId);
@@ -88,14 +91,29 @@ export function PhaseView({ phase, teams, showClubFlags, selectedTeamId, onSelec
           .join(" ");
         return (
           <div className="tie" key={tie.legs.map((m) => m.id).join("+")}>
-            {tie.legs.map((match) => (
-              <div className="tie-leg" key={match.id}>
-                <span className="tie-day">{formatMatchDay(match.kickoffUtc, lang)}</span>
-                <span className="tie-home">{teamButton(match.home.id, tie.winnerId)}</span>
-                <span className="tie-score">{middle(match)}</span>
-                <span className="tie-away">{teamButton(match.away.id, tie.winnerId)}</span>
-              </div>
-            ))}
+            {tie.legs.map((leg) => {
+              // Live as the calendar has it: the live check said so, or the clock says it has kicked off.
+              const match = withClockStatus(leg, now);
+              const live = match.status === "LIVE";
+              return (
+                <div className={live ? "tie-leg live" : "tie-leg"} key={match.id}>
+                  <span className="tie-day">
+                    {formatMatchDay(match.kickoffUtc, lang)}
+                    {live ? (
+                      <>
+                        <span className="live-dot" title={t.liveNow} aria-hidden="true" />
+                        {match.liveClock === undefined
+                          ? t.statusLong.LIVE
+                          : liveMinuteLabel(match.liveClock, now, t)}
+                      </>
+                    ) : null}
+                  </span>
+                  <span className="tie-home">{teamButton(match.home.id, tie.winnerId)}</span>
+                  <span className="tie-score">{middle(match)}</span>
+                  <span className="tie-away">{teamButton(match.away.id, tie.winnerId)}</span>
+                </div>
+              );
+            })}
             {summary === "" ? null : <div className="tie-agg">{summary}</div>}
           </div>
         );
