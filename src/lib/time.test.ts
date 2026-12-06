@@ -149,3 +149,15 @@ describe("formatLongDay", () => {
     expect(formatLongDay("2026-11-29", "pt")).toBe("29 de novembro de 2026");
   });
 });
+
+describe("daylight saving boundaries", () => {
+  it("jumps from 00:59 to 02:00 when Madeira springs forward", () => {
+    expect(formatKickoffTime("2026-03-29T00:59:00Z")).toBe("00:59");
+    expect(formatKickoffTime("2026-03-29T01:00:00Z")).toBe("02:00");
+  });
+
+  it("repeats the hour when Madeira falls back", () => {
+    expect(formatKickoffTime("2026-10-25T00:59:00Z")).toBe("01:59");
+    expect(formatKickoffTime("2026-10-25T01:00:00Z")).toBe("01:00");
+  });
+});

@@ -2,12 +2,44 @@
  * Display of kick-off times. Everything stored is a UTC ISO string; it becomes
  * Madeira local time only here, at the edge of the UI.
  */
-import { TZDate } from "@date-fns/tz";
 import { addDays, format } from "date-fns";
 import { enGB, pt } from "date-fns/locale";
 
 /** The owner's zone. Always the same offset as Lisbon (UTC+0 winter, UTC+1 summer). */
 export const DISPLAY_TIME_ZONE = "Atlantic/Madeira";
+
+// Reads an instant's Madeira wall clock. Plain Intl, because @date-fns/tz needs
+// `timeZoneName: "longOffset"`, which Chrome before 95 (an LG webOS 22 TV) lacks.
+const madeiraParts = new Intl.DateTimeFormat("en-GB", {
+  timeZone: DISPLAY_TIME_ZONE,
+  year: "numeric",
+  month: "2-digit",
+  day: "2-digit",
+  hour: "2-digit",
+  minute: "2-digit",
+  second: "2-digit",
+  hourCycle: "h23",
+});
+
+/**
+ * A Date whose machine-local fields (year to second) equal Madeira's wall clock at that
+ * instant, so date-fns `format` prints Madeira time. Only for formatting: the instant
+ * it stands for is not the original one.
+ */
+function madeiraWallClock(utc: string | number | Date): Date {
+  const parts: Record<string, number> = {};
+  for (const part of madeiraParts.formatToParts(new Date(utc))) {
+    parts[part.type] = Number(part.value);
+  }
+  return new Date(
+    parts.year ?? 1970,
+    (parts.month ?? 1) - 1,
+    parts.day ?? 1,
+    parts.hour ?? 0,
+    parts.minute ?? 0,
+    parts.second ?? 0,
+  );
+}
 
 /** The two display languages. Kept here so this file needs nothing from the UI. */
 export type TimeLang = "pt" | "en";
@@ -27,30 +59,30 @@ function capitalizeWords(text: string): string {
 /** "Sáb 21 Nov" (pt) or "Sat 21 Nov" (en): short weekday, day, short month, Madeira time. */
 export function formatMatchDay(kickoffUtc: string, lang: TimeLang = "pt"): string {
   return capitalizeWords(
-    format(new TZDate(kickoffUtc, DISPLAY_TIME_ZONE), "EEE d MMM", { locale: localeFor(lang) }),
+    format(madeiraWallClock(kickoffUtc), "EEE d MMM", { locale: localeFor(lang) }),
   );
 }
 
 /** "Sáb 21 Nov, 14:05" / "Sat 21 Nov, 14:05": day and 24-hour time in Madeira time. */
 export function formatUpdated(utc: string, lang: TimeLang = "pt"): string {
   return capitalizeWords(
-    format(new TZDate(utc, DISPLAY_TIME_ZONE), "EEE d MMM, HH:mm", { locale: localeFor(lang) }),
+    format(madeiraWallClock(utc), "EEE d MMM, HH:mm", { locale: localeFor(lang) }),
   );
 }
 
 /** "15:17": 24-hour time in Madeira time, for when the data was last checked. */
 export function formatCheckTime(utc: string): string {
-  return format(new TZDate(utc, DISPLAY_TIME_ZONE), "HH:mm");
+  return format(madeiraWallClock(utc), "HH:mm");
 }
 
 /** "20:45": 24-hour kick-off time in Madeira time. */
 export function formatKickoffTime(kickoffUtc: string): string {
-  return format(new TZDate(kickoffUtc, DISPLAY_TIME_ZONE), "HH:mm");
+  return format(madeiraWallClock(kickoffUtc), "HH:mm");
 }
 
 /** "2026-11-21": the Madeira calendar day a UTC instant falls on. */
 export function madeiraDayKey(utc: string | Date): string {
-  return format(new TZDate(new Date(utc).getTime(), DISPLAY_TIME_ZONE), "yyyy-MM-dd");
+  return format(madeiraWallClock(utc), "yyyy-MM-dd");
 }
 
 /** One day column of the calendar. */
@@ -68,7 +100,9 @@ export type CalendarDay = {
  * today, so offset 0 is today (when it is in the window) whatever the shift.
  */
 export function calendarDays(now: string | Date, before = 3, after = 3, shift = 0): CalendarDay[] {
-  const today = new TZDate(new Date(now).getTime(), DISPLAY_TIME_ZONE);
+  // Noon of the Madeira day, so adding days can never land in the machine's own DST gap.
+  const wall = madeiraWallClock(now);
+  const today = new Date(wall.getFullYear(), wall.getMonth(), wall.getDate(), 12);
   const days: CalendarDay[] = [];
   for (let offset = -before + shift; offset <= after + shift; offset++) {
     days.push({ key: format(addDays(today, offset), "yyyy-MM-dd"), offset });

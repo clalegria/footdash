@@ -13,6 +13,89 @@
       href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='8' cy='8' r='7' fill='%23f5f3f0'/><path fill='%2316191d' d='M8 5l2.4 1.7-.9 2.8H6.5l-.9-2.8z'/></svg>"
     />
     <script>
+      // Shows script errors on screen. The LG TV's browser has no dev tools, so this is
+      // the only way to see why a page is blank there. Only syntax Chrome 87 reads and
+      // inline styles: it must work even when the app or its stylesheet failed to load.
+      (() => {
+        var queue = [];
+        var list = null;
+
+        function isNoise(text, source) {
+          // plugin-legacy's deliberate probe: a module that fails on purpose so
+          // old browsers fall back to the legacy bundle.
+          if (text.indexOf("import.meta.resolve not supported") !== -1) return true;
+          // The same probe as the browser reports it: an opaque error with no file.
+          if (text.indexOf("Script error.") !== -1 && !source) return true;
+          // Harmless: a resize observer that needed another frame.
+          if (text.indexOf("ResizeObserver loop") !== -1) return true;
+          return false;
+        }
+
+        function buildPanel() {
+          var panel = document.createElement("div");
+          panel.setAttribute("role", "alert");
+          panel.style.cssText =
+            "position:fixed;left:0;right:0;bottom:0;z-index:2147483647;max-height:40vh;" +
+            "overflow:auto;box-sizing:border-box;padding:8px 40px 8px 8px;" +
+            "background:rgba(90,0,0,0.92);color:#fff;font:14px monospace;" +
+            "white-space:pre-wrap;word-break:break-word;";
+          var close = document.createElement("button");
+          close.textContent = "×";
+          close.setAttribute("aria-label", "Close");
+          close.style.cssText =
+            "position:absolute;right:8px;top:4px;width:28px;height:28px;" +
+            "font:20px monospace;background:#fff;color:#000;border:0;cursor:pointer;";
+          close.onclick = () => {
+            panel.style.display = "none";
+          };
+          panel.appendChild(close);
+          list = document.createElement("div");
+          panel.appendChild(list);
+          document.body.appendChild(panel);
+          return panel;
+        }
+
+        var panelEl = null;
+
+        function flush() {
+          if (!document.body || queue.length === 0) return;
+          if (!panelEl) panelEl = buildPanel();
+          panelEl.style.display = "block";
+          while (queue.length > 0) {
+            const line = document.createElement("div");
+            line.style.cssText = "margin:0 0 8px;border-bottom:1px solid #a55;padding-bottom:4px;";
+            line.textContent = queue.shift();
+            list.appendChild(line);
+          }
+        }
+
+        function report(text, source) {
+          if (isNoise(text, source)) return;
+          queue.push(text);
+          // Before <body> exists, wait; flush also runs once the document is parsed.
+          flush();
+        }
+
+        window.addEventListener("error", (event) => {
+          var text = String(event.message);
+          if (event.filename) {
+            text += `\n${event.filename}:${event.lineno}:${event.colno}`;
+          }
+          if (event.error?.stack) text += `\n${event.error.stack}`;
+          report(text, event.filename);
+        });
+
+        window.addEventListener("unhandledrejection", (event) => {
+          var reason = event.reason;
+          var text = `Unhandled rejection: ${String(reason?.message ?? reason)}`;
+          if (reason?.stack) text += `\n${reason.stack}`;
+          report(text, "promise");
+        });
+
+        document.addEventListener("DOMContentLoaded", flush);
+      })();
+    </script>
+    <script>
       // Runs before first paint so nobody sees a flash of the wrong theme. Light is
       // the default: every reader gets it unless they chose dark (key shared with
       // src/lib/theme.ts). Dark stays the plain CSS, so this script sets light.

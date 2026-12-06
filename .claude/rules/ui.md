@@ -29,3 +29,7 @@ The Vite React app that reads `public/data/*.json`. Page design: `docs/design/pr
 - A user-visible change adds a plain line to `src/lib/whatsNew.json` (newest day first, one entry per day; each item has `en` and `pt`); the About page shows it.
 - Routes are TanStack Router file routes in `src/routes/`; `routeTree.gen.ts` is generated,
   never edited.
+- **The owner's LG TV runs Chrome 87.** `vite.config.ts` adds a legacy bundle, lowers the
+  CSS and unwraps Tailwind's `@layer`s; never rely on `:has()`, `@container`, `dvh`,
+  `:where()`/`:is()` or newer `Intl` options for the desktop layout without a fallback.
+  `index.html` shows script errors on screen, for the TV.

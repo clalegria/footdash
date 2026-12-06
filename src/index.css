@@ -82,6 +82,15 @@ body,
 }
 
 /*
+ * Tailwind's preflight hides [hidden] through :where(), which Chrome before 88 drops.
+ * Radix Tabs hides inactive panels with the hidden attribute, so say it plainly.
+ */
+[hidden]:not([hidden="until-found"]) {
+  /* biome-ignore lint/complexity/noImportantStyles: must beat any display set on the panel */
+  display: none !important;
+}
+
+/*
  * The whole page at 100% by default (a touch bigger than the raw sizes below: the
  * --base-zoom factor, 1.1, or 1.2 on a phone), scaled like the browser's zoom: every px size
  * below scales together, so fixed row heights still fit their text. Percentage
@@ -771,6 +780,7 @@ button {
 .sc h3 .long {
   display: none;
 }
+/* Chrome before 105 has no container queries: the short label then always shows. */
 @container (min-width: 84px) {
   .sc h3 .short {
     display: none;
@@ -1296,6 +1306,9 @@ button {
 @media (max-width: 559px) {
   .app.dash {
     /* The zoom scales this length too, so divide it out: the page fills exactly the screen. */
+    /* 100vh first: Chrome before 108 has no dvh. */
+    height: calc(100vh / (var(--zoom, 1) * var(--base-zoom)));
+    /* biome-ignore lint/suspicious/noDuplicateProperties: 100vh is the fallback for Chrome before 108 */
     height: calc(100dvh / (var(--zoom, 1) * var(--base-zoom)));
     min-height: 0;
     overflow: hidden;
@@ -1369,6 +1382,7 @@ button {
    * A league page is a column the height of the page: the header fixed, the table rows
    * scrolling (sticky header), the leaders pinned at the bottom.
    */
+  /* :has() needs Chrome 105+; the rules below only affect phones, never a TV. */
   .app.phone .pager-page:has(> .lg) {
     overflow-y: hidden;
   }

@@ -3,3 +3,5 @@
 # It arrives via tsx, which runs the ingestion and probe scripts.
 allowBuilds:
   esbuild: true
+  # core-js arrives via @vitejs/plugin-legacy; its install script only prints a notice.
+  core-js: false
