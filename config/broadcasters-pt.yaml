@@ -1,56 +1,71 @@
 # Portuguese TV rights map (docs/design/tv.md). Shown in the UI as "likely" (italic):
 # a rights map cannot know every match's exact channel. Exact per-match fixes go
-# in tv-overrides.yaml. Rights move: VERIFY EVERY SEASON. Everything below is a
-# seed, not checked yet.
+# in tv-overrides.yaml. Rights move: VERIFY EVERY SEASON.
+# Researched 2026-12-06 (eco.sapo.pt 29 Aug 2026 unless noted): "confirmed" lines
+# had an official or several matching sources; the rest are still weak.
+# A channel that shows only one match a round or the final is in the comment, not
+# the list, since the list is shown on every match.
 season: 2026-27 # verify
 
 competitions:
   premier-league:
-    channels: [DAZN] # verify; deal runs 2025-26 → 2027-28
+    channels: [DAZN] # verify; confirmed; one match a round also free on LiveModeTV; deal 2025-26 → 2027-28
   la-liga:
-    channels: [DAZN] # verify
+    channels: [DAZN] # verify; confirmed
   liga-portugal:
-    channels: [Sport TV] # verify
+    channels: [Sport TV] # verify; confirmed; 272 of 306 matches
     exceptions:
       - team: sl-benfica
         home: true
-        channels: [BTV] # verify; other clubs' home games may also differ
+        channels: [BTV] # verify; confirmed
+      - team: moreirense
+        home: true
+        channels: [TVI, V+] # verify; confirmed; reported through 2027-28
   champions-league:
-    channels: [Sport TV, DAZN] # verify; split per match, needs overrides for accuracy
+    channels: [Sport TV, DAZN] # verify; confirmed; Sport TV 1st and 2nd picks a week, DAZN 166 matches, one a round also on LiveModeTV
   europa-league:
-    channels: [DAZN, Sport TV] # verify; DAZN most, Sport TV first pick
+    channels: [DAZN, Sport TV] # verify; confirmed; Sport TV 1st pick a round, DAZN 323 of 342
   conference-league:
-    channels: [DAZN, Sport TV] # verify
+    channels: [DAZN, Sport TV] # verify; confirmed; Sport TV 1st pick a round, DAZN 323 of 342; DAZN only from 2027-28
   serie-a:
-    channels: [Sport TV] # verify
+    channels: [Sport TV] # verify; confirmed; exclusive
   ligue-1:
-    channels: [Sport TV] # verify
+    channels: [Sport TV] # verify; confirmed; exclusive
   bundesliga:
-    channels: [DAZN] # owner, 2026-27
+    channels: [DAZN] # verify; confirmed
   eredivisie:
-    channels: [DAZN] # owner, 2026-27
+    channels: [DAZN] # verify; confirmed
+  belgian-pro-league:
+    channels: [DAZN] # verify; confirmed
   super-lig:
-    channels: [Sport TV] # owner, 2026-27
+    channels: [Sport TV] # verify; confirmed
   scottish-premiership:
     channels: [Sport TV] # owner, 2026-27
   brasileirao:
     channels: [Canal 11] # owner, 2026-27
-  # Domestic cups, researched 2026-11-30 (eco.sapo.pt 29 Aug 2026, ondedabola.pt, TV listings).
-  # Most only show selected matches, so many cup lines will have no game on TV.
+  championship:
+    channels: [Sport TV] # verify; confirmed
+  libertadores:
+    channels: [Sport TV] # verify; confirmed; exclusive
+  # Domestic cups. Most only show selected matches, so many cup lines will have no game on TV.
   taca-de-portugal:
-    channels: [Sport TV, RTP, Canal 11] # verify; split per match, needs overrides for accuracy
+    channels: [Sport TV, RTP, Canal 11] # verify; confirmed; picked match by match (record.pt), needs overrides for accuracy
+  taca-da-liga:
+    channels: [Sport TV] # verify; confirmed; exclusive
+  supertaca:
+    channels: [Sport TV, RTP] # verify; confirmed; both showed the 1 Aug 2026 match
   fa-cup:
-    channels: [Sport TV] # verify; Sport TV to 2027-28, DAZN from 2028-29
+    channels: [Sport TV] # verify; confirmed; Sport TV to 2027-28, DAZN from 2028-29
   efl-cup:
     channels: [Sport TV] # verify; Sport TV has EFL rights 2024-28, selected rounds only
   community-shield:
     channels: [Sport TV] # verify; the Aug 2026 edition was on Sport TV
   copa-del-rey:
-    channels: [Sport TV] # verify; exclusive per eco.sapo.pt
+    channels: [Sport TV] # verify; confirmed
   supercopa:
     channels: [Sport TV] # verify; weak: Jan 2026 was split Sport TV / Eleven (now DAZN)
   coppa-italia:
-    channels: [Sport TV] # verify; exclusive per eco.sapo.pt
+    channels: [Sport TV] # verify; confirmed
   supercoppa:
     channels: [Sport TV] # verify; weak: assumed bundled with Serie A, no 2026-27 source
   dfb-pokal:
@@ -61,6 +76,13 @@ competitions:
     channels: [Sport TV] # verify; the May 2026 final was on Sport TV 1
   trophee-des-champions:
     channels: [] # verify; no source found for Portugal
+  # National-team competitions (tier N).
+  nations-league:
+    channels: [Sport TV, RTP] # verify; confirmed (uefa.com partner list); Portugal's games on RTP
+  euro-qualifiers:
+    channels: [Sport TV] # verify; confirmed
+  wc-qualifiers-uefa:
+    channels: [Sport TV] # verify; likely, from the general European Qualifiers listing
 
 national_teams:
   portugal:

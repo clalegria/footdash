@@ -1,45 +1,89 @@
 # TV rights in the UK (gb), Spain (es) and the US (us), shown as "likely" (italic)
 # when the provider gives no channel for the match (docs/design/tv.md). Same shape
 # as broadcasters-pt.yaml. A competition left out shows nothing for that country.
-# Rights move: VERIFY EVERY SEASON. Everything below is a seed, not checked yet.
+# Rights move: VERIFY EVERY SEASON. Researched 2026-12-06: "confirmed" lines had an
+# official or several matching sources; the rest are still weak. A channel
+# that shows only one match or the final is in the comment, not the list.
 season: 2026-27 # verify
 
 countries:
   gb:
     premier-league:
-      channels: [Sky Sports, TNT Sports] # verify
+      channels: [Sky Sports, TNT Sports] # verify; confirmed (premierleague.com); deal through 2028-29
     championship:
-      channels: [Sky Sports] # verify
+      channels: [Sky Sports, ITV] # verify; confirmed (efl.com); ITV selected free-to-air matches
     scottish-premiership:
-      channels: [Sky Sports] # verify; Premier Sports may have some
+      channels: [Sky Sports, Premier Sports] # verify; confirmed; Sky up to 60, Premier Sports up to 22
     la-liga:
-      channels: [Premier Sports, Disney+] # verify; deal said to run 2025-26 → 2027-28
+      channels: [Premier Sports, Disney+] # verify; confirmed (laliga.com); Disney+ the Saturday evening match; through 2027-28
     serie-a:
-      channels: [TNT Sports] # verify
+      channels: [DAZN, TNT Sports] # verify; confirmed (dazngroup.com); TNT and BBC selected matches sublicensed
     bundesliga:
-      channels: [Sky Sports] # verify
+      channels: [Sky Sports] # verify; confirmed; BBC also some selected matches
     champions-league:
-      channels: [TNT Sports, Prime Video] # verify; Prime Video one match a week
+      channels: [TNT Sports, Prime Video] # verify; confirmed; Prime Video 1st pick on Tuesdays, last season of this deal
     europa-league:
-      channels: [TNT Sports] # verify
+      channels: [TNT Sports] # verify; confirmed
     conference-league:
-      channels: [TNT Sports] # verify
+      channels: [TNT Sports] # verify; confirmed
+    fa-cup:
+      channels: [TNT Sports, BBC] # verify; confirmed (thefa.com); picked match by match; TNT streams on HBO Max
+    efl-cup:
+      channels: [Sky Sports, ITV] # verify; confirmed (efl.com); ITV selected matches
+    community-shield:
+      channels: [TNT Sports] # verify; confirmed
+    scottish-cup:
+      channels: [Premier Sports, BBC] # verify; confirmed; selected matches and the final
+    scottish-league-cup:
+      channels: [Premier Sports] # verify; confirmed
+    dfb-pokal:
+      channels: [Premier Sports] # verify; likely, one UK TV guide
+    nations-league:
+      channels: [ITV, BBC, S4C, Prime Video] # verify; confirmed (uefa.com); ITV England, BBC Scotland/N. Ireland, S4C Wales, Prime Video others
   es:
     la-liga:
-      channels: [Movistar Plus+, DAZN] # verify
+      channels: [Movistar Plus+, DAZN] # verify; confirmed (as.com); DAZN 5 matches a round in 35 rounds
     premier-league:
-      channels: [DAZN] # verify
+      channels: [DAZN, Movistar Plus+] # verify; confirmed (as.com); Movistar one match a round
     champions-league:
-      channels: [Movistar Plus+] # verify
+      channels: [Movistar Plus+] # verify; confirmed (as.com); the final also on RTVE
     europa-league:
-      channels: [Movistar Plus+] # verify
+      channels: [Movistar Plus+] # verify; confirmed (as.com); also through Orange
     conference-league:
-      channels: [Movistar Plus+] # verify
+      channels: [Movistar Plus+] # verify; confirmed (as.com); also through Orange
     serie-a:
-      channels: [DAZN] # verify
+      channels: [DAZN, Movistar Plus+] # verify; confirmed (as.com); Movistar selected matches
     bundesliga:
-      channels: [Movistar Plus+] # verify
+      channels: [DAZN, Movistar Plus+] # verify; confirmed (as.com); Movistar selected matches
     ligue-1:
-      channels: [Movistar Plus+] # verify
+      channels: [DAZN] # verify; likely (betfair.es guide); one selected match on TV5MONDE
+    liga-portugal:
+      channels: [DAZN] # verify; confirmed (betfair.es guide); selected matches, not every one
+    eredivisie:
+      channels: [DAZN] # verify; likely, 4 matches a round
+    belgian-pro-league:
+      channels: [DAZN, Movistar Plus+] # verify; likely, selected matches
+    scottish-premiership:
+      channels: [DAZN] # verify; likely
+    brasileirao:
+      channels: [Movistar Plus+] # verify; likely, two matches seen in a guide
+    libertadores:
+      channels: [Movistar Plus+] # verify; likely, two matches seen in a guide
+    copa-del-rey:
+      channels: [Movistar Plus+, RTVE] # verify; confirmed (as.com); RTVE selected matches and the final
+    supercopa:
+      channels: [Movistar Plus+] # verify; confirmed (as.com)
+    coppa-italia:
+      channels: [DAZN] # verify; confirmed (betfair.es guide)
+    supercoppa:
+      channels: [DAZN] # verify; confirmed (betfair.es guide)
+    knvb-beker:
+      channels: [DAZN] # verify; likely
+    johan-cruijff-schaal:
+      channels: [DAZN] # verify; likely
+    nations-league:
+      channels: [DAZN, RTVE] # verify; confirmed (dazn.com); RTVE shares the 1st pick each matchday
+    euro-qualifiers:
+      channels: [DAZN, RTVE] # verify; confirmed (dazn.com); RTVE shares the 1st pick each matchday
   # ESPN lists US channels per match; add a competition here only to fill its gaps.
   us: {}

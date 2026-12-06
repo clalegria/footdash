@@ -294,6 +294,10 @@ teams:
     name: CS Marítimo
     aliases: [Marítimo, Maritimo, CS Marítimo]
     providers: { espn: 552 } # in Liga Portugal 2026-27; football-data id unknown
+  moreirense:
+    name: Moreirense
+    aliases: [Moreirense, Moreirense FC]
+    providers: { espn: 3696 } # listed for its own TV deal (broadcasters-pt.yaml); espn: verify
   portugal:
     name: Portugal
     aliases: [Portugal]
