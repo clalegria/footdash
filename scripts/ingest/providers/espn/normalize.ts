@@ -116,7 +116,10 @@ type RawGoal = {
   clock: string | undefined;
   teamId: string | undefined;
   scorer: string | undefined;
+  /** ESPN's athlete id, as given (a bare number string). */
+  scorerId?: string | undefined;
   assist?: string | undefined;
+  assistId?: string | undefined;
   ownGoal: boolean;
   penalty: boolean;
 };
@@ -140,7 +143,11 @@ function toGoal(raw: RawGoal, homeTeamId: string, awayTeamId: string): Goal | nu
     ownGoal: raw.ownGoal,
     penalty: raw.penalty,
   };
-  if (raw.assist !== undefined) goal.assist = raw.assist;
+  if (raw.scorerId !== undefined) goal.scorerId = `espn-${raw.scorerId}`;
+  if (raw.assist !== undefined) {
+    goal.assist = raw.assist;
+    if (raw.assistId !== undefined) goal.assistId = `espn-${raw.assistId}`;
+  }
   return goal;
 }
 
@@ -169,6 +176,7 @@ function goalsFromDetails(
         clock: detail.clock?.displayValue,
         teamId: detail.team?.id,
         scorer: detail.athletesInvolved?.[0]?.displayName,
+        scorerId: detail.athletesInvolved?.[0]?.id,
         ownGoal: detail.ownGoal === true || detail.type?.text === "Own Goal",
         penalty: detail.penaltyKick === true,
       },
@@ -540,8 +548,10 @@ export function normalizeSummaryGoals(json: unknown, match: Match): Parsed<Goal[
         clock: event.clock?.displayValue,
         teamId: event.team?.id,
         scorer: event.participants?.[0]?.athlete?.displayName,
+        scorerId: event.participants?.[0]?.athlete?.id,
         // An own goal has no assist; the second participant is not one.
         assist: ownGoal ? undefined : event.participants?.[1]?.athlete?.displayName,
+        assistId: ownGoal ? undefined : event.participants?.[1]?.athlete?.id,
         ownGoal,
         penalty: typeText === "Penalty - Scored",
       },

@@ -5,7 +5,8 @@
  * response and hands back the canonical model. A Tier C cup has no table and no form:
  * it fetches only the months of the active window (all months while it has no phases), and no
  * standings or leaders. Any failure comes back as a value.
- * A second function reads match summaries for the goals and assists of finished matches.
+ * Two more read match summaries for the goals and assists of finished matches: one for the
+ * week window's matches, one for the slow backfill of older matches.
  */
 import type { Goal, Match } from "../../../../src/model.js";
 import type { CompetitionConfig } from "../../../lib/config.js";
@@ -153,4 +154,40 @@ export async function fetchEspnGoalDetails(slug: string, matches: Match[]): Prom
     }
   }
   return { goals, failed };
+}
+
+/**
+ * What `fetchEspnBackfill` brings back: goals by match id, the ids whose summary arrived but
+ * could not be read, and whether it stopped early.
+ */
+export type BackfillResult = { goals: Map<string, Goal[]>; unreadable: string[]; stopped: boolean };
+
+/**
+ * The same summary request as `fetchEspnGoalDetails`, for older matches, with a longer
+ * `gapMs` between calls. It stops at the first request that fails (a network error, a bad
+ * status, a body that is not JSON): that is probably ESPN pushing back, and the rest waits
+ * for the next run. A summary that arrives but does not read (its goals do not add up to the
+ * score) goes in `unreadable` and the backfill carries on. Never throws.
+ */
+export async function fetchEspnBackfill(
+  slug: string,
+  matches: Match[],
+  gapMs: number,
+): Promise<BackfillResult> {
+  const goals = new Map<string, Goal[]>();
+  const unreadable: string[] = [];
+  for (const match of matches) {
+    try {
+      const eventId = match.id.replace(/^espn-/, "");
+      const parsed = parseJson(await httpGet(`${SITE}/${slug}/summary?event=${eventId}`));
+      await sleep(gapMs);
+      if (!parsed.ok) return { goals, unreadable, stopped: true };
+      const normalized = normalizeSummaryGoals(parsed.json, match);
+      if (normalized.ok) goals.set(match.id, normalized.data);
+      else unreadable.push(match.id);
+    } catch {
+      return { goals, unreadable, stopped: true };
+    }
+  }
+  return { goals, unreadable, stopped: false };
 }

@@ -174,7 +174,10 @@ export type Goal = {
   side: "home" | "away";
   /** Full name, as the provider gives it; the UI shortens it to a surname. */
   scorer: string;
+  /** The provider's player id as "espn-<id>"; absent when it gave none. Ingest only, the UI ignores it. */
+  scorerId?: string;
   assist?: string;
+  assistId?: string;
   ownGoal: boolean;
   penalty: boolean;
 };

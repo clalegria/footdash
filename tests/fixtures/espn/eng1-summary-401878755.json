@@ -35,7 +35,8 @@
       "participants": [
         {
           "athlete": {
-            "displayName": "Dominik Szoboszlai"
+            "displayName": "Dominik Szoboszlai",
+            "id": "100014"
           }
         }
       ]
@@ -57,12 +58,14 @@
       "participants": [
         {
           "athlete": {
-            "displayName": "Florian Wirtz"
+            "displayName": "Florian Wirtz",
+            "id": "100021"
           }
         },
         {
           "athlete": {
-            "displayName": "Rio Ngumoha"
+            "displayName": "Rio Ngumoha",
+            "id": "100035"
           }
         }
       ]
@@ -84,12 +87,14 @@
       "participants": [
         {
           "athlete": {
-            "displayName": "Rio Ngumoha"
+            "displayName": "Rio Ngumoha",
+            "id": "100035"
           }
         },
         {
           "athlete": {
-            "displayName": "Bradley Barcola"
+            "displayName": "Bradley Barcola",
+            "id": "100028"
           }
         }
       ]
@@ -111,12 +116,14 @@
       "participants": [
         {
           "athlete": {
-            "displayName": "Víctor Muñoz"
+            "displayName": "Víctor Muñoz",
+            "id": "100042"
           }
         },
         {
           "athlete": {
-            "displayName": "Florian Wirtz"
+            "displayName": "Florian Wirtz",
+            "id": "100021"
           }
         }
       ]

@@ -27,6 +27,9 @@ active_window_days: { past: 14, future: 14 }
 #              semi-final, final, or ESPN's own slug for the others
 #              (first-round, 4th-round, round-of-32...); a supercup's single
 #              match is its final; the owner can change them in settings
+#   qualifying_rounds: round ids whose matches never count toward the top
+#              scorers and assisters (rounds named qualifying or preliminary
+#              never count anyway)
 #   cups:      on a league, the cups shown inside its card (a dropdown picks
 #              one); a cup listed here gets no column of its own
 #   flag_mark: one or two characters drawn on the corner of the flag, to tell
@@ -144,6 +147,7 @@ competitions:
     tier: B
     type: league
     providers: { apiFootball: null, espn: sco.1 }
+    espn_assists: false # no assists in ESPN's summaries: verify
     apiFootballSearch: { name: "Premiership", country: Scotland } # verify
   - id: belgian-pro-league
     name: Belgian Pro League
@@ -152,6 +156,7 @@ competitions:
     tier: B
     type: league
     providers: { apiFootball: null, espn: bel.1 } # espn slug: verify
+    espn_assists: false # no assists in ESPN's summaries: verify
   - id: brasileirao
     name: Brasileirão Série A
     code: BRA
@@ -166,6 +171,7 @@ competitions:
     tier: B
     type: league
     providers: { apiFootball: null, espn: tur.1 } # espn slug: verify
+    espn_assists: false # no assists in ESPN's summaries: verify
   - id: greek-super-league
     name: Greek Super League
     code: GRE
@@ -173,6 +179,7 @@ competitions:
     tier: B
     type: league
     providers: { apiFootball: null, espn: gre.1 } # espn slug: verify
+    espn_assists: false # no assists in ESPN's summaries: verify
   - id: austrian-bundesliga
     name: Austrian Bundesliga
     code: AUT
@@ -180,6 +187,7 @@ competitions:
     tier: B
     type: league
     providers: { apiFootball: null, espn: aut.1 } # espn slug: verify
+    espn_assists: false # no assists in ESPN's summaries: verify
   - id: championship
     name: EFL Championship
     code: ELC
@@ -251,6 +259,7 @@ competitions:
     tier: B
     type: tournament
     rounds: { round-of-16: secondary, quarter-final: secondary, semi-final: main, final: main }
+    qualifying_rounds: [first-stage, second-stage, third-stage] # verify: CONMEBOL's own top-scorer list leaves out the qualifying stages
     providers: { apiFootball: null, espn: conmebol.libertadores }
     apiFootballSearch: { name: "Libertadores", country: World } # verify
   - id: efl-cup

@@ -49,7 +49,9 @@ const detailSchema = z.object({
   redCard: z.boolean().optional(),
   yellowCard: z.boolean().optional(),
   /** The scorer first; the scoreboard has no assists. */
-  athletesInvolved: z.array(z.object({ displayName: z.string().optional() })).optional(),
+  athletesInvolved: z
+    .array(z.object({ id: z.string().optional(), displayName: z.string().optional() }))
+    .optional(),
 });
 
 export type EspnDetail = z.infer<typeof detailSchema>;
@@ -179,7 +181,13 @@ export const summarySchema = z.object({
         team: z.object({ id: z.string().optional() }).optional(),
         shootout: z.boolean().optional(),
         participants: z
-          .array(z.object({ athlete: z.object({ displayName: z.string().optional() }).optional() }))
+          .array(
+            z.object({
+              athlete: z
+                .object({ id: z.string().optional(), displayName: z.string().optional() })
+                .optional(),
+            }),
+          )
           .optional(),
       }),
     )

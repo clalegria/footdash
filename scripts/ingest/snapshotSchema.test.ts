@@ -74,7 +74,16 @@ describe("parseSnapshot", () => {
     const first = snapshot.matches[0];
     if (first === undefined) throw new Error("no match in the fixture snapshot");
     const goals: Goal[] = [
-      { minute: "45+1'", side: "home", scorer: "A", assist: "B", ownGoal: false, penalty: true },
+      {
+        minute: "45+1'",
+        side: "home",
+        scorer: "A",
+        scorerId: "espn-1",
+        assist: "B",
+        assistId: "espn-2",
+        ownGoal: false,
+        penalty: true,
+      },
       { minute: "67'", side: "away", scorer: "C", ownGoal: true, penalty: false },
     ];
     const withGoals = {

@@ -31,8 +31,16 @@ for the Taça da Liga and Supertaça only; API-Football is not used.
   kicks have `shootout: true`). Assists are only in `/summary?event=<id>` (~450 KB)
   `keyEvents[]`: `participants[0]` scorer, `[1]` assist, no own-goal/penalty flags (read
   `type.text`). `team.id` is the side the goal **counts for**, so an own goal names the
-  benefiting team. bel.1, tur.1, gre.1, aut.1 and sco.1 give no assists. One summary request
-  per finished match, made once and reused from the previous snapshot (`goalDetail: "full"`).
+  benefiting team. bel.1, tur.1, gre.1, aut.1 and sco.1 give no assists (`espn_assists: false`).
+  One summary request per finished match, made once and reused from the previous snapshot
+  (`goalDetail: "full"`). Both carry ESPN's athlete ids (scoreboard `athletesInvolved[].id`,
+  summary `participants[].athlete.id`), kept as `scorerId` / `assistId` (`espn-<id>`).
+- **`/statistics` lags**: on 2026-12-06 02:40 UTC por.1 still gave Pavlidis 13 after his
+  hat-trick made it 16, while our own match goals were right. So the leaderboards are counted
+  from the matches, in `data/goals/<competition>.json`: goals from the scoreboard for the whole
+  season, assists from the summaries (window first, older matches 40 per competition per
+  run). `/statistics` assists are only used until every stored match has its summary. Qualifying
+  rounds are left out (phase named qualifying/preliminary, or config `qualifying_rounds`).
   The same `details[]` has the cards (`redCard`/`yellowCard`); a red with no
   `athletesInvolved` is a coach's, and is dropped. A second yellow is a `Red Card` plus an unnamed `Yellow Card` at the same minute;
   there is no second-yellow flag.

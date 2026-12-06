@@ -10,6 +10,11 @@
  * stampSnapshot (stamp.ts): checkedUtc is this run, generatedUtc the last data change.
  * pnpm push-data uploads the result to R2; pnpm pull-data fetches it back.
  *
+ * Goals and assists leaderboards are counted by us from data/goals/<competition>.json, the
+ * season's goals per finished match, which every fetch of a league updates (scorers from the
+ * scoreboard, assists from match summaries, older matches a few at a time); ESPN's own
+ * leaderboards are only the fallback.
+ *
  * YouTube highlight videos go to data/highlights.json: a full fetch and `--only highlights`
  * refresh it, other modes only read it. Every mode matches its videos to finished matches.
  * With YOUTUBE_API_KEY (from .env) the videos come from the Data API, paged back to
@@ -23,7 +28,7 @@
  */
 import { appendFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
-import type { Match, Snapshot } from "../../src/model.js";
+import type { CompetitionLeaders, Match, Snapshot } from "../../src/model.js";
 import {
   type CompetitionConfig,
   type HighlightChannelsFile,
@@ -38,23 +43,47 @@ import {
 } from "../lib/config.js";
 import { type OnlyKind, parseArgs, unknownIds } from "./args.js";
 import { buildCompetitionData, hostOf, needsFullHistory, type Windows } from "./build.js";
+import {
+  applyBackfill,
+  backfillCandidates,
+  countLeaders,
+  countPending,
+  type GoalStore,
+  parseGoalStore,
+  qualifyingMatchIds,
+  serializeGoalStore,
+  updateGoalStore,
+} from "./goalStore.js";
 import { applyFetchedGoals, planGoalDetails } from "./goals.js";
 import { type HighlightStore, mergeHighlights, parseHighlightStore } from "./highlightStore.js";
 import type { HighlightReport } from "./highlights.js";
 import { applyConfig } from "./local.js";
 import { mergeWithPrevious, type Outcome } from "./merge.js";
-import { fetchEspnCompetition, fetchEspnGoalDetails } from "./providers/espn/index.js";
+import {
+  fetchEspnBackfill,
+  fetchEspnCompetition,
+  fetchEspnGoalDetails,
+} from "./providers/espn/index.js";
 import { fetchTheSportsDbCompetition } from "./providers/thesportsdb/index.js";
 import { fetchChannelFeeds } from "./providers/youtube/index.js";
 import { parseSnapshot } from "./snapshotSchema.js";
 import { stampSnapshot } from "./stamp.js";
-import { createTeamResolver, type TeamResolver } from "./teamIdentity.js";
+import { createTeamResolver, type TeamResolver, uniqueTeams } from "./teamIdentity.js";
 import type { TvConfig } from "./tv.js";
-import type { CompetitionResult } from "./types.js";
+import type { CompetitionResult, ProviderCompetition } from "./types.js";
 
 const ROOT = join(import.meta.dirname, "..", "..");
 const SNAPSHOT_PATH = join(ROOT, "public", "data", "dashboard.json");
 const HIGHLIGHTS_PATH = join(ROOT, "data", "highlights.json");
+const GOALS_DIR = join(ROOT, "data", "goals");
+/** Older matches whose summary is read per competition per run: ~40 s at the backfill's gap, and a season catches up in a few runs. */
+const BACKFILL_BUDGET = 40;
+/** A slower gap than the window's summaries, as these are not urgent. */
+const BACKFILL_GAP_MS = 1000;
+/** Set when a backfill request fails: the rest of the run leaves the backfill alone. */
+let backfillStopped = false;
+/** Per league with assists, how many matches still wait for their summary: for the run's last log line. */
+const backfillPending: { id: string; pending: number }[] = [];
 const UNMATCHED_PATH = join(ROOT, "docs", "unmatched-teams.md");
 const UNMATCHED_HEADER =
   "# Unmatched teams\n\nTeams whose slug clashed with another team, and TheSportsDB team names that nothing in config/teams.yaml or the snapshot matched. Map them in config/teams.yaml.\n\n";
@@ -134,21 +163,91 @@ function logHighlightReport(report: HighlightReport): void {
 /**
  * Goals and assists for the finished matches of one competition. Summaries already
  * read in an earlier run are reused; a failed request leaves the scoreboard's scorers
- * in place and is tried again next run.
+ * in place and is tried again next run. `assists` false (config `espn_assists`) fetches none.
  */
 async function addGoalDetails(
   slug: string,
   competitionId: string,
   matches: Match[],
   previous: Snapshot | null,
+  assists: boolean,
 ): Promise<Match[]> {
   const previousMatches = previous?.matches.filter((m) => m.competitionId === competitionId) ?? [];
   const plan = planGoalDetails(matches, previousMatches);
-  const details = await fetchEspnGoalDetails(slug, plan.toFetch);
+  // A league whose summaries have no assists gains nothing from them.
+  const details = await fetchEspnGoalDetails(slug, assists ? plan.toFetch : []);
   console.log(
     `${competitionId}: goals fetched ${details.goals.size}, reused ${plan.reused}, failed ${details.failed}`,
   );
   return applyFetchedGoals(plan.matches, details.goals);
+}
+
+/**
+ * The competition's leaderboards counted from data/goals/<id>.json: the store is updated
+ * with this run's matches, older matches' summaries are backfilled (a few per run, none in a
+ * league without assists), the file is written when it changed, and the counts come back. A
+ * store that cannot be read starts empty; one that cannot be written changes nothing else.
+ */
+async function countOwnLeaders(
+  config: CompetitionConfig,
+  slug: string,
+  provider: ProviderCompetition,
+  windowMatches: Match[],
+  espnLeaders: CompetitionLeaders,
+): Promise<CompetitionLeaders> {
+  const path = join(GOALS_DIR, `${config.id}.json`);
+  const text = existsSync(path) ? readFileSync(path, "utf8") : null;
+  let store: GoalStore | null = text === null ? null : parseGoalStore(text);
+  if (text !== null && store === null)
+    console.warn(`data/goals/${config.id}.json is unreadable: starting it again`);
+  // Qualifying rounds never count toward leaders.
+  const qualifying = qualifyingMatchIds(provider.phases, config.qualifying_rounds);
+  store = updateGoalStore(store, provider.season, provider.matches, windowMatches, qualifying);
+
+  if (config.espn_assists) {
+    if (backfillStopped) {
+      console.log(`${config.id}: assists backfill skipped, left ${countPending(store)}`);
+    } else {
+      const windowIds = new Set(windowMatches.map((match) => match.id));
+      const candidates = backfillCandidates(store, provider.matches, windowIds, BACKFILL_BUDGET);
+      if (candidates.length > 0) {
+        const backfill = await fetchEspnBackfill(slug, candidates, BACKFILL_GAP_MS);
+        store = applyBackfill(store, candidates, backfill.goals, backfill.unreadable);
+        backfillStopped = backfill.stopped;
+        const note = backfill.stopped ? " (a request failed: stopped)" : "";
+        const unreadable =
+          backfill.unreadable.length > 0 ? `, unreadable ${backfill.unreadable.length}` : "";
+        console.log(
+          `${config.id}: assists backfill fetched ${backfill.goals.size}${unreadable}, left ${countPending(store)}${note}`,
+        );
+      }
+    }
+  }
+
+  if (config.espn_assists) backfillPending.push({ id: config.id, pending: countPending(store) });
+
+  try {
+    const newText = serializeGoalStore(store);
+    if (newText !== text) {
+      mkdirSync(GOALS_DIR, { recursive: true });
+      writeFileSync(path, newText);
+    }
+  } catch (error) {
+    const message = error instanceof Error ? error.message : String(error);
+    console.warn(`data/goals/${config.id}.json: not written (${message})`);
+  }
+  return countLeaders(store, config.id, espnLeaders, config.espn_assists);
+}
+
+/** One line at the end of a run: how far the assists backfill has got across the leagues fetched. */
+function logBackfillProgress(): void {
+  if (backfillPending.length === 0) return;
+  const waiting = backfillPending.filter((entry) => entry.pending > 0);
+  const done = backfillPending.length - waiting.length;
+  const list = waiting.map((entry) => `${entry.id} ${entry.pending}`).join(", ");
+  console.log(
+    `assists backfill: complete ${done} of ${backfillPending.length} leagues${list === "" ? "" : `; pending ${list}`}`,
+  );
 }
 
 /**
@@ -236,7 +335,34 @@ async function fetchOne(
     );
     // Goal details are ESPN-only: TheSportsDB's matches keep none.
     if (!useTheSportsDb && config.providers.espn !== undefined) {
-      data.matches = await addGoalDetails(config.providers.espn, config.id, data.matches, previous);
+      const slug = config.providers.espn;
+      data.matches = await addGoalDetails(
+        slug,
+        config.id,
+        data.matches,
+        previous,
+        config.espn_assists,
+      );
+      // A Tier C cup has no leaders.
+      if (config.tier !== "C") {
+        data.leaders = await countOwnLeaders(
+          config,
+          slug,
+          fetched.data,
+          data.matches,
+          data.leaders,
+        );
+        // A scorer's club may not be in the table (a qualifying round): keep it in the snapshot.
+        const known = new Set(data.teams.map((team) => team.id));
+        const leaderTeamIds = new Set(
+          [...data.leaders.goals, ...data.leaders.assists].map((leader) => leader.teamId),
+        );
+        const candidates = uniqueTeams([...fetched.data.teams, ...(previous?.teams ?? [])]);
+        const missing = candidates.filter(
+          (team) => leaderTeamIds.has(team.id) && !known.has(team.id),
+        );
+        data.teams = [...data.teams, ...missing];
+      }
     }
     return { kind: "ok", competitionId: config.id, provider, data };
   } catch (error) {
@@ -265,7 +391,8 @@ async function onlyGoals(context: OnlyContext): Promise<Snapshot> {
     const slug = configs.find((c) => c.id === competition.id)?.providers.espn;
     if (slug === undefined) continue;
     const matches = previous.matches.filter((m) => m.competitionId === competition.id);
-    const withGoals = await addGoalDetails(slug, competition.id, matches, previous);
+    const assists = configs.find((c) => c.id === competition.id)?.espn_assists ?? true;
+    const withGoals = await addGoalDetails(slug, competition.id, matches, previous, assists);
     for (const match of withGoals) updated.set(match.id, match);
   }
   return { ...previous, matches: previous.matches.map((m) => updated.get(m.id) ?? m) };
@@ -367,6 +494,7 @@ async function main(): Promise<void> {
       follow: teamsFile.follow,
     });
     for (const outcome of merged.outcomes) logOutcome(outcome);
+    logBackfillProgress();
     recordCollisions(resolver.collisions);
     snapshot = merged.snapshot;
     // Only a full fetch refreshes the videos; `--competitions` alone fetches ESPN only.

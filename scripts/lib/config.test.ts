@@ -58,6 +58,26 @@ describe("config files", () => {
     expect(Object.keys(cup?.round_sizes ?? {})).toEqual(Object.keys(cup?.rounds ?? {}));
   });
 
+  it("espn_assists defaults to true and is off for the five leagues ESPN gives none for", () => {
+    const base = { id: "x", name: "X", code: "X", tier: "A", type: "league", providers: {} };
+    const parsed = competitionSchema.parse(base);
+    expect(parsed.espn_assists).toBe(true);
+    const off = loadCompetitions()
+      .competitions.filter((c) => !c.espn_assists)
+      .map((c) => c.providers.espn);
+    expect(off.sort()).toEqual(["aut.1", "bel.1", "gre.1", "sco.1", "tur.1"]);
+  });
+
+  it("qualifying_rounds defaults to none and is set for the Libertadores", () => {
+    const base = { id: "x", name: "X", code: "X", tier: "A", type: "league", providers: {} };
+    expect(competitionSchema.parse(base).qualifying_rounds).toEqual([]);
+    expect(competitionSchema.safeParse({ ...base, qualifying_rounds: "first-stage" }).success).toBe(
+      false,
+    );
+    const libertadores = loadCompetitions().competitions.find((c) => c.id === "libertadores");
+    expect(libertadores?.qualifying_rounds).toContain("first-stage");
+  });
+
   describe("roundSizeProblems", () => {
     const base = { id: "x", name: "X", code: "X", tier: "C", type: "cup" };
     const parse = (extra: object) =>

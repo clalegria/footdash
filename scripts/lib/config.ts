@@ -32,6 +32,10 @@ const competitionObjectSchema = z.object({
   round_sizes: z.record(z.string(), z.number().int().positive()).optional(),
   /** On a league: the cups shown inside its card (ids of `type: cup` competitions). */
   cups: z.array(z.string()).optional(),
+  /** Round ids whose matches never count toward the goals and assists leaders, besides any round named "qualifying" or "preliminary". */
+  qualifying_rounds: z.array(z.string()).default([]),
+  /** false = ESPN gives no assists for this league: we neither read summaries for them nor backfill. */
+  espn_assists: z.boolean().default(true),
   /** A line is drawn under each of these table positions; empty when none. */
   cut_lines: z.array(z.number().int()).default([]),
   providers: z.object({

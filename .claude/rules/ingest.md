@@ -43,18 +43,18 @@ Node scripts (run with `tsx`) that fetch providers and write the snapshot the UI
 - **Highlights**: each channel's long-form uploads feed (`UULF…`, no Shorts) is merged into
   `data/highlights.json` (`keep_days`); matching runs in `applyConfig`, so a new alias in
   `teams.yaml` applies with `--local`; `highlight-overrides.yaml` (match id → video id) wins
-  over matching. Both teams named, posted within
-  `max_hours_after_kickoff`; a video fitting two matches goes to neither. Never `search.list`.
-  Data API (`playlistItems.list`) when `YOUTUBE_API_KEY` is set, paged to `keep_days`; RSS
-  (15 entries) otherwise or when the API fails for a channel.
-- **Fetch only what changed** (`args.ts`): a config-only change is `--local`, with no network
-  (`local.ts`'s `applyConfig`, which every mode ends in); a new competition is
-  `--competitions <id>`; a new kind of data gets its own `--only <kind>` entry that runs on
-  the previous snapshot. Never a full fetch unless the owner asks for one.
+  over matching. Both teams named, posted within `max_hours_after_kickoff`; a video fitting
+  two matches goes to neither. Never `search.list`. Data API (`playlistItems.list`) when
+  `YOUTUBE_API_KEY` is set, paged to `keep_days`; RSS (15 entries) otherwise or on a failure.
+- **Leaders are counted by us** (`/statistics` lags a day+) from `data/goals/<id>.json`
+  (`goalStore.ts`); older summaries are backfilled (`BACKFILL_BUDGET` a run, stops at a failed
+  request); `espn_assists: false` skips them; `qualifying_rounds` never count; a new season starts at 0.
+- **Fetch only what changed** (`args.ts`): a config-only change is `--local` (no network;
+  `applyConfig`, which every mode ends in); a new competition is `--competitions <id>`; a new
+  kind of data gets its own `--only <kind>` entry on the previous snapshot. Never a full fetch unasked.
 - **Schedule** (`ingest.yml`): `scripts/schedule/plan.ts` decides each hourly run from the
   snapshot alone (no state elsewhere), including any configured competition missing from
   it; its windows are tuning, change them only if asked.
-- **Idempotent**: a rerun the same day overwrites that day's `data/history/` snapshot.
-- **Timestamps are UTC ISO strings**; local time exists only in the UI.
-- **Keys** come from the environment (`.env` locally, Actions secrets in CI). Never log
-  them or write them under `public/` or `src/`.
+- **Idempotent**: a rerun the same day overwrites that day's `data/history/` snapshot. Timestamps are UTC.
+- **Keys** come from the environment (`.env` locally, Actions secrets in CI); never log them
+  or write them under `public/` or `src/`.

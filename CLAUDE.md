@@ -9,7 +9,7 @@ competitions, at `footdash.clalegria.dev`. One user: Cláudio (`clalegria`).
   architectural choice in 1–3 sentences when you make it.
 - **Static snapshot site**: a GitHub Actions cron ingests providers into one JSON snapshot in
   Cloudflare R2, which a tiny Worker serves at `/data/` beside the static app, publicly
-  (shared with friends; `noindex`). No server, no database; `data/` (history, highlights) is in git. Design: `docs/design/product.md`.
+  (shared with friends; `noindex`). No server, no database; `data/` (history, highlights, goals) is in git. Design: `docs/design/product.md`.
 - **Out of scope**: live scores, player/squad/transfer data, match stats (beyond a finished
   match's scorers and assists), betting, accounts.
   Link out to Zerozero or Transfermarkt instead.

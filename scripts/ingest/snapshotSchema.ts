@@ -20,7 +20,9 @@ const goalSchema = z.object({
   minute: z.string(),
   side: z.enum(["home", "away"]),
   scorer: z.string(),
+  scorerId: z.string().optional(),
   assist: z.string().optional(),
+  assistId: z.string().optional(),
   ownGoal: z.boolean(),
   penalty: z.boolean(),
 });

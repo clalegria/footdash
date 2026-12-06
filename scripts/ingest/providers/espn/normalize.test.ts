@@ -361,6 +361,29 @@ describe("goals from the scoreboard", () => {
     ]);
   });
 
+  it("gives each goal its scorer's id as espn-<id>, and none when ESPN gave no id", () => {
+    const goals = byId("espn-401878759")?.goals ?? [];
+    expect(goals.length).toBeGreaterThan(0);
+    for (const goal of goals) expect(goal.scorerId).toMatch(/^espn-\d+$/);
+    // The same player has the same id in every goal.
+    const clarke = goals.filter((g) => g.scorer === "Jack Clarke");
+    expect(new Set(clarke.map((g) => g.scorerId)).size).toBe(1);
+
+    const stripped = structuredClone(json) as {
+      events: { competitions: { details?: { athletesInvolved?: { id?: string }[] }[] }[] }[];
+    };
+    for (const event of stripped.events) {
+      for (const detail of event.competitions[0]?.details ?? []) {
+        for (const athlete of detail.athletesInvolved ?? []) delete athlete.id;
+      }
+    }
+    const without = normalizeScoreboard(stripped, "premier-league", newResolver());
+    if (!without.ok) throw new Error(without.error);
+    const noIds = without.data.matches.find((m) => m.id === "espn-401878759")?.goals ?? [];
+    expect(noIds).toHaveLength(goals.length);
+    for (const goal of noIds) expect(goal.scorerId).toBeUndefined();
+  });
+
   it("writes added time as 90+5'", () => {
     const goals = byId("espn-401879243")?.goals ?? [];
     expect(goals.map((g) => g.minute)).toContain("90+5'");
@@ -524,6 +547,28 @@ describe("normalizeSummaryGoals", () => {
     ]);
   });
 
+  it("reads the scorer's and the assist's ids as espn-<id>", () => {
+    const result = normalizeSummaryGoals(
+      loadEspnFixture("eng1-summary-401878755"),
+      matchOf("espn-401878755"),
+    );
+    if (!result.ok) throw new Error(result.error);
+    const [first, second, third, fourth] = result.data;
+    // A goal with no assist has no assist id.
+    expect(first?.scorerId).toMatch(/^espn-\d+$/);
+    expect(first?.assist).toBeUndefined();
+    expect(first?.assistId).toBeUndefined();
+    expect(second?.scorerId).toMatch(/^espn-\d+$/);
+    expect(second?.assistId).toMatch(/^espn-\d+$/);
+    // Rio Ngumoha assists the 2nd goal and scores the 3rd: one id for both.
+    expect(second?.assistId).toBe(third?.scorerId);
+    // Florian Wirtz scores the 2nd and assists the 4th.
+    expect(fourth?.assistId).toBe(second?.scorerId);
+    // The summary and the scoreboard agree on a player's id.
+    const board = matchOf("espn-401878755").goals ?? [];
+    expect(board.map((g) => g.scorerId)).toEqual(result.data.map((g) => g.scorerId));
+  });
+
   it("flags own goals and penalties from the event type, and gives an own goal no assist", () => {
     const result = normalizeSummaryGoals(
       loadEspnFixture("eng1-summary-401878759"),
@@ -535,7 +580,10 @@ describe("normalizeSummaryGoals", () => {
       ["Leif Davis", "away", true, false],
       ["Jack Clarke", "home", false, true],
     ]);
-    for (const goal of result.data) expect(goal.assist).toBeUndefined();
+    for (const goal of result.data) {
+      expect(goal.assist).toBeUndefined();
+      expect(goal.assistId).toBeUndefined();
+    }
   });
 
   it("credits La Liga's own goal to the benefiting side (Barcelona 3-2 Villarreal)", () => {
