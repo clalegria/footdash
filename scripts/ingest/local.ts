@@ -5,7 +5,7 @@
  * this and nothing else.
  */
 import { isContinentalFlag } from "../../src/lib/flags.js";
-import type { Competition, Snapshot, StandingRow, Team } from "../../src/model.js";
+import type { Competition, Phase, Snapshot, StandingRow, Team } from "../../src/model.js";
 import type { CompetitionConfig } from "../lib/config.js";
 import { defaultViewOf, flagMarkField, hostIdField, hostOf, roundInterestField } from "./build.js";
 import { applyHighlights, type HighlightReport, type HighlightsInput } from "./highlights.js";
@@ -34,7 +34,7 @@ export type ConfigResult = {
   dropped: string[];
   /** Configured Tier A/B/C ids the snapshot has no data for (only with reportMissing). */
   notInSnapshot: string[];
-  /** Teams in a continental (UEFA or CONMEBOL) table that ended with no country: add them to teams.yaml `countries`. */
+  /** Teams in a continental (UEFA or CONMEBOL) table or phase that ended with no country: add them to teams.yaml `countries`. */
   teamsWithoutCountry: string[];
   /** How highlight matching went; null when options.highlights was null. */
   highlightReport: HighlightReport | null;
@@ -99,21 +99,27 @@ export function applyColourOverrides(teams: Team[], overrides: Record<string, st
   });
 }
 
-/** Ids of the teams in a continental (UEFA or CONMEBOL) competition's table that have no country. */
+/** Ids of the teams in a continental (UEFA or CONMEBOL) competition's table or phases that have no country. */
 function continentalTeamsWithoutCountry(
   teams: Team[],
   competitions: Competition[],
   standings: StandingRow[],
+  phases: Phase[],
 ): string[] {
   const continentalIds = new Set(
     competitions.filter((c) => isContinentalFlag(c.flag)).map((c) => c.id),
   );
-  const inContinentalTable = new Set(
+  const inContinental = new Set(
     standings.filter((row) => continentalIds.has(row.competitionId)).map((row) => row.teamId),
   );
-  return teams
-    .filter((t) => t.country === undefined && inContinentalTable.has(t.id))
-    .map((t) => t.id);
+  for (const phase of phases) {
+    if (!continentalIds.has(phase.competitionId)) continue;
+    for (const match of phase.matches) {
+      inContinental.add(match.home.id);
+      inContinental.add(match.away.id);
+    }
+  }
+  return teams.filter((t) => t.country === undefined && inContinental.has(t.id)).map((t) => t.id);
 }
 
 export function applyConfig(snapshot: Snapshot, options: ConfigOptions): ConfigResult {
@@ -148,7 +154,7 @@ export function applyConfig(snapshot: Snapshot, options: ConfigOptions): ConfigR
 
   teams = resolveCountries(teams, kept, standings, options.countries);
   teams = applyColourOverrides(teams, options.colours);
-  const teamsWithoutCountry = continentalTeamsWithoutCountry(teams, kept, standings);
+  const teamsWithoutCountry = continentalTeamsWithoutCountry(teams, kept, standings, phases);
 
   const notInSnapshot = options.reportMissing
     ? wanted.filter((c) => !kept.some((k) => k.id === c.id)).map((c) => c.id)

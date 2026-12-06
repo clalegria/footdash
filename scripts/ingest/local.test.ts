@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import type { Competition, Snapshot, StandingRow, Team } from "../../src/model.js";
+import type { Competition, Match, Phase, Snapshot, StandingRow, Team } from "../../src/model.js";
 import { type CompetitionConfig, loadCompetitions, loadTeams } from "../lib/config.js";
 import { buildCompetitionData } from "./build.js";
 import {
@@ -350,6 +350,40 @@ describe("resolveCountries", () => {
     const byId = new Map(result.snapshot.teams.map((t) => [t.id, t.country]));
     expect(byId.get("known")).toBe("pt");
     expect(byId.get("overridden")).toBe("ua");
+  });
+
+  it("lists a team only in a UEFA qualifying phase with no country in teamsWithoutCountry", () => {
+    const qualifier: Match = {
+      id: "espn-1",
+      competitionId: "champions-league",
+      round: "Qualifying First Round",
+      kickoffUtc: "2026-07-07T16:00:00Z",
+      status: "FINISHED",
+      home: { id: "minnow", name: "Minnow" },
+      away: { id: "known", name: "Known" },
+      importance: 0,
+      source: "espn",
+    };
+    const phase: Phase = {
+      competitionId: "champions-league",
+      order: 1,
+      name: "Qualifying First Round",
+      kind: "ties",
+      round: "qualifying-first-round",
+      matches: [qualifier],
+    };
+    const snapshot: Snapshot = {
+      ...snapshotOf(),
+      competitions: [competitionOf("liga-portugal", "pt"), competitionOf("champions-league", "eu")],
+      teams: [teamOf("known"), teamOf("minnow")],
+      standings: [rowOf("liga-portugal", "known")],
+      phases: [phase],
+      matches: [],
+      leaders: [],
+      sources: [],
+    };
+    const result = applyConfig(snapshot, options());
+    expect(result.teamsWithoutCountry).toEqual(["minnow"]);
   });
 });
 
