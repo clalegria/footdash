@@ -2,81 +2,87 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-06T10:17:54.666Z",
+      "lastSuccessUtc": "2026-12-06T11:17:44.275Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-06T10:17:54.666Z",
+      "lastSuccessUtc": "2026-12-06T11:17:44.275Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-06T10:17:54.666Z",
+      "lastSuccessUtc": "2026-12-06T11:17:44.275Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-06T10:17:54.666Z",
+      "lastSuccessUtc": "2026-12-06T11:17:44.275Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-06T10:17:54.666Z",
+      "lastSuccessUtc": "2026-12-06T11:17:44.275Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-06T10:17:54.666Z",
+      "lastSuccessUtc": "2026-12-06T11:17:44.275Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-06T10:17:54.666Z",
+      "lastSuccessUtc": "2026-12-06T11:17:44.275Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-06T10:17:54.666Z",
+      "lastSuccessUtc": "2026-12-06T11:17:44.275Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-06T10:17:54.666Z",
+      "lastSuccessUtc": "2026-12-06T11:17:44.275Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-06T10:17:54.666Z",
+      "lastSuccessUtc": "2026-12-06T11:17:44.275Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-06T10:17:54.666Z",
+      "lastSuccessUtc": "2026-12-06T11:17:44.275Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-06T10:17:54.666Z",
+      "lastSuccessUtc": "2026-12-06T11:17:44.275Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-06T10:17:54.666Z",
+      "lastSuccessUtc": "2026-12-06T11:17:44.275Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-06T10:17:54.666Z",
+      "lastSuccessUtc": "2026-12-06T11:17:44.275Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-06T10:17:54.666Z",
+      "lastSuccessUtc": "2026-12-06T11:17:44.275Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "cifuzUdJmFE",
+      "title": "QUEM É O PRO? com Joelson e Tidjany | sport tv",
+      "publishedUtc": "2026-12-06T11:00:38Z",
+      "channel": "Sport TV"
+    },
     {
       "id": "IWar7imRC7c",
       "title": "Lucho dances past 4 defenders! 😳 | Best of Training November",
@@ -5680,36 +5686,6 @@
       "title": "Golo de Buchanan | Barcelona 0-1 Villarreal | LALIGA 26/27",
       "publishedUtc": "2026-11-22T13:44:40Z",
       "channel": "DAZN Portugal"
-    },
-    {
-      "id": "dzt2UcgR_2k",
-      "title": "QUEM É O PRO? com André Martins e Diogo Viana | sport tv",
-      "publishedUtc": "2026-11-22T11:02:24Z",
-      "channel": "Sport TV"
-    },
-    {
-      "id": "D4mNqFVBq20",
-      "title": "Lens - Toulouse | 11. Hafta MAÇ ÖZETİ | Ligue 1 McDonald's - 2026/2027",
-      "publishedUtc": "2026-11-22T10:31:10Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "jKVyjJu6TyI",
-      "title": "Strasbourg - Brest | 11. Hafta MAÇ ÖZETİ | Ligue 1 McDonald's - 2026/2027",
-      "publishedUtc": "2026-11-22T10:26:34Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "LsG7BNJgRmI",
-      "title": "Monaco - Auxerre | 11. Hafta MAÇ ÖZETİ | Ligue 1 McDonald's - 2026/2027",
-      "publishedUtc": "2026-11-22T10:24:24Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "1xVakoWPGR4",
-      "title": "Lille - Lyon | 11. Hafta MAÇ ÖZETİ | Ligue 1 McDonald's - 2026/2027",
-      "publishedUtc": "2026-11-22T10:19:20Z",
-      "channel": "beIN SPORTS Türkiye"
     }
   ]
 }
