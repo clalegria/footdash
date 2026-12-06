@@ -2905,6 +2905,42 @@
       "kickoffUtc": "2026-12-06T18:00:00Z",
       "detail": "full",
       "goals": []
+    },
+    "espn-401885380": {
+      "kickoffUtc": "2026-12-06T20:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-304317",
+          "scorerName": "Georgios Koutsias",
+          "assistId": "espn-229573",
+          "assistName": "Gil Dias",
+          "teamId": "fc-famalicao",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-304317",
+          "scorerName": "Georgios Koutsias",
+          "teamId": "fc-famalicao",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-358463",
+          "scorerName": "Paulinho",
+          "assistId": "espn-411406",
+          "assistName": "Lorougnon Gohi",
+          "teamId": "academico-de-viseu",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-343966",
+          "scorerName": "Tamás Szücs",
+          "assistId": "espn-407398",
+          "assistName": "Umar Abubakar",
+          "teamId": "fc-famalicao",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
