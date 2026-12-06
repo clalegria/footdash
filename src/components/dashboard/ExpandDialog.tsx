@@ -1,5 +1,7 @@
 import * as Dialog from "@radix-ui/react-dialog";
 import * as Tabs from "@radix-ui/react-tabs";
+import { type TouchEvent, useEffect, useRef, useState } from "react";
+import { type ScrollerEdges, swipeTarget } from "../../lib/tabSwipe.js";
 import type {
   Competition,
   CompetitionLeaders,
@@ -35,6 +37,30 @@ type Props = {
   extra?: ExpandExtra | undefined;
 };
 
+type TouchStart = { x: number; y: number; scroller: ScrollerEdges | null };
+
+/**
+ * The nearest element from the touch up to the tab area that scrolls sideways, and whether it
+ * sits at its left or right end. Null when nothing there scrolls sideways.
+ */
+function sidewaysScroller(target: EventTarget, area: HTMLElement): ScrollerEdges | null {
+  let el: HTMLElement | null = target instanceof HTMLElement ? target : null;
+  while (el !== null) {
+    if (el.scrollWidth > el.clientWidth + 1) {
+      const overflowX = window.getComputedStyle(el).overflowX;
+      if (overflowX === "auto" || overflowX === "scroll") {
+        return {
+          atStart: el.scrollLeft <= 1,
+          atEnd: el.scrollLeft + el.clientWidth >= el.scrollWidth - 1,
+        };
+      }
+    }
+    if (el === area) return null;
+    el = el.parentElement;
+  }
+  return null;
+}
+
 /**
  * A big popup: the competition's table (or a cup's phases) and, for a league, tabs for its
  * players and matches. Read-only: unlike the cards, its team rows are not buttons.
@@ -49,6 +75,12 @@ export function ExpandDialog({
   extra,
 }: Props) {
   const { t } = useLang();
+  const [tab, setTab] = useState("table");
+  const touchStart = useRef<TouchStart | null>(null);
+  // Closed popups forget their tab, so the next one opens on the table.
+  useEffect(() => {
+    if (!open) setTab("table");
+  }, [open]);
   const table = (
     <PhaseBrowser
       key={competition.id}
@@ -64,6 +96,37 @@ export function ExpandDialog({
     extra !== undefined &&
     ((extra.leaders?.goals.length ?? 0) > 0 || (extra.leaders?.assists.length ?? 0) > 0);
   const hasMatches = extra !== undefined && extra.matches.length > 0;
+  const tabValues = ["table"];
+  if (hasPlayers) tabValues.push("players");
+  if (hasMatches) tabValues.push("matches");
+
+  function onTouchStart(e: TouchEvent<HTMLElement>) {
+    const first = e.touches[0];
+    if (first === undefined || e.touches.length !== 1) {
+      touchStart.current = null;
+      return;
+    }
+    touchStart.current = {
+      x: first.clientX,
+      y: first.clientY,
+      scroller: sidewaysScroller(e.target, e.currentTarget),
+    };
+  }
+
+  function onTouchEnd(e: TouchEvent<HTMLElement>) {
+    const start = touchStart.current;
+    touchStart.current = null;
+    const end = e.changedTouches[0];
+    if (start === null || end === undefined) return;
+    const next = swipeTarget(
+      tabValues,
+      tab,
+      end.clientX - start.x,
+      end.clientY - start.y,
+      start.scroller,
+    );
+    if (next !== null) setTab(next);
+  }
 
   return (
     <Dialog.Root open={open} onOpenChange={onOpenChange}>
@@ -92,7 +155,13 @@ export function ExpandDialog({
           {extra === undefined || (!hasPlayers && !hasMatches) ? (
             <div className="dlg-body">{table}</div>
           ) : (
-            <Tabs.Root className="dlg-tabs" defaultValue="table">
+            <Tabs.Root
+              className="dlg-tabs"
+              value={tab}
+              onValueChange={setTab}
+              onTouchStart={onTouchStart}
+              onTouchEnd={onTouchEnd}
+            >
               <Tabs.List className="dlg-tablist">
                 <Tabs.Trigger className="dlg-tab" value="table">
                   {t.tabTable}
