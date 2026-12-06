@@ -3237,6 +3237,18 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401876383": {
+      "kickoffUtc": "2026-12-06T19:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-159543",
+          "scorerName": "Pierre-Emile Højbjerg",
+          "teamId": "marseille",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

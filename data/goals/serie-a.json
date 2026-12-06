@@ -3960,6 +3960,18 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401874995": {
+      "kickoffUtc": "2026-12-06T19:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-303973",
+          "scorerName": "Ardon Jashari",
+          "teamId": "ac-milan",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
