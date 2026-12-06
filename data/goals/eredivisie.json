@@ -3,29 +3,37 @@
   "matches": {
     "espn-401875655": {
       "kickoffUtc": "2026-08-07T18:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-343207",
           "scorerName": "Irakli Yegoian",
+          "assistId": "espn-332656",
+          "assistName": "Gyan De Regt",
           "teamId": "excelsior",
           "ownGoal": false
         },
         {
           "scorerId": "espn-321341",
           "scorerName": "Noah Naujoks",
+          "assistId": "espn-343207",
+          "assistName": "Irakli Yegoian",
           "teamId": "excelsior",
           "ownGoal": false
         },
         {
           "scorerId": "espn-328982",
           "scorerName": "David Garden",
+          "assistId": "espn-278383",
+          "assistName": "Simon Janssen",
           "teamId": "excelsior",
           "ownGoal": false
         },
         {
           "scorerId": "espn-321341",
           "scorerName": "Noah Naujoks",
+          "assistId": "espn-278383",
+          "assistName": "Simon Janssen",
           "teamId": "excelsior",
           "ownGoal": false
         }
@@ -33,23 +41,29 @@
     },
     "espn-401875654": {
       "kickoffUtc": "2026-08-08T14:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-306445",
           "scorerName": "Patrick Brouwer",
+          "assistId": "espn-356706",
+          "assistName": "Abdelnour Soualhia",
           "teamId": "telstar",
           "ownGoal": false
         },
         {
           "scorerId": "espn-324448",
           "scorerName": "Rui Mendes",
+          "assistId": "espn-306445",
+          "assistName": "Patrick Brouwer",
           "teamId": "telstar",
           "ownGoal": false
         },
         {
           "scorerId": "espn-250529",
           "scorerName": "Kaj Sierhuis",
+          "assistId": "espn-122575",
+          "assistName": "Dusan Tadic",
           "teamId": "nec-nijmegen",
           "ownGoal": false
         }
@@ -57,35 +71,45 @@
     },
     "espn-401875653": {
       "kickoffUtc": "2026-08-08T16:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-315631",
           "scorerName": "Devin Haen",
+          "assistId": "espn-291612",
+          "assistName": "Nathan Tjoe-A-On",
           "teamId": "willem-ii",
           "ownGoal": false
         },
         {
           "scorerId": "espn-289301",
           "scorerName": "Sören Tengstedt",
+          "assistId": "espn-258453",
+          "assistName": "Melle Meulensteen",
           "teamId": "go-ahead-eagles",
           "ownGoal": false
         },
         {
           "scorerId": "espn-258453",
           "scorerName": "Melle Meulensteen",
+          "assistId": "espn-308091",
+          "assistName": "Mathis Suray",
           "teamId": "go-ahead-eagles",
           "ownGoal": false
         },
         {
           "scorerId": "espn-364726",
           "scorerName": "Erik Flataker",
+          "assistId": "espn-313972",
+          "assistName": "Victor Edvardsen",
           "teamId": "go-ahead-eagles",
           "ownGoal": false
         },
         {
           "scorerId": "espn-312142",
           "scorerName": "Julius Dirksen",
+          "assistId": "espn-308091",
+          "assistName": "Mathis Suray",
           "teamId": "go-ahead-eagles",
           "ownGoal": false
         }
@@ -93,7 +117,7 @@
     },
     "espn-401875652": {
       "kickoffUtc": "2026-08-08T18:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-269541",
@@ -104,12 +128,16 @@
         {
           "scorerId": "espn-304478",
           "scorerName": "Ryan Flamingo",
+          "assistId": "espn-103485",
+          "assistName": "Ivan Perisic",
           "teamId": "psv-eindhoven",
           "ownGoal": false
         },
         {
           "scorerId": "espn-386885",
           "scorerName": "Noah Fernandez",
+          "assistId": "espn-168318",
+          "assistName": "Alassane Pléa",
           "teamId": "psv-eindhoven",
           "ownGoal": false
         },
@@ -123,7 +151,7 @@
     },
     "espn-401875651": {
       "kickoffUtc": "2026-08-08T19:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-338775",
@@ -134,6 +162,8 @@
         {
           "scorerId": "espn-248677",
           "scorerName": "Calvin Stengs",
+          "assistId": "espn-353365",
+          "assistName": "Kees Smit",
           "teamId": "az-alkmaar",
           "ownGoal": false
         }
@@ -141,11 +171,13 @@
     },
     "espn-401875650": {
       "kickoffUtc": "2026-08-09T10:15:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-319296",
           "scorerName": "Luciano Valente",
+          "assistId": "espn-365021",
+          "assistName": "Gjivai Zechiël",
           "teamId": "feyenoord-rotterdam",
           "ownGoal": false
         }
@@ -153,17 +185,21 @@
     },
     "espn-401875648": {
       "kickoffUtc": "2026-08-09T12:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-381074",
           "scorerName": "Jorthy Mokio",
+          "assistId": "espn-305372",
+          "assistName": "Tolu Arokodare",
           "teamId": "ajax-amsterdam",
           "ownGoal": false
         },
         {
           "scorerId": "espn-197628",
           "scorerName": "Julian Brandt",
+          "assistId": "espn-353363",
+          "assistName": "Mika Godts",
           "teamId": "ajax-amsterdam",
           "ownGoal": false
         }
@@ -171,7 +207,7 @@
     },
     "espn-401875649": {
       "kickoffUtc": "2026-08-09T12:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-289883",
@@ -188,6 +224,8 @@
         {
           "scorerId": "espn-340665",
           "scorerName": "Adrian Blake",
+          "assistId": "espn-291665",
+          "assistName": "Davy van den Berg",
           "teamId": "fc-utrecht",
           "ownGoal": false
         }
@@ -195,11 +233,13 @@
     },
     "espn-401875647": {
       "kickoffUtc": "2026-08-09T14:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-303548",
           "scorerName": "Luca Oyen",
+          "assistId": "espn-308051",
+          "assistName": "Jacob Trenskow",
           "teamId": "heerenveen",
           "ownGoal": false
         }
@@ -207,17 +247,21 @@
     },
     "espn-401875646": {
       "kickoffUtc": "2026-08-14T18:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-388712",
           "scorerName": "Marvin Young",
+          "assistId": "espn-356979",
+          "assistName": "Nökkvi Thórisson",
           "teamId": "sparta-rotterdam",
           "ownGoal": false
         },
         {
           "scorerId": "espn-356979",
           "scorerName": "Nökkvi Thórisson",
+          "assistId": "espn-297252",
+          "assistName": "Shunsuke Mito",
           "teamId": "sparta-rotterdam",
           "ownGoal": false
         },
@@ -230,6 +274,8 @@
         {
           "scorerId": "espn-408739",
           "scorerName": "Robin Van Cruijsen",
+          "assistId": "espn-188458",
+          "assistName": "Bas Kuipers",
           "teamId": "sparta-rotterdam",
           "ownGoal": false
         }
@@ -237,11 +283,13 @@
     },
     "espn-401875645": {
       "kickoffUtc": "2026-08-15T14:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-388585",
           "scorerName": "Adam Tahaui",
+          "assistId": "espn-372851",
+          "assistName": "Clement Bischoff",
           "teamId": "nec-nijmegen",
           "ownGoal": false
         },
@@ -260,12 +308,16 @@
         {
           "scorerId": "espn-250529",
           "scorerName": "Kaj Sierhuis",
+          "assistId": "espn-116893",
+          "assistName": "Tjaronn Chery",
           "teamId": "nec-nijmegen",
           "ownGoal": false
         },
         {
           "scorerId": "espn-195865",
           "scorerName": "Thomas Verheydt",
+          "assistId": "espn-208840",
+          "assistName": "Hidde ter Avest",
           "teamId": "willem-ii",
           "ownGoal": false
         }
@@ -273,7 +325,7 @@
     },
     "espn-401875644": {
       "kickoffUtc": "2026-08-15T16:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-269610",
@@ -284,24 +336,32 @@
         {
           "scorerId": "espn-338959",
           "scorerName": "Weslley Patati",
+          "assistId": "espn-353365",
+          "assistName": "Kees Smit",
           "teamId": "az-alkmaar",
           "ownGoal": false
         },
         {
           "scorerId": "espn-332465",
           "scorerName": "Mexx Meerdink",
+          "assistId": "espn-379193",
+          "assistName": "Mateo Chávez",
           "teamId": "az-alkmaar",
           "ownGoal": false
         },
         {
           "scorerId": "espn-390471",
           "scorerName": "Artem Stepanov",
+          "assistId": "espn-305670",
+          "assistName": "Yoann Cathline",
           "teamId": "fc-utrecht",
           "ownGoal": false
         },
         {
           "scorerId": "espn-389354",
           "scorerName": "Ayoub Oufkir",
+          "assistId": "espn-379193",
+          "assistName": "Mateo Chávez",
           "teamId": "az-alkmaar",
           "ownGoal": false
         }
@@ -309,7 +369,7 @@
     },
     "espn-401875643": {
       "kickoffUtc": "2026-08-15T18:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-340252",
@@ -320,12 +380,16 @@
         {
           "scorerId": "espn-303840",
           "scorerName": "Casper Widell",
+          "assistId": "espn-343207",
+          "assistName": "Irakli Yegoian",
           "teamId": "excelsior",
           "ownGoal": false
         },
         {
           "scorerId": "espn-289120",
           "scorerName": "Ricardo Pepi",
+          "assistId": "espn-266291",
+          "assistName": "Sergiño Dest",
           "teamId": "psv-eindhoven",
           "ownGoal": false
         }
@@ -333,29 +397,37 @@
     },
     "espn-401875642": {
       "kickoffUtc": "2026-08-15T19:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-324486",
           "scorerName": "Philip Brittijn",
+          "assistId": "espn-284701",
+          "assistName": "Mohamed Ihattaren",
           "teamId": "fortuna-sittard",
           "ownGoal": false
         },
         {
           "scorerId": "espn-318386",
           "scorerName": "Lequincio Zeefuik",
+          "assistId": "espn-305616",
+          "assistName": "Jasper Dahlhaus",
           "teamId": "fortuna-sittard",
           "ownGoal": false
         },
         {
           "scorerId": "espn-337056",
           "scorerName": "Rafik El Arguioui",
+          "assistId": "espn-259186",
+          "assistName": "Nicky Souren",
           "teamId": "sc-cambuur",
           "ownGoal": false
         },
         {
           "scorerId": "espn-338120",
           "scorerName": "Shiloh ’t Zand",
+          "assistId": "espn-132666",
+          "assistName": "Ivo Pinto",
           "teamId": "fortuna-sittard",
           "ownGoal": false
         }
@@ -363,7 +435,7 @@
     },
     "espn-401875641": {
       "kickoffUtc": "2026-08-16T10:15:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-351290",
@@ -374,24 +446,32 @@
         {
           "scorerId": "espn-289883",
           "scorerName": "Brynjólfur Willumsson",
+          "assistId": "espn-227420",
+          "assistName": "Etienne Vaessen",
           "teamId": "fc-groningen",
           "ownGoal": false
         },
         {
           "scorerId": "espn-385716",
           "scorerName": "David Van Der Werff",
+          "assistId": "espn-355957",
+          "assistName": "Tygo Land",
           "teamId": "fc-groningen",
           "ownGoal": false
         },
         {
           "scorerId": "espn-357092",
           "scorerName": "Yannick Eduardo",
+          "assistId": "espn-378488",
+          "assistName": "Finn De Bruin",
           "teamId": "ado-den-haag",
           "ownGoal": false
         },
         {
           "scorerId": "espn-378250",
           "scorerName": "Nils Eggens",
+          "assistId": "espn-351290",
+          "assistName": "Thom Van Bergen",
           "teamId": "fc-groningen",
           "ownGoal": false
         }
@@ -399,17 +479,21 @@
     },
     "espn-401875639": {
       "kickoffUtc": "2026-08-16T12:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-279756",
           "scorerName": "Elias Sörensen",
+          "assistId": "espn-272329",
+          "assistName": "Thijs Oosting",
           "teamId": "pec-zwolle",
           "ownGoal": false
         },
         {
           "scorerId": "espn-345579",
           "scorerName": "Daouda Weidmann",
+          "assistId": "espn-379956",
+          "assistName": "Sondre Ørjasaeter",
           "teamId": "fc-twente",
           "ownGoal": false
         },
@@ -422,6 +506,8 @@
         {
           "scorerId": "espn-304905",
           "scorerName": "Daan Rots",
+          "assistId": "espn-290517",
+          "assistName": "Ramiz Zerrouki",
           "teamId": "fc-twente",
           "ownGoal": false
         }
@@ -429,23 +515,29 @@
     },
     "espn-401875640": {
       "kickoffUtc": "2026-08-16T12:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-365021",
           "scorerName": "Gjivai Zechiël",
+          "assistId": "espn-274277",
+          "assistName": "Ayase Ueda",
           "teamId": "feyenoord-rotterdam",
           "ownGoal": false
         },
         {
           "scorerId": "espn-274277",
           "scorerName": "Ayase Ueda",
+          "assistId": "espn-341711",
+          "assistName": "Anis Hadj Moussa",
           "teamId": "feyenoord-rotterdam",
           "ownGoal": false
         },
         {
           "scorerId": "espn-289301",
           "scorerName": "Sören Tengstedt",
+          "assistId": "espn-272716",
+          "assistName": "Evert Linthorst",
           "teamId": "go-ahead-eagles",
           "ownGoal": false
         },
@@ -459,7 +551,7 @@
     },
     "espn-401875638": {
       "kickoffUtc": "2026-08-16T14:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-358318",
@@ -470,12 +562,16 @@
         {
           "scorerId": "espn-403927",
           "scorerName": "Abdellah Ouazane",
+          "assistId": "espn-240353",
+          "assistName": "Caio Henrique",
           "teamId": "ajax-amsterdam",
           "ownGoal": false
         },
         {
           "scorerId": "espn-308051",
           "scorerName": "Jacob Trenskow",
+          "assistId": "espn-241526",
+          "assistName": "Sam Kersten",
           "teamId": "heerenveen",
           "ownGoal": false
         },
@@ -489,7 +585,7 @@
     },
     "espn-401875637": {
       "kickoffUtc": "2026-08-22T14:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-268688",
@@ -500,6 +596,8 @@
         {
           "scorerId": "espn-268688",
           "scorerName": "Jizz Hornkamp",
+          "assistId": "espn-248677",
+          "assistName": "Calvin Stengs",
           "teamId": "az-alkmaar",
           "ownGoal": false
         }
@@ -507,29 +605,37 @@
     },
     "espn-401875635": {
       "kickoffUtc": "2026-08-22T16:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-315705",
           "scorerName": "Matisse Didden",
+          "assistId": "espn-305670",
+          "assistName": "Yoann Cathline",
           "teamId": "fc-utrecht",
           "ownGoal": false
         },
         {
           "scorerId": "espn-388712",
           "scorerName": "Marvin Young",
+          "assistId": "espn-188458",
+          "assistName": "Bas Kuipers",
           "teamId": "sparta-rotterdam",
           "ownGoal": false
         },
         {
           "scorerId": "espn-390471",
           "scorerName": "Artem Stepanov",
+          "assistId": "espn-319262",
+          "assistName": "Niklas Vesterlund",
           "teamId": "fc-utrecht",
           "ownGoal": false
         },
         {
           "scorerId": "espn-324585",
           "scorerName": "Milan Zonneveld",
+          "assistId": "espn-297252",
+          "assistName": "Shunsuke Mito",
           "teamId": "sparta-rotterdam",
           "ownGoal": false
         },
@@ -542,6 +648,8 @@
         {
           "scorerId": "espn-368324",
           "scorerName": "Nick Verschuren",
+          "assistId": "espn-310292",
+          "assistName": "Joel Ideho",
           "teamId": "sparta-rotterdam",
           "ownGoal": false
         }
@@ -549,17 +657,21 @@
     },
     "espn-401875634": {
       "kickoffUtc": "2026-08-22T19:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-131354",
           "scorerName": "Nick Viergever",
+          "assistId": "espn-286854",
+          "assistName": "Dylan Mbayo",
           "teamId": "pec-zwolle",
           "ownGoal": false
         },
         {
           "scorerId": "espn-241527",
           "scorerName": "Koen Kostons",
+          "assistId": "espn-286854",
+          "assistName": "Dylan Mbayo",
           "teamId": "pec-zwolle",
           "ownGoal": false
         }
@@ -567,29 +679,37 @@
     },
     "espn-401875633": {
       "kickoffUtc": "2026-08-23T10:15:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-289301",
           "scorerName": "Sören Tengstedt",
+          "assistId": "espn-237839",
+          "assistName": "Alfons Sampsted",
           "teamId": "go-ahead-eagles",
           "ownGoal": false
         },
         {
           "scorerId": "espn-313972",
           "scorerName": "Victor Edvardsen",
+          "assistId": "espn-289301",
+          "assistName": "Sören Tengstedt",
           "teamId": "go-ahead-eagles",
           "ownGoal": false
         },
         {
           "scorerId": "espn-304576",
           "scorerName": "Evan Rottier",
+          "assistId": "espn-338118",
+          "assistName": "Milan Hokke",
           "teamId": "ado-den-haag",
           "ownGoal": false
         },
         {
           "scorerId": "espn-293395",
           "scorerName": "Stefan Ingi Sigurdarson",
+          "assistId": "espn-304868",
+          "assistName": "Dean James",
           "teamId": "go-ahead-eagles",
           "ownGoal": false
         }
@@ -597,11 +717,13 @@
     },
     "espn-401875632": {
       "kickoffUtc": "2026-08-23T12:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-289883",
           "scorerName": "Brynjólfur Willumsson",
+          "assistId": "espn-351290",
+          "assistName": "Thom Van Bergen",
           "teamId": "fc-groningen",
           "ownGoal": false
         },
@@ -626,12 +748,16 @@
         {
           "scorerId": "espn-103485",
           "scorerName": "Ivan Perisic",
+          "assistId": "espn-259136",
+          "assistName": "Mauro Júnior",
           "teamId": "psv-eindhoven",
           "ownGoal": false
         },
         {
           "scorerId": "espn-266291",
           "scorerName": "Sergiño Dest",
+          "assistId": "espn-340252",
+          "assistName": "Ruben Van Bommel",
           "teamId": "psv-eindhoven",
           "ownGoal": false
         }
@@ -639,7 +765,7 @@
     },
     "espn-401875631": {
       "kickoffUtc": "2026-08-23T14:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-365021",
@@ -650,6 +776,8 @@
         {
           "scorerId": "espn-319296",
           "scorerName": "Luciano Valente",
+          "assistId": "espn-402344",
+          "assistName": "Gaoussou Diarra",
           "teamId": "feyenoord-rotterdam",
           "ownGoal": false
         },
@@ -668,6 +796,8 @@
         {
           "scorerId": "espn-337056",
           "scorerName": "Rafik El Arguioui",
+          "assistId": "espn-338919",
+          "assistName": "Nicolas Binder",
           "teamId": "sc-cambuur",
           "ownGoal": false
         },
@@ -680,6 +810,8 @@
         {
           "scorerId": "espn-365021",
           "scorerName": "Gjivai Zechiël",
+          "assistId": "espn-238878",
+          "assistName": "Jordan Lotomba",
           "teamId": "feyenoord-rotterdam",
           "ownGoal": false
         }
@@ -687,29 +819,37 @@
     },
     "espn-401875630": {
       "kickoffUtc": "2026-08-28T18:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-284701",
           "scorerName": "Mohamed Ihattaren",
+          "assistId": "espn-318386",
+          "assistName": "Lequincio Zeefuik",
           "teamId": "fortuna-sittard",
           "ownGoal": false
         },
         {
           "scorerId": "espn-385716",
           "scorerName": "David Van Der Werff",
+          "assistId": "espn-352987",
+          "assistName": "Jorg Schreuders",
           "teamId": "fc-groningen",
           "ownGoal": false
         },
         {
           "scorerId": "espn-318386",
           "scorerName": "Lequincio Zeefuik",
+          "assistId": "espn-304738",
+          "assistName": "Edouard Michut",
           "teamId": "fortuna-sittard",
           "ownGoal": false
         },
         {
           "scorerId": "espn-299929",
           "scorerName": "Anthony Descotte",
+          "assistId": "espn-304738",
+          "assistName": "Edouard Michut",
           "teamId": "fortuna-sittard",
           "ownGoal": false
         },
@@ -723,7 +863,7 @@
     },
     "espn-401875629": {
       "kickoffUtc": "2026-08-29T14:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-388327",
@@ -734,12 +874,16 @@
         {
           "scorerId": "espn-324585",
           "scorerName": "Milan Zonneveld",
+          "assistId": "espn-231832",
+          "assistName": "Mitchell van Bergen",
           "teamId": "sparta-rotterdam",
           "ownGoal": false
         },
         {
           "scorerId": "espn-344197",
           "scorerName": "Nesto Groen",
+          "assistId": "espn-387986",
+          "assistName": "Ilano Silva Timas",
           "teamId": "excelsior",
           "ownGoal": false
         }
@@ -747,7 +891,7 @@
     },
     "espn-401875628": {
       "kickoffUtc": "2026-08-29T16:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-346269",
@@ -764,12 +908,16 @@
         {
           "scorerId": "espn-338775",
           "scorerName": "Ro-Zangelo Daal",
+          "assistId": "espn-346269",
+          "assistName": "Dave Kwakman",
           "teamId": "az-alkmaar",
           "ownGoal": false
         },
         {
           "scorerId": "espn-334064",
           "scorerName": "Lewis Schouten",
+          "assistId": "espn-379193",
+          "assistName": "Mateo Chávez",
           "teamId": "az-alkmaar",
           "ownGoal": false
         },
@@ -782,6 +930,8 @@
         {
           "scorerId": "espn-338775",
           "scorerName": "Ro-Zangelo Daal",
+          "assistId": "espn-248677",
+          "assistName": "Calvin Stengs",
           "teamId": "az-alkmaar",
           "ownGoal": false
         },
@@ -795,7 +945,7 @@
     },
     "espn-401875627": {
       "kickoffUtc": "2026-08-29T19:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-116893",
@@ -818,6 +968,8 @@
         {
           "scorerId": "espn-233894",
           "scorerName": "Perr Schuurs",
+          "assistId": "espn-231279",
+          "assistName": "Emre Mor",
           "teamId": "nec-nijmegen",
           "ownGoal": false
         }
@@ -825,11 +977,13 @@
     },
     "espn-401875626": {
       "kickoffUtc": "2026-08-30T10:15:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-390471",
           "scorerName": "Artem Stepanov",
+          "assistId": "espn-319262",
+          "assistName": "Niklas Vesterlund",
           "teamId": "fc-utrecht",
           "ownGoal": false
         },
@@ -842,6 +996,8 @@
         {
           "scorerId": "espn-240965",
           "scorerName": "Guus Til",
+          "assistId": "espn-266291",
+          "assistName": "Sergiño Dest",
           "teamId": "psv-eindhoven",
           "ownGoal": false
         },
@@ -854,18 +1010,24 @@
         {
           "scorerId": "espn-287279",
           "scorerName": "Sven Mijnans",
+          "assistId": "espn-333399",
+          "assistName": "Paul Wanner",
           "teamId": "psv-eindhoven",
           "ownGoal": false
         },
         {
           "scorerId": "espn-240965",
           "scorerName": "Guus Til",
+          "assistId": "espn-414396",
+          "assistName": "Amir Bouhamdi",
           "teamId": "psv-eindhoven",
           "ownGoal": false
         },
         {
           "scorerId": "espn-266291",
           "scorerName": "Sergiño Dest",
+          "assistId": "espn-414396",
+          "assistName": "Amir Bouhamdi",
           "teamId": "psv-eindhoven",
           "ownGoal": false
         }
@@ -873,29 +1035,37 @@
     },
     "espn-401875624": {
       "kickoffUtc": "2026-08-30T12:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-284787",
           "scorerName": "Nigel Thomas",
+          "assistId": "espn-304576",
+          "assistName": "Evan Rottier",
           "teamId": "ado-den-haag",
           "ownGoal": false
         },
         {
           "scorerId": "espn-281140",
           "scorerName": "Sékou Sylla",
+          "assistId": "espn-284787",
+          "assistName": "Nigel Thomas",
           "teamId": "ado-den-haag",
           "ownGoal": false
         },
         {
           "scorerId": "espn-274277",
           "scorerName": "Ayase Ueda",
+          "assistId": "espn-313354",
+          "assistName": "Oussama Targhaline",
           "teamId": "feyenoord-rotterdam",
           "ownGoal": false
         },
         {
           "scorerId": "espn-341711",
           "scorerName": "Anis Hadj Moussa",
+          "assistId": "espn-277106",
+          "assistName": "Sem Steijn",
           "teamId": "feyenoord-rotterdam",
           "ownGoal": false
         }
@@ -903,29 +1073,37 @@
     },
     "espn-401875625": {
       "kickoffUtc": "2026-08-30T12:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-397219",
           "scorerName": "Uriel Van Aalst",
+          "assistId": "espn-291612",
+          "assistName": "Nathan Tjoe-A-On",
           "teamId": "willem-ii",
           "ownGoal": false
         },
         {
           "scorerId": "espn-308051",
           "scorerName": "Jacob Trenskow",
+          "assistId": "espn-253396",
+          "assistName": "Dylan Vente",
           "teamId": "heerenveen",
           "ownGoal": false
         },
         {
           "scorerId": "espn-364727",
           "scorerName": "Oliver Braude",
+          "assistId": "espn-324739",
+          "assistName": "Levi Smans",
           "teamId": "heerenveen",
           "ownGoal": false
         },
         {
           "scorerId": "espn-315631",
           "scorerName": "Devin Haen",
+          "assistId": "espn-307375",
+          "assistName": "Calvin Twigt",
           "teamId": "willem-ii",
           "ownGoal": false
         }
@@ -933,23 +1111,29 @@
     },
     "espn-401875623": {
       "kickoffUtc": "2026-08-30T14:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-168993",
           "scorerName": "Davy Klaassen",
+          "assistId": "espn-149577",
+          "assistName": "Steven Berghuis",
           "teamId": "ajax-amsterdam",
           "ownGoal": false
         },
         {
           "scorerId": "espn-149577",
           "scorerName": "Steven Berghuis",
+          "assistId": "espn-325609",
+          "assistName": "Oscar Gloukh",
           "teamId": "ajax-amsterdam",
           "ownGoal": false
         },
         {
           "scorerId": "espn-305372",
           "scorerName": "Tolu Arokodare",
+          "assistId": "espn-149577",
+          "assistName": "Steven Berghuis",
           "teamId": "ajax-amsterdam",
           "ownGoal": false
         },
@@ -963,23 +1147,29 @@
     },
     "espn-401875622": {
       "kickoffUtc": "2026-08-30T18:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-399213",
           "scorerName": "Ruud Nijstad",
+          "assistId": "espn-277855",
+          "assistName": "Bart van Rooij",
           "teamId": "fc-twente",
           "ownGoal": false
         },
         {
           "scorerId": "espn-177042",
           "scorerName": "Wout Weghorst",
+          "assistId": "espn-207780",
+          "assistName": "Joel Drommel",
           "teamId": "fc-twente",
           "ownGoal": false
         },
         {
           "scorerId": "espn-187956",
           "scorerName": "Marko Pjaca",
+          "assistId": "espn-379956",
+          "assistName": "Sondre Ørjasaeter",
           "teamId": "fc-twente",
           "ownGoal": false
         },
@@ -999,29 +1189,37 @@
     },
     "espn-401875621": {
       "kickoffUtc": "2026-09-04T18:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-297340",
           "scorerName": "Ibrahim Cissoko",
+          "assistId": "espn-286854",
+          "assistName": "Dylan Mbayo",
           "teamId": "pec-zwolle",
           "ownGoal": false
         },
         {
           "scorerId": "espn-324585",
           "scorerName": "Milan Zonneveld",
+          "assistId": "espn-304485",
+          "assistName": "Julian Baas",
           "teamId": "sparta-rotterdam",
           "ownGoal": false
         },
         {
           "scorerId": "espn-318782",
           "scorerName": "Isaac Babadi",
+          "assistId": "espn-324585",
+          "assistName": "Milan Zonneveld",
           "teamId": "sparta-rotterdam",
           "ownGoal": false
         },
         {
           "scorerId": "espn-241527",
           "scorerName": "Koen Kostons",
+          "assistId": "espn-313342",
+          "assistName": "Tobias Sommer",
           "teamId": "pec-zwolle",
           "ownGoal": false
         }
@@ -1029,11 +1227,13 @@
     },
     "espn-401875620": {
       "kickoffUtc": "2026-09-05T14:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-365021",
           "scorerName": "Gjivai Zechiël",
+          "assistId": "espn-364582",
+          "assistName": "Nacho Ferri",
           "teamId": "feyenoord-rotterdam",
           "ownGoal": false
         },
@@ -1046,12 +1246,16 @@
         {
           "scorerId": "espn-319296",
           "scorerName": "Luciano Valente",
+          "assistId": "espn-365021",
+          "assistName": "Gjivai Zechiël",
           "teamId": "feyenoord-rotterdam",
           "ownGoal": false
         },
         {
           "scorerId": "espn-415969",
           "scorerName": "Jerayno Schaken",
+          "assistId": "espn-365021",
+          "assistName": "Gjivai Zechiël",
           "teamId": "feyenoord-rotterdam",
           "ownGoal": false
         }
@@ -1059,11 +1263,13 @@
     },
     "espn-401875618": {
       "kickoffUtc": "2026-09-05T18:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-289120",
           "scorerName": "Ricardo Pepi",
+          "assistId": "espn-340252",
+          "assistName": "Ruben Van Bommel",
           "teamId": "psv-eindhoven",
           "ownGoal": false
         },
@@ -1082,6 +1288,8 @@
         {
           "scorerId": "espn-325410",
           "scorerName": "Esmir Bajraktarevic",
+          "assistId": "espn-287279",
+          "assistName": "Sven Mijnans",
           "teamId": "psv-eindhoven",
           "ownGoal": false
         }
@@ -1089,23 +1297,29 @@
     },
     "espn-401875617": {
       "kickoffUtc": "2026-09-05T19:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-328982",
           "scorerName": "David Garden",
+          "assistId": "espn-343207",
+          "assistName": "Irakli Yegoian",
           "teamId": "excelsior",
           "ownGoal": false
         },
         {
           "scorerId": "espn-305597",
           "scorerName": "Rick Meissen",
+          "assistId": "espn-278383",
+          "assistName": "Simon Janssen",
           "teamId": "excelsior",
           "ownGoal": false
         },
         {
           "scorerId": "espn-343207",
           "scorerName": "Irakli Yegoian",
+          "assistId": "espn-196688",
+          "assistName": "Stijn van Gassel",
           "teamId": "excelsior",
           "ownGoal": false
         }
@@ -1113,29 +1327,37 @@
     },
     "espn-401875616": {
       "kickoffUtc": "2026-09-06T10:15:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-187956",
           "scorerName": "Marko Pjaca",
+          "assistId": "espn-177042",
+          "assistName": "Wout Weghorst",
           "teamId": "fc-twente",
           "ownGoal": false
         },
         {
           "scorerId": "espn-351290",
           "scorerName": "Thom Van Bergen",
+          "assistId": "espn-385716",
+          "assistName": "David Van Der Werff",
           "teamId": "fc-groningen",
           "ownGoal": false
         },
         {
           "scorerId": "espn-355957",
           "scorerName": "Tygo Land",
+          "assistId": "espn-319298",
+          "assistName": "Thijmen Blokzijl",
           "teamId": "fc-groningen",
           "ownGoal": false
         },
         {
           "scorerId": "espn-177042",
           "scorerName": "Wout Weghorst",
+          "assistId": "espn-324583",
+          "assistName": "Younes Taha",
           "teamId": "fc-twente",
           "ownGoal": false
         }
@@ -1143,17 +1365,21 @@
     },
     "espn-401875614": {
       "kickoffUtc": "2026-09-06T12:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-337056",
           "scorerName": "Rafik El Arguioui",
+          "assistId": "espn-338919",
+          "assistName": "Nicolas Binder",
           "teamId": "sc-cambuur",
           "ownGoal": false
         },
         {
           "scorerId": "espn-338919",
           "scorerName": "Nicolas Binder",
+          "assistId": "espn-323989",
+          "assistName": "Ilyes Hamache",
           "teamId": "sc-cambuur",
           "ownGoal": false
         },
@@ -1173,35 +1399,45 @@
     },
     "espn-401875615": {
       "kickoffUtc": "2026-09-06T12:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-338775",
           "scorerName": "Ro-Zangelo Daal",
+          "assistId": "espn-329972",
+          "assistName": "Wouter Goes",
           "teamId": "az-alkmaar",
           "ownGoal": false
         },
         {
           "scorerId": "espn-407207",
           "scorerName": "Nolhan Courtens",
+          "assistId": "espn-253396",
+          "assistName": "Dylan Vente",
           "teamId": "heerenveen",
           "ownGoal": false
         },
         {
           "scorerId": "espn-291972",
           "scorerName": "Ringo Meerveld",
+          "assistId": "espn-296510",
+          "assistName": "Dirk Proper",
           "teamId": "heerenveen",
           "ownGoal": false
         },
         {
           "scorerId": "espn-332465",
           "scorerName": "Mexx Meerdink",
+          "assistId": "espn-344870",
+          "assistName": "Valdemar Byskov",
           "teamId": "az-alkmaar",
           "ownGoal": false
         },
         {
           "scorerId": "espn-389354",
           "scorerName": "Ayoub Oufkir",
+          "assistId": "espn-332465",
+          "assistName": "Mexx Meerdink",
           "teamId": "az-alkmaar",
           "ownGoal": false
         }

@@ -2917,6 +2917,36 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401888229": {
+      "kickoffUtc": "2026-12-06T10:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-223325",
+          "scorerName": "Florian Ayé",
+          "teamId": "kocaelispor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-180758",
+          "scorerName": "Eren Tozlu",
+          "teamId": "erzurum-bb",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-347624",
+          "scorerName": "Amar Gerxhaliu",
+          "teamId": "erzurum-bb",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-287207",
+          "scorerName": "Metehan Altunbas",
+          "teamId": "kocaelispor",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
