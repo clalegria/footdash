@@ -1,0 +1,2356 @@
+{
+  "season": "2026",
+  "matches": {
+    "espn-401865478": {
+      "kickoffUtc": "2026-04-07T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-100727",
+          "scorerName": "Carlos Lampe",
+          "teamId": "independiente-rivadavia",
+          "ownGoal": true
+        }
+      ]
+    },
+    "espn-401865480": {
+      "kickoffUtc": "2026-04-07T22:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401865369": {
+      "kickoffUtc": "2026-04-08T00:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-283647",
+          "scorerName": "Gabriel Villamil",
+          "teamId": "liga-de-quito",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865484": {
+      "kickoffUtc": "2026-04-08T00:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-216098",
+          "scorerName": "Matheus Pereira",
+          "teamId": "cruzeiro",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865370": {
+      "kickoffUtc": "2026-04-08T00:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-153115",
+          "scorerName": "Leandro Paredes",
+          "teamId": "boca-juniors",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-252629",
+          "scorerName": "Adam Bareiro",
+          "teamId": "boca-juniors",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-246715",
+          "scorerName": "Juan Ignacio Díaz",
+          "teamId": "universidad-catolica",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865481": {
+      "kickoffUtc": "2026-04-08T02:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401865475": {
+      "kickoffUtc": "2026-04-08T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-250899",
+          "scorerName": "João Victor",
+          "teamId": "mirassol",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865483": {
+      "kickoffUtc": "2026-04-08T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-145450",
+          "scorerName": "Sebastián Coates",
+          "teamId": "nacional",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-102983",
+          "scorerName": "Manuel Fernández",
+          "teamId": "coquimbo-unido",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865479": {
+      "kickoffUtc": "2026-04-09T00:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-302051",
+          "scorerName": "Tiago Palacios",
+          "teamId": "estudiantes-de-la-plata",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-286432",
+          "scorerName": "Francisco Chaverra",
+          "teamId": "independiente-medellin",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865476": {
+      "kickoffUtc": "2026-04-09T00:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-98576",
+          "scorerName": "Teófilo Gutiérrez",
+          "teamId": "atletico-junior",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-301653",
+          "scorerName": "Ramón Sosa",
+          "teamId": "palmeiras",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865482": {
+      "kickoffUtc": "2026-04-09T00:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-201683",
+          "scorerName": "Bruno Henrique",
+          "teamId": "flamengo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-179767",
+          "scorerName": "Giorgian de Arrascaeta",
+          "teamId": "flamengo",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865472": {
+      "kickoffUtc": "2026-04-09T02:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-233577",
+          "scorerName": "Felipe Vizeu",
+          "teamId": "sporting-cristal",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865471": {
+      "kickoffUtc": "2026-04-09T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-286864",
+          "scorerName": "Juan David Cuesta",
+          "teamId": "ucv-fc",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-132708",
+          "scorerName": "Lorenzo Melgarejo",
+          "teamId": "libertad",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-302553",
+          "scorerName": "Yeiber Murillo",
+          "teamId": "ucv-fc",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-264819",
+          "scorerName": "Francisco Solé",
+          "teamId": "ucv-fc",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865473": {
+      "kickoffUtc": "2026-04-09T22:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401865474": {
+      "kickoffUtc": "2026-04-10T00:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-361467",
+          "scorerName": "Kayke Ferrari",
+          "teamId": "corinthians",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-266666",
+          "scorerName": "Yuri Alberto",
+          "teamId": "corinthians",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865477": {
+      "kickoffUtc": "2026-04-10T02:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-138391",
+          "scorerName": "Emanuel Olivera",
+          "teamId": "independiente-santa-fe",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-287029",
+          "scorerName": "Douglas Arezo",
+          "teamId": "penarol",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865487": {
+      "kickoffUtc": "2026-04-14T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-67183",
+          "scorerName": "Maximiliano Gómez",
+          "teamId": "nacional",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-145450",
+          "scorerName": "Sebastián Coates",
+          "teamId": "nacional",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-197407",
+          "scorerName": "Brayan Rovira",
+          "teamId": "deportes-tolima",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-123859",
+          "scorerName": "Nico López",
+          "teamId": "nacional",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865494": {
+      "kickoffUtc": "2026-04-14T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-298592",
+          "scorerName": "Facundo Farías",
+          "teamId": "estudiantes-de-la-plata",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-179984",
+          "scorerName": "Lucas Colitto",
+          "teamId": "cusco-fc",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-302051",
+          "scorerName": "Tiago Palacios",
+          "teamId": "estudiantes-de-la-plata",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865497": {
+      "kickoffUtc": "2026-04-14T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-103307",
+          "scorerName": "Jonathan Torres",
+          "teamId": "cerro-porteno",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865498": {
+      "kickoffUtc": "2026-04-15T00:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-318121",
+          "scorerName": "Flabian Londoño",
+          "teamId": "deportivo-la-guaira",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-271271",
+          "scorerName": "Dorny Romero",
+          "teamId": "bolivar",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865499": {
+      "kickoffUtc": "2026-04-15T00:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-341457",
+          "scorerName": "Lautaro Di Lollo",
+          "teamId": "boca-juniors",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-233734",
+          "scorerName": "Santiago Ascacibar",
+          "teamId": "boca-juniors",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-131481",
+          "scorerName": "Ander Herrera",
+          "teamId": "boca-juniors",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865486": {
+      "kickoffUtc": "2026-04-15T02:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-274529",
+          "scorerName": "Cristian Zavala",
+          "teamId": "coquimbo-unido",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-379438",
+          "scorerName": "Nicolas Johansen",
+          "teamId": "coquimbo-unido",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865490": {
+      "kickoffUtc": "2026-04-15T02:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-351873",
+          "scorerName": "Yerlin Quiñonez",
+          "teamId": "liga-de-quito",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-215896",
+          "scorerName": "José Quintero",
+          "teamId": "liga-de-quito",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865488": {
+      "kickoffUtc": "2026-04-15T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-241544",
+          "scorerName": "Enzo Copetti",
+          "teamId": "rosario-central",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865495": {
+      "kickoffUtc": "2026-04-15T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-264810",
+          "scorerName": "Justo Giani",
+          "teamId": "universidad-catolica",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-216098",
+          "scorerName": "Matheus Pereira",
+          "teamId": "cruzeiro",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-211689",
+          "scorerName": "Jimmy Martínez",
+          "teamId": "universidad-catolica",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865492": {
+      "kickoffUtc": "2026-04-16T00:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-207269",
+          "scorerName": "Guilherme Arana",
+          "teamId": "fluminense",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-309496",
+          "scorerName": "Fabrizio Sartori Prieto",
+          "teamId": "independiente-rivadavia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-257754",
+          "scorerName": "Alex Arce",
+          "teamId": "independiente-rivadavia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865496": {
+      "kickoffUtc": "2026-04-16T00:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-236099",
+          "scorerName": "Raniele",
+          "teamId": "corinthians",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-168981",
+          "scorerName": "Gustavo Henrique",
+          "teamId": "corinthians",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865491": {
+      "kickoffUtc": "2026-04-16T02:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-285614",
+          "scorerName": "Jovanny Bolívar",
+          "teamId": "ucv-fc",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-270829",
+          "scorerName": "Jordy Alcívar",
+          "teamId": "independiente-del-valle",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-80359",
+          "scorerName": "Carlos González",
+          "teamId": "independiente-del-valle",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-80359",
+          "scorerName": "Carlos González",
+          "teamId": "independiente-del-valle",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865489": {
+      "kickoffUtc": "2026-04-16T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-407235",
+          "scorerName": "Yoshan Valois",
+          "teamId": "lanus",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865500": {
+      "kickoffUtc": "2026-04-16T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-252609",
+          "scorerName": "Murilo",
+          "teamId": "palmeiras",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-158936",
+          "scorerName": "Juan Cruz González",
+          "teamId": "sporting-cristal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-311743",
+          "scorerName": "José Manuel López",
+          "teamId": "palmeiras",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865485": {
+      "kickoffUtc": "2026-04-17T00:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-213170",
+          "scorerName": "Guido Mainero",
+          "teamId": "platense",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-287029",
+          "scorerName": "Douglas Arezo",
+          "teamId": "penarol",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-322911",
+          "scorerName": "Franco Zapiola",
+          "teamId": "platense",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865493": {
+      "kickoffUtc": "2026-04-17T00:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-234715",
+          "scorerName": "Lucas Paquetá",
+          "teamId": "flamengo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-197533",
+          "scorerName": "Yony González",
+          "teamId": "independiente-medellin",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-201683",
+          "scorerName": "Bruno Henrique",
+          "teamId": "flamengo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-179767",
+          "scorerName": "Giorgian de Arrascaeta",
+          "teamId": "flamengo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-235017",
+          "scorerName": "Pedro",
+          "teamId": "flamengo",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865510": {
+      "kickoffUtc": "2026-04-28T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-246213",
+          "scorerName": "Agustín Cardozo",
+          "teamId": "lanus",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865511": {
+      "kickoffUtc": "2026-04-28T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-80359",
+          "scorerName": "Carlos González",
+          "teamId": "independiente-del-valle",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-132708",
+          "scorerName": "Lorenzo Melgarejo",
+          "teamId": "libertad",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-80359",
+          "scorerName": "Carlos González",
+          "teamId": "independiente-del-valle",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-80359",
+          "scorerName": "Carlos González",
+          "teamId": "independiente-del-valle",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-132708",
+          "scorerName": "Lorenzo Melgarejo",
+          "teamId": "libertad",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865515": {
+      "kickoffUtc": "2026-04-29T00:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-400123",
+          "scorerName": "Ignacio Ovando",
+          "teamId": "rosario-central",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-108223",
+          "scorerName": "Ángel Di María",
+          "teamId": "rosario-central",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-241544",
+          "scorerName": "Enzo Copetti",
+          "teamId": "rosario-central",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865505": {
+      "kickoffUtc": "2026-04-29T00:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-370814",
+          "scorerName": "Neyser Villareal",
+          "teamId": "cruzeiro",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865506": {
+      "kickoffUtc": "2026-04-29T02:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-270247",
+          "scorerName": "Sebastián Guzmán",
+          "teamId": "deportes-tolima",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-148314",
+          "scorerName": "Luis Sandoval",
+          "teamId": "deportes-tolima",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-301468",
+          "scorerName": "Jersson González",
+          "teamId": "deportes-tolima",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865514": {
+      "kickoffUtc": "2026-04-29T02:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-108090",
+          "scorerName": "Santiago González",
+          "teamId": "sporting-cristal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-356253",
+          "scorerName": "Catriel Cabellos",
+          "teamId": "sporting-cristal",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865512": {
+      "kickoffUtc": "2026-04-29T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-174782",
+          "scorerName": "Carlos Eduardo",
+          "teamId": "mirassol",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-250388",
+          "scorerName": "Alesson",
+          "teamId": "mirassol",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865513": {
+      "kickoffUtc": "2026-04-29T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-382915",
+          "scorerName": "Tomás Nasif",
+          "teamId": "platense",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-382974",
+          "scorerName": "Mateo Mendia",
+          "teamId": "platense",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-318097",
+          "scorerName": "Franco Fagundez",
+          "teamId": "independiente-santa-fe",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865501": {
+      "kickoffUtc": "2026-04-30T00:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-127264",
+          "scorerName": "Fernando Zampedri",
+          "teamId": "universidad-catolica",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-295238",
+          "scorerName": "Clemente Montes",
+          "teamId": "universidad-catolica",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-195672",
+          "scorerName": "Milton Céliz",
+          "teamId": "barcelona-sc",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865503": {
+      "kickoffUtc": "2026-04-30T00:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-239566",
+          "scorerName": "Jhon Arias",
+          "teamId": "palmeiras",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-276741",
+          "scorerName": "Carlos Miguel",
+          "teamId": "cerro-porteno",
+          "ownGoal": true
+        }
+      ]
+    },
+    "espn-401865507": {
+      "kickoffUtc": "2026-04-30T00:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-234765",
+          "scorerName": "Luiz Araújo",
+          "teamId": "flamengo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-154738",
+          "scorerName": "Guido Carrillo",
+          "teamId": "estudiantes-de-la-plata",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865516": {
+      "kickoffUtc": "2026-04-30T02:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-67183",
+          "scorerName": "Maximiliano Gómez",
+          "teamId": "nacional",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-278513",
+          "scorerName": "Cain Fara",
+          "teamId": "universitario",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-301930",
+          "scorerName": "Alex Valera",
+          "teamId": "universitario",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-334992",
+          "scorerName": "Maximiliano Silvera",
+          "teamId": "nacional",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-216651",
+          "scorerName": "Lisandro Alzugaray",
+          "teamId": "universitario",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-302230",
+          "scorerName": "José Carabali",
+          "teamId": "universitario",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865502": {
+      "kickoffUtc": "2026-04-30T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-357063",
+          "scorerName": "Robson Matheus",
+          "teamId": "bolivar",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-357063",
+          "scorerName": "Robson Matheus",
+          "teamId": "bolivar",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865509": {
+      "kickoffUtc": "2026-04-30T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-257754",
+          "scorerName": "Alex Arce",
+          "teamId": "independiente-rivadavia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-168919",
+          "scorerName": "Guillermo Ortiz",
+          "teamId": "deportivo-la-guaira",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-141790",
+          "scorerName": "Sebastián Villa",
+          "teamId": "independiente-rivadavia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-257754",
+          "scorerName": "Alex Arce",
+          "teamId": "independiente-rivadavia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-257754",
+          "scorerName": "Alex Arce",
+          "teamId": "independiente-rivadavia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865504": {
+      "kickoffUtc": "2026-05-01T00:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-168981",
+          "scorerName": "Gustavo Henrique",
+          "teamId": "corinthians",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-169136",
+          "scorerName": "Jesse Lingard",
+          "teamId": "corinthians",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865508": {
+      "kickoffUtc": "2026-05-01T02:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-199691",
+          "scorerName": "Francisco Fydriszewski",
+          "teamId": "independiente-medellin",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865529": {
+      "kickoffUtc": "2026-05-05T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-400123",
+          "scorerName": "Ignacio Ovando",
+          "teamId": "rosario-central",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865530": {
+      "kickoffUtc": "2026-05-05T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-311743",
+          "scorerName": "José Manuel López",
+          "teamId": "palmeiras",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-301653",
+          "scorerName": "Ramón Sosa",
+          "teamId": "palmeiras",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865522": {
+      "kickoffUtc": "2026-05-06T00:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-176855",
+          "scorerName": "Héctor Villalba",
+          "teamId": "barcelona-sc",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865531": {
+      "kickoffUtc": "2026-05-06T00:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-206187",
+          "scorerName": "Juan Zapata",
+          "teamId": "ucv-fc",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-286864",
+          "scorerName": "Juan David Cuesta",
+          "teamId": "ucv-fc",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865523": {
+      "kickoffUtc": "2026-05-06T00:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-267505",
+          "scorerName": "Richet Gómez",
+          "teamId": "always-ready",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-165374",
+          "scorerName": "Enrique Triverio",
+          "teamId": "always-ready",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-170970",
+          "scorerName": "Joel Amoroso",
+          "teamId": "always-ready",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-285770",
+          "scorerName": "Marcelo Suárez",
+          "teamId": "always-ready",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865520": {
+      "kickoffUtc": "2026-05-06T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-179984",
+          "scorerName": "Lucas Colitto",
+          "teamId": "cusco-fc",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-302051",
+          "scorerName": "Tiago Palacios",
+          "teamId": "estudiantes-de-la-plata",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865532": {
+      "kickoffUtc": "2026-05-06T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-139260",
+          "scorerName": "José Alí Meza",
+          "teamId": "deportivo-la-guaira",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-155101",
+          "scorerName": "Leonel Justiniano",
+          "teamId": "bolivar",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865524": {
+      "kickoffUtc": "2026-05-07T00:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-257754",
+          "scorerName": "Alex Arce",
+          "teamId": "independiente-rivadavia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-312741",
+          "scorerName": "John Kennedy",
+          "teamId": "fluminense",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865525": {
+      "kickoffUtc": "2026-05-07T00:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-131212",
+          "scorerName": "Hugo Rodallega",
+          "teamId": "independiente-santa-fe",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-168981",
+          "scorerName": "Gustavo Henrique",
+          "teamId": "corinthians",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865518": {
+      "kickoffUtc": "2026-05-07T02:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401865519": {
+      "kickoffUtc": "2026-05-07T02:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-148314",
+          "scorerName": "Luis Sandoval",
+          "teamId": "deportes-tolima",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-301576",
+          "scorerName": "Jherson Mosquera",
+          "teamId": "deportes-tolima",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-301468",
+          "scorerName": "Jersson González",
+          "teamId": "deportes-tolima",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865527": {
+      "kickoffUtc": "2026-05-07T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-233888",
+          "scorerName": "Lucas Oliveira",
+          "teamId": "mirassol",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-115379",
+          "scorerName": "Reinaldo",
+          "teamId": "mirassol",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865528": {
+      "kickoffUtc": "2026-05-07T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-287036",
+          "scorerName": "Facundo Batista",
+          "teamId": "penarol",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-292394",
+          "scorerName": "Agustín Lagos",
+          "teamId": "platense",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865521": {
+      "kickoffUtc": "2026-05-08T00:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-301930",
+          "scorerName": "Alex Valera",
+          "teamId": "universitario",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-199961",
+          "scorerName": "Guido Vadalá",
+          "teamId": "coquimbo-unido",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-199961",
+          "scorerName": "Guido Vadalá",
+          "teamId": "coquimbo-unido",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865517": {
+      "kickoffUtc": "2026-05-08T00:30:00Z",
+      "detail": "scorers",
+      "goals": []
+    },
+    "espn-401865526": {
+      "kickoffUtc": "2026-05-08T02:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-176895",
+          "scorerName": "Pablo Vegetti",
+          "teamId": "cerro-porteno",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865533": {
+      "kickoffUtc": "2026-05-19T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-199958",
+          "scorerName": "Luciano Acosta",
+          "teamId": "fluminense",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-252725",
+          "scorerName": "Tonino Melgar",
+          "teamId": "bolivar",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-312741",
+          "scorerName": "John Kennedy",
+          "teamId": "fluminense",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865537": {
+      "kickoffUtc": "2026-05-19T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-102983",
+          "scorerName": "Manuel Fernández",
+          "teamId": "coquimbo-unido",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-274529",
+          "scorerName": "Cristian Zavala",
+          "teamId": "coquimbo-unido",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-379438",
+          "scorerName": "Nicolas Johansen",
+          "teamId": "coquimbo-unido",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865542": {
+      "kickoffUtc": "2026-05-19T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-318291",
+          "scorerName": "Alejo Veliz",
+          "teamId": "rosario-central",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-289076",
+          "scorerName": "Vicente Pizarro",
+          "teamId": "rosario-central",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-108223",
+          "scorerName": "Ángel Di María",
+          "teamId": "rosario-central",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-114906",
+          "scorerName": "Marco Ruben",
+          "teamId": "rosario-central",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865539": {
+      "kickoffUtc": "2026-05-20T00:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-252610",
+          "scorerName": "Shaylon",
+          "teamId": "mirassol",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-404196",
+          "scorerName": "Jesús Maraude",
+          "teamId": "always-ready",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-273399",
+          "scorerName": "Nathan Fogaça",
+          "teamId": "mirassol",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865540": {
+      "kickoffUtc": "2026-05-20T00:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-302914",
+          "scorerName": "Iván Scarpeta",
+          "teamId": "independiente-santa-fe",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-131212",
+          "scorerName": "Hugo Rodallega",
+          "teamId": "independiente-santa-fe",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-206681",
+          "scorerName": "Augusto Lotti",
+          "teamId": "platense",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865538": {
+      "kickoffUtc": "2026-05-20T00:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-260812",
+          "scorerName": "Miguel Merentiel",
+          "teamId": "boca-juniors",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-108342",
+          "scorerName": "Fagner",
+          "teamId": "cruzeiro",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865548": {
+      "kickoffUtc": "2026-05-20T02:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-159164",
+          "scorerName": "Junior Sornoza",
+          "teamId": "independiente-del-valle",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-80359",
+          "scorerName": "Carlos González",
+          "teamId": "independiente-del-valle",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-132708",
+          "scorerName": "Lorenzo Melgarejo",
+          "teamId": "libertad",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-383070",
+          "scorerName": "Justin Lerma",
+          "teamId": "independiente-del-valle",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-252702",
+          "scorerName": "Djorkaeff Reasco",
+          "teamId": "independiente-del-valle",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865545": {
+      "kickoffUtc": "2026-05-20T22:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401865534": {
+      "kickoffUtc": "2026-05-21T00:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-235017",
+          "scorerName": "Pedro",
+          "teamId": "flamengo",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865544": {
+      "kickoffUtc": "2026-05-21T00:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-176895",
+          "scorerName": "Pablo Vegetti",
+          "teamId": "cerro-porteno",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865546": {
+      "kickoffUtc": "2026-05-21T00:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-114995",
+          "scorerName": "Felipe Peña",
+          "teamId": "liga-de-quito",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-82355",
+          "scorerName": "Fernando Cornejo",
+          "teamId": "liga-de-quito",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865536": {
+      "kickoffUtc": "2026-05-21T02:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-199691",
+          "scorerName": "Francisco Fydriszewski",
+          "teamId": "independiente-medellin",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-163900",
+          "scorerName": "Gu Choi",
+          "teamId": "cusco-fc",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-153751",
+          "scorerName": "Baldomero Perlaza",
+          "teamId": "independiente-medellin",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-252644",
+          "scorerName": "Aldair Fuentes",
+          "teamId": "cusco-fc",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-285196",
+          "scorerName": "Alexis Serna",
+          "teamId": "independiente-medellin",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865547": {
+      "kickoffUtc": "2026-05-21T02:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-151510",
+          "scorerName": "Luis Muriel",
+          "teamId": "atletico-junior",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-281017",
+          "scorerName": "Kevin Pérez",
+          "teamId": "atletico-junior",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-151510",
+          "scorerName": "Luis Muriel",
+          "teamId": "atletico-junior",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-116706",
+          "scorerName": "Yoshimar Yotún",
+          "teamId": "sporting-cristal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-235998",
+          "scorerName": "Gustavo Cazonatti",
+          "teamId": "sporting-cristal",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865535": {
+      "kickoffUtc": "2026-05-21T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-257754",
+          "scorerName": "Alex Arce",
+          "teamId": "independiente-rivadavia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-194635",
+          "scorerName": "Diego Osio",
+          "teamId": "deportivo-la-guaira",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-141790",
+          "scorerName": "Sebastián Villa",
+          "teamId": "independiente-rivadavia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-257754",
+          "scorerName": "Alex Arce",
+          "teamId": "independiente-rivadavia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-257754",
+          "scorerName": "Alex Arce",
+          "teamId": "independiente-rivadavia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-156852",
+          "scorerName": "Juan Carlos Castellanos",
+          "teamId": "deportivo-la-guaira",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865541": {
+      "kickoffUtc": "2026-05-22T00:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-127264",
+          "scorerName": "Fernando Zampedri",
+          "teamId": "universidad-catolica",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-127264",
+          "scorerName": "Fernando Zampedri",
+          "teamId": "universidad-catolica",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865543": {
+      "kickoffUtc": "2026-05-22T00:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-154373",
+          "scorerName": "Maximiliano Olivera",
+          "teamId": "penarol",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-144324",
+          "scorerName": "Zakaria Labyad",
+          "teamId": "corinthians",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865560": {
+      "kickoffUtc": "2026-05-26T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-382831",
+          "scorerName": "Agustín Medina",
+          "teamId": "lanus",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865561": {
+      "kickoffUtc": "2026-05-26T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-351873",
+          "scorerName": "Yerlin Quiñonez",
+          "teamId": "liga-de-quito",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-165374",
+          "scorerName": "Enrique Triverio",
+          "teamId": "always-ready",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-361361",
+          "scorerName": "Fernando Nava",
+          "teamId": "always-ready",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-192710",
+          "scorerName": "Deyverson",
+          "teamId": "liga-de-quito",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-192710",
+          "scorerName": "Deyverson",
+          "teamId": "liga-de-quito",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865550": {
+      "kickoffUtc": "2026-05-27T00:30:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401865554": {
+      "kickoffUtc": "2026-05-27T00:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-365160",
+          "scorerName": "Mikel Amondarain",
+          "teamId": "estudiantes-de-la-plata",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865555": {
+      "kickoffUtc": "2026-05-27T00:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-201683",
+          "scorerName": "Bruno Henrique",
+          "teamId": "flamengo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-201683",
+          "scorerName": "Bruno Henrique",
+          "teamId": "flamengo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-234715",
+          "scorerName": "Lucas Paquetá",
+          "teamId": "flamengo",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865558": {
+      "kickoffUtc": "2026-05-27T00:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-67183",
+          "scorerName": "Maximiliano Gómez",
+          "teamId": "nacional",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865559": {
+      "kickoffUtc": "2026-05-27T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-286864",
+          "scorerName": "Juan David Cuesta",
+          "teamId": "ucv-fc",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865562": {
+      "kickoffUtc": "2026-05-27T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-159164",
+          "scorerName": "Junior Sornoza",
+          "teamId": "independiente-del-valle",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865552": {
+      "kickoffUtc": "2026-05-28T00:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-322911",
+          "scorerName": "Franco Zapiola",
+          "teamId": "platense",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-322911",
+          "scorerName": "Franco Zapiola",
+          "teamId": "platense",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865556": {
+      "kickoffUtc": "2026-05-28T00:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-186383",
+          "scorerName": "Alexis Zapata",
+          "teamId": "independiente-santa-fe",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865563": {
+      "kickoffUtc": "2026-05-28T00:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-177219",
+          "scorerName": "Jefferson Savarino",
+          "teamId": "fluminense",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-318121",
+          "scorerName": "Flabian Londoño",
+          "teamId": "deportivo-la-guaira",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-336622",
+          "scorerName": "Hércules",
+          "teamId": "fluminense",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-241466",
+          "scorerName": "Agustín Canobbio",
+          "teamId": "fluminense",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865564": {
+      "kickoffUtc": "2026-05-28T00:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-290595",
+          "scorerName": "Leonel Bucca",
+          "teamId": "independiente-rivadavia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-96074",
+          "scorerName": "Martín Cauteruccio",
+          "teamId": "bolivar",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-141790",
+          "scorerName": "Sebastián Villa",
+          "teamId": "independiente-rivadavia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-290741",
+          "scorerName": "Diego Crego",
+          "teamId": "independiente-rivadavia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865551": {
+      "kickoffUtc": "2026-05-28T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-176895",
+          "scorerName": "Pablo Vegetti",
+          "teamId": "cerro-porteno",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-198728",
+          "scorerName": "Cecilio Domínguez",
+          "teamId": "cerro-porteno",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865557": {
+      "kickoffUtc": "2026-05-28T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-239566",
+          "scorerName": "Jhon Arias",
+          "teamId": "palmeiras",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-151510",
+          "scorerName": "Luis Muriel",
+          "teamId": "atletico-junior",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-382966",
+          "scorerName": "Allan Elias",
+          "teamId": "palmeiras",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-239566",
+          "scorerName": "Jhon Arias",
+          "teamId": "palmeiras",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-210143",
+          "scorerName": "Andreas Pereira",
+          "teamId": "palmeiras",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865549": {
+      "kickoffUtc": "2026-05-29T00:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-295238",
+          "scorerName": "Clemente Montes",
+          "teamId": "universidad-catolica",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401865553": {
+      "kickoffUtc": "2026-05-29T00:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-216098",
+          "scorerName": "Matheus Pereira",
+          "teamId": "cruzeiro",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-287788",
+          "scorerName": "Christian",
+          "teamId": "cruzeiro",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-235116",
+          "scorerName": "Luis Sinisterra",
+          "teamId": "cruzeiro",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-216098",
+          "scorerName": "Matheus Pereira",
+          "teamId": "cruzeiro",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874070": {
+      "kickoffUtc": "2026-08-11T22:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401874145": {
+      "kickoffUtc": "2026-08-12T00:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-383022",
+          "scorerName": "Joaquín Tobio Burgos",
+          "teamId": "estudiantes-de-la-plata",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-127264",
+          "scorerName": "Fernando Zampedri",
+          "teamId": "universidad-catolica",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874074": {
+      "kickoffUtc": "2026-08-12T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-335536",
+          "scorerName": "Luciano Giménez",
+          "teamId": "platense",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-199961",
+          "scorerName": "Guido Vadalá",
+          "teamId": "coquimbo-unido",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874076": {
+      "kickoffUtc": "2026-08-12T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-311743",
+          "scorerName": "José Manuel López",
+          "teamId": "palmeiras",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-276741",
+          "scorerName": "Carlos Miguel",
+          "teamId": "cerro-porteno",
+          "ownGoal": true
+        }
+      ]
+    },
+    "espn-401874153": {
+      "kickoffUtc": "2026-08-13T00:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-371534",
+          "scorerName": "Keny Arroyo",
+          "teamId": "cruzeiro",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-234715",
+          "scorerName": "Lucas Paquetá",
+          "teamId": "flamengo",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874073": {
+      "kickoffUtc": "2026-08-13T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-174782",
+          "scorerName": "Carlos Eduardo",
+          "teamId": "mirassol",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-249848",
+          "scorerName": "Michael Estrada",
+          "teamId": "liga-de-quito",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874075": {
+      "kickoffUtc": "2026-08-14T00:30:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401874156": {
+      "kickoffUtc": "2026-08-18T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-287633",
+          "scorerName": "Kevin Serna",
+          "teamId": "fluminense",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-257754",
+          "scorerName": "Alex Arce",
+          "teamId": "independiente-rivadavia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874152": {
+      "kickoffUtc": "2026-08-19T00:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-301538",
+          "scorerName": "Arón Rodríguez",
+          "teamId": "independiente-del-valle",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874163": {
+      "kickoffUtc": "2026-08-19T00:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-195638",
+          "scorerName": "Joaquín Correa",
+          "teamId": "estudiantes-de-la-plata",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-154738",
+          "scorerName": "Guido Carrillo",
+          "teamId": "estudiantes-de-la-plata",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-154738",
+          "scorerName": "Guido Carrillo",
+          "teamId": "estudiantes-de-la-plata",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874143": {
+      "kickoffUtc": "2026-08-19T22:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401874155": {
+      "kickoffUtc": "2026-08-19T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-118395",
+          "scorerName": "Gustavo Gómez",
+          "teamId": "palmeiras",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874141": {
+      "kickoffUtc": "2026-08-20T00:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-179767",
+          "scorerName": "Giorgian de Arrascaeta",
+          "teamId": "flamengo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-77577",
+          "scorerName": "Lucas Romero",
+          "teamId": "cruzeiro",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-253937",
+          "scorerName": "Samuel Lino",
+          "teamId": "flamengo",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874142": {
+      "kickoffUtc": "2026-08-20T22:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401874149": {
+      "kickoffUtc": "2026-08-21T00:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-338898",
+          "scorerName": "Breno Bidon",
+          "teamId": "corinthians",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874147": {
+      "kickoffUtc": "2026-08-26T00:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-307609",
+          "scorerName": "Daykol Romero",
+          "teamId": "independiente-del-valle",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-80359",
+          "scorerName": "Carlos González",
+          "teamId": "independiente-del-valle",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-178059",
+          "scorerName": "Junior Hernández",
+          "teamId": "deportes-tolima",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-318182",
+          "scorerName": "Matías Perello",
+          "teamId": "independiente-del-valle",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401912518": {
+      "kickoffUtc": "2026-09-08T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-238342",
+          "scorerName": "Nonato",
+          "teamId": "fluminense",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-124068",
+          "scorerName": "Hulk",
+          "teamId": "fluminense",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401912527": {
+      "kickoffUtc": "2026-09-09T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-315619",
+          "scorerName": "Agustín Giay",
+          "teamId": "palmeiras",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401912541": {
+      "kickoffUtc": "2026-09-10T00:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-234873",
+          "scorerName": "Alexis Castro",
+          "teamId": "estudiantes-de-la-plata",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-347456",
+          "scorerName": "Kaio",
+          "teamId": "corinthians",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401912543": {
+      "kickoffUtc": "2026-09-11T00:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-201683",
+          "scorerName": "Bruno Henrique",
+          "teamId": "flamengo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-145405",
+          "scorerName": "Léo Pereira",
+          "teamId": "flamengo",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401912517": {
+      "kickoffUtc": "2026-09-15T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-213170",
+          "scorerName": "Guido Mainero",
+          "teamId": "platense",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-287687",
+          "scorerName": "Bruno Sepúlveda",
+          "teamId": "platense",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-241466",
+          "scorerName": "Agustín Canobbio",
+          "teamId": "fluminense",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401912525": {
+      "kickoffUtc": "2026-09-16T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-234016",
+          "scorerName": "Marlon Freitas",
+          "teamId": "palmeiras",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-157259",
+          "scorerName": "Luis Segovia",
+          "teamId": "liga-de-quito",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-329383",
+          "scorerName": "Vitor Roque",
+          "teamId": "palmeiras",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-249848",
+          "scorerName": "Michael Estrada",
+          "teamId": "liga-de-quito",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-249848",
+          "scorerName": "Michael Estrada",
+          "teamId": "liga-de-quito",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401912540": {
+      "kickoffUtc": "2026-09-17T00:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-234873",
+          "scorerName": "Alexis Castro",
+          "teamId": "estudiantes-de-la-plata",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401912526": {
+      "kickoffUtc": "2026-09-18T00:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-252702",
+          "scorerName": "Djorkaeff Reasco",
+          "teamId": "independiente-del-valle",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-179767",
+          "scorerName": "Giorgian de Arrascaeta",
+          "teamId": "flamengo",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401912522": {
+      "kickoffUtc": "2026-10-15T00:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-311743",
+          "scorerName": "José Manuel López",
+          "teamId": "palmeiras",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-234016",
+          "scorerName": "Marlon Freitas",
+          "teamId": "palmeiras",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-403159",
+          "scorerName": "Wesley Natã",
+          "teamId": "fluminense",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401912523": {
+      "kickoffUtc": "2026-10-16T00:30:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401912520": {
+      "kickoffUtc": "2026-10-22T00:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-336622",
+          "scorerName": "Hércules",
+          "teamId": "fluminense",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401912521": {
+      "kickoffUtc": "2026-10-23T00:30:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401912519": {
+      "kickoffUtc": "2026-11-28T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-301653",
+          "scorerName": "Ramón Sosa",
+          "teamId": "palmeiras",
+          "ownGoal": false
+        }
+      ]
+    }
+  }
+}

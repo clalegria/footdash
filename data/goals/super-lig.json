@@ -1,0 +1,2896 @@
+{
+  "season": "2026-27",
+  "matches": {
+    "espn-401888391": {
+      "kickoffUtc": "2026-08-14T18:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-228296",
+          "scorerName": "Victor Osimhen",
+          "teamId": "galatasaray",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-298350",
+          "scorerName": "Alexandros Kyziridis",
+          "teamId": "corum-fk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-82009",
+          "scorerName": "Jesús Ramírez",
+          "teamId": "corum-fk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-228296",
+          "scorerName": "Victor Osimhen",
+          "teamId": "galatasaray",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888322": {
+      "kickoffUtc": "2026-08-15T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-226180",
+          "scorerName": "Qazim Laçi",
+          "teamId": "caykur-rizespor",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888325": {
+      "kickoffUtc": "2026-08-15T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-410817",
+          "scorerName": "Noah Saviolo",
+          "teamId": "trabzonspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-288482",
+          "scorerName": "Adrian Benedyczak",
+          "teamId": "kasimpasa",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888323": {
+      "kickoffUtc": "2026-08-15T18:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-201625",
+          "scorerName": "Talisca",
+          "teamId": "fenerbahce",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297219",
+          "scorerName": "Franco Tongya",
+          "teamId": "genclerbirligi",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-322841",
+          "scorerName": "Ogulcan Ülgün",
+          "teamId": "genclerbirligi",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888326": {
+      "kickoffUtc": "2026-08-15T18:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-349018",
+          "scorerName": "Ruan",
+          "teamId": "alanyaspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-240542",
+          "scorerName": "Deian Sorescu",
+          "teamId": "gaziantep-fk",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888324": {
+      "kickoffUtc": "2026-08-16T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-249072",
+          "scorerName": "Christopher Operi",
+          "teamId": "istanbul-basaksehir",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-216937",
+          "scorerName": "Eldor Shomurodov",
+          "teamId": "istanbul-basaksehir",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888321": {
+      "kickoffUtc": "2026-08-16T18:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-217476",
+          "scorerName": "Václav Cerný",
+          "teamId": "besiktas",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888392": {
+      "kickoffUtc": "2026-08-16T18:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-168385",
+          "scorerName": "Dia Saba",
+          "teamId": "amed-sfk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-168385",
+          "scorerName": "Dia Saba",
+          "teamId": "amed-sfk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-108251",
+          "scorerName": "Gökhan Gül",
+          "teamId": "amed-sfk",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888320": {
+      "kickoffUtc": "2026-08-17T18:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-335913",
+          "scorerName": "Alex Matos",
+          "teamId": "goztepe",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-276831",
+          "scorerName": "Marius Mouandilmadji",
+          "teamId": "samsunspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-261298",
+          "scorerName": "Emre Kilinc",
+          "teamId": "samsunspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-330006",
+          "scorerName": "Sinclair Armstrong",
+          "teamId": "goztepe",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-271737",
+          "scorerName": "Efkan Bekiroglu",
+          "teamId": "goztepe",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-272734",
+          "scorerName": "Celil Yuksel",
+          "teamId": "samsunspor",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888313": {
+      "kickoffUtc": "2026-08-21T18:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-219444",
+          "scorerName": "Roland Sallai",
+          "teamId": "galatasaray",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-266575",
+          "scorerName": "Yunus Akgün",
+          "teamId": "galatasaray",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-228296",
+          "scorerName": "Victor Osimhen",
+          "teamId": "galatasaray",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-228296",
+          "scorerName": "Victor Osimhen",
+          "teamId": "galatasaray",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888316": {
+      "kickoffUtc": "2026-08-22T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-323272",
+          "scorerName": "Josafat Mendes",
+          "teamId": "samsunspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-273301",
+          "scorerName": "Fatih Kaya",
+          "teamId": "samsunspor",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888390": {
+      "kickoffUtc": "2026-08-22T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-288482",
+          "scorerName": "Adrian Benedyczak",
+          "teamId": "kasimpasa",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888314": {
+      "kickoffUtc": "2026-08-22T18:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-240209",
+          "scorerName": "Vedat Muriqi",
+          "teamId": "fenerbahce",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-287077",
+          "scorerName": "Ebrima Colley",
+          "teamId": "konyaspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-276221",
+          "scorerName": "Mason Greenwood",
+          "teamId": "fenerbahce",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-195821",
+          "scorerName": "Marco Asensio",
+          "teamId": "fenerbahce",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-276221",
+          "scorerName": "Mason Greenwood",
+          "teamId": "fenerbahce",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-177065",
+          "scorerName": "Deniz Turuc",
+          "teamId": "konyaspor",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888318": {
+      "kickoffUtc": "2026-08-23T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-240542",
+          "scorerName": "Deian Sorescu",
+          "teamId": "gaziantep-fk",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888319": {
+      "kickoffUtc": "2026-08-23T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-173896",
+          "scorerName": "Mohamed Salah",
+          "teamId": "trabzonspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-216937",
+          "scorerName": "Eldor Shomurodov",
+          "teamId": "istanbul-basaksehir",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-173896",
+          "scorerName": "Mohamed Salah",
+          "teamId": "trabzonspor",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888315": {
+      "kickoffUtc": "2026-08-23T18:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-228556",
+          "scorerName": "Sekou Koita",
+          "teamId": "genclerbirligi",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888317": {
+      "kickoffUtc": "2026-08-23T18:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-324561",
+          "scorerName": "Nuno Lima",
+          "teamId": "alanyaspor",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888389": {
+      "kickoffUtc": "2026-08-24T18:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-292252",
+          "scorerName": "Berkan Kutlu",
+          "teamId": "kocaelispor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-324323",
+          "scorerName": "Matej Maglica",
+          "teamId": "kocaelispor",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888309": {
+      "kickoffUtc": "2026-08-28T18:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-180758",
+          "scorerName": "Eren Tozlu",
+          "teamId": "erzurum-bb",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231367",
+          "scorerName": "Adama Traoré",
+          "teamId": "genclerbirligi",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888308": {
+      "kickoffUtc": "2026-08-29T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-324657",
+          "scorerName": "Tanguy Zoukrou",
+          "teamId": "konyaspor",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-154532",
+          "scorerName": "Massadio Haidara",
+          "teamId": "kocaelispor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-287207",
+          "scorerName": "Metehan Altunbas",
+          "teamId": "kocaelispor",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888307": {
+      "kickoffUtc": "2026-08-29T18:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-320217",
+          "scorerName": "Novatus Miroshi",
+          "teamId": "goztepe",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-197105",
+          "scorerName": "Davinson Sánchez",
+          "teamId": "galatasaray",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-268478",
+          "scorerName": "Gabriel Sara",
+          "teamId": "galatasaray",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-228296",
+          "scorerName": "Victor Osimhen",
+          "teamId": "galatasaray",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297074",
+          "scorerName": "Juan",
+          "teamId": "goztepe",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888312": {
+      "kickoffUtc": "2026-08-29T18:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-365404",
+          "scorerName": "Emrecan Bulut",
+          "teamId": "caykur-rizespor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-174010",
+          "scorerName": "Ali Sowe",
+          "teamId": "caykur-rizespor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-388794",
+          "scorerName": "Zakaria Ariss",
+          "teamId": "gaziantep-fk",
+          "ownGoal": true
+        }
+      ]
+    },
+    "espn-401888311": {
+      "kickoffUtc": "2026-08-30T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-392055",
+          "scorerName": "Arda Usluoglu",
+          "teamId": "alanyaspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-359150",
+          "scorerName": "Ahmed Abdullahi",
+          "teamId": "eyupspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-241321",
+          "scorerName": "Zak Jules",
+          "teamId": "eyupspor",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888306": {
+      "kickoffUtc": "2026-08-30T18:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-240209",
+          "scorerName": "Vedat Muriqi",
+          "teamId": "fenerbahce",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-322813",
+          "scorerName": "Oguz Aydin",
+          "teamId": "fenerbahce",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888310": {
+      "kickoffUtc": "2026-08-30T18:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-216937",
+          "scorerName": "Eldor Shomurodov",
+          "teamId": "istanbul-basaksehir",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-219463",
+          "scorerName": "Fousseni Diabate",
+          "teamId": "kasimpasa",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888387": {
+      "kickoffUtc": "2026-08-31T18:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-217476",
+          "scorerName": "Václav Cerný",
+          "teamId": "besiktas",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-235677",
+          "scorerName": "Dusan Vlahovic",
+          "teamId": "besiktas",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-303049",
+          "scorerName": "Mohammed Diomande",
+          "teamId": "corum-fk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-235677",
+          "scorerName": "Dusan Vlahovic",
+          "teamId": "besiktas",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-235677",
+          "scorerName": "Dusan Vlahovic",
+          "teamId": "besiktas",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-384290",
+          "scorerName": "Ilhan Fakili",
+          "teamId": "besiktas",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-414676",
+          "scorerName": "Ermin Mahmic",
+          "teamId": "corum-fk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-216420",
+          "scorerName": "Amir Murillo",
+          "teamId": "besiktas",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888388": {
+      "kickoffUtc": "2026-08-31T18:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-173896",
+          "scorerName": "Mohamed Salah",
+          "teamId": "trabzonspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-288476",
+          "scorerName": "Yira Sor",
+          "teamId": "amed-sfk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-356402",
+          "scorerName": "Gift Orban",
+          "teamId": "amed-sfk",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888304": {
+      "kickoffUtc": "2026-09-04T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-228296",
+          "scorerName": "Victor Osimhen",
+          "teamId": "galatasaray",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-216937",
+          "scorerName": "Eldor Shomurodov",
+          "teamId": "istanbul-basaksehir",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-212973",
+          "scorerName": "Lucas Torreira",
+          "teamId": "galatasaray",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-197105",
+          "scorerName": "Davinson Sánchez",
+          "teamId": "istanbul-basaksehir",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-268478",
+          "scorerName": "Gabriel Sara",
+          "teamId": "galatasaray",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888299": {
+      "kickoffUtc": "2026-09-05T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-180758",
+          "scorerName": "Eren Tozlu",
+          "teamId": "erzurum-bb",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888301": {
+      "kickoffUtc": "2026-09-05T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-175195",
+          "scorerName": "Milan Skriniar",
+          "teamId": "fenerbahce",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-283691",
+          "scorerName": "Ridvan Yilmaz",
+          "teamId": "besiktas",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-235677",
+          "scorerName": "Dusan Vlahovic",
+          "teamId": "besiktas",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888385": {
+      "kickoffUtc": "2026-09-06T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-298350",
+          "scorerName": "Alexandros Kyziridis",
+          "teamId": "corum-fk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-335861",
+          "scorerName": "Andrei Borza",
+          "teamId": "corum-fk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-414676",
+          "scorerName": "Ermin Mahmic",
+          "teamId": "corum-fk",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888386": {
+      "kickoffUtc": "2026-09-06T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-266003",
+          "scorerName": "Guven Yalcin",
+          "teamId": "kasimpasa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-288482",
+          "scorerName": "Adrian Benedyczak",
+          "teamId": "kasimpasa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-356402",
+          "scorerName": "Gift Orban",
+          "teamId": "amed-sfk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-356402",
+          "scorerName": "Gift Orban",
+          "teamId": "amed-sfk",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888300": {
+      "kickoffUtc": "2026-09-06T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-223325",
+          "scorerName": "Florian Ayé",
+          "teamId": "kocaelispor",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888305": {
+      "kickoffUtc": "2026-09-06T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-221738",
+          "scorerName": "Paul Onuachu",
+          "teamId": "trabzonspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-173896",
+          "scorerName": "Mohamed Salah",
+          "teamId": "trabzonspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-221738",
+          "scorerName": "Paul Onuachu",
+          "teamId": "trabzonspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-305542",
+          "scorerName": "Ernest Muçi",
+          "teamId": "trabzonspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-364585",
+          "scorerName": "Franculino Djú",
+          "teamId": "trabzonspor",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888302": {
+      "kickoffUtc": "2026-09-07T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-273296",
+          "scorerName": "Halil Dervisoglu",
+          "teamId": "gaziantep-fk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-200981",
+          "scorerName": "Myenty Abena",
+          "teamId": "gaziantep-fk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-316281",
+          "scorerName": "Kacper Kozlowski",
+          "teamId": "gaziantep-fk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-316281",
+          "scorerName": "Kacper Kozlowski",
+          "teamId": "gaziantep-fk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297074",
+          "scorerName": "Juan",
+          "teamId": "goztepe",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297074",
+          "scorerName": "Juan",
+          "teamId": "goztepe",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888303": {
+      "kickoffUtc": "2026-09-07T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-388794",
+          "scorerName": "Zakaria Ariss",
+          "teamId": "alanyaspor",
+          "ownGoal": true
+        }
+      ]
+    },
+    "espn-401888292": {
+      "kickoffUtc": "2026-09-11T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-280711",
+          "scorerName": "Emir Han Topcu",
+          "teamId": "besiktas",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-174980",
+          "scorerName": "Leandro Trossard",
+          "teamId": "besiktas",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3124162",
+          "scorerName": "Yakup Kırtay",
+          "teamId": "besiktas",
+          "ownGoal": true
+        }
+      ]
+    },
+    "espn-401888297": {
+      "kickoffUtc": "2026-09-12T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-174010",
+          "scorerName": "Ali Sowe",
+          "teamId": "caykur-rizespor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-365404",
+          "scorerName": "Emrecan Bulut",
+          "teamId": "caykur-rizespor",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888383": {
+      "kickoffUtc": "2026-09-12T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-82009",
+          "scorerName": "Jesús Ramírez",
+          "teamId": "corum-fk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-305194",
+          "scorerName": "Logi Tomasson",
+          "teamId": "samsunspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-239706",
+          "scorerName": "Cengiz Ünder",
+          "teamId": "corum-fk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-239706",
+          "scorerName": "Cengiz Ünder",
+          "teamId": "corum-fk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-298350",
+          "scorerName": "Alexandros Kyziridis",
+          "teamId": "corum-fk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-82009",
+          "scorerName": "Jesús Ramírez",
+          "teamId": "corum-fk",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888294": {
+      "kickoffUtc": "2026-09-12T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-396075",
+          "scorerName": "Rajmund Tóth",
+          "teamId": "konyaspor",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888296": {
+      "kickoffUtc": "2026-09-12T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-303072",
+          "scorerName": "Rhaldney",
+          "teamId": "goztepe",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259139",
+          "scorerName": "Paolo Fernandes",
+          "teamId": "alanyaspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297074",
+          "scorerName": "Juan",
+          "teamId": "goztepe",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297014",
+          "scorerName": "Gaïus Makouta",
+          "teamId": "alanyaspor",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888295": {
+      "kickoffUtc": "2026-09-13T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-275061",
+          "scorerName": "Ousmane Diabate",
+          "teamId": "genclerbirligi",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-288482",
+          "scorerName": "Adrian Benedyczak",
+          "teamId": "kasimpasa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-266003",
+          "scorerName": "Guven Yalcin",
+          "teamId": "kasimpasa",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888293": {
+      "kickoffUtc": "2026-09-13T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-193149",
+          "scorerName": "Abdülkerim Bardakçi",
+          "teamId": "galatasaray",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888384": {
+      "kickoffUtc": "2026-09-13T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-299391",
+          "scorerName": "Emin Bayram",
+          "teamId": "amed-sfk",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-356402",
+          "scorerName": "Gift Orban",
+          "teamId": "amed-sfk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-356402",
+          "scorerName": "Gift Orban",
+          "teamId": "amed-sfk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-356402",
+          "scorerName": "Gift Orban",
+          "teamId": "amed-sfk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-193526",
+          "scorerName": "Mbaye Diagne",
+          "teamId": "amed-sfk",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888298": {
+      "kickoffUtc": "2026-09-14T17:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401888290": {
+      "kickoffUtc": "2026-09-18T17:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401888286": {
+      "kickoffUtc": "2026-09-19T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-292252",
+          "scorerName": "Berkan Kutlu",
+          "teamId": "kocaelispor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-142521",
+          "scorerName": "Daniel Agyei",
+          "teamId": "kocaelispor",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888381": {
+      "kickoffUtc": "2026-09-19T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-297014",
+          "scorerName": "Gaïus Makouta",
+          "teamId": "alanyaspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-82009",
+          "scorerName": "Jesús Ramírez",
+          "teamId": "corum-fk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-392055",
+          "scorerName": "Arda Usluoglu",
+          "teamId": "alanyaspor",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888289": {
+      "kickoffUtc": "2026-09-19T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-259707",
+          "scorerName": "Andreas Skov Olsen",
+          "teamId": "istanbul-basaksehir",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-216937",
+          "scorerName": "Eldor Shomurodov",
+          "teamId": "istanbul-basaksehir",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-196032",
+          "scorerName": "Davie Selke",
+          "teamId": "istanbul-basaksehir",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-216937",
+          "scorerName": "Eldor Shomurodov",
+          "teamId": "istanbul-basaksehir",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888291": {
+      "kickoffUtc": "2026-09-19T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-173896",
+          "scorerName": "Mohamed Salah",
+          "teamId": "trabzonspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-410817",
+          "scorerName": "Noah Saviolo",
+          "teamId": "trabzonspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-173896",
+          "scorerName": "Mohamed Salah",
+          "teamId": "trabzonspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-173896",
+          "scorerName": "Mohamed Salah",
+          "teamId": "trabzonspor",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888285": {
+      "kickoffUtc": "2026-09-20T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-214311",
+          "scorerName": "Miguel Cardoso",
+          "teamId": "erzurum-bb",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888287": {
+      "kickoffUtc": "2026-09-20T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-276221",
+          "scorerName": "Mason Greenwood",
+          "teamId": "fenerbahce",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-240209",
+          "scorerName": "Vedat Muriqi",
+          "teamId": "fenerbahce",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-240209",
+          "scorerName": "Vedat Muriqi",
+          "teamId": "fenerbahce",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-248676",
+          "scorerName": "Matteo Guendouzi",
+          "teamId": "fenerbahce",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-211923",
+          "scorerName": "Irfan Can Kahveci",
+          "teamId": "fenerbahce",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-240209",
+          "scorerName": "Vedat Muriqi",
+          "teamId": "fenerbahce",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-240209",
+          "scorerName": "Vedat Muriqi",
+          "teamId": "fenerbahce",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-276221",
+          "scorerName": "Mason Greenwood",
+          "teamId": "fenerbahce",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888288": {
+      "kickoffUtc": "2026-09-20T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-325022",
+          "scorerName": "Arda Okan Kurtulan",
+          "teamId": "goztepe",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-299572",
+          "scorerName": "Ibrahim Olawoyin",
+          "teamId": "caykur-rizespor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-375314",
+          "scorerName": "Iustin Doicaru",
+          "teamId": "caykur-rizespor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-271737",
+          "scorerName": "Efkan Bekiroglu",
+          "teamId": "goztepe",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888382": {
+      "kickoffUtc": "2026-09-20T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-356402",
+          "scorerName": "Gift Orban",
+          "teamId": "amed-sfk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-168385",
+          "scorerName": "Dia Saba",
+          "teamId": "amed-sfk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-235677",
+          "scorerName": "Dusan Vlahovic",
+          "teamId": "besiktas",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-204793",
+          "scorerName": "Furkan Soyalp",
+          "teamId": "amed-sfk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-272700",
+          "scorerName": "Orkun Kökçü",
+          "teamId": "besiktas",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888280": {
+      "kickoffUtc": "2026-10-09T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-193149",
+          "scorerName": "Abdülkerim Bardakçi",
+          "teamId": "galatasaray",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-317718",
+          "scorerName": "Jesurun Rak-Sakyi",
+          "teamId": "kasimpasa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-322538",
+          "scorerName": "Baris Alper Yilmaz",
+          "teamId": "galatasaray",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-181729",
+          "scorerName": "Mario Lemina",
+          "teamId": "galatasaray",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888379": {
+      "kickoffUtc": "2026-10-10T10:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-168385",
+          "scorerName": "Dia Saba",
+          "teamId": "amed-sfk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-405540",
+          "scorerName": "Rafael Luís",
+          "teamId": "genclerbirligi",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-296553",
+          "scorerName": "Samuel Ballet",
+          "teamId": "amed-sfk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-250903",
+          "scorerName": "Thalisson Kelven",
+          "teamId": "genclerbirligi",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888278": {
+      "kickoffUtc": "2026-10-10T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-305542",
+          "scorerName": "Ernest Muçi",
+          "teamId": "trabzonspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-391744",
+          "scorerName": "Chibuike Nwaiwu",
+          "teamId": "trabzonspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-364585",
+          "scorerName": "Franculino Djú",
+          "teamId": "trabzonspor",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888283": {
+      "kickoffUtc": "2026-10-10T13:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401888282": {
+      "kickoffUtc": "2026-10-10T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-195821",
+          "scorerName": "Marco Asensio",
+          "teamId": "fenerbahce",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-211923",
+          "scorerName": "Irfan Can Kahveci",
+          "teamId": "fenerbahce",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-322813",
+          "scorerName": "Oguz Aydin",
+          "teamId": "fenerbahce",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888281": {
+      "kickoffUtc": "2026-10-11T10:30:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401888380": {
+      "kickoffUtc": "2026-10-11T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-239706",
+          "scorerName": "Cengiz Ünder",
+          "teamId": "corum-fk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-298350",
+          "scorerName": "Alexandros Kyziridis",
+          "teamId": "corum-fk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259179",
+          "scorerName": "Markus Karlsbakk",
+          "teamId": "corum-fk",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888279": {
+      "kickoffUtc": "2026-10-11T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-272700",
+          "scorerName": "Orkun Kökçü",
+          "teamId": "besiktas",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-272027",
+          "scorerName": "Show",
+          "teamId": "kocaelispor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-235677",
+          "scorerName": "Dusan Vlahovic",
+          "teamId": "besiktas",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888284": {
+      "kickoffUtc": "2026-10-12T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-297074",
+          "scorerName": "Juan",
+          "teamId": "goztepe",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-361901",
+          "scorerName": "André Henrique",
+          "teamId": "goztepe",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-361901",
+          "scorerName": "André Henrique",
+          "teamId": "goztepe",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-361901",
+          "scorerName": "André Henrique",
+          "teamId": "goztepe",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888377": {
+      "kickoffUtc": "2026-10-16T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-226180",
+          "scorerName": "Qazim Laçi",
+          "teamId": "caykur-rizespor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-239706",
+          "scorerName": "Cengiz Ünder",
+          "teamId": "corum-fk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-305554",
+          "scorerName": "Youssoufa Moukoko",
+          "teamId": "corum-fk",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888271": {
+      "kickoffUtc": "2026-10-17T10:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-214311",
+          "scorerName": "Miguel Cardoso",
+          "teamId": "erzurum-bb",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-180758",
+          "scorerName": "Eren Tozlu",
+          "teamId": "erzurum-bb",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888274": {
+      "kickoffUtc": "2026-10-17T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-241797",
+          "scorerName": "Irfan Can Egribayat",
+          "teamId": "galatasaray",
+          "ownGoal": true
+        }
+      ]
+    },
+    "espn-401888378": {
+      "kickoffUtc": "2026-10-17T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-193526",
+          "scorerName": "Mbaye Diagne",
+          "teamId": "amed-sfk",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888273": {
+      "kickoffUtc": "2026-10-17T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-139437",
+          "scorerName": "Romelu Lukaku",
+          "teamId": "fenerbahce",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-306789",
+          "scorerName": "Kerem Aktürkoglu",
+          "teamId": "fenerbahce",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-240209",
+          "scorerName": "Vedat Muriqi",
+          "teamId": "fenerbahce",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888276": {
+      "kickoffUtc": "2026-10-18T10:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-159052",
+          "scorerName": "Cláudio Winck",
+          "teamId": "kasimpasa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-410358",
+          "scorerName": "Adem Arous",
+          "teamId": "kasimpasa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-290726",
+          "scorerName": "Tanguy Coulibaly",
+          "teamId": "samsunspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-410358",
+          "scorerName": "Adem Arous",
+          "teamId": "kasimpasa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-288482",
+          "scorerName": "Adrian Benedyczak",
+          "teamId": "kasimpasa",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888272": {
+      "kickoffUtc": "2026-10-18T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-272027",
+          "scorerName": "Show",
+          "teamId": "goztepe",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-320217",
+          "scorerName": "Novatus Miroshi",
+          "teamId": "goztepe",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-292252",
+          "scorerName": "Berkan Kutlu",
+          "teamId": "kocaelispor",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888275": {
+      "kickoffUtc": "2026-10-18T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-216937",
+          "scorerName": "Eldor Shomurodov",
+          "teamId": "istanbul-basaksehir",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-240580",
+          "scorerName": "Serdar Dursun",
+          "teamId": "gaziantep-fk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-266576",
+          "scorerName": "Umut Günes",
+          "teamId": "istanbul-basaksehir",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888277": {
+      "kickoffUtc": "2026-10-19T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-177084",
+          "scorerName": "Ozan Tufan",
+          "teamId": "trabzonspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-173896",
+          "scorerName": "Mohamed Salah",
+          "teamId": "trabzonspor",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888268": {
+      "kickoffUtc": "2026-10-23T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-292252",
+          "scorerName": "Berkan Kutlu",
+          "teamId": "kocaelispor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-269467",
+          "scorerName": "Makana Baku",
+          "teamId": "kocaelispor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-349018",
+          "scorerName": "Ruan",
+          "teamId": "alanyaspor",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888269": {
+      "kickoffUtc": "2026-10-24T10:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-288482",
+          "scorerName": "Adrian Benedyczak",
+          "teamId": "kasimpasa",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888270": {
+      "kickoffUtc": "2026-10-24T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-214311",
+          "scorerName": "Miguel Cardoso",
+          "teamId": "erzurum-bb",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-347624",
+          "scorerName": "Amar Gerxhaliu",
+          "teamId": "erzurum-bb",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-203903",
+          "scorerName": "Orhan Ovacikli",
+          "teamId": "gaziantep-fk",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-305852",
+          "scorerName": "Guram Giorbelidze",
+          "teamId": "erzurum-bb",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888375": {
+      "kickoffUtc": "2026-10-24T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-305194",
+          "scorerName": "Logi Tomasson",
+          "teamId": "samsunspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-356402",
+          "scorerName": "Gift Orban",
+          "teamId": "amed-sfk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-168385",
+          "scorerName": "Dia Saba",
+          "teamId": "amed-sfk",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888266": {
+      "kickoffUtc": "2026-10-25T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-233720",
+          "scorerName": "Chidozie Awaziem",
+          "teamId": "konyaspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-233720",
+          "scorerName": "Chidozie Awaziem",
+          "teamId": "konyaspor",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888376": {
+      "kickoffUtc": "2026-10-25T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-290184",
+          "scorerName": "Alexis Antunes",
+          "teamId": "goztepe",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297074",
+          "scorerName": "Juan",
+          "teamId": "goztepe",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888264": {
+      "kickoffUtc": "2026-10-26T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-302434",
+          "scorerName": "Oh Hyeon-Gyu",
+          "teamId": "besiktas",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-319985",
+          "scorerName": "Junior Olaitan",
+          "teamId": "besiktas",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888267": {
+      "kickoffUtc": "2026-10-26T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-286948",
+          "scorerName": "Gennaro Borrelli",
+          "teamId": "caykur-rizespor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-286948",
+          "scorerName": "Gennaro Borrelli",
+          "teamId": "caykur-rizespor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-305565",
+          "scorerName": "Melih Kabasakal",
+          "teamId": "trabzonspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-303000",
+          "scorerName": "Aral Simsir",
+          "teamId": "trabzonspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-364585",
+          "scorerName": "Franculino Djú",
+          "teamId": "trabzonspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-226180",
+          "scorerName": "Qazim Laçi",
+          "teamId": "caykur-rizespor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-364585",
+          "scorerName": "Franculino Djú",
+          "teamId": "trabzonspor",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888265": {
+      "kickoffUtc": "2026-10-26T18:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-228296",
+          "scorerName": "Victor Osimhen",
+          "teamId": "galatasaray",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-228296",
+          "scorerName": "Victor Osimhen",
+          "teamId": "galatasaray",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-211923",
+          "scorerName": "Irfan Can Kahveci",
+          "teamId": "fenerbahce",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888259": {
+      "kickoffUtc": "2026-10-30T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-228296",
+          "scorerName": "Victor Osimhen",
+          "teamId": "galatasaray",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-266575",
+          "scorerName": "Yunus Akgün",
+          "teamId": "galatasaray",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-355113",
+          "scorerName": "Alexey Batrakov",
+          "teamId": "galatasaray",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-258917",
+          "scorerName": "Rafael Leão",
+          "teamId": "galatasaray",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888373": {
+      "kickoffUtc": "2026-10-31T10:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-230757",
+          "scorerName": "Çaglar Söyüncü",
+          "teamId": "corum-fk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-82009",
+          "scorerName": "Jesús Ramírez",
+          "teamId": "corum-fk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-308726",
+          "scorerName": "Ibrahim Diabate",
+          "teamId": "erzurum-bb",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-82009",
+          "scorerName": "Jesús Ramírez",
+          "teamId": "corum-fk",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888257": {
+      "kickoffUtc": "2026-10-31T13:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401888258": {
+      "kickoffUtc": "2026-10-31T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-248676",
+          "scorerName": "Matteo Guendouzi",
+          "teamId": "fenerbahce",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-330006",
+          "scorerName": "Sinclair Armstrong",
+          "teamId": "goztepe",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-361901",
+          "scorerName": "André Henrique",
+          "teamId": "goztepe",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888374": {
+      "kickoffUtc": "2026-11-01T10:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-342759",
+          "scorerName": "Ermal Krasniqi",
+          "teamId": "amed-sfk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-356402",
+          "scorerName": "Gift Orban",
+          "teamId": "amed-sfk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-296553",
+          "scorerName": "Samuel Ballet",
+          "teamId": "amed-sfk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-296553",
+          "scorerName": "Samuel Ballet",
+          "teamId": "amed-sfk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-359150",
+          "scorerName": "Ahmed Abdullahi",
+          "teamId": "eyupspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-296553",
+          "scorerName": "Samuel Ballet",
+          "teamId": "amed-sfk",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888261": {
+      "kickoffUtc": "2026-11-01T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-216937",
+          "scorerName": "Eldor Shomurodov",
+          "teamId": "istanbul-basaksehir",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-290726",
+          "scorerName": "Tanguy Coulibaly",
+          "teamId": "samsunspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259707",
+          "scorerName": "Andreas Skov Olsen",
+          "teamId": "istanbul-basaksehir",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-299391",
+          "scorerName": "Emin Bayram",
+          "teamId": "istanbul-basaksehir",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-260231",
+          "scorerName": "Ousseynou Ba",
+          "teamId": "istanbul-basaksehir",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-283431",
+          "scorerName": "Elayis Tavsan",
+          "teamId": "samsunspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-317793",
+          "scorerName": "Abbosbek Fayzullaev",
+          "teamId": "istanbul-basaksehir",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888263": {
+      "kickoffUtc": "2026-11-01T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-150541",
+          "scorerName": "Stefan Savic",
+          "teamId": "trabzonspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-305542",
+          "scorerName": "Ernest Muçi",
+          "teamId": "trabzonspor",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888262": {
+      "kickoffUtc": "2026-11-01T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-174980",
+          "scorerName": "Leandro Trossard",
+          "teamId": "besiktas",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-235677",
+          "scorerName": "Dusan Vlahovic",
+          "teamId": "besiktas",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-159052",
+          "scorerName": "Cláudio Winck",
+          "teamId": "kasimpasa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-364830",
+          "scorerName": "Marcus Rafferty",
+          "teamId": "kasimpasa",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888260": {
+      "kickoffUtc": "2026-11-02T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-322841",
+          "scorerName": "Ogulcan Ülgün",
+          "teamId": "genclerbirligi",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297219",
+          "scorerName": "Franco Tongya",
+          "teamId": "genclerbirligi",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-290081",
+          "scorerName": "Tiago Gouveia",
+          "teamId": "genclerbirligi",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-296162",
+          "scorerName": "Pedro Mendes",
+          "teamId": "genclerbirligi",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-290081",
+          "scorerName": "Tiago Gouveia",
+          "teamId": "genclerbirligi",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888256": {
+      "kickoffUtc": "2026-11-06T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-191946",
+          "scorerName": "Haris Hajradinovic",
+          "teamId": "kasimpasa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-288482",
+          "scorerName": "Adrian Benedyczak",
+          "teamId": "kasimpasa",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888255": {
+      "kickoffUtc": "2026-11-07T10:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-142521",
+          "scorerName": "Daniel Agyei",
+          "teamId": "kocaelispor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-292252",
+          "scorerName": "Berkan Kutlu",
+          "teamId": "kocaelispor",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888250": {
+      "kickoffUtc": "2026-11-07T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-387789",
+          "scorerName": "Antoine Sekongo",
+          "teamId": "samsunspor",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888252": {
+      "kickoffUtc": "2026-11-07T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-297074",
+          "scorerName": "Juan",
+          "teamId": "goztepe",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-196032",
+          "scorerName": "Davie Selke",
+          "teamId": "istanbul-basaksehir",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-154647",
+          "scorerName": "Edin Visca",
+          "teamId": "istanbul-basaksehir",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888371": {
+      "kickoffUtc": "2026-11-07T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-258917",
+          "scorerName": "Rafael Leão",
+          "teamId": "galatasaray",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231282",
+          "scorerName": "Alban Lafont",
+          "teamId": "galatasaray",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-355113",
+          "scorerName": "Alexey Batrakov",
+          "teamId": "galatasaray",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-168385",
+          "scorerName": "Dia Saba",
+          "teamId": "amed-sfk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-356402",
+          "scorerName": "Gift Orban",
+          "teamId": "amed-sfk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-322538",
+          "scorerName": "Baris Alper Yilmaz",
+          "teamId": "galatasaray",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-288476",
+          "scorerName": "Yira Sor",
+          "teamId": "amed-sfk",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888253": {
+      "kickoffUtc": "2026-11-08T10:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-174010",
+          "scorerName": "Ali Sowe",
+          "teamId": "caykur-rizespor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-308726",
+          "scorerName": "Ibrahim Diabate",
+          "teamId": "erzurum-bb",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-174010",
+          "scorerName": "Ali Sowe",
+          "teamId": "caykur-rizespor",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888372": {
+      "kickoffUtc": "2026-11-08T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-276221",
+          "scorerName": "Mason Greenwood",
+          "teamId": "fenerbahce",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-211923",
+          "scorerName": "Irfan Can Kahveci",
+          "teamId": "fenerbahce",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-211923",
+          "scorerName": "Irfan Can Kahveci",
+          "teamId": "fenerbahce",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-276221",
+          "scorerName": "Mason Greenwood",
+          "teamId": "fenerbahce",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-322813",
+          "scorerName": "Oguz Aydin",
+          "teamId": "fenerbahce",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888254": {
+      "kickoffUtc": "2026-11-08T15:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-365810",
+          "scorerName": "Wagner Pina",
+          "teamId": "trabzonspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-173896",
+          "scorerName": "Mohamed Salah",
+          "teamId": "trabzonspor",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888251": {
+      "kickoffUtc": "2026-11-08T18:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-235677",
+          "scorerName": "Dusan Vlahovic",
+          "teamId": "besiktas",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-235677",
+          "scorerName": "Dusan Vlahovic",
+          "teamId": "besiktas",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-318534",
+          "scorerName": "Ernest Poku",
+          "teamId": "besiktas",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888247": {
+      "kickoffUtc": "2026-11-21T10:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-231367",
+          "scorerName": "Adama Traoré",
+          "teamId": "genclerbirligi",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888245": {
+      "kickoffUtc": "2026-11-21T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-212973",
+          "scorerName": "Lucas Torreira",
+          "teamId": "galatasaray",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-266575",
+          "scorerName": "Yunus Akgün",
+          "teamId": "galatasaray",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-267519",
+          "scorerName": "Mohamed Bayo",
+          "teamId": "samsunspor",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888369": {
+      "kickoffUtc": "2026-11-21T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-174010",
+          "scorerName": "Ali Sowe",
+          "teamId": "caykur-rizespor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-174010",
+          "scorerName": "Ali Sowe",
+          "teamId": "caykur-rizespor",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888244": {
+      "kickoffUtc": "2026-11-21T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-175195",
+          "scorerName": "Milan Skriniar",
+          "teamId": "fenerbahce",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-292252",
+          "scorerName": "Berkan Kutlu",
+          "teamId": "kocaelispor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-324323",
+          "scorerName": "Matej Maglica",
+          "teamId": "kocaelispor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-276221",
+          "scorerName": "Mason Greenwood",
+          "teamId": "fenerbahce",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888243": {
+      "kickoffUtc": "2026-11-22T10:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-271737",
+          "scorerName": "Efkan Bekiroglu",
+          "teamId": "goztepe",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888246": {
+      "kickoffUtc": "2026-11-22T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-235677",
+          "scorerName": "Dusan Vlahovic",
+          "teamId": "besiktas",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-235677",
+          "scorerName": "Dusan Vlahovic",
+          "teamId": "besiktas",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-206999",
+          "scorerName": "Jean-Luc Dompé",
+          "teamId": "konyaspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-317076",
+          "scorerName": "Enis Destan",
+          "teamId": "konyaspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-174980",
+          "scorerName": "Leandro Trossard",
+          "teamId": "besiktas",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-217476",
+          "scorerName": "Václav Cerný",
+          "teamId": "besiktas",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888248": {
+      "kickoffUtc": "2026-11-22T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-288482",
+          "scorerName": "Adrian Benedyczak",
+          "teamId": "kasimpasa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-212334",
+          "scorerName": "Florent Hadergjonaj",
+          "teamId": "alanyaspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-288482",
+          "scorerName": "Adrian Benedyczak",
+          "teamId": "kasimpasa",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888249": {
+      "kickoffUtc": "2026-11-22T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-177084",
+          "scorerName": "Ozan Tufan",
+          "teamId": "trabzonspor",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888370": {
+      "kickoffUtc": "2026-11-23T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-82009",
+          "scorerName": "Jesús Ramírez",
+          "teamId": "corum-fk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-414676",
+          "scorerName": "Ermin Mahmic",
+          "teamId": "corum-fk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-216937",
+          "scorerName": "Eldor Shomurodov",
+          "teamId": "istanbul-basaksehir",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-324813",
+          "scorerName": "Bertug Yildirim",
+          "teamId": "istanbul-basaksehir",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-324813",
+          "scorerName": "Bertug Yildirim",
+          "teamId": "istanbul-basaksehir",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-324813",
+          "scorerName": "Bertug Yildirim",
+          "teamId": "istanbul-basaksehir",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888240": {
+      "kickoffUtc": "2026-11-27T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-226180",
+          "scorerName": "Qazim Laçi",
+          "teamId": "caykur-rizespor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-159052",
+          "scorerName": "Cláudio Winck",
+          "teamId": "kasimpasa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-378253",
+          "scorerName": "Elson Mendes Da Silva",
+          "teamId": "kasimpasa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-365404",
+          "scorerName": "Emrecan Bulut",
+          "teamId": "caykur-rizespor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-286948",
+          "scorerName": "Gennaro Borrelli",
+          "teamId": "caykur-rizespor",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888241": {
+      "kickoffUtc": "2026-11-27T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-240062",
+          "scorerName": "Ianis Hagi",
+          "teamId": "alanyaspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-273223",
+          "scorerName": "Jackson Muleka",
+          "teamId": "konyaspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-243816",
+          "scorerName": "Mostafa Mohamed",
+          "teamId": "konyaspor",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888236": {
+      "kickoffUtc": "2026-11-28T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-267519",
+          "scorerName": "Mohamed Bayo",
+          "teamId": "samsunspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-290726",
+          "scorerName": "Tanguy Coulibaly",
+          "teamId": "samsunspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-290726",
+          "scorerName": "Tanguy Coulibaly",
+          "teamId": "samsunspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-296162",
+          "scorerName": "Pedro Mendes",
+          "teamId": "genclerbirligi",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888368": {
+      "kickoffUtc": "2026-11-28T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-356402",
+          "scorerName": "Gift Orban",
+          "teamId": "amed-sfk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-356402",
+          "scorerName": "Gift Orban",
+          "teamId": "amed-sfk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-240580",
+          "scorerName": "Serdar Dursun",
+          "teamId": "gaziantep-fk",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888367": {
+      "kickoffUtc": "2026-11-29T10:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Daniel Agyei",
+          "teamId": "kocaelispor",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888242": {
+      "kickoffUtc": "2026-11-29T13:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Bertug Yildirim",
+          "teamId": "istanbul-basaksehir",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Andreas Skov Olsen",
+          "teamId": "istanbul-basaksehir",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Onur Bulut",
+          "teamId": "istanbul-basaksehir",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Yusuf Barasi",
+          "teamId": "eyupspor",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Umut Bozok",
+          "teamId": "istanbul-basaksehir",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Edin Visca",
+          "teamId": "istanbul-basaksehir",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888238": {
+      "kickoffUtc": "2026-11-29T16:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Oguz Aydin",
+          "teamId": "fenerbahce",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Milan Skriniar",
+          "teamId": "fenerbahce",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Mason Greenwood",
+          "teamId": "fenerbahce",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888239": {
+      "kickoffUtc": "2026-11-30T16:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Ernest Muçi",
+          "teamId": "trabzonspor",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888237": {
+      "kickoffUtc": "2026-11-30T18:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Baris Alper Yilmaz",
+          "teamId": "galatasaray",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Dusan Vlahovic",
+          "teamId": "besiktas",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888231": {
+      "kickoffUtc": "2026-12-04T17:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Baris Alper Yilmaz",
+          "teamId": "galatasaray",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Baris Alper Yilmaz",
+          "teamId": "galatasaray",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Emrecan Bulut",
+          "teamId": "caykur-rizespor",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Deniz Gül",
+          "teamId": "galatasaray",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Gennaro Borrelli",
+          "teamId": "caykur-rizespor",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888232": {
+      "kickoffUtc": "2026-12-05T10:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Jackson Muleka",
+          "teamId": "konyaspor",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Emir Bars",
+          "teamId": "konyaspor",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888365": {
+      "kickoffUtc": "2026-12-05T13:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Ianis Hagi",
+          "teamId": "alanyaspor",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Samuel Ballet",
+          "teamId": "amed-sfk",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888234": {
+      "kickoffUtc": "2026-12-05T16:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Milan Skriniar",
+          "teamId": "istanbul-basaksehir",
+          "ownGoal": true
+        },
+        {
+          "scorerName": "Mason Greenwood",
+          "teamId": "fenerbahce",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Davie Selke",
+          "teamId": "istanbul-basaksehir",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Nene Dorgeles",
+          "teamId": "fenerbahce",
+          "ownGoal": false
+        }
+      ]
+    }
+  }
+}

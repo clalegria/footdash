@@ -1,0 +1,2451 @@
+{
+  "season": "2026-27",
+  "matches": {
+    "espn-401878416": {
+      "kickoffUtc": "2026-07-31T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-312246",
+          "scorerName": "Lachlan Rose",
+          "teamId": "dundee-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-307477",
+          "scorerName": "Thelo Aasgaard",
+          "teamId": "rangers",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878415": {
+      "kickoffUtc": "2026-08-01T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-319132",
+          "scorerName": "Killian Phillips",
+          "teamId": "st-mirren",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-319132",
+          "scorerName": "Killian Phillips",
+          "teamId": "st-mirren",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878414": {
+      "kickoffUtc": "2026-08-01T16:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-284643",
+          "scorerName": "Oisin McEntee",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-239322",
+          "scorerName": "Lewis Mayo",
+          "teamId": "aberdeen",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-223369",
+          "scorerName": "Kevin Nisbet",
+          "teamId": "aberdeen",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878413": {
+      "kickoffUtc": "2026-08-02T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-406335",
+          "scorerName": "Josh Fowler",
+          "teamId": "st-johnstone",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-198162",
+          "scorerName": "Greg Kiltie",
+          "teamId": "kilmarnock",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-74694",
+          "scorerName": "Cheick Diabaté",
+          "teamId": "st-johnstone",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-308225",
+          "scorerName": "Joe Hugill",
+          "teamId": "kilmarnock",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-158139",
+          "scorerName": "Jason Holt",
+          "teamId": "kilmarnock",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-326607",
+          "scorerName": "Michael Schjonning-Larsen",
+          "teamId": "st-johnstone",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-308606",
+          "scorerName": "Kai Fotheringham",
+          "teamId": "st-johnstone",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878412": {
+      "kickoffUtc": "2026-08-02T15:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-274022",
+          "scorerName": "Lukas Fadinger",
+          "teamId": "motherwell",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-139748",
+          "scorerName": "Martin Boyle",
+          "teamId": "hibernian",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297816",
+          "scorerName": "Ibrahim Sa'Id",
+          "teamId": "motherwell",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878411": {
+      "kickoffUtc": "2026-08-03T18:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-274522",
+          "scorerName": "Benjamin Nygren",
+          "teamId": "celtic",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878407": {
+      "kickoffUtc": "2026-08-08T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-319132",
+          "scorerName": "Killian Phillips",
+          "teamId": "st-mirren",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878410": {
+      "kickoffUtc": "2026-08-08T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-379622",
+          "scorerName": "Joe Westley",
+          "teamId": "dundee",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-352390",
+          "scorerName": "Joe Bevan",
+          "teamId": "dundee",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878406": {
+      "kickoffUtc": "2026-08-09T12:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-272624",
+          "scorerName": "Kasper Høgh",
+          "teamId": "celtic",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-272624",
+          "scorerName": "Kasper Høgh",
+          "teamId": "celtic",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-272624",
+          "scorerName": "Kasper Høgh",
+          "teamId": "celtic",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-274522",
+          "scorerName": "Benjamin Nygren",
+          "teamId": "celtic",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-326607",
+          "scorerName": "Michael Schjonning-Larsen",
+          "teamId": "kilmarnock",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259208",
+          "scorerName": "Luke McCowan",
+          "teamId": "celtic",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878408": {
+      "kickoffUtc": "2026-08-09T14:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401878409": {
+      "kickoffUtc": "2026-08-09T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-290218",
+          "scorerName": "Tom Renaud",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-199731",
+          "scorerName": "Calvin Miller",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-405624",
+          "scorerName": "Cláudio Braga",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-271194",
+          "scorerName": "Joshua McPake",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878405": {
+      "kickoffUtc": "2026-08-09T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-259074",
+          "scorerName": "Josh Campbell",
+          "teamId": "hibernian",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-330824",
+          "scorerName": "Miguel Chaiwa",
+          "teamId": "rangers",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-145819",
+          "scorerName": "Callum Wright",
+          "teamId": "hibernian",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878404": {
+      "kickoffUtc": "2026-08-22T16:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-175005",
+          "scorerName": "Drey Wright",
+          "teamId": "dundee",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-348298",
+          "scorerName": "Owen Bevan",
+          "teamId": "dundee",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878394": {
+      "kickoffUtc": "2026-08-29T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-377338",
+          "scorerName": "Emmanuel Agyei",
+          "teamId": "dundee-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297060",
+          "scorerName": "Zachary Sapsford",
+          "teamId": "dundee-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-255854",
+          "scorerName": "Will Ferry",
+          "teamId": "dundee-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297794",
+          "scorerName": "Jesse Randall",
+          "teamId": "dundee-united",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878395": {
+      "kickoffUtc": "2026-08-29T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-362560",
+          "scorerName": "James Wilson",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-321973",
+          "scorerName": "Enes Alic",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-252063",
+          "scorerName": "Ruari Paton",
+          "teamId": "st-johnstone",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878397": {
+      "kickoffUtc": "2026-08-29T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-367591",
+          "scorerName": "Camilo Durán",
+          "teamId": "celtic",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-367591",
+          "scorerName": "Camilo Durán",
+          "teamId": "celtic",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-387200",
+          "scorerName": "Colby Donovan",
+          "teamId": "falkirk",
+          "ownGoal": true
+        }
+      ]
+    },
+    "espn-401878398": {
+      "kickoffUtc": "2026-08-30T11:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-173306",
+          "scorerName": "Lawrence Shankland",
+          "teamId": "rangers",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878393": {
+      "kickoffUtc": "2026-08-30T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-307108",
+          "scorerName": "Tawanda Maswanhise",
+          "teamId": "motherwell",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-223826",
+          "scorerName": "Regan Charles-Cook",
+          "teamId": "motherwell",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-349119",
+          "scorerName": "Paul Nsio",
+          "teamId": "st-mirren",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-133463",
+          "scorerName": "Declan John",
+          "teamId": "st-mirren",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-375676",
+          "scorerName": "Samuel Ramos",
+          "teamId": "st-mirren",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-380027",
+          "scorerName": "Jardell Kanga",
+          "teamId": "motherwell",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878396": {
+      "kickoffUtc": "2026-08-30T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-139748",
+          "scorerName": "Martin Boyle",
+          "teamId": "hibernian",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-145819",
+          "scorerName": "Callum Wright",
+          "teamId": "hibernian",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-379622",
+          "scorerName": "Joe Westley",
+          "teamId": "dundee",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878387": {
+      "kickoffUtc": "2026-09-02T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-352909",
+          "scorerName": "Seb Palmer-Houlden",
+          "teamId": "motherwell",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291487",
+          "scorerName": "Alexander Lowry",
+          "teamId": "motherwell",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-288838",
+          "scorerName": "Dylan Levitt",
+          "teamId": "motherwell",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878388": {
+      "kickoffUtc": "2026-09-02T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-324844",
+          "scorerName": "Fraser Taylor",
+          "teamId": "st-mirren",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878391": {
+      "kickoffUtc": "2026-09-02T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-280216",
+          "scorerName": "Charlie Reilly",
+          "teamId": "dundee",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-406335",
+          "scorerName": "Josh Fowler",
+          "teamId": "st-johnstone",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878392": {
+      "kickoffUtc": "2026-09-02T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-367591",
+          "scorerName": "Camilo Durán",
+          "teamId": "celtic",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-274522",
+          "scorerName": "Benjamin Nygren",
+          "teamId": "celtic",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-350711",
+          "scorerName": "Yang Hyun-Jun",
+          "teamId": "celtic",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878390": {
+      "kickoffUtc": "2026-09-02T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-173306",
+          "scorerName": "Lawrence Shankland",
+          "teamId": "rangers",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-365367",
+          "scorerName": "Kosta Nedeljkovic",
+          "teamId": "falkirk",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-173306",
+          "scorerName": "Lawrence Shankland",
+          "teamId": "rangers",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878389": {
+      "kickoffUtc": "2026-09-03T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-362560",
+          "scorerName": "James Wilson",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-408614",
+          "scorerName": "Laurent Mendy",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-348287",
+          "scorerName": "Adam Major",
+          "teamId": "hibernian",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-271194",
+          "scorerName": "Joshua McPake",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878383": {
+      "kickoffUtc": "2026-09-05T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-392280",
+          "scorerName": "Ryan Naderi",
+          "teamId": "rangers",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878385": {
+      "kickoffUtc": "2026-09-05T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-380712",
+          "scorerName": "Jacob Murrell",
+          "teamId": "falkirk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-310321",
+          "scorerName": "Michael Forbes",
+          "teamId": "dundee-united",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878386": {
+      "kickoffUtc": "2026-09-05T14:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401878381": {
+      "kickoffUtc": "2026-09-05T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-304172",
+          "scorerName": "Nikolas Agrafiotis",
+          "teamId": "st-mirren",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-288959",
+          "scorerName": "Liam Scales",
+          "teamId": "celtic",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-350711",
+          "scorerName": "Yang Hyun-Jun",
+          "teamId": "celtic",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878382": {
+      "kickoffUtc": "2026-09-06T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-406335",
+          "scorerName": "Josh Fowler",
+          "teamId": "st-johnstone",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-282449",
+          "scorerName": "Nathan Lowe",
+          "teamId": "hibernian",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-406335",
+          "scorerName": "Josh Fowler",
+          "teamId": "st-johnstone",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878384": {
+      "kickoffUtc": "2026-09-06T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-340465",
+          "scorerName": "Bradley Fink",
+          "teamId": "dundee",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-405624",
+          "scorerName": "Cláudio Braga",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-407780",
+          "scorerName": "Sabah Kerjota",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878400": {
+      "kickoffUtc": "2026-09-09T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-326077",
+          "scorerName": "Bojan Miovski",
+          "teamId": "rangers",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878399": {
+      "kickoffUtc": "2026-09-09T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-367926",
+          "scorerName": "Mika Baur",
+          "teamId": "celtic",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878401": {
+      "kickoffUtc": "2026-09-15T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-385545",
+          "scorerName": "Gavin Molloy",
+          "teamId": "aberdeen",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-222453",
+          "scorerName": "Connor Ronan",
+          "teamId": "aberdeen",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-408153",
+          "scorerName": "Ayoub Mouloua",
+          "teamId": "aberdeen",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-223369",
+          "scorerName": "Kevin Nisbet",
+          "teamId": "aberdeen",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878402": {
+      "kickoffUtc": "2026-09-15T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-267784",
+          "scorerName": "George Stanger",
+          "teamId": "kilmarnock",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878403": {
+      "kickoffUtc": "2026-09-15T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-346908",
+          "scorerName": "Ben Krauhaus",
+          "teamId": "falkirk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-362560",
+          "scorerName": "James Wilson",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-401293",
+          "scorerName": "Owen Eames",
+          "teamId": "falkirk",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878376": {
+      "kickoffUtc": "2026-09-19T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-297794",
+          "scorerName": "Jesse Randall",
+          "teamId": "dundee-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-288579",
+          "scorerName": "Lyall Cameron",
+          "teamId": "dundee-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-354403",
+          "scorerName": "Kevin Ciubotaru",
+          "teamId": "dundee-united",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878377": {
+      "kickoffUtc": "2026-09-19T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-229761",
+          "scorerName": "Ethan Ross",
+          "teamId": "falkirk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-321973",
+          "scorerName": "Enes Alic",
+          "teamId": "st-johnstone",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878379": {
+      "kickoffUtc": "2026-09-19T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-223369",
+          "scorerName": "Kevin Nisbet",
+          "teamId": "aberdeen",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-139748",
+          "scorerName": "Martin Boyle",
+          "teamId": "hibernian",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878380": {
+      "kickoffUtc": "2026-09-19T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-379622",
+          "scorerName": "Joe Westley",
+          "teamId": "dundee",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-340465",
+          "scorerName": "Bradley Fink",
+          "teamId": "dundee",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291487",
+          "scorerName": "Alexander Lowry",
+          "teamId": "motherwell",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878378": {
+      "kickoffUtc": "2026-09-19T16:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-225632",
+          "scorerName": "Jamie McCart",
+          "teamId": "kilmarnock",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-150601",
+          "scorerName": "Stephen Kingsley",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878375": {
+      "kickoffUtc": "2026-09-20T11:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-392280",
+          "scorerName": "Ryan Naderi",
+          "teamId": "rangers",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878369": {
+      "kickoffUtc": "2026-10-10T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-392280",
+          "scorerName": "Ryan Naderi",
+          "teamId": "rangers",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-354979",
+          "scorerName": "Kevin Kelsy",
+          "teamId": "rangers",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-392280",
+          "scorerName": "Ryan Naderi",
+          "teamId": "rangers",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-319855",
+          "scorerName": "Nicky Clescenco",
+          "teamId": "kilmarnock",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878371": {
+      "kickoffUtc": "2026-10-10T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-408614",
+          "scorerName": "Laurent Mendy",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-199731",
+          "scorerName": "Calvin Miller",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-199731",
+          "scorerName": "Calvin Miller",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-405624",
+          "scorerName": "Cláudio Braga",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-271194",
+          "scorerName": "Joshua McPake",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878372": {
+      "kickoffUtc": "2026-10-10T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-380712",
+          "scorerName": "Jacob Murrell",
+          "teamId": "falkirk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-348298",
+          "scorerName": "Owen Bevan",
+          "teamId": "dundee",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-398284",
+          "scorerName": "Ashley Hay",
+          "teamId": "dundee",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878373": {
+      "kickoffUtc": "2026-10-10T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-358656",
+          "scorerName": "Daniel Bennie",
+          "teamId": "dundee-united",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878370": {
+      "kickoffUtc": "2026-10-11T11:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-367591",
+          "scorerName": "Camilo Durán",
+          "teamId": "celtic",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-274522",
+          "scorerName": "Benjamin Nygren",
+          "teamId": "celtic",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878374": {
+      "kickoffUtc": "2026-10-11T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-406335",
+          "scorerName": "Josh Fowler",
+          "teamId": "st-johnstone",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878363": {
+      "kickoffUtc": "2026-10-17T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-406335",
+          "scorerName": "Josh Fowler",
+          "teamId": "st-johnstone",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-288579",
+          "scorerName": "Lyall Cameron",
+          "teamId": "dundee-united",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878364": {
+      "kickoffUtc": "2026-10-17T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-198162",
+          "scorerName": "Greg Kiltie",
+          "teamId": "kilmarnock",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291487",
+          "scorerName": "Alexander Lowry",
+          "teamId": "motherwell",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-352909",
+          "scorerName": "Seb Palmer-Houlden",
+          "teamId": "motherwell",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-280553",
+          "scorerName": "Tyreece John-Jules",
+          "teamId": "kilmarnock",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-198162",
+          "scorerName": "Greg Kiltie",
+          "teamId": "kilmarnock",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878365": {
+      "kickoffUtc": "2026-10-17T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-380712",
+          "scorerName": "Jacob Murrell",
+          "teamId": "falkirk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-380712",
+          "scorerName": "Jacob Murrell",
+          "teamId": "falkirk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-418350",
+          "scorerName": "Owen Elding",
+          "teamId": "hibernian",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878368": {
+      "kickoffUtc": "2026-10-17T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-217499",
+          "scorerName": "Brad Lyons",
+          "teamId": "aberdeen",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-388850",
+          "scorerName": "Eseosa Sule",
+          "teamId": "st-mirren",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-223369",
+          "scorerName": "Kevin Nisbet",
+          "teamId": "aberdeen",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-408153",
+          "scorerName": "Ayoub Mouloua",
+          "teamId": "aberdeen",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878366": {
+      "kickoffUtc": "2026-10-17T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-340465",
+          "scorerName": "Bradley Fink",
+          "teamId": "dundee",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-345115",
+          "scorerName": "Badredine Bouanani",
+          "teamId": "rangers",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-260027",
+          "scorerName": "Nicolas Raskin",
+          "teamId": "rangers",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-192641",
+          "scorerName": "Callum Jones",
+          "teamId": "dundee",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878367": {
+      "kickoffUtc": "2026-10-18T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-214794",
+          "scorerName": "Kieran Tierney",
+          "teamId": "celtic",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-274522",
+          "scorerName": "Benjamin Nygren",
+          "teamId": "celtic",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-365343",
+          "scorerName": "Callum Osmand",
+          "teamId": "celtic",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-365343",
+          "scorerName": "Callum Osmand",
+          "teamId": "celtic",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-408614",
+          "scorerName": "Laurent Mendy",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-225632",
+          "scorerName": "Jamie McCart",
+          "teamId": "celtic",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-367591",
+          "scorerName": "Camilo Durán",
+          "teamId": "celtic",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-274522",
+          "scorerName": "Benjamin Nygren",
+          "teamId": "celtic",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878357": {
+      "kickoffUtc": "2026-10-24T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-291353",
+          "scorerName": "Calvin Ramsay",
+          "teamId": "st-mirren",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-388850",
+          "scorerName": "Eseosa Sule",
+          "teamId": "st-mirren",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-340465",
+          "scorerName": "Bradley Fink",
+          "teamId": "dundee",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878358": {
+      "kickoffUtc": "2026-10-24T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-354979",
+          "scorerName": "Kevin Kelsy",
+          "teamId": "rangers",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-392280",
+          "scorerName": "Ryan Naderi",
+          "teamId": "rangers",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-354979",
+          "scorerName": "Kevin Kelsy",
+          "teamId": "rangers",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-293872",
+          "scorerName": "Tochi Phil Chukwuani",
+          "teamId": "rangers",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878361": {
+      "kickoffUtc": "2026-10-24T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-406350",
+          "scorerName": "Cathal McCarthy",
+          "teamId": "falkirk",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-380712",
+          "scorerName": "Jacob Murrell",
+          "teamId": "falkirk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-267784",
+          "scorerName": "George Stanger",
+          "teamId": "falkirk",
+          "ownGoal": true
+        }
+      ]
+    },
+    "espn-401878362": {
+      "kickoffUtc": "2026-10-24T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-325549",
+          "scorerName": "Zidane Iqbal",
+          "teamId": "dundee-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-282970",
+          "scorerName": "Nesta Guinness-Walker",
+          "teamId": "aberdeen",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-285386",
+          "scorerName": "Dylan Tait",
+          "teamId": "dundee-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-222453",
+          "scorerName": "Connor Ronan",
+          "teamId": "aberdeen",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297060",
+          "scorerName": "Zachary Sapsford",
+          "teamId": "dundee-united",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878360": {
+      "kickoffUtc": "2026-10-25T12:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-418350",
+          "scorerName": "Owen Elding",
+          "teamId": "hibernian",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-212372",
+          "scorerName": "Jason Kerr",
+          "teamId": "celtic",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-367591",
+          "scorerName": "Camilo Durán",
+          "teamId": "celtic",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878359": {
+      "kickoffUtc": "2026-10-25T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-405624",
+          "scorerName": "Cláudio Braga",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-199731",
+          "scorerName": "Calvin Miller",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878351": {
+      "kickoffUtc": "2026-10-28T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-338304",
+          "scorerName": "Marko Ivezic",
+          "teamId": "hibernian",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-212372",
+          "scorerName": "Jason Kerr",
+          "teamId": "st-mirren",
+          "ownGoal": true
+        }
+      ]
+    },
+    "espn-401878352": {
+      "kickoffUtc": "2026-10-28T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-225203",
+          "scorerName": "Taylor Steven",
+          "teamId": "st-johnstone",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297816",
+          "scorerName": "Ibrahim Sa'Id",
+          "teamId": "motherwell",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-307108",
+          "scorerName": "Tawanda Maswanhise",
+          "teamId": "motherwell",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259074",
+          "scorerName": "Josh Campbell",
+          "teamId": "st-johnstone",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878354": {
+      "kickoffUtc": "2026-10-28T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-352390",
+          "scorerName": "Joe Bevan",
+          "teamId": "dundee",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-308225",
+          "scorerName": "Joe Hugill",
+          "teamId": "kilmarnock",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-398284",
+          "scorerName": "Ashley Hay",
+          "teamId": "dundee",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-398284",
+          "scorerName": "Ashley Hay",
+          "teamId": "dundee",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878355": {
+      "kickoffUtc": "2026-10-28T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-367591",
+          "scorerName": "Camilo Durán",
+          "teamId": "celtic",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297060",
+          "scorerName": "Zachary Sapsford",
+          "teamId": "dundee-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-306392",
+          "scorerName": "Neil Farrugia",
+          "teamId": "dundee-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-288959",
+          "scorerName": "Liam Scales",
+          "teamId": "celtic",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878356": {
+      "kickoffUtc": "2026-10-28T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-346908",
+          "scorerName": "Ben Krauhaus",
+          "teamId": "falkirk",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878353": {
+      "kickoffUtc": "2026-10-28T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-354979",
+          "scorerName": "Kevin Kelsy",
+          "teamId": "rangers",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-405624",
+          "scorerName": "Cláudio Braga",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-199731",
+          "scorerName": "Calvin Miller",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-351372",
+          "scorerName": "Olwethu Makhanya",
+          "teamId": "rangers",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878346": {
+      "kickoffUtc": "2026-10-31T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-274022",
+          "scorerName": "Lukas Fadinger",
+          "teamId": "motherwell",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878347": {
+      "kickoffUtc": "2026-10-31T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-406350",
+          "scorerName": "Cathal McCarthy",
+          "teamId": "kilmarnock",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-345591",
+          "scorerName": "Danny Schmidt",
+          "teamId": "st-johnstone",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297290",
+          "scorerName": "Djenario Daniels",
+          "teamId": "kilmarnock",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-340467",
+          "scorerName": "Joel Cotterill",
+          "teamId": "st-johnstone",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878349": {
+      "kickoffUtc": "2026-11-01T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-229761",
+          "scorerName": "Ethan Ross",
+          "teamId": "falkirk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-186054",
+          "scorerName": "Scott Tanser",
+          "teamId": "falkirk",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878341": {
+      "kickoffUtc": "2026-11-07T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-259074",
+          "scorerName": "Josh Campbell",
+          "teamId": "st-johnstone",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-379622",
+          "scorerName": "Joe Westley",
+          "teamId": "dundee",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-308606",
+          "scorerName": "Kai Fotheringham",
+          "teamId": "st-johnstone",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878342": {
+      "kickoffUtc": "2026-11-07T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-274022",
+          "scorerName": "Lukas Fadinger",
+          "teamId": "motherwell",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297794",
+          "scorerName": "Jesse Randall",
+          "teamId": "dundee-united",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878344": {
+      "kickoffUtc": "2026-11-07T17:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-220683",
+          "scorerName": "Jamie McGrath",
+          "teamId": "hibernian",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-145819",
+          "scorerName": "Callum Wright",
+          "teamId": "hibernian",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-194180",
+          "scorerName": "Nicky Cadden",
+          "teamId": "hibernian",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-272137",
+          "scorerName": "Thibault Klidje",
+          "teamId": "hibernian",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878340": {
+      "kickoffUtc": "2026-11-07T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-392280",
+          "scorerName": "Ryan Naderi",
+          "teamId": "rangers",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-283179",
+          "scorerName": "Daniel Neil",
+          "teamId": "rangers",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878339": {
+      "kickoffUtc": "2026-11-08T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-389686",
+          "scorerName": "Finley Barbrook",
+          "teamId": "falkirk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-401293",
+          "scorerName": "Owen Eames",
+          "teamId": "falkirk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-380712",
+          "scorerName": "Jacob Murrell",
+          "teamId": "falkirk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-107568",
+          "scorerName": "Liam Henderson",
+          "teamId": "falkirk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-380712",
+          "scorerName": "Jacob Murrell",
+          "teamId": "falkirk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-366334",
+          "scorerName": "Severin Sabri Guendouz",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-405624",
+          "scorerName": "Cláudio Braga",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878343": {
+      "kickoffUtc": "2026-11-08T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-288959",
+          "scorerName": "Liam Scales",
+          "teamId": "celtic",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878334": {
+      "kickoffUtc": "2026-11-21T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-223369",
+          "scorerName": "Kevin Nisbet",
+          "teamId": "aberdeen",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-223369",
+          "scorerName": "Kevin Nisbet",
+          "teamId": "aberdeen",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-198162",
+          "scorerName": "Greg Kiltie",
+          "teamId": "kilmarnock",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-217499",
+          "scorerName": "Brad Lyons",
+          "teamId": "aberdeen",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-280553",
+          "scorerName": "Tyreece John-Jules",
+          "teamId": "kilmarnock",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-324755",
+          "scorerName": "Findlay Marshall",
+          "teamId": "aberdeen",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878335": {
+      "kickoffUtc": "2026-11-21T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-297060",
+          "scorerName": "Zachary Sapsford",
+          "teamId": "dundee-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297060",
+          "scorerName": "Zachary Sapsford",
+          "teamId": "dundee-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-288579",
+          "scorerName": "Lyall Cameron",
+          "teamId": "dundee-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297794",
+          "scorerName": "Jesse Randall",
+          "teamId": "dundee-united",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878336": {
+      "kickoffUtc": "2026-11-21T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-380712",
+          "scorerName": "Jacob Murrell",
+          "teamId": "falkirk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-389686",
+          "scorerName": "Finley Barbrook",
+          "teamId": "falkirk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259074",
+          "scorerName": "Josh Campbell",
+          "teamId": "st-johnstone",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878338": {
+      "kickoffUtc": "2026-11-21T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-145392",
+          "scorerName": "Alex Oxlade-Chamberlain",
+          "teamId": "celtic",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-367591",
+          "scorerName": "Camilo Durán",
+          "teamId": "celtic",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259208",
+          "scorerName": "Luke McCowan",
+          "teamId": "celtic",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-84049",
+          "scorerName": "Callum McGregor",
+          "teamId": "celtic",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-319132",
+          "scorerName": "Killian Phillips",
+          "teamId": "st-mirren",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878337": {
+      "kickoffUtc": "2026-11-21T17:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-407780",
+          "scorerName": "Sabah Kerjota",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-315335",
+          "scorerName": "Pierre Landry Kabore",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-315335",
+          "scorerName": "Pierre Landry Kabore",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-310358",
+          "scorerName": "Ryan Finnigan",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-405624",
+          "scorerName": "Cláudio Braga",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-366334",
+          "scorerName": "Severin Sabri Guendouz",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-407780",
+          "scorerName": "Sabah Kerjota",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-198906",
+          "scorerName": "Stuart Findlay",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878333": {
+      "kickoffUtc": "2026-11-21T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-322732",
+          "scorerName": "Emmanuel Fernandez",
+          "teamId": "rangers",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-336926",
+          "scorerName": "Jake Girdwood-Reich",
+          "teamId": "motherwell",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-392280",
+          "scorerName": "Ryan Naderi",
+          "teamId": "rangers",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878348": {
+      "kickoffUtc": "2026-11-24T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-139748",
+          "scorerName": "Martin Boyle",
+          "teamId": "hibernian",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-194180",
+          "scorerName": "Nicky Cadden",
+          "teamId": "hibernian",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-190342",
+          "scorerName": "Joe Wright",
+          "teamId": "dundee",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878345": {
+      "kickoffUtc": "2026-11-24T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-217499",
+          "scorerName": "Brad Lyons",
+          "teamId": "aberdeen",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-392280",
+          "scorerName": "Ryan Naderi",
+          "teamId": "rangers",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-340208",
+          "scorerName": "Djeidi Gassama",
+          "teamId": "rangers",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-260027",
+          "scorerName": "Nicolas Raskin",
+          "teamId": "rangers",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-324755",
+          "scorerName": "Findlay Marshall",
+          "teamId": "aberdeen",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878327": {
+      "kickoffUtc": "2026-11-28T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-280553",
+          "scorerName": "Tyreece John-Jules",
+          "teamId": "kilmarnock",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-388850",
+          "scorerName": "Eseosa Sule",
+          "teamId": "st-mirren",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-280553",
+          "scorerName": "Tyreece John-Jules",
+          "teamId": "kilmarnock",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-308225",
+          "scorerName": "Joe Hugill",
+          "teamId": "kilmarnock",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-406350",
+          "scorerName": "Cathal McCarthy",
+          "teamId": "kilmarnock",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878328": {
+      "kickoffUtc": "2026-11-28T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-380712",
+          "scorerName": "Jacob Murrell",
+          "teamId": "falkirk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-354979",
+          "scorerName": "Kevin Kelsy",
+          "teamId": "rangers",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-392280",
+          "scorerName": "Ryan Naderi",
+          "teamId": "rangers",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878331": {
+      "kickoffUtc": "2026-11-28T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-358656",
+          "scorerName": "Daniel Bennie",
+          "teamId": "dundee-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259074",
+          "scorerName": "Josh Campbell",
+          "teamId": "st-johnstone",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-308606",
+          "scorerName": "Kai Fotheringham",
+          "teamId": "st-johnstone",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-321973",
+          "scorerName": "Enes Alic",
+          "teamId": "st-johnstone",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-340467",
+          "scorerName": "Joel Cotterill",
+          "teamId": "st-johnstone",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-169557",
+          "scorerName": "Samuel Stanton",
+          "teamId": "st-johnstone",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-289966",
+          "scorerName": "Joshua Rawlins",
+          "teamId": "dundee-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259074",
+          "scorerName": "Josh Campbell",
+          "teamId": "st-johnstone",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259074",
+          "scorerName": "Josh Campbell",
+          "teamId": "st-johnstone",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878332": {
+      "kickoffUtc": "2026-11-28T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-250856",
+          "scorerName": "Hicham Mahou",
+          "teamId": "aberdeen",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-223369",
+          "scorerName": "Kevin Nisbet",
+          "teamId": "aberdeen",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878329": {
+      "kickoffUtc": "2026-11-28T17:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-243554",
+          "scorerName": "Emmanuel Longelo",
+          "teamId": "motherwell",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-336927",
+          "scorerName": "Oscar Priestman",
+          "teamId": "motherwell",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-243609",
+          "scorerName": "Callum Hendry",
+          "teamId": "motherwell",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878330": {
+      "kickoffUtc": "2026-11-29T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Camilo Durán",
+          "teamId": "celtic",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Pierre Landry Kabore",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Cláudio Braga",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Joshua McPake",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878321": {
+      "kickoffUtc": "2026-12-02T19:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Eseosa Sule",
+          "teamId": "st-mirren",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Declan John",
+          "teamId": "st-mirren",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Kai Fotheringham",
+          "teamId": "st-johnstone",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Jake Young",
+          "teamId": "st-mirren",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Jake Young",
+          "teamId": "st-mirren",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878322": {
+      "kickoffUtc": "2026-12-02T19:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Nicolas Raskin",
+          "teamId": "rangers",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Badredine Bouanani",
+          "teamId": "rangers",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Kim Min-Su",
+          "teamId": "rangers",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878323": {
+      "kickoffUtc": "2026-12-02T19:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Jamie McGrath",
+          "teamId": "hibernian",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Owen Elding",
+          "teamId": "hibernian",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Cathal McCarthy",
+          "teamId": "kilmarnock",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878324": {
+      "kickoffUtc": "2026-12-02T19:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Cláudio Braga",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Pierre Landry Kabore",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Blair Spittal",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Ayoub Mouloua",
+          "teamId": "aberdeen",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Cláudio Braga",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878325": {
+      "kickoffUtc": "2026-12-02T19:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Lukas Fadinger",
+          "teamId": "motherwell",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Ethan Laidlaw",
+          "teamId": "falkirk",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878326": {
+      "kickoffUtc": "2026-12-02T19:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Owen Bevan",
+          "teamId": "dundee",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Camilo Durán",
+          "teamId": "celtic",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Camilo Durán",
+          "teamId": "celtic",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Ryan Astley",
+          "teamId": "celtic",
+          "ownGoal": true
+        }
+      ]
+    },
+    "espn-401878316": {
+      "kickoffUtc": "2026-12-05T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Greg Kiltie",
+          "teamId": "kilmarnock",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878318": {
+      "kickoffUtc": "2026-12-05T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Alfie Harrison",
+          "teamId": "dundee",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878319": {
+      "kickoffUtc": "2026-12-05T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Matty Foulds",
+          "teamId": "celtic",
+          "ownGoal": true
+        },
+        {
+          "scorerName": "Camilo Durán",
+          "teamId": "celtic",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Enes Alic",
+          "teamId": "st-johnstone",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Liam Scales",
+          "teamId": "celtic",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "James Forrest",
+          "teamId": "celtic",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Callum McGregor",
+          "teamId": "celtic",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878320": {
+      "kickoffUtc": "2026-12-05T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Ante Palaversa",
+          "teamId": "aberdeen",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Zidane Iqbal",
+          "teamId": "dundee-united",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Lyall Cameron",
+          "teamId": "dundee-united",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878315": {
+      "kickoffUtc": "2026-12-05T17:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Calvin Ramsay",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": true
+        },
+        {
+          "scorerName": "Pierre Landry Kabore",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Cláudio Braga",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Tom Renaud",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Joshua McPake",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        }
+      ]
+    }
+  }
+}

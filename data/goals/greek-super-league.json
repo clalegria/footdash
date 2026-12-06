@@ -1,0 +1,1841 @@
+{
+  "season": "2026-27",
+  "matches": {
+    "espn-401896828": {
+      "kickoffUtc": "2026-08-22T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-285614",
+          "scorerName": "Jovanny Bolívar",
+          "teamId": "kalamata",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-240111",
+          "scorerName": "Uros Racic",
+          "teamId": "aris",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-326191",
+          "scorerName": "Kenneth Vargas",
+          "teamId": "kalamata",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-131983",
+          "scorerName": "Fabiano",
+          "teamId": "aris",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-131983",
+          "scorerName": "Fabiano",
+          "teamId": "aris",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896829": {
+      "kickoffUtc": "2026-08-22T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-246666",
+          "scorerName": "Barnabás Varga",
+          "teamId": "aek-athens",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-221332",
+          "scorerName": "Luka Jovic",
+          "teamId": "aek-athens",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-221332",
+          "scorerName": "Luka Jovic",
+          "teamId": "aek-athens",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297754",
+          "scorerName": "Zini",
+          "teamId": "aek-athens",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896779": {
+      "kickoffUtc": "2026-08-22T18:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-236301",
+          "scorerName": "David Carmo",
+          "teamId": "olympiacos",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896778": {
+      "kickoffUtc": "2026-08-23T16:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-233718",
+          "scorerName": "Marios Siampanis",
+          "teamId": "ofi-crete",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-310785",
+          "scorerName": "Thiago Thomas Nuss",
+          "teamId": "ofi-crete",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896775": {
+      "kickoffUtc": "2026-08-23T18:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-310638",
+          "scorerName": "Shola Shoretire",
+          "teamId": "paok",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-206396",
+          "scorerName": "Dimitris Pelkas",
+          "teamId": "paok",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-407474",
+          "scorerName": "Anestis Mythou",
+          "teamId": "paok",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-193282",
+          "scorerName": "Andrija Zivkovic",
+          "teamId": "paok",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896776": {
+      "kickoffUtc": "2026-08-23T18:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-313966",
+          "scorerName": "Gustav Granath",
+          "teamId": "panetolikos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-152193",
+          "scorerName": "Charalampos Mavrias",
+          "teamId": "panetolikos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-123651",
+          "scorerName": "Federico Macheda",
+          "teamId": "asteras-tripoli",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-289827",
+          "scorerName": "Kosta Aleksic",
+          "teamId": "panetolikos",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896827": {
+      "kickoffUtc": "2026-08-29T16:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-269153",
+          "scorerName": "Nanu",
+          "teamId": "iraklis",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-117809",
+          "scorerName": "Matías González",
+          "teamId": "volos-nfc",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896826": {
+      "kickoffUtc": "2026-08-29T18:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-313966",
+          "scorerName": "Gustav Granath",
+          "teamId": "panetolikos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-346284",
+          "scorerName": "Salifou Soumah",
+          "teamId": "panetolikos",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896773": {
+      "kickoffUtc": "2026-08-30T16:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-222659",
+          "scorerName": "Manu García",
+          "teamId": "aris",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-241415",
+          "scorerName": "Christian Kouamé",
+          "teamId": "aris",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-208027",
+          "scorerName": "Kenan Kodro",
+          "teamId": "ofi-crete",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896772": {
+      "kickoffUtc": "2026-08-30T17:15:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-121756",
+          "scorerName": "Christopher Nuñez",
+          "teamId": "atromitos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-206396",
+          "scorerName": "Dimitris Pelkas",
+          "teamId": "paok",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-206396",
+          "scorerName": "Dimitris Pelkas",
+          "teamId": "paok",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896771": {
+      "kickoffUtc": "2026-08-30T18:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-246666",
+          "scorerName": "Barnabás Varga",
+          "teamId": "aek-athens",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-289695",
+          "scorerName": "Bernardo Martins",
+          "teamId": "kifisia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896774": {
+      "kickoffUtc": "2026-08-30T18:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-344692",
+          "scorerName": "Jota Silva",
+          "teamId": "olympiacos",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896770": {
+      "kickoffUtc": "2026-08-31T16:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-289061",
+          "scorerName": "Ioannis Kosti",
+          "teamId": "panathinaikos",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-212250",
+          "scorerName": "Cyriel Dessers",
+          "teamId": "panathinaikos",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896768": {
+      "kickoffUtc": "2026-09-05T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-344692",
+          "scorerName": "Jota Silva",
+          "teamId": "olympiacos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-277200",
+          "scorerName": "Maximiliano Comba",
+          "teamId": "volos-nfc",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896769": {
+      "kickoffUtc": "2026-09-05T18:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-246666",
+          "scorerName": "Barnabás Varga",
+          "teamId": "aek-athens",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-246666",
+          "scorerName": "Barnabás Varga",
+          "teamId": "aek-athens",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-239738",
+          "scorerName": "Razvan Marin",
+          "teamId": "aek-athens",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-260026",
+          "scorerName": "Aboubakary Koita",
+          "teamId": "aek-athens",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297754",
+          "scorerName": "Zini",
+          "teamId": "aek-athens",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896825": {
+      "kickoffUtc": "2026-09-06T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-260932",
+          "scorerName": "Samuel Moutoussamy",
+          "teamId": "atromitos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-251573",
+          "scorerName": "Dimitrios Stavropoulos",
+          "teamId": "kalamata",
+          "ownGoal": true
+        }
+      ]
+    },
+    "espn-401896766": {
+      "kickoffUtc": "2026-09-06T16:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-241991",
+          "scorerName": "Thanasis Androutsos",
+          "teamId": "ofi-crete",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-187897",
+          "scorerName": "Andreas Bouchalakis",
+          "teamId": "ofi-crete",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896767": {
+      "kickoffUtc": "2026-09-06T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-308587",
+          "scorerName": "Kwadwo Opoku",
+          "teamId": "panetolikos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-308587",
+          "scorerName": "Kwadwo Opoku",
+          "teamId": "panetolikos",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896765": {
+      "kickoffUtc": "2026-09-06T18:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-324043",
+          "scorerName": "Vicente Taborda",
+          "teamId": "panathinaikos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-365703",
+          "scorerName": "Andrews Tetteh",
+          "teamId": "panathinaikos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-365703",
+          "scorerName": "Andrews Tetteh",
+          "teamId": "panathinaikos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-385731",
+          "scorerName": "Ognjen Ugresic",
+          "teamId": "paok",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896794": {
+      "kickoffUtc": "2026-09-07T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-201919",
+          "scorerName": "Édgar Yoel Bárcenas",
+          "teamId": "iraklis",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-202601",
+          "scorerName": "Ivi",
+          "teamId": "iraklis",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896777": {
+      "kickoffUtc": "2026-09-10T18:15:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-289073",
+          "scorerName": "Kings Kangwa",
+          "teamId": "panathinaikos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-400256",
+          "scorerName": "Dimitris Theodoridis",
+          "teamId": "kifisia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-324043",
+          "scorerName": "Vicente Taborda",
+          "teamId": "panathinaikos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-320850",
+          "scorerName": "Elmin Rastoder",
+          "teamId": "panathinaikos",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896762": {
+      "kickoffUtc": "2026-09-12T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-208027",
+          "scorerName": "Kenan Kodro",
+          "teamId": "ofi-crete",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896822": {
+      "kickoffUtc": "2026-09-12T18:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-278908",
+          "scorerName": "Sotiris Tsiloulis",
+          "teamId": "atromitos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-283932",
+          "scorerName": "Pedro Marques",
+          "teamId": "iraklis",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896823": {
+      "kickoffUtc": "2026-09-13T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-117809",
+          "scorerName": "Matías González",
+          "teamId": "volos-nfc",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3114989",
+          "scorerName": "Erik Hamza",
+          "teamId": "kalamata",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-285614",
+          "scorerName": "Jovanny Bolívar",
+          "teamId": "kalamata",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3114989",
+          "scorerName": "Erik Hamza",
+          "teamId": "kalamata",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896764": {
+      "kickoffUtc": "2026-09-13T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-347622",
+          "scorerName": "Dimitris Laskaris",
+          "teamId": "aek-athens",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-277607",
+          "scorerName": "Julián Bartolo",
+          "teamId": "asteras-tripoli",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896760": {
+      "kickoffUtc": "2026-09-13T18:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-251924",
+          "scorerName": "Cherif Ndiaye",
+          "teamId": "paok",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-193282",
+          "scorerName": "Andrija Zivkovic",
+          "teamId": "paok",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896763": {
+      "kickoffUtc": "2026-09-13T18:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401896761": {
+      "kickoffUtc": "2026-09-13T18:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-324043",
+          "scorerName": "Vicente Taborda",
+          "teamId": "panathinaikos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291552",
+          "scorerName": "Azzedine Ounahi",
+          "teamId": "panathinaikos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-194747",
+          "scorerName": "Davide Calabria",
+          "teamId": "panathinaikos",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896759": {
+      "kickoffUtc": "2026-09-19T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-217500",
+          "scorerName": "Jorge Pombo",
+          "teamId": "kifisia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-260932",
+          "scorerName": "Samuel Moutoussamy",
+          "teamId": "atromitos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-217500",
+          "scorerName": "Jorge Pombo",
+          "teamId": "kifisia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896821": {
+      "kickoffUtc": "2026-09-19T16:30:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401896757": {
+      "kickoffUtc": "2026-09-20T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-202696",
+          "scorerName": "Manolis Saliakas",
+          "teamId": "olympiacos",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896758": {
+      "kickoffUtc": "2026-09-20T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-221332",
+          "scorerName": "Luka Jovic",
+          "teamId": "aek-athens",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-385981",
+          "scorerName": "Georgios Charalampoglou",
+          "teamId": "volos-nfc",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-221332",
+          "scorerName": "Luka Jovic",
+          "teamId": "aek-athens",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896756": {
+      "kickoffUtc": "2026-09-20T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-354903",
+          "scorerName": "Giannis Apostolakis",
+          "teamId": "ofi-crete",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-123651",
+          "scorerName": "Federico Macheda",
+          "teamId": "asteras-tripoli",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-254446",
+          "scorerName": "Ketu Jih Kalvin",
+          "teamId": "asteras-tripoli",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-312967",
+          "scorerName": "Nicolaos Athanasiou",
+          "teamId": "ofi-crete",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896820": {
+      "kickoffUtc": "2026-09-20T16:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-365703",
+          "scorerName": "Andrews Tetteh",
+          "teamId": "panathinaikos",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896755": {
+      "kickoffUtc": "2026-09-20T18:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-314164",
+          "scorerName": "Taha Ali",
+          "teamId": "paok",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-251924",
+          "scorerName": "Cherif Ndiaye",
+          "teamId": "paok",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-77131",
+          "scorerName": "Diego Esteban",
+          "teamId": "panetolikos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-310638",
+          "scorerName": "Shola Shoretire",
+          "teamId": "paok",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896753": {
+      "kickoffUtc": "2026-10-10T16:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-254446",
+          "scorerName": "Ketu Jih Kalvin",
+          "teamId": "asteras-tripoli",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-277607",
+          "scorerName": "Julián Bartolo",
+          "teamId": "asteras-tripoli",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-192734",
+          "scorerName": "Dani García",
+          "teamId": "atromitos",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896754": {
+      "kickoffUtc": "2026-10-10T16:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-324593",
+          "scorerName": "Filipe Relvas",
+          "teamId": "aek-athens",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-218951",
+          "scorerName": "Harold Moukoudi",
+          "teamId": "aek-athens",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-192943",
+          "scorerName": "Mijat Gacinovic",
+          "teamId": "aek-athens",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896751": {
+      "kickoffUtc": "2026-10-11T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-217500",
+          "scorerName": "Jorge Pombo",
+          "teamId": "kifisia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-302926",
+          "scorerName": "Leroy Abanda",
+          "teamId": "kifisia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896818": {
+      "kickoffUtc": "2026-10-11T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-294328",
+          "scorerName": "Rob Nizet",
+          "teamId": "iraklis",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-238910",
+          "scorerName": "Marco Krainz",
+          "teamId": "iraklis",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896752": {
+      "kickoffUtc": "2026-10-11T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-241415",
+          "scorerName": "Christian Kouamé",
+          "teamId": "aris",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-131983",
+          "scorerName": "Fabiano",
+          "teamId": "aris",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-232781",
+          "scorerName": "Tino Kadewere",
+          "teamId": "aris",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-306875",
+          "scorerName": "Derek Agyakwa",
+          "teamId": "volos-nfc",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-243198",
+          "scorerName": "Giannis Kargas",
+          "teamId": "volos-nfc",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896750": {
+      "kickoffUtc": "2026-10-11T18:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-233973",
+          "scorerName": "Panagiotis Retsos",
+          "teamId": "olympiacos",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896819": {
+      "kickoffUtc": "2026-10-12T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-326191",
+          "scorerName": "Kenneth Vargas",
+          "teamId": "kalamata",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-251924",
+          "scorerName": "Cherif Ndiaye",
+          "teamId": "paok",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-326191",
+          "scorerName": "Kenneth Vargas",
+          "teamId": "kalamata",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-306352",
+          "scorerName": "Dawid Kurminowski",
+          "teamId": "kalamata",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896747": {
+      "kickoffUtc": "2026-10-17T14:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401896817": {
+      "kickoffUtc": "2026-10-18T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-306352",
+          "scorerName": "Dawid Kurminowski",
+          "teamId": "kalamata",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-306352",
+          "scorerName": "Dawid Kurminowski",
+          "teamId": "kalamata",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-310785",
+          "scorerName": "Thiago Thomas Nuss",
+          "teamId": "ofi-crete",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-306352",
+          "scorerName": "Dawid Kurminowski",
+          "teamId": "kalamata",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-208027",
+          "scorerName": "Kenan Kodro",
+          "teamId": "ofi-crete",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-310785",
+          "scorerName": "Thiago Thomas Nuss",
+          "teamId": "ofi-crete",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-255228",
+          "scorerName": "Arnór Sigurdsson",
+          "teamId": "kalamata",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896745": {
+      "kickoffUtc": "2026-10-18T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-333232",
+          "scorerName": "Joel Roca",
+          "teamId": "olympiacos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-275935",
+          "scorerName": "Chiquinho",
+          "teamId": "olympiacos",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896746": {
+      "kickoffUtc": "2026-10-18T14:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-141443",
+          "scorerName": "Stefan de Vrij",
+          "teamId": "panathinaikos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-283699",
+          "scorerName": "Imran Louza",
+          "teamId": "panathinaikos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-387656",
+          "scorerName": "Antonis Papakanellos",
+          "teamId": "asteras-tripoli",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-212250",
+          "scorerName": "Cyriel Dessers",
+          "teamId": "panathinaikos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-194747",
+          "scorerName": "Davide Calabria",
+          "teamId": "panathinaikos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-365703",
+          "scorerName": "Andrews Tetteh",
+          "teamId": "panathinaikos",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896748": {
+      "kickoffUtc": "2026-10-18T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-183640",
+          "scorerName": "Bruma",
+          "teamId": "aris",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-170491",
+          "scorerName": "Ángelo Sagal",
+          "teamId": "kifisia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-261420",
+          "scorerName": "Benjamin Garre",
+          "teamId": "aris",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896816": {
+      "kickoffUtc": "2026-10-18T18:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-283932",
+          "scorerName": "Pedro Marques",
+          "teamId": "iraklis",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231161",
+          "scorerName": "Simon Banza",
+          "teamId": "paok",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291548",
+          "scorerName": "Ioannis Michailidis",
+          "teamId": "paok",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896814": {
+      "kickoffUtc": "2026-10-24T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-221825",
+          "scorerName": "Sofian Chakla",
+          "teamId": "iraklis",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-310925",
+          "scorerName": "Jeremy Antonisse",
+          "teamId": "kifisia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-202601",
+          "scorerName": "Ivi",
+          "teamId": "iraklis",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-217500",
+          "scorerName": "Jorge Pombo",
+          "teamId": "kifisia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-170491",
+          "scorerName": "Ángelo Sagal",
+          "teamId": "kifisia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896743": {
+      "kickoffUtc": "2026-10-24T16:30:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401896744": {
+      "kickoffUtc": "2026-10-24T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-218951",
+          "scorerName": "Harold Moukoudi",
+          "teamId": "aek-athens",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-260026",
+          "scorerName": "Aboubakary Koita",
+          "teamId": "aek-athens",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297754",
+          "scorerName": "Zini",
+          "teamId": "aek-athens",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-246666",
+          "scorerName": "Barnabás Varga",
+          "teamId": "aek-athens",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-228267",
+          "scorerName": "Oleksandr Zubkov",
+          "teamId": "aek-athens",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896815": {
+      "kickoffUtc": "2026-10-25T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-344692",
+          "scorerName": "Jota Silva",
+          "teamId": "olympiacos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-344692",
+          "scorerName": "Jota Silva",
+          "teamId": "olympiacos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-344692",
+          "scorerName": "Jota Silva",
+          "teamId": "olympiacos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-276831",
+          "scorerName": "Marius Mouandilmadji",
+          "teamId": "olympiacos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-224809",
+          "scorerName": "Leon Bailey",
+          "teamId": "olympiacos",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896741": {
+      "kickoffUtc": "2026-10-25T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-212250",
+          "scorerName": "Cyriel Dessers",
+          "teamId": "panathinaikos",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896742": {
+      "kickoffUtc": "2026-10-25T17:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-131983",
+          "scorerName": "Fabiano",
+          "teamId": "aris",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-264237",
+          "scorerName": "Serginho",
+          "teamId": "atromitos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-241415",
+          "scorerName": "Christian Kouamé",
+          "teamId": "aris",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291712",
+          "scorerName": "Jeremy Petris",
+          "teamId": "aris",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896740": {
+      "kickoffUtc": "2026-10-25T18:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-183154",
+          "scorerName": "Taxiarchis Fountas",
+          "teamId": "ofi-crete",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-241991",
+          "scorerName": "Thanasis Androutsos",
+          "teamId": "ofi-crete",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231161",
+          "scorerName": "Simon Banza",
+          "teamId": "paok",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896738": {
+      "kickoffUtc": "2026-10-31T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-333232",
+          "scorerName": "Joel Roca",
+          "teamId": "olympiacos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-276831",
+          "scorerName": "Marius Mouandilmadji",
+          "teamId": "olympiacos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259021",
+          "scorerName": "Jordi Mboula",
+          "teamId": "kifisia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-378615",
+          "scorerName": "Gerson Sousa",
+          "teamId": "kifisia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-215319",
+          "scorerName": "Gelson Martins",
+          "teamId": "olympiacos",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896737": {
+      "kickoffUtc": "2026-11-01T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-266319",
+          "scorerName": "Giorgos Nikas",
+          "teamId": "levadiakos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-278920",
+          "scorerName": "Panagiotis Vichos",
+          "teamId": "levadiakos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-303929",
+          "scorerName": "Alexandru Pantea",
+          "teamId": "levadiakos",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896735": {
+      "kickoffUtc": "2026-11-01T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-208027",
+          "scorerName": "Kenan Kodro",
+          "teamId": "ofi-crete",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896734": {
+      "kickoffUtc": "2026-11-01T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-251924",
+          "scorerName": "Cherif Ndiaye",
+          "teamId": "paok",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-243529",
+          "scorerName": "Benjamin Mgunga-Kimpioka",
+          "teamId": "asteras-tripoli",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-407474",
+          "scorerName": "Anestis Mythou",
+          "teamId": "paok",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896736": {
+      "kickoffUtc": "2026-11-01T17:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-365703",
+          "scorerName": "Andrews Tetteh",
+          "teamId": "panathinaikos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-392253",
+          "scorerName": "Santino Andino",
+          "teamId": "panathinaikos",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896739": {
+      "kickoffUtc": "2026-11-02T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-264237",
+          "scorerName": "Serginho",
+          "teamId": "atromitos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-293915",
+          "scorerName": "Juan Perea",
+          "teamId": "atromitos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-392995",
+          "scorerName": "Panagiotis Tsantilas",
+          "teamId": "atromitos",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896813": {
+      "kickoffUtc": "2026-11-02T17:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-306352",
+          "scorerName": "Dawid Kurminowski",
+          "teamId": "kalamata",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-269153",
+          "scorerName": "Nanu",
+          "teamId": "iraklis",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896731": {
+      "kickoffUtc": "2026-11-07T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-252023",
+          "scorerName": "Jan Hurtado",
+          "teamId": "volos-nfc",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-356489",
+          "scorerName": "Apóstolos Christópoulos",
+          "teamId": "kifisia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-170491",
+          "scorerName": "Ángelo Sagal",
+          "teamId": "kifisia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-170491",
+          "scorerName": "Ángelo Sagal",
+          "teamId": "kifisia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896732": {
+      "kickoffUtc": "2026-11-07T17:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-232781",
+          "scorerName": "Tino Kadewere",
+          "teamId": "aris",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-232781",
+          "scorerName": "Tino Kadewere",
+          "teamId": "aris",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-178726",
+          "scorerName": "Giannis Gianniotas",
+          "teamId": "aris",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896733": {
+      "kickoffUtc": "2026-11-08T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-358191",
+          "scorerName": "Moses Cobnan",
+          "teamId": "levadiakos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-221332",
+          "scorerName": "Luka Jovic",
+          "teamId": "aek-athens",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-246666",
+          "scorerName": "Barnabás Varga",
+          "teamId": "aek-athens",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896812": {
+      "kickoffUtc": "2026-11-08T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-123651",
+          "scorerName": "Federico Macheda",
+          "teamId": "asteras-tripoli",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-285614",
+          "scorerName": "Jovanny Bolívar",
+          "teamId": "kalamata",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896811": {
+      "kickoffUtc": "2026-11-08T15:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-283932",
+          "scorerName": "Pedro Marques",
+          "teamId": "iraklis",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-212250",
+          "scorerName": "Cyriel Dessers",
+          "teamId": "panathinaikos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-194747",
+          "scorerName": "Davide Calabria",
+          "teamId": "panathinaikos",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896729": {
+      "kickoffUtc": "2026-11-08T16:30:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401896730": {
+      "kickoffUtc": "2026-11-08T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-376110",
+          "scorerName": "Armando González",
+          "teamId": "olympiacos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-193282",
+          "scorerName": "Andrija Zivkovic",
+          "teamId": "paok",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896810": {
+      "kickoffUtc": "2026-11-21T17:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-260026",
+          "scorerName": "Aboubakary Koita",
+          "teamId": "aek-athens",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896727": {
+      "kickoffUtc": "2026-11-22T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-358191",
+          "scorerName": "Moses Cobnan",
+          "teamId": "levadiakos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-293915",
+          "scorerName": "Juan Perea",
+          "teamId": "atromitos",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896725": {
+      "kickoffUtc": "2026-11-22T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-387912",
+          "scorerName": "Adriano Bregou",
+          "teamId": "panetolikos",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896726": {
+      "kickoffUtc": "2026-11-22T15:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-224632",
+          "scorerName": "Levi García",
+          "teamId": "panathinaikos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-402292",
+          "scorerName": "Adriano Jagusic",
+          "teamId": "panathinaikos",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896809": {
+      "kickoffUtc": "2026-11-22T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-3118700",
+          "scorerName": "Adam Žulevič",
+          "teamId": "iraklis",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-340198",
+          "scorerName": "Lorenzo Scipioni",
+          "teamId": "olympiacos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3118700",
+          "scorerName": "Adam Žulevič",
+          "teamId": "iraklis",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-344692",
+          "scorerName": "Jota Silva",
+          "teamId": "olympiacos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-224809",
+          "scorerName": "Leon Bailey",
+          "teamId": "olympiacos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-276831",
+          "scorerName": "Marius Mouandilmadji",
+          "teamId": "olympiacos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-224809",
+          "scorerName": "Leon Bailey",
+          "teamId": "olympiacos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-376110",
+          "scorerName": "Armando González",
+          "teamId": "olympiacos",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896724": {
+      "kickoffUtc": "2026-11-22T17:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-193282",
+          "scorerName": "Andrija Zivkovic",
+          "teamId": "paok",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-251924",
+          "scorerName": "Cherif Ndiaye",
+          "teamId": "paok",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-193282",
+          "scorerName": "Andrija Zivkovic",
+          "teamId": "paok",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-193282",
+          "scorerName": "Andrija Zivkovic",
+          "teamId": "paok",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896728": {
+      "kickoffUtc": "2026-11-23T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-361013",
+          "scorerName": "Konstantinos Chrisopoulos",
+          "teamId": "aris",
+          "ownGoal": true
+        }
+      ]
+    },
+    "espn-401896723": {
+      "kickoffUtc": "2026-11-28T15:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401896807": {
+      "kickoffUtc": "2026-11-28T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-202601",
+          "scorerName": "Ivi",
+          "teamId": "iraklis",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3118700",
+          "scorerName": "Adam Žulevič",
+          "teamId": "iraklis",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-232408",
+          "scorerName": "Kristian Kushta",
+          "teamId": "iraklis",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896808": {
+      "kickoffUtc": "2026-11-28T18:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-306352",
+          "scorerName": "Dawid Kurminowski",
+          "teamId": "kalamata",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-217500",
+          "scorerName": "Jorge Pombo",
+          "teamId": "kifisia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-284388",
+          "scorerName": "Djibril Diarra",
+          "teamId": "kalamata",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-170491",
+          "scorerName": "Ángelo Sagal",
+          "teamId": "kifisia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896719": {
+      "kickoffUtc": "2026-11-29T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Cyriel Dessers",
+          "teamId": "panathinaikos",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Stefan de Vrij",
+          "teamId": "panathinaikos",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Levi García",
+          "teamId": "panathinaikos",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Andrews Tetteh",
+          "teamId": "panathinaikos",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896722": {
+      "kickoffUtc": "2026-11-29T15:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Giannis Theodosoulakis",
+          "teamId": "ofi-crete",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896720": {
+      "kickoffUtc": "2026-11-29T17:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Jota Silva",
+          "teamId": "olympiacos",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Jota Silva",
+          "teamId": "olympiacos",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896721": {
+      "kickoffUtc": "2026-11-29T19:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Luka Jovic",
+          "teamId": "aek-athens",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Aboubakary Koita",
+          "teamId": "aek-athens",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Andrija Zivkovic",
+          "teamId": "paok",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Cherif Ndiaye",
+          "teamId": "paok",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Zini",
+          "teamId": "aek-athens",
+          "ownGoal": false
+        }
+      ]
+    }
+  }
+}

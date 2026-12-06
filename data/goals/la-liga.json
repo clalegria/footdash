@@ -1,0 +1,3629 @@
+{
+  "season": "2026-27",
+  "matches": {
+    "espn-401882926": {
+      "kickoffUtc": "2026-08-15T17:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-262491",
+          "scorerName": "Nahuel Tenaglia",
+          "assistId": "espn-198832",
+          "assistName": "Mariano Díaz",
+          "teamId": "alaves",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-198832",
+          "scorerName": "Mariano Díaz",
+          "teamId": "alaves",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-396612",
+          "scorerName": "Mikel Rodriguez",
+          "assistId": "espn-198832",
+          "assistName": "Mariano Díaz",
+          "teamId": "alaves",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882918": {
+      "kickoffUtc": "2026-08-15T19:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-125200",
+          "scorerName": "Álvaro García",
+          "teamId": "rayo-vallecano",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-254320",
+          "scorerName": "Jon Guridi",
+          "teamId": "sevilla",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-347359",
+          "scorerName": "Peque",
+          "teamId": "sevilla",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882920": {
+      "kickoffUtc": "2026-08-16T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-3141",
+          "scorerName": "Andrés Martín",
+          "teamId": "racing-santander",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-409318",
+          "scorerName": "Sergio Martínez",
+          "teamId": "racing-santander",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-255889",
+          "scorerName": "Pape Gueye",
+          "assistId": "espn-307390",
+          "assistName": "Alberto Moleiro",
+          "teamId": "villarreal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-210397",
+          "scorerName": "Nicolas Pépé",
+          "assistId": "espn-300002",
+          "assistName": "Georges Mikautadze",
+          "teamId": "villarreal",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882922": {
+      "kickoffUtc": "2026-08-16T17:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-318773",
+          "scorerName": "Roberto Fernández",
+          "teamId": "espanyol",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-318773",
+          "scorerName": "Roberto Fernández",
+          "assistId": "espn-367946",
+          "assistName": "Javi Hernandez",
+          "teamId": "espanyol",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-306520",
+          "scorerName": "Tyrhys Dolan",
+          "assistId": "espn-383900",
+          "assistName": "Rafael Bauza",
+          "teamId": "espanyol",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882923": {
+      "kickoffUtc": "2026-08-17T19:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-122260",
+          "scorerName": "Pierre-Emerick Aubameyang",
+          "assistId": "espn-356639",
+          "assistName": "Lorenzo Amatucci",
+          "teamId": "deportivo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-301406",
+          "scorerName": "Marc Aguado",
+          "assistId": "espn-273424",
+          "assistName": "Gonzalo Villar",
+          "teamId": "elche",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882925": {
+      "kickoffUtc": "2026-08-19T19:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-274197",
+          "scorerName": "Lee Kang-In",
+          "assistId": "espn-257786",
+          "assistName": "Dávid Hancko",
+          "teamId": "atletico-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297373",
+          "scorerName": "Álex Baena",
+          "teamId": "atletico-madrid",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882908": {
+      "kickoffUtc": "2026-08-20T19:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-276652",
+          "scorerName": "Sergio Camello",
+          "assistId": "espn-260740",
+          "assistName": "Jorge de Frutos",
+          "teamId": "rayo-vallecano",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-198832",
+          "scorerName": "Mariano Díaz",
+          "teamId": "alaves",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882914": {
+      "kickoffUtc": "2026-08-21T19:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-70224",
+          "scorerName": "Rodrigo Riquelme",
+          "assistId": "espn-336809",
+          "assistName": "Cucho Hernández",
+          "teamId": "real-betis",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882916": {
+      "kickoffUtc": "2026-08-22T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-377782",
+          "scorerName": "Oso",
+          "teamId": "sevilla",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-254270",
+          "scorerName": "Chidera Ejuke",
+          "assistId": "espn-365821",
+          "assistName": "Isaac Romero",
+          "teamId": "sevilla",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-365821",
+          "scorerName": "Isaac Romero",
+          "assistId": "espn-377782",
+          "assistName": "Oso",
+          "teamId": "sevilla",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-308254",
+          "scorerName": "Aitor Paredes",
+          "assistId": "espn-217225",
+          "assistName": "Yeray",
+          "teamId": "athletic-club",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882907": {
+      "kickoffUtc": "2026-08-22T17:30:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401882912": {
+      "kickoffUtc": "2026-08-22T19:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-291281",
+          "scorerName": "Jude Bellingham",
+          "assistId": "espn-310452",
+          "assistName": "Arda Güler",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-355902",
+          "scorerName": "Cala",
+          "assistId": "espn-367946",
+          "assistName": "Javi Hernandez",
+          "teamId": "espanyol",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-380286",
+          "scorerName": "Carlos Espí",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882915": {
+      "kickoffUtc": "2026-08-23T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-332613",
+          "scorerName": "Marc Pubill",
+          "assistId": "espn-323838",
+          "assistName": "Giuliano Simeone",
+          "teamId": "atletico-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-156172",
+          "scorerName": "Gerard Moreno",
+          "teamId": "villarreal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-300002",
+          "scorerName": "Georges Mikautadze",
+          "teamId": "villarreal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-323838",
+          "scorerName": "Giuliano Simeone",
+          "assistId": "espn-297373",
+          "assistName": "Álex Baena",
+          "teamId": "atletico-madrid",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882911": {
+      "kickoffUtc": "2026-08-23T17:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-218122",
+          "scorerName": "Enes Ünal",
+          "teamId": "getafe",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882913": {
+      "kickoffUtc": "2026-08-23T19:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-231050",
+          "scorerName": "Raphinha",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-274913",
+          "scorerName": "Karim Adeyemi",
+          "assistId": "espn-231050",
+          "assistName": "Raphinha",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231050",
+          "scorerName": "Raphinha",
+          "assistId": "espn-268782",
+          "assistName": "Anthony Gordon",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-354334",
+          "scorerName": "Fermín López",
+          "assistId": "espn-268782",
+          "assistName": "Anthony Gordon",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-354334",
+          "scorerName": "Fermín López",
+          "assistId": "espn-403582",
+          "assistName": "Xavi Espart",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882909": {
+      "kickoffUtc": "2026-08-24T17:30:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401882910": {
+      "kickoffUtc": "2026-08-24T19:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-122260",
+          "scorerName": "Pierre-Emerick Aubameyang",
+          "assistId": "espn-324166",
+          "assistName": "Luismi Cruz",
+          "teamId": "deportivo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-388602",
+          "scorerName": "Chupete",
+          "teamId": "malaga",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882917": {
+      "kickoffUtc": "2026-08-25T19:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-399278",
+          "scorerName": "Pablo García",
+          "assistId": "espn-213050",
+          "assistName": "Fran García",
+          "teamId": "real-betis",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882919": {
+      "kickoffUtc": "2026-08-26T19:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-231388",
+          "scorerName": "Kylian Mbappé",
+          "assistId": "espn-235818",
+          "assistName": "Federico Valverde",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-306263",
+          "scorerName": "Luka Sucic",
+          "teamId": "real-sociedad",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231388",
+          "scorerName": "Kylian Mbappé",
+          "assistId": "espn-291281",
+          "assistName": "Jude Bellingham",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-252107",
+          "scorerName": "Vinícius Júnior",
+          "assistId": "espn-291281",
+          "assistName": "Jude Bellingham",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231388",
+          "scorerName": "Kylian Mbappé",
+          "assistId": "espn-252107",
+          "assistName": "Vinícius Júnior",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882924": {
+      "kickoffUtc": "2026-08-27T18:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-92800",
+          "scorerName": "Iago Aspas",
+          "assistId": "espn-353736",
+          "assistName": "Miguel Román",
+          "teamId": "celta-vigo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-209580",
+          "scorerName": "Enrique Barja",
+          "assistId": "espn-296163",
+          "assistName": "Raúl García",
+          "teamId": "osasuna",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-207288",
+          "scorerName": "Ante Budimir",
+          "teamId": "osasuna",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882921": {
+      "kickoffUtc": "2026-08-27T19:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-231050",
+          "scorerName": "Raphinha",
+          "assistId": "espn-250465",
+          "assistName": "Pedri",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-354334",
+          "scorerName": "Fermín López",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882900": {
+      "kickoffUtc": "2026-08-28T17:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-390389",
+          "scorerName": "Yassir Zabiri",
+          "teamId": "racing-santander",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-390389",
+          "scorerName": "Yassir Zabiri",
+          "teamId": "racing-santander",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-390389",
+          "scorerName": "Yassir Zabiri",
+          "assistId": "espn-284699",
+          "assistName": "Iñigo Vicente",
+          "teamId": "racing-santander",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-371608",
+          "scorerName": "Buba Sangaré",
+          "assistId": "espn-320648",
+          "assistName": "Lucas Cepeda",
+          "teamId": "elche",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-301684",
+          "scorerName": "Fer Niño",
+          "assistId": "espn-259916",
+          "assistName": "José Antonio Morente",
+          "teamId": "elche",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882906": {
+      "kickoffUtc": "2026-08-28T19:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-207236",
+          "scorerName": "Lucas Boyé",
+          "assistId": "espn-374621",
+          "assistName": "Ángel Pérez",
+          "teamId": "alaves",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882902": {
+      "kickoffUtc": "2026-08-29T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-276841",
+          "scorerName": "Adrián de la Fuente",
+          "assistId": "espn-317784",
+          "assistName": "Jon Ander Olasagasti",
+          "teamId": "levante",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-145078",
+          "scorerName": "Marc Bartra",
+          "teamId": "real-betis",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-334794",
+          "scorerName": "Enzo Bardeli",
+          "teamId": "levante",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-70224",
+          "scorerName": "Rodrigo Riquelme",
+          "assistId": "espn-242008",
+          "assistName": "Marc Roca",
+          "teamId": "real-betis",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-267591",
+          "scorerName": "Roger Brugué",
+          "assistId": "espn-334794",
+          "assistName": "Enzo Bardeli",
+          "teamId": "levante",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-267591",
+          "scorerName": "Roger Brugué",
+          "teamId": "levante",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-317784",
+          "scorerName": "Jon Ander Olasagasti",
+          "assistId": "espn-346676",
+          "assistName": "Etta Eyong",
+          "teamId": "levante",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882898": {
+      "kickoffUtc": "2026-08-29T17:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-283941",
+          "scorerName": "Ander Barrenetxea",
+          "assistId": "espn-229018",
+          "assistName": "Mikel Oyarzabal",
+          "teamId": "real-sociedad",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-318773",
+          "scorerName": "Roberto Fernández",
+          "assistId": "espn-367946",
+          "assistName": "Javi Hernandez",
+          "teamId": "espanyol",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-341367",
+          "scorerName": "Orri Óskarsson",
+          "assistId": "espn-229018",
+          "assistName": "Mikel Oyarzabal",
+          "teamId": "real-sociedad",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882897": {
+      "kickoffUtc": "2026-08-29T19:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-297373",
+          "scorerName": "Álex Baena",
+          "assistId": "espn-274197",
+          "assistName": "Lee Kang-In",
+          "teamId": "atletico-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-229645",
+          "scorerName": "Ademola Lookman",
+          "assistId": "espn-336634",
+          "assistName": "Pablo Barrios",
+          "teamId": "atletico-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297373",
+          "scorerName": "Álex Baena",
+          "assistId": "espn-206474",
+          "assistName": "Marcos Llorente",
+          "teamId": "atletico-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-375514",
+          "scorerName": "Miguel Sierra",
+          "assistId": "espn-322993",
+          "assistName": "Robbie Ure",
+          "teamId": "sevilla",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882899": {
+      "kickoffUtc": "2026-08-30T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-291281",
+          "scorerName": "Jude Bellingham",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-240624",
+          "scorerName": "Alfonso Herrero",
+          "teamId": "real-madrid",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-231388",
+          "scorerName": "Kylian Mbappé",
+          "assistId": "espn-223532",
+          "assistName": "Trent Alexander-Arnold",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-310452",
+          "scorerName": "Arda Güler",
+          "assistId": "espn-252107",
+          "assistName": "Vinícius Júnior",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882904": {
+      "kickoffUtc": "2026-08-30T17:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-330552",
+          "scorerName": "César Tárrega",
+          "teamId": "deportivo",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-122260",
+          "scorerName": "Pierre-Emerick Aubameyang",
+          "assistId": "espn-297353",
+          "assistName": "Mario Soriano Carreno",
+          "teamId": "deportivo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-211770",
+          "scorerName": "Umar Sadiq",
+          "teamId": "valencia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-241117",
+          "scorerName": "Mouctar Diakhaby",
+          "teamId": "deportivo",
+          "ownGoal": true
+        }
+      ]
+    },
+    "espn-401882905": {
+      "kickoffUtc": "2026-08-30T19:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-209579",
+          "scorerName": "Álex Berenguer",
+          "assistId": "espn-214412",
+          "assistName": "Iñaki Williams",
+          "teamId": "athletic-club",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-276996",
+          "scorerName": "Robert Navarro",
+          "assistId": "espn-157708",
+          "assistName": "Iñigo Ruiz de Galarreta",
+          "teamId": "athletic-club",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882901": {
+      "kickoffUtc": "2026-08-31T17:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-207288",
+          "scorerName": "Ante Budimir",
+          "teamId": "osasuna",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882903": {
+      "kickoffUtc": "2026-08-31T19:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-276652",
+          "scorerName": "Sergio Camello",
+          "assistId": "espn-125200",
+          "assistName": "Álvaro García",
+          "teamId": "rayo-vallecano",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231050",
+          "scorerName": "Raphinha",
+          "assistId": "espn-403582",
+          "assistName": "Xavi Espart",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-362150",
+          "scorerName": "Lamine Yamal",
+          "assistId": "espn-376423",
+          "assistName": "Marc Bernal",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-140754",
+          "scorerName": "Florian Lejeune",
+          "teamId": "fc-barcelona",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-276652",
+          "scorerName": "Sergio Camello",
+          "assistId": "espn-203711",
+          "assistName": "Unai López",
+          "teamId": "rayo-vallecano",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231050",
+          "scorerName": "Raphinha",
+          "assistId": "espn-268782",
+          "assistName": "Anthony Gordon",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-362150",
+          "scorerName": "Lamine Yamal",
+          "assistId": "espn-274913",
+          "assistName": "Karim Adeyemi",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882867": {
+      "kickoffUtc": "2026-09-03T19:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401882894": {
+      "kickoffUtc": "2026-09-04T19:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-279790",
+          "scorerName": "Troy Parrott",
+          "teamId": "real-betis",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882895": {
+      "kickoffUtc": "2026-09-05T14:15:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-312146",
+          "scorerName": "Nico Williams",
+          "teamId": "athletic-club",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-276996",
+          "scorerName": "Robert Navarro",
+          "assistId": "espn-214412",
+          "assistName": "Iñaki Williams",
+          "teamId": "athletic-club",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291616",
+          "scorerName": "Oihan Sancet",
+          "teamId": "athletic-club",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882889": {
+      "kickoffUtc": "2026-09-05T16:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-125383",
+          "scorerName": "Sergio Canales",
+          "teamId": "racing-santander",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-287224",
+          "scorerName": "Andrei Ratiu",
+          "assistId": "espn-276652",
+          "assistName": "Sergio Camello",
+          "teamId": "rayo-vallecano",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-399278",
+          "scorerName": "Pablo García",
+          "teamId": "racing-santander",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-276652",
+          "scorerName": "Sergio Camello",
+          "assistId": "espn-203711",
+          "assistName": "Unai López",
+          "teamId": "rayo-vallecano",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-276652",
+          "scorerName": "Sergio Camello",
+          "assistId": "espn-203711",
+          "assistName": "Unai López",
+          "teamId": "rayo-vallecano",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882887": {
+      "kickoffUtc": "2026-09-05T19:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-210397",
+          "scorerName": "Nicolas Pépé",
+          "assistId": "espn-192133",
+          "assistName": "Ayoze Pérez",
+          "teamId": "villarreal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-324166",
+          "scorerName": "Luismi Cruz",
+          "assistId": "espn-122260",
+          "assistName": "Pierre-Emerick Aubameyang",
+          "teamId": "deportivo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-220626",
+          "scorerName": "Adama Traoré",
+          "teamId": "villarreal",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-286769",
+          "scorerName": "Zakaria Eddahchouri",
+          "assistId": "espn-122260",
+          "assistName": "Pierre-Emerick Aubameyang",
+          "teamId": "deportivo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-122260",
+          "scorerName": "Pierre-Emerick Aubameyang",
+          "teamId": "deportivo",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882888": {
+      "kickoffUtc": "2026-09-06T14:15:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-362150",
+          "scorerName": "Lamine Yamal",
+          "assistId": "espn-354334",
+          "assistName": "Fermín López",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-354334",
+          "scorerName": "Fermín López",
+          "assistId": "espn-268782",
+          "assistName": "Anthony Gordon",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231050",
+          "scorerName": "Raphinha",
+          "assistId": "espn-354334",
+          "assistName": "Fermín López",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-250465",
+          "scorerName": "Pedri",
+          "assistId": "espn-227765",
+          "assistName": "Dani Olmo",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-362150",
+          "scorerName": "Lamine Yamal",
+          "assistId": "espn-227765",
+          "assistName": "Dani Olmo",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882890": {
+      "kickoffUtc": "2026-09-06T16:30:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401882896": {
+      "kickoffUtc": "2026-09-06T16:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-207236",
+          "scorerName": "Lucas Boyé",
+          "assistId": "espn-198832",
+          "assistName": "Mariano Díaz",
+          "teamId": "alaves",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-198832",
+          "scorerName": "Mariano Díaz",
+          "assistId": "espn-200910",
+          "assistName": "Antonio Sivera",
+          "teamId": "alaves",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-207288",
+          "scorerName": "Ante Budimir",
+          "assistId": "espn-169089",
+          "assistName": "Moi Gómez",
+          "teamId": "osasuna",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-207236",
+          "scorerName": "Lucas Boyé",
+          "assistId": "espn-233802",
+          "assistName": "Carles Aleñá",
+          "teamId": "alaves",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-207288",
+          "scorerName": "Ante Budimir",
+          "teamId": "osasuna",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-207236",
+          "scorerName": "Lucas Boyé",
+          "assistId": "espn-374621",
+          "assistName": "Ángel Pérez",
+          "teamId": "alaves",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-106326",
+          "scorerName": "Pablo Ibáñez",
+          "assistId": "espn-374621",
+          "assistName": "Ángel Pérez",
+          "teamId": "alaves",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882892": {
+      "kickoffUtc": "2026-09-06T19:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-323033",
+          "scorerName": "Lucas Stassin",
+          "teamId": "sevilla",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-354621",
+          "scorerName": "Marcos Fernández",
+          "teamId": "espanyol",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882891": {
+      "kickoffUtc": "2026-09-07T17:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-284854",
+          "scorerName": "Martín Satriano",
+          "teamId": "getafe",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-195790",
+          "scorerName": "Carl Starfelt",
+          "assistId": "espn-324811",
+          "assistName": "Hugo González",
+          "teamId": "celta-vigo",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882893": {
+      "kickoffUtc": "2026-09-07T19:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-406379",
+          "scorerName": "Job Ochieng",
+          "assistId": "espn-235072",
+          "assistName": "Carlos Soler",
+          "teamId": "real-sociedad",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-236185",
+          "scorerName": "Yangel Herrera",
+          "assistId": "espn-406379",
+          "assistName": "Job Ochieng",
+          "teamId": "real-sociedad",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-190291",
+          "scorerName": "Thomas Lemar",
+          "assistId": "espn-265995",
+          "assistName": "Víctor Chust",
+          "teamId": "elche",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-301684",
+          "scorerName": "Fer Niño",
+          "assistId": "espn-259916",
+          "assistName": "José Antonio Morente",
+          "teamId": "elche",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-306263",
+          "scorerName": "Luka Sucic",
+          "assistId": "espn-406379",
+          "assistName": "Job Ochieng",
+          "teamId": "real-sociedad",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882878": {
+      "kickoffUtc": "2026-09-11T19:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-279738",
+          "scorerName": "Juan Iglesias",
+          "assistId": "espn-258923",
+          "assistName": "Giorgi Kochorashvili",
+          "teamId": "sevilla",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882881": {
+      "kickoffUtc": "2026-09-12T12:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-149306",
+          "scorerName": "Ville Koski",
+          "teamId": "alaves",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-390389",
+          "scorerName": "Yassir Zabiri",
+          "assistId": "espn-284699",
+          "assistName": "Iñigo Vicente",
+          "teamId": "racing-santander",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-390389",
+          "scorerName": "Yassir Zabiri",
+          "teamId": "racing-santander",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882882": {
+      "kickoffUtc": "2026-09-12T14:15:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-318773",
+          "scorerName": "Roberto Fernández",
+          "assistId": "espn-354621",
+          "assistName": "Marcos Fernández",
+          "teamId": "espanyol",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-318773",
+          "scorerName": "Roberto Fernández",
+          "assistId": "espn-310682",
+          "assistName": "Omar El Hilali",
+          "teamId": "espanyol",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882886": {
+      "kickoffUtc": "2026-09-12T16:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-318284",
+          "scorerName": "Facundo Buonanotte",
+          "teamId": "elche",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-214412",
+          "scorerName": "Iñaki Williams",
+          "teamId": "athletic-club",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882880": {
+      "kickoffUtc": "2026-09-12T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-231388",
+          "scorerName": "Kylian Mbappé",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-310637",
+          "scorerName": "Álvaro Carreras",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291281",
+          "scorerName": "Jude Bellingham",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-276652",
+          "scorerName": "Sergio Camello",
+          "teamId": "rayo-vallecano",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231388",
+          "scorerName": "Kylian Mbappé",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882885": {
+      "kickoffUtc": "2026-09-13T12:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-279904",
+          "scorerName": "Ferran Jutglà",
+          "teamId": "celta-vigo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-373542",
+          "scorerName": "Adrián Niño",
+          "teamId": "malaga",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882883": {
+      "kickoffUtc": "2026-09-13T14:15:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-403582",
+          "scorerName": "Xavi Espart",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-362150",
+          "scorerName": "Lamine Yamal",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-362150",
+          "scorerName": "Lamine Yamal",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-311054",
+          "scorerName": "Iván Romero",
+          "teamId": "levante",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-267591",
+          "scorerName": "Roger Brugué",
+          "teamId": "levante",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-274913",
+          "scorerName": "Karim Adeyemi",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882884": {
+      "kickoffUtc": "2026-09-13T16:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-309838",
+          "scorerName": "Ramón Terrats",
+          "teamId": "getafe",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-122260",
+          "scorerName": "Pierre-Emerick Aubameyang",
+          "teamId": "deportivo",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882879": {
+      "kickoffUtc": "2026-09-13T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-166396",
+          "scorerName": "Alejandro Grimaldo",
+          "teamId": "atletico-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-273499",
+          "scorerName": "Jonathan David",
+          "teamId": "atletico-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-323838",
+          "scorerName": "Giuliano Simeone",
+          "teamId": "atletico-madrid",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882877": {
+      "kickoffUtc": "2026-09-14T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-156172",
+          "scorerName": "Gerard Moreno",
+          "teamId": "villarreal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-336809",
+          "scorerName": "Cucho Hernández",
+          "teamId": "real-betis",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-301526",
+          "scorerName": "Natan",
+          "teamId": "real-betis",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882868": {
+      "kickoffUtc": "2026-09-15T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-125200",
+          "scorerName": "Álvaro García",
+          "teamId": "rayo-vallecano",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-277292",
+          "scorerName": "Adrià Pedrosa",
+          "teamId": "rayo-vallecano",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-318773",
+          "scorerName": "Roberto Fernández",
+          "teamId": "espanyol",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882876": {
+      "kickoffUtc": "2026-09-15T18:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-264177",
+          "scorerName": "Luis Rioja",
+          "teamId": "valencia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882872": {
+      "kickoffUtc": "2026-09-15T19:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-173749",
+          "scorerName": "Matías Dituro",
+          "teamId": "real-madrid",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-231388",
+          "scorerName": "Kylian Mbappé",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-336840",
+          "scorerName": "Abiel Osorio",
+          "teamId": "elche",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-301684",
+          "scorerName": "Fer Niño",
+          "teamId": "elche",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-380286",
+          "scorerName": "Carlos Espí",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882873": {
+      "kickoffUtc": "2026-09-16T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-375514",
+          "scorerName": "Miguel Sierra",
+          "teamId": "sevilla",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882875": {
+      "kickoffUtc": "2026-09-16T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-273499",
+          "scorerName": "Jonathan David",
+          "teamId": "atletico-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-274197",
+          "scorerName": "Lee Kang-In",
+          "teamId": "atletico-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-214888",
+          "scorerName": "Robin Le Normand",
+          "teamId": "atletico-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297373",
+          "scorerName": "Álex Baena",
+          "teamId": "atletico-madrid",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882871": {
+      "kickoffUtc": "2026-09-16T19:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-176399",
+          "scorerName": "João Cancelo",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231050",
+          "scorerName": "Raphinha",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-342654",
+          "scorerName": "Maguette Gueye",
+          "teamId": "racing-santander",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-222365",
+          "scorerName": "Asier Villalibre",
+          "teamId": "fc-barcelona",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-231050",
+          "scorerName": "Raphinha",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-390389",
+          "scorerName": "Yassir Zabiri",
+          "teamId": "racing-santander",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231050",
+          "scorerName": "Raphinha",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-217289",
+          "scorerName": "Gabriel Jesus",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-362150",
+          "scorerName": "Lamine Yamal",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882874": {
+      "kickoffUtc": "2026-09-17T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-300912",
+          "scorerName": "Abde Ezzalzouli",
+          "teamId": "real-betis",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882869": {
+      "kickoffUtc": "2026-09-17T19:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-324098",
+          "scorerName": "Carlos Dotor",
+          "teamId": "malaga",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-307390",
+          "scorerName": "Alberto Moleiro",
+          "teamId": "villarreal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-255889",
+          "scorerName": "Pape Gueye",
+          "teamId": "villarreal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-255889",
+          "scorerName": "Pape Gueye",
+          "teamId": "villarreal",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882862": {
+      "kickoffUtc": "2026-09-18T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-301684",
+          "scorerName": "Fer Niño",
+          "teamId": "elche",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-301684",
+          "scorerName": "Fer Niño",
+          "teamId": "elche",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-265995",
+          "scorerName": "Víctor Chust",
+          "teamId": "espanyol",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-297358",
+          "scorerName": "Germán Valera",
+          "teamId": "elche",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882860": {
+      "kickoffUtc": "2026-09-19T12:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-207288",
+          "scorerName": "Ante Budimir",
+          "teamId": "osasuna",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-276652",
+          "scorerName": "Sergio Camello",
+          "teamId": "rayo-vallecano",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882866": {
+      "kickoffUtc": "2026-09-19T14:15:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401882864": {
+      "kickoffUtc": "2026-09-19T16:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-324811",
+          "scorerName": "Hugo González",
+          "teamId": "celta-vigo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297829",
+          "scorerName": "Ilaix Moriba",
+          "teamId": "celta-vigo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-353736",
+          "scorerName": "Miguel Román",
+          "teamId": "celta-vigo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-138448",
+          "scorerName": "Pablo Durán",
+          "teamId": "celta-vigo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-138448",
+          "scorerName": "Pablo Durán",
+          "teamId": "celta-vigo",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882859": {
+      "kickoffUtc": "2026-09-19T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-277307",
+          "scorerName": "Youssouf Fofana",
+          "teamId": "sevilla",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231050",
+          "scorerName": "Raphinha",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231050",
+          "scorerName": "Raphinha",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231050",
+          "scorerName": "Raphinha",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882861": {
+      "kickoffUtc": "2026-09-20T12:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-310259",
+          "scorerName": "Ivan Azón",
+          "teamId": "getafe",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882865": {
+      "kickoffUtc": "2026-09-20T14:15:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-166396",
+          "scorerName": "Alejandro Grimaldo",
+          "teamId": "atletico-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-273499",
+          "scorerName": "Jonathan David",
+          "teamId": "atletico-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-169438",
+          "scorerName": "Antonio Rüdiger",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882857": {
+      "kickoffUtc": "2026-09-20T16:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-192133",
+          "scorerName": "Ayoze Pérez",
+          "teamId": "villarreal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-311054",
+          "scorerName": "Iván Romero",
+          "teamId": "levante",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-307390",
+          "scorerName": "Alberto Moleiro",
+          "teamId": "villarreal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-300002",
+          "scorerName": "Georges Mikautadze",
+          "teamId": "villarreal",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882863": {
+      "kickoffUtc": "2026-09-20T16:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-336809",
+          "scorerName": "Cucho Hernández",
+          "teamId": "real-betis",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-331742",
+          "scorerName": "Diego Villares",
+          "teamId": "deportivo",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882858": {
+      "kickoffUtc": "2026-09-20T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-306263",
+          "scorerName": "Luka Sucic",
+          "teamId": "real-sociedad",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-419048",
+          "scorerName": "Aaron Mayol",
+          "teamId": "valencia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-235072",
+          "scorerName": "Carlos Soler",
+          "teamId": "real-sociedad",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-396607",
+          "scorerName": "Luken Beitia",
+          "teamId": "valencia",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-283941",
+          "scorerName": "Ander Barrenetxea",
+          "teamId": "real-sociedad",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882851": {
+      "kickoffUtc": "2026-10-09T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-311571",
+          "scorerName": "Bryan Zaragoza",
+          "teamId": "espanyol",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-373542",
+          "scorerName": "Adrián Niño",
+          "teamId": "malaga",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882856": {
+      "kickoffUtc": "2026-10-10T14:15:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-166396",
+          "scorerName": "Alejandro Grimaldo",
+          "teamId": "atletico-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-207236",
+          "scorerName": "Lucas Boyé",
+          "teamId": "alaves",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-96970",
+          "scorerName": "Cristian Romero",
+          "teamId": "atletico-madrid",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882853": {
+      "kickoffUtc": "2026-10-10T16:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-268782",
+          "scorerName": "Anthony Gordon",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-217289",
+          "scorerName": "Gabriel Jesus",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231692",
+          "scorerName": "Jules Koundé",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882848": {
+      "kickoffUtc": "2026-10-10T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-402479",
+          "scorerName": "Yan Diomande",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882854": {
+      "kickoffUtc": "2026-10-11T12:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401882847": {
+      "kickoffUtc": "2026-10-11T14:15:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-366885",
+          "scorerName": "Jon Martín",
+          "teamId": "real-sociedad",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-307487",
+          "scorerName": "Arsen Zakharyan",
+          "teamId": "real-sociedad",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-213141",
+          "scorerName": "Gonçalo Guedes",
+          "teamId": "real-sociedad",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297353",
+          "scorerName": "Mario Soriano Carreno",
+          "teamId": "deportivo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-312392",
+          "scorerName": "Yeremay Hernández",
+          "teamId": "deportivo",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882855": {
+      "kickoffUtc": "2026-10-11T16:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-143564",
+          "scorerName": "Isco",
+          "teamId": "real-betis",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-300912",
+          "scorerName": "Abde Ezzalzouli",
+          "teamId": "real-betis",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-207288",
+          "scorerName": "Ante Budimir",
+          "teamId": "real-betis",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-207288",
+          "scorerName": "Ante Budimir",
+          "teamId": "osasuna",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-296163",
+          "scorerName": "Raúl García",
+          "teamId": "osasuna",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-143564",
+          "scorerName": "Isco",
+          "teamId": "real-betis",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-411284",
+          "scorerName": "José Morante",
+          "teamId": "real-betis",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882850": {
+      "kickoffUtc": "2026-10-11T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-253763",
+          "scorerName": "Dani Raba",
+          "teamId": "valencia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-390389",
+          "scorerName": "Yassir Zabiri",
+          "teamId": "racing-santander",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-330545",
+          "scorerName": "Iván Martín",
+          "teamId": "racing-santander",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-377768",
+          "scorerName": "David Otorbi",
+          "teamId": "valencia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882852": {
+      "kickoffUtc": "2026-10-12T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-322993",
+          "scorerName": "Robbie Ure",
+          "teamId": "sevilla",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-288900",
+          "scorerName": "Felix Correia",
+          "teamId": "sevilla",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-311054",
+          "scorerName": "Iván Romero",
+          "teamId": "levante",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-276841",
+          "scorerName": "Adrián de la Fuente",
+          "teamId": "levante",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-365821",
+          "scorerName": "Isaac Romero",
+          "teamId": "sevilla",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-407397",
+          "scorerName": "Ifeanyi Ndukwe",
+          "teamId": "levante",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882844": {
+      "kickoffUtc": "2026-10-16T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-414299",
+          "scorerName": "Bil Nsongo",
+          "teamId": "deportivo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-362752",
+          "scorerName": "Dani Requena",
+          "teamId": "levante",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882843": {
+      "kickoffUtc": "2026-10-17T12:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-297373",
+          "scorerName": "Álex Baena",
+          "teamId": "atletico-madrid",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882837": {
+      "kickoffUtc": "2026-10-17T14:15:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401882846": {
+      "kickoffUtc": "2026-10-17T16:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-362150",
+          "scorerName": "Lamine Yamal",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-336480",
+          "scorerName": "Valentín Gómez",
+          "teamId": "real-betis",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231828",
+          "scorerName": "Rodri",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-217289",
+          "scorerName": "Gabriel Jesus",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-300912",
+          "scorerName": "Abde Ezzalzouli",
+          "teamId": "real-betis",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-128714",
+          "scorerName": "Eric García",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-227765",
+          "scorerName": "Dani Olmo",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882838": {
+      "kickoffUtc": "2026-10-17T19:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401882840": {
+      "kickoffUtc": "2026-10-18T12:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-207288",
+          "scorerName": "Ante Budimir",
+          "teamId": "osasuna",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-381628",
+          "scorerName": "Asier Osambela",
+          "teamId": "osasuna",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882845": {
+      "kickoffUtc": "2026-10-18T14:15:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-279904",
+          "scorerName": "Ferran Jutglà",
+          "teamId": "celta-vigo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-376147",
+          "scorerName": "Javi Rodríguez",
+          "teamId": "celta-vigo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-305608",
+          "scorerName": "Hugo Novoa",
+          "teamId": "alaves",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882841": {
+      "kickoffUtc": "2026-10-18T16:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-256587",
+          "scorerName": "Takefusa Kubo",
+          "teamId": "real-sociedad",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-341367",
+          "scorerName": "Orri Óskarsson",
+          "teamId": "real-sociedad",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-373542",
+          "scorerName": "Adrián Niño",
+          "teamId": "malaga",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-229018",
+          "scorerName": "Mikel Oyarzabal",
+          "teamId": "real-sociedad",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-271151",
+          "scorerName": "Pablo Martínez",
+          "teamId": "malaga",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-229018",
+          "scorerName": "Mikel Oyarzabal",
+          "teamId": "real-sociedad",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-213141",
+          "scorerName": "Gonçalo Guedes",
+          "teamId": "real-sociedad",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882839": {
+      "kickoffUtc": "2026-10-18T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-310452",
+          "scorerName": "Arda Güler",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231388",
+          "scorerName": "Kylian Mbappé",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231388",
+          "scorerName": "Kylian Mbappé",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-356228",
+          "scorerName": "Manu Bueno",
+          "teamId": "sevilla",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-402479",
+          "scorerName": "Yan Diomande",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882842": {
+      "kickoffUtc": "2026-10-19T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-125200",
+          "scorerName": "Álvaro García",
+          "teamId": "rayo-vallecano",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-284854",
+          "scorerName": "Martín Satriano",
+          "teamId": "getafe",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882870": {
+      "kickoffUtc": "2026-10-21T18:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-267591",
+          "scorerName": "Roger Brugué",
+          "teamId": "levante",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-267591",
+          "scorerName": "Roger Brugué",
+          "teamId": "levante",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-209579",
+          "scorerName": "Álex Berenguer",
+          "teamId": "athletic-club",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-346676",
+          "scorerName": "Etta Eyong",
+          "teamId": "levante",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882836": {
+      "kickoffUtc": "2026-10-23T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-373542",
+          "scorerName": "Adrián Niño",
+          "teamId": "malaga",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-379231",
+          "scorerName": "Aitor Mañas",
+          "teamId": "alaves",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882830": {
+      "kickoffUtc": "2026-10-24T12:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-318181",
+          "scorerName": "Federico Redondo",
+          "teamId": "elche",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-301684",
+          "scorerName": "Fer Niño",
+          "teamId": "elche",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297358",
+          "scorerName": "Germán Valera",
+          "teamId": "elche",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882831": {
+      "kickoffUtc": "2026-10-24T14:15:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-255272",
+          "scorerName": "Edu Expósito",
+          "teamId": "espanyol",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-333927",
+          "scorerName": "Jeanuël Belocian",
+          "teamId": "racing-santander",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-390389",
+          "scorerName": "Yassir Zabiri",
+          "teamId": "racing-santander",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882827": {
+      "kickoffUtc": "2026-10-24T16:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-231603",
+          "scorerName": "Pepelu",
+          "teamId": "valencia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-248276",
+          "scorerName": "Alex Freeman",
+          "teamId": "villarreal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-300002",
+          "scorerName": "Georges Mikautadze",
+          "teamId": "villarreal",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882834": {
+      "kickoffUtc": "2026-10-24T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-277206",
+          "scorerName": "Julián Álvarez",
+          "teamId": "atletico-madrid",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882835": {
+      "kickoffUtc": "2026-10-25T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-209579",
+          "scorerName": "Álex Berenguer",
+          "teamId": "athletic-club",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-214412",
+          "scorerName": "Iñaki Williams",
+          "teamId": "athletic-club",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-308254",
+          "scorerName": "Aitor Paredes",
+          "teamId": "athletic-club",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-133768",
+          "scorerName": "Yuri Berchiche",
+          "teamId": "athletic-club",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882833": {
+      "kickoffUtc": "2026-10-25T15:15:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401882829": {
+      "kickoffUtc": "2026-10-25T17:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-341367",
+          "scorerName": "Orri Óskarsson",
+          "teamId": "real-sociedad",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-409383",
+          "scorerName": "Nacho Pérez",
+          "teamId": "levante",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297371",
+          "scorerName": "Beñat Turrientes",
+          "teamId": "real-sociedad",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882832": {
+      "kickoffUtc": "2026-10-25T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-231388",
+          "scorerName": "Kylian Mbappé",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231050",
+          "scorerName": "Raphinha",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231388",
+          "scorerName": "Kylian Mbappé",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882828": {
+      "kickoffUtc": "2026-10-26T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-365821",
+          "scorerName": "Isaac Romero",
+          "teamId": "sevilla",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-288900",
+          "scorerName": "Felix Correia",
+          "teamId": "sevilla",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882817": {
+      "kickoffUtc": "2026-10-30T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-133259",
+          "scorerName": "Leandro Cabrera",
+          "teamId": "espanyol",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882820": {
+      "kickoffUtc": "2026-10-31T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-166396",
+          "scorerName": "Alejandro Grimaldo",
+          "teamId": "atletico-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-323838",
+          "scorerName": "Giuliano Simeone",
+          "teamId": "atletico-madrid",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882818": {
+      "kickoffUtc": "2026-10-31T15:15:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-260740",
+          "scorerName": "Jorge de Frutos",
+          "teamId": "rayo-vallecano",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-260740",
+          "scorerName": "Jorge de Frutos",
+          "teamId": "rayo-vallecano",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-203711",
+          "scorerName": "Unai López",
+          "teamId": "rayo-vallecano",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882825": {
+      "kickoffUtc": "2026-10-31T17:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-145078",
+          "scorerName": "Marc Bartra",
+          "teamId": "real-betis",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-227714",
+          "scorerName": "Pablo Fornals",
+          "teamId": "real-betis",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-373542",
+          "scorerName": "Adrián Niño",
+          "teamId": "malaga",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882822": {
+      "kickoffUtc": "2026-10-31T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-231050",
+          "scorerName": "Raphinha",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-354334",
+          "scorerName": "Fermín López",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231050",
+          "scorerName": "Raphinha",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-362150",
+          "scorerName": "Lamine Yamal",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-362150",
+          "scorerName": "Lamine Yamal",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-268782",
+          "scorerName": "Anthony Gordon",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-198832",
+          "scorerName": "Mariano Díaz",
+          "teamId": "alaves",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882821": {
+      "kickoffUtc": "2026-11-01T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-334163",
+          "scorerName": "Enrique Salas",
+          "teamId": "sevilla",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-218122",
+          "scorerName": "Enes Ünal",
+          "teamId": "getafe",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-284854",
+          "scorerName": "Martín Satriano",
+          "teamId": "getafe",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-228424",
+          "scorerName": "Orel Mangala",
+          "teamId": "getafe",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882819": {
+      "kickoffUtc": "2026-11-01T15:15:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-231388",
+          "scorerName": "Kylian Mbappé",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291281",
+          "scorerName": "Jude Bellingham",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-402479",
+          "scorerName": "Yan Diomande",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882823": {
+      "kickoffUtc": "2026-11-01T17:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-211770",
+          "scorerName": "Umar Sadiq",
+          "teamId": "valencia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882826": {
+      "kickoffUtc": "2026-11-01T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-214412",
+          "scorerName": "Iñaki Williams",
+          "teamId": "athletic-club",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-306263",
+          "scorerName": "Luka Sucic",
+          "teamId": "real-sociedad",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-209579",
+          "scorerName": "Álex Berenguer",
+          "teamId": "athletic-club",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882824": {
+      "kickoffUtc": "2026-11-02T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-207288",
+          "scorerName": "Ante Budimir",
+          "teamId": "osasuna",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297353",
+          "scorerName": "Mario Soriano Carreno",
+          "teamId": "deportivo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-414299",
+          "scorerName": "Bil Nsongo",
+          "teamId": "deportivo",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882809": {
+      "kickoffUtc": "2026-11-06T20:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401882812": {
+      "kickoffUtc": "2026-11-07T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-324098",
+          "scorerName": "Carlos Dotor",
+          "teamId": "malaga",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-417258",
+          "scorerName": "Iker Luque",
+          "teamId": "racing-santander",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-390389",
+          "scorerName": "Yassir Zabiri",
+          "teamId": "racing-santander",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882813": {
+      "kickoffUtc": "2026-11-07T15:15:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401882811": {
+      "kickoffUtc": "2026-11-07T17:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-312146",
+          "scorerName": "Nico Williams",
+          "teamId": "athletic-club",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-264175",
+          "scorerName": "Alejandro Catena",
+          "teamId": "osasuna",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882808": {
+      "kickoffUtc": "2026-11-07T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-235818",
+          "scorerName": "Federico Valverde",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-310452",
+          "scorerName": "Arda Güler",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231388",
+          "scorerName": "Kylian Mbappé",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882814": {
+      "kickoffUtc": "2026-11-08T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-70224",
+          "scorerName": "Rodrigo Riquelme",
+          "teamId": "real-betis",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-145078",
+          "scorerName": "Marc Bartra",
+          "teamId": "real-betis",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882810": {
+      "kickoffUtc": "2026-11-08T15:15:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-341367",
+          "scorerName": "Orri Óskarsson",
+          "teamId": "real-sociedad",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882807": {
+      "kickoffUtc": "2026-11-08T17:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-284769",
+          "scorerName": "Tajon Buchanan",
+          "teamId": "villarreal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-271904",
+          "scorerName": "Carlos Romero",
+          "teamId": "villarreal",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882815": {
+      "kickoffUtc": "2026-11-08T17:30:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401882816": {
+      "kickoffUtc": "2026-11-08T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-323838",
+          "scorerName": "Giuliano Simeone",
+          "teamId": "atletico-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-354334",
+          "scorerName": "Fermín López",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-354334",
+          "scorerName": "Fermín López",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882805": {
+      "kickoffUtc": "2026-11-20T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-318773",
+          "scorerName": "Roberto Fernández",
+          "teamId": "espanyol",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882806": {
+      "kickoffUtc": "2026-11-21T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-374621",
+          "scorerName": "Ángel Pérez",
+          "teamId": "alaves",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-262491",
+          "scorerName": "Nahuel Tenaglia",
+          "teamId": "deportivo",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-207236",
+          "scorerName": "Lucas Boyé",
+          "teamId": "alaves",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-163068",
+          "scorerName": "Denis Suárez",
+          "teamId": "alaves",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882799": {
+      "kickoffUtc": "2026-11-21T15:15:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-300927",
+          "scorerName": "Copete",
+          "teamId": "valencia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882797": {
+      "kickoffUtc": "2026-11-21T17:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-281558",
+          "scorerName": "Antony",
+          "teamId": "real-betis",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-334163",
+          "scorerName": "Enrique Salas",
+          "teamId": "sevilla",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882798": {
+      "kickoffUtc": "2026-11-21T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-138448",
+          "scorerName": "Pablo Durán",
+          "teamId": "celta-vigo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291281",
+          "scorerName": "Jude Bellingham",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-380286",
+          "scorerName": "Carlos Espí",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882804": {
+      "kickoffUtc": "2026-11-22T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-284769",
+          "scorerName": "Tajon Buchanan",
+          "teamId": "villarreal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-294039",
+          "scorerName": "Tani Oluwaseyi",
+          "teamId": "villarreal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-312015",
+          "scorerName": "Gerard Martín",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-354334",
+          "scorerName": "Fermín López",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-368878",
+          "scorerName": "Pau Navarro",
+          "teamId": "fc-barcelona",
+          "ownGoal": true
+        }
+      ]
+    },
+    "espn-401882800": {
+      "kickoffUtc": "2026-11-22T15:15:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-390389",
+          "scorerName": "Yassir Zabiri",
+          "teamId": "racing-santander",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-390389",
+          "scorerName": "Yassir Zabiri",
+          "teamId": "racing-santander",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-229018",
+          "scorerName": "Mikel Oyarzabal",
+          "teamId": "real-sociedad",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-213141",
+          "scorerName": "Gonçalo Guedes",
+          "teamId": "real-sociedad",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-125383",
+          "scorerName": "Sergio Canales",
+          "teamId": "racing-santander",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882801": {
+      "kickoffUtc": "2026-11-22T17:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-207288",
+          "scorerName": "Ante Budimir",
+          "teamId": "osasuna",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882803": {
+      "kickoffUtc": "2026-11-22T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-297373",
+          "scorerName": "Álex Baena",
+          "teamId": "atletico-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-290802",
+          "scorerName": "Johnny Cardoso",
+          "teamId": "atletico-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-166396",
+          "scorerName": "Alejandro Grimaldo",
+          "teamId": "atletico-madrid",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882802": {
+      "kickoffUtc": "2026-11-23T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-323286",
+          "scorerName": "Roy Revivo",
+          "teamId": "elche",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-362752",
+          "scorerName": "Dani Requena",
+          "teamId": "levante",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882791": {
+      "kickoffUtc": "2026-11-27T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-311054",
+          "scorerName": "Iván Romero",
+          "teamId": "levante",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-399278",
+          "scorerName": "Pablo García",
+          "teamId": "racing-santander",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-390389",
+          "scorerName": "Yassir Zabiri",
+          "teamId": "racing-santander",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-399278",
+          "scorerName": "Pablo García",
+          "teamId": "racing-santander",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882796": {
+      "kickoffUtc": "2026-11-28T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-260740",
+          "scorerName": "Jorge de Frutos",
+          "teamId": "rayo-vallecano",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882790": {
+      "kickoffUtc": "2026-11-28T15:15:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-291616",
+          "scorerName": "Oihan Sancet",
+          "teamId": "athletic-club",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-209579",
+          "scorerName": "Álex Berenguer",
+          "teamId": "athletic-club",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-274971",
+          "scorerName": "Jens Cajuste",
+          "teamId": "malaga",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-312146",
+          "scorerName": "Nico Williams",
+          "teamId": "athletic-club",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-362572",
+          "scorerName": "Hugo Rincón",
+          "teamId": "athletic-club",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-373542",
+          "scorerName": "Adrián Niño",
+          "teamId": "malaga",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-373542",
+          "scorerName": "Adrián Niño",
+          "teamId": "malaga",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882793": {
+      "kickoffUtc": "2026-11-28T17:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-166396",
+          "scorerName": "Alejandro Grimaldo",
+          "teamId": "atletico-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-274197",
+          "scorerName": "Lee Kang-In",
+          "teamId": "atletico-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-340677",
+          "scorerName": "Martim Neto",
+          "teamId": "elche",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-277206",
+          "scorerName": "Julián Álvarez",
+          "teamId": "atletico-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-371608",
+          "scorerName": "Buba Sangaré",
+          "teamId": "elche",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882789": {
+      "kickoffUtc": "2026-11-28T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-181757",
+          "scorerName": "Toni Martínez",
+          "teamId": "alaves",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-374621",
+          "scorerName": "Ángel Pérez",
+          "teamId": "alaves",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231388",
+          "scorerName": "Kylian Mbappé",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882787": {
+      "kickoffUtc": "2026-11-29T13:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Rubén García",
+          "assistName": "Raúl Moro",
+          "teamId": "osasuna",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Hugo Duro",
+          "assistName": "David Otorbi",
+          "teamId": "valencia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882794": {
+      "kickoffUtc": "2026-11-29T15:15:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Lamine Yamal",
+          "assistName": "Pedri",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Pierre-Emerick Aubameyang",
+          "teamId": "deportivo",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Dani Olmo",
+          "assistName": "Anthony Gordon",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Raphinha",
+          "assistName": "Lamine Yamal",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Raphinha",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Raphinha",
+          "assistName": "Lamine Yamal",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882795": {
+      "kickoffUtc": "2026-11-29T17:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Georges Mikautadze",
+          "teamId": "villarreal",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Ferran Jutglà",
+          "assistName": "Williot Swedberg",
+          "teamId": "celta-vigo",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Georges Mikautadze",
+          "assistName": "Santi Comesaña",
+          "teamId": "villarreal",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882788": {
+      "kickoffUtc": "2026-11-29T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Felix Correia",
+          "teamId": "sevilla",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Rubén Vargas",
+          "assistName": "Juan Iglesias",
+          "teamId": "sevilla",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Luka Sucic",
+          "assistName": "Mikel Oyarzabal",
+          "teamId": "real-sociedad",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Youssouf Fofana",
+          "assistName": "Lucien Agoumé",
+          "teamId": "sevilla",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Daniel Díaz",
+          "assistName": "Mikel Oyarzabal",
+          "teamId": "real-sociedad",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Isaac Romero",
+          "assistName": "Peque",
+          "teamId": "sevilla",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882792": {
+      "kickoffUtc": "2026-11-30T20:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401882698": {
+      "kickoffUtc": "2026-12-02T18:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Eduardo Camavinga",
+          "assistName": "Yan Diomande",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Antonio Rüdiger",
+          "assistName": "Arda Güler",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Arda Güler",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Vinícius Júnior",
+          "assistName": "Arda Güler",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882700": {
+      "kickoffUtc": "2026-12-02T20:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Raphinha",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Lamine Yamal",
+          "assistName": "Dani Olmo",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Jonathan David",
+          "assistName": "Julián Álvarez",
+          "teamId": "atletico-madrid",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882786": {
+      "kickoffUtc": "2026-12-04T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Lucas Boyé",
+          "teamId": "alaves",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Clemens Riedel",
+          "assistName": "Pere Milla",
+          "teamId": "espanyol",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Roberto Fernández",
+          "assistName": "Javi Hernandez",
+          "teamId": "espanyol",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Toni Martínez",
+          "teamId": "alaves",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882780": {
+      "kickoffUtc": "2026-12-05T13:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Sergio Canales",
+          "assistName": "Iker Luque",
+          "teamId": "racing-santander",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Giacomo Quagliata",
+          "assistName": "Marc Casadó",
+          "teamId": "deportivo",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Pierre-Emerick Aubameyang",
+          "teamId": "deportivo",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882779": {
+      "kickoffUtc": "2026-12-05T15:15:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Jorge de Frutos",
+          "assistName": "Andrei Ratiu",
+          "teamId": "rayo-vallecano",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Álvaro García",
+          "teamId": "rayo-vallecano",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Etta Eyong",
+          "assistName": "Adrián de la Fuente",
+          "teamId": "levante",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882777": {
+      "kickoffUtc": "2026-12-05T17:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Carlos Romero",
+          "teamId": "villarreal",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Georges Mikautadze",
+          "assistName": "Alberto Moleiro",
+          "teamId": "villarreal",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Luka Sucic",
+          "assistName": "Mikel Oyarzabal",
+          "teamId": "real-sociedad",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Ayoze Pérez",
+          "assistName": "Pape Gueye",
+          "teamId": "villarreal",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882783": {
+      "kickoffUtc": "2026-12-05T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Gavi",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Anthony Gordon",
+          "assistName": "João Cancelo",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Raphinha",
+          "assistName": "Fermín López",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Raphinha",
+          "assistName": "Karim Adeyemi",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Williot Swedberg",
+          "teamId": "celta-vigo",
+          "ownGoal": false
+        }
+      ]
+    }
+  }
+}

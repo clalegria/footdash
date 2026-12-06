@@ -1,0 +1,3237 @@
+{
+  "season": "2026-27",
+  "matches": {
+    "espn-401879301": {
+      "kickoffUtc": "2026-08-21T19:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-231182",
+          "scorerName": "Kai Havertz",
+          "assistId": "espn-298329",
+          "assistName": "Riccardo Calafiori",
+          "teamId": "arsenal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-280555",
+          "scorerName": "Bukayo Saka",
+          "teamId": "arsenal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-203669",
+          "scorerName": "Martin Ødegaard",
+          "assistId": "espn-241077",
+          "assistName": "Ben White",
+          "teamId": "arsenal",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879322": {
+      "kickoffUtc": "2026-08-22T11:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-178051",
+          "scorerName": "Semi Ajayi",
+          "teamId": "hull-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-356212",
+          "scorerName": "Nobel Mendy",
+          "assistId": "espn-249851",
+          "assistName": "Regan Slater",
+          "teamId": "hull-city",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879298": {
+      "kickoffUtc": "2026-08-22T14:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-304802",
+          "scorerName": "Anton Stach",
+          "teamId": "leeds-united",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879299": {
+      "kickoffUtc": "2026-08-22T14:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-322654",
+          "scorerName": "Emersonn",
+          "assistId": "espn-20975",
+          "assistName": "Julio Enciso",
+          "teamId": "ipswich-town",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-318090",
+          "scorerName": "Nilson Angulo",
+          "teamId": "sunderland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-269343",
+          "scorerName": "Jack Clarke",
+          "assistId": "espn-222300",
+          "assistName": "Sasa Lukic",
+          "teamId": "ipswich-town",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879300": {
+      "kickoffUtc": "2026-08-22T14:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-252389",
+          "scorerName": "Kiernan Dewsbury-Hall",
+          "assistId": "espn-378458",
+          "assistName": "Harrison Armstrong",
+          "teamId": "everton",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-301166",
+          "scorerName": "Thierno Barry",
+          "assistId": "espn-268641",
+          "assistName": "Iliman Ndiaye",
+          "teamId": "everton",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879321": {
+      "kickoffUtc": "2026-08-22T16:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-284490",
+          "scorerName": "Keane Lewis-Potter",
+          "assistId": "espn-228547",
+          "assistName": "Mamadou Sangare",
+          "teamId": "brentford",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-225564",
+          "scorerName": "Vitaly Janelt",
+          "teamId": "brentford",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-356640",
+          "scorerName": "Michael Kayode",
+          "teamId": "brentford",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879297": {
+      "kickoffUtc": "2026-08-23T13:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-204679",
+          "scorerName": "Victor Lindelöf",
+          "teamId": "brighton-hove-albion",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-301327",
+          "scorerName": "Maxim De Cuyper",
+          "assistId": "espn-278061",
+          "assistName": "Georginio Rutter",
+          "teamId": "brighton-hove-albion",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-328011",
+          "scorerName": "Jack Hinshelwood",
+          "assistId": "espn-192278",
+          "assistName": "Diego Gómez",
+          "teamId": "brighton-hove-albion",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-328011",
+          "scorerName": "Jack Hinshelwood",
+          "teamId": "brighton-hove-albion",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879320": {
+      "kickoffUtc": "2026-08-23T13:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-243364",
+          "scorerName": "Marcus Tavernier",
+          "assistId": "espn-102368",
+          "assistName": "Evanilson",
+          "teamId": "afc-bournemouth",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-265907",
+          "scorerName": "Marc Guéhi",
+          "assistId": "espn-298008",
+          "assistName": "Rayan Cherki",
+          "teamId": "manchester-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-299910",
+          "scorerName": "Josko Gvardiol",
+          "assistId": "espn-298008",
+          "assistName": "Rayan Cherki",
+          "teamId": "manchester-city",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879319": {
+      "kickoffUtc": "2026-08-23T15:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-296622",
+          "scorerName": "Anthony Elanga",
+          "assistId": "espn-319431",
+          "assistName": "William Osula",
+          "teamId": "newcastle-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-249524",
+          "scorerName": "Cody Gakpo",
+          "assistId": "espn-274632",
+          "assistName": "Ryan Gravenberch",
+          "teamId": "liverpool",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259517",
+          "scorerName": "Joe Willock",
+          "assistId": "espn-224077",
+          "assistName": "Yoane Wissa",
+          "teamId": "newcastle-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-257206",
+          "scorerName": "Dominik Szoboszlai",
+          "teamId": "liverpool",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879318": {
+      "kickoffUtc": "2026-08-24T19:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-284960",
+          "scorerName": "João Pedro",
+          "assistId": "espn-296395",
+          "assistName": "Cole Palmer",
+          "teamId": "chelsea",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-409541",
+          "scorerName": "Josh King",
+          "assistId": "espn-197163",
+          "assistName": "Timothy Castagne",
+          "teamId": "fulham",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-265653",
+          "scorerName": "Morgan Rogers",
+          "assistId": "espn-265918",
+          "assistName": "Maxence Lacroix",
+          "teamId": "chelsea",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-296395",
+          "scorerName": "Cole Palmer",
+          "assistId": "espn-284960",
+          "assistName": "João Pedro",
+          "teamId": "chelsea",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-87297",
+          "scorerName": "Gonzalo García",
+          "teamId": "fulham",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879294": {
+      "kickoffUtc": "2026-08-28T19:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-253989",
+          "scorerName": "Erling Haaland",
+          "assistId": "espn-273292",
+          "assistName": "Antoine Semenyo",
+          "teamId": "manchester-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-298008",
+          "scorerName": "Rayan Cherki",
+          "assistId": "espn-250787",
+          "assistName": "Phil Foden",
+          "teamId": "manchester-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-217092",
+          "scorerName": "Gianluigi Donnarumma",
+          "teamId": "crystal-palace",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-298008",
+          "scorerName": "Rayan Cherki",
+          "assistId": "espn-299910",
+          "assistName": "Josko Gvardiol",
+          "teamId": "manchester-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-253989",
+          "scorerName": "Erling Haaland",
+          "assistId": "espn-250787",
+          "assistName": "Phil Foden",
+          "teamId": "manchester-city",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879314": {
+      "kickoffUtc": "2026-08-29T11:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-275842",
+          "scorerName": "Dan Ndoye",
+          "assistId": "espn-243396",
+          "assistName": "Morgan Gibbs-White",
+          "teamId": "nottingham-forest",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-235662",
+          "scorerName": "Alexander Isak",
+          "assistId": "espn-249524",
+          "assistName": "Cody Gakpo",
+          "teamId": "liverpool",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-243396",
+          "scorerName": "Morgan Gibbs-White",
+          "teamId": "nottingham-forest",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-397545",
+          "scorerName": "Víctor Muñoz",
+          "assistId": "espn-303748",
+          "assistName": "Florian Wirtz",
+          "teamId": "liverpool",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879296": {
+      "kickoffUtc": "2026-08-29T14:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-314790",
+          "scorerName": "Alex Scott",
+          "assistId": "espn-102368",
+          "assistName": "Evanilson",
+          "teamId": "afc-bournemouth",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-155226",
+          "scorerName": "James Tarkowski",
+          "teamId": "everton",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879316": {
+      "kickoffUtc": "2026-08-29T14:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-271879",
+          "scorerName": "Liam Millar",
+          "assistId": "espn-320417",
+          "assistName": "Mohamed Belloumi",
+          "teamId": "hull-city",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879312": {
+      "kickoffUtc": "2026-08-29T16:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-296622",
+          "scorerName": "Anthony Elanga",
+          "assistId": "espn-308979",
+          "assistName": "Amar Dedic",
+          "teamId": "newcastle-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-224077",
+          "scorerName": "Yoane Wissa",
+          "assistId": "espn-298349",
+          "assistName": "Nick Woltemade",
+          "teamId": "newcastle-united",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879313": {
+      "kickoffUtc": "2026-08-30T13:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-265915",
+          "scorerName": "Wilson Isidor",
+          "assistId": "espn-324991",
+          "assistName": "Habib Diarra",
+          "teamId": "sunderland",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879315": {
+      "kickoffUtc": "2026-08-30T13:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-310958",
+          "scorerName": "Kevin Schade",
+          "assistId": "espn-284490",
+          "assistName": "Keane Lewis-Potter",
+          "teamId": "brentford",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-197717",
+          "scorerName": "Dominic Calvert-Lewin",
+          "assistId": "espn-258956",
+          "assistName": "Lukas Nmecha",
+          "teamId": "leeds-united",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879317": {
+      "kickoffUtc": "2026-08-30T13:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-308217",
+          "scorerName": "Romeo Lavia",
+          "teamId": "chelsea",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-256115",
+          "scorerName": "Pedro Neto",
+          "assistId": "espn-265653",
+          "assistName": "Morgan Rogers",
+          "teamId": "chelsea",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-284960",
+          "scorerName": "João Pedro",
+          "assistId": "espn-353951",
+          "assistName": "Jorrel Hato",
+          "teamId": "chelsea",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-359097",
+          "scorerName": "Malick Yalcouyé",
+          "teamId": "brighton-hove-albion",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-284960",
+          "scorerName": "João Pedro",
+          "teamId": "brighton-hove-albion",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-296395",
+          "scorerName": "Cole Palmer",
+          "assistId": "espn-284960",
+          "assistName": "João Pedro",
+          "teamId": "chelsea",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-132659",
+          "scorerName": "Pascal Gross",
+          "teamId": "brighton-hove-albion",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879293": {
+      "kickoffUtc": "2026-08-30T15:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-283086",
+          "scorerName": "Leif Davis",
+          "assistId": "espn-318680",
+          "assistName": "Fatawu Issahaku",
+          "teamId": "ipswich-town",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-124091",
+          "scorerName": "Bruno Fernandes",
+          "assistId": "espn-259902",
+          "assistName": "Matheus Cunha",
+          "teamId": "manchester-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291174",
+          "scorerName": "Jacob Greaves",
+          "teamId": "manchester-united",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-124091",
+          "scorerName": "Bruno Fernandes",
+          "teamId": "manchester-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-124091",
+          "scorerName": "Bruno Fernandes",
+          "teamId": "manchester-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-271170",
+          "scorerName": "Bryan Mbeumo",
+          "assistId": "espn-124091",
+          "assistName": "Bruno Fernandes",
+          "teamId": "manchester-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-181092",
+          "scorerName": "Chuba Akpom",
+          "assistId": "espn-20975",
+          "assistName": "Julio Enciso",
+          "teamId": "ipswich-town",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879295": {
+      "kickoffUtc": "2026-08-31T19:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-280555",
+          "scorerName": "Bukayo Saka",
+          "assistId": "espn-298329",
+          "assistName": "Riccardo Calafiori",
+          "teamId": "arsenal",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879288": {
+      "kickoffUtc": "2026-09-04T19:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-235662",
+          "scorerName": "Alexander Isak",
+          "assistId": "espn-249524",
+          "assistName": "Cody Gakpo",
+          "teamId": "liverpool",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-235662",
+          "scorerName": "Alexander Isak",
+          "assistId": "espn-249524",
+          "assistName": "Cody Gakpo",
+          "teamId": "liverpool",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879286": {
+      "kickoffUtc": "2026-09-05T11:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-243364",
+          "scorerName": "Marcus Tavernier",
+          "teamId": "afc-bournemouth",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-303444",
+          "scorerName": "Malick Thiaw",
+          "teamId": "afc-bournemouth",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-243386",
+          "scorerName": "Harvey Barnes",
+          "assistId": "espn-106139",
+          "assistName": "Lewis Hall",
+          "teamId": "newcastle-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-286090",
+          "scorerName": "Jacob Ramsey",
+          "teamId": "newcastle-united",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878780": {
+      "kickoffUtc": "2026-09-05T14:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401879287": {
+      "kickoffUtc": "2026-09-05T14:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-253989",
+          "scorerName": "Erling Haaland",
+          "assistId": "espn-273292",
+          "assistName": "Antoine Semenyo",
+          "teamId": "manchester-city",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879289": {
+      "kickoffUtc": "2026-09-05T14:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-409541",
+          "scorerName": "Josh King",
+          "teamId": "fulham",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-300853",
+          "scorerName": "Tyrick Mitchell",
+          "assistId": "espn-259486",
+          "assistName": "Eddie Nketiah",
+          "teamId": "crystal-palace",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-12172",
+          "scorerName": "César Palacios",
+          "teamId": "fulham",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-300853",
+          "scorerName": "Tyrick Mitchell",
+          "teamId": "crystal-palace",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-225426",
+          "scorerName": "Ben Chilwell",
+          "assistId": "espn-219362",
+          "assistName": "Daichi Kamada",
+          "teamId": "crystal-palace",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879290": {
+      "kickoffUtc": "2026-09-05T14:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-243408",
+          "scorerName": "Jayden Bogle",
+          "assistId": "espn-253173",
+          "assistName": "Ao Tanaka",
+          "teamId": "leeds-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-364962",
+          "scorerName": "Luka Vuskovic",
+          "assistId": "espn-301327",
+          "assistName": "Maxim De Cuyper",
+          "teamId": "brighton-hove-albion",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879311": {
+      "kickoffUtc": "2026-09-05T14:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-225564",
+          "scorerName": "Vitaly Janelt",
+          "teamId": "brentford",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-288340",
+          "scorerName": "Enzo Le Fée",
+          "teamId": "sunderland",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878781": {
+      "kickoffUtc": "2026-09-05T16:30:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401879291": {
+      "kickoffUtc": "2026-09-06T13:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-271170",
+          "scorerName": "Bryan Mbeumo",
+          "assistId": "espn-328466",
+          "assistName": "Kobbie Mainoo",
+          "teamId": "manchester-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-368864",
+          "scorerName": "Tyrique George",
+          "assistId": "espn-282978",
+          "assistName": "Hayden Hackney",
+          "teamId": "everton",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-289155",
+          "scorerName": "Benjamin Sesko",
+          "assistId": "espn-167127",
+          "assistName": "Luke Shaw",
+          "teamId": "manchester-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-214402",
+          "scorerName": "Ainsley Maitland-Niles",
+          "teamId": "everton",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879292": {
+      "kickoffUtc": "2026-09-06T15:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-265653",
+          "scorerName": "Morgan Rogers",
+          "assistId": "espn-353951",
+          "assistName": "Jorrel Hato",
+          "teamId": "chelsea",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231182",
+          "scorerName": "Kai Havertz",
+          "assistId": "espn-238262",
+          "assistName": "Declan Rice",
+          "teamId": "arsenal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-203669",
+          "scorerName": "Martin Ødegaard",
+          "assistId": "espn-303793",
+          "assistName": "Christos Tzolis",
+          "teamId": "arsenal",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879279": {
+      "kickoffUtc": "2026-09-12T14:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401879281": {
+      "kickoffUtc": "2026-09-12T14:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-332648",
+          "scorerName": "Anan Khalaili",
+          "assistId": "espn-219362",
+          "assistName": "Daichi Kamada",
+          "teamId": "crystal-palace",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-322654",
+          "scorerName": "Emersonn",
+          "assistId": "espn-283086",
+          "assistName": "Leif Davis",
+          "teamId": "ipswich-town",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-283086",
+          "scorerName": "Leif Davis",
+          "assistId": "espn-322654",
+          "assistName": "Emersonn",
+          "teamId": "ipswich-town",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-252747",
+          "scorerName": "Jørgen Strand Larsen",
+          "assistId": "espn-219362",
+          "assistName": "Daichi Kamada",
+          "teamId": "crystal-palace",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-261598",
+          "scorerName": "Zian Flemming",
+          "teamId": "ipswich-town",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879283": {
+      "kickoffUtc": "2026-09-12T14:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-265653",
+          "scorerName": "Morgan Rogers",
+          "assistId": "espn-284960",
+          "assistName": "João Pedro",
+          "teamId": "chelsea",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-320417",
+          "scorerName": "Mohamed Belloumi",
+          "assistId": "espn-243576",
+          "assistName": "Ryan Giles",
+          "teamId": "hull-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-320417",
+          "scorerName": "Mohamed Belloumi",
+          "assistId": "espn-193010",
+          "assistName": "Oliver McBurnie",
+          "teamId": "hull-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-284960",
+          "scorerName": "João Pedro",
+          "assistId": "espn-296395",
+          "assistName": "Cole Palmer",
+          "teamId": "chelsea",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879284": {
+      "kickoffUtc": "2026-09-12T14:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-307114",
+          "scorerName": "Liam Delap",
+          "assistId": "espn-338894",
+          "assistName": "Murillo",
+          "teamId": "nottingham-forest",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-382839",
+          "scorerName": "Alysson",
+          "assistId": "espn-162843",
+          "assistName": "John McGinn",
+          "teamId": "aston-villa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-287869",
+          "scorerName": "Igor Jesus",
+          "assistId": "espn-243396",
+          "assistName": "Morgan Gibbs-White",
+          "teamId": "nottingham-forest",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879285": {
+      "kickoffUtc": "2026-09-12T14:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-310958",
+          "scorerName": "Kevin Schade",
+          "assistId": "espn-342029",
+          "assistName": "Yehor Yarmoliuk",
+          "teamId": "brentford",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-245916",
+          "scorerName": "Justin Kluivert",
+          "teamId": "afc-bournemouth",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-243364",
+          "scorerName": "Marcus Tavernier",
+          "assistId": "espn-102368",
+          "assistName": "Evanilson",
+          "teamId": "afc-bournemouth",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-310958",
+          "scorerName": "Kevin Schade",
+          "teamId": "brentford",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879277": {
+      "kickoffUtc": "2026-09-12T16:30:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401878779": {
+      "kickoffUtc": "2026-09-12T19:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-218522",
+          "scorerName": "Bruno Guimarães",
+          "assistId": "espn-238262",
+          "assistName": "Declan Rice",
+          "teamId": "arsenal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-280555",
+          "scorerName": "Bukayo Saka",
+          "teamId": "arsenal",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879282": {
+      "kickoffUtc": "2026-09-13T13:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-387655",
+          "scorerName": "Charalambos Kostoulas",
+          "assistId": "espn-132659",
+          "assistName": "Pascal Gross",
+          "teamId": "brighton-hove-albion",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-359097",
+          "scorerName": "Malick Yalcouyé",
+          "assistId": "espn-301327",
+          "assistName": "Maxim De Cuyper",
+          "teamId": "brighton-hove-albion",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-132659",
+          "scorerName": "Pascal Gross",
+          "teamId": "brighton-hove-albion",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-147106",
+          "scorerName": "Lewis Dunk",
+          "assistId": "espn-387489",
+          "assistName": "Chema Andrés",
+          "teamId": "brighton-hove-albion",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-304242",
+          "scorerName": "Yasin Ayari",
+          "assistId": "espn-132659",
+          "assistName": "Pascal Gross",
+          "teamId": "brighton-hove-albion",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879278": {
+      "kickoffUtc": "2026-09-13T15:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-253989",
+          "scorerName": "Erling Haaland",
+          "teamId": "manchester-city",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879280": {
+      "kickoffUtc": "2026-09-14T19:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-349078",
+          "scorerName": "Lewis Miley",
+          "teamId": "leeds-united",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-243408",
+          "scorerName": "Jayden Bogle",
+          "assistId": "espn-197717",
+          "assistName": "Dominic Calvert-Lewin",
+          "teamId": "leeds-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-197717",
+          "scorerName": "Dominic Calvert-Lewin",
+          "assistId": "espn-318390",
+          "assistName": "Tarik Muharemovic",
+          "teamId": "leeds-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-270641",
+          "scorerName": "Noah Okafor",
+          "teamId": "leeds-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-359108",
+          "scorerName": "Bazoumana Touré",
+          "teamId": "newcastle-united",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879275": {
+      "kickoffUtc": "2026-09-18T19:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-307657",
+          "scorerName": "Jaidon Anthony",
+          "assistId": "espn-376683",
+          "assistName": "Jannik Schuster",
+          "teamId": "brentford",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-301894",
+          "scorerName": "Igor Thiago",
+          "teamId": "brentford",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231049",
+          "scorerName": "Fábio Carvalho",
+          "teamId": "brentford",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879269": {
+      "kickoffUtc": "2026-09-19T11:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-386992",
+          "scorerName": "Johan Manzambi",
+          "assistId": "espn-250936",
+          "assistName": "Boubacar Kamara",
+          "teamId": "aston-villa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-308524",
+          "scorerName": "Nicolas Jackson",
+          "assistId": "espn-386992",
+          "assistName": "Johan Manzambi",
+          "teamId": "aston-villa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-214375",
+          "scorerName": "Emiliano Buendía",
+          "assistId": "espn-162843",
+          "assistName": "John McGinn",
+          "teamId": "aston-villa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-266696",
+          "scorerName": "Conor Gallagher",
+          "assistId": "espn-266599",
+          "assistName": "Mohammed Kudus",
+          "teamId": "tottenham-hotspur",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-282583",
+          "scorerName": "Jan Paul van Hecke",
+          "assistId": "espn-104943",
+          "assistName": "Andy Robertson",
+          "teamId": "tottenham-hotspur",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878778": {
+      "kickoffUtc": "2026-09-19T14:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-301166",
+          "scorerName": "Thierno Barry",
+          "assistId": "espn-155226",
+          "assistName": "James Tarkowski",
+          "teamId": "everton",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879271": {
+      "kickoffUtc": "2026-09-19T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-259517",
+          "scorerName": "Joe Willock",
+          "teamId": "newcastle-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-106139",
+          "scorerName": "Lewis Hall",
+          "teamId": "newcastle-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-306557",
+          "scorerName": "Mohamed-Ali Cho",
+          "teamId": "hull-city",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879274": {
+      "kickoffUtc": "2026-09-19T14:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-132659",
+          "scorerName": "Pascal Gross",
+          "assistId": "espn-387655",
+          "assistName": "Charalambos Kostoulas",
+          "teamId": "brighton-hove-albion",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-387655",
+          "scorerName": "Charalambos Kostoulas",
+          "assistId": "espn-192278",
+          "assistName": "Diego Gómez",
+          "teamId": "brighton-hove-albion",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-387489",
+          "scorerName": "Chema Andrés",
+          "assistId": "espn-132659",
+          "assistName": "Pascal Gross",
+          "teamId": "brighton-hove-albion",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879270": {
+      "kickoffUtc": "2026-09-19T16:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-206172",
+          "scorerName": "Jay Da Silva",
+          "teamId": "coventry-city",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879272": {
+      "kickoffUtc": "2026-09-20T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-285450",
+          "scorerName": "Enzo Fernández",
+          "teamId": "manchester-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-282229",
+          "scorerName": "Brian Brobbey",
+          "teamId": "sunderland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-298008",
+          "scorerName": "Rayan Cherki",
+          "teamId": "manchester-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-282229",
+          "scorerName": "Brian Brobbey",
+          "teamId": "sunderland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-273292",
+          "scorerName": "Antoine Semenyo",
+          "teamId": "manchester-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-273292",
+          "scorerName": "Antoine Semenyo",
+          "teamId": "manchester-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-282229",
+          "scorerName": "Brian Brobbey",
+          "teamId": "sunderland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-253989",
+          "scorerName": "Erling Haaland",
+          "teamId": "manchester-city",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879273": {
+      "kickoffUtc": "2026-09-20T13:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401879276": {
+      "kickoffUtc": "2026-09-20T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-235662",
+          "scorerName": "Alexander Isak",
+          "teamId": "liverpool",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878777": {
+      "kickoffUtc": "2026-09-20T15:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-233937",
+          "scorerName": "Lisandro Martínez",
+          "teamId": "fulham",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-259902",
+          "scorerName": "Matheus Cunha",
+          "teamId": "manchester-united",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879268": {
+      "kickoffUtc": "2026-10-10T11:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-231863",
+          "scorerName": "James Justin",
+          "teamId": "leeds-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-298329",
+          "scorerName": "Riccardo Calafiori",
+          "teamId": "arsenal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-218522",
+          "scorerName": "Bruno Guimarães",
+          "teamId": "arsenal",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878772": {
+      "kickoffUtc": "2026-10-10T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-301327",
+          "scorerName": "Maxim De Cuyper",
+          "teamId": "brighton-hove-albion",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-306033",
+          "scorerName": "Jaouen Hadjam",
+          "teamId": "brighton-hove-albion",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878775": {
+      "kickoffUtc": "2026-10-10T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-127262",
+          "scorerName": "Jordan Henderson",
+          "teamId": "chelsea",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-265653",
+          "scorerName": "Morgan Rogers",
+          "teamId": "chelsea",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-284960",
+          "scorerName": "João Pedro",
+          "teamId": "chelsea",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-102368",
+          "scorerName": "Evanilson",
+          "teamId": "afc-bournemouth",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-284960",
+          "scorerName": "João Pedro",
+          "teamId": "chelsea",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-127262",
+          "scorerName": "Jordan Henderson",
+          "teamId": "chelsea",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878776": {
+      "kickoffUtc": "2026-10-10T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-342029",
+          "scorerName": "Yehor Yarmoliuk",
+          "teamId": "brentford",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-308524",
+          "scorerName": "Nicolas Jackson",
+          "teamId": "aston-villa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-162843",
+          "scorerName": "John McGinn",
+          "teamId": "aston-villa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-206173",
+          "scorerName": "Kristoffer Ajer",
+          "teamId": "brentford",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879265": {
+      "kickoffUtc": "2026-10-10T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-241328",
+          "scorerName": "Ryan Sessegnon",
+          "teamId": "fulham",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-336794",
+          "scorerName": "Abdoul Ouattara",
+          "teamId": "ipswich-town",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-243440",
+          "scorerName": "Dara O'Shea",
+          "teamId": "ipswich-town",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878773": {
+      "kickoffUtc": "2026-10-10T16:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-271170",
+          "scorerName": "Bryan Mbeumo",
+          "teamId": "manchester-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-194115",
+          "scorerName": "Dominic Solanke",
+          "teamId": "tottenham-hotspur",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878774": {
+      "kickoffUtc": "2026-10-11T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-277531",
+          "scorerName": "Joe Gelhardt",
+          "teamId": "hull-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-252389",
+          "scorerName": "Kiernan Dewsbury-Hall",
+          "teamId": "everton",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-301166",
+          "scorerName": "Thierno Barry",
+          "teamId": "everton",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-320417",
+          "scorerName": "Mohamed Belloumi",
+          "teamId": "hull-city",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879266": {
+      "kickoffUtc": "2026-10-11T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-275842",
+          "scorerName": "Dan Ndoye",
+          "teamId": "nottingham-forest",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-219362",
+          "scorerName": "Daichi Kamada",
+          "teamId": "crystal-palace",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-197399",
+          "scorerName": "Jefferson Lerma",
+          "teamId": "crystal-palace",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297370",
+          "scorerName": "Yéremy Pino",
+          "teamId": "crystal-palace",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879264": {
+      "kickoffUtc": "2026-10-11T15:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-253989",
+          "scorerName": "Erling Haaland",
+          "teamId": "manchester-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-283672",
+          "scorerName": "Jérémy Doku",
+          "teamId": "manchester-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-298008",
+          "scorerName": "Rayan Cherki",
+          "teamId": "manchester-city",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879267": {
+      "kickoffUtc": "2026-10-12T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-286967",
+          "scorerName": "Jack Rudoni",
+          "teamId": "coventry-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-366817",
+          "scorerName": "Sidiki Cherif",
+          "teamId": "coventry-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-274633",
+          "scorerName": "Sven Botman",
+          "teamId": "newcastle-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-282647",
+          "scorerName": "Ellis Simms",
+          "teamId": "coventry-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-374220",
+          "scorerName": "Stephen Mfuni",
+          "teamId": "coventry-city",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878771": {
+      "kickoffUtc": "2026-10-17T11:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-256115",
+          "scorerName": "Pedro Neto",
+          "teamId": "chelsea",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-256115",
+          "scorerName": "Pedro Neto",
+          "teamId": "chelsea",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878770": {
+      "kickoffUtc": "2026-10-17T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-175063",
+          "scorerName": "Alex Iwobi",
+          "teamId": "fulham",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879259": {
+      "kickoffUtc": "2026-10-17T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-250787",
+          "scorerName": "Phil Foden",
+          "teamId": "manchester-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-286347",
+          "scorerName": "Daizen Maeda",
+          "teamId": "ipswich-town",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-253989",
+          "scorerName": "Erling Haaland",
+          "teamId": "manchester-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-253989",
+          "scorerName": "Erling Haaland",
+          "teamId": "manchester-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-261598",
+          "scorerName": "Zian Flemming",
+          "teamId": "ipswich-town",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879262": {
+      "kickoffUtc": "2026-10-17T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-284490",
+          "scorerName": "Keane Lewis-Potter",
+          "teamId": "brentford",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-397545",
+          "scorerName": "Víctor Muñoz",
+          "teamId": "liverpool",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-235662",
+          "scorerName": "Alexander Isak",
+          "teamId": "liverpool",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879258": {
+      "kickoffUtc": "2026-10-17T16:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-386992",
+          "scorerName": "Johan Manzambi",
+          "teamId": "aston-villa",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879260": {
+      "kickoffUtc": "2026-10-18T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-271170",
+          "scorerName": "Bryan Mbeumo",
+          "teamId": "manchester-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-197717",
+          "scorerName": "Dominic Calvert-Lewin",
+          "teamId": "leeds-united",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879261": {
+      "kickoffUtc": "2026-10-18T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-386252",
+          "scorerName": "Jaydee Canvot",
+          "teamId": "brighton-hove-albion",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-192278",
+          "scorerName": "Diego Gómez",
+          "teamId": "brighton-hove-albion",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-304242",
+          "scorerName": "Yasin Ayari",
+          "teamId": "brighton-hove-albion",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-387655",
+          "scorerName": "Charalambos Kostoulas",
+          "teamId": "brighton-hove-albion",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-328011",
+          "scorerName": "Jack Hinshelwood",
+          "teamId": "brighton-hove-albion",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879263": {
+      "kickoffUtc": "2026-10-18T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-243364",
+          "scorerName": "Marcus Tavernier",
+          "teamId": "afc-bournemouth",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-102368",
+          "scorerName": "Evanilson",
+          "teamId": "afc-bournemouth",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878769": {
+      "kickoffUtc": "2026-10-18T15:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-293236",
+          "scorerName": "Noni Madueke",
+          "teamId": "arsenal",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879257": {
+      "kickoffUtc": "2026-10-19T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-194450",
+          "scorerName": "James Maddison",
+          "teamId": "tottenham-hotspur",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-286967",
+          "scorerName": "Jack Rudoni",
+          "teamId": "coventry-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-303745",
+          "scorerName": "Omar Marmoush",
+          "teamId": "tottenham-hotspur",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-6327",
+          "scorerName": "Ben Davies",
+          "teamId": "tottenham-hotspur",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879253": {
+      "kickoffUtc": "2026-10-23T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-291638",
+          "scorerName": "Neco Williams",
+          "teamId": "nottingham-forest",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-20975",
+          "scorerName": "Julio Enciso",
+          "teamId": "ipswich-town",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879256": {
+      "kickoffUtc": "2026-10-24T11:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-308524",
+          "scorerName": "Nicolas Jackson",
+          "teamId": "aston-villa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-253989",
+          "scorerName": "Erling Haaland",
+          "teamId": "manchester-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-308524",
+          "scorerName": "Nicolas Jackson",
+          "teamId": "aston-villa",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878768": {
+      "kickoffUtc": "2026-10-24T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-231859",
+          "scorerName": "Ezri Konsa",
+          "teamId": "arsenal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-236322",
+          "scorerName": "Gabriel Magalhães",
+          "teamId": "arsenal",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879255": {
+      "kickoffUtc": "2026-10-24T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-307111",
+          "scorerName": "Oscar Bobb",
+          "teamId": "fulham",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878767": {
+      "kickoffUtc": "2026-10-24T16:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-332343",
+          "scorerName": "Mike Penders",
+          "teamId": "tottenham-hotspur",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-325042",
+          "scorerName": "Mathys Tel",
+          "teamId": "tottenham-hotspur",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878765": {
+      "kickoffUtc": "2026-10-25T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-132659",
+          "scorerName": "Pascal Gross",
+          "teamId": "liverpool",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-235662",
+          "scorerName": "Alexander Isak",
+          "teamId": "liverpool",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878766": {
+      "kickoffUtc": "2026-10-25T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-193010",
+          "scorerName": "Oliver McBurnie",
+          "teamId": "hull-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-315530",
+          "scorerName": "Dango Ouattara",
+          "teamId": "brentford",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879252": {
+      "kickoffUtc": "2026-10-25T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-357719",
+          "scorerName": "Rayan",
+          "teamId": "afc-bournemouth",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-243364",
+          "scorerName": "Marcus Tavernier",
+          "teamId": "afc-bournemouth",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-102368",
+          "scorerName": "Evanilson",
+          "teamId": "afc-bournemouth",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879254": {
+      "kickoffUtc": "2026-10-25T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-319431",
+          "scorerName": "William Osula",
+          "teamId": "newcastle-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-243386",
+          "scorerName": "Harvey Barnes",
+          "teamId": "newcastle-united",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878764": {
+      "kickoffUtc": "2026-10-25T16:30:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401879248": {
+      "kickoffUtc": "2026-10-31T12:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-265653",
+          "scorerName": "Morgan Rogers",
+          "teamId": "chelsea",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-296395",
+          "scorerName": "Cole Palmer",
+          "teamId": "chelsea",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878763": {
+      "kickoffUtc": "2026-10-31T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-256607",
+          "scorerName": "Florentino",
+          "teamId": "ipswich-town",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-310599",
+          "scorerName": "Tim Iroegbunam",
+          "teamId": "hull-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-193010",
+          "scorerName": "Oliver McBurnie",
+          "teamId": "hull-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-20975",
+          "scorerName": "Julio Enciso",
+          "teamId": "ipswich-town",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879245": {
+      "kickoffUtc": "2026-10-31T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-304242",
+          "scorerName": "Yasin Ayari",
+          "teamId": "brighton-hove-albion",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879247": {
+      "kickoffUtc": "2026-10-31T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-302002",
+          "scorerName": "Tatsuhiro Sakamoto",
+          "teamId": "coventry-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-194686",
+          "scorerName": "Taiwo Awoniyi",
+          "teamId": "coventry-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-286967",
+          "scorerName": "Jack Rudoni",
+          "teamId": "coventry-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-288340",
+          "scorerName": "Enzo Le Fée",
+          "teamId": "sunderland",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879249": {
+      "kickoffUtc": "2026-10-31T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-238990",
+          "scorerName": "Nikola Milenkovic",
+          "teamId": "brentford",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-301894",
+          "scorerName": "Igor Thiago",
+          "teamId": "brentford",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879251": {
+      "kickoffUtc": "2026-10-31T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-102368",
+          "scorerName": "Evanilson",
+          "teamId": "afc-bournemouth",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291613",
+          "scorerName": "Amine Adli",
+          "teamId": "afc-bournemouth",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878761": {
+      "kickoffUtc": "2026-10-31T17:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-328050",
+          "scorerName": "Archie Gray",
+          "teamId": "tottenham-hotspur",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-282583",
+          "scorerName": "Jan Paul van Hecke",
+          "teamId": "tottenham-hotspur",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879250": {
+      "kickoffUtc": "2026-10-31T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-308524",
+          "scorerName": "Nicolas Jackson",
+          "teamId": "aston-villa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-265958",
+          "scorerName": "Zion Suzuki",
+          "teamId": "fulham",
+          "ownGoal": true
+        }
+      ]
+    },
+    "espn-401879246": {
+      "kickoffUtc": "2026-11-01T16:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-231182",
+          "scorerName": "Kai Havertz",
+          "teamId": "arsenal",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878762": {
+      "kickoffUtc": "2026-11-02T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-301166",
+          "scorerName": "Thierno Barry",
+          "teamId": "everton",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879242": {
+      "kickoffUtc": "2026-11-06T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-277383",
+          "scorerName": "Yann Gboho",
+          "teamId": "coventry-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-301166",
+          "scorerName": "Thierno Barry",
+          "teamId": "everton",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-301166",
+          "scorerName": "Thierno Barry",
+          "teamId": "everton",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-252389",
+          "scorerName": "Kiernan Dewsbury-Hall",
+          "teamId": "everton",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878758": {
+      "kickoffUtc": "2026-11-07T12:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-270641",
+          "scorerName": "Noah Okafor",
+          "teamId": "leeds-united",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878760": {
+      "kickoffUtc": "2026-11-07T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-203669",
+          "scorerName": "Martin Ødegaard",
+          "teamId": "arsenal",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879241": {
+      "kickoffUtc": "2026-11-07T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-172836",
+          "scorerName": "Jacob Murphy",
+          "teamId": "newcastle-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-301525",
+          "scorerName": "Rodrigo Muniz",
+          "teamId": "fulham",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878757": {
+      "kickoffUtc": "2026-11-07T17:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-338876",
+          "scorerName": "Jair Cunha",
+          "teamId": "nottingham-forest",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-307114",
+          "scorerName": "Liam Delap",
+          "teamId": "nottingham-forest",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-298008",
+          "scorerName": "Rayan Cherki",
+          "teamId": "manchester-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-307114",
+          "scorerName": "Liam Delap",
+          "teamId": "nottingham-forest",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878759": {
+      "kickoffUtc": "2026-11-08T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-102368",
+          "scorerName": "Evanilson",
+          "teamId": "afc-bournemouth",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-283086",
+          "scorerName": "Leif Davis",
+          "teamId": "afc-bournemouth",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-269343",
+          "scorerName": "Jack Clarke",
+          "teamId": "ipswich-town",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879239": {
+      "kickoffUtc": "2026-11-08T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-288340",
+          "scorerName": "Enzo Le Fée",
+          "teamId": "sunderland",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879243": {
+      "kickoffUtc": "2026-11-08T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-249299",
+          "scorerName": "Alexis Mac Allister",
+          "teamId": "liverpool",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-303748",
+          "scorerName": "Florian Wirtz",
+          "teamId": "liverpool",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-235662",
+          "scorerName": "Alexander Isak",
+          "teamId": "liverpool",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259486",
+          "scorerName": "Eddie Nketiah",
+          "teamId": "crystal-palace",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879244": {
+      "kickoffUtc": "2026-11-08T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-192278",
+          "scorerName": "Diego Gómez",
+          "teamId": "brighton-hove-albion",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-132659",
+          "scorerName": "Pascal Gross",
+          "teamId": "brighton-hove-albion",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879240": {
+      "kickoffUtc": "2026-11-08T16:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-382839",
+          "scorerName": "Alysson",
+          "teamId": "aston-villa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-308524",
+          "scorerName": "Nicolas Jackson",
+          "teamId": "aston-villa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-124091",
+          "scorerName": "Bruno Fernandes",
+          "teamId": "manchester-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-193297",
+          "scorerName": "Youri Tielemans",
+          "teamId": "manchester-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-162843",
+          "scorerName": "John McGinn",
+          "teamId": "aston-villa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-174550",
+          "scorerName": "Leon Goretzka",
+          "teamId": "aston-villa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-276327",
+          "scorerName": "Joshua Zirkzee",
+          "teamId": "manchester-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-366781",
+          "scorerName": "Patrick Dorgu",
+          "teamId": "manchester-united",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879233": {
+      "kickoffUtc": "2026-11-21T12:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-301525",
+          "scorerName": "Rodrigo Muniz",
+          "teamId": "fulham",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-238472",
+          "scorerName": "Elliot Anderson",
+          "teamId": "manchester-city",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878754": {
+      "kickoffUtc": "2026-11-21T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-395939",
+          "scorerName": "Luca Williams-Barnett",
+          "teamId": "tottenham-hotspur",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-194115",
+          "scorerName": "Dominic Solanke",
+          "teamId": "tottenham-hotspur",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878756": {
+      "kickoffUtc": "2026-11-21T15:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401879235": {
+      "kickoffUtc": "2026-11-21T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-194686",
+          "scorerName": "Taiwo Awoniyi",
+          "teamId": "coventry-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297370",
+          "scorerName": "Yéremy Pino",
+          "teamId": "crystal-palace",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-302002",
+          "scorerName": "Tatsuhiro Sakamoto",
+          "teamId": "coventry-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-252747",
+          "scorerName": "Jørgen Strand Larsen",
+          "teamId": "crystal-palace",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-273495",
+          "scorerName": "Dwight McNeil",
+          "teamId": "coventry-city",
+          "ownGoal": true
+        }
+      ]
+    },
+    "espn-401879236": {
+      "kickoffUtc": "2026-11-21T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-304871",
+          "scorerName": "Emmanuel Emegha",
+          "teamId": "chelsea",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-270641",
+          "scorerName": "Noah Okafor",
+          "teamId": "leeds-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-197717",
+          "scorerName": "Dominic Calvert-Lewin",
+          "teamId": "leeds-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-270641",
+          "scorerName": "Noah Okafor",
+          "teamId": "leeds-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259653",
+          "scorerName": "Brenden Aaronson",
+          "teamId": "leeds-united",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879238": {
+      "kickoffUtc": "2026-11-21T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-102368",
+          "scorerName": "Evanilson",
+          "teamId": "afc-bournemouth",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-245916",
+          "scorerName": "Justin Kluivert",
+          "teamId": "afc-bournemouth",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879232": {
+      "kickoffUtc": "2026-11-21T17:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-251400",
+          "scorerName": "Eberechi Eze",
+          "teamId": "arsenal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-243386",
+          "scorerName": "Harvey Barnes",
+          "teamId": "newcastle-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-303444",
+          "scorerName": "Malick Thiaw",
+          "teamId": "newcastle-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-293236",
+          "scorerName": "Noni Madueke",
+          "teamId": "arsenal",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879234": {
+      "kickoffUtc": "2026-11-22T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-193010",
+          "scorerName": "Oliver McBurnie",
+          "teamId": "hull-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-193010",
+          "scorerName": "Oliver McBurnie",
+          "teamId": "hull-city",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878755": {
+      "kickoffUtc": "2026-11-22T16:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-257206",
+          "scorerName": "Dominik Szoboszlai",
+          "teamId": "liverpool",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-303748",
+          "scorerName": "Florian Wirtz",
+          "teamId": "liverpool",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-379588",
+          "scorerName": "Rio Ngumoha",
+          "teamId": "liverpool",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-397545",
+          "scorerName": "Víctor Muñoz",
+          "teamId": "liverpool",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879237": {
+      "kickoffUtc": "2026-11-23T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-284490",
+          "scorerName": "Keane Lewis-Potter",
+          "teamId": "brentford",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-284490",
+          "scorerName": "Keane Lewis-Potter",
+          "teamId": "brentford",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-225564",
+          "scorerName": "Vitaly Janelt",
+          "teamId": "brentford",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231049",
+          "scorerName": "Fábio Carvalho",
+          "teamId": "brentford",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879225": {
+      "kickoffUtc": "2026-11-27T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-287869",
+          "scorerName": "Igor Jesus",
+          "teamId": "nottingham-forest",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-243396",
+          "scorerName": "Morgan Gibbs-White",
+          "teamId": "nottingham-forest",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-304871",
+          "scorerName": "Emmanuel Emegha",
+          "teamId": "chelsea",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-243396",
+          "scorerName": "Morgan Gibbs-White",
+          "teamId": "nottingham-forest",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-304871",
+          "scorerName": "Emmanuel Emegha",
+          "teamId": "chelsea",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879226": {
+      "kickoffUtc": "2026-11-28T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-138924",
+          "scorerName": "Callum Wilson",
+          "teamId": "brentford",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-138924",
+          "scorerName": "Callum Wilson",
+          "teamId": "brentford",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-206173",
+          "scorerName": "Kristoffer Ajer",
+          "teamId": "brentford",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-310958",
+          "scorerName": "Kevin Schade",
+          "teamId": "brentford",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879227": {
+      "kickoffUtc": "2026-11-28T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-197717",
+          "scorerName": "Dominic Calvert-Lewin",
+          "teamId": "leeds-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-251658",
+          "scorerName": "Sean Longstaff",
+          "teamId": "leeds-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-251658",
+          "scorerName": "Sean Longstaff",
+          "teamId": "leeds-united",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878752": {
+      "kickoffUtc": "2026-11-28T17:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-382839",
+          "scorerName": "Alysson",
+          "teamId": "aston-villa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-322654",
+          "scorerName": "Emersonn",
+          "teamId": "ipswich-town",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-301524",
+          "scorerName": "João Gomes",
+          "teamId": "aston-villa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-283086",
+          "scorerName": "Leif Davis",
+          "teamId": "ipswich-town",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879229": {
+      "kickoffUtc": "2026-11-29T12:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Dominik Szoboszlai",
+          "assistName": "Florian Wirtz",
+          "teamId": "liverpool",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Jeremie Frimpong",
+          "teamId": "everton",
+          "ownGoal": true
+        }
+      ]
+    },
+    "espn-401879224": {
+      "kickoffUtc": "2026-11-29T14:05:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "James Maddison",
+          "assistName": "Andy Robertson",
+          "teamId": "tottenham-hotspur",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "James Maddison",
+          "teamId": "tottenham-hotspur",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879228": {
+      "kickoffUtc": "2026-11-29T14:05:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Marcus Tavernier",
+          "assistName": "Evanilson",
+          "teamId": "afc-bournemouth",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Rodrigo Muniz",
+          "teamId": "fulham",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Justin Kluivert",
+          "assistName": "Alex Scott",
+          "teamId": "afc-bournemouth",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879230": {
+      "kickoffUtc": "2026-11-29T14:05:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Oliver McBurnie",
+          "assistName": "Regan Slater",
+          "teamId": "hull-city",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Sorba Thomas",
+          "teamId": "hull-city",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Regan Slater",
+          "assistName": "Oliver McBurnie",
+          "teamId": "hull-city",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Jørgen Strand Larsen",
+          "assistName": "Quinten Timber",
+          "teamId": "crystal-palace",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Adam Wharton",
+          "teamId": "crystal-palace",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879231": {
+      "kickoffUtc": "2026-11-29T14:05:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Harvey Barnes",
+          "teamId": "newcastle-united",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878753": {
+      "kickoffUtc": "2026-11-29T16:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Erling Haaland",
+          "assistName": "Josko Gvardiol",
+          "teamId": "manchester-city",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Kai Havertz",
+          "assistName": "Mikel Merino",
+          "teamId": "arsenal",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Enzo Fernández",
+          "assistName": "Ayyoub Bouaddi",
+          "teamId": "manchester-city",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Jurriën Timber",
+          "teamId": "arsenal",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879221": {
+      "kickoffUtc": "2026-12-01T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Brandon Thomas-Asante",
+          "teamId": "coventry-city",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Brandon Thomas-Asante",
+          "assistName": "Jack Rudoni",
+          "teamId": "coventry-city",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879218": {
+      "kickoffUtc": "2026-12-02T19:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Enzo Fernández",
+          "assistName": "Jérémy Doku",
+          "teamId": "manchester-city",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Erling Haaland",
+          "assistName": "Iliman Ndiaye",
+          "teamId": "manchester-city",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879219": {
+      "kickoffUtc": "2026-12-02T19:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Florian Wirtz",
+          "assistName": "Víctor Muñoz",
+          "teamId": "liverpool",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Wilson Isidor",
+          "assistName": "Trai Hume",
+          "teamId": "sunderland",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Bradley Barcola",
+          "teamId": "liverpool",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879220": {
+      "kickoffUtc": "2026-12-02T19:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Ryan Yates",
+          "assistName": "Morgan Gibbs-White",
+          "teamId": "nottingham-forest",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Oliver McBurnie",
+          "teamId": "hull-city",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879222": {
+      "kickoffUtc": "2026-12-02T19:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Jean-Philippe Mateta",
+          "teamId": "crystal-palace",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Levi Colwill",
+          "assistName": "Josh Acheampong",
+          "teamId": "chelsea",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Estêvão",
+          "assistName": "Valentín Barco",
+          "teamId": "chelsea",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878750": {
+      "kickoffUtc": "2026-12-02T20:15:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Eberechi Eze",
+          "teamId": "arsenal",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Dango Ouattara",
+          "assistName": "Fábio Carvalho",
+          "teamId": "brentford",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878751": {
+      "kickoffUtc": "2026-12-02T20:15:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Jake O'Brien",
+          "assistName": "Thierno Barry",
+          "teamId": "everton",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "João Gomes",
+          "teamId": "aston-villa",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Brian Madjo",
+          "assistName": "Emiliano Buendía",
+          "teamId": "aston-villa",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879217": {
+      "kickoffUtc": "2026-12-02T20:15:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Harvey Barnes",
+          "assistName": "Malick Thiaw",
+          "teamId": "newcastle-united",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Harvey Barnes",
+          "assistName": "Anthony Elanga",
+          "teamId": "newcastle-united",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Luke Shaw",
+          "assistName": "Bryan Mbeumo",
+          "teamId": "manchester-united",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879223": {
+      "kickoffUtc": "2026-12-02T20:15:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401878749": {
+      "kickoffUtc": "2026-12-03T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Rodrigo Muniz",
+          "assistName": "Antonee Robinson",
+          "teamId": "fulham",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Lucas Bergvall",
+          "assistName": "Omar Marmoush",
+          "teamId": "tottenham-hotspur",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879213": {
+      "kickoffUtc": "2026-12-05T12:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Moisés Caicedo",
+          "assistName": "Pedro Neto",
+          "teamId": "chelsea",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Emmanuel Emegha",
+          "teamId": "chelsea",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Estêvão",
+          "assistName": "Moisés Caicedo",
+          "teamId": "chelsea",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879211": {
+      "kickoffUtc": "2026-12-05T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Dominic Calvert-Lewin",
+          "assistName": "Nico Elvedi",
+          "teamId": "leeds-united",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Florentino",
+          "assistName": "Jack Clarke",
+          "teamId": "ipswich-town",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Dominic Calvert-Lewin",
+          "assistName": "Lukas Nmecha",
+          "teamId": "leeds-united",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879215": {
+      "kickoffUtc": "2026-12-05T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Jean-Philippe Mateta",
+          "assistName": "Axel Disasi",
+          "teamId": "crystal-palace",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Yéremy Pino",
+          "assistName": "Darío Osorio",
+          "teamId": "crystal-palace",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Jean-Philippe Mateta",
+          "assistName": "Yéremy Pino",
+          "teamId": "crystal-palace",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Alysson",
+          "teamId": "aston-villa",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Brian Madjo",
+          "assistName": "Ibrahim Mbaye",
+          "teamId": "aston-villa",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Ibrahim Mbaye",
+          "teamId": "aston-villa",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879216": {
+      "kickoffUtc": "2026-12-05T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Lucas Gourna-Douath",
+          "teamId": "hull-city",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Mohamed Belloumi",
+          "teamId": "hull-city",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879210": {
+      "kickoffUtc": "2026-12-05T16:35:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Matheus Cunha",
+          "assistName": "Bruno Fernandes",
+          "teamId": "manchester-united",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Matheus Cunha",
+          "assistName": "Bruno Fernandes",
+          "teamId": "manchester-united",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Bruno Fernandes",
+          "assistName": "Diogo Dalot",
+          "teamId": "manchester-united",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Jack Rudoni",
+          "teamId": "coventry-city",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878747": {
+      "kickoffUtc": "2026-12-05T17:30:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401879214": {
+      "kickoffUtc": "2026-12-05T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Erling Haaland",
+          "teamId": "manchester-city",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Igor Thiago",
+          "teamId": "brentford",
+          "ownGoal": false
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,3401 @@
+{
+  "season": "2026-27",
+  "matches": {
+    "espn-401874745": {
+      "kickoffUtc": "2026-08-22T16:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-193919",
+          "scorerName": "Hassane Kamara",
+          "assistId": "espn-270817",
+          "assistName": "Jurgen Ekkelenkamp",
+          "teamId": "udinese",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-262071",
+          "scorerName": "Tasos Douvikas",
+          "teamId": "como",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874931": {
+      "kickoffUtc": "2026-08-22T16:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-170785",
+          "scorerName": "Hakan Çalhanoglu",
+          "assistId": "espn-319167",
+          "assistName": "Andy Diouf",
+          "teamId": "internazionale",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-384482",
+          "scorerName": "Gustavo Varela",
+          "assistId": "espn-416515",
+          "assistName": "Mathis Mout",
+          "teamId": "monza",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-177782",
+          "scorerName": "Piotr Zielinski",
+          "teamId": "internazionale",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-362674",
+          "scorerName": "Pio Esposito",
+          "assistId": "espn-319167",
+          "assistName": "Andy Diouf",
+          "teamId": "internazionale",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-266660",
+          "scorerName": "Yann Bisseck",
+          "assistId": "espn-362674",
+          "assistName": "Pio Esposito",
+          "teamId": "internazionale",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874747": {
+      "kickoffUtc": "2026-08-22T18:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-6729",
+          "scorerName": "Alessandro Romano",
+          "assistId": "espn-272745",
+          "assistName": "Michel Adopo",
+          "teamId": "cagliari",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874929": {
+      "kickoffUtc": "2026-08-22T18:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-134947",
+          "scorerName": "Kevin De Bruyne",
+          "assistId": "espn-332411",
+          "assistName": "Antonio Vergara",
+          "teamId": "napoli",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-332411",
+          "scorerName": "Antonio Vergara",
+          "assistId": "espn-134947",
+          "assistName": "Kevin De Bruyne",
+          "teamId": "napoli",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874930": {
+      "kickoffUtc": "2026-08-23T16:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-258307",
+          "scorerName": "Bremer",
+          "assistId": "espn-312659",
+          "assistName": "Francisco Conceição",
+          "teamId": "juventus",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874946": {
+      "kickoffUtc": "2026-08-23T16:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-374812",
+          "scorerName": "Olaf Gorter",
+          "assistId": "espn-223947",
+          "assistName": "Lassana Coulibaly",
+          "teamId": "lecce",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-379865",
+          "scorerName": "Tiago Gabriel",
+          "teamId": "lecce",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874748": {
+      "kickoffUtc": "2026-08-23T18:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-271679",
+          "scorerName": "Giacomo Raspadori",
+          "assistId": "espn-276692",
+          "assistName": "Gianluca Gaetano",
+          "teamId": "atalanta",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291729",
+          "scorerName": "Cas Odenthal",
+          "teamId": "sassuolo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-258158",
+          "scorerName": "Nikola Krstovic",
+          "teamId": "atalanta",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874932": {
+      "kickoffUtc": "2026-08-23T18:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-359754",
+          "scorerName": "Alphadjo Cissè",
+          "assistId": "espn-176203",
+          "assistName": "Adrien Rabiot",
+          "teamId": "ac-milan",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-176203",
+          "scorerName": "Adrien Rabiot",
+          "assistId": "espn-228298",
+          "assistName": "Samuel Chukwueze",
+          "teamId": "ac-milan",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-213725",
+          "scorerName": "Ché Adams",
+          "assistId": "espn-338266",
+          "assistName": "Gvidas Gineitis",
+          "teamId": "torino",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874927": {
+      "kickoffUtc": "2026-08-24T16:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-250850",
+          "scorerName": "Davide Frattesi",
+          "assistId": "espn-282381",
+          "assistName": "Boulaye Dia",
+          "teamId": "lazio",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874928": {
+      "kickoffUtc": "2026-08-24T18:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-259481",
+          "scorerName": "Donyell Malen",
+          "assistId": "espn-164839",
+          "assistName": "Paulo Dybala",
+          "teamId": "as-roma",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259481",
+          "scorerName": "Donyell Malen",
+          "assistId": "espn-164839",
+          "assistName": "Paulo Dybala",
+          "teamId": "as-roma",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259481",
+          "scorerName": "Donyell Malen",
+          "assistId": "espn-164839",
+          "assistName": "Paulo Dybala",
+          "teamId": "as-roma",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-360235",
+          "scorerName": "Niccolò Pisilli",
+          "teamId": "as-roma",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874758": {
+      "kickoffUtc": "2026-08-28T18:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-288896",
+          "scorerName": "Gonçalo Ramos",
+          "assistId": "espn-271132",
+          "assistName": "Alexis Saelemaekers",
+          "teamId": "ac-milan",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-328300",
+          "scorerName": "Redouane Halhal",
+          "teamId": "ac-milan",
+          "ownGoal": true
+        }
+      ]
+    },
+    "espn-401874743": {
+      "kickoffUtc": "2026-08-29T16:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-330259",
+          "scorerName": "Cristian Volpato",
+          "assistId": "espn-344917",
+          "assistName": "Vasilije Adzic",
+          "teamId": "sassuolo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-367168",
+          "scorerName": "Pietro Comuzzo",
+          "assistId": "espn-403148",
+          "assistName": "Alessio Cacciamani",
+          "teamId": "torino",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-173817",
+          "scorerName": "Domenico Berardi",
+          "assistId": "espn-310140",
+          "assistName": "Fedde Leysen",
+          "teamId": "sassuolo",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874749": {
+      "kickoffUtc": "2026-08-29T16:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-276267",
+          "scorerName": "Jakub Piotrowski",
+          "assistId": "espn-193919",
+          "assistName": "Hassane Kamara",
+          "teamId": "udinese",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-272892",
+          "scorerName": "Andrea Colpani",
+          "assistId": "espn-259871",
+          "assistName": "Ricardo Mangas",
+          "teamId": "monza",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-193919",
+          "scorerName": "Hassane Kamara",
+          "teamId": "udinese",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-270817",
+          "scorerName": "Jurgen Ekkelenkamp",
+          "teamId": "udinese",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-384482",
+          "scorerName": "Gustavo Varela",
+          "assistId": "espn-362776",
+          "assistName": "Ebenezer Akinsanmiro",
+          "teamId": "monza",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874942": {
+      "kickoffUtc": "2026-08-29T16:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-319265",
+          "scorerName": "Antonio Raimondo",
+          "assistId": "espn-360714",
+          "assistName": "Giorgi Kvernadze",
+          "teamId": "frosinone",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-346974",
+          "scorerName": "Gabriele Bracaglia",
+          "assistId": "espn-236038",
+          "assistName": "Giacomo Calo",
+          "teamId": "frosinone",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-319265",
+          "scorerName": "Antonio Raimondo",
+          "assistId": "espn-346974",
+          "assistName": "Gabriele Bracaglia",
+          "teamId": "frosinone",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874746": {
+      "kickoffUtc": "2026-08-29T18:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-76017",
+          "scorerName": "Nico González",
+          "teamId": "juventus",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-258968",
+          "scorerName": "Teun Koopmeiners",
+          "assistId": "espn-217538",
+          "assistName": "Manuel Locatelli",
+          "teamId": "juventus",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874755": {
+      "kickoffUtc": "2026-08-30T16:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-311475",
+          "scorerName": "Martin Baturina",
+          "assistId": "espn-364742",
+          "assistName": "Assane Diao",
+          "teamId": "como",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-309273",
+          "scorerName": "Rasmus Højlund",
+          "assistId": "espn-205576",
+          "assistName": "Amir Rrahmani",
+          "teamId": "napoli",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-262071",
+          "scorerName": "Tasos Douvikas",
+          "assistId": "espn-311475",
+          "assistName": "Martin Baturina",
+          "teamId": "como",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874742": {
+      "kickoffUtc": "2026-08-30T18:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-250850",
+          "scorerName": "Davide Frattesi",
+          "assistId": "espn-288901",
+          "assistName": "Nuno Tavares",
+          "teamId": "lazio",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874938": {
+      "kickoffUtc": "2026-08-30T18:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-170785",
+          "scorerName": "Hakan Çalhanoglu",
+          "assistId": "espn-204441",
+          "assistName": "Nicolò Barella",
+          "teamId": "internazionale",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874945": {
+      "kickoffUtc": "2026-08-31T16:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-259481",
+          "scorerName": "Donyell Malen",
+          "teamId": "as-roma",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259481",
+          "scorerName": "Donyell Malen",
+          "assistId": "espn-332354",
+          "assistName": "Wesley",
+          "teamId": "as-roma",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-323974",
+          "scorerName": "Matìas Soulè",
+          "teamId": "as-roma",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-387204",
+          "scorerName": "Rodrigo Mora",
+          "assistId": "espn-212597",
+          "assistName": "Gianluca Mancini",
+          "teamId": "as-roma",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874970": {
+      "kickoffUtc": "2026-08-31T18:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-303296",
+          "scorerName": "Lazar Samardzic",
+          "assistId": "espn-288488",
+          "assistName": "Nicola Zalewski",
+          "teamId": "atalanta",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874744": {
+      "kickoffUtc": "2026-09-04T18:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-275444",
+          "scorerName": "Milutin Osmajic",
+          "assistId": "espn-297220",
+          "assistName": "Lorenzo Colombo",
+          "teamId": "genoa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-311475",
+          "scorerName": "Martin Baturina",
+          "assistId": "espn-192146",
+          "assistName": "Álex Valle",
+          "teamId": "como",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-364742",
+          "scorerName": "Assane Diao",
+          "teamId": "como",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-337970",
+          "scorerName": "Nico Paz",
+          "assistId": "espn-297084",
+          "assistName": "Yan Couto",
+          "teamId": "como",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-364742",
+          "scorerName": "Assane Diao",
+          "assistId": "espn-248633",
+          "assistName": "Moise Kean",
+          "teamId": "como",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874939": {
+      "kickoffUtc": "2026-09-05T13:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-312757",
+          "scorerName": "Mateo Pellegrino",
+          "assistId": "espn-310216",
+          "assistName": "Radu Dragusin",
+          "teamId": "fiorentina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-210392",
+          "scorerName": "Rolando Mandragora",
+          "assistId": "espn-231697",
+          "assistName": "Eray Cömert",
+          "teamId": "torino",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-213725",
+          "scorerName": "Ché Adams",
+          "assistId": "espn-364590",
+          "assistName": "Rafik Belghali",
+          "teamId": "torino",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874937": {
+      "kickoffUtc": "2026-09-05T16:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-188306",
+          "scorerName": "Matteo Politano",
+          "teamId": "napoli",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-309273",
+          "scorerName": "Rasmus Højlund",
+          "assistId": "espn-155904",
+          "assistName": "Giovanni Di Lorenzo",
+          "teamId": "napoli",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-219713",
+          "scorerName": "Lautaro Martínez",
+          "assistId": "espn-194748",
+          "assistName": "Federico Dimarco",
+          "teamId": "internazionale",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-217331",
+          "scorerName": "Marcus Thuram",
+          "assistId": "espn-271769",
+          "assistName": "Carlos Augusto",
+          "teamId": "internazionale",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-219713",
+          "scorerName": "Lautaro Martínez",
+          "assistId": "espn-214562",
+          "assistName": "Manuel Akanji",
+          "teamId": "internazionale",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874781": {
+      "kickoffUtc": "2026-09-05T18:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-278210",
+          "scorerName": "Éderson",
+          "teamId": "atalanta",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-222529",
+          "scorerName": "Mario Hermoso",
+          "assistId": "espn-323974",
+          "assistName": "Matìas Soulè",
+          "teamId": "as-roma",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-323974",
+          "scorerName": "Matìas Soulè",
+          "assistId": "espn-164839",
+          "assistName": "Paulo Dybala",
+          "teamId": "as-roma",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874768": {
+      "kickoffUtc": "2026-09-06T13:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-319265",
+          "scorerName": "Antonio Raimondo",
+          "assistId": "espn-315213",
+          "assistName": "Anthony Oyono",
+          "teamId": "frosinone",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-319265",
+          "scorerName": "Antonio Raimondo",
+          "assistId": "espn-346840",
+          "assistName": "Patrizio Masini",
+          "teamId": "frosinone",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-265926",
+          "scorerName": "John Yeboah",
+          "assistId": "espn-263705",
+          "assistName": "Gianluca Busio",
+          "teamId": "venezia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-345713",
+          "scorerName": "Richie Sagrado",
+          "assistId": "espn-346916",
+          "assistName": "Antoine Hainaut",
+          "teamId": "venezia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-360714",
+          "scorerName": "Giorgi Kvernadze",
+          "teamId": "frosinone",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874987": {
+      "kickoffUtc": "2026-09-06T13:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-355359",
+          "scorerName": "Jay Robinson",
+          "assistId": "espn-259871",
+          "assistName": "Ricardo Mangas",
+          "teamId": "monza",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-413818",
+          "scorerName": "Simone Lontani",
+          "teamId": "parma",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874751": {
+      "kickoffUtc": "2026-09-06T16:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-290418",
+          "scorerName": "Josh Doig",
+          "teamId": "sassuolo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-285438",
+          "scorerName": "Roberto Piccoli",
+          "assistId": "espn-261616",
+          "assistName": "Juan Miranda",
+          "teamId": "bologna",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-344917",
+          "scorerName": "Vasilije Adzic",
+          "teamId": "sassuolo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-226211",
+          "scorerName": "Artem Dovbyk",
+          "teamId": "bologna",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874954": {
+      "kickoffUtc": "2026-09-06T18:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-359754",
+          "scorerName": "Alphadjo Cissè",
+          "assistId": "espn-228298",
+          "assistName": "Samuel Chukwueze",
+          "teamId": "ac-milan",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-323147",
+          "scorerName": "Federico Gatti",
+          "assistId": "espn-258968",
+          "assistName": "Teun Koopmeiners",
+          "teamId": "juventus",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874943": {
+      "kickoffUtc": "2026-09-07T16:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-290545",
+          "scorerName": "Daniel Maldini",
+          "assistId": "espn-333938",
+          "assistName": "Jacopo Fazzini",
+          "teamId": "cagliari",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874962": {
+      "kickoffUtc": "2026-09-07T18:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-237055",
+          "scorerName": "Jesper Karlström",
+          "assistId": "espn-233654",
+          "assistName": "Keinan Davis",
+          "teamId": "udinese",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-250850",
+          "scorerName": "Davide Frattesi",
+          "assistId": "espn-204669",
+          "assistName": "Mattia Zaccagni",
+          "teamId": "lazio",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-224044",
+          "scorerName": "Albert Gudmundsson",
+          "assistId": "espn-233622",
+          "assistName": "Danilho Doekhi",
+          "teamId": "lazio",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874759": {
+      "kickoffUtc": "2026-09-11T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-288472",
+          "scorerName": "Akor Adams",
+          "teamId": "venezia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-376473",
+          "scorerName": "Franco Mastantuono",
+          "teamId": "fiorentina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-376473",
+          "scorerName": "Franco Mastantuono",
+          "teamId": "fiorentina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-312757",
+          "scorerName": "Mateo Pellegrino",
+          "teamId": "fiorentina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-376473",
+          "scorerName": "Franco Mastantuono",
+          "teamId": "fiorentina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-346916",
+          "scorerName": "Antoine Hainaut",
+          "teamId": "venezia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874991": {
+      "kickoffUtc": "2026-09-12T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-360714",
+          "scorerName": "Giorgi Kvernadze",
+          "teamId": "frosinone",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259975",
+          "scorerName": "Johan Vásquez",
+          "teamId": "genoa",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874941": {
+      "kickoffUtc": "2026-09-12T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-308944",
+          "scorerName": "Matteo Cancellieri",
+          "teamId": "lazio",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-323113",
+          "scorerName": "Tijjani Noslin",
+          "teamId": "lazio",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-340678",
+          "scorerName": "Diego Moreira",
+          "teamId": "ac-milan",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-340678",
+          "scorerName": "Diego Moreira",
+          "teamId": "ac-milan",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874979": {
+      "kickoffUtc": "2026-09-12T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-418819",
+          "scorerName": "Paul Mendy",
+          "teamId": "cagliari",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-233140",
+          "scorerName": "Gianluca Scamacca",
+          "teamId": "atalanta",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-290545",
+          "scorerName": "Daniel Maldini",
+          "teamId": "cagliari",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874936": {
+      "kickoffUtc": "2026-09-13T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-223947",
+          "scorerName": "Lassana Coulibaly",
+          "teamId": "lecce",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-379865",
+          "scorerName": "Tiago Gabriel",
+          "teamId": "lecce",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259871",
+          "scorerName": "Ricardo Mangas",
+          "teamId": "monza",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-223947",
+          "scorerName": "Lassana Coulibaly",
+          "teamId": "lecce",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297051",
+          "scorerName": "Exequiel Zeballos",
+          "teamId": "monza",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874792": {
+      "kickoffUtc": "2026-09-13T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-188412",
+          "scorerName": "Stanislav Lobotka",
+          "teamId": "napoli",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874750": {
+      "kickoffUtc": "2026-09-13T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-286929",
+          "scorerName": "Sebastiano Esposito",
+          "teamId": "sassuolo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-260300",
+          "scorerName": "Edon Zhegrova",
+          "teamId": "juventus",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-283375",
+          "scorerName": "Kieron Bowie",
+          "teamId": "sassuolo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-260300",
+          "scorerName": "Edon Zhegrova",
+          "teamId": "juventus",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-344917",
+          "scorerName": "Vasilije Adzic",
+          "teamId": "sassuolo",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874933": {
+      "kickoffUtc": "2026-09-14T16:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-380318",
+          "scorerName": "Jacobo Ramón",
+          "teamId": "como",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-317233",
+          "scorerName": "Kaiki",
+          "teamId": "como",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-301980",
+          "scorerName": "José Romero",
+          "teamId": "parma",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874950": {
+      "kickoffUtc": "2026-09-14T16:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-259481",
+          "scorerName": "Donyell Malen",
+          "teamId": "as-roma",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-360235",
+          "scorerName": "Niccolò Pisilli",
+          "teamId": "as-roma",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874966": {
+      "kickoffUtc": "2026-09-14T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-342837",
+          "scorerName": "James Abankwah",
+          "teamId": "udinese",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-270817",
+          "scorerName": "Jurgen Ekkelenkamp",
+          "teamId": "udinese",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-271769",
+          "scorerName": "Carlos Augusto",
+          "teamId": "internazionale",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-204441",
+          "scorerName": "Nicolò Barella",
+          "teamId": "internazionale",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-217331",
+          "scorerName": "Marcus Thuram",
+          "teamId": "internazionale",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-362674",
+          "scorerName": "Pio Esposito",
+          "teamId": "internazionale",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-309185",
+          "scorerName": "Ange-Yoan Bonny",
+          "teamId": "internazionale",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-377170",
+          "scorerName": "Idrissa Gueye",
+          "teamId": "udinese",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874756": {
+      "kickoffUtc": "2026-09-18T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-384482",
+          "scorerName": "Gustavo Varela",
+          "teamId": "monza",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-384482",
+          "scorerName": "Gustavo Varela",
+          "teamId": "monza",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-344917",
+          "scorerName": "Vasilije Adzic",
+          "teamId": "sassuolo",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874767": {
+      "kickoffUtc": "2026-09-19T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-180956",
+          "scorerName": "Federico Bernardeschi",
+          "teamId": "bologna",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-245538",
+          "scorerName": "Sandro Kulenovic",
+          "teamId": "torino",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874964": {
+      "kickoffUtc": "2026-09-19T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-290545",
+          "scorerName": "Daniel Maldini",
+          "teamId": "cagliari",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874753": {
+      "kickoffUtc": "2026-09-19T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-285226",
+          "scorerName": "Manu Koné",
+          "teamId": "as-roma",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-285226",
+          "scorerName": "Manu Koné",
+          "teamId": "as-roma",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-219713",
+          "scorerName": "Lautaro Martínez",
+          "teamId": "internazionale",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-219713",
+          "scorerName": "Lautaro Martínez",
+          "teamId": "internazionale",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874956": {
+      "kickoffUtc": "2026-09-19T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-204669",
+          "scorerName": "Mattia Zaccagni",
+          "teamId": "lazio",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-323113",
+          "scorerName": "Tijjani Noslin",
+          "teamId": "lazio",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874934": {
+      "kickoffUtc": "2026-09-20T10:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-274217",
+          "scorerName": "Billy Gilmour",
+          "teamId": "napoli",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-367861",
+          "scorerName": "Álex Jiménez",
+          "teamId": "fiorentina",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874752": {
+      "kickoffUtc": "2026-09-20T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-236038",
+          "scorerName": "Giacomo Calo",
+          "teamId": "frosinone",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-360714",
+          "scorerName": "Giorgi Kvernadze",
+          "teamId": "frosinone",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874801": {
+      "kickoffUtc": "2026-09-20T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-301980",
+          "scorerName": "José Romero",
+          "teamId": "parma",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-275444",
+          "scorerName": "Milutin Osmajic",
+          "teamId": "genoa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-253569",
+          "scorerName": "Pontus Almqvist",
+          "teamId": "parma",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874757": {
+      "kickoffUtc": "2026-09-20T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-312659",
+          "scorerName": "Francisco Conceição",
+          "teamId": "juventus",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-258307",
+          "scorerName": "Bremer",
+          "teamId": "juventus",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874944": {
+      "kickoffUtc": "2026-09-20T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-225607",
+          "scorerName": "Christian Pulisic",
+          "teamId": "ac-milan",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-176203",
+          "scorerName": "Adrien Rabiot",
+          "teamId": "ac-milan",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-340678",
+          "scorerName": "Diego Moreira",
+          "teamId": "ac-milan",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874947": {
+      "kickoffUtc": "2026-10-10T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-275444",
+          "scorerName": "Milutin Osmajic",
+          "teamId": "genoa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-261054",
+          "scorerName": "Junior Messias",
+          "teamId": "genoa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259975",
+          "scorerName": "Johan Vásquez",
+          "teamId": "fiorentina",
+          "ownGoal": true
+        }
+      ]
+    },
+    "espn-401875021": {
+      "kickoffUtc": "2026-10-10T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-341494",
+          "scorerName": "Petar Sucic",
+          "teamId": "internazionale",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-170785",
+          "scorerName": "Hakan Çalhanoglu",
+          "teamId": "internazionale",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-217331",
+          "scorerName": "Marcus Thuram",
+          "teamId": "internazionale",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874754": {
+      "kickoffUtc": "2026-10-10T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-134947",
+          "scorerName": "Kevin De Bruyne",
+          "teamId": "napoli",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-255344",
+          "scorerName": "Noa Lang",
+          "teamId": "napoli",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-134947",
+          "scorerName": "Kevin De Bruyne",
+          "teamId": "napoli",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874940": {
+      "kickoffUtc": "2026-10-11T10:30:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401874776": {
+      "kickoffUtc": "2026-10-11T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-234426",
+          "scorerName": "Riccardo Orsolini",
+          "teamId": "bologna",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-330550",
+          "scorerName": "Amar Ahmed",
+          "teamId": "lecce",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-337058",
+          "scorerName": "Jay Enem",
+          "teamId": "bologna",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874951": {
+      "kickoffUtc": "2026-10-11T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-288901",
+          "scorerName": "Nuno Tavares",
+          "teamId": "lazio",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291550",
+          "scorerName": "Gustav Isaksen",
+          "teamId": "lazio",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-363886",
+          "scorerName": "Saba Goglichidze",
+          "teamId": "monza",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-239086",
+          "scorerName": "Andrea Pinamonti",
+          "teamId": "lazio",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874789": {
+      "kickoffUtc": "2026-10-11T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-176203",
+          "scorerName": "Adrien Rabiot",
+          "teamId": "ac-milan",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291729",
+          "scorerName": "Cas Odenthal",
+          "teamId": "sassuolo",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874764": {
+      "kickoffUtc": "2026-10-11T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-290545",
+          "scorerName": "Daniel Maldini",
+          "teamId": "cagliari",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-252971",
+          "scorerName": "Randal Kolo Muani",
+          "teamId": "juventus",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401875005": {
+      "kickoffUtc": "2026-10-12T16:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-194711",
+          "scorerName": "Franck Kessié",
+          "teamId": "atalanta",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-258158",
+          "scorerName": "Nikola Krstovic",
+          "teamId": "atalanta",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-258158",
+          "scorerName": "Nikola Krstovic",
+          "teamId": "atalanta",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-346916",
+          "scorerName": "Antoine Hainaut",
+          "teamId": "venezia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874763": {
+      "kickoffUtc": "2026-10-12T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-290592",
+          "scorerName": "Daniel Bragança",
+          "teamId": "torino",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-270817",
+          "scorerName": "Jurgen Ekkelenkamp",
+          "teamId": "udinese",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-245538",
+          "scorerName": "Sandro Kulenovic",
+          "teamId": "torino",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874959": {
+      "kickoffUtc": "2026-10-16T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-236038",
+          "scorerName": "Giacomo Calo",
+          "teamId": "frosinone",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-173817",
+          "scorerName": "Domenico Berardi",
+          "teamId": "sassuolo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-319265",
+          "scorerName": "Antonio Raimondo",
+          "teamId": "frosinone",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-319265",
+          "scorerName": "Antonio Raimondo",
+          "teamId": "frosinone",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-284212",
+          "scorerName": "Kristian Thorstvedt",
+          "teamId": "sassuolo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-319265",
+          "scorerName": "Antonio Raimondo",
+          "teamId": "frosinone",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874760": {
+      "kickoffUtc": "2026-10-17T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-288472",
+          "scorerName": "Akor Adams",
+          "teamId": "venezia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874953": {
+      "kickoffUtc": "2026-10-17T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-276654",
+          "scorerName": "Tommaso Pobega",
+          "teamId": "bologna",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-217331",
+          "scorerName": "Marcus Thuram",
+          "teamId": "internazionale",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-271769",
+          "scorerName": "Carlos Augusto",
+          "teamId": "internazionale",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-309185",
+          "scorerName": "Ange-Yoan Bonny",
+          "teamId": "internazionale",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874935": {
+      "kickoffUtc": "2026-10-17T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-250284",
+          "scorerName": "Santiago Castro",
+          "teamId": "as-roma",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-409371",
+          "scorerName": "Emanuele Lulli",
+          "teamId": "as-roma",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874771": {
+      "kickoffUtc": "2026-10-18T10:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-318604",
+          "scorerName": "Kialonda Gaspar",
+          "teamId": "lecce",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-286582",
+          "scorerName": "Konan N’Dri",
+          "teamId": "lecce",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-307391",
+          "scorerName": "Jamil Siebert",
+          "teamId": "lecce",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874774": {
+      "kickoffUtc": "2026-10-18T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-387723",
+          "scorerName": "Mattia Liberali",
+          "teamId": "como",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-337970",
+          "scorerName": "Nico Paz",
+          "teamId": "como",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-255650",
+          "scorerName": "Marin Pongracic",
+          "teamId": "fiorentina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-262071",
+          "scorerName": "Tasos Douvikas",
+          "teamId": "como",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874978": {
+      "kickoffUtc": "2026-10-18T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-288896",
+          "scorerName": "Gonçalo Ramos",
+          "teamId": "ac-milan",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-176203",
+          "scorerName": "Adrien Rabiot",
+          "teamId": "ac-milan",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-324097",
+          "scorerName": "Mario Gila",
+          "teamId": "ac-milan",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-276692",
+          "scorerName": "Gianluca Gaetano",
+          "teamId": "atalanta",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-258158",
+          "scorerName": "Nikola Krstovic",
+          "teamId": "atalanta",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874765": {
+      "kickoffUtc": "2026-10-18T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-333311",
+          "scorerName": "Oliver Provstgaard",
+          "teamId": "lazio",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291550",
+          "scorerName": "Gustav Isaksen",
+          "teamId": "lazio",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-295515",
+          "scorerName": "Fisayo Dele-Bashiru",
+          "teamId": "lazio",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874762": {
+      "kickoffUtc": "2026-10-19T16:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-390673",
+          "scorerName": "Eddy Kouadio",
+          "teamId": "monza",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-384482",
+          "scorerName": "Gustavo Varela",
+          "teamId": "monza",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-355359",
+          "scorerName": "Jay Robinson",
+          "teamId": "monza",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-384482",
+          "scorerName": "Gustavo Varela",
+          "teamId": "monza",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874784": {
+      "kickoffUtc": "2026-10-19T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-189974",
+          "scorerName": "Giovanni Simeone",
+          "teamId": "torino",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-213725",
+          "scorerName": "Ché Adams",
+          "teamId": "torino",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-189974",
+          "scorerName": "Giovanni Simeone",
+          "teamId": "torino",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874957": {
+      "kickoffUtc": "2026-10-23T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-305589",
+          "scorerName": "Kian Fitz-Jim",
+          "teamId": "torino",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-384482",
+          "scorerName": "Gustavo Varela",
+          "teamId": "monza",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-364590",
+          "scorerName": "Rafik Belghali",
+          "teamId": "torino",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-206378",
+          "scorerName": "Nikola Vlasic",
+          "teamId": "torino",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-271191",
+          "scorerName": "Nathan Patterson",
+          "teamId": "monza",
+          "ownGoal": true
+        }
+      ]
+    },
+    "espn-401874958": {
+      "kickoffUtc": "2026-10-24T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-250707",
+          "scorerName": "Nicoló Casale",
+          "teamId": "bologna",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-180956",
+          "scorerName": "Federico Bernardeschi",
+          "teamId": "bologna",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874961": {
+      "kickoffUtc": "2026-10-24T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-262071",
+          "scorerName": "Tasos Douvikas",
+          "teamId": "como",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-262071",
+          "scorerName": "Tasos Douvikas",
+          "teamId": "como",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874948": {
+      "kickoffUtc": "2026-10-24T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-215721",
+          "scorerName": "Frank Anguissa",
+          "teamId": "napoli",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-255850",
+          "scorerName": "Scott McTominay",
+          "teamId": "napoli",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-323974",
+          "scorerName": "Matìas Soulè",
+          "teamId": "as-roma",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-271555",
+          "scorerName": "Leonardo Balerdi",
+          "teamId": "as-roma",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-255850",
+          "scorerName": "Scott McTominay",
+          "teamId": "napoli",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-271555",
+          "scorerName": "Leonardo Balerdi",
+          "teamId": "as-roma",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874955": {
+      "kickoffUtc": "2026-10-24T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-282228",
+          "scorerName": "Kenneth Taylor",
+          "teamId": "lazio",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-196860",
+          "scorerName": "Diego Carlos",
+          "teamId": "lazio",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-413818",
+          "scorerName": "Simone Lontani",
+          "teamId": "parma",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401875036": {
+      "kickoffUtc": "2026-10-25T11:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-367861",
+          "scorerName": "Álex Jiménez",
+          "teamId": "fiorentina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-217331",
+          "scorerName": "Marcus Thuram",
+          "teamId": "internazionale",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-177782",
+          "scorerName": "Piotr Zielinski",
+          "teamId": "internazionale",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874952": {
+      "kickoffUtc": "2026-10-25T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-324256",
+          "scorerName": "Mikael Ellertsson",
+          "teamId": "genoa",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874972": {
+      "kickoffUtc": "2026-10-25T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-238296",
+          "scorerName": "Romano Schmid",
+          "teamId": "frosinone",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-258158",
+          "scorerName": "Nikola Krstovic",
+          "teamId": "atalanta",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-238296",
+          "scorerName": "Romano Schmid",
+          "teamId": "frosinone",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-278210",
+          "scorerName": "Éderson",
+          "teamId": "atalanta",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-258158",
+          "scorerName": "Nikola Krstovic",
+          "teamId": "atalanta",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-236038",
+          "scorerName": "Giacomo Calo",
+          "teamId": "frosinone",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-237435",
+          "scorerName": "Eljif Elmas",
+          "teamId": "atalanta",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-260005",
+          "scorerName": "Aleksa Terzic",
+          "teamId": "frosinone",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874772": {
+      "kickoffUtc": "2026-10-25T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-256715",
+          "scorerName": "Weston McKennie",
+          "teamId": "juventus",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-320074",
+          "scorerName": "Douglas Luiz",
+          "teamId": "juventus",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874779": {
+      "kickoffUtc": "2026-10-25T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-225607",
+          "scorerName": "Christian Pulisic",
+          "teamId": "ac-milan",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-322771",
+          "scorerName": "Omari Hutchinson",
+          "teamId": "ac-milan",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874980": {
+      "kickoffUtc": "2026-10-27T17:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-282228",
+          "scorerName": "Kenneth Taylor",
+          "teamId": "lazio",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-305552",
+          "scorerName": "Josip Sutalo",
+          "teamId": "sassuolo",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-291550",
+          "scorerName": "Gustav Isaksen",
+          "teamId": "lazio",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-330041",
+          "scorerName": "Romano Floriani",
+          "teamId": "lazio",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-286929",
+          "scorerName": "Sebastiano Esposito",
+          "teamId": "sassuolo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-204669",
+          "scorerName": "Mattia Zaccagni",
+          "teamId": "lazio",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-323113",
+          "scorerName": "Tijjani Noslin",
+          "teamId": "lazio",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-323113",
+          "scorerName": "Tijjani Noslin",
+          "teamId": "lazio",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874780": {
+      "kickoffUtc": "2026-10-27T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-261173",
+          "scorerName": "M'Bala Nzola",
+          "teamId": "cagliari",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-409371",
+          "scorerName": "Emanuele Lulli",
+          "teamId": "as-roma",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-360235",
+          "scorerName": "Niccolò Pisilli",
+          "teamId": "as-roma",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-290545",
+          "scorerName": "Daniel Maldini",
+          "teamId": "cagliari",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-387204",
+          "scorerName": "Rodrigo Mora",
+          "teamId": "as-roma",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259481",
+          "scorerName": "Donyell Malen",
+          "teamId": "as-roma",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874786": {
+      "kickoffUtc": "2026-10-27T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-213725",
+          "scorerName": "Ché Adams",
+          "teamId": "torino",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-380318",
+          "scorerName": "Jacobo Ramón",
+          "teamId": "como",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-337970",
+          "scorerName": "Nico Paz",
+          "teamId": "como",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-311475",
+          "scorerName": "Martin Baturina",
+          "teamId": "como",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874773": {
+      "kickoffUtc": "2026-10-28T17:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-186457",
+          "scorerName": "Matías Moreno",
+          "teamId": "internazionale",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-328300",
+          "scorerName": "Redouane Halhal",
+          "teamId": "internazionale",
+          "ownGoal": true
+        }
+      ]
+    },
+    "espn-401874965": {
+      "kickoffUtc": "2026-10-28T17:30:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401874993": {
+      "kickoffUtc": "2026-10-28T17:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-355997",
+          "scorerName": "Samuel Mbangula",
+          "teamId": "bologna",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-359754",
+          "scorerName": "Alphadjo Cissè",
+          "teamId": "ac-milan",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-359754",
+          "scorerName": "Alphadjo Cissè",
+          "teamId": "ac-milan",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-345637",
+          "scorerName": "Davide Bartesaghi",
+          "teamId": "bologna",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-355997",
+          "scorerName": "Samuel Mbangula",
+          "teamId": "bologna",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-355997",
+          "scorerName": "Samuel Mbangula",
+          "teamId": "bologna",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874799": {
+      "kickoffUtc": "2026-10-28T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-309273",
+          "scorerName": "Rasmus Højlund",
+          "teamId": "napoli",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-384482",
+          "scorerName": "Gustavo Varela",
+          "teamId": "monza",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-188306",
+          "scorerName": "Matteo Politano",
+          "teamId": "napoli",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297360",
+          "scorerName": "Rafa Marín",
+          "teamId": "napoli",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-134947",
+          "scorerName": "Kevin De Bruyne",
+          "teamId": "napoli",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874988": {
+      "kickoffUtc": "2026-10-28T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-212476",
+          "scorerName": "Kingsley Ehizibue",
+          "teamId": "genoa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-309518",
+          "scorerName": "Tommaso Baldanzi",
+          "teamId": "genoa",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874976": {
+      "kickoffUtc": "2026-10-29T17:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-388779",
+          "scorerName": "Matteo Cichella",
+          "teamId": "frosinone",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-236038",
+          "scorerName": "Giacomo Calo",
+          "teamId": "frosinone",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-319265",
+          "scorerName": "Antonio Raimondo",
+          "teamId": "frosinone",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-335061",
+          "scorerName": "Daniel Birligea",
+          "teamId": "frosinone",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-307893",
+          "scorerName": "Joel Monteiro",
+          "teamId": "lecce",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-335061",
+          "scorerName": "Daniel Birligea",
+          "teamId": "frosinone",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874969": {
+      "kickoffUtc": "2026-10-29T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-296319",
+          "scorerName": "Charles De Ketelaere",
+          "teamId": "atalanta",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-367743",
+          "scorerName": "Alieu Njie",
+          "teamId": "fiorentina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-139008",
+          "scorerName": "Joao Victor",
+          "teamId": "fiorentina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-288488",
+          "scorerName": "Nicola Zalewski",
+          "teamId": "atalanta",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874798": {
+      "kickoffUtc": "2026-10-31T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-384482",
+          "scorerName": "Gustavo Varela",
+          "teamId": "monza",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-276654",
+          "scorerName": "Tommaso Pobega",
+          "teamId": "bologna",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-180956",
+          "scorerName": "Federico Bernardeschi",
+          "teamId": "bologna",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874990": {
+      "kickoffUtc": "2026-10-31T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-169213",
+          "scorerName": "Bryan Cristante",
+          "teamId": "as-roma",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-387204",
+          "scorerName": "Rodrigo Mora",
+          "teamId": "as-roma",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259481",
+          "scorerName": "Donyell Malen",
+          "teamId": "as-roma",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-242593",
+          "scorerName": "Evan Ndicka",
+          "teamId": "as-roma",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-251388",
+          "scorerName": "Nicolò Zaniolo",
+          "teamId": "udinese",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-384519",
+          "scorerName": "Matteo Palma",
+          "teamId": "udinese",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-340705",
+          "scorerName": "Daniele Ghilardi",
+          "teamId": "as-roma",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874795": {
+      "kickoffUtc": "2026-10-31T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-225607",
+          "scorerName": "Christian Pulisic",
+          "teamId": "ac-milan",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-176203",
+          "scorerName": "Adrien Rabiot",
+          "teamId": "ac-milan",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-249280",
+          "scorerName": "Alessandro Bastoni",
+          "teamId": "internazionale",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-340678",
+          "scorerName": "Diego Moreira",
+          "teamId": "ac-milan",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401875002": {
+      "kickoffUtc": "2026-11-01T11:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-291285",
+          "scorerName": "Lucas Da Cunha",
+          "teamId": "como",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874782": {
+      "kickoffUtc": "2026-11-01T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-356536",
+          "scorerName": "Farès Ghedjemis",
+          "teamId": "frosinone",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-236038",
+          "scorerName": "Giacomo Calo",
+          "teamId": "frosinone",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874983": {
+      "kickoffUtc": "2026-11-01T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-261173",
+          "scorerName": "M'Bala Nzola",
+          "teamId": "cagliari",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291550",
+          "scorerName": "Gustav Isaksen",
+          "teamId": "lazio",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-239086",
+          "scorerName": "Andrea Pinamonti",
+          "teamId": "lazio",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874968": {
+      "kickoffUtc": "2026-11-01T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-275444",
+          "scorerName": "Milutin Osmajic",
+          "teamId": "genoa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-261054",
+          "scorerName": "Junior Messias",
+          "teamId": "genoa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-241405",
+          "scorerName": "Youssef Maleh",
+          "teamId": "lecce",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874949": {
+      "kickoffUtc": "2026-11-01T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-391034",
+          "scorerName": "Kerim Alajbegovic",
+          "teamId": "juventus",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-206153",
+          "scorerName": "Jérémie Boga",
+          "teamId": "juventus",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874963": {
+      "kickoffUtc": "2026-11-02T17:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-272719",
+          "scorerName": "Armand Laurienté",
+          "teamId": "sassuolo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-312757",
+          "scorerName": "Mateo Pellegrino",
+          "teamId": "fiorentina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-367743",
+          "scorerName": "Alieu Njie",
+          "teamId": "fiorentina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-272719",
+          "scorerName": "Armand Laurienté",
+          "teamId": "sassuolo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-376473",
+          "scorerName": "Franco Mastantuono",
+          "teamId": "fiorentina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-401558",
+          "scorerName": "Víctor Valdepeñas",
+          "teamId": "fiorentina",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874971": {
+      "kickoffUtc": "2026-11-02T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-323118",
+          "scorerName": "Giovanni Fabbian",
+          "teamId": "parma",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-182627",
+          "scorerName": "Davide Zappacosta",
+          "teamId": "parma",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-413818",
+          "scorerName": "Simone Lontani",
+          "teamId": "parma",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874815": {
+      "kickoffUtc": "2026-11-06T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-221057",
+          "scorerName": "Toma Basic",
+          "teamId": "venezia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-186457",
+          "scorerName": "Matías Moreno",
+          "teamId": "udinese",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-276636",
+          "scorerName": "Enrique Perez",
+          "teamId": "venezia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874791": {
+      "kickoffUtc": "2026-11-07T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-272745",
+          "scorerName": "Michel Adopo",
+          "teamId": "cagliari",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874811": {
+      "kickoffUtc": "2026-11-07T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-318604",
+          "scorerName": "Kialonda Gaspar",
+          "teamId": "torino",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-290592",
+          "scorerName": "Daniel Bragança",
+          "teamId": "lecce",
+          "ownGoal": true
+        }
+      ]
+    },
+    "espn-401874974": {
+      "kickoffUtc": "2026-11-07T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-304222",
+          "scorerName": "Arthur Theate",
+          "teamId": "bologna",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-234426",
+          "scorerName": "Riccardo Orsolini",
+          "teamId": "bologna",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-218857",
+          "scorerName": "Vincent Sierro",
+          "teamId": "parma",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874803": {
+      "kickoffUtc": "2026-11-07T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-222529",
+          "scorerName": "Mario Hermoso",
+          "teamId": "as-roma",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-288483",
+          "scorerName": "Sebastian Walukiewicz",
+          "teamId": "as-roma",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-387204",
+          "scorerName": "Rodrigo Mora",
+          "teamId": "as-roma",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874810": {
+      "kickoffUtc": "2026-11-08T11:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-250850",
+          "scorerName": "Davide Frattesi",
+          "teamId": "lazio",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-218439",
+          "scorerName": "Alfonso Pedraza",
+          "teamId": "napoli",
+          "ownGoal": true
+        }
+      ]
+    },
+    "espn-401874800": {
+      "kickoffUtc": "2026-11-08T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-258158",
+          "scorerName": "Nikola Krstovic",
+          "teamId": "atalanta",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401875018": {
+      "kickoffUtc": "2026-11-08T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-359754",
+          "scorerName": "Alphadjo Cissè",
+          "teamId": "ac-milan",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-225607",
+          "scorerName": "Christian Pulisic",
+          "teamId": "ac-milan",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-324256",
+          "scorerName": "Mikael Ellertsson",
+          "teamId": "genoa",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874808": {
+      "kickoffUtc": "2026-11-08T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-362674",
+          "scorerName": "Pio Esposito",
+          "teamId": "internazionale",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-217331",
+          "scorerName": "Marcus Thuram",
+          "teamId": "internazionale",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401875003": {
+      "kickoffUtc": "2026-11-08T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-312757",
+          "scorerName": "Mateo Pellegrino",
+          "teamId": "fiorentina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-298349",
+          "scorerName": "Nick Woltemade",
+          "teamId": "juventus",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-367743",
+          "scorerName": "Alieu Njie",
+          "teamId": "fiorentina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-258307",
+          "scorerName": "Bremer",
+          "teamId": "juventus",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874981": {
+      "kickoffUtc": "2026-11-21T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-323113",
+          "scorerName": "Tijjani Noslin",
+          "teamId": "lazio",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-323113",
+          "scorerName": "Tijjani Noslin",
+          "teamId": "lazio",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-250850",
+          "scorerName": "Davide Frattesi",
+          "teamId": "lazio",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401875056": {
+      "kickoffUtc": "2026-11-21T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-380318",
+          "scorerName": "Jacobo Ramón",
+          "teamId": "como",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291285",
+          "scorerName": "Lucas Da Cunha",
+          "teamId": "como",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874967": {
+      "kickoffUtc": "2026-11-21T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-259481",
+          "scorerName": "Donyell Malen",
+          "teamId": "as-roma",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-361749",
+          "scorerName": "Nesta Elphege",
+          "teamId": "parma",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259481",
+          "scorerName": "Donyell Malen",
+          "teamId": "as-roma",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-387204",
+          "scorerName": "Rodrigo Mora",
+          "teamId": "as-roma",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259481",
+          "scorerName": "Donyell Malen",
+          "teamId": "as-roma",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259481",
+          "scorerName": "Donyell Malen",
+          "teamId": "as-roma",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401875067": {
+      "kickoffUtc": "2026-11-21T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-255850",
+          "scorerName": "Scott McTominay",
+          "teamId": "napoli",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401875008": {
+      "kickoffUtc": "2026-11-22T11:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-298349",
+          "scorerName": "Nick Woltemade",
+          "teamId": "juventus",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-258968",
+          "scorerName": "Teun Koopmeiners",
+          "teamId": "juventus",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-24412",
+          "scorerName": "Juan Cabal",
+          "teamId": "juventus",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-252971",
+          "scorerName": "Randal Kolo Muani",
+          "teamId": "juventus",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874960": {
+      "kickoffUtc": "2026-11-22T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-275444",
+          "scorerName": "Milutin Osmajic",
+          "teamId": "genoa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-275444",
+          "scorerName": "Milutin Osmajic",
+          "teamId": "genoa",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401875047": {
+      "kickoffUtc": "2026-11-22T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-291560",
+          "scorerName": "Nadir Zortea",
+          "teamId": "bologna",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-251388",
+          "scorerName": "Nicolò Zaniolo",
+          "teamId": "udinese",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874989": {
+      "kickoffUtc": "2026-11-22T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-352751",
+          "scorerName": "Gabriele Calvani",
+          "teamId": "ac-milan",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-288896",
+          "scorerName": "Gonçalo Ramos",
+          "teamId": "ac-milan",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-346840",
+          "scorerName": "Patrizio Masini",
+          "teamId": "frosinone",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-303973",
+          "scorerName": "Ardon Jashari",
+          "teamId": "ac-milan",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-359754",
+          "scorerName": "Alphadjo Cissè",
+          "teamId": "ac-milan",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-225607",
+          "scorerName": "Christian Pulisic",
+          "teamId": "ac-milan",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401875001": {
+      "kickoffUtc": "2026-11-22T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-362674",
+          "scorerName": "Pio Esposito",
+          "teamId": "internazionale",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-362674",
+          "scorerName": "Pio Esposito",
+          "teamId": "internazionale",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-237435",
+          "scorerName": "Eljif Elmas",
+          "teamId": "atalanta",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-362674",
+          "scorerName": "Pio Esposito",
+          "teamId": "internazionale",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-296319",
+          "scorerName": "Charles De Ketelaere",
+          "teamId": "atalanta",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-341494",
+          "scorerName": "Petar Sucic",
+          "teamId": "internazionale",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-296319",
+          "scorerName": "Charles De Ketelaere",
+          "teamId": "atalanta",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-194711",
+          "scorerName": "Franck Kessié",
+          "teamId": "atalanta",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401875009": {
+      "kickoffUtc": "2026-11-23T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-384482",
+          "scorerName": "Gustavo Varela",
+          "teamId": "monza",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-384482",
+          "scorerName": "Gustavo Varela",
+          "teamId": "monza",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-355359",
+          "scorerName": "Jay Robinson",
+          "teamId": "monza",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401875004": {
+      "kickoffUtc": "2026-11-27T19:45:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401875081": {
+      "kickoffUtc": "2026-11-28T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-306390",
+          "scorerName": "Tomas Bobcek",
+          "teamId": "frosinone",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-306390",
+          "scorerName": "Tomas Bobcek",
+          "teamId": "frosinone",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-306390",
+          "scorerName": "Tomas Bobcek",
+          "teamId": "frosinone",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874826": {
+      "kickoffUtc": "2026-11-28T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-333311",
+          "scorerName": "Oliver Provstgaard",
+          "teamId": "lazio",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291550",
+          "scorerName": "Gustav Isaksen",
+          "teamId": "lazio",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-213725",
+          "scorerName": "Ché Adams",
+          "teamId": "torino",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874977": {
+      "kickoffUtc": "2026-11-28T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-219713",
+          "scorerName": "Lautaro Martínez",
+          "teamId": "internazionale",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-217331",
+          "scorerName": "Marcus Thuram",
+          "teamId": "internazionale",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-341494",
+          "scorerName": "Petar Sucic",
+          "teamId": "internazionale",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-217331",
+          "scorerName": "Marcus Thuram",
+          "teamId": "internazionale",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401875031": {
+      "kickoffUtc": "2026-11-29T11:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Sandi Lovric",
+          "assistName": "Nicolò Zaniolo",
+          "teamId": "udinese",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874992": {
+      "kickoffUtc": "2026-11-29T14:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401874769": {
+      "kickoffUtc": "2026-11-29T17:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Donyell Malen",
+          "assistName": "Rodrigo Mora",
+          "teamId": "as-roma",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Matìas Soulè",
+          "assistName": "Donyell Malen",
+          "teamId": "as-roma",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Matìas Soulè",
+          "assistName": "Manu Koné",
+          "teamId": "as-roma",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Santiago Castro",
+          "assistName": "Daniele Ghilardi",
+          "teamId": "as-roma",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874994": {
+      "kickoffUtc": "2026-11-29T19:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Nico Paz",
+          "teamId": "como",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Tasos Douvikas",
+          "teamId": "como",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Tasos Douvikas",
+          "assistName": "Nico Paz",
+          "teamId": "como",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401875095": {
+      "kickoffUtc": "2026-11-30T17:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Eljif Elmas",
+          "assistName": "Nicola Zalewski",
+          "teamId": "atalanta",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Nikola Krstovic",
+          "assistName": "Nicola Zalewski",
+          "teamId": "atalanta",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Medon Berisha",
+          "teamId": "lecce",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401875019": {
+      "kickoffUtc": "2026-11-30T19:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Adrien Rabiot",
+          "teamId": "ac-milan",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874984": {
+      "kickoffUtc": "2026-12-04T19:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Tommaso Pobega",
+          "teamId": "bologna",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874975": {
+      "kickoffUtc": "2026-12-05T14:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Gustavo Varela",
+          "assistName": "Ricardo Mangas",
+          "teamId": "monza",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Ricardo Mangas",
+          "assistName": "Dany Mota",
+          "teamId": "monza",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401875023": {
+      "kickoffUtc": "2026-12-05T17:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Farès Ghedjemis",
+          "assistName": "Alessio Zerbin",
+          "teamId": "frosinone",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Marcus Thuram",
+          "assistName": "Federico Dimarco",
+          "teamId": "internazionale",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Anthony Oyono",
+          "assistName": "Alessio Zerbin",
+          "teamId": "frosinone",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Tomas Bobcek",
+          "teamId": "frosinone",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Alessio Zerbin",
+          "assistName": "Tomas Bobcek",
+          "teamId": "frosinone",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Pio Esposito",
+          "assistName": "Lautaro Martínez",
+          "teamId": "internazionale",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Luis Henrique",
+          "assistName": "Curtis Jones",
+          "teamId": "internazionale",
+          "ownGoal": false
+        },
+        {
+          "scorerName": "Pio Esposito",
+          "assistName": "Andy Diouf",
+          "teamId": "internazionale",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401874788": {
+      "kickoffUtc": "2026-12-05T19:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerName": "Willem Geubbels",
+          "assistName": "Jamil Siebert",
+          "teamId": "lecce",
+          "ownGoal": false
+        }
+      ]
+    }
+  }
+}
