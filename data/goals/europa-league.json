@@ -3,11 +3,13 @@
   "matches": {
     "espn-401915594": {
       "kickoffUtc": "2026-09-16T16:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-382244",
           "scorerName": "Tobias Guddal",
+          "assistId": "espn-306895",
+          "assistName": "Adam Karabec",
           "teamId": "sparta-prague",
           "ownGoal": false
         },
@@ -20,18 +22,24 @@
         {
           "scorerId": "espn-297141",
           "scorerName": "John Mercado",
+          "assistId": "espn-328393",
+          "assistName": "Josimar Alcócer",
           "teamId": "sparta-prague",
           "ownGoal": false
         },
         {
           "scorerId": "espn-250920",
           "scorerName": "Bruno Wilson",
+          "assistId": "espn-192505",
+          "assistName": "Sandro Lima",
           "teamId": "ararat-armenia",
           "ownGoal": false
         },
         {
           "scorerId": "espn-340212",
           "scorerName": "Patrik Vydra",
+          "assistId": "espn-310026",
+          "assistName": "Matej Jurásek",
           "teamId": "sparta-prague",
           "ownGoal": false
         }
@@ -39,7 +47,7 @@
     },
     "espn-401915611": {
       "kickoffUtc": "2026-09-16T16:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-188962",
@@ -51,17 +59,21 @@
     },
     "espn-401915586": {
       "kickoffUtc": "2026-09-16T19:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-229443",
           "scorerName": "Dodi Lukébakio",
+          "assistId": "espn-304933",
+          "assistName": "Jakub Kaminski",
           "teamId": "sl-benfica",
           "ownGoal": false
         },
         {
           "scorerId": "espn-304933",
           "scorerName": "Jakub Kaminski",
+          "assistId": "espn-291730",
+          "assistName": "Souffian El Karouani",
           "teamId": "sl-benfica",
           "ownGoal": false
         }
@@ -69,7 +81,7 @@
     },
     "espn-401915587": {
       "kickoffUtc": "2026-09-16T19:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-306199",
@@ -80,6 +92,8 @@
         {
           "scorerId": "espn-249663",
           "scorerName": "Facundo Medina",
+          "assistId": "espn-219294",
+          "assistName": "Aleix García",
           "teamId": "bayer-leverkusen",
           "ownGoal": false
         }
@@ -87,11 +101,13 @@
     },
     "espn-401915588": {
       "kickoffUtc": "2026-09-16T19:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-370144",
           "scorerName": "Kajetan Szmyt",
+          "assistId": "espn-307060",
+          "assistName": "Nik Prelec",
           "teamId": "jagiellonia-bialystok",
           "ownGoal": false
         },
@@ -104,6 +120,8 @@
         {
           "scorerId": "espn-219543",
           "scorerName": "Roman Yaremchuk",
+          "assistId": "espn-152600",
+          "assistName": "Remo Freuler",
           "teamId": "olympiacos",
           "ownGoal": false
         }
@@ -116,7 +134,7 @@
     },
     "espn-401915590": {
       "kickoffUtc": "2026-09-16T19:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-365562",
@@ -127,12 +145,16 @@
         {
           "scorerId": "espn-265953",
           "scorerName": "Keito Nakamura",
+          "assistId": "espn-364589",
+          "assistName": "Mohamed Ouédraogo",
           "teamId": "lyon",
           "ownGoal": false
         },
         {
           "scorerId": "espn-369978",
           "scorerName": "Mihajlo Cvetkovic",
+          "assistId": "espn-395942",
+          "assistName": "Ali Maamar",
           "teamId": "anderlecht",
           "ownGoal": false
         }
@@ -140,7 +162,7 @@
     },
     "espn-401915592": {
       "kickoffUtc": "2026-09-16T19:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-288340",

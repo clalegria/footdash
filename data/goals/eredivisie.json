@@ -4192,6 +4192,34 @@
       "kickoffUtc": "2026-12-05T20:00:00Z",
       "detail": "full",
       "goals": []
+    },
+    "espn-401875524": {
+      "kickoffUtc": "2026-12-06T11:15:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-337056",
+          "scorerName": "Rafik El Arguioui",
+          "teamId": "sc-cambuur",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-253396",
+          "scorerName": "Dylan Vente",
+          "assistId": "espn-324739",
+          "assistName": "Levi Smans",
+          "teamId": "heerenveen",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-301323",
+          "scorerName": "Maxence Rivera",
+          "assistId": "espn-308051",
+          "assistName": "Jacob Trenskow",
+          "teamId": "heerenveen",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

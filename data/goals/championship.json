@@ -5287,6 +5287,26 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401880122": {
+      "kickoffUtc": "2026-12-06T12:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-288891",
+          "scorerName": "Reo Hatate",
+          "assistId": "espn-285790",
+          "assistName": "Lucas Pires",
+          "teamId": "burnley",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-306013",
+          "scorerName": "Alfie Devine",
+          "teamId": "preston-north-end",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

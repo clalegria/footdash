@@ -3595,7 +3595,7 @@
     },
     "espn-401882793": {
       "kickoffUtc": "2026-11-28T17:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-166396",
@@ -3618,6 +3618,8 @@
         {
           "scorerId": "espn-277206",
           "scorerName": "Julián Álvarez",
+          "assistId": "espn-297373",
+          "assistName": "Álex Baena",
           "teamId": "atletico-madrid",
           "ownGoal": false
         },
@@ -3631,7 +3633,7 @@
     },
     "espn-401882789": {
       "kickoffUtc": "2026-11-28T20:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-181757",
@@ -3642,12 +3644,16 @@
         {
           "scorerId": "espn-374621",
           "scorerName": "Ángel Pérez",
+          "assistId": "espn-198832",
+          "assistName": "Mariano Díaz",
           "teamId": "alaves",
           "ownGoal": false
         },
         {
           "scorerId": "espn-231388",
           "scorerName": "Kylian Mbappé",
+          "assistId": "espn-291281",
+          "assistName": "Jude Bellingham",
           "teamId": "real-madrid",
           "ownGoal": false
         }
