@@ -76,8 +76,15 @@ const ROOT = join(import.meta.dirname, "..", "..");
 const SNAPSHOT_PATH = join(ROOT, "public", "data", "dashboard.json");
 const HIGHLIGHTS_PATH = join(ROOT, "data", "highlights.json");
 const GOALS_DIR = join(ROOT, "data", "goals");
-/** Older matches whose summary is read per competition per run: ~40 s at the backfill's gap, and a season catches up in a few runs. */
+/** Older matches whose summary is read per competition per run, at most. */
 const BACKFILL_BUDGET = 40;
+/**
+ * And for the whole run: ~2 s each (gap plus a ~450 KB download), so ~5 min, well inside
+ * the workflow's 20-minute timeout; the hourly runs on matchdays add theirs.
+ */
+const BACKFILL_RUN_BUDGET = 150;
+/** What is left of BACKFILL_RUN_BUDGET in this run. */
+let backfillLeft = BACKFILL_RUN_BUDGET;
 /** A slower gap than the window's summaries, as these are not urgent. */
 const BACKFILL_GAP_MS = 1000;
 /** Set when a backfill request fails: the rest of the run leaves the backfill alone. */
@@ -205,12 +212,14 @@ async function countOwnLeaders(
   store = updateGoalStore(store, provider.season, provider.matches, windowMatches, qualifying);
 
   if (config.espn_assists) {
-    if (backfillStopped) {
+    if (backfillStopped || backfillLeft === 0) {
       console.log(`${config.id}: assists backfill skipped, left ${countPending(store)}`);
     } else {
       const windowIds = new Set(windowMatches.map((match) => match.id));
-      const candidates = backfillCandidates(store, provider.matches, windowIds, BACKFILL_BUDGET);
+      const limit = Math.min(BACKFILL_BUDGET, backfillLeft);
+      const candidates = backfillCandidates(store, provider.matches, windowIds, limit);
       if (candidates.length > 0) {
+        backfillLeft -= candidates.length;
         const backfill = await fetchEspnBackfill(slug, candidates, BACKFILL_GAP_MS);
         store = applyBackfill(store, candidates, backfill.goals, backfill.unreadable);
         backfillStopped = backfill.stopped;

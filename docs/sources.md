@@ -38,8 +38,8 @@ for the Taça da Liga and Supertaça only; API-Football is not used.
 - **`/statistics` lags**: on 2026-12-06 02:40 UTC por.1 still gave Pavlidis 13 after his
   hat-trick made it 16, while our own match goals were right. So the leaderboards are counted
   from the matches, in `data/goals/<competition>.json`: goals from the scoreboard for the whole
-  season, assists from the summaries (window first, older matches 40 per competition per
-  run). `/statistics` assists are only used until every stored match has its summary. Qualifying
+  season, assists from the summaries (window first, older matches 40 per competition and 150 per
+  run in all). `/statistics` assists are only used until every stored match has its summary. Qualifying
   rounds are left out (phase named qualifying/preliminary, or config `qualifying_rounds`).
   The same `details[]` has the cards (`redCard`/`yellowCard`); a red with no
   `athletesInvolved` is a coach's, and is dropped. A second yellow is a `Red Card` plus an unnamed `Yellow Card` at the same minute;
