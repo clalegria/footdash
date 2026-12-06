@@ -3324,6 +3324,62 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401884710": {
+      "kickoffUtc": "2026-12-06T16:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-379180",
+          "scorerName": "Francis-Ikechukwu Onyeka",
+          "teamId": "sv-elversberg",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-306991",
+          "scorerName": "Noel Futkeu",
+          "assistId": "espn-310692",
+          "assistName": "Lukas Petkov",
+          "teamId": "sv-elversberg",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-306991",
+          "scorerName": "Noel Futkeu",
+          "teamId": "sv-elversberg",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-358496",
+          "scorerName": "Maurice Krattenmacher",
+          "teamId": "sv-elversberg",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-273300",
+          "scorerName": "Deniz Undav",
+          "assistId": "espn-345905",
+          "assistName": "Dzenan Pejcinovic",
+          "teamId": "vfb-stuttgart",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-345905",
+          "scorerName": "Dzenan Pejcinovic",
+          "assistId": "espn-336595",
+          "assistName": "Bilal El Khannouss",
+          "teamId": "vfb-stuttgart",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-321061",
+          "scorerName": "Lasse Günther",
+          "assistId": "espn-358496",
+          "assistName": "Maurice Krattenmacher",
+          "teamId": "sv-elversberg",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

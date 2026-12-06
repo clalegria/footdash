@@ -3926,6 +3926,40 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401875006": {
+      "kickoffUtc": "2026-12-06T17:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-150081",
+          "scorerName": "Christian Kabasele",
+          "teamId": "juventus",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-298349",
+          "scorerName": "Nick Woltemade",
+          "assistId": "espn-312659",
+          "assistName": "Francisco Conceição",
+          "teamId": "juventus",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-391034",
+          "scorerName": "Kerim Alajbegovic",
+          "teamId": "juventus",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-206153",
+          "scorerName": "Jérémie Boga",
+          "assistId": "espn-258307",
+          "assistName": "Bremer",
+          "teamId": "juventus",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

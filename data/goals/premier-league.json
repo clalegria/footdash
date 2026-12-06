@@ -3633,6 +3633,28 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401879209": {
+      "kickoffUtc": "2026-12-06T16:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-266599",
+          "scorerName": "Mohammed Kudus",
+          "assistId": "espn-104943",
+          "assistName": "Andy Robertson",
+          "teamId": "tottenham-hotspur",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-236322",
+          "scorerName": "Gabriel Magalhães",
+          "assistId": "espn-238262",
+          "assistName": "Declan Rice",
+          "teamId": "arsenal",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
