@@ -2,81 +2,111 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-06T13:58:20.757Z",
+      "lastSuccessUtc": "2026-12-06T14:17:46.290Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-06T13:58:20.757Z",
+      "lastSuccessUtc": "2026-12-06T14:17:46.290Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-06T13:58:20.757Z",
+      "lastSuccessUtc": "2026-12-06T14:17:46.290Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-06T13:58:20.757Z",
+      "lastSuccessUtc": "2026-12-06T14:17:46.290Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-06T13:58:20.757Z",
+      "lastSuccessUtc": "2026-12-06T14:17:46.290Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-06T13:58:20.757Z",
+      "lastSuccessUtc": "2026-12-06T14:17:46.290Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-06T13:58:20.757Z",
+      "lastSuccessUtc": "2026-12-06T14:17:46.290Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-06T13:58:20.757Z",
+      "lastSuccessUtc": "2026-12-06T14:17:46.290Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-06T13:58:20.757Z",
+      "lastSuccessUtc": "2026-12-06T14:17:46.290Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-06T13:58:20.757Z",
+      "lastSuccessUtc": "2026-12-06T14:17:46.290Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-06T13:58:20.757Z",
+      "lastSuccessUtc": "2026-12-06T14:17:46.290Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-06T13:58:20.757Z",
+      "lastSuccessUtc": "2026-12-06T14:17:46.290Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-06T13:58:20.757Z",
+      "lastSuccessUtc": "2026-12-06T14:17:46.290Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-06T13:58:20.757Z",
+      "lastSuccessUtc": "2026-12-06T14:17:46.290Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-06T13:58:20.757Z",
+      "lastSuccessUtc": "2026-12-06T14:17:46.290Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "0obOVXrVcoA",
+      "title": "ÖZET | Fenerbahçe Tarfin - Trabzonspor | Türkiye Sigorta Basketbol Süper Ligi",
+      "publishedUtc": "2026-12-06T14:10:48Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "rFjg1Rdpi6U",
+      "title": "Pellegri Allo Scadere! | GENOA-TORINO | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
+      "publishedUtc": "2026-12-06T14:09:36Z",
+      "channel": "Serie A"
+    },
+    {
+      "id": "RAaNvVeRAl0",
+      "title": "Pellegri The Last-Minute Hero! | GENOA-TORINO | HIGHLIGHTS | Serie A 2026/27",
+      "publishedUtc": "2026-12-06T14:07:22Z",
+      "channel": "Serie A"
+    },
+    {
+      "id": "VL2vj0myap8",
+      "title": "Batman Petrolspor - Ankara Keçiörengücü | 17. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
+      "publishedUtc": "2026-12-06T14:07:16Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "So4umcNO4Xc",
+      "title": "Kayserispor - Bodrum FK | 17. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
+      "publishedUtc": "2026-12-06T14:02:39Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
     {
       "id": "Pvf6pOPplDQ",
       "title": "Erzurumspor - Kocaelispor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
@@ -5680,12 +5710,6 @@
       "title": "ÖZET | Glint Çayırova Belediyespor - Esenler Erokspor | Türkiye Sigorta Basketbol Süper Ligi",
       "publishedUtc": "2026-11-22T14:37:59Z",
       "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "qSa3PFh2Q24",
-      "title": "Kolo Muani and Woltemade On Target | JUVENTUS-VENEZIA | HIGHLIGHTS | Serie A 2026/27",
-      "publishedUtc": "2026-11-22T14:11:01Z",
-      "channel": "Serie A"
     }
   ]
 }
