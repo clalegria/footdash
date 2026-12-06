@@ -119,8 +119,8 @@ export function liveClockOf(
 /**
  * What one ESPN event says about its match, or null when it says nothing new: a match ESPN
  * still has as scheduled, a state we do not know, or an event without both teams.
- * Goals come from the event's own details (scorers only); they are left out when they do not
- * add up to the score, because wrong goals are worse than none.
+ * Goals come from the event's own details (scorers only). A list still missing goals is kept
+ * (ESPN can raise the score before it names the scorer); one with too many is left out.
  */
 export function updateFromEntry(entry: ScoreboardEntry, checkedUtc: string): LiveUpdate | null {
   const { event } = entry;
@@ -145,7 +145,7 @@ export function updateFromEntry(entry: ScoreboardEntry, checkedUtc: string): Liv
       update.score = score;
 
       const details = competition.details ?? [];
-      const goals = goalsFromDetails(details, home.team.id, away.team.id, score);
+      const goals = goalsFromDetails(details, home.team.id, away.team.id, score, true);
       if (goals !== null) {
         update.goals = goals;
         update.goalDetail = "scorers";

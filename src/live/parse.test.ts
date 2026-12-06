@@ -147,17 +147,28 @@ describe("updateFromEntry", () => {
     expect(updateFromEntry(entryOf(halftime, "401885381"), CHECKED)).toBeNull();
   });
 
-  it("gives the scorers up when they do not add up to the score", () => {
+  /** The half-time event with the home side's score moved by `delta`. */
+  function withHomeScoreMoved(delta: number) {
     const base = entryOf(halftime, "401885378");
     const competition = base.event.competitions[0];
     if (competition === undefined) throw new Error("no competition");
-    // The home side's score is made one goal too many.
     const competitors = competition.competitors.map((c) =>
-      c.homeAway === "home" ? { ...c, score: "3" } : c,
+      c.homeAway === "home" ? { ...c, score: String(Number(c.score) + delta) } : c,
     );
     const event = { ...base.event, competitions: [{ ...competition, competitors }] };
-    const update = updateFromEntry({ ...base, event }, CHECKED);
-    expect(update?.score).toEqual({ home: 3, away: 1 });
+    return { base, update: updateFromEntry({ ...base, event }, CHECKED) };
+  }
+
+  it("keeps the known scorers when ESPN has raised the score before naming the scorer", () => {
+    const { base, update } = withHomeScoreMoved(1);
+    const listed = updateFromEntry(base, CHECKED)?.goals ?? [];
+    expect(listed.length).toBeGreaterThan(0);
+    expect(update?.goals).toEqual(listed);
+    expect(update?.goalDetail).toBe("scorers");
+  });
+
+  it("gives the scorers up when more are listed than the score allows", () => {
+    const { update } = withHomeScoreMoved(-1);
     expect(update?.goals).toBeUndefined();
     expect(update?.goalDetail).toBeUndefined();
   });

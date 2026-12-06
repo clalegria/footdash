@@ -159,16 +159,24 @@ function goalsMatchScore(goals: Goal[], score: Score): boolean {
   return home === score.home && goals.length - home === score.away;
 }
 
+/** No side has more goals listed than its score: a list that may still be missing some. */
+function goalsWithinScore(goals: Goal[], score: Score): boolean {
+  const home = goals.filter((goal) => goal.side === "home").length;
+  return home <= score.home && goals.length - home <= score.away;
+}
+
 /**
- * The goals of a finished match from the scoreboard's `details` (scorers only, no
- * assists). Null when an entry is unreadable or the goals do not add up to the score:
- * better no goals than wrong ones.
+ * The goals of a match from the scoreboard's `details` (scorers only, no assists). Null
+ * when an entry is unreadable or the goals do not add up to the score: better no goals than
+ * wrong ones. `partial` (the browser's live check) also takes a list still missing goals,
+ * since ESPN can raise the score before it lists the scorer; never one with too many.
  */
 export function goalsFromDetails(
   details: EspnDetail[],
   homeTeamId: string,
   awayTeamId: string,
   score: Score,
+  partial = false,
 ): Goal[] | null {
   const goals: Goal[] = [];
   for (const detail of details) {
@@ -188,7 +196,8 @@ export function goalsFromDetails(
     if (goal === null) return null;
     goals.push(goal);
   }
-  return goalsMatchScore(goals, score) ? goals : null;
+  if (goalsMatchScore(goals, score)) return goals;
+  return partial && goalsWithinScore(goals, score) ? goals : null;
 }
 
 /**
