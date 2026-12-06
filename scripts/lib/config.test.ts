@@ -58,14 +58,26 @@ describe("config files", () => {
     expect(Object.keys(cup?.round_sizes ?? {})).toEqual(Object.keys(cup?.rounds ?? {}));
   });
 
-  it("espn_assists defaults to true and is off for the five leagues ESPN gives none for", () => {
+  it("espn_assists defaults to true and is off for the leagues and cups ESPN gives none for", () => {
     const base = { id: "x", name: "X", code: "X", tier: "A", type: "league", providers: {} };
     const parsed = competitionSchema.parse(base);
     expect(parsed.espn_assists).toBe(true);
     const off = loadCompetitions()
       .competitions.filter((c) => !c.espn_assists)
       .map((c) => c.providers.espn);
-    expect(off.sort()).toEqual(["aut.1", "bel.1", "gre.1", "sco.1", "tur.1"]);
+    expect(off.sort()).toEqual([
+      "aut.1",
+      "bel.1",
+      "bra.copa_do_brazil",
+      "bra.supercopa_do_brazil",
+      "gre.1",
+      "ned.cup",
+      "ned.supercup",
+      "sco.1",
+      "sco.cis",
+      "sco.tennents",
+      "tur.1",
+    ]);
   });
 
   it("qualifying_rounds defaults to none and is set for the Libertadores", () => {

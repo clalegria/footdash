@@ -139,6 +139,7 @@ competitions:
     flag: nl
     tier: B
     type: league
+    cups: [knvb-beker, johan-cruijff-schaal]
     providers: { footballData: DED, espn: ned.1 }
   - id: scottish-premiership
     name: Scottish Premiership
@@ -146,6 +147,7 @@ competitions:
     flag: gb-sct
     tier: B
     type: league
+    cups: [scottish-cup, scottish-league-cup]
     providers: { apiFootball: null, espn: sco.1 }
     espn_assists: false # no assists in ESPN's summaries: verify
     apiFootballSearch: { name: "Premiership", country: Scotland } # verify
@@ -163,6 +165,7 @@ competitions:
     flag: br
     tier: B
     type: league
+    cups: [copa-do-brasil, supercopa-do-brasil]
     providers: { footballData: BSA, espn: bra.1 }
   - id: super-lig
     name: Süper Lig
@@ -310,6 +313,61 @@ competitions:
     type: cup
     rounds: { final: main }
     providers: { espn: fra.super_cup }
+  # Cups of the Tier B leagues, added 2026-12-06. No assists in any summary sampled.
+  - id: knvb-beker
+    name: KNVB Beker
+    code: KNVB
+    flag: nl
+    tier: C
+    type: cup
+    rounds: { quarter-final: secondary, semi-final: secondary, final: main }
+    providers: { espn: ned.cup }
+    espn_assists: false # verify
+  - id: johan-cruijff-schaal
+    name: Johan Cruijff Schaal
+    code: JCS
+    flag: nl
+    tier: C
+    type: cup
+    rounds: { final: main }
+    providers: { espn: ned.supercup }
+    espn_assists: false # verify
+  - id: scottish-cup
+    name: Scottish Cup
+    code: SCC
+    flag: gb-sct
+    tier: C
+    type: cup
+    rounds: { quarter-final: secondary, semi-final: secondary, final: main }
+    providers: { espn: sco.tennents }
+    espn_assists: false # verify
+  - id: scottish-league-cup
+    name: Scottish League Cup
+    code: SLC
+    flag: gb-sct
+    tier: C
+    type: cup
+    rounds: { quarter-final: secondary, semi-final: secondary, final: main }
+    providers: { espn: sco.cis }
+    espn_assists: false # verify
+  - id: copa-do-brasil
+    name: Copa do Brasil
+    code: CDB
+    flag: br
+    tier: C
+    type: cup
+    rounds: { quarter-final: secondary, semi-final: secondary, final: main }
+    providers: { espn: bra.copa_do_brazil }
+    espn_assists: false # verify
+  - id: supercopa-do-brasil
+    name: Supercopa do Brasil
+    code: SCB
+    flag: br
+    tier: C
+    type: cup
+    rounds: { final: main }
+    providers: { espn: bra.supercopa_do_brazil }
+    espn_assists: false # verify
   # Not on ESPN, so from TheSportsDB. It gives no round: the season's matches fill
   # round_sizes in kick-off order (round id: number of matches), so a new format
   # needs round_sizes changed.

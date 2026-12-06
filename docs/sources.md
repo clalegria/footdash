@@ -71,6 +71,13 @@ for the Taça da Liga and Supertaça only; API-Football is not used.
   read as the final.
 - **Not on ESPN**: the Taça da Liga and the Supertaça Cândido de Oliveira are not among its
   220 leagues (`sports.core.api.espn.com/v2/sports/soccer/leagues`, checked 2026-11-29).
+- **Tier B cups** (checked 2026-12-06): `ned.cup`, `ned.supercup`, `sco.tennents` (Scottish
+  Cup), `sco.cis` (League Cup), `bra.copa_do_brazil` and `bra.supercopa_do_brazil` are on the
+  current season, with scorers but **no assists** (0 of 41 goals in 12 summaries). No Belgian,
+  Turkish, Greek or Austrian cup is on ESPN. TheSportsDB has the Belgian Cup (5831), Belgian
+  Super Cup (5923), Greek Cup (5830) and ÖFB-Cup (5883), but its free key returns a season's
+  *first* 15 matches, the early rounds; whether `eventsround.php` reaches the later rounds is
+  untested (rate-limited). No free source found for the Turkish Cup.
 - **Standings stats**: `gamesPlayed wins ties losses pointsFor pointsAgainst
   pointDifferential points rank`. **Leaders**: the team is on `athlete.team` (no short name);
   50 per list; no nationality (athlete has only id, name, headshot, jersey; checked 2026-12-04).

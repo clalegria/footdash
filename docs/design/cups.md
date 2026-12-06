@@ -15,6 +15,10 @@ browser as Libertadores), and settings offers every round of every cup. Handoff 
 - Card: trophy button, cup `<select>`, `PhaseBrowser` shared with Libertadores; hosted cups
   get no column and count as secondary in the calendar (2026-11-30), whatever their host's view.
 
+- 2026-12-06: Tier B cups from ESPN: KNVB Beker and Johan Cruijff Schaal (Eredivisie),
+  Scottish Cup and League Cup (Scottish Premiership), Copa do Brasil and Supercopa do Brasil
+  (Brasileirão; never the state championships). No PT TV or highlights for them yet.
+
 ## To do, in order
 1. **Trophy button disabled until the cups are ingested**: done 2026-11-30 (all 12 cups and
    the four European/Libertadores competitions).
@@ -30,6 +34,10 @@ browser as Libertadores), and settings offers every round of every cup. Handoff 
    for the Trophée des Champions. **Highlights for cups**: Coppa Italia (Serie A channel) and DFB-Pokal (German Football channel) done; the other cups still to do.
 
 ## Open
+- Mini cards (Tier B leagues in the secondary view) get no cups button, so a Tier B
+  league's cups show only once it is moved to main, and in the calendar. OPEN: cups in minis.
+- Belgian, Greek and Austrian cups: TheSportsDB only, if `eventsround.php` reaches the later
+  rounds ([sources](../sources.md)). Turkish Cup: no free source.
 - Legend wording in the rounds tab ("plain = none, bar = secondary, shaded = main"); the owner may reword it.
 - A new edition with nothing played still shows the previous edition's phases (`keepPhases`), by design.
 - Calendar lines of a cup use the country flag, so they look like the league's; the
