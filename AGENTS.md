@@ -8,7 +8,7 @@ A single-package TypeScript project: Node ingestion scripts (`scripts/`, run wit
 fetch football providers into committed JSON snapshots, and a Vite React app (`src/`)
 renders them; settings and football facts live in `config/*.yaml`. Subagents load
 CLAUDE.md, but a brief restates what binds its task:
-- Only provider code touches the network; tests use recorded fixtures, never live calls.
+- Only provider code (with `src/live/`) touches the network; tests use recorded fixtures.
 - The UI reads only the canonical model in `src/model.ts`.
 - Never hardcode an uncertain football fact (rights, formats, ids); never change a config
   value, threshold or weight unless the owner asked.

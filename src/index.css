@@ -1627,6 +1627,57 @@ button {
 .m.live .t {
   color: var(--color-primary);
 }
+/* A live minute with the dot: tighter so "90+4'" fits the 31px column. */
+.m.minute .t {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 9px;
+  letter-spacing: -0.3px;
+}
+.m .live-dot {
+  display: inline-block;
+  width: 3px;
+  height: 3px;
+  margin-right: 2px;
+  vertical-align: middle;
+  border-radius: 50%;
+  background: var(--color-primary);
+}
+/* The live score between the names takes the live colour. */
+.m.live .score {
+  color: var(--color-primary);
+}
+/* The footer's spinner while the live check runs. */
+.live-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.spinner {
+  width: 8px;
+  height: 8px;
+  border: 1.5px solid var(--color-border);
+  border-top-color: var(--color-primary);
+  border-radius: 50%;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .spinner {
+    animation: spin 0.8s linear infinite;
+  }
+  .m .live-dot {
+    animation: pulse 1.6s ease-in-out infinite;
+  }
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes pulse {
+  50% {
+    opacity: 0.25;
+  }
+}
 .app-message {
   grid-template-rows: auto 1fr;
 }

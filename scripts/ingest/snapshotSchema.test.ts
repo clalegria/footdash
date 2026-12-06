@@ -62,6 +62,16 @@ describe("parseSnapshot", () => {
     expect(parsed?.competitions[0]).toMatchObject({ rounds, hostId: "h" });
   });
 
+  it("reads a competition's espn slugs back, and rejects a malformed one", () => {
+    const [first, ...rest] = snapshot.competitions;
+    if (first === undefined) throw new Error("no competition");
+    const espn = { slugs: ["uefa.champions", "uefa.champions_qual"], assists: true };
+    const withEspn = { ...snapshot, competitions: [{ ...first, espn }, ...rest] };
+    expect(parseSnapshot(JSON.stringify(withEspn))?.competitions[0]).toMatchObject({ espn });
+    const bad = { ...snapshot, competitions: [{ ...first, espn: { slugs: "x" } }, ...rest] };
+    expect(parseSnapshot(JSON.stringify(bad))).toBeNull();
+  });
+
   it("reads a competition's flagMark back", () => {
     const [first, ...rest] = snapshot.competitions;
     if (first === undefined) throw new Error("no competition");

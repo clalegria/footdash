@@ -4,6 +4,7 @@
  * is active. Pure: "now" is always passed in.
  */
 import type {
+  EspnLive,
   Match,
   Phase,
   Round,
@@ -54,6 +55,15 @@ export function hostOf(
 /** `hostId` for Competition: the id of the hosting league, or nothing. */
 export function hostIdField(host: CompetitionConfig | undefined): { hostId?: string } {
   return host === undefined ? {} : { hostId: host.id };
+}
+
+/** `espn` for Competition: the ESPN slugs of the live check (league, then qualifying), or nothing without an ESPN slug. */
+export function espnLiveField(config: CompetitionConfig): { espn?: EspnLive } {
+  const slug = config.providers.espn;
+  if (slug === undefined) return {};
+  const slugs = [slug];
+  if (config.providers.espn_qualifying !== undefined) slugs.push(config.providers.espn_qualifying);
+  return { espn: { slugs, assists: config.espn_assists } };
 }
 
 /** The tables view a competition starts in: config's `view`, else by tier; a hosted cup takes its host's. */
@@ -213,6 +223,7 @@ export function buildCompetitionData(
       ...roundInterestField(config),
       ...(rounds.length > 0 ? { rounds } : {}),
       ...hostIdField(host),
+      ...espnLiveField(config),
     },
     teams,
     standings,

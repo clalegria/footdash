@@ -1,0 +1,640 @@
+{
+  "leagues": [
+    {
+      "season": {
+        "year": 2026,
+        "startDate": "2026-07-01T04:00Z",
+        "displayName": "2026-27 Portuguese Primeira Liga",
+        "type": {
+          "abbreviation": "2026-27"
+        }
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "401885379",
+      "date": "2026-12-05T15:30Z",
+      "status": {
+        "clock": 5400,
+        "displayClock": "90'+4'",
+        "period": 2,
+        "type": {
+          "id": "28",
+          "name": "STATUS_FULL_TIME",
+          "state": "post",
+          "completed": true,
+          "description": "Full Time"
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "0",
+              "team": {
+                "id": "3472",
+                "displayName": "C.D. Nacional",
+                "shortDisplayName": "Nacional",
+                "name": "C.D. Nacional",
+                "abbreviation": "CDN",
+                "color": "000000",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3472.png"
+              }
+            },
+            {
+              "homeAway": "away",
+              "score": "4",
+              "team": {
+                "id": "1929",
+                "displayName": "Benfica",
+                "shortDisplayName": "Benfica",
+                "name": "Benfica",
+                "abbreviation": "SLB",
+                "color": "ca281d",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png"
+              }
+            }
+          ],
+          "details": [
+            {
+              "type": {
+                "text": "Goal"
+              },
+              "clock": {
+                "displayValue": "3'"
+              },
+              "team": {
+                "id": "1929"
+              },
+              "scoringPlay": true,
+              "redCard": false,
+              "yellowCard": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "220819",
+                  "displayName": "Vangelis Pavlidis"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Goal"
+              },
+              "clock": {
+                "displayValue": "21'"
+              },
+              "team": {
+                "id": "1929"
+              },
+              "scoringPlay": true,
+              "redCard": false,
+              "yellowCard": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "339191",
+                  "displayName": "Gianluca Prestianni"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "displayValue": "34'"
+              },
+              "team": {
+                "id": "3472"
+              },
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "216371",
+                  "displayName": "Matheus Dias Moreira Salgado"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "displayValue": "45'"
+              },
+              "team": {
+                "id": "1929"
+              },
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "224144",
+                  "displayName": "João Palhinha"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "displayValue": "50'"
+              },
+              "team": {
+                "id": "1929"
+              },
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "329691",
+                  "displayName": "Tomás Araújo"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "displayValue": "51'"
+              },
+              "team": {
+                "id": "1929"
+              },
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": []
+            },
+            {
+              "type": {
+                "text": "Goal"
+              },
+              "clock": {
+                "displayValue": "53'"
+              },
+              "team": {
+                "id": "1929"
+              },
+              "scoringPlay": true,
+              "redCard": false,
+              "yellowCard": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "220819",
+                  "displayName": "Vangelis Pavlidis"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "displayValue": "69'"
+              },
+              "team": {
+                "id": "3472"
+              },
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "406871",
+                  "displayName": "Deivison"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "displayValue": "73'"
+              },
+              "team": {
+                "id": "1929"
+              },
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "358451",
+                  "displayName": "Manu Silva"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "displayValue": "76'"
+              },
+              "team": {
+                "id": "3472"
+              },
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "405951",
+                  "displayName": "Njoya Kader"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Goal"
+              },
+              "clock": {
+                "displayValue": "84'"
+              },
+              "team": {
+                "id": "1929"
+              },
+              "scoringPlay": true,
+              "redCard": false,
+              "yellowCard": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "220819",
+                  "displayName": "Vangelis Pavlidis"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "displayValue": "90'+3'"
+              },
+              "team": {
+                "id": "3472"
+              },
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "228403",
+                  "displayName": "Liziero"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401885377",
+      "date": "2026-12-05T18:00Z",
+      "status": {
+        "clock": 5400,
+        "displayClock": "90'+10'",
+        "period": 2,
+        "type": {
+          "id": "28",
+          "name": "STATUS_FULL_TIME",
+          "state": "post",
+          "completed": true,
+          "description": "Full Time"
+        }
+      },
+      "competitions": [
+        {
+          "competitors": [
+            {
+              "homeAway": "home",
+              "score": "2",
+              "team": {
+                "id": "12215",
+                "displayName": "Santa Clara",
+                "shortDisplayName": "Santa Clara",
+                "name": "Santa Clara",
+                "abbreviation": "CDSC",
+                "color": "C60000",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12215.png"
+              }
+            },
+            {
+              "homeAway": "away",
+              "score": "2",
+              "team": {
+                "id": "437",
+                "displayName": "FC Porto",
+                "shortDisplayName": "FC Porto",
+                "name": "FC Porto",
+                "abbreviation": "FCP",
+                "color": "0000dd",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png"
+              }
+            }
+          ],
+          "details": [
+            {
+              "type": {
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "displayValue": "37'"
+              },
+              "team": {
+                "id": "12215"
+              },
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "298067",
+                  "displayName": "Vinícius Lopes"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Goal"
+              },
+              "clock": {
+                "displayValue": "47'"
+              },
+              "team": {
+                "id": "437"
+              },
+              "scoringPlay": true,
+              "redCard": false,
+              "yellowCard": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "307381",
+                  "displayName": "Gabri Veiga"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "displayValue": "60'"
+              },
+              "team": {
+                "id": "437"
+              },
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "307381",
+                  "displayName": "Gabri Veiga"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Goal"
+              },
+              "clock": {
+                "displayValue": "78'"
+              },
+              "team": {
+                "id": "437"
+              },
+              "scoringPlay": true,
+              "redCard": false,
+              "yellowCard": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "292268",
+                  "displayName": "Borja Sainz"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "displayValue": "82'"
+              },
+              "team": {
+                "id": "12215"
+              },
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "364653",
+                  "displayName": "João Gonçalves"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Goal"
+              },
+              "clock": {
+                "displayValue": "85'"
+              },
+              "team": {
+                "id": "12215"
+              },
+              "scoringPlay": true,
+              "redCard": false,
+              "yellowCard": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "357900",
+                  "displayName": "Leo Jacó"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "displayValue": "88'"
+              },
+              "team": {
+                "id": "437"
+              },
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "373520",
+                  "displayName": "Victor Froholdt"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "displayValue": "90'+6'"
+              },
+              "team": {
+                "id": "12215"
+              },
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "403567",
+                  "displayName": "Djé"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "displayValue": "90'+7'"
+              },
+              "team": {
+                "id": "437"
+              },
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "292268",
+                  "displayName": "Borja Sainz"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Goal - Header"
+              },
+              "clock": {
+                "displayValue": "90'+8'"
+              },
+              "team": {
+                "id": "12215"
+              },
+              "scoringPlay": true,
+              "redCard": false,
+              "yellowCard": false,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "290439",
+                  "displayName": "Welinton Torrão"
+                }
+              ]
+            },
+            {
+              "type": {
+                "text": "Yellow Card"
+              },
+              "clock": {
+                "displayValue": "90'+10'"
+              },
+              "team": {
+                "id": "12215"
+              },
+              "scoringPlay": false,
+              "redCard": false,
+              "yellowCard": true,
+              "penaltyKick": false,
+              "ownGoal": false,
+              "shootout": false,
+              "athletesInvolved": [
+                {
+                  "id": "306663",
+                  "displayName": "Pedro Ferreira"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

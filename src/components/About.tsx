@@ -268,10 +268,6 @@ function WhatsNew({
 
 const KNOWN_ISSUES: readonly { en: string; pt: string }[] = [
   {
-    en: "It isn’t live: the data is checked about once an hour, so a match that has already finished might still show as in progress.",
-    pt: "Não é em direto: os dados são verificados mais ou menos de hora a hora, por isso um jogo que já terminou pode ainda aparecer como a decorrer.",
-  },
-  {
     en: "The phone layout is basic: one league and one day at a time. It works best on a laptop or desktop screen.",
     pt: "A versão para telemóvel é simples: uma liga e um dia de cada vez. Funciona melhor num portátil ou computador.",
   },
@@ -284,8 +280,8 @@ const KNOWN_ISSUES: readonly { en: string; pt: string }[] = [
     pt: "Os resumos são associados pelo título do vídeo, por isso alguns jogos não têm resumo, ou podem ocasionalmente ter um vídeo que não é o verdadeiro resumo; em algumas competições, faltam quase todos ou mesmo todos.",
   },
   {
-    en: "Goals and assists tables often don’t update for several hours.",
-    pt: "As tabelas de golos e assistências muitas vezes demoram várias horas a atualizar.",
+    en: "Goals and assists tables can occasionally take a few hours to catch up, mostly in smaller leagues.",
+    pt: "As tabelas de golos e assistências podem ocasionalmente demorar algumas horas a atualizar, sobretudo nas ligas mais pequenas.",
   },
   {
     en: "Some highlight videos may be blocked in your country.",

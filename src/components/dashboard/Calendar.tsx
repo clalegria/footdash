@@ -20,6 +20,7 @@ import {
   highlightOf,
   type InterestFilter,
   isMatchDetailOpen,
+  liveMinuteLabel,
   matchInterest,
   passesInterestFilter,
   shortChannels,
@@ -124,9 +125,12 @@ export function MatchLine({
   pastDay,
   open,
   onFlip,
+  now,
 }: {
   match: Match;
   lookups: Lookups;
+  /** The ticking clock, so a live minute moves; left out, the minute is read when drawn. */
+  now?: Date | undefined;
   /** On a day before today the kick-off time is noise, so it is left out. */
   pastDay: boolean;
   /** Whether the goal detail is showing. */
@@ -141,18 +145,29 @@ export function MatchLine({
   const awayShort = awayTeam?.shortName ?? match.away.name;
 
   const isOff = match.status === "POSTPONED" || match.status === "CANCELLED";
-  let left: string;
+  // The minute of a live match that has live data; "agora" when only the clock says it is live.
+  const minute =
+    match.status === "LIVE" && match.liveClock !== undefined
+      ? liveMinuteLabel(match.liveClock, now ?? new Date(), t)
+      : undefined;
+  let left: ReactNode;
   if (match.status === "POSTPONED" || match.status === "CANCELLED") {
     left = t.statusShort[match.status];
+  } else if (minute !== undefined) {
+    left = (
+      <>
+        <span className="live-dot" aria-hidden="true" />
+        {minute}
+      </>
+    );
   } else if (match.status === "LIVE") {
-    // Live scores are out of scope: a snapshot's score would be hours old.
     left = t.statusLong.LIVE;
   } else {
     // A finished match keeps its kickoff time here; the score sits between the names.
     left = formatKickoffTime(match.kickoffUtc);
   }
   const score =
-    match.score !== undefined && match.status === "FINISHED"
+    match.score !== undefined && (match.status === "FINISHED" || match.status === "LIVE")
       ? `${match.score.home}–${match.score.away}`
       : undefined;
 
@@ -164,6 +179,8 @@ export function MatchLine({
   if (match.status === "FINISHED") classes.push("done");
   // "agora" / "now" sits in the kick-off column, coloured; on a past day that column is hidden.
   if (match.status === "LIVE" && showLeft) classes.push("live");
+  // A live minute ("90+4'") needs the tighter type; plain "agora" keeps the normal size.
+  if (minute !== undefined && showLeft) classes.push("minute");
   if (isOff) classes.push("off");
   if (competition?.tier === "B") classes.push("b");
   classes.push(`i${matchInterest(match, lookups.main, lookups.secondary, lookups.rounds)}`);
@@ -176,7 +193,9 @@ export function MatchLine({
     match.round === undefined ? undefined : (t.phaseName[match.round] ?? match.round),
     match.status === "SCHEDULED" || match.status === "FINISHED"
       ? undefined
-      : t.statusLong[match.status],
+      : minute === undefined
+        ? t.statusLong[match.status]
+        : t.liveAt(minute),
   ]
     .filter((part) => part !== undefined && part !== "")
     .join(" · ");
@@ -359,6 +378,7 @@ function CenterButton({ onClick }: { onClick: () => void }) {
 export function DayColumn({
   bucket,
   nowTime,
+  now,
   lookups,
   goalsOpen,
   flippedGoals,
@@ -369,6 +389,8 @@ export function DayColumn({
 }: {
   bucket: DayBucket;
   nowTime: string;
+  /** The ticking clock, passed to the lines for a live match's minute. */
+  now?: Date | undefined;
   lookups: Lookups;
   goalsOpen: boolean;
   flippedGoals: ReadonlySet<string>;
@@ -391,6 +413,7 @@ export function DayColumn({
         key={match.id}
         match={match}
         lookups={lookups}
+        now={now}
         pastDay={bucket.isPast}
         open={isMatchDetailOpen(match, goalsOpen, flippedGoals)}
         onFlip={() => onFlipGoals(match.id)}
@@ -546,6 +569,7 @@ export function Calendar({ days, ...source }: Props) {
             key={bucket.key}
             bucket={bucket}
             nowTime={nowTime}
+            now={source.now}
             lookups={lookups}
             goalsOpen={goalsOpen}
             flippedGoals={flippedGoals}
@@ -614,6 +638,7 @@ function PhoneDayPager({ source }: { source: CalendarSource }) {
           <DayColumn
             bucket={bucket}
             nowTime={nowTime}
+            now={source.now}
             lookups={lookups}
             goalsOpen={source.goalsOpen}
             flippedGoals={source.flippedGoals}
@@ -653,6 +678,7 @@ function PhoneDayList({ source }: { source: CalendarSource }) {
           key={bucket.key}
           bucket={bucket}
           nowTime={nowTime}
+          now={source.now}
           lookups={lookups}
           goalsOpen={source.goalsOpen}
           flippedGoals={source.flippedGoals}

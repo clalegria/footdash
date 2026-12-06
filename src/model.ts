@@ -38,6 +38,32 @@ export type Competition = {
   rounds?: Round[];
   /** A cup shown inside this league's card (config `cups:`), not as a column of its own; absent for everything else. */
   hostId?: string;
+  /** Where the browser's live check (src/live/) asks ESPN; absent for a competition ESPN lacks. */
+  espn?: EspnLive;
+};
+
+/** ESPN leagues of a competition, for the live check; from config `providers`. */
+export type EspnLive = {
+  /** The league slug, then the qualifying one if any, e.g. ["uefa.champions", "uefa.champions_qual"]. */
+  slugs: string[];
+  /** Whether ESPN gives assists for it (config `espn_assists`). */
+  assists: boolean;
+};
+
+/**
+ * Where a live match stood at the browser's last live check (src/live/); never written by
+ * the ingest. The UI moves `minute` on from `checkedUtc` while the page stays open.
+ */
+export type LiveClock = {
+  /** 1 and 2 are the halves, 3 and 4 extra time, 5 the shoot-out. */
+  period: number;
+  /** Minutes played at the check: 67 for "67'", 45 for "45'+2'". */
+  minute: number;
+  /** Stoppage minutes past the half's end at the check: 2 for "45'+2'", else 0. */
+  addedMinutes: number;
+  /** Set while play is stopped: half-time, the break before or within extra time, or the shoot-out. */
+  pause?: "half-time" | "extra-time-break" | "shoot-out";
+  checkedUtc: string;
 };
 
 /**
@@ -152,6 +178,8 @@ export type Match = {
    * Set, possibly empty, on every finished ESPN match; absent means never read.
    */
   redCards?: RedCard[];
+  /** Set only in the browser, on a match the live check found in play. */
+  liveClock?: LiveClock;
 };
 
 /** One red card of a finished match. */

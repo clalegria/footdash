@@ -47,6 +47,13 @@ import {
 import { effectiveTiers, readTeamTiers } from "../lib/teamTiers.js";
 import { formatUpdated } from "../lib/time.js";
 import { useIsPhone } from "../lib/useIsPhone.js";
+import {
+  applyLiveCheck,
+  type LiveCheck,
+  liveTargets,
+  readRecentLiveCheck,
+  runLiveCheck,
+} from "../live/index.js";
 import type { Competition, Snapshot, TablesView, Team } from "../model.js";
 
 /** Home: the desktop dashboard (tables on top, the day calendar below). */
@@ -56,6 +63,8 @@ type LoadState =
   | { status: "loading" }
   | { status: "failed" }
   | { status: "ready"; snapshot: Snapshot };
+
+type LiveState = { status: "idle" } | { status: "loading" } | { status: "done"; check: LiveCheck };
 
 /** A league card's classes: continental competitions get their own header colour. */
 function cardClass(flag: string | undefined): string {
@@ -68,6 +77,8 @@ function Dashboard() {
   const { lang, t } = useLang();
   const isPhone = useIsPhone();
   const [state, setState] = useState<LoadState>({ status: "loading" });
+  // The live check: idle (nothing in play, or not started), running, or done.
+  const [live, setLive] = useState<LiveState>({ status: "idle" });
   // The calendar and the freshness warning are measured from this moment; it ticks each
   // minute so an open tab moves the "now" marker and flips kicked-off matches to live.
   const [now, setNow] = useState(() => new Date());
@@ -162,6 +173,28 @@ function Dashboard() {
     };
   }, []);
 
+  // Once the snapshot is on screen, look for matches in play now: use a check made in the
+  // last few minutes, else run one. Once per page load; there is no timer.
+  useEffect(() => {
+    if (state.status !== "ready") return;
+    const snapshot = state.snapshot;
+    const when = new Date();
+    if (liveTargets(snapshot, when).length === 0) return;
+    const recent = readRecentLiveCheck(snapshot, when);
+    if (recent !== null) {
+      setLive({ status: "done", check: recent });
+      return;
+    }
+    let cancelled = false;
+    setLive({ status: "loading" });
+    runLiveCheck(snapshot, when).then((check) => {
+      if (!cancelled) setLive({ status: "done", check });
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [state]);
+
   if (state.status !== "ready") {
     return (
       <div className="app app-message">
@@ -180,7 +213,9 @@ function Dashboard() {
     );
   }
 
-  const snapshot = state.snapshot;
+  // The snapshot, with the live check laid over it once that has arrived.
+  const snapshot =
+    live.status === "done" ? applyLiveCheck(state.snapshot, live.check) : state.snapshot;
   const tiers = effectiveTiers(storedTiers, snapshot);
   const chosenTeamIds = [...tiers.main, ...tiers.secondary];
   // Rounds the owner counts as main or secondary; their matches skip the secondary-view rule.
@@ -555,7 +590,18 @@ function Dashboard() {
           <Calendar {...calendarProps} days={calendarDays} />
         )}
       </div>
-      <Footer utc={snapshot.checkedUtc ?? snapshot.generatedUtc} />
+      <Footer
+        utc={snapshot.checkedUtc ?? snapshot.generatedUtc}
+        live={
+          live.status === "idle"
+            ? undefined
+            : live.status === "loading"
+              ? { status: "loading" }
+              : live.check.failed
+                ? { status: "failed" }
+                : { status: "done", checkedUtc: live.check.checkedUtc }
+        }
+      />
     </div>
   );
 }

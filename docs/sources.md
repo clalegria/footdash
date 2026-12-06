@@ -87,6 +87,16 @@ for the Taça da Liga and Supertaça only; API-Football is not used.
   50 per list; no nationality (athlete has only id, name, headshot, jersey; checked 2026-12-04).
 - `broadcasts` are US-only (`[{market, names}]`, e.g. "USA Net"); used as the US channel.
   Another `region` returns none.
+- **Live check from the browser** (`src/live/`; the one place a browser calls a provider):
+  the scoreboard and `/summary` answer with `Access-Control-Allow-Origin: *`. A day's
+  `?dates=YYYYMMDD` is the **New York day**, not UTC (checked 2026-12-06: Brasileirão 00:30Z
+  kick-offs sit on the day before; aus.1/jpn.1 04:00Z is the previous day on 2026-11-07 but the
+  same day on 2026-11-01, so it follows New York's daylight time). A match in play has
+  `status.period`, `displayClock` ("67'", "45'+2'") and its goals and cards already in
+  `details[]`. Seen live: `STATUS_HALFTIME` (clock stays "45'+2'"). **Not seen, guessed**
+  (`PAUSES` in `src/live/parse.ts`): `STATUS_END_OF_REGULATION`, `STATUS_END_OF_EXTRATIME`
+  (extra-time breaks), `STATUS_SHOOTOUT`; unknown names get no pause. Check them on the first
+  live extra-time match.
 - **Risk**: unofficial and undocumented; the range format already broke. Validate with
   zod and keep the last good snapshot on failure.
 

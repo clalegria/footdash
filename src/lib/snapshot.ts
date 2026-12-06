@@ -1,7 +1,7 @@
 /**
  * Loading the one file the app reads: /data/dashboard.json, whose shape is the
- * `Snapshot` type in src/model.ts. Written by the ingest; the browser never
- * calls a provider.
+ * `Snapshot` type in src/model.ts. Written by the ingest; the only provider the
+ * browser calls is ESPN, for live scores (src/live/).
  */
 import { z } from "zod";
 import type { Snapshot } from "../model.js";

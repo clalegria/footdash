@@ -10,8 +10,9 @@ competitions, at `footdash.clalegria.dev`. One user: Cláudio (`clalegria`).
 - **Static snapshot site**: a GitHub Actions cron ingests providers into one JSON snapshot in
   Cloudflare R2, which a tiny Worker serves at `/data/` beside the static app, publicly
   (shared with friends; `noindex`). No server, no database; `data/` (history, highlights, goals) is in git. Design: `docs/design/product.md`.
-- **Out of scope**: live scores, player/squad/transfer data, match stats (beyond a finished
-  match's scorers and assists), betting, accounts.
+- **Out of scope**: player/squad/transfer data, match stats (beyond a match's scorers,
+  assists and red cards), betting, accounts. Live scores are only a one-off check on page
+  load (`src/live/`), never polling.
   Link out to Zerozero or Transfermarkt instead.
 
 ## Commands
@@ -38,7 +39,8 @@ any other ingest.
 
 ## Invariants
 - **Only providers touch the network** (`scripts/*/providers/`, `scripts/probe/`, R2 in
-  `scripts/lib/r2.ts` and `scripts/data/`);
+  `scripts/lib/r2.ts` and `scripts/data/`, and `src/live/`, the browser's live-score check
+  of ESPN);
   everything else is pure and tested against recorded fixtures.
 - **The UI reads only the canonical model** (`src/model.ts`); provider quirks never leave
   `providers/`.

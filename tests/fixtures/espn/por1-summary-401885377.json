@@ -1,0 +1,128 @@
+{
+  "header": {
+    "competitions": [
+      {
+        "competitors": [
+          {
+            "homeAway": "home",
+            "id": "12215"
+          },
+          {
+            "homeAway": "away",
+            "id": "437"
+          }
+        ]
+      }
+    ]
+  },
+  "keyEvents": [
+    {
+      "type": {
+        "text": "Goal"
+      },
+      "clock": {
+        "displayValue": "47'"
+      },
+      "scoringPlay": true,
+      "team": {
+        "id": "437"
+      },
+      "shootout": false,
+      "participants": [
+        {
+          "athlete": {
+            "id": "307381",
+            "displayName": "Gabri Veiga"
+          }
+        },
+        {
+          "athlete": {
+            "id": "364815",
+            "displayName": "Samu Aghehowa"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "text": "Goal"
+      },
+      "clock": {
+        "displayValue": "78'"
+      },
+      "scoringPlay": true,
+      "team": {
+        "id": "437"
+      },
+      "shootout": false,
+      "participants": [
+        {
+          "athlete": {
+            "id": "292268",
+            "displayName": "Borja Sainz"
+          }
+        },
+        {
+          "athlete": {
+            "id": "373520",
+            "displayName": "Victor Froholdt"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "text": "Goal"
+      },
+      "clock": {
+        "displayValue": "85'"
+      },
+      "scoringPlay": true,
+      "team": {
+        "id": "12215"
+      },
+      "shootout": false,
+      "participants": [
+        {
+          "athlete": {
+            "id": "357900",
+            "displayName": "Leo Jacó"
+          }
+        },
+        {
+          "athlete": {
+            "id": "403567",
+            "displayName": "Djé"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "text": "Goal - Header"
+      },
+      "clock": {
+        "displayValue": "90'+8'"
+      },
+      "scoringPlay": true,
+      "team": {
+        "id": "12215"
+      },
+      "shootout": false,
+      "participants": [
+        {
+          "athlete": {
+            "id": "290439",
+            "displayName": "Welinton Torrão"
+          }
+        },
+        {
+          "athlete": {
+            "id": "364653",
+            "displayName": "João Gonçalves"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -100,7 +100,7 @@ function toTeam(espnTeam: EspnTeam, resolver: TeamResolver): Team {
 }
 
 /** A whole number from ESPN's score (a string, or a number for shoot-outs), or null. */
-function parseGoals(value: string | number | undefined): number | null {
+export function parseGoals(value: string | number | undefined): number | null {
   if (value === undefined) return null;
   const goals = typeof value === "number" ? value : Number.parseInt(value, 10);
   return Number.isNaN(goals) ? null : goals;
@@ -164,7 +164,7 @@ function goalsMatchScore(goals: Goal[], score: Score): boolean {
  * assists). Null when an entry is unreadable or the goals do not add up to the score:
  * better no goals than wrong ones.
  */
-function goalsFromDetails(
+export function goalsFromDetails(
   details: EspnDetail[],
   homeTeamId: string,
   awayTeamId: string,

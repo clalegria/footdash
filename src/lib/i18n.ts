@@ -58,6 +58,14 @@ export type Dictionary = {
   statusLong: Record<MatchStatus, string>;
   /** "Verificado às 00:02": the footer's one line. */
   checkedAt: (time: string) => string;
+  /** The footer's live-scores item: while checking, when done, and when it failed. */
+  liveChecking: string;
+  liveCheckedAt: (time: string) => string;
+  liveUnavailable: string;
+  /** What a live match's minute column says during a pause. */
+  livePause: Record<"half-time" | "extra-time-break" | "shoot-out", string>;
+  /** The live minute's tooltip, e.g. "Ao vivo · 67'". */
+  liveAt: (minute: string) => string;
   /** The header warning; `when` is a formatted date and time. */
   staleWarning: (when: string) => string;
   lateWarning: (when: string) => string;
@@ -255,6 +263,11 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
       CANCELLED: "Cancelado",
     },
     checkedAt: (time) => `Verificado às ${time}`,
+    liveChecking: "A verificar resultados ao vivo…",
+    liveCheckedAt: (time) => `Ao vivo: ${time}`,
+    liveUnavailable: "Resultados ao vivo indisponíveis",
+    livePause: { "half-time": "Int.", "extra-time-break": "Prol.", "shoot-out": "Pen." },
+    liveAt: (minute) => `Ao vivo · ${minute}`,
     staleWarning: (when) => `Dados de ${when} · atualização falhou`,
     lateWarning: (when) => `Dados de ${when} · verificação em atraso`,
     dayEarlier: "Dia anterior",
@@ -506,6 +519,11 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
       CANCELLED: "Cancelled",
     },
     checkedAt: (time) => `Checked at ${time}`,
+    liveChecking: "Checking live scores…",
+    liveCheckedAt: (time) => `Live scores: ${time}`,
+    liveUnavailable: "Live scores unavailable",
+    livePause: { "half-time": "HT", "extra-time-break": "ET", "shoot-out": "Pens" },
+    liveAt: (minute) => `Live · ${minute}`,
     staleWarning: (when) => `Data from ${when} · update failed`,
     lateWarning: (when) => `Data from ${when} · check overdue`,
     dayEarlier: "Earlier day",

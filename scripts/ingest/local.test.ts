@@ -96,6 +96,28 @@ describe("applyConfig", () => {
     expect(league !== undefined && "hostId" in league).toBe(false);
   });
 
+  it("refreshes espn from config, and drops it when the competition has no ESPN slug", () => {
+    const before = snapshotOf();
+    const league = before.competitions.find((c) => c.id === "liga-portugal");
+    if (league !== undefined) league.espn = { slugs: ["old.slug"], assists: false };
+    const { snapshot } = applyConfig(before, options());
+    const refreshed = snapshot.competitions.find((c) => c.id === "liga-portugal");
+    expect(refreshed?.espn).toEqual({
+      slugs: [configOf("liga-portugal").providers.espn],
+      assists: configOf("liga-portugal").espn_assists,
+    });
+    const noEspn: CompetitionConfig = {
+      ...configOf("liga-portugal"),
+      providers: { thesportsdb: 1 },
+    };
+    const again = applyConfig(
+      before,
+      options({ competitions: [noEspn, configOf("champions-league")] }),
+    );
+    const dropped = again.snapshot.competitions.find((c) => c.id === "liga-portugal");
+    expect(dropped !== undefined && "espn" in dropped).toBe(false);
+  });
+
   it("carries flag_mark from config as flagMark, and leaves it out when unset", () => {
     const marked: CompetitionConfig = { ...configOf("liga-portugal"), flag_mark: "2" };
     const { snapshot } = applyConfig(

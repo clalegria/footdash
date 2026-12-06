@@ -7,7 +7,14 @@
 import { isContinentalFlag } from "../../src/lib/flags.js";
 import type { Competition, Phase, Snapshot, StandingRow, Team } from "../../src/model.js";
 import type { CompetitionConfig } from "../lib/config.js";
-import { defaultViewOf, flagMarkField, hostIdField, hostOf, roundInterestField } from "./build.js";
+import {
+  defaultViewOf,
+  espnLiveField,
+  flagMarkField,
+  hostIdField,
+  hostOf,
+  roundInterestField,
+} from "./build.js";
 import { applyHighlights, type HighlightReport, type HighlightsInput } from "./highlights.js";
 import { referencedTeamIds } from "./merge.js";
 import { applyTv, type TvConfig } from "./tv.js";
@@ -61,6 +68,7 @@ function withConfig(
     ...roundInterestField(config),
     ...(old.rounds === undefined ? {} : { rounds: old.rounds }),
     ...hostIdField(host),
+    ...espnLiveField(config),
   };
 }
 

@@ -132,6 +132,7 @@ export const snapshotSchema = z.object({
       defaultView: z.enum(["main", "secondary", "national"]),
       rounds: z.array(z.object({ id: z.string(), name: z.string() })).optional(),
       hostId: z.string().optional(),
+      espn: z.object({ slugs: z.array(z.string()), assists: z.boolean() }).optional(),
     }),
   ),
   teams: z.array(

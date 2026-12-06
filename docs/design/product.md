@@ -3,8 +3,11 @@ What footdash shows and how it is put together. DECIDED unless marked.
 
 ## Scope
 - DECIDED: one question, "what's going on this week?", for one user. A few refreshes a day.
-- DECIDED, out of scope: live scores, player databases, transfers, squads, xG, match stats,
+- DECIDED, out of scope: player databases, transfers, squads, xG, match stats,
   lineups, betting odds, user accounts. Link out (Zerozero, Transfermarkt) instead.
+- DECIDED (2026-12-06): live scores, checked once per page load (at most every 5 minutes)
+  by the browser straight from ESPN (`src/live/`), for matches in play or not yet caught up
+  by the snapshot: score, minute, goals, assists and red cards. No live tables, no polling.
 
 ## Competition tiers
 Tiers live in `config/competitions.yaml`; this is what each tier shows.

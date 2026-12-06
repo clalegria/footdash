@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import type { Match, SourceStatus, StandingRow } from "../model.js";
+import type { LiveClock, Match, SourceStatus, StandingRow } from "../model.js";
 import {
   ageMinutes,
   bucketMatches,
@@ -13,6 +13,7 @@ import {
   highlightOf,
   isGoalDetailOpen,
   isMatchDetailOpen,
+  liveMinuteLabel,
   matchDayRange,
   matchInterest,
   minuteOrder,
@@ -26,6 +27,7 @@ import {
   tvTitle,
   withClockStatus,
 } from "./dashboard.js";
+import { DICTIONARY } from "./i18n.js";
 
 function makeRows(count: number): StandingRow[] {
   const rows: StandingRow[] = [];
@@ -421,7 +423,8 @@ describe("goal detail", () => {
     expect(hasGoalDetail({ ...finished, goals: [] })).toBe(false);
     const { goals: _goals, ...noGoals } = finished;
     expect(hasGoalDetail(noGoals)).toBe(false);
-    expect(hasGoalDetail({ ...finished, status: "LIVE" })).toBe(false);
+    expect(hasGoalDetail({ ...finished, status: "LIVE" })).toBe(true);
+    expect(hasGoalDetail({ ...finished, status: "SCHEDULED" })).toBe(false);
   });
 
   it("a 0-0 with a red card has detail", () => {
@@ -433,7 +436,7 @@ describe("goal detail", () => {
     };
     expect(hasGoalDetail(redOnly)).toBe(true);
     expect(hasGoalDetail({ ...redOnly, redCards: [] })).toBe(false);
-    expect(hasGoalDetail({ ...redOnly, status: "LIVE" })).toBe(false);
+    expect(hasGoalDetail({ ...redOnly, status: "LIVE" })).toBe(true);
   });
 
   it("merges red cards into the goals in match order, stoppage time included", () => {
@@ -537,6 +540,14 @@ describe("TV detail", () => {
     expect(hasTvDetail({ ...upcoming, status: "POSTPONED" })).toBe(true);
     expect(hasTvDetail({ ...upcoming, status: "FINISHED" })).toBe(false);
     expect(hasTvDetail({ ...upcoming, status: "CANCELLED" })).toBe(false);
+    // A live match with goals opens its goals, not the TV panel.
+    const liveWithGoal: Match = {
+      ...upcoming,
+      status: "LIVE",
+      goals: [{ minute: "12'", side: "home", scorer: "A. Silva", ownGoal: false, penalty: false }],
+    };
+    expect(hasTvDetail(liveWithGoal)).toBe(false);
+    expect(hasGoalDetail(liveWithGoal)).toBe(true);
     expect(showsTvSlot({ ...upcoming, status: "FINISHED" })).toBe(false);
     expect(showsTvSlot({ ...upcoming, status: "SCHEDULED" })).toBe(true);
   });
@@ -633,6 +644,53 @@ describe("round matches", () => {
   it("sorts a round match above a plain one", () => {
     const sorted = sortByInterest([other, final], none, none, secondaryRound);
     expect(sorted.map((m) => m.id)).toEqual(["final", "other"]);
+  });
+});
+
+describe("liveMinuteLabel", () => {
+  const t = DICTIONARY.en;
+  const checked = "2026-11-29T15:50:00Z";
+  const clock = (over: Partial<LiveClock>): LiveClock => ({
+    period: 2,
+    minute: 67,
+    addedMinutes: 0,
+    checkedUtc: checked,
+    ...over,
+  });
+  const at = (minutes: number) => new Date(new Date(checked).getTime() + minutes * 60000);
+
+  it("shows the minute and ticks it forward by whole minutes", () => {
+    expect(liveMinuteLabel(clock({}), at(0), t)).toBe("67'");
+    expect(liveMinuteLabel(clock({}), at(5), t)).toBe("72'");
+    expect(liveMinuteLabel(clock({}), new Date(at(5).getTime() + 59000), t)).toBe("72'");
+  });
+
+  it("never goes back when now is before the check", () => {
+    expect(liveMinuteLabel(clock({}), at(-3), t)).toBe("67'");
+  });
+
+  it("shows the pause label and does not tick", () => {
+    const pause = clock({ period: 1, minute: 45, pause: "half-time" });
+    expect(liveMinuteLabel(pause, at(4), t)).toBe("HT");
+    expect(liveMinuteLabel({ ...pause, pause: "extra-time-break" }, at(4), t)).toBe("ET");
+    expect(liveMinuteLabel({ ...pause, pause: "shoot-out" }, at(4), t)).toBe("Pens");
+    expect(liveMinuteLabel(pause, at(4), DICTIONARY.pt)).toBe("Int.");
+  });
+
+  it("caps at the end of the half with a plus once the minute runs past it", () => {
+    expect(liveMinuteLabel(clock({ minute: 88 }), at(2), t)).toBe("90'");
+    expect(liveMinuteLabel(clock({ minute: 88 }), at(3), t)).toBe("90+'");
+    expect(liveMinuteLabel(clock({ period: 1, minute: 44 }), at(5), t)).toBe("45+'");
+    expect(liveMinuteLabel(clock({ period: 3, minute: 104 }), at(2), t)).toBe("105+'");
+    expect(liveMinuteLabel(clock({ period: 4, minute: 119 }), at(2), t)).toBe("120+'");
+  });
+
+  it("counts added time forward, up to 15 minutes", () => {
+    const added = clock({ minute: 90, addedMinutes: 2 });
+    expect(liveMinuteLabel(added, at(0), t)).toBe("90+2'");
+    expect(liveMinuteLabel(added, at(3), t)).toBe("90+5'");
+    expect(liveMinuteLabel(added, at(13), t)).toBe("90+15'");
+    expect(liveMinuteLabel(added, at(14), t)).toBe("90+'");
   });
 });
 

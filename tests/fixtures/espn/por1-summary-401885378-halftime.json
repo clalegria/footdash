@@ -1,0 +1,95 @@
+{
+  "header": {
+    "competitions": [
+      {
+        "competitors": [
+          {
+            "homeAway": "home",
+            "id": "3822"
+          },
+          {
+            "homeAway": "away",
+            "id": "21581"
+          }
+        ]
+      }
+    ]
+  },
+  "keyEvents": [
+    {
+      "type": {
+        "text": "Goal"
+      },
+      "clock": {
+        "displayValue": "13'"
+      },
+      "scoringPlay": true,
+      "team": {
+        "id": "21581"
+      },
+      "shootout": false,
+      "participants": [
+        {
+          "athlete": {
+            "id": "156818",
+            "displayName": "Sebastián Pérez"
+          }
+        },
+        {
+          "athlete": {
+            "id": "231196",
+            "displayName": "Jeremy Livolant"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "text": "Own Goal"
+      },
+      "clock": {
+        "displayValue": "21'"
+      },
+      "scoringPlay": true,
+      "team": {
+        "id": "3822"
+      },
+      "shootout": false,
+      "participants": [
+        {
+          "athlete": {
+            "id": "367661",
+            "displayName": "Silvi Clua"
+          }
+        }
+      ]
+    },
+    {
+      "type": {
+        "text": "Goal"
+      },
+      "clock": {
+        "displayValue": "45'+1'"
+      },
+      "scoringPlay": true,
+      "team": {
+        "id": "3822"
+      },
+      "shootout": false,
+      "participants": [
+        {
+          "athlete": {
+            "id": "353127",
+            "displayName": "Tamble"
+          }
+        },
+        {
+          "athlete": {
+            "id": "358393",
+            "displayName": "Francisco Petrasso"
+          }
+        }
+      ]
+    }
+  ]
+}

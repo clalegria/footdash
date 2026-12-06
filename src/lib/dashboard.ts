@@ -3,8 +3,16 @@
  * into the calendar's days, and the wording of data freshness. No React here.
  */
 
-import type { Highlight, Match, RedCard, SourceStatus, StandingRow, TvInfo } from "../model.js";
-import { DICTIONARY, type Lang } from "./i18n.js";
+import type {
+  Highlight,
+  LiveClock,
+  Match,
+  RedCard,
+  SourceStatus,
+  StandingRow,
+  TvInfo,
+} from "../model.js";
+import { DICTIONARY, type Dictionary, type Lang } from "./i18n.js";
 import type { RoundMatches } from "./roundTiers.js";
 import { calendarDays, madeiraDayKey } from "./time.js";
 
@@ -184,10 +192,35 @@ export function withClockStatus(match: Match, now: string | Date): Match {
   return { ...match, status: "LIVE" };
 }
 
-/** A finished match with at least one goal or red card has detail to open. */
+/** Where each period ends on the clock: 45, 90, then the two halves of extra time. */
+const PERIOD_END = [0, 45, 90, 105, 120];
+/** Stoppage past this many added minutes is shown as a bare "90+'". */
+const MAX_ADDED = 15;
+
+/**
+ * The minute of a live match, ticking forward from when it was checked: "67'", "90+3'".
+ * A pause shows its own label. Past the end of a period with no added time known, "45+'".
+ */
+export function liveMinuteLabel(clock: LiveClock, now: Date, t: Dictionary): string {
+  if (clock.pause !== undefined) return t.livePause[clock.pause];
+  // Whole minutes since the check, never negative (a clock a little behind the check's).
+  const elapsed = Math.max(
+    0,
+    Math.floor((now.getTime() - new Date(clock.checkedUtc).getTime()) / 60000),
+  );
+  const end = PERIOD_END[clock.period] ?? 120;
+  if (clock.addedMinutes > 0) {
+    const added = clock.addedMinutes + elapsed;
+    return added > MAX_ADDED ? `${end}+'` : `${end}+${added}'`;
+  }
+  const minute = clock.minute + elapsed;
+  return minute <= end ? `${minute}'` : `${end}+'`;
+}
+
+/** A finished or live match with at least one goal or red card has detail to open. */
 export function hasGoalDetail(match: Match): boolean {
   return (
-    match.status === "FINISHED" &&
+    (match.status === "FINISHED" || match.status === "LIVE") &&
     ((match.goals?.length ?? 0) > 0 || playerRedCards(match).length > 0)
   );
 }
@@ -218,9 +251,13 @@ export function highlightOf(match: Match): Highlight | undefined {
   return match.status === "FINISHED" ? match.highlight : undefined;
 }
 
-/** A match still to be played with any channel known has a TV panel to open. */
+/** A match still to be played with any channel known has a TV panel to open; a live one with goals opens those instead. */
 export function hasTvDetail(match: Match): boolean {
-  return showsTvSlot(match) && (match.tvPt !== undefined || (match.tvAbroad?.length ?? 0) > 0);
+  return (
+    showsTvSlot(match) &&
+    !hasGoalDetail(match) &&
+    (match.tvPt !== undefined || (match.tvAbroad?.length ?? 0) > 0)
+  );
 }
 
 /**

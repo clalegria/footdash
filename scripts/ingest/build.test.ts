@@ -5,6 +5,7 @@ import {
   buildCompetitionData,
   carryOverPhases,
   defaultViewOf,
+  espnLiveField,
   hostOf,
   needsFullHistory,
   type Windows,
@@ -52,6 +53,7 @@ describe("buildCompetitionData", () => {
       ...(config.flag !== undefined ? { flag: config.flag } : {}),
       cutLines: config.cut_lines,
       defaultView: "main",
+      espn: { slugs: [config.providers.espn], assists: config.espn_assists },
     });
   });
 
@@ -294,6 +296,46 @@ describe("rounds and host of a cup", () => {
     expect(hostOf(host, competitionsFile.competitions)).toBeUndefined();
     expect(defaultViewOf(cup)).toBe("secondary");
     expect(defaultViewOf(cup, host)).toBe(defaultViewOf(host));
+  });
+});
+
+describe("espnLiveField and Competition.espn", () => {
+  it("lists the league slug and then the qualifying one, with the assists flag from config", () => {
+    const config = configOf("champions-league");
+    const { providers } = config;
+    expect(providers.espn).toBeDefined();
+    expect(providers.espn_qualifying).toBeDefined();
+    const field = espnLiveField(config);
+    expect(field.espn?.slugs).toEqual([providers.espn, providers.espn_qualifying]);
+    expect(field.espn?.assists).toBe(config.espn_assists);
+  });
+
+  it("has only the league slug when there is no qualifying one", () => {
+    const config = configOf("liga-portugal");
+    expect(espnLiveField(config).espn?.slugs).toEqual([config.providers.espn]);
+  });
+
+  it("carries the assists flag off for a league without assists", () => {
+    const config = { ...configOf("liga-portugal"), espn_assists: false };
+    expect(espnLiveField(config).espn?.assists).toBe(false);
+  });
+
+  it("leaves espn out without an ESPN slug", () => {
+    const config = { ...configOf("liga-portugal"), providers: { thesportsdb: 1 } };
+    expect(espnLiveField(config)).toEqual({});
+  });
+
+  it("is on the built competition, and absent without a slug", () => {
+    const withEspn = buildCompetitionData(
+      configOf("liga-portugal"),
+      ligaPortugalProvider(),
+      NOW,
+      windows,
+    );
+    expect(withEspn.competition.espn?.slugs).toEqual([configOf("liga-portugal").providers.espn]);
+    const config = { ...configOf("liga-portugal"), providers: { thesportsdb: 1 } };
+    const without = buildCompetitionData(config, ligaPortugalProvider(), NOW, windows);
+    expect("espn" in without.competition).toBe(false);
   });
 });
 
