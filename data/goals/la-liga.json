@@ -4067,6 +4067,26 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401882785": {
+      "kickoffUtc": "2026-12-06T15:15:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-159317",
+          "scorerName": "Aymeric Laporte",
+          "assistId": "espn-209579",
+          "assistName": "Álex Berenguer",
+          "teamId": "athletic-club",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-356000",
+          "scorerName": "Dean Huijsen",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

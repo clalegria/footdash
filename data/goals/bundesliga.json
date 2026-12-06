@@ -3310,6 +3310,20 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401884711": {
+      "kickoffUtc": "2026-12-06T14:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-186381",
+          "scorerName": "Serhou Guirassy",
+          "assistId": "espn-290639",
+          "assistName": "Maximilian Beier",
+          "teamId": "borussia-dortmund",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
