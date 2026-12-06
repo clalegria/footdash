@@ -42,3 +42,19 @@ export function cupMonths(
   if (fullHistory) return monthsToFetch(seasonStartUtc, now, futureDays);
   return monthsCovering(windowAround(now, pastDays, futureDays));
 }
+
+/**
+ * The months of a qualifying competition to fetch: from its season's start to the earlier of
+ * now + futureDays and the end of its calendar (null = no calendar, so only the former).
+ */
+export function qualifyingMonths(
+  seasonStartUtc: string,
+  calendarEndUtc: string | null,
+  now: Date,
+  futureDays: number,
+): string[] {
+  const windowEnd = now.getTime() + futureDays * DAY_MS;
+  const calendarEnd = calendarEndUtc === null ? windowEnd : Date.parse(calendarEndUtc);
+  const end = Number.isNaN(calendarEnd) ? windowEnd : Math.min(windowEnd, calendarEnd);
+  return monthsToFetch(seasonStartUtc, new Date(end), 0);
+}

@@ -86,7 +86,7 @@ export async function probeEspn(
     for (const month of monthsCovering(window)) {
       requests += 1;
       const response = await getValidated(
-        `${SITE}/${slug}/scoreboard?dates=${month}`,
+        `${SITE}/${slug}/scoreboard?dates=${month}&limit=1000`,
         scoreboardSchema,
       );
       if (!response.ok) {

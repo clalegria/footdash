@@ -23,7 +23,8 @@ Node scripts (run with `tsx`) that fetch providers and write the snapshot the UI
 - **TheSportsDB** (`providers.thesportsdb`, cups ESPN lacks): 2.5 s between calls; rounds
   from config `round_sizes` in kickoff order; teams by exact name (`resolveTeamByName`).
   Any surprise (more matches than `round_sizes`, unknown status) fails, keeping last-good data.
-- **ESPN scoreboard ranges are by month** (`?dates=YYYYMM`); a day range returns 400.
+- **ESPN scoreboard ranges are by month** (`?dates=YYYYMM`, always `&limit=1000`: 100 by
+  default); a day range returns 400. `espn_qualifying` phases come first, ids `qualifying-…`.
 - **"Active" comes from fixtures in the window**, never from the season label: idle
   competitions report their last edition.
 - **Team identity**: canonical id is a slug (`fc-porto`). Priority teams map provider ids
@@ -54,7 +55,6 @@ Node scripts (run with `tsx`) that fetch providers and write the snapshot the UI
   kind of data gets its own `--only <kind>` entry on the previous snapshot. Never a full fetch unasked.
 - **Schedule** (`ingest.yml`): `scripts/schedule/plan.ts` decides each hourly run from the
   snapshot alone (no state elsewhere), including any configured competition missing from
-  it; its windows are tuning, change them only if asked.
-- **Idempotent**: a rerun the same day overwrites that day's `data/history/` snapshot. Timestamps are UTC.
+  it; its windows are tuning, change them only if asked. Reruns overwrite the day's `data/history/`.
 - **Keys** come from the environment (`.env` locally, Actions secrets in CI); never log them
   or write them under `public/` or `src/`.

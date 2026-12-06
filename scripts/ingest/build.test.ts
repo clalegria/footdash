@@ -297,6 +297,54 @@ describe("rounds and host of a cup", () => {
   });
 });
 
+describe("a UEFA card with qualifying rounds", () => {
+  it("keeps the qualifying ties and the league phase, in order, and drops empty knockout phases", () => {
+    const base = ligaPortugalProvider();
+    const matchOf = (id: string, round: string): Match => ({
+      id,
+      competitionId: "champions-league",
+      round,
+      kickoffUtc: "2026-07-14T18:00:00Z",
+      status: "FINISHED",
+      home: { id: "a", name: "A" },
+      away: { id: "b", name: "B" },
+      importance: 0,
+      source: "espn",
+    });
+    const qualifying = (order: number, id: string, name: string, matches: Match[]): Phase => ({
+      competitionId: "champions-league",
+      order,
+      name,
+      kind: "ties",
+      round: id,
+      matches,
+    });
+    const first = matchOf("q1", "Qualifying First Round");
+    const phases: Phase[] = [
+      qualifying(1, "qualifying-first-round", "Qualifying First Round", [first]),
+      qualifying(2, "qualifying-second-round", "Qualifying Second Round", []),
+      {
+        competitionId: "champions-league",
+        order: 3,
+        name: "League Phase",
+        kind: "table",
+        matches: [],
+      },
+      qualifying(4, "playoff", "Knockout Round Playoffs", []),
+      qualifying(5, "round-of-16", "Round of 16", []),
+    ];
+    const provider = { ...base, matches: [first], phases };
+    const data = buildCompetitionData(configOf("champions-league"), provider, NOW, windows);
+    expect(data.phases.map((p) => p.name)).toEqual(["Qualifying First Round", "League Phase"]);
+    expect(data.competition.rounds?.map((r) => r.id)).toEqual([
+      "qualifying-first-round",
+      "qualifying-second-round",
+      "playoff",
+      "round-of-16",
+    ]);
+  });
+});
+
 describe("carryOverPhases", () => {
   const matchOf = (id: string, kickoffUtc: string, extra: Partial<Match> = {}): Match => ({
     id,

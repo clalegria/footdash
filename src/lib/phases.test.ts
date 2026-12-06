@@ -52,6 +52,15 @@ describe("currentPhaseIndex", () => {
     const phases = [phase(1, "ties", [done]), phase(2, "ties", [open]), phase(3, "ties", [open])];
     expect(currentPhaseIndex(phases)).toBe(1);
   });
+  it("lands on the league phase after finished qualifying rounds, before any knockout match", () => {
+    const phases = [
+      phase(1, "ties", [done]),
+      phase(2, "ties", [done]),
+      phase(3, "table"),
+      phase(4, "ties"),
+    ];
+    expect(currentPhaseIndex(phases)).toBe(2);
+  });
   it("picks a table phase while no later ties phase has matches", () => {
     expect(currentPhaseIndex([phase(1, "ties", [done]), phase(2, "table")])).toBe(1);
   });

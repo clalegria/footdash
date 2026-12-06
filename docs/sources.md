@@ -18,7 +18,11 @@ for the Taça da Liga and Supertaça only; API-Football is not used.
   tur.1, gre.1 and aut.1 have 2026-27 standings; **sui.1 is stuck on 2025-26** (a real gap).
 - **Fixtures**: scoreboard by **month** (`?dates=202611`). The documented day range
   (`?dates=20261114-20261128`) now returns HTTP 400, even for two days; single days
-  work. A ±14-day window costs 2 calls per competition.
+  work. A ±14-day window costs 2 calls per competition. A page holds 100 events unless
+  `&limit=` says more (UECL qualifying had 150 in July 2026), so every call sends `limit=1000`.
+- **UEFA qualifying** is its own league (`uefa.champions_qual`, `uefa.europa_qual`,
+  `uefa.europa.conf_qual`; checked 2026-12-06): First/Second/Third/Playoff Round, July–August,
+  same team ids; the main slugs have none of it. Merged in as the first phases (`espn_qualifying`).
 - **Team colour**: the scoreboard's team has `color` / `alternateColor` (hex, no `#`);
   standings and leaders teams have neither (checked 2026-12-04). We use `color` only.
 - **Standings**: leagues; the UCL/UEL/UECL league phase (36 rows); groups for

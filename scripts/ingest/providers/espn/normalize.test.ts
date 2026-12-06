@@ -4,7 +4,9 @@ import { loadTeams } from "../../../lib/config.js";
 import { createTeamResolver, type TeamResolver } from "../../teamIdentity.js";
 import { loadEspnFixture } from "../../testFixtures.js";
 import {
+  asQualifyingPhases,
   formatMinute,
+  joinQualifyingPhases,
   LEADERS_TOP_N,
   mapStatus,
   mergePhases,
@@ -944,5 +946,87 @@ describe("a supercup", () => {
     expect(phases[0]).toMatchObject({ name: "Final", round: "final", kind: "ties" });
     expect(phases[0]?.matches).toHaveLength(1);
     expect(matches[0]?.round).toBe("Final");
+  });
+});
+
+describe("qualifying phases", () => {
+  const qualMatch = (id: string, round: string): Match => ({
+    id,
+    competitionId: "champions-league",
+    round,
+    kickoffUtc: "2026-07-14T18:00:00Z",
+    status: "FINISHED",
+    home: { id: "a", name: "A" },
+    away: { id: "b", name: "B" },
+    importance: 0,
+    source: "espn",
+  });
+  const tiesPhase = (order: number, name: string, round: string, matches: Match[]): Phase => ({
+    competitionId: "champions-league",
+    order,
+    name,
+    kind: "ties",
+    round,
+    matches,
+  });
+
+  it("renames each ties phase and its matches so they never collide with the main rounds", () => {
+    const phases = asQualifyingPhases([
+      tiesPhase(1, "First Round", "first-round", [qualMatch("m1", "First Round")]),
+      tiesPhase(2, "Playoff Round", "playoff-round", [qualMatch("m2", "Playoff Round")]),
+    ]);
+    expect(phases.map((p) => [p.order, p.round, p.name])).toEqual([
+      [1, "qualifying-first-round", "Qualifying First Round"],
+      [2, "qualifying-playoff-round", "Qualifying Playoff Round"],
+    ]);
+    expect(phases[0]?.matches[0]?.round).toBe("Qualifying First Round");
+    expect(Object.keys(phases[0]?.matches[0] ?? {}).slice(0, 3)).toEqual([
+      "id",
+      "competitionId",
+      "round",
+    ]);
+  });
+
+  it("puts the qualifying phases first and shifts the main phases' orders", () => {
+    const qualifying = asQualifyingPhases([
+      tiesPhase(1, "First Round", "first-round", []),
+      tiesPhase(2, "Second Round", "second-round", []),
+    ]);
+    const main: Phase[] = [
+      {
+        competitionId: "champions-league",
+        order: 1,
+        name: "League Phase",
+        kind: "table",
+        matches: [],
+      },
+      tiesPhase(2, "Final", "final", []),
+    ];
+    const joined = joinQualifyingPhases(qualifying, main);
+    expect(joined.map((p) => [p.order, p.name])).toEqual([
+      [1, "Qualifying First Round"],
+      [2, "Qualifying Second Round"],
+      [3, "League Phase"],
+      [4, "Final"],
+    ]);
+  });
+});
+
+describe("calendarEndUtc", () => {
+  it("is the latest calendar end of a list calendar, and null for a league", () => {
+    const cup = normalizeScoreboard(
+      loadEspnFixture("lib-scoreboard-202611"),
+      "libertadores",
+      newResolver(),
+    );
+    if (!cup.ok) throw new Error(cup.error);
+    expect(cup.data.calendarEndUtc).not.toBeNull();
+    const league = normalizeScoreboard(
+      loadEspnFixture("por1-scoreboard-202611"),
+      "liga-portugal",
+      newResolver(),
+    );
+    if (!league.ok) throw new Error(league.error);
+    expect(league.data.calendarEndUtc).toBeNull();
   });
 });

@@ -8,6 +8,8 @@
 #   footballData: football-data.org v4 competition code
 #   apiFootball:  api-sports.io league id
 #   espn:         ESPN site-API league slug
+#   espn_qualifying: ESPN slug of the UEFA qualifying competition, merged into the
+#                 main one as its first phases (the three UEFA club cups)
 #   thesportsdb:  TheSportsDB league id (only where ESPN lacks the competition)
 
 # A Tier C/N competition counts as "active" while it has a match in this window.
@@ -101,7 +103,7 @@ competitions:
     type: tournament
     cut_lines: [8, 24] # top 8 to the last 16, 9-24 to the play-offs
     rounds: { playoff: main, round-of-16: main, quarter-final: main, semi-final: main, final: main }
-    providers: { footballData: CL, espn: uefa.champions }
+    providers: { footballData: CL, espn: uefa.champions, espn_qualifying: uefa.champions_qual }
   - id: europa-league
     name: UEFA Europa League
     code: UEL
@@ -118,7 +120,7 @@ competitions:
         semi-final: main,
         final: main,
       }
-    providers: { apiFootball: null, espn: uefa.europa }
+    providers: { apiFootball: null, espn: uefa.europa, espn_qualifying: uefa.europa_qual }
     apiFootballSearch: { name: "UEFA Europa League", country: World } # verify
   - id: conference-league
     name: UEFA Conference League
@@ -129,7 +131,7 @@ competitions:
     type: tournament
     cut_lines: [8, 24] # verify
     rounds: { quarter-final: secondary, semi-final: main, final: main }
-    providers: { apiFootball: null, espn: uefa.europa.conf }
+    providers: { apiFootball: null, espn: uefa.europa.conf, espn_qualifying: uefa.europa.conf_qual }
     apiFootballSearch: { name: "Conference League", country: World } # verify
 
   # ── Tier B: table + last/next round ──

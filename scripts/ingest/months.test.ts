@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { cupMonths, MAX_MONTHS, monthOf, monthsToFetch } from "./months.js";
+import { cupMonths, MAX_MONTHS, monthOf, monthsToFetch, qualifyingMonths } from "./months.js";
 
 describe("monthOf", () => {
   it("is the UTC year and month", () => {
@@ -67,5 +67,28 @@ describe("cupMonths", () => {
   it("is every month from the season start while the cup has no phases", () => {
     expect(cupMonths(seasonStart, now, 14, 14, true)).toEqual(monthsToFetch(seasonStart, now, 14));
     expect(cupMonths(seasonStart, now, 14, 14, true)[0]).toBe("202607");
+  });
+});
+
+describe("qualifyingMonths", () => {
+  const start = "2026-06-01T04:00Z";
+
+  it("stops at the end of the calendar when that is before now + futureDays", () => {
+    const now = new Date("2026-12-06T12:00:00Z");
+    expect(qualifyingMonths(start, "2026-08-31T22:00:00Z", now, 7)).toEqual([
+      "202606",
+      "202607",
+      "202608",
+    ]);
+  });
+
+  it("stops at now + futureDays when that comes first", () => {
+    const now = new Date("2026-07-10T12:00:00Z");
+    expect(qualifyingMonths(start, "2026-08-31T22:00:00Z", now, 7)).toEqual(["202606", "202607"]);
+  });
+
+  it("uses only now + futureDays without a calendar", () => {
+    const now = new Date("2026-07-10T12:00:00Z");
+    expect(qualifyingMonths(start, null, now, 30)).toEqual(["202606", "202607", "202608"]);
   });
 });

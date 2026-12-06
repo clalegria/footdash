@@ -272,6 +272,17 @@ describe("qualifyingMatchIds", () => {
     expect([...qualifyingMatchIds([byId], [])]).toEqual(idsOf(withMatches));
   });
 
+  it("matches a merged UEFA qualifying phase by its id and its name", () => {
+    const qualifying: Phase = {
+      ...withMatches,
+      round: "qualifying-second-round",
+      name: "Qualifying Second Round",
+    };
+    expect([...qualifyingMatchIds([qualifying], [])]).toEqual(idsOf(withMatches));
+    const playoff: Phase = { ...qualifying, round: "qualifying-playoff-round" };
+    expect([...qualifyingMatchIds([playoff], [])]).toEqual(idsOf(withMatches));
+  });
+
   it("matches a round id listed in config, and only then", () => {
     const stage: Phase = { ...withMatches, round: "first-stage", name: "First Stage" };
     expect(qualifyingMatchIds([stage], []).size).toBe(0);

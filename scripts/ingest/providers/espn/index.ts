@@ -8,13 +8,15 @@
  * Two more read match summaries for the goals and assists of finished matches: one for the
  * week window's matches, one for the slow backfill of older matches.
  */
-import type { Goal, Match } from "../../../../src/model.js";
+import type { Goal, Match, Phase, Team } from "../../../../src/model.js";
 import type { CompetitionConfig } from "../../../lib/config.js";
 import { httpGet, parseJson, sleep } from "../../../probe/http.js";
-import { cupMonths, monthOf, monthsToFetch } from "../../months.js";
+import { cupMonths, monthOf, monthsToFetch, qualifyingMonths } from "../../months.js";
 import { type TeamResolver, uniqueTeams } from "../../teamIdentity.js";
 import type { Parsed, ProviderCompetition } from "../../types.js";
 import {
+  asQualifyingPhases,
+  joinQualifyingPhases,
   mergePhases,
   normalizeLeaders,
   normalizeScoreboard,
@@ -26,12 +28,61 @@ const SITE = "https://site.api.espn.com/apis/site/v2/sports/soccer";
 const STANDINGS = "https://site.api.espn.com/apis/v2/sports/soccer";
 /** Politeness gap between calls; ESPN publishes no limit. */
 const GAP_MS = 300;
+/** ESPN's scoreboard returns at most 100 events unless told otherwise (a qualifying month can have 150). */
+const SCOREBOARD_LIMIT = "limit=1000";
 
 async function getJson(url: string): Promise<Parsed<unknown>> {
   const parsed = parseJson(await httpGet(url));
   await sleep(GAP_MS);
   if (!parsed.ok) return { ok: false, error: parsed.error };
   return { ok: true, data: parsed.json };
+}
+
+/**
+ * The qualifying competition's scoreboard: the current month first (calendar and season
+ * start), then the months from its season start to the earlier of now + futureDays and the
+ * end of its calendar. Matches carry the main competition's id. `data` is its season label
+ * and merged phases, matches and teams; any failed request fails it.
+ */
+async function fetchQualifying(
+  slug: string,
+  config: CompetitionConfig,
+  now: Date,
+  futureDays: number,
+  resolver: TeamResolver,
+  currentMonth: string,
+): Promise<Parsed<{ season: string; phases: Phase[]; matches: Match[]; teams: Team[] }>> {
+  const current = await getJson(
+    `${SITE}/${slug}/scoreboard?dates=${currentMonth}&${SCOREBOARD_LIMIT}`,
+  );
+  if (!current.ok)
+    return { ok: false, error: `qualifying scoreboard ${currentMonth}: ${current.error}` };
+  const first = normalizeScoreboard(current.data, config.id, resolver, config.type);
+  if (!first.ok) return first;
+  const boards = [first.data];
+  const months = qualifyingMonths(
+    first.data.seasonStartUtc,
+    first.data.calendarEndUtc,
+    now,
+    futureDays,
+  );
+  for (const month of months.filter((m) => m !== currentMonth)) {
+    const response = await getJson(`${SITE}/${slug}/scoreboard?dates=${month}&${SCOREBOARD_LIMIT}`);
+    if (!response.ok)
+      return { ok: false, error: `qualifying scoreboard ${month}: ${response.error}` };
+    const board = normalizeScoreboard(response.data, config.id, resolver, config.type);
+    if (!board.ok) return board;
+    boards.push(board.data);
+  }
+  return {
+    ok: true,
+    data: {
+      season: first.data.season,
+      phases: mergePhases(boards.map((board) => board.phases)),
+      matches: boards.flatMap((board) => board.matches),
+      teams: boards.flatMap((board) => board.teams),
+    },
+  };
 }
 
 /**
@@ -52,7 +103,9 @@ export async function fetchEspnCompetition(
 
   // The current month first: its response tells us when the season started.
   const currentMonth = monthOf(now);
-  const current = await getJson(`${SITE}/${slug}/scoreboard?dates=${currentMonth}`);
+  const current = await getJson(
+    `${SITE}/${slug}/scoreboard?dates=${currentMonth}&${SCOREBOARD_LIMIT}`,
+  );
   if (!current.ok) return { ok: false, error: `scoreboard ${currentMonth}: ${current.error}` };
   const firstBoard = normalizeScoreboard(current.data, config.id, resolver, config.type);
   if (!firstBoard.ok) return firstBoard;
@@ -67,7 +120,7 @@ export async function fetchEspnCompetition(
     : monthsToFetch(firstBoard.data.seasonStartUtc, now, futureDays);
   const otherMonths = months.filter((month) => month !== currentMonth);
   for (const month of otherMonths) {
-    const response = await getJson(`${SITE}/${slug}/scoreboard?dates=${month}`);
+    const response = await getJson(`${SITE}/${slug}/scoreboard?dates=${month}&${SCOREBOARD_LIMIT}`);
     if (!response.ok) return { ok: false, error: `scoreboard ${month}: ${response.error}` };
     const board = normalizeScoreboard(response.data, config.id, resolver, config.type);
     if (!board.ok) return board;
@@ -76,7 +129,26 @@ export async function fetchEspnCompetition(
     matchTeams.push(...board.data.teams);
   }
 
-  const phases = mergePhases(boards.map((board) => board.phases));
+  let phases = mergePhases(boards.map((board) => board.phases));
+
+  // UEFA qualifying joins as the first phases, when it is the same edition as the main board.
+  const qualifyingSlug = config.providers.espn_qualifying;
+  if (qualifyingSlug !== undefined) {
+    const qualifying = await fetchQualifying(
+      qualifyingSlug,
+      config,
+      now,
+      futureDays,
+      resolver,
+      currentMonth,
+    );
+    if (!qualifying.ok) return qualifying;
+    if (qualifying.data.season === firstBoard.data.season) {
+      phases = joinQualifyingPhases(asQualifyingPhases(qualifying.data.phases), phases);
+      matches.push(...qualifying.data.matches);
+      matchTeams.push(...qualifying.data.teams);
+    }
+  }
 
   // One match per ESPN event, oldest first.
   const matchesById = new Map<string, Match>();

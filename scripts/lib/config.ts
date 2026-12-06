@@ -45,6 +45,8 @@ const competitionObjectSchema = z.object({
     apiFootball: z.number().int().nullable().optional(),
     /** ESPN site-API league slug, e.g. "eng.1". */
     espn: z.string().optional(),
+    /** ESPN slug of the UEFA qualifying competition, merged in as the first phases, e.g. "uefa.champions_qual". */
+    espn_qualifying: z.string().optional(),
     /** TheSportsDB league id, e.g. 4509; used only for cups ESPN lacks. */
     thesportsdb: z.number().int().optional(),
   }),

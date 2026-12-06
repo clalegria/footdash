@@ -35,6 +35,8 @@ export const LEADERS_TOP_N = 10;
 export type ScoreboardData = {
   /** "2026-07-01T04:00:00Z" */
   seasonStartUtc: string;
+  /** The latest endDate of a list calendar's entries; null when there is no such calendar. */
+  calendarEndUtc: string | null;
   /** "2026-27" */
   season: string;
   matches: Match[];
@@ -332,7 +334,8 @@ function roundNameOf(label: string): string {
 
 /** A match with its round name, keeping the field order the snapshot schema writes. */
 function withRound(match: Match, name: string): Match {
-  const { id, competitionId, ...rest } = match;
+  // Any earlier round is dropped, so the new name wins (a renamed qualifying phase).
+  const { id, competitionId, round: _earlier, ...rest } = match;
   return { id, competitionId, round: name, ...rest };
 }
 
@@ -422,6 +425,22 @@ function buildPhases(
   return { ok: true, data: { phases, matches: rounded } };
 }
 
+/** The latest endDate among a list calendar's entries, as a UTC ISO string; null if there is none. */
+function latestCalendarEnd(
+  calendarType: string | undefined,
+  calendar: unknown[] | undefined,
+): string | null {
+  if (calendarType !== "list" || calendar === undefined) return null;
+  const parsed = calendarSchema.safeParse(calendar);
+  if (!parsed.success) return null;
+  let latest: number | null = null;
+  for (const entry of parsed.data[0]?.entries ?? []) {
+    const end = Date.parse(entry.endDate);
+    if (!Number.isNaN(end) && (latest === null || end > latest)) latest = end;
+  }
+  return latest === null ? null : new Date(latest).toISOString();
+}
+
 /** One month of the scoreboard: its matches, the teams in them, and the season's start and label. */
 export function normalizeScoreboard(
   json: unknown,
@@ -452,6 +471,7 @@ export function normalizeScoreboard(
     if (event.season?.slug !== undefined) slugs.set(result.data.match.id, event.season.slug);
   }
 
+  const calendarEndUtc = latestCalendarEnd(league.calendarType, league.calendar);
   const phases = buildPhases(
     league.calendarType,
     league.calendar,
@@ -467,6 +487,7 @@ export function normalizeScoreboard(
     ok: true,
     data: {
       seasonStartUtc,
+      calendarEndUtc,
       season: seasonLabel(league.season.displayName, league.season.type?.abbreviation),
       matches,
       phases: phases.data.phases,
@@ -677,4 +698,32 @@ export function normalizeLeaders(
     ok: true,
     data: { leaders: { competitionId, goals, assists }, teams: uniqueTeams(teams) },
   };
+}
+
+/**
+ * The phases of a UEFA qualifying competition as the first phases of the main one: each
+ * ties phase becomes round `qualifying-<espn id>` named "Qualifying <ESPN label>", and its
+ * matches carry that name, so they never collide with the main rounds. A table phase is
+ * dropped. The orders become 1..k in the original order.
+ */
+export function asQualifyingPhases(phases: Phase[]): Phase[] {
+  return phases
+    .filter((phase) => phase.kind === "ties")
+    .sort((a, b) => a.order - b.order)
+    .map((phase, index) => {
+      const name = `Qualifying ${phase.name}`;
+      return {
+        ...phase,
+        order: index + 1,
+        name,
+        round: `qualifying-${phase.round ?? roundIdOf(phase.name)}`,
+        matches: phase.matches.map((match) => withRound(match, name)),
+      };
+    });
+}
+
+/** The qualifying phases first (orders 1..k), then the main phases with their orders shifted by k. */
+export function joinQualifyingPhases(qualifying: Phase[], main: Phase[]): Phase[] {
+  const shift = qualifying.length;
+  return [...qualifying, ...main.map((phase) => ({ ...phase, order: phase.order + shift }))];
 }
