@@ -243,6 +243,15 @@ type Tally = { playerName: string; teamId: string; value: number };
  */
 function tally(store: GoalStore, kind: "goals" | "assists"): Leader[] {
   const ids = idsByKickoff(store);
+  // A goal saved before ids were read has only a name: it joins the id that name has elsewhere.
+  const idByName = new Map<string, string>();
+  for (const id of ids) {
+    for (const goal of store.matches[id]?.goals ?? []) {
+      const name = kind === "goals" ? goal.scorerName : goal.assistName;
+      const playerId = kind === "goals" ? goal.scorerId : goal.assistId;
+      if (name !== undefined && playerId !== undefined) idByName.set(name, playerId);
+    }
+  }
   const players = new Map<string, Tally>();
   for (const id of ids) {
     for (const goal of store.matches[id]?.goals ?? []) {
@@ -250,7 +259,7 @@ function tally(store: GoalStore, kind: "goals" | "assists"): Leader[] {
       const name = kind === "goals" ? goal.scorerName : goal.assistName;
       const playerId = kind === "goals" ? goal.scorerId : goal.assistId;
       if (name === undefined) continue;
-      const key = playerId ?? `name:${name}`;
+      const key = playerId ?? idByName.get(name) ?? `name:${name}`;
       const before = players.get(key);
       players.set(key, { playerName: name, teamId: goal.teamId, value: (before?.value ?? 0) + 1 });
     }

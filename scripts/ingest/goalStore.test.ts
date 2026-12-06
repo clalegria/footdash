@@ -365,6 +365,23 @@ describe("countLeaders", () => {
     ]);
   });
 
+  it("counts a goal saved without an id for the player who has that name with an id", () => {
+    const leaders = countLeaders(
+      storeOf([
+        { id: "m1", kickoffUtc: "2026-11-01T15:00:00Z", goals: [stored("Pavlidis", "a")] },
+        {
+          id: "m2",
+          kickoffUtc: "2026-11-08T15:00:00Z",
+          goals: [stored("Pavlidis", "a", { scorerId: undefined })],
+        },
+      ]),
+      "x",
+      espn,
+      true,
+    );
+    expect(leaders.goals.map((l) => [l.playerName, l.value])).toEqual([["Pavlidis", 2]]);
+  });
+
   it("never counts an own goal, and gives its non-existent assist to nobody", () => {
     const leaders = countLeaders(
       storeOf([
