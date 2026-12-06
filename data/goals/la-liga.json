@@ -4047,6 +4047,26 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401882781": {
+      "kickoffUtc": "2026-12-06T13:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-288760",
+          "scorerName": "Aimar Oroz",
+          "assistId": "espn-303906",
+          "assistName": "Raúl Moro",
+          "teamId": "osasuna",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-207288",
+          "scorerName": "Ante Budimir",
+          "teamId": "osasuna",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

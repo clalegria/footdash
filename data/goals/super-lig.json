@@ -2947,6 +2947,65 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401888230": {
+      "kickoffUtc": "2026-12-06T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-235677",
+          "scorerName": "Dusan Vlahovic",
+          "teamId": "besiktas",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-267519",
+          "scorerName": "Mohamed Bayo",
+          "teamId": "samsunspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-323975",
+          "scorerName": "Fabio Miretti",
+          "teamId": "besiktas",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-302434",
+          "scorerName": "Oh Hyeon-Gyu",
+          "teamId": "besiktas",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-267519",
+          "scorerName": "Mohamed Bayo",
+          "teamId": "samsunspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-323975",
+          "scorerName": "Fabio Miretti",
+          "teamId": "besiktas",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-323975",
+          "scorerName": "Fabio Miretti",
+          "teamId": "besiktas",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-302434",
+          "scorerName": "Oh Hyeon-Gyu",
+          "teamId": "besiktas",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888233": {
+      "kickoffUtc": "2026-12-06T13:00:00Z",
+      "detail": "full",
+      "goals": []
     }
   }
 }

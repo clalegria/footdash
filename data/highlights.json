@@ -2,81 +2,93 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-06T14:40:51.409Z",
+      "lastSuccessUtc": "2026-12-06T15:17:53.984Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-06T14:40:51.409Z",
+      "lastSuccessUtc": "2026-12-06T15:17:53.984Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-06T14:40:51.409Z",
+      "lastSuccessUtc": "2026-12-06T15:17:53.984Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-06T14:40:51.409Z",
+      "lastSuccessUtc": "2026-12-06T15:17:53.984Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-06T14:40:51.409Z",
+      "lastSuccessUtc": "2026-12-06T15:17:53.984Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-06T14:40:51.409Z",
+      "lastSuccessUtc": "2026-12-06T15:17:53.984Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-06T14:40:51.409Z",
+      "lastSuccessUtc": "2026-12-06T15:17:53.984Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-06T14:40:51.409Z",
+      "lastSuccessUtc": "2026-12-06T15:17:53.984Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-06T14:40:51.409Z",
+      "lastSuccessUtc": "2026-12-06T15:17:53.984Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-06T14:40:51.409Z",
+      "lastSuccessUtc": "2026-12-06T15:17:53.984Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-06T14:40:51.409Z",
+      "lastSuccessUtc": "2026-12-06T15:17:53.984Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-06T14:40:51.409Z",
+      "lastSuccessUtc": "2026-12-06T15:17:53.984Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-06T14:40:51.409Z",
+      "lastSuccessUtc": "2026-12-06T15:17:53.984Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-06T14:40:51.409Z",
+      "lastSuccessUtc": "2026-12-06T15:17:53.984Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-06T14:40:51.409Z",
+      "lastSuccessUtc": "2026-12-06T15:17:53.984Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "tcI4UI7dmR8",
+      "title": "CA OSASUNA 2 - 0 ELCHE CF | RESUMEN LALIGA EA SPORTS",
+      "publishedUtc": "2026-12-06T15:04:35Z",
+      "channel": "LaLiga"
+    },
+    {
+      "id": "zTLB98vdA44",
+      "title": "Fabio Miretti'den Hat-Trick! | Beşiktaş - Samsunspor | Trendyol Süper Lig",
+      "publishedUtc": "2026-12-06T15:00:59Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
     {
       "id": "0obOVXrVcoA",
       "title": "ÖZET | Fenerbahçe Tarfin - Trabzonspor | Türkiye Sigorta Basketbol Süper Ligi",
@@ -5649,54 +5661,6 @@
       "id": "q-uQ8KPPvkE",
       "title": "Manisa FK - Pendikspor | 15. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
       "publishedUtc": "2026-11-22T15:31:26Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "Ngrd58fZSVA",
-      "title": "FC BARCELONA 3 - 2 VILLARREAL CF | RESUMEN LALIGA EA SPORTS",
-      "publishedUtc": "2026-11-22T15:13:10Z",
-      "channel": "LaLiga"
-    },
-    {
-      "id": "jEb2w0YJ0QU",
-      "title": "⚫⚪ Leandro Trossard, enfes bir vuruşla golü buluyor! | Konyaspor - Beşiktaş",
-      "publishedUtc": "2026-11-22T14:54:30Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "rtFSk9hGmXg",
-      "title": "🟢⚪ Jean-Luc Dompe'nin muazzam şutu ağlarla buluşuyor! | Konyaspor - Beşiktaş",
-      "publishedUtc": "2026-11-22T14:54:28Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "HzdzOAiQsTs",
-      "title": "Dusan Vlahovic, kaleden başlayan hücumu zor bir vuruş ile golle bitiriyor! | Konyaspor - Beşiktaş",
-      "publishedUtc": "2026-11-22T14:54:26Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "-R4_XXvNWPw",
-      "title": "Auto-Golo de Pau Navarro | Barcelona 3-2 Villarreal | LALIGA 26/27",
-      "publishedUtc": "2026-11-22T14:50:08Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "0H_npB0mlNg",
-      "title": "Golo de Fermin | Barcelona 2-2 Villarreal | LALIGA 26/27",
-      "publishedUtc": "2026-11-22T14:46:58Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "h9Fl5S00MdQ",
-      "title": "Golo de Gerard Martin | Barcelona 1-2 Villarreal | LALIGA 26/27",
-      "publishedUtc": "2026-11-22T14:44:00Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "tkDlEqIk1Ic",
-      "title": "Erzurumspor FK - Göztepe - Highlights/Özet | Trendyol Süper Lig - 2026/27",
-      "publishedUtc": "2026-11-22T14:41:51Z",
       "channel": "beIN SPORTS Türkiye"
     }
   ]

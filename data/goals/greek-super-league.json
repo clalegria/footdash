@@ -1848,6 +1848,36 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401896806": {
+      "kickoffUtc": "2026-12-06T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-270248",
+          "scorerName": "Marcelino Carreazo",
+          "teamId": "kalamata",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-306352",
+          "scorerName": "Dawid Kurminowski",
+          "teamId": "kalamata",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-399224",
+          "scorerName": "Mahamadou Balde",
+          "teamId": "levadiakos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-285614",
+          "scorerName": "Jovanny Bolívar",
+          "teamId": "kalamata",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
