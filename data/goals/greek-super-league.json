@@ -1878,6 +1878,42 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401896718": {
+      "kickoffUtc": "2026-12-06T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-123651",
+          "scorerName": "Federico Macheda",
+          "teamId": "asteras-tripoli",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-356489",
+          "scorerName": "Apóstolos Christópoulos",
+          "teamId": "kifisia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-217500",
+          "scorerName": "Jorge Pombo",
+          "teamId": "kifisia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259021",
+          "scorerName": "Jordi Mboula",
+          "teamId": "kifisia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-289695",
+          "scorerName": "Bernardo Martins",
+          "teamId": "kifisia",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

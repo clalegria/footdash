@@ -3890,6 +3890,42 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401875029": {
+      "kickoffUtc": "2026-12-06T14:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-194711",
+          "scorerName": "Franck Kessié",
+          "teamId": "atalanta",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-258158",
+          "scorerName": "Nikola Krstovic",
+          "assistId": "espn-268452",
+          "assistName": "Raoul Bellanova",
+          "teamId": "atalanta",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-330041",
+          "scorerName": "Romano Floriani",
+          "assistId": "espn-295515",
+          "assistName": "Fisayo Dele-Bashiru",
+          "teamId": "lazio",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-204669",
+          "scorerName": "Mattia Zaccagni",
+          "assistId": "espn-323113",
+          "assistName": "Tijjani Noslin",
+          "teamId": "lazio",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

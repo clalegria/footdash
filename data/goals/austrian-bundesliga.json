@@ -2199,6 +2199,90 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401881733": {
+      "kickoffUtc": "2026-12-06T13:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-342103",
+          "scorerName": "Dominik Weixelbraun",
+          "teamId": "austria-lustenau",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-194046",
+          "scorerName": "Donis Avdijaj",
+          "teamId": "wolfsberger",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-386374",
+          "scorerName": "Boris Matic",
+          "teamId": "wolfsberger",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-194046",
+          "scorerName": "Donis Avdijaj",
+          "teamId": "wolfsberger",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3121382",
+          "scorerName": "Niklas Ramsbacher",
+          "teamId": "wolfsberger",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3121382",
+          "scorerName": "Niklas Ramsbacher",
+          "teamId": "wolfsberger",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401881734": {
+      "kickoffUtc": "2026-12-06T13:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-260405",
+          "scorerName": "Nikolai Baden Frederiksen",
+          "teamId": "wsg-swarovski-tirol",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-166657",
+          "scorerName": "Isaac Kiese Thelin",
+          "teamId": "sv-josko-ried",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-301231",
+          "scorerName": "Michael Olakigbe",
+          "teamId": "wsg-swarovski-tirol",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-374528",
+          "scorerName": "Fabian Rossdorfer",
+          "teamId": "sv-josko-ried",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-176374",
+          "scorerName": "Stefan Schwab",
+          "teamId": "sv-josko-ried",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-305253",
+          "scorerName": "Samuel Johansen Chukwudi",
+          "teamId": "sv-josko-ried",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

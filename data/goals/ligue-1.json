@@ -2397,7 +2397,7 @@
     },
     "espn-401876408": {
       "kickoffUtc": "2026-11-08T16:15:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-208518",
@@ -2415,17 +2415,21 @@
     },
     "espn-401876409": {
       "kickoffUtc": "2026-11-08T16:15:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-306535",
           "scorerName": "Isaak Touré",
+          "assistId": "espn-381626",
+          "assistName": "Arsène Kouassi",
           "teamId": "lorient",
           "ownGoal": false
         },
         {
           "scorerId": "espn-225557",
           "scorerName": "Jean-Victor Makengo",
+          "assistId": "espn-416429",
+          "assistName": "Mamadou Koné",
           "teamId": "lorient",
           "ownGoal": false
         }
@@ -2433,11 +2437,13 @@
     },
     "espn-401876410": {
       "kickoffUtc": "2026-11-08T16:15:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-367360",
           "scorerName": "Noah Edjouma",
+          "assistId": "espn-330412",
+          "assistName": "Kamory Doumbia",
           "teamId": "brest",
           "ownGoal": false
         },
@@ -2473,7 +2479,7 @@
     },
     "espn-401876404": {
       "kickoffUtc": "2026-11-08T19:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-259743",
@@ -2484,6 +2490,8 @@
         {
           "scorerId": "espn-156898",
           "scorerName": "Florian Thauvin",
+          "assistId": "espn-215687",
+          "assistName": "Florian Sotoca",
           "teamId": "lens",
           "ownGoal": false
         },
@@ -2497,7 +2505,7 @@
     },
     "espn-401876395": {
       "kickoffUtc": "2026-11-20T19:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-243514",
@@ -2508,12 +2516,16 @@
         {
           "scorerId": "espn-270173",
           "scorerName": "Antoine Mille",
+          "assistId": "espn-298511",
+          "assistName": "Kandet Diawara",
           "teamId": "troyes",
           "ownGoal": false
         },
         {
           "scorerId": "espn-270173",
           "scorerName": "Antoine Mille",
+          "assistId": "espn-408780",
+          "assistName": "Anis Ouzenadji",
           "teamId": "troyes",
           "ownGoal": false
         },
@@ -2527,11 +2539,13 @@
     },
     "espn-401876398": {
       "kickoffUtc": "2026-11-21T16:15:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-315384",
           "scorerName": "Mohamed Amoura",
+          "assistId": "espn-232089",
+          "assistName": "Jonathan Clauss",
           "teamId": "nice",
           "ownGoal": false
         },
@@ -2544,18 +2558,24 @@
         {
           "scorerId": "espn-336388",
           "scorerName": "Désiré Doué",
+          "assistId": "espn-240233",
+          "assistName": "Achraf Hakimi",
           "teamId": "paris-saint-germain",
           "ownGoal": false
         },
         {
           "scorerId": "espn-265869",
           "scorerName": "Ferran Torres",
+          "assistId": "espn-229744",
+          "assistName": "Ousmane Dembélé",
           "teamId": "paris-saint-germain",
           "ownGoal": false
         },
         {
           "scorerId": "espn-265234",
           "scorerName": "Ali Abdi",
+          "assistId": "espn-232089",
+          "assistName": "Jonathan Clauss",
           "teamId": "nice",
           "ownGoal": false
         }
@@ -2563,11 +2583,13 @@
     },
     "espn-401876396": {
       "kickoffUtc": "2026-11-21T19:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-367360",
           "scorerName": "Noah Edjouma",
+          "assistId": "espn-355998",
+          "assistName": "Joseph Nonge",
           "teamId": "brest",
           "ownGoal": false
         }
@@ -2575,17 +2597,21 @@
     },
     "espn-401876399": {
       "kickoffUtc": "2026-11-21T19:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-268591",
           "scorerName": "Romain Faivre",
+          "assistId": "espn-309638",
+          "assistName": "Marvin Senaya",
           "teamId": "aj-auxerre",
           "ownGoal": false
         },
         {
           "scorerId": "espn-345645",
           "scorerName": "Edan Diop",
+          "assistId": "espn-310640",
+          "assistName": "Vanderson",
           "teamId": "as-monaco",
           "ownGoal": false
         }
@@ -2593,7 +2619,7 @@
     },
     "espn-401876402": {
       "kickoffUtc": "2026-11-21T19:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-290401",
@@ -2605,7 +2631,7 @@
     },
     "espn-401876403": {
       "kickoffUtc": "2026-11-21T19:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-297121",
@@ -2623,11 +2649,13 @@
     },
     "espn-401876397": {
       "kickoffUtc": "2026-11-22T14:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-398780",
           "scorerName": "Zabi Gueu",
+          "assistId": "espn-332549",
+          "assistName": "Diego Coppola",
           "teamId": "paris-fc",
           "ownGoal": false
         },
@@ -2646,6 +2674,8 @@
         {
           "scorerId": "espn-332549",
           "scorerName": "Diego Coppola",
+          "assistId": "espn-334359",
+          "assistName": "Pablo Pagis",
           "teamId": "paris-fc",
           "ownGoal": false
         }
@@ -2653,17 +2683,21 @@
     },
     "espn-401876401": {
       "kickoffUtc": "2026-11-22T16:15:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-282381",
           "scorerName": "Boulaye Dia",
+          "assistId": "espn-257489",
+          "assistName": "Mousa Al-Tamari",
           "teamId": "stade-rennais",
           "ownGoal": false
         },
         {
           "scorerId": "espn-265099",
           "scorerName": "Montassar Talbi",
+          "assistId": "espn-355870",
+          "assistName": "Arthur Avom",
           "teamId": "lorient",
           "ownGoal": false
         }
@@ -2671,17 +2705,21 @@
     },
     "espn-401876400": {
       "kickoffUtc": "2026-11-22T19:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-259743",
           "scorerName": "Amine Gouiri",
+          "assistId": "espn-307115",
+          "assistName": "CJ Egan-Riley",
           "teamId": "marseille",
           "ownGoal": false
         },
         {
           "scorerId": "espn-289114",
           "scorerName": "Igor Paixão",
+          "assistId": "espn-259743",
+          "assistName": "Amine Gouiri",
           "teamId": "marseille",
           "ownGoal": false
         },
@@ -2700,6 +2738,8 @@
         {
           "scorerId": "espn-315460",
           "scorerName": "Jean Vercruysse",
+          "assistId": "espn-382872",
+          "assistName": "Rayan Bamba",
           "teamId": "le-mans",
           "ownGoal": false
         }
@@ -2707,11 +2747,13 @@
     },
     "espn-401876392": {
       "kickoffUtc": "2026-11-27T19:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-363150",
           "scorerName": "Luc Zogbe",
+          "assistId": "espn-330412",
+          "assistName": "Kamory Doumbia",
           "teamId": "brest",
           "ownGoal": false
         }
@@ -2719,7 +2761,7 @@
     },
     "espn-401876394": {
       "kickoffUtc": "2026-11-28T16:15:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-301262",
@@ -2736,30 +2778,40 @@
         {
           "scorerId": "espn-301262",
           "scorerName": "Amine El Ouazzani",
+          "assistId": "espn-196234",
+          "assistName": "Branco van den Boomen",
           "teamId": "angers",
           "ownGoal": false
         },
         {
           "scorerId": "espn-308246",
           "scorerName": "Abdallah Sima",
+          "assistId": "espn-286011",
+          "assistName": "Saud Abdulhamid",
           "teamId": "lens",
           "ownGoal": false
         },
         {
           "scorerId": "espn-308246",
           "scorerName": "Abdallah Sima",
+          "assistId": "espn-233199",
+          "assistName": "Matthieu Udol",
           "teamId": "lens",
           "ownGoal": false
         },
         {
           "scorerId": "espn-308246",
           "scorerName": "Abdallah Sima",
+          "assistId": "espn-156898",
+          "assistName": "Florian Thauvin",
           "teamId": "lens",
           "ownGoal": false
         },
         {
           "scorerId": "espn-308246",
           "scorerName": "Abdallah Sima",
+          "assistId": "espn-215687",
+          "assistName": "Florian Sotoca",
           "teamId": "lens",
           "ownGoal": false
         }
@@ -2767,17 +2819,21 @@
     },
     "espn-401876387": {
       "kickoffUtc": "2026-11-28T19:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-379088",
           "scorerName": "Senny Mayulu",
+          "assistId": "espn-403578",
+          "assistName": "Dro Fernández",
           "teamId": "paris-saint-germain",
           "ownGoal": false
         },
         {
           "scorerId": "espn-229744",
           "scorerName": "Ousmane Dembélé",
+          "assistId": "espn-353363",
+          "assistName": "Mika Godts",
           "teamId": "paris-saint-germain",
           "ownGoal": false
         }
@@ -2785,35 +2841,45 @@
     },
     "espn-401876388": {
       "kickoffUtc": "2026-11-28T19:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-255192",
           "scorerName": "Youssouf Ndayishimiye",
+          "assistId": "espn-232089",
+          "assistName": "Jonathan Clauss",
           "teamId": "nice",
           "ownGoal": false
         },
         {
           "scorerId": "espn-346359",
           "scorerName": "Mouhamed Diop",
+          "assistId": "espn-298511",
+          "assistName": "Kandet Diawara",
           "teamId": "troyes",
           "ownGoal": false
         },
         {
           "scorerId": "espn-311118",
           "scorerName": "Elye Wahi",
+          "assistId": "espn-315384",
+          "assistName": "Mohamed Amoura",
           "teamId": "nice",
           "ownGoal": false
         },
         {
           "scorerId": "espn-311118",
           "scorerName": "Elye Wahi",
+          "assistId": "espn-298030",
+          "assistName": "Niels Nkounkou",
           "teamId": "nice",
           "ownGoal": false
         },
         {
           "scorerId": "espn-311118",
           "scorerName": "Elye Wahi",
+          "assistId": "espn-298030",
+          "assistName": "Niels Nkounkou",
           "teamId": "nice",
           "ownGoal": false
         }
@@ -2821,17 +2887,21 @@
     },
     "espn-401876390": {
       "kickoffUtc": "2026-11-28T19:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-268720",
           "scorerName": "Louis Mafouta",
+          "assistId": "espn-262482",
+          "assistName": "Lucas Buades",
           "teamId": "le-mans",
           "ownGoal": false
         },
         {
           "scorerId": "espn-274277",
           "scorerName": "Ayase Ueda",
+          "assistId": "espn-318577",
+          "assistName": "Nathan Ngoy",
           "teamId": "lille",
           "ownGoal": false
         },
@@ -2845,7 +2915,7 @@
     },
     "espn-401876391": {
       "kickoffUtc": "2026-11-28T19:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-362794",
@@ -2856,18 +2926,24 @@
         {
           "scorerId": "espn-303787",
           "scorerName": "Sebastian Nanasi",
+          "assistId": "espn-379012",
+          "assistName": "Gessime Yassine",
           "teamId": "strasbourg",
           "ownGoal": false
         },
         {
           "scorerId": "espn-378491",
           "scorerName": "Samir El Mourabet",
+          "assistId": "espn-350501",
+          "assistName": "Samuel Amo-Ameyaw",
           "teamId": "strasbourg",
           "ownGoal": false
         },
         {
           "scorerId": "espn-399434",
           "scorerName": "Sota Nakamura",
+          "assistId": "espn-258270",
+          "assistName": "Ayumu Seko",
           "teamId": "le-havre-ac",
           "ownGoal": false
         }
@@ -3070,6 +3146,36 @@
           "assistId": "espn-325043",
           "assistName": "Kaito Mizuta",
           "teamId": "le-havre-ac",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401876377": {
+      "kickoffUtc": "2026-12-06T14:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-402949",
+          "scorerName": "Alejandro Rodríguez",
+          "assistId": "espn-192060",
+          "assistName": "Corentin Tolisso",
+          "teamId": "lyon",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-403842",
+          "scorerName": "Rémi Himbert",
+          "assistId": "espn-265953",
+          "assistName": "Keito Nakamura",
+          "teamId": "lyon",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-334281",
+          "scorerName": "Lucas Maronnier",
+          "assistId": "espn-408780",
+          "assistName": "Anis Ouzenadji",
+          "teamId": "troyes",
           "ownGoal": false
         }
       ]

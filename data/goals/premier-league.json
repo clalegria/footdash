@@ -3587,6 +3587,52 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401878748": {
+      "kickoffUtc": "2026-12-06T14:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-290207",
+          "scorerName": "Trai Hume",
+          "teamId": "sunderland",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879212": {
+      "kickoffUtc": "2026-12-06T14:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-301166",
+          "scorerName": "Thierno Barry",
+          "teamId": "everton",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-336460",
+          "scorerName": "Hugo Larsson",
+          "assistId": "espn-301525",
+          "assistName": "Rodrigo Muniz",
+          "teamId": "fulham",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-252389",
+          "scorerName": "Kiernan Dewsbury-Hall",
+          "teamId": "everton",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-190974",
+          "scorerName": "Kenny Tete",
+          "assistId": "espn-324164",
+          "assistName": "Shea Charles",
+          "teamId": "fulham",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
