@@ -4115,6 +4115,98 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401882784": {
+      "kickoffUtc": "2026-12-06T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-332613",
+          "scorerName": "Marc Pubill",
+          "assistId": "espn-274197",
+          "assistName": "Lee Kang-In",
+          "teamId": "atletico-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-323838",
+          "scorerName": "Giuliano Simeone",
+          "assistId": "espn-273499",
+          "assistName": "Jonathan David",
+          "teamId": "atletico-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-143564",
+          "scorerName": "Isco",
+          "assistId": "espn-178978",
+          "assistName": "Héctor Bellerín",
+          "teamId": "real-betis",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-300912",
+          "scorerName": "Abde Ezzalzouli",
+          "assistId": "espn-322908",
+          "assistName": "Nelson Deossa",
+          "teamId": "real-betis",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-336809",
+          "scorerName": "Cucho Hernández",
+          "assistId": "espn-227714",
+          "assistName": "Pablo Fornals",
+          "teamId": "real-betis",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-322908",
+          "scorerName": "Nelson Deossa",
+          "assistId": "espn-227714",
+          "assistName": "Pablo Fornals",
+          "teamId": "real-betis",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297373",
+          "scorerName": "Álex Baena",
+          "assistId": "espn-323838",
+          "assistName": "Giuliano Simeone",
+          "teamId": "atletico-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-273499",
+          "scorerName": "Jonathan David",
+          "assistId": "espn-277206",
+          "assistName": "Julián Álvarez",
+          "teamId": "atletico-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-166396",
+          "scorerName": "Alejandro Grimaldo",
+          "teamId": "atletico-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-279790",
+          "scorerName": "Troy Parrott",
+          "assistId": "espn-202717",
+          "assistName": "Dani Ceballos",
+          "teamId": "real-betis",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-300912",
+          "scorerName": "Abde Ezzalzouli",
+          "assistId": "espn-281558",
+          "assistName": "Antony",
+          "teamId": "real-betis",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
