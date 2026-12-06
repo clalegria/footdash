@@ -34,8 +34,6 @@ browser as Libertadores), and settings offers every round of every cup. Handoff 
    for the Trophée des Champions. **Highlights for cups**: Coppa Italia (Serie A channel) and DFB-Pokal (German Football channel) done; the other cups still to do.
 
 ## Open
-- Mini cards (Tier B leagues in the secondary view) get no cups button, so a Tier B
-  league's cups show only once it is moved to main, and in the calendar. OPEN: cups in minis.
 - Belgian, Greek and Austrian cups: TheSportsDB only, if `eventsround.php` reaches the later
   rounds ([sources](../sources.md)). Turkish Cup: no free source.
 - Legend wording in the rounds tab ("plain = none, bar = secondary, shaded = main"); the owner may reword it.

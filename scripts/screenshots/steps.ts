@@ -43,6 +43,7 @@ const VIEW_SECONDARY = "Clubes (secundária)";
 const MORE_ROOM_FOR_MATCHES = "Mais espaço para os jogos";
 const FULL_TABLES = "Classificações completas";
 const EXPAND = "Expandir";
+const CUPS = "Taças";
 const TAB_PLAYERS = "Jogadores";
 const TAB_MATCHES = "Jogos";
 const SHOW_GOALS = "Mostrar golos de todos os jogos";
@@ -110,6 +111,29 @@ export const STEPS: readonly Step[] = [
         page.getByRole("button", { name: VIEW_SECONDARY, exact: true, pressed: true }),
       );
       await need("secondary", "a league table (a region)", page.getByRole("region").first());
+      return undefined;
+    },
+  },
+  {
+    // The first mini card with cups, still a table: on a phone its page is scrolled into view,
+    // so the next step can be compared with it. Optional, like the next step.
+    name: "secondary-minis",
+    reach: async (page) => {
+      const button = page.getByRole("button", { name: CUPS, exact: true }).first();
+      if (!(await appears(button))) return `no "${CUPS}" button`;
+      await button.scrollIntoViewIfNeeded();
+      return undefined;
+    },
+  },
+  {
+    // The first mini card with cups (secondary view) switched to its cups. Optional: no
+    // secondary league may host a cup. The last card stays a table for the expand step.
+    name: "secondary-cups",
+    reach: async (page) => {
+      const button = page.getByRole("button", { name: CUPS, exact: true }).first();
+      if (!(await appears(button))) return `no "${CUPS}" button`;
+      await button.click();
+      await need("secondary-cups", "a cup picker", page.getByRole("combobox").first());
       return undefined;
     },
   },

@@ -16,7 +16,7 @@ type Props = {
   /** This competition's phases in order; empty for a league. */
   phases: Phase[];
   teams: Map<string, Team>;
-  /** The domestic cups this card can switch to; empty or absent on a mini card or a cup-less league. */
+  /** The domestic cups this card can switch to; empty or absent on a cup-less league. */
   cups?: HostedCup[];
   /** The competition id the calendar is filtered to, if any. */
   filterId: string | null;

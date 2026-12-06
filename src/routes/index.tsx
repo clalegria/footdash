@@ -397,6 +397,7 @@ function Dashboard() {
               competition={competition}
               rows={standingsOf(competition)}
               phases={phasesOf(snapshot.phases, competition.id)}
+              cups={cupsOf(competition)}
               expand={expandOf(competition)}
               teams={teams}
               filterId={filterId}
@@ -411,14 +412,17 @@ function Dashboard() {
               onMove={() =>
                 moveTarget === undefined ? undefined : moveCompetition(competition.id, moveTarget)
               }
+              // Like a full card's scorers: hidden while the card shows a cup.
+              footer={
+                compact ? null : (
+                  <Leaders
+                    leaders={snapshot.leaders.find((l) => l.competitionId === competition.id)}
+                    teams={teams}
+                    limit={1}
+                  />
+                )
+              }
             />
-            {compact ? null : (
-              <Leaders
-                leaders={snapshot.leaders.find((l) => l.competitionId === competition.id)}
-                teams={teams}
-                limit={1}
-              />
-            )}
           </section>
         ))}
       </div>

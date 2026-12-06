@@ -560,6 +560,24 @@ button {
 .leagues.scroll:not(.compact) .lg:has(> .cup-bar) {
   min-height: calc(2px + 27px + 14px + min(var(--league-rows, 18), 18) * 15px + var(--sc-h));
 }
+/*
+ * A mini card showing a cup keeps about its own size: its cup box scrolls inside (the
+ * scorers strip is hidden in cup mode).
+ * The phone has its own rule (stacked minis). Without :has() (the TV)
+ * the cap still holds; only the card's min-height is left to the rule above.
+ */
+.app .leagues:not(.compact) .lg-stack > .lg:has(> .cup-bar) {
+  min-height: 0;
+}
+.app .leagues:not(.compact) .lg-stack .lg .cup-bar + .tbl-scroll,
+.app .leagues:not(.compact) .lg-stack .lg .cup-bar ~ .phase-bar + .tbl-scroll,
+.app .leagues:not(.compact) .lg-stack > .lg:has(> .cup-bar) > .cup-bar ~ .tbl-scroll {
+  flex: none;
+  contain: none;
+  /* A mini's body under its header (table rows and scorers, ~141px) less the cup and stage bars. */
+  max-height: calc(141px - 2 * var(--phase-bar-h));
+  overflow-y: auto;
+}
 
 .tbl {
   width: 100%;
@@ -1430,6 +1448,13 @@ button {
   }
   .app.phone-compact .lg-stack .tbl-scroll {
     overflow: hidden;
+  }
+  /* Showing a cup, it keeps a mini's size (as on desktop) and the cup scrolls inside, so the mini under it stays put. */
+  .app.phone:not(.phone-compact) .pager-page > .lg-stack .lg .cup-bar + .tbl-scroll,
+  .app.phone:not(.phone-compact) .pager-page > .lg-stack .lg .cup-bar ~ .phase-bar + .tbl-scroll {
+    /* The phone's mini lays out a little taller around the list than on desktop. */
+    max-height: calc(124px - 2 * var(--phase-bar-h));
+    overflow-y: auto;
   }
   .pager-dots {
     flex: none;
