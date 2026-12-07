@@ -5,9 +5,22 @@ import {
   formatKickoffTime,
   formatLongDay,
   formatMatchDay,
+  formatMonthYear,
   formatUpdated,
   madeiraDayKey,
 } from "./time.js";
+
+describe("formatMonthYear", () => {
+  it("prints the short month and year in each language", () => {
+    expect(formatMonthYear("2027-09-04T18:45:00Z")).toBe("Set 2027");
+    expect(formatMonthYear("2027-09-04T18:45:00Z", "en")).toBe("Sep 2027");
+  });
+
+  it("uses the month in Madeira around midnight", () => {
+    // 23:30 UTC on 31 August is 00:30 on 1 September in Madeira (UTC+1).
+    expect(formatMonthYear("2027-08-31T23:30:00Z")).toBe("Set 2027");
+  });
+});
 
 describe("formatMatchDay", () => {
   it("formats a winter date Portuguese-style", () => {

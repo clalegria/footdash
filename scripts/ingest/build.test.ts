@@ -7,6 +7,8 @@ import {
   defaultViewOf,
   espnLiveField,
   hostOf,
+  inProgressField,
+  namePtField,
   needsFullHistory,
   tiebreakField,
   type Windows,
@@ -570,5 +572,54 @@ describe("needsFullHistory", () => {
     const scheduled = matchOf("scheduled", { status: "SCHEDULED" });
     const fallback = matchOf("fallback", { source: "football-data" });
     expect(needsFullHistory([phaseOf([read])], [read, scheduled, fallback])).toBe(false);
+  });
+});
+
+describe("inProgressField", () => {
+  const now = new Date("2026-12-07T12:00:00Z");
+  const matchOf = (id: string, kickoffUtc: string, status: Match["status"]): Match => ({
+    id,
+    competitionId: "nations-league",
+    kickoffUtc,
+    status,
+    home: { id: "a", name: "A" },
+    away: { id: "b", name: "B" },
+    importance: 0,
+    source: "espn",
+  });
+  const phaseOf = (matches: Match[]): Phase => ({
+    competitionId: "nations-league",
+    order: 2,
+    name: "Quarterfinals",
+    kind: "ties",
+    round: "quarter-final",
+    matches,
+  });
+  const national = { ...configOf("nations-league"), tier: "N" as const };
+  const future = matchOf("f", "2027-03-25T19:45:00Z", "SCHEDULED");
+  const past = matchOf("p", "2026-11-19T19:45:00Z", "FINISHED");
+
+  it("is true for a Tier N competition with a scheduled match after now, in a phase or loose", () => {
+    expect(inProgressField(national, [], [phaseOf([future])], now)).toEqual({ inProgress: true });
+    expect(inProgressField(national, [future], [], now)).toEqual({ inProgress: true });
+  });
+
+  it("is absent when nothing is left to play, or the match is already over", () => {
+    expect(inProgressField(national, [past], [phaseOf([past])], now)).toEqual({});
+    expect(
+      inProgressField(national, [matchOf("o", "2026-12-01T19:45:00Z", "SCHEDULED")], [], now),
+    ).toEqual({});
+  });
+
+  it("is absent for a competition that is not Tier N", () => {
+    expect(inProgressField({ ...national, tier: "A" }, [future], [], now)).toEqual({});
+  });
+});
+
+describe("namePtField", () => {
+  it("gives the Portuguese name when config has one, and nothing otherwise", () => {
+    const base = configOf("liga-portugal");
+    expect(namePtField({ ...base, name_pt: "Liga" })).toEqual({ namePt: "Liga" });
+    expect(namePtField({ ...base, name_pt: undefined })).toEqual({});
   });
 });

@@ -2,6 +2,9 @@ import { describe, expect, it } from "vitest";
 import type { Competition, Match, TablesView } from "../model.js";
 import {
   calendarMatches,
+  LINES_PER_COLUMN,
+  LINES_PER_COLUMN_COMPACT,
+  lineColumnCount,
   mainCount,
   miniColumnCount,
   orderCompetitions,
@@ -102,6 +105,7 @@ describe("splitForView", () => {
     expect(splitForView(all, {}, "secondary", 7)).toEqual({
       full: [uel],
       minis: [eredivisie],
+      lines: [],
       overflow: [],
     });
   });
@@ -110,6 +114,7 @@ describe("splitForView", () => {
     expect(splitForView(all, {}, "main", 7)).toEqual({
       full: [premier],
       minis: [],
+      lines: [],
       overflow: [],
     });
   });
@@ -120,22 +125,48 @@ describe("splitForView", () => {
     expect(splitForView(all, moved, "main", 7)).toEqual({
       full: [eredivisie],
       minis: [],
+      lines: [],
       overflow: [],
     });
     expect(splitForView(all, moved, "secondary", 7)).toEqual({
       full: [uel],
       minis: [premier],
+      lines: [],
       overflow: [],
     });
   });
 
-  it("lists national competitions as full columns, only in the national view", () => {
+  it("lists active national competitions as full columns, only in the national view", () => {
     expect(splitForView(all, {}, "national", 7)).toEqual({
       full: [worldCup],
       minis: [],
+      lines: [],
       overflow: [],
     });
     expect(splitForView(all, {}, "main", 7).full).not.toContain(worldCup);
+  });
+
+  it("gives inactive national competitions as lines, in order", () => {
+    const euro: Competition = { ...competition("euro", "N", "national"), active: false };
+    const nations: Competition = { ...competition("nations", "N", "national"), active: false };
+    const split = splitForView([euro, worldCup, nations, premier], {}, "national", 7);
+    expect(split.full).toEqual([worldCup]);
+    expect(split.lines).toEqual([euro, nations]);
+    // Other views never have lines.
+    expect(splitForView([euro, premier], {}, "main", 7).lines).toEqual([]);
+    expect(splitForView([euro, eredivisie], {}, "secondary", 7).lines).toEqual([]);
+  });
+
+  it("keeps an inactive national competition in progress as a full column", () => {
+    const nations: Competition = {
+      ...competition("nations", "N", "national"),
+      active: false,
+      inProgress: true,
+    };
+    const euro: Competition = { ...competition("euro", "N", "national"), active: false };
+    const split = splitForView([euro, nations], {}, "national", 7);
+    expect(split.full).toEqual([nations]);
+    expect(split.lines).toEqual([euro]);
   });
 
   describe("with more main competitions than columns", () => {
@@ -168,6 +199,26 @@ describe("splitForView", () => {
       expect(splitForView(list, {}, "main", 7).overflow).toEqual([]);
       expect(splitForView(list, {}, "secondary", 7).full).toEqual([cup]);
     });
+  });
+});
+
+describe("lineColumnCount", () => {
+  it("is 0 without lines", () => {
+    expect(lineColumnCount(0, 16)).toBe(0);
+  });
+
+  it("needs one column up to the capacity, then one more per started column", () => {
+    expect(lineColumnCount(1, 16)).toBe(1);
+    expect(lineColumnCount(16, 16)).toBe(1);
+    expect(lineColumnCount(17, 16)).toBe(2);
+    expect(lineColumnCount(7, LINES_PER_COLUMN_COMPACT)).toBe(2);
+    expect(lineColumnCount(7, LINES_PER_COLUMN)).toBe(1);
+  });
+
+  it("deals into balanced columns with stackMinis", () => {
+    const lines = Array.from({ length: 7 }, (_, i) => competition(`l${i}`, "N", "national"));
+    const stacks = stackMinis(lines, lineColumnCount(lines.length, LINES_PER_COLUMN_COMPACT));
+    expect(stacks.map((s) => s.length)).toEqual([4, 3]);
   });
 });
 

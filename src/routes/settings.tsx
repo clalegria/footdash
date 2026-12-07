@@ -6,6 +6,7 @@ import { Header } from "../components/Header.js";
 import { useLang } from "../components/LangProvider.js";
 import { ZoomControl } from "../components/ZoomControl.js";
 import { readClubColours, writeClubColours } from "../lib/clubColourSetting.js";
+import { competitionName } from "../lib/competitionName.js";
 import {
   CALENDAR_DAYS_MAX,
   CALENDAR_DAYS_MIN,
@@ -36,6 +37,7 @@ import {
 } from "../lib/roundTiers.js";
 import { SETTINGS_TABS, settingsSearch } from "../lib/settingsTabs.js";
 import { loadSnapshot } from "../lib/snapshot.js";
+import { localiseTeams } from "../lib/teamNames.js";
 import {
   clearTeamTiers,
   effectiveTiers,
@@ -289,7 +291,7 @@ function DisplaySection() {
 }
 
 function TeamsSection({ snapshot }: { snapshot: Snapshot }) {
-  const { t } = useLang();
+  const { lang, t } = useLang();
   const [tiers, setTiers] = useState<TeamTiers>(() => effectiveTiers(readTeamTiers(), snapshot));
   const [search, setSearch] = useState("");
 
@@ -304,7 +306,9 @@ function TeamsSection({ snapshot }: { snapshot: Snapshot }) {
     setTiers(effectiveTiers(null, snapshot));
   }
 
-  const groups = groupTeams(snapshot.teams, snapshot.competitions, snapshot.standings)
+  // National teams are named for the language (Espanha), so search and sorting use that name.
+  const teams = localiseTeams(snapshot.teams, lang);
+  const groups = groupTeams(teams, snapshot.competitions, snapshot.standings)
     .map((group) => ({
       ...group,
       teams: group.teams.filter((team) => matchesSearch(team, search)),
@@ -334,14 +338,19 @@ function TeamsSection({ snapshot }: { snapshot: Snapshot }) {
       {groups.map((group) => (
         <div className="team-group" key={group.key}>
           <h3>
-            {group.competition === undefined ? (
+            {group.national === true ? (
+              t.nationalTeams
+            ) : group.competition === undefined ? (
               t.otherTeams
             ) : (
               <>
                 {hasFlag(group.competition.flag) ? (
-                  <Flag code={group.competition.flag} title={group.competition.name} />
+                  <Flag
+                    code={group.competition.flag}
+                    title={competitionName(group.competition, lang)}
+                  />
                 ) : null}
-                {group.competition.name}
+                {competitionName(group.competition, lang)}
               </>
             )}
           </h3>
@@ -440,7 +449,7 @@ function CompetitionRounds({
   tiers: RoundTiers;
   onChoose: (competitionId: string, roundId: RoundId, tier: RoundTier | "none") => void;
 }) {
-  const { t } = useLang();
+  const { lang, t } = useLang();
   const tierText: Record<RoundTier | "none", string> = {
     main: t.tierMain,
     secondary: t.tierSecondary,
@@ -448,7 +457,7 @@ function CompetitionRounds({
   };
   return (
     <li className="round-line">
-      <span className="round-comp">{competition.name}</span>
+      <span className="round-comp">{competitionName(competition, lang)}</span>
       <span className="round-chips">
         {offeredRounds(competition, snapshot.phases).map((round) => {
           const tier = roundTierOf(tiers, competition.id, round.id);
@@ -458,7 +467,7 @@ function CompetitionRounds({
               key={round.id}
               type="button"
               className={`round-chip ${tier}`}
-              aria-label={t.roundChip(competition.name, name, tierText[tier])}
+              aria-label={t.roundChip(competitionName(competition, lang), name, tierText[tier])}
               aria-pressed={tier !== "none"}
               onClick={() => onChoose(competition.id, round.id, nextRoundTier(tier))}
             >

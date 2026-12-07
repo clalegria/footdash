@@ -26,7 +26,7 @@ export type PlanInput = {
   priorityTeams: string[];
   /** Competitions covered by at least one highlight channel. */
   highlightCompetitions: string[];
-  /** Ids `pnpm ingest --competitions` accepts (Tier A, B or C in competitions.yaml). */
+  /** Ids `pnpm ingest --competitions` accepts (every competition in competitions.yaml). */
   configuredCompetitions: string[];
   /** Ids of `snapshot.competitions`. */
   snapshotCompetitions: string[];

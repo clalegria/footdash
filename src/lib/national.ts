@@ -1,0 +1,76 @@
+/**
+ * The one-line status of an inactive national competition in the national view: its next
+ * match, else its last edition's winner, else just its season.
+ */
+import type { Competition, Match, Phase } from "../model.js";
+
+export type NationalStatus =
+  | { kind: "next"; kickoffUtc: string }
+  | { kind: "winner"; teamId: string; year: string }
+  | { kind: "season"; year: string };
+
+/** The first "2024" or "2026-27" in a season label; the whole label when it has none. */
+export function seasonYear(season: string): string {
+  const found = /\d{4}(?:-\d{2})?/.exec(season);
+  return found === null ? season : found[0];
+}
+
+/** Who won a finished match: the tie's winner, else the higher score (shoot-out included). */
+function matchWinnerId(match: Match): string | undefined {
+  if (match.tieWinnerId !== undefined) {
+    return match.tieWinnerId;
+  }
+  const score = match.score;
+  if (score === undefined) {
+    return undefined;
+  }
+  if (score.home !== score.away) {
+    return score.home > score.away ? match.home.id : match.away.id;
+  }
+  if (score.pens !== undefined && score.pens.home !== score.pens.away) {
+    return score.pens.home > score.pens.away ? match.home.id : match.away.id;
+  }
+  return undefined;
+}
+
+/**
+ * What to say about a national competition that is not under way. The earliest scheduled
+ * match after `now` (in its phases or the snapshot's matches) wins; then the winner of its
+ * final, once played; else the season.
+ */
+export function nationalStatus(
+  competition: Competition,
+  phases: Phase[],
+  matches: Match[],
+  now: Date,
+): NationalStatus {
+  const own = phases.filter((p) => p.competitionId === competition.id);
+  const phaseMatches = own.flatMap((p) => p.matches);
+  const snapshotMatches = matches.filter((m) => m.competitionId === competition.id);
+
+  let next: string | undefined;
+  for (const match of [...phaseMatches, ...snapshotMatches]) {
+    if (match.status !== "SCHEDULED" || new Date(match.kickoffUtc).getTime() <= now.getTime()) {
+      continue;
+    }
+    if (next === undefined || match.kickoffUtc < next) {
+      next = match.kickoffUtc;
+    }
+  }
+  if (next !== undefined) {
+    return { kind: "next", kickoffUtc: next };
+  }
+
+  const year = seasonYear(competition.season);
+  const finals = own
+    .filter((p) => p.round === "final")
+    .flatMap((p) => p.matches)
+    .filter((m) => m.status === "FINISHED")
+    .sort((a, b) => a.kickoffUtc.localeCompare(b.kickoffUtc));
+  const last = finals[finals.length - 1];
+  const winnerId = last === undefined ? undefined : matchWinnerId(last);
+  if (winnerId !== undefined) {
+    return { kind: "winner", teamId: winnerId, year };
+  }
+  return { kind: "season", year };
+}

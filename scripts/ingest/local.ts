@@ -5,7 +5,7 @@
  * this and nothing else.
  */
 import { isContinentalFlag } from "../../src/lib/flags.js";
-import type { Competition, Phase, Snapshot, StandingRow, Team } from "../../src/model.js";
+import type { Competition, Match, Phase, Snapshot, StandingRow, Team } from "../../src/model.js";
 import type { CompetitionConfig } from "../lib/config.js";
 import {
   defaultViewOf,
@@ -13,6 +13,7 @@ import {
   flagMarkField,
   hostIdField,
   hostOf,
+  namePtField,
   roundInterestField,
   tiebreakField,
 } from "./build.js";
@@ -21,10 +22,15 @@ import { referencedTeamIds } from "./merge.js";
 import { applyTv, type TvConfig } from "./tv.js";
 
 export type ConfigOptions = {
-  /** Every competition in competitions.yaml; Tier N is not used. */
+  /** Every competition in competitions.yaml, Tier N included. */
   competitions: CompetitionConfig[];
   favourites: string[];
   follow: string[];
+  /** teams.yaml `national_favourites` / `national_follow`: added after favourites / follow, no duplicates. */
+  nationalFavourites: string[];
+  nationalFollow: string[];
+  /** national-teams.yaml `flags`: team abbreviation (FIFA code) -> flag code. */
+  nationalFlags: Record<string, string>;
   tv: TvConfig;
   /** teams.yaml `countries`: canonical slug → flag code; wins over the domestic league. */
   countries: Record<string, string>;
@@ -40,15 +46,17 @@ export type ConfigResult = {
   snapshot: Snapshot;
   /** Competition ids removed because config no longer ingests them. */
   dropped: string[];
-  /** Configured Tier A/B/C ids the snapshot has no data for (only with reportMissing). */
+  /** Configured ids the snapshot has no data for (only with reportMissing). */
   notInSnapshot: string[];
   /** Teams in a continental (UEFA or CONMEBOL) table or phase that ended with no country: add them to teams.yaml `countries`. */
   teamsWithoutCountry: string[];
+  /** National teams (as "Name (CODE)") whose abbreviation is not in national-teams.yaml `flags`. */
+  nationalWithoutFlag: string[];
   /** How highlight matching went; null when options.highlights was null. */
   highlightReport: HighlightReport | null;
 };
 
-/** The competition with config's fields refreshed; season, active and rounds are data, so they stay. */
+/** The competition with config's fields refreshed; season, active, inProgress and rounds are data, so they stay. */
 function withConfig(
   old: Competition,
   config: CompetitionConfig,
@@ -57,10 +65,12 @@ function withConfig(
   return {
     id: old.id,
     name: config.name,
+    ...namePtField(config),
     tier: config.tier,
     type: config.type,
     season: old.season,
     active: old.active,
+    ...(old.inProgress === undefined ? {} : { inProgress: old.inProgress }),
     code: config.code,
     ...(config.flag !== undefined ? { flag: config.flag } : {}),
     ...flagMarkField(config),
@@ -109,6 +119,58 @@ export function applyColourOverrides(teams: Team[], overrides: Record<string, st
   });
 }
 
+/** Ids of the teams in a Tier N competition's standings, phases or matches. */
+function nationalTeamIds(
+  nationalCompetitionIds: Set<string>,
+  standings: StandingRow[],
+  phases: Phase[],
+  matches: Match[],
+): Set<string> {
+  const ids = new Set<string>();
+  for (const row of standings) {
+    if (nationalCompetitionIds.has(row.competitionId)) ids.add(row.teamId);
+  }
+  const phaseMatches = phases
+    .filter((phase) => nationalCompetitionIds.has(phase.competitionId))
+    .flatMap((phase) => phase.matches);
+  for (const match of [...phaseMatches, ...matches]) {
+    if (!nationalCompetitionIds.has(match.competitionId)) continue;
+    ids.add(match.home.id);
+    ids.add(match.away.id);
+  }
+  return ids;
+}
+
+/**
+ * Marks the teams of a Tier N competition `national`, with `country` from the flag map by
+ * abbreviation; a team whose code is not in the map has no country and comes back in
+ * `missing`. Teams are rebuilt, so a stale mark or country goes.
+ */
+export function markNationalTeams(
+  teams: Team[],
+  nationalIds: Set<string>,
+  flags: Record<string, string>,
+): { teams: Team[]; missing: string[] } {
+  const missing: string[] = [];
+  const marked = teams.map((team) => {
+    const { national: _stale, ...rest } = team;
+    if (!nationalIds.has(team.id)) return rest;
+    const { country: _old, ...bare } = rest;
+    const flag = flags[team.abbreviation];
+    if (flag === undefined) {
+      missing.push(`${team.name} (${team.abbreviation})`);
+      return { ...bare, national: true };
+    }
+    return { ...bare, country: flag, national: true };
+  });
+  return { teams: marked, missing };
+}
+
+/** The items of `first` then those of `second` not already there. */
+function unionInOrder(first: string[], second: string[]): string[] {
+  return [...new Set([...first, ...second])];
+}
+
 /** Ids of the teams in a continental (UEFA or CONMEBOL) competition's table or phases that have no country. */
 function continentalTeamsWithoutCountry(
   teams: Team[],
@@ -133,7 +195,7 @@ function continentalTeamsWithoutCountry(
 }
 
 export function applyConfig(snapshot: Snapshot, options: ConfigOptions): ConfigResult {
-  const wanted = options.competitions.filter((c) => c.tier !== "N");
+  const wanted = options.competitions;
   const configById = new Map<string, CompetitionConfig>();
   for (const config of wanted) configById.set(config.id, config);
 
@@ -168,7 +230,17 @@ export function applyConfig(snapshot: Snapshot, options: ConfigOptions): ConfigR
 
   teams = resolveCountries(teams, kept, standings, options.countries);
   teams = applyColourOverrides(teams, options.colours);
-  const teamsWithoutCountry = continentalTeamsWithoutCountry(teams, kept, standings, phases);
+  // A national team's flag comes from national-teams.yaml, not from a table.
+  const nationalCompetitionIds = new Set(kept.filter((c) => c.tier === "N").map((c) => c.id));
+  const nationalIds = nationalTeamIds(nationalCompetitionIds, standings, phases, matches);
+  const national = markNationalTeams(teams, nationalIds, options.nationalFlags);
+  teams = national.teams;
+  const teamsWithoutCountry = continentalTeamsWithoutCountry(
+    teams.filter((team) => team.national !== true),
+    kept,
+    standings,
+    phases,
+  );
 
   const notInSnapshot = options.reportMissing
     ? wanted.filter((c) => !kept.some((k) => k.id === c.id)).map((c) => c.id)
@@ -176,7 +248,9 @@ export function applyConfig(snapshot: Snapshot, options: ConfigOptions): ConfigR
 
   // TV is resolved on every match, carried-over ones too, so a config edit shows next run.
   // Highlights likewise, from the store.
-  const withTv = matches.map((match) => applyTv(match, options.tv));
+  const withTv = matches.map((match) =>
+    applyTv(match, options.tv, nationalCompetitionIds.has(match.competitionId)),
+  );
   let finalMatches = withTv;
   let highlightReport: HighlightReport | null = null;
   if (options.highlights !== null) {
@@ -196,12 +270,13 @@ export function applyConfig(snapshot: Snapshot, options: ConfigOptions): ConfigR
       leaders,
       results,
       sources,
-      favourites: options.favourites,
-      follow: options.follow,
+      favourites: unionInOrder(options.favourites, options.nationalFavourites),
+      follow: unionInOrder(options.follow, options.nationalFollow),
     },
     dropped,
     notInSnapshot,
     teamsWithoutCountry,
+    nationalWithoutFlag: national.missing,
     highlightReport,
   };
 }

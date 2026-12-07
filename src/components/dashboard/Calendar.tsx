@@ -7,6 +7,7 @@ import {
   useState,
 } from "react";
 import { washProps } from "../../lib/clubColour.js";
+import { competitionName } from "../../lib/competitionName.js";
 import { isHosted } from "../../lib/cups.js";
 import {
   bucketMatches,
@@ -189,7 +190,7 @@ export function MatchLine({
     score === undefined
       ? `${match.home.name} – ${match.away.name}`
       : `${match.home.name} ${score} ${match.away.name}`,
-    competition?.name,
+    competition === undefined ? undefined : competitionName(competition, lang),
     match.round === undefined ? undefined : (t.phaseName[match.round] ?? match.round),
     match.status === "SCHEDULED" || match.status === "FINISHED"
       ? undefined
@@ -224,7 +225,7 @@ export function MatchLine({
       <span className="c">
         {competition !== undefined && hasFlag(competition.flag) ? (
           <>
-            <Flag code={competition.flag} title={competition.name} />
+            <Flag code={competition.flag} title={competitionName(competition, lang)} />
             {isHosted(competition) ? (
               <CupBadge />
             ) : competition.flagMark !== undefined ? (

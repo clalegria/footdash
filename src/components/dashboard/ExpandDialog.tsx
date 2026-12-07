@@ -1,6 +1,7 @@
 import * as Dialog from "@radix-ui/react-dialog";
 import * as Tabs from "@radix-ui/react-tabs";
 import { type TouchEvent, useEffect, useRef, useState } from "react";
+import { competitionName } from "../../lib/competitionName.js";
 import { type ScrollerEdges, swipeTarget } from "../../lib/tabSwipe.js";
 import type {
   Competition,
@@ -74,7 +75,7 @@ export function ExpandDialog({
   teams,
   extra,
 }: Props) {
-  const { t } = useLang();
+  const { lang, t } = useLang();
   const [tab, setTab] = useState("table");
   const touchStart = useRef<TouchStart | null>(null);
   // Closed popups forget their tab, so the next one opens on the table.
@@ -136,9 +137,9 @@ export function ExpandDialog({
           <div className="dlg-head">
             <Dialog.Title className="dlg-title">
               {competition.flag === undefined ? null : (
-                <Flag code={competition.flag} title={competition.name} />
+                <Flag code={competition.flag} title={competitionName(competition, lang)} />
               )}
-              {competition.name}
+              {competitionName(competition, lang)}
             </Dialog.Title>
             <Dialog.Close className="lg-btn" aria-label={t.closeDialog} title={t.closeDialog}>
               <svg

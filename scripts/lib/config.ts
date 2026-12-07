@@ -16,6 +16,8 @@ const roundTierSchema = z.enum(["main", "secondary"]);
 const competitionObjectSchema = z.object({
   id: z.string(),
   name: z.string(),
+  /** The Portuguese name, shown in PT; omitted = `name`. */
+  name_pt: z.string().optional(),
   /** Short label for calendar lines, e.g. "LP". */
   code: z.string(),
   /** Flag for the header and calendar lines: a country code ("pt", "gb-eng") or "eu" / "eu-ucl" / "eu-uel" / "eu-uecl" / "conmebol". */
@@ -109,6 +111,8 @@ export function cupProblems(competitions: CompetitionConfig[]): string[] {
 const competitionsFileSchema = z
   .object({
     active_window_days: z.object({ past: z.number().int(), future: z.number().int() }),
+    /** An inactive Tier N competition is refetched at most this often (days). */
+    national_refetch_days: z.number().int().positive().default(7),
     competitions: z.array(competitionSchema),
   })
   .superRefine((file, context) => {
@@ -138,6 +142,9 @@ const highlightChannelsFileSchema = z.object({
 const teamsFileSchema = z.object({
   favourites: z.array(z.string()),
   follow: z.array(z.string()),
+  /** National team slugs (ESPN's English name, slugified); not listed under `teams:`. */
+  national_favourites: z.array(z.string()).default([]),
+  national_follow: z.array(z.string()).default([]),
   hidden_competitions: z.array(z.string()),
   derbies: z.array(z.array(z.string()).length(2)),
   week_window_days: z.object({ past: z.number().int(), future: z.number().int() }),
@@ -190,8 +197,13 @@ const rightsMapSchema = z.record(z.string(), rightsEntrySchema);
 const broadcastersPtFileSchema = z.object({
   season: z.string(),
   competitions: rightsMapSchema,
-  /** Not used yet: national teams (tier N) are not ingested. */
+  /** National team slug → its PT channels, for that team's matches in a Tier N competition. */
   national_teams: z.record(z.string(), z.object({ channels: z.array(z.string()) })).default({}),
+});
+
+const nationalTeamsFileSchema = z.object({
+  /** ESPN team abbreviation (FIFA code, e.g. "POR") → flag code ("pt"). */
+  flags: z.record(z.string(), z.string()),
 });
 
 const broadcastersAbroadFileSchema = z.object({
@@ -216,6 +228,7 @@ const highlightOverridesFileSchema = z.object({
 export type CompetitionConfig = z.infer<typeof competitionSchema>;
 export type CompetitionsFile = z.infer<typeof competitionsFileSchema>;
 export type HighlightChannelsFile = z.infer<typeof highlightChannelsFileSchema>;
+export type NationalTeamsFile = z.infer<typeof nationalTeamsFileSchema>;
 export type TeamsFile = z.infer<typeof teamsFileSchema>;
 export type RightsEntry = z.infer<typeof rightsEntrySchema>;
 export type RightsMap = z.infer<typeof rightsMapSchema>;
@@ -243,6 +256,10 @@ export function loadHighlightChannels(): HighlightChannelsFile {
 
 export function loadTeams(): TeamsFile {
   return loadYaml("teams.yaml", teamsFileSchema);
+}
+
+export function loadNationalTeams(): NationalTeamsFile {
+  return loadYaml("national-teams.yaml", nationalTeamsFileSchema);
 }
 
 export function loadBroadcastersPt(): BroadcastersPtFile {

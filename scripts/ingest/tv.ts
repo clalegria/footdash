@@ -1,8 +1,8 @@
 /**
  * Resolves the TV channels of a match (.claude/rules/ingest.md). Pure: the rights
- * configs are passed in. PT is a manual override (confirmed), else the rights map
- * (likely). UK/ES/US keep the provider's own listing (confirmed), else the rights
- * map (likely). Safe to run twice on the same match.
+ * configs are passed in. PT is a manual override (confirmed), else a national team's
+ * channels in a Tier N match, else the rights map (likely). UK/ES/US keep the provider's
+ * own listing (confirmed), else the rights map (likely). Safe to run twice on the same match.
  */
 import type { Match, TvAbroad, TvCountry, TvInfo } from "../../src/model.js";
 import type {
@@ -42,8 +42,20 @@ function likelyFromMap(match: Match, map: RightsMap): string[] {
   return entry === undefined ? [] : channelsFromEntry(match, entry);
 }
 
-/** A copy of the match with tvPt and tvAbroad resolved from scratch. */
-export function applyTv(match: Match, tv: TvConfig): Match {
+/** The PT channels of a national team in the match (home side first), or none. */
+function nationalChannels(match: Match, tv: TvConfig): string[] {
+  for (const teamId of [match.home.id, match.away.id]) {
+    const channels = tv.pt.national_teams[teamId]?.channels ?? [];
+    if (channels.length > 0) return channels;
+  }
+  return [];
+}
+
+/**
+ * A copy of the match with tvPt and tvAbroad resolved from scratch. `inNationalCompetition`
+ * is true for a Tier N match: a team of `national_teams` playing it gives its channels first.
+ */
+export function applyTv(match: Match, tv: TvConfig, inNationalCompetition = false): Match {
   // Drop what an earlier run resolved; keep only the provider's confirmed listings.
   const { tvPt: _oldPt, tvAbroad: oldAbroad, ...rest } = match;
   const result: Match = { ...rest };
@@ -53,7 +65,8 @@ export function applyTv(match: Match, tv: TvConfig): Match {
   if (override !== undefined && override.length > 0) {
     pt = { channels: override, confidence: "confirmed" };
   } else {
-    const channels = likelyFromMap(match, tv.pt.competitions);
+    const national = inNationalCompetition ? nationalChannels(match, tv) : [];
+    const channels = national.length > 0 ? national : likelyFromMap(match, tv.pt.competitions);
     if (channels.length > 0) pt = { channels, confidence: "likely" };
   }
   if (pt !== undefined) result.tvPt = pt;

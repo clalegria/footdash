@@ -6,6 +6,7 @@ import {
   applyColourOverrides,
   applyConfig,
   type ConfigOptions,
+  markNationalTeams,
   resolveCountries,
 } from "./local.js";
 import { mergeWithPrevious } from "./merge.js";
@@ -58,6 +59,9 @@ function options(extra: Partial<ConfigOptions> = {}): ConfigOptions {
     competitions: [configOf("liga-portugal"), configOf("champions-league")],
     favourites: teamsFile.favourites,
     follow: teamsFile.follow,
+    nationalFavourites: [],
+    nationalFollow: [],
+    nationalFlags: {},
     tv: noTv,
     countries: {},
     colours: {},
@@ -127,6 +131,22 @@ describe("applyConfig", () => {
     expect(snapshot.competitions[0]?.flagMark).toBe("2");
     const other = snapshot.competitions[1];
     expect(other !== undefined && "flagMark" in other).toBe(false);
+  });
+
+  it("carries name_pt from config as namePt, and inProgress from the snapshot", () => {
+    const named: CompetitionConfig = { ...configOf("liga-portugal"), name_pt: "Liga Portugal PT" };
+    const before = snapshotOf();
+    const first = before.competitions.find((c) => c.id === "champions-league");
+    if (first === undefined) throw new Error("no champions-league in the test snapshot");
+    first.inProgress = true;
+    const { snapshot } = applyConfig(
+      before,
+      options({ competitions: [named, { ...configOf("champions-league"), name_pt: undefined }] }),
+    );
+    expect(snapshot.competitions[0]?.namePt).toBe("Liga Portugal PT");
+    const other = snapshot.competitions[1];
+    expect(other !== undefined && "namePt" in other).toBe(false);
+    expect(other?.inProgress).toBe(true);
   });
 
   it("keeps results only for competitions whose config tiebreak is head-to-head", () => {
@@ -240,13 +260,14 @@ describe("applyConfig", () => {
     }
   });
 
-  it("drops a competition whose tier is now N", () => {
-    const demoted: CompetitionConfig = { ...configOf("champions-league"), tier: "N" };
-    const { dropped } = applyConfig(
+  it("keeps a competition whose tier is now N", () => {
+    const moved: CompetitionConfig = { ...configOf("champions-league"), tier: "N" };
+    const { dropped, snapshot } = applyConfig(
       snapshotOf(),
-      options({ competitions: [configOf("liga-portugal"), demoted] }),
+      options({ competitions: [configOf("liga-portugal"), moved] }),
     );
-    expect(dropped).toEqual(["champions-league"]);
+    expect(dropped).toEqual([]);
+    expect(snapshot.competitions.find((c) => c.id === "champions-league")?.tier).toBe("N");
   });
 
   it("reports a configured competition the snapshot lacks, only when asked", () => {
@@ -437,5 +458,108 @@ describe("applyColourOverrides", () => {
     ];
     const result = applyColourOverrides(teams, { a: "#aaaaaa", b: "#bbbbbb" });
     expect(result.map((t) => t.colour)).toEqual(["#aaaaaa", "#bbbbbb", "#333333"]);
+  });
+});
+
+function nationalTeam(id: string, abbreviation: string, extra: Partial<Team> = {}): Team {
+  return { id, name: id, shortName: id, abbreviation, links: {}, ...extra };
+}
+
+describe("markNationalTeams", () => {
+  it("marks the listed teams national with the flag of their abbreviation", () => {
+    const teams = [nationalTeam("portugal", "POR"), nationalTeam("fc-porto", "FCP")];
+    const result = markNationalTeams(teams, new Set(["portugal"]), { POR: "pt" });
+    expect(result.teams[0]).toMatchObject({ national: true, country: "pt" });
+    expect(result.teams[1]).not.toHaveProperty("national");
+    expect(result.missing).toEqual([]);
+  });
+
+  it("reports an abbreviation missing from the map, and leaves country unset", () => {
+    const teams = [nationalTeam("kosovo", "KOS", { country: "stale" })];
+    const result = markNationalTeams(teams, new Set(["kosovo"]), { POR: "pt" });
+    expect(result.teams[0]).toEqual(nationalTeam("kosovo", "KOS", { national: true }));
+    expect(result.missing).toEqual(["kosovo (KOS)"]);
+  });
+
+  it("drops a stale national mark from a team no longer in a Tier N competition", () => {
+    const teams = [nationalTeam("fc-porto", "FCP", { national: true })];
+    expect(markNationalTeams(teams, new Set(), {}).teams[0]).not.toHaveProperty("national");
+  });
+});
+
+describe("applyConfig, national teams", () => {
+  const nations: CompetitionConfig = {
+    ...configOf("liga-portugal"),
+    id: "nations-league",
+    tier: "N",
+    type: "tournament",
+    flag: "eu",
+  };
+
+  function nationalSnapshot(): Snapshot {
+    const before = snapshotOf();
+    const home = nationalTeam("portugal", "POR");
+    const away = nationalTeam("kosovo", "KOS");
+    const template = before.matches[0];
+    const competition = before.competitions[0];
+    if (template === undefined || competition === undefined) {
+      throw new Error("no match or competition in the test snapshot");
+    }
+    const match: Match = {
+      ...template,
+      id: "espn-national-1",
+      competitionId: "nations-league",
+      home: { id: home.id, name: home.name },
+      away: { id: away.id, name: away.name },
+    };
+    return {
+      ...before,
+      competitions: [
+        ...before.competitions,
+        { ...competition, id: "nations-league", tier: "N", active: false },
+      ],
+      teams: [...before.teams, home, away],
+      matches: [...before.matches, match],
+    };
+  }
+
+  function nationalOptions(extra: Partial<ConfigOptions> = {}): ConfigOptions {
+    return options({
+      competitions: [configOf("liga-portugal"), configOf("champions-league"), nations],
+      nationalFlags: { POR: "pt" },
+      ...extra,
+    });
+  }
+
+  it("marks the teams of a Tier N match, with flags from the map, and lists the missing", () => {
+    const result = applyConfig(nationalSnapshot(), nationalOptions());
+    const portugal = result.snapshot.teams.find((t) => t.id === "portugal");
+    expect(portugal).toMatchObject({ national: true, country: "pt" });
+    const kosovo = result.snapshot.teams.find((t) => t.id === "kosovo");
+    expect(kosovo?.national).toBe(true);
+    expect(kosovo).not.toHaveProperty("country");
+    expect(result.nationalWithoutFlag).toEqual(["kosovo (KOS)"]);
+    expect(result.teamsWithoutCountry).not.toContain("kosovo");
+    expect(result.snapshot.teams.find((t) => t.id === "fc-porto")).not.toHaveProperty("national");
+  });
+
+  it("adds national favourites and follow after the clubs, without duplicates", () => {
+    const { snapshot } = applyConfig(
+      nationalSnapshot(),
+      nationalOptions({
+        favourites: ["fc-porto"],
+        follow: ["sl-benfica"],
+        nationalFavourites: ["portugal", "fc-porto"],
+        nationalFollow: ["spain"],
+      }),
+    );
+    expect(snapshot.favourites).toEqual(["fc-porto", "portugal"]);
+    expect(snapshot.follow).toEqual(["sl-benfica", "spain"]);
+  });
+
+  it("keeps a Tier N competition instead of dropping it", () => {
+    const { dropped, snapshot } = applyConfig(nationalSnapshot(), nationalOptions());
+    expect(dropped).toEqual([]);
+    expect(snapshot.competitions.map((c) => c.id)).toContain("nations-league");
   });
 });

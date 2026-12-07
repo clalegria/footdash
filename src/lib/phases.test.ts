@@ -67,6 +67,17 @@ describe("currentPhaseIndex", () => {
   it("skips a table phase once a later ties phase has matches", () => {
     expect(currentPhaseIndex([phase(1, "table"), phase(2, "ties", [open])])).toBe(1);
   });
+  it("picks the quarter-finals of a Nations League edition between its league phase and March", () => {
+    const phases = [
+      phase(1, "table"),
+      phase(2, "ties", [open]),
+      phase(3, "ties", [open]),
+      phase(4, "ties"),
+      phase(5, "ties"),
+      phase(6, "ties"),
+    ];
+    expect(currentPhaseIndex(phases)).toBe(1);
+  });
   it("stays on the last phase after the final", () => {
     expect(currentPhaseIndex([phase(1, "ties", [done]), phase(2, "ties", [done])])).toBe(1);
   });

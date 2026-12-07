@@ -1,5 +1,16 @@
 import { describe, expect, it } from "vitest";
-import { cupMonths, MAX_MONTHS, monthOf, monthsToFetch, qualifyingMonths } from "./months.js";
+import { loadTeams } from "../lib/config.js";
+import {
+  cupMonths,
+  MAX_MONTHS,
+  monthOf,
+  monthsToFetch,
+  nationalMonths,
+  qualifyingMonths,
+} from "./months.js";
+import { normalizeScoreboard } from "./providers/espn/normalize.js";
+import { createTeamResolver } from "./teamIdentity.js";
+import { loadEspnFixture } from "./testFixtures.js";
 
 describe("monthOf", () => {
   it("is the UTC year and month", () => {
@@ -90,5 +101,84 @@ describe("qualifyingMonths", () => {
   it("uses only now + futureDays without a calendar", () => {
     const now = new Date("2026-07-10T12:00:00Z");
     expect(qualifyingMonths(start, null, now, 30)).toEqual(["202606", "202607", "202608"]);
+  });
+});
+
+describe("nationalMonths", () => {
+  const seasonStart = "2024-06-01T04:00Z";
+  const calendarEnd = "2024-07-15T23:00:00.000Z";
+
+  it("stops at the end of the calendar when the season is over", () => {
+    const now = new Date("2026-12-07T12:00:00Z");
+    expect(nationalMonths(seasonStart, calendarEnd, [], now, 14)).toEqual(["202406", "202407"]);
+  });
+
+  it("stops at now + futureDays when the calendar runs further", () => {
+    const now = new Date("2026-11-22T12:00:00Z");
+    const months = nationalMonths("2026-06-01T04:00Z", "2028-04-01T03:59:00.000Z", [], now, 14);
+    expect(months[0]).toBe("202606");
+    expect(months.at(-1)).toBe("202612");
+  });
+
+  it("behaves like monthsToFetch with no calendar", () => {
+    const now = new Date("2026-11-22T12:00:00Z");
+    expect(nationalMonths("2026-07-01T04:00Z", null, [], now, 7)).toEqual(
+      monthsToFetch("2026-07-01T04:00Z", now, 7),
+    );
+  });
+
+  it("reads the calendar end and season start from a real Nations League scoreboard", () => {
+    const board = normalizeScoreboard(
+      loadEspnFixture("unl-scoreboard-202611"),
+      "nations-league",
+      createTeamResolver(loadTeams().teams),
+      "tournament",
+    );
+    if (!board.ok) throw new Error(board.error);
+    const now = new Date("2026-11-22T12:00:00Z");
+    const months = nationalMonths(
+      board.data.seasonStartUtc,
+      board.data.calendarEndUtc,
+      board.data.calendarEntryEndsUtc,
+      now,
+      14,
+    );
+    expect(months[0]).toBe(monthOf(new Date(board.data.seasonStartUtc)));
+    // The quarter-finals entry runs to 2027-04-01 (06:59 UTC), so April is the last month.
+    expect(months.at(-1)).toBe("202704");
+  });
+
+  it("reads each calendar entry's end, in calendar order", () => {
+    const board = normalizeScoreboard(
+      loadEspnFixture("unl-scoreboard-202611"),
+      "nations-league",
+      createTeamResolver(loadTeams().teams),
+      "tournament",
+    );
+    if (!board.ok) throw new Error(board.error);
+    expect(board.data.calendarEntryEndsUtc.slice(0, 3)).toEqual([
+      "2026-11-19T07:59:00.000Z",
+      "2027-04-01T06:59:00.000Z",
+      "2028-04-03T06:59:00.000Z",
+    ]);
+    expect(board.data.calendarEntryEndsUtc).toHaveLength(6);
+  });
+
+  it("runs to the end of the current entry, never past the calendar", () => {
+    const ends = [
+      "2026-11-19T07:59:00.000Z",
+      "2027-04-01T06:59:00.000Z",
+      "2028-04-03T06:59:00.000Z",
+    ];
+    const now = new Date("2026-12-07T12:00:00Z");
+    expect(
+      nationalMonths("2026-04-02T07:00Z", "2028-04-01T03:59:00.000Z", ends, now, 14).at(-1),
+    ).toBe("202704");
+    // An edition whose last entry ended before now stays bounded by the calendar.
+    const euro = ["2024-06-14T00:00:00.000Z", "2024-07-15T23:00:00.000Z"];
+    expect(nationalMonths("2024-06-01T04:00Z", "2024-07-15T23:00:00.000Z", euro, now, 14)).toEqual([
+      "202406",
+      "202407",
+    ]);
   });
 });

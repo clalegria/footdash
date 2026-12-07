@@ -157,3 +157,47 @@ describe("applyTv, idempotence", () => {
     expect(again.tvAbroad).toBeUndefined();
   });
 });
+
+describe("applyTv, national teams", () => {
+  function nationalConfig(): TvConfig {
+    const tv = newConfig();
+    tv.pt.competitions["nations-league"] = { channels: ["Sport TV"], exceptions: [] };
+    tv.pt.national_teams = { portugal: { channels: ["RTP", "SIC"] } };
+    return tv;
+  }
+
+  const portugalAway = newMatch({
+    competitionId: "nations-league",
+    home: { id: "poland", name: "Poland" },
+    away: { id: "portugal", name: "Portugal" },
+  });
+
+  it("gives a national team's channels, likely, ahead of the competition's", () => {
+    expect(applyTv(portugalAway, nationalConfig(), true).tvPt).toEqual({
+      channels: ["RTP", "SIC"],
+      confidence: "likely",
+    });
+  });
+
+  it("uses the competition's map when no team of the match has channels", () => {
+    const match = newMatch({
+      competitionId: "nations-league",
+      home: { id: "poland", name: "Poland" },
+      away: { id: "croatia", name: "Croatia" },
+    });
+    expect(applyTv(match, nationalConfig(), true).tvPt?.channels).toEqual(["Sport TV"]);
+  });
+
+  it("ignores national_teams outside a Tier N competition", () => {
+    expect(applyTv(portugalAway, nationalConfig()).tvPt?.channels).toEqual(["Sport TV"]);
+  });
+
+  it("an override still wins", () => {
+    const tv = nationalConfig();
+    tv.overrides.overrides["espn-1"] = ["Sport TV 1"];
+    expect(applyTv(portugalAway, tv, true).tvPt).toEqual({
+      channels: ["Sport TV 1"],
+      confidence: "confirmed",
+    });
+  });
+});

@@ -44,6 +44,33 @@ export function cupMonths(
 }
 
 /**
+ * The months of a Tier N competition: its ESPN season may be long over (Euro 2024), so from
+ * the season's start to the later of now + futureDays and the end of the calendar entry now
+ * falls in (the first, in calendar order, ending after now: the Nations League's quarter-finals
+ * are fixed in March, months ahead), never past the end of the calendar. null = no calendar:
+ * as before, up to now + futureDays.
+ */
+export function nationalMonths(
+  seasonStartUtc: string,
+  calendarEndUtc: string | null,
+  entryEndsUtc: string[],
+  now: Date,
+  futureDays: number,
+): string[] {
+  const windowEnd = now.getTime() + futureDays * DAY_MS;
+  let end = windowEnd;
+  for (const entryEnd of entryEndsUtc) {
+    const time = Date.parse(entryEnd);
+    if (Number.isNaN(time) || time <= now.getTime()) continue;
+    end = Math.max(end, time);
+    break;
+  }
+  const calendarEnd = calendarEndUtc === null ? Number.NaN : Date.parse(calendarEndUtc);
+  if (!Number.isNaN(calendarEnd)) end = Math.min(end, calendarEnd);
+  return monthsToFetch(seasonStartUtc, new Date(end), 0);
+}
+
+/**
  * The months of a qualifying competition to fetch: from its season's start to the earlier of
  * now + futureDays and the end of its calendar (null = no calendar, so only the former).
  */

@@ -37,6 +37,8 @@ export type ScoreboardData = {
   seasonStartUtc: string;
   /** The latest endDate of a list calendar's entries; null when there is no such calendar. */
   calendarEndUtc: string | null;
+  /** The end date of each list-calendar entry, in the calendar's order; [] without a list calendar. */
+  calendarEntryEndsUtc: string[];
   /** "2026-27" */
   season: string;
   matches: Match[];
@@ -333,6 +335,8 @@ export function roundIdOf(text: string): string {
   if (kebab === "knockout-round-playoffs") return "playoff";
   if (kebab === "quarterfinals") return "quarter-final";
   if (kebab === "semifinals") return "semi-final";
+  // The event slug is one word ("promotionrelegation-playoffs"), the calendar label two.
+  if (kebab === "promotionrelegation-playoffs") return "promotion-relegation-playoffs";
   return kebab;
 }
 
@@ -450,6 +454,22 @@ function latestCalendarEnd(
   return latest === null ? null : new Date(latest).toISOString();
 }
 
+/** The endDate of each list-calendar entry in calendar order, as UTC ISO strings; [] if there is none. */
+function calendarEntryEnds(
+  calendarType: string | undefined,
+  calendar: unknown[] | undefined,
+): string[] {
+  if (calendarType !== "list" || calendar === undefined) return [];
+  const parsed = calendarSchema.safeParse(calendar);
+  if (!parsed.success) return [];
+  const ends: string[] = [];
+  for (const entry of parsed.data[0]?.entries ?? []) {
+    const end = Date.parse(entry.endDate);
+    if (!Number.isNaN(end)) ends.push(new Date(end).toISOString());
+  }
+  return ends;
+}
+
 /** One month of the scoreboard: its matches, the teams in them, and the season's start and label. */
 export function normalizeScoreboard(
   json: unknown,
@@ -497,6 +517,7 @@ export function normalizeScoreboard(
     data: {
       seasonStartUtc,
       calendarEndUtc,
+      calendarEntryEndsUtc: calendarEntryEnds(league.calendarType, league.calendar),
       season: seasonLabel(league.season.displayName, league.season.type?.abbreviation),
       matches,
       phases: phases.data.phases,

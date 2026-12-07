@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { isContinentalFlag, isEuropeanFlag } from "./flags";
+import { isContinentalFlag, isEuropeanFlag, showsTeamFlags } from "./flags";
 
 describe("isEuropeanFlag", () => {
   it("accepts eu and the eu-* variants", () => {
@@ -28,5 +28,18 @@ describe("isContinentalFlag", () => {
     expect(isContinentalFlag("br")).toBe(false);
     expect(isContinentalFlag("ar")).toBe(false);
     expect(isContinentalFlag(undefined)).toBe(false);
+  });
+});
+
+describe("showsTeamFlags", () => {
+  it("is true for national and continental competitions", () => {
+    expect(showsTeamFlags({ tier: "N", flag: "eu" })).toBe(true);
+    expect(showsTeamFlags({ tier: "N" })).toBe(true);
+    expect(showsTeamFlags({ tier: "A", flag: "eu-ucl" })).toBe(true);
+    expect(showsTeamFlags({ tier: "A", flag: "conmebol" })).toBe(true);
+  });
+
+  it("is false for a domestic competition", () => {
+    expect(showsTeamFlags({ tier: "A", flag: "pt" })).toBe(false);
   });
 });

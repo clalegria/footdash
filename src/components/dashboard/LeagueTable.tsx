@@ -1,5 +1,6 @@
 import * as DropdownMenu from "@radix-ui/react-dropdown-menu";
 import { type ReactNode, useState } from "react";
+import { competitionName } from "../../lib/competitionName.js";
 import { type HostedCup, nearestCupId } from "../../lib/cups.js";
 import { hasPhases } from "../../lib/phases.js";
 import { MAX_MAIN } from "../../lib/tablesView.js";
@@ -136,7 +137,7 @@ export function LeagueTable({
   footer,
   expand,
 }: Props) {
-  const { t } = useLang();
+  const { lang, t } = useLang();
   const moveLabel = moveTo === "secondary" ? t.moveToSecondary : t.moveToMain;
   // Why the move item is off, shown under its label.
   const moveReason = moveReasonOverride ?? (moveTo === "main" ? t.mainFull(MAX_MAIN) : t.mainLast);
@@ -167,16 +168,16 @@ export function LeagueTable({
   return (
     <>
       <div className="lg-head">
-        <h2 title={competition.name}>
+        <h2 title={competitionName(competition, lang)}>
           {competition.flag === undefined ? null : (
             <span className="flag-box">
-              <Flag code={competition.flag} title={competition.name} />
+              <Flag code={competition.flag} title={competitionName(competition, lang)} />
               {competition.flagMark === undefined ? null : (
                 <span className="flag-mark">{competition.flagMark}</span>
               )}
             </span>
           )}
-          {competition.name}
+          {competitionName(competition, lang)}
         </h2>
         {showCups ? (
           <button
@@ -206,9 +207,15 @@ export function LeagueTable({
           className="lg-btn"
           aria-pressed={filterId === shown.id}
           aria-label={
-            filterId === shown.id ? t.filterActive(shown.name) : t.filterLeague(shown.name)
+            filterId === shown.id
+              ? t.filterActive(competitionName(shown, lang))
+              : t.filterLeague(competitionName(shown, lang))
           }
-          title={filterId === shown.id ? t.filterActive(shown.name) : t.filterLeague(shown.name)}
+          title={
+            filterId === shown.id
+              ? t.filterActive(competitionName(shown, lang))
+              : t.filterLeague(competitionName(shown, lang))
+          }
           onClick={() => onToggleFilter(shown.id)}
         >
           <FilterIcon />
@@ -277,7 +284,7 @@ export function LeagueTable({
             >
               {cups.map((c) => (
                 <option key={c.competition.id} value={c.competition.id}>
-                  {c.competition.name}
+                  {competitionName(c.competition, lang)}
                 </option>
               ))}
             </select>

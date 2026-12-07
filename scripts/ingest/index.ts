@@ -1,5 +1,5 @@
 /**
- * `pnpm ingest`: fetches the Tier A, B and C competitions (from ESPN; TheSportsDB for the
+ * `pnpm ingest`: fetches the competitions (Tier A, B, C and N, from ESPN; TheSportsDB for the
  * two Portuguese cups ESPN lacks, those with `providers.thesportsdb`) and writes
  * public/data/dashboard.json (the Snapshot in src/model.ts).
  *
@@ -37,6 +37,7 @@ import {
   loadCompetitions,
   loadHighlightChannels,
   loadHighlightOverrides,
+  loadNationalTeams,
   loadTeams,
   loadTvOverrides,
   type TeamsFile,
@@ -59,6 +60,7 @@ import { type HighlightStore, mergeHighlights, parseHighlightStore } from "./hig
 import type { HighlightReport } from "./highlights.js";
 import { applyConfig } from "./local.js";
 import { mergeWithPrevious, type Outcome } from "./merge.js";
+import { isNationalFresh } from "./national.js";
 import {
   fetchEspnBackfill,
   fetchEspnCompetition,
@@ -201,6 +203,7 @@ async function countOwnLeaders(
   provider: ProviderCompetition,
   windowMatches: Match[],
   espnLeaders: CompetitionLeaders,
+  skipBackfill: boolean,
 ): Promise<CompetitionLeaders> {
   const path = join(GOALS_DIR, `${config.id}.json`);
   const text = existsSync(path) ? readFileSync(path, "utf8") : null;
@@ -211,7 +214,9 @@ async function countOwnLeaders(
   const qualifying = qualifyingMatchIds(provider.phases, config.qualifying_rounds);
   store = updateGoalStore(store, provider.season, provider.matches, windowMatches, qualifying);
 
-  if (config.espn_assists) {
+  // An idle Tier N competition keeps ESPN's assists (countLeaders' fallback): no backfill.
+  const backfill = config.espn_assists && !skipBackfill;
+  if (backfill) {
     if (backfillStopped || backfillLeft === 0) {
       console.log(`${config.id}: assists backfill skipped, left ${countPending(store)}`);
     } else {
@@ -220,20 +225,22 @@ async function countOwnLeaders(
       const candidates = backfillCandidates(store, provider.matches, windowIds, limit);
       if (candidates.length > 0) {
         backfillLeft -= candidates.length;
-        const backfill = await fetchEspnBackfill(slug, candidates, BACKFILL_GAP_MS);
-        store = applyBackfill(store, candidates, backfill.goals, backfill.unreadable);
-        backfillStopped = backfill.stopped;
-        const note = backfill.stopped ? " (a request failed: stopped)" : "";
+        const fetchedBackfill = await fetchEspnBackfill(slug, candidates, BACKFILL_GAP_MS);
+        store = applyBackfill(store, candidates, fetchedBackfill.goals, fetchedBackfill.unreadable);
+        backfillStopped = fetchedBackfill.stopped;
+        const note = fetchedBackfill.stopped ? " (a request failed: stopped)" : "";
         const unreadable =
-          backfill.unreadable.length > 0 ? `, unreadable ${backfill.unreadable.length}` : "";
+          fetchedBackfill.unreadable.length > 0
+            ? `, unreadable ${fetchedBackfill.unreadable.length}`
+            : "";
         console.log(
-          `${config.id}: assists backfill fetched ${backfill.goals.size}${unreadable}, left ${countPending(store)}${note}`,
+          `${config.id}: assists backfill fetched ${fetchedBackfill.goals.size}${unreadable}, left ${countPending(store)}${note}`,
         );
       }
     }
   }
 
-  if (config.espn_assists) backfillPending.push({ id: config.id, pending: countPending(store) });
+  if (backfill) backfillPending.push({ id: config.id, pending: countPending(store) });
 
   try {
     const newText = serializeGoalStore(store);
@@ -360,6 +367,7 @@ async function fetchOne(
           fetched.data,
           data.matches,
           data.leaders,
+          config.tier === "N" && !data.competition.active,
         );
         // A scorer's club may not be in the table (a qualifying round): keep it in the snapshot.
         const known = new Set(data.teams.map((team) => team.id));
@@ -442,15 +450,13 @@ async function main(): Promise<void> {
   // Fetch far enough ahead for both windows.
   const futureDays = Math.max(windows.week.future, windows.active.future);
 
-  const competitions = competitionsFile.competitions.filter((c) => c.tier !== "N");
+  const competitions = competitionsFile.competitions;
   const unknown = unknownIds(
     args.competitions ?? [],
     competitions.map((c) => c.id),
   );
   if (unknown.length > 0) {
-    return fail(
-      `unknown competition: ${unknown.join(", ")} (not Tier A, B or C in competitions.yaml)`,
-    );
+    return fail(`unknown competition: ${unknown.join(", ")} (not in competitions.yaml)`);
   }
 
   const tv: TvConfig = {
@@ -479,8 +485,24 @@ async function main(): Promise<void> {
     const resolver = createTeamResolver(teamsFile.teams);
     const results: CompetitionResult[] = [];
     for (const config of competitions) {
-      const wanted = args.competitions === null || args.competitions.includes(config.id);
-      if (wanted) {
+      const named = args.competitions?.includes(config.id) ?? false;
+      const wanted = args.competitions === null || named;
+      // An idle Tier N competition fetched recently is carried over, unless named.
+      const fresh =
+        !named &&
+        isNationalFresh(
+          config.tier,
+          config.id,
+          previous,
+          now,
+          competitionsFile.national_refetch_days,
+        );
+      if (wanted && fresh) {
+        console.log(
+          `${config.id}: idle national competition, fetched less than ${competitionsFile.national_refetch_days} days ago: kept`,
+        );
+        results.push({ kind: "kept", competitionId: config.id });
+      } else if (wanted) {
         results.push(
           await fetchOne(
             config,
@@ -518,6 +540,9 @@ async function main(): Promise<void> {
     competitions: competitionsFile.competitions,
     favourites: teamsFile.favourites,
     follow: teamsFile.follow,
+    nationalFavourites: teamsFile.national_favourites,
+    nationalFollow: teamsFile.national_follow,
+    nationalFlags: loadNationalTeams().flags,
     tv,
     countries: teamsFile.countries,
     colours: teamsFile.colours,
@@ -540,6 +565,11 @@ async function main(): Promise<void> {
   }
   for (const id of applied.teamsWithoutCountry) {
     console.log(`${id}: no country for its flag, add it under countries: in config/teams.yaml`);
+  }
+  for (const name of applied.nationalWithoutFlag) {
+    console.warn(
+      `national team without a flag: ${name}, add its code under flags: in config/national-teams.yaml`,
+    );
   }
   snapshot = applied.snapshot;
 

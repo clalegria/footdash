@@ -45,6 +45,28 @@ follow: # secondary interest: a quieter highlight
   - galatasaray
   - besiktas
   - atalanta
+national_favourites: # national teams of main interest (the slug of ESPN's English name)
+  - portugal
+  - spain
+  - england
+  - netherlands
+  - italy
+  - france
+  - brazil
+  - argentina
+national_follow: # national teams of secondary interest
+  - belgium
+  - uruguay
+  - croatia
+  - colombia
+  - morocco
+  - denmark
+  - norway
+  - mexico
+  - united-states # verify: ESPN's name for the USA not yet seen
+  - switzerland
+  - senegal
+  - japan
 hidden_competitions: []
 derbies:
   - [fc-porto, sl-benfica]
@@ -301,7 +323,7 @@ teams:
   portugal:
     name: Portugal
     aliases: [Portugal]
-    providers: {}
+    providers: { espn: 482 } # the national team, seen in ESPN Nations League data
   # Main and secondary teams below: espn ids taken from the ESPN snapshot (crest URLs).
   arsenal:
     name: Arsenal

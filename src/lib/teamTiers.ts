@@ -16,8 +16,10 @@ export type Tier = "main" | "secondary" | "none";
 export type TeamGroup = {
   /** Competition id, or "other" for the final group. */
   key: string;
-  /** Absent for the final "other" group. */
+  /** Absent for the "other" and national groups. */
   competition?: Competition;
+  /** True for the national teams group, which comes last. */
+  national?: true;
   teams: Team[];
 };
 
@@ -132,15 +134,17 @@ function byName(a: Team, b: Team): number {
 
 /**
  * Teams grouped by competition: each tier-A, non-European competition in config order with
- * the teams in its standings, then the rest under one final group. A team appears once,
- * in the first group it fits. Empty groups are left out.
+ * the teams in its standings, then the other clubs, then the national teams in a group of
+ * their own. A team appears once, in the first group it fits. Empty groups are left out.
  */
 export function groupTeams(
   teams: Team[],
   competitions: Competition[],
   standings: StandingRow[],
 ): TeamGroup[] {
-  const byId = new Map(teams.map((team) => [team.id, team]));
+  const nationals = teams.filter((team) => team.national === true);
+  const clubs = teams.filter((team) => team.national !== true);
+  const byId = new Map(clubs.map((team) => [team.id, team]));
   const placed = new Set<string>();
   const groups: TeamGroup[] = [];
   for (const competition of competitions) {
@@ -159,9 +163,12 @@ export function groupTeams(
       groups.push({ key: competition.id, competition, teams: members.sort(byName) });
     }
   }
-  const rest = teams.filter((team) => !placed.has(team.id)).sort(byName);
+  const rest = clubs.filter((team) => !placed.has(team.id)).sort(byName);
   if (rest.length > 0) {
     groups.push({ key: "other", teams: rest });
+  }
+  if (nationals.length > 0) {
+    groups.push({ key: "national", national: true, teams: nationals.sort(byName) });
   }
   return groups;
 }

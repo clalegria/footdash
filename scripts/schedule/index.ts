@@ -28,10 +28,7 @@ function readPlan(): RunPlan {
     matches: snapshot.matches,
     priorityTeams: [...new Set([...teams.favourites, ...teams.follow])],
     highlightCompetitions: [...new Set(channels.flatMap((channel) => channel.competitions))],
-    // Same rule as `pnpm ingest --competitions`: every competition except Tier N.
-    configuredCompetitions: loadCompetitions()
-      .competitions.filter((c) => c.tier !== "N")
-      .map((c) => c.id),
+    configuredCompetitions: loadCompetitions().competitions.map((c) => c.id),
     snapshotCompetitions: snapshot.competitions.map((c) => c.id),
     now: new Date(),
   });

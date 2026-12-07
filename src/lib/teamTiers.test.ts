@@ -139,6 +139,21 @@ describe("groupTeams", () => {
     const groups = groupTeams(teams, competitions, again);
     expect(groups[1]?.teams.map((t) => t.id)).toEqual(["arsenal"]);
   });
+
+  it("puts national teams in a group of their own, last, and keeps them out of the clubs", () => {
+    const nationals = [
+      { ...team("spain", "Spain"), national: true },
+      { ...team("belgium", "Belgium"), national: true },
+    ];
+    const groups = groupTeams([...teams, ...nationals], competitions, [
+      ...standings,
+      row("ucl", "spain"),
+    ]);
+    expect(groups.map((g) => g.key)).toEqual(["liga", "epl", "other", "national"]);
+    expect(groups[2]?.teams.map((t) => t.id)).toEqual(["lone", "real"]);
+    expect(groups[3]?.national).toBe(true);
+    expect(groups[3]?.teams.map((t) => t.id)).toEqual(["belgium", "spain"]);
+  });
 });
 
 describe("matchesSearch", () => {

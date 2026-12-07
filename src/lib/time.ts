@@ -63,6 +63,11 @@ export function formatMatchDay(kickoffUtc: string, lang: TimeLang = "pt"): strin
   );
 }
 
+/** "Set 2027" (pt) or "Sep 2027" (en): short month and year, Madeira time. */
+export function formatMonthYear(utc: string, lang: TimeLang = "pt"): string {
+  return capitalizeWords(format(madeiraWallClock(utc), "MMM yyyy", { locale: localeFor(lang) }));
+}
+
 /** "Sáb 21 Nov, 14:05" / "Sat 21 Nov, 14:05": day and 24-hour time in Madeira time. */
 export function formatUpdated(utc: string, lang: TimeLang = "pt"): string {
   return capitalizeWords(

@@ -121,10 +121,12 @@ export const snapshotSchema = z.object({
     z.object({
       id: z.string(),
       name: z.string(),
+      namePt: z.string().optional(),
       tier: z.enum(["A", "B", "C", "N"]),
       type: z.enum(["league", "cup", "tournament"]),
       season: z.string(),
       active: z.boolean(),
+      inProgress: z.boolean().optional(),
       code: z.string(),
       flag: z.string().optional(),
       flagMark: z.string().optional(),
@@ -145,6 +147,7 @@ export const snapshotSchema = z.object({
       links: z.object({ zerozero: z.string().optional(), transfermarkt: z.string().optional() }),
       crestUrl: z.string().optional(),
       country: z.string().optional(),
+      national: z.boolean().optional(),
       colour: z
         .string()
         .regex(/^#[0-9a-f]{6}$/)

@@ -14,7 +14,10 @@
 
 # A Tier C/N competition counts as "active" while it has a match in this window.
 active_window_days: { past: 14, future: 14 }
+# An inactive Tier N competition is refetched at most this often (days), to spare ESPN.
+national_refetch_days: 7
 
+#   name_pt:   the name shown in Portuguese, when it differs from name
 #   code:      short label on calendar lines
 #   flag:      the flag shown before the name and on calendar lines: a country
 #              code (pt, gb-eng, es...), or eu for a European competition, which
@@ -103,6 +106,7 @@ competitions:
     providers: { footballData: FL1, espn: fra.1 }
   - id: champions-league
     name: UEFA Champions League
+    name_pt: Liga dos Campeões
     code: UCL
     flag: eu-ucl
     tier: A
@@ -112,6 +116,7 @@ competitions:
     providers: { footballData: CL, espn: uefa.champions, espn_qualifying: uefa.champions_qual }
   - id: europa-league
     name: UEFA Europa League
+    name_pt: Liga Europa
     code: UEL
     flag: eu-uel
     tier: A
@@ -130,6 +135,7 @@ competitions:
     apiFootballSearch: { name: "UEFA Europa League", country: World } # verify
   - id: conference-league
     name: UEFA Conference League
+    name_pt: Liga Conferência
     code: UECL
     flag: eu-uecl
     tier: A
@@ -151,6 +157,7 @@ competitions:
     providers: { footballData: DED, espn: ned.1 }
   - id: scottish-premiership
     name: Scottish Premiership
+    name_pt: Liga Escocesa
     code: SPL
     flag: gb-sct
     tier: B
@@ -161,6 +168,7 @@ competitions:
     apiFootballSearch: { name: "Premiership", country: Scotland } # verify
   - id: belgian-pro-league
     name: Belgian Pro League
+    name_pt: Liga Belga
     code: BEL
     flag: be
     tier: B
@@ -188,6 +196,7 @@ competitions:
     espn_assists: false # no assists in ESPN's summaries: verify
   - id: greek-super-league
     name: Greek Super League
+    name_pt: Liga Grega
     code: GRE
     flag: gr
     tier: B
@@ -197,6 +206,7 @@ competitions:
     espn_assists: false # no assists in ESPN's summaries: verify
   - id: austrian-bundesliga
     name: Austrian Bundesliga
+    name_pt: Liga Austríaca
     code: AUT
     flag: at
     tier: B
@@ -215,6 +225,7 @@ competitions:
   # ── Tier C: week view when active ──
   - id: fa-cup
     name: FA Cup
+    name_pt: Taça de Inglaterra
     code: FAC
     flag: gb-eng
     tier: C
@@ -279,6 +290,7 @@ competitions:
     apiFootballSearch: { name: "Libertadores", country: World } # verify
   - id: efl-cup
     name: EFL Cup
+    name_pt: Taça da Liga Inglesa
     code: EFL
     flag: gb-eng
     tier: C
@@ -287,6 +299,7 @@ competitions:
     providers: { espn: eng.league_cup }
   - id: community-shield
     name: Community Shield
+    name_pt: Supertaça de Inglaterra
     code: CS
     flag: gb-eng
     tier: C
@@ -346,6 +359,7 @@ competitions:
     espn_assists: false # verify
   - id: scottish-cup
     name: Scottish Cup
+    name_pt: Taça da Escócia
     code: SCC
     flag: gb-sct
     tier: C
@@ -355,6 +369,7 @@ competitions:
     espn_assists: false # verify
   - id: scottish-league-cup
     name: Scottish League Cup
+    name_pt: Taça da Liga Escocesa
     code: SLC
     flag: gb-sct
     tier: C
@@ -402,15 +417,17 @@ competitions:
     round_sizes: { final: 1 } # verify each season
     providers: { thesportsdb: 5924 } # verify
 
-  # ── Tier N: national teams, shown only within ±14 days of a match ──
+  # ── Tier N: national teams; a full column while active, one line otherwise ──
   - id: world-cup
     name: FIFA World Cup
+    name_pt: Campeonato do Mundo
     code: WC
     tier: N
     type: tournament
     providers: { footballData: WC, espn: fifa.world } # espn slug: verify
   - id: euros
     name: UEFA European Championship
+    name_pt: Campeonato da Europa
     code: EURO
     flag: eu
     tier: N
@@ -418,6 +435,7 @@ competitions:
     providers: { footballData: EC, espn: uefa.euro } # espn slug: verify
   - id: nations-league
     name: UEFA Nations League
+    name_pt: Liga das Nações
     code: UNL
     flag: eu
     tier: N
@@ -426,6 +444,7 @@ competitions:
     apiFootballSearch: { name: "UEFA Nations League", country: World } # verify
   - id: wc-qualifiers-uefa
     name: World Cup qualifiers (UEFA)
+    name_pt: Qualificação Mundial (UEFA)
     code: WCQ
     flag: eu
     tier: N
@@ -434,6 +453,7 @@ competitions:
     apiFootballSearch: { name: "World Cup - Qualification Europe", country: World } # verify
   - id: euro-qualifiers
     name: Euro qualifiers
+    name_pt: Qualificação Euro
     code: ECQ
     flag: eu
     tier: N
@@ -449,6 +469,7 @@ competitions:
     apiFootballSearch: { name: "Copa America", country: World } # verify
   - id: afcon
     name: Africa Cup of Nations
+    name_pt: Taça das Nações Africanas
     code: AFCON
     tier: N
     type: tournament

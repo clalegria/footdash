@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { flagUrl } from "../lib/flagFiles.js";
 
 /** The ring of 12 stars of the European flag, as small dots around the centre. */
 function euDots(color = "#ffcc00"): ReactNode[] {
@@ -22,6 +23,19 @@ function conmebolDots(): ReactNode[] {
     dots.push(<circle key={i} cx={cx.toFixed(2)} cy={cy.toFixed(2)} r="0.9" fill="#c9a34e" />);
   }
   return dots;
+}
+
+/** The points of a five-pointed star with its centre at (cx, cy) and outer radius r. */
+function starPoints(cx: number, cy: number, r: number): string {
+  const points: string[] = [];
+  for (let i = 0; i < 10; i++) {
+    const radius = i % 2 === 0 ? r : r * 0.4;
+    const angle = (i * 36 * Math.PI) / 180;
+    points.push(
+      `${(cx + radius * Math.sin(angle)).toFixed(2)},${(cy - radius * Math.cos(angle)).toFixed(2)}`,
+    );
+  }
+  return points.join(" ");
 }
 
 /** The drawing for each known code, in a 24×16 box. */
@@ -705,16 +719,66 @@ function shapes(code: string): ReactNode | undefined {
           <circle cx="5.6" cy="10.8" r="0.6" fill="#ffffff" />
         </>
       );
+    case "ma":
+      return (
+        <>
+          <rect width="24" height="16" fill="#c1272d" />
+          <polygon points={starPoints(12, 8.4, 4)} fill="none" stroke="#006233" strokeWidth="0.9" />
+        </>
+      );
+    case "sn":
+      return (
+        <>
+          <rect width="24" height="16" fill="#fdef42" />
+          <rect width="8" height="16" fill="#00853f" />
+          <rect x="16" width="8" height="16" fill="#e31b23" />
+          <polygon points={starPoints(12, 8.3, 3)} fill="#00853f" />
+        </>
+      );
+    case "jp":
+      return (
+        <>
+          <rect width="24" height="16" fill="#ffffff" />
+          <circle cx="12" cy="8" r="4.8" fill="#bc002d" />
+        </>
+      );
+    case "mx":
+      return (
+        <>
+          <rect width="24" height="16" fill="#ffffff" />
+          <rect width="8" height="16" fill="#006847" />
+          <rect x="16" width="8" height="16" fill="#ce1126" />
+          <circle cx="12" cy="8" r="2.2" fill="#8c6a3a" />
+        </>
+      );
     default:
       return undefined;
   }
 }
 
-/** A small inline flag. An unknown code renders nothing, so the caller can fall back. */
+/**
+ * A small flag: our drawing when there is one, else the flag-icons SVG of the code as an image,
+ * cover-fitted into the same 16×11 box. An unknown code renders nothing, so the caller can fall back.
+ */
 export function Flag({ code, title }: { code: string; title: string }) {
   const drawing = shapes(code);
   if (drawing === undefined) {
-    return null;
+    const url = flagUrl(code);
+    if (url === undefined) {
+      return null;
+    }
+    return (
+      <img
+        className="flag"
+        src={url}
+        width="16"
+        height="11"
+        alt={title}
+        title={title}
+        loading="lazy"
+        style={{ objectFit: "cover" }}
+      />
+    );
   }
   return (
     <svg className="flag" width="16" height="11" viewBox="0 0 24 16" role="img">
@@ -726,5 +790,5 @@ export function Flag({ code, title }: { code: string; title: string }) {
 
 /** Whether `Flag` can draw this code; callers use it to decide on the fallback. */
 export function hasFlag(code: string | undefined): code is string {
-  return code !== undefined && shapes(code) !== undefined;
+  return code !== undefined && (shapes(code) !== undefined || flagUrl(code) !== undefined);
 }

@@ -1030,3 +1030,41 @@ describe("calendarEndUtc", () => {
     expect(league.data.calendarEndUtc).toBeNull();
   });
 });
+
+describe("calendarEntryEndsUtc and the Nations League's March phases", () => {
+  it("lists every calendar entry's end in order, and [] without a list calendar", () => {
+    const league = normalizeScoreboard(
+      loadEspnFixture("por1-scoreboard-202611"),
+      "liga-portugal",
+      newResolver(),
+    );
+    if (!league.ok) throw new Error(league.error);
+    expect(league.data.calendarEntryEndsUtc).toEqual([]);
+  });
+
+  it("puts the March events in the quarter-finals and the promotion/relegation playoffs", () => {
+    const board = normalizeScoreboard(
+      loadEspnFixture("unl-scoreboard-202703"),
+      "nations-league",
+      newResolver(),
+      "tournament",
+    );
+    if (!board.ok) throw new Error(board.error);
+    expect(board.data.phases.map((p) => [p.order, p.name, p.kind, p.round])).toEqual([
+      [1, "League Phase", "table", undefined],
+      [2, "Quarterfinals", "ties", "quarter-final"],
+      [3, "Promotion/Relegation Playoffs", "ties", "promotion-relegation-playoffs"],
+      [4, "Semifinals", "ties", "semi-final"],
+      [5, "3rd-Place Match", "ties", "3rd-place-match"],
+      [6, "Final", "ties", "final"],
+    ]);
+    const counts = board.data.phases.map((p) => p.matches.length);
+    expect(counts).toEqual([0, 3, 2, 0, 0, 0]);
+    expect(board.data.matches.every((m) => m.status === "SCHEDULED")).toBe(true);
+  });
+
+  it("maps the event slugs to round ids", () => {
+    expect(roundIdOf("quarterfinals")).toBe("quarter-final");
+    expect(roundIdOf("promotionrelegation-playoffs")).toBe("promotion-relegation-playoffs");
+  });
+});

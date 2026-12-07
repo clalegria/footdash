@@ -7,6 +7,7 @@ import {
   loadCompetitions,
   loadHighlightChannels,
   loadHighlightOverrides,
+  loadNationalTeams,
   loadTeams,
   loadTvOverrides,
   roundSizeProblems,
@@ -205,6 +206,37 @@ describe("config files", () => {
     }
     expect(file.week_window_days.past).toBeGreaterThan(0);
     expect(file.week_window_days.future).toBeGreaterThan(0);
+  });
+
+  it("name_pt is optional: the Champions League has one, Liga Portugal none", () => {
+    const { competitions } = loadCompetitions();
+    expect(competitions.find((c) => c.id === "champions-league")?.name_pt).toBe(
+      "Liga dos Campeões",
+    );
+    expect(competitions.find((c) => c.id === "liga-portugal")?.name_pt).toBeUndefined();
+  });
+
+  it("national_refetch_days is a positive number of days", () => {
+    expect(loadCompetitions().national_refetch_days).toBe(7);
+  });
+
+  it("national_favourites and national_follow load", () => {
+    const file = loadTeams();
+    expect(file.national_favourites).toContain("portugal");
+    expect(file.national_follow.length).toBeGreaterThan(0);
+  });
+
+  it("national-teams.yaml maps FIFA codes to flag codes, and Norway loads as the string no", () => {
+    const { flags } = loadNationalTeams();
+    expect(flags.POR).toBe("pt");
+    expect(flags.NOR).toBe("no");
+    for (const [code, flag] of Object.entries(flags)) {
+      expect(flag, code).toMatch(/^[a-z]{2}(-[a-z]{3})?$/);
+    }
+  });
+
+  it("broadcasters-pt.yaml national_teams loads Portugal's channels", () => {
+    expect(loadBroadcastersPt().national_teams.portugal?.channels.length).toBeGreaterThan(0);
   });
 
   it("teams.yaml countries are flag codes, and Norway loads as the string no", () => {

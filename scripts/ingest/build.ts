@@ -45,6 +45,28 @@ export function flagMarkField(config: CompetitionConfig): { flagMark?: string } 
   return config.flag_mark === undefined ? {} : { flagMark: config.flag_mark };
 }
 
+/** Config's `name_pt` as a field for Competition: `{ namePt }` when set, or nothing. */
+export function namePtField(config: CompetitionConfig): { namePt?: string } {
+  return config.name_pt === undefined ? {} : { namePt: config.name_pt };
+}
+
+/**
+ * `inProgress` for Competition: only a Tier N competition has it, true when a match of the
+ * edition is still SCHEDULED after now, however far ahead (set on a match or in a phase).
+ */
+export function inProgressField(
+  config: CompetitionConfig,
+  matches: Match[],
+  phases: Phase[],
+  now: Date,
+): { inProgress?: true } {
+  if (config.tier !== "N") return {};
+  const upcoming = [...matches, ...phases.flatMap((phase) => phase.matches)].some(
+    (match) => match.status === "SCHEDULED" && Date.parse(match.kickoffUtc) > now.getTime(),
+  );
+  return upcoming ? { inProgress: true } : {};
+}
+
 /** The league that lists this cup in its `cups:`, if any. */
 export function hostOf(
   config: CompetitionConfig,
@@ -251,10 +273,12 @@ export function buildCompetitionData(
     competition: {
       id: config.id,
       name: config.name,
+      ...namePtField(config),
       tier: config.tier,
       type: config.type,
       season: provider.season,
       active,
+      ...inProgressField(config, provider.matches, phases, now),
       code: config.code,
       ...(config.flag !== undefined ? { flag: config.flag } : {}),
       ...flagMarkField(config),

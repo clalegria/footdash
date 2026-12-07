@@ -1,7 +1,7 @@
 import { Fragment, useState } from "react";
 import { pickedProps, rowProps } from "../../lib/clubColour.js";
 import { pickTableLines, type TableLine } from "../../lib/dashboard.js";
-import { isContinentalFlag } from "../../lib/flags.js";
+import { showsTeamFlags } from "../../lib/flags.js";
 import { currentPhaseIndex, hasPhases } from "../../lib/phases.js";
 import type { Competition, Phase, ResultLetter, StandingRow, Team } from "../../model.js";
 import { Flag, hasFlag } from "../Flag.js";
@@ -118,7 +118,7 @@ export function PhaseBrowser({
         <PhaseView
           phase={phase}
           teams={teams}
-          showClubFlags={isContinentalFlag(competition.flag)}
+          showClubFlags={showsTeamFlags(competition)}
           selectedTeamId={selectedTeamId}
           onSelectTeam={onSelectTeam}
         />
@@ -165,7 +165,7 @@ export function PhaseBrowser({
                 const picked = selected ? pickedProps(team?.colour) : undefined;
                 const leader = !selected && row.position === 1 ? rowProps(team?.colour) : undefined;
                 const flag =
-                  isContinentalFlag(competition.flag) && hasFlag(team?.country) ? (
+                  showsTeamFlags(competition) && hasFlag(team?.country) ? (
                     <Flag code={team.country} title={t.countryName[team.country] ?? team.country} />
                   ) : null;
                 const shortName = team?.shortName ?? row.teamId;

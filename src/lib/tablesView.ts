@@ -242,11 +242,14 @@ export function calendarMatches(
  * What one view shows. The view decides, not the tier: main and national show every
  * competition as a full column; secondary shows leagues as mini cards and cups (UEL, UECL)
  * as full columns. `overflow` is the main competitions beyond the column setting; the
- * secondary view shows them first, leagues as minis and cups as full columns.
+ * secondary view shows them first, leagues as minis and cups as full columns. In the national
+ * view a competition that is neither active nor in progress is a one-line row (`lines`) instead of a full column.
  */
 export type ViewSplit = {
   full: Competition[];
   minis: Competition[];
+  /** One-line rows of the national view: its competitions neither active nor in progress; empty in the other views. */
+  lines: Competition[];
   overflow: Competition[];
 };
 
@@ -266,17 +269,28 @@ export function splitForView(
   const shownMain = inMain.slice(0, columns);
   const overflow = inMain.slice(columns);
   if (view === "main") {
-    return { full: shownMain, minis: [], overflow };
+    return { full: shownMain, minis: [], lines: [], overflow };
   }
   const inView = own.filter((c) => viewOf(c, overrides) === view);
+  if (view === "national") {
+    // A national competition that is active or still has matches to come is a full column; the rest are lines.
+    const underway = (c: Competition): boolean => c.active || c.inProgress === true;
+    return {
+      full: inView.filter(underway),
+      minis: [],
+      lines: inView.filter((c) => !underway(c)),
+      overflow,
+    };
+  }
   if (view !== "secondary") {
-    return { full: inView, minis: [], overflow };
+    return { full: inView, minis: [], lines: [], overflow };
   }
   // Overflowed competitions go first, and like the rest: leagues as minis, cups as full columns.
   const shown = [...overflow, ...inView];
   return {
     full: shown.filter((c) => c.type !== "league"),
     minis: shown.filter((c) => c.type === "league"),
+    lines: [],
     overflow,
   };
 }
@@ -301,6 +315,23 @@ export function miniColumnCount(fullCount: number, miniCount: number, columns: n
     return Math.min(miniCount, left);
   }
   return Math.min(miniCount, Math.ceil(miniCount / SCROLL_STACK));
+}
+
+/**
+ * A line is about one table row tall, so a column of lines holds about as many lines as a
+ * full table shows rows (a full table is up to 20 rows; 16 keeps a line column no taller).
+ */
+export const LINES_PER_COLUMN = 16;
+
+/** In matches mode the tables are 5 rows, so a line column is short too. */
+export const LINES_PER_COLUMN_COMPACT = 6;
+
+/** Columns for `lineCount` lines at `perColumn` a column; none for no lines. */
+export function lineColumnCount(lineCount: number, perColumn: number): number {
+  if (lineCount <= 0 || perColumn <= 0) {
+    return 0;
+  }
+  return Math.ceil(lineCount / perColumn);
 }
 
 /**

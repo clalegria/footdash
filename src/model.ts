@@ -16,12 +16,21 @@ export type TablesView = "main" | "secondary" | "national";
 
 export type Competition = {
   id: string;
+  /** From config (English or the competition's own language). */
   name: string;
+  /** The Portuguese name, from config `name_pt`; absent = `name` in PT too. */
+  namePt?: string;
   tier: Tier;
   type: "league" | "cup" | "tournament";
   /** As the provider names it, e.g. "2026-27" or "2026". Never hardcoded. */
   season: string;
   active: boolean;
+  /**
+   * Tier N only: its current edition still has a scheduled match, however far ahead (the
+   * Nations League between its league phase and its March quarter-finals). The national
+   * view shows it as a full column, like an active one.
+   */
+  inProgress?: boolean;
   /** Short label for calendar lines, e.g. "LP"; from config. */
   code: string;
   /** Country code ("pt", "gb-eng"), "eu" / "eu-ucl" / "eu-uel" / "eu-uecl" or "conmebol"; absent = show `code` instead. */
@@ -111,6 +120,11 @@ export type Team = {
    * or teams.yaml `colours` when set there; absent when unknown (TheSportsDB-only sides).
    */
   colour?: string;
+  /**
+   * True for a national team (one seen in a Tier N competition). Its `country` then comes
+   * from config/national-teams.yaml, and the PT name is that country's name (`Polónia`).
+   */
+  national?: boolean;
   links: TeamLinks;
 };
 

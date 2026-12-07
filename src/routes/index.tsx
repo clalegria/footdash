@@ -5,12 +5,14 @@ import type { ExpandExtra } from "../components/dashboard/ExpandDialog.js";
 import { Leaders } from "../components/dashboard/Leaders.js";
 import { LeaguePager } from "../components/dashboard/LeaguePager.js";
 import { LeagueTable } from "../components/dashboard/LeagueTable.js";
+import { NationalLine } from "../components/dashboard/NationalLine.js";
 import { InterestRail, ViewRail } from "../components/dashboard/Rail.js";
 import { Footer } from "../components/Footer.js";
 import { Header } from "../components/Header.js";
 import { useLang } from "../components/LangProvider.js";
 import { pickedProps } from "../lib/clubColour.js";
 import { readClubColours } from "../lib/clubColourSetting.js";
+import { competitionName } from "../lib/competitionName.js";
 import { type HostedCup, hostedCups } from "../lib/cups.js";
 import {
   freshnessWarning,
@@ -29,6 +31,9 @@ import { loadSnapshot } from "../lib/snapshot.js";
 import { readCompact, saveCompact } from "../lib/tableMode.js";
 import {
   calendarMatches,
+  LINES_PER_COLUMN,
+  LINES_PER_COLUMN_COMPACT,
+  lineColumnCount,
   MAX_MAIN,
   MIN_MAIN,
   mainCount,
@@ -45,6 +50,7 @@ import {
   stackMinis,
   swapInOrder,
 } from "../lib/tablesView.js";
+import { localiseTeams } from "../lib/teamNames.js";
 import { effectiveTiers, readTeamTiers } from "../lib/teamTiers.js";
 import { formatUpdated } from "../lib/time.js";
 import { useIsPhone } from "../lib/useIsPhone.js";
@@ -252,9 +258,11 @@ function Dashboard() {
   // A chosen competition or team shows all its matches, whatever the interest filter says.
   const interestOverridden = teamId !== null || filterId !== null;
   // With colours off every team loses its colour, so each helper falls back to the plain look.
+  // National teams take their Portuguese name here (localiseTeams), the one place names are set.
+  const namedTeams = localiseTeams(snapshot.teams, lang);
   const shownTeams: Team[] = clubColours
-    ? snapshot.teams
-    : snapshot.teams.map(({ colour: _colour, ...team }) => team);
+    ? namedTeams
+    : namedTeams.map(({ colour: _colour, ...team }) => team);
   const teams = new Map(shownTeams.map((team) => [team.id, team]));
   // The expand popup's matches tab builds the calendar's lines with no club picked.
   const popupLookups = buildLookups({
@@ -280,7 +288,12 @@ function Dashboard() {
     split.minis,
     compact ? split.minis.length : Math.ceil(split.minis.length / 2),
   );
-  const columnCount = fullColumns.length + miniColumns.length;
+  // The national view's inactive competitions: lines, dealt into as few columns as fit them.
+  const lineColumns = stackMinis(
+    split.lines,
+    lineColumnCount(split.lines.length, compact ? LINES_PER_COLUMN_COMPACT : LINES_PER_COLUMN),
+  );
+  const columnCount = fullColumns.length + miniColumns.length + lineColumns.length;
   // Main competitions that did not fit in the main view and show first in secondary.
   const overflowIds = new Set(view === "secondary" ? split.overflow.map((c) => c.id) : []);
   // The calendar's arrows stop at the snapshot's own first and last day, before any filter.
@@ -290,12 +303,15 @@ function Dashboard() {
   // --fit is how many of them share the width, the rest run off to the right (scroll).
   const leaguesStyle = {
     "--cols": Math.max(1, columnCount),
-    "--fit": Math.max(1, Math.min(topColumns, columnCount)),
+    // Lines never stretch over the whole width: they keep an ordinary column's width.
+    "--fit": Math.max(1, lineColumns.length > 0 ? topColumns : Math.min(topColumns, columnCount)),
   } as CSSProperties;
   const leaguesClass = ["leagues"];
   if (compact) leaguesClass.push("compact");
   if (columnCount > topColumns) leaguesClass.push("scroll");
-  if (fullColumns.length > 0 && miniColumns.length > 0) leaguesClass.push("has-full");
+  if (fullColumns.length > 0 && miniColumns.length + lineColumns.length > 0) {
+    leaguesClass.push("has-full");
+  }
   // The other view a competition can be moved to; national ones cannot be moved.
   const moveTarget = view === "main" ? "secondary" : view === "secondary" ? "main" : undefined;
 
@@ -391,7 +407,7 @@ function Dashboard() {
       <section
         className={cardClass(competition.flag)}
         key={competition.id}
-        aria-label={competition.name}
+        aria-label={competitionName(competition, lang)}
         // The league's team count: its cup view fills the table's height (index.css).
         style={
           standingsOf(competition).length === 0
@@ -439,7 +455,7 @@ function Dashboard() {
           <section
             className={cardClass(competition.flag)}
             key={competition.id}
-            aria-label={competition.name}
+            aria-label={competitionName(competition, lang)}
           >
             <LeagueTable
               competition={competition}
@@ -477,13 +493,32 @@ function Dashboard() {
     );
   }
 
-  // The phone's top half: a page per full competition, then the stacked minis.
+  // A stack of lines: a desktop column, or all of them on one phone page.
+  function lineStack(stack: Competition[]) {
+    return (
+      <div className="lg-stack nat-stack" key={stack.map((c) => c.id).join("+")}>
+        {stack.map((competition) => (
+          <NationalLine
+            key={competition.id}
+            competition={competition}
+            rows={standingsOf(competition)}
+            phases={phasesOf(snapshot.phases, competition.id)}
+            teams={teams}
+            expand={expandOf(competition)}
+          />
+        ))}
+      </div>
+    );
+  }
+
+  // The phone's top half: a page per full competition, then the stacked minis, then the lines.
   const phonePages = [
     ...fullColumns.map((competition) => ({ key: competition.id, node: fullCard(competition) })),
     ...phoneMiniPages.map((stack) => ({
       key: stack.map((c) => c.id).join("+"),
       node: miniStack(stack),
     })),
+    ...(split.lines.length === 0 ? [] : [{ key: "lines", node: lineStack(split.lines) }]),
   ];
 
   const calendarProps = {
@@ -544,6 +579,7 @@ function Dashboard() {
           ) : null}
           {fullColumns.map(fullCard)}
           {miniColumns.map(miniStack)}
+          {lineColumns.map(lineStack)}
         </main>
       )}
       <button type="button" className="split" onClick={toggleCompact}>
@@ -585,7 +621,7 @@ function Dashboard() {
           title={t.clearFilter}
           onClick={() => setFilterId(null)}
         >
-          {chosenCompetition.name}
+          {competitionName(chosenCompetition, lang)}
           <span aria-hidden="true">{" ✕"}</span>
         </button>
       )}

@@ -11,7 +11,13 @@
 import type { Goal, Match, Phase, Team } from "../../../../src/model.js";
 import type { CompetitionConfig } from "../../../lib/config.js";
 import { httpGet, parseJson, sleep } from "../../../probe/http.js";
-import { cupMonths, monthOf, monthsToFetch, qualifyingMonths } from "../../months.js";
+import {
+  cupMonths,
+  monthOf,
+  monthsToFetch,
+  nationalMonths,
+  qualifyingMonths,
+} from "../../months.js";
 import { type TeamResolver, uniqueTeams } from "../../teamIdentity.js";
 import type { Parsed, ProviderCompetition } from "../../types.js";
 import {
@@ -115,9 +121,21 @@ export async function fetchEspnCompetition(
   const matchTeams = [...firstBoard.data.teams];
   // A cup has no form to compute: the window's months, unless it still needs its earlier rounds.
   const isCup = config.tier === "C";
-  const months = isCup
-    ? cupMonths(firstBoard.data.seasonStartUtc, now, pastDays, futureDays, fullHistory)
-    : monthsToFetch(firstBoard.data.seasonStartUtc, now, futureDays);
+  // A Tier N season may be over: stop at the end of its calendar.
+  let months: string[];
+  if (isCup) {
+    months = cupMonths(firstBoard.data.seasonStartUtc, now, pastDays, futureDays, fullHistory);
+  } else if (config.tier === "N") {
+    months = nationalMonths(
+      firstBoard.data.seasonStartUtc,
+      firstBoard.data.calendarEndUtc,
+      firstBoard.data.calendarEntryEndsUtc,
+      now,
+      futureDays,
+    );
+  } else {
+    months = monthsToFetch(firstBoard.data.seasonStartUtc, now, futureDays);
+  }
   const otherMonths = months.filter((month) => month !== currentMonth);
   for (const month of otherMonths) {
     const response = await getJson(`${SITE}/${slug}/scoreboard?dates=${month}&${SCOREBOARD_LIMIT}`);
@@ -182,7 +200,15 @@ export async function fetchEspnCompetition(
   if (!statisticsResponse.ok) {
     return { ok: false, error: `statistics: ${statisticsResponse.error}` };
   }
-  const leaders = normalizeLeaders(statisticsResponse.data, config.id, resolver);
+  let leaders = normalizeLeaders(statisticsResponse.data, config.id, resolver);
+  // Some national competitions (Euro qualifiers) have no leaderboards: no leaders, not a failure.
+  if (!leaders.ok && config.tier === "N") {
+    console.warn(`${config.id}: no ESPN leaders (${leaders.error})`);
+    leaders = {
+      ok: true,
+      data: { leaders: { competitionId: config.id, goals: [], assists: [] }, teams: [] },
+    };
+  }
   if (!leaders.ok) return leaders;
 
   return {

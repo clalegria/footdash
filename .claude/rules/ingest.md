@@ -26,7 +26,8 @@ Node scripts (run with `tsx`) that fetch providers and write the snapshot the UI
 - **ESPN scoreboard ranges are by month** (`?dates=YYYYMM`, always `&limit=1000`: 100 by
   default); a day range returns 400. `espn_qualifying` phases come first, ids `qualifying-…`.
 - **"Active" comes from fixtures in the window**, never from the season label: idle
-  competitions report their last edition.
+  competitions report their last edition. An inactive Tier N one is refetched only every
+  `national_refetch_days` and skips the assists backfill (ESPN `/statistics` instead).
 - **Team identity**: canonical id is a slug (`fc-porto`). Priority teams map provider ids
   and aliases in `config/teams.yaml`; others get a slug from the normalized name. Log every
   unresolved or ambiguous name to `docs/unmatched-teams.md`; never fuzzy-match silently.
@@ -57,4 +58,3 @@ Node scripts (run with `tsx`) that fetch providers and write the snapshot the UI
   kind of data gets its own `--only <kind>` entry on the previous snapshot. Never a full fetch unasked.
 - **Schedule** (`ingest.yml`): `scripts/schedule/plan.ts` decides each run from the snapshot
   alone, including any configured competition missing from it; change its windows only if asked.
-- **Keys** come from the environment (`.env`, Actions secrets); never log them or write them under `public/` or `src/`.
