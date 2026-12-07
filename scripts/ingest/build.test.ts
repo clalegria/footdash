@@ -3,6 +3,7 @@ import type { Match, Phase } from "../../src/model.js";
 import { loadCompetitions, loadTeams } from "../lib/config.js";
 import {
   buildCompetitionData,
+  calendarField,
   carryOverPhases,
   defaultViewOf,
   espnLiveField,
@@ -621,5 +622,13 @@ describe("namePtField", () => {
     const base = configOf("liga-portugal");
     expect(namePtField({ ...base, name_pt: "Liga" })).toEqual({ namePt: "Liga" });
     expect(namePtField({ ...base, name_pt: undefined })).toEqual({});
+  });
+});
+
+describe("calendarField", () => {
+  it("gives calendarSecondary for `calendar: secondary`, and nothing otherwise", () => {
+    const base = configOf("olympics");
+    expect(calendarField({ ...base, calendar: "secondary" })).toEqual({ calendarSecondary: true });
+    expect(calendarField({ ...base, calendar: undefined })).toEqual({});
   });
 });

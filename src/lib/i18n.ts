@@ -135,6 +135,8 @@ export type Dictionary = {
   tvCountry: Record<"pt" | TvCountry, string>;
   /** Country names by flag code, for a team's flag in the UEFA tables. */
   countryName: Record<string, string>;
+  /** A national youth side in settings, beside the senior one: "Portugal Sub-21". */
+  youthTeamName: (country: string, age: string) => string;
   tvLikely: string;
   tvPanel: string;
   /** The ▶ link on a finished match. */
@@ -158,6 +160,7 @@ export type Dictionary = {
   groupUefa: string;
   groupConmebol: string;
   groupOther: string;
+  groupNational: string;
   /** The legend under the cup rounds hint: what a chip's three states look like. */
   roundsLegend: string;
   /** Aria label of one round chip: competition, round, and its state (main, secondary or none). */
@@ -329,6 +332,20 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
       Quarterfinals: "Quartos de final",
       Semifinals: "Meias-finais",
       Final: "Final",
+      "First Preliminary Round": "1.ª eliminatória preliminar",
+      "Second Preliminary Round": "2.ª eliminatória preliminar",
+      "Round 2": "2.ª eliminatória",
+      "3rd-Place Match": "Jogo do 3.º lugar",
+      "Bronze Final": "Jogo do 3.º lugar",
+      "Bronze Medal Match": "Jogo da medalha de bronze",
+      "Gold Medal Match": "Final",
+      "Promotion/Relegation Playoffs": "Play-off de subida/descida",
+      "Playoff Semifinals": "Meias-finais do play-off",
+      "Playoff - Semifinals": "Meias-finais do play-off",
+      "Playoff Final": "Final do play-off",
+      "Playoff Finals": "Final do play-off",
+      "Playoff - Final": "Final do play-off",
+      "U-20 World Cup Playoff": "Play-off do Mundial Sub-20",
     },
     prevPhase: "Fase anterior",
     nextPhase: "Fase seguinte",
@@ -363,6 +380,7 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     redCard: "Cartão vermelho",
     penaltyTag: "(g.p.)",
     tvCountry: { pt: "Portugal", gb: "Reino Unido", es: "Espanha", us: "EUA" },
+    youthTeamName: (country, age) => `${country} Sub-${age}`,
     countryName: {
       pt: "Portugal",
       "gb-eng": "Inglaterra",
@@ -589,8 +607,8 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     groupUefa: "UEFA",
     groupConmebol: "CONMEBOL",
     groupOther: "Outras",
-    roundsLegend:
-      "Clique numa fase para mudar: simples = nenhuma, linha = secundária, sombreado = principal",
+    groupNational: "Seleções",
+    roundsLegend: "Clique numa fase para mudar:",
     roundChip: (competition, round, tier) => `${competition}, ${round}: ${tier}`,
     displaySection: "Ecrã",
     topColumns: "Colunas de tabelas",
@@ -721,6 +739,20 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
       Quarterfinals: "Quarter-finals",
       Semifinals: "Semi-finals",
       Final: "Final",
+      "First Preliminary Round": "1st preliminary round",
+      "Second Preliminary Round": "2nd preliminary round",
+      "Round 2": "Second round",
+      "3rd-Place Match": "Third-place match",
+      "Bronze Final": "Third-place match",
+      "Bronze Medal Match": "Bronze medal match",
+      "Gold Medal Match": "Final",
+      "Promotion/Relegation Playoffs": "Promotion/relegation play-offs",
+      "Playoff Semifinals": "Play-off semi-finals",
+      "Playoff - Semifinals": "Play-off semi-finals",
+      "Playoff Final": "Play-off final",
+      "Playoff Finals": "Play-off final",
+      "Playoff - Final": "Play-off final",
+      "U-20 World Cup Playoff": "U20 World Cup play-off",
     },
     prevPhase: "Previous phase",
     nextPhase: "Next phase",
@@ -754,6 +786,7 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     redCard: "Red card",
     penaltyTag: "(pen.)",
     tvCountry: { pt: "Portugal", gb: "UK", es: "Spain", us: "US" },
+    youthTeamName: (country, age) => `${country} U${age}`,
     countryName: {
       pt: "Portugal",
       "gb-eng": "England",
@@ -979,7 +1012,8 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     groupUefa: "UEFA",
     groupConmebol: "CONMEBOL",
     groupOther: "Other",
-    roundsLegend: "Click a round to change it: plain = none, bar = secondary, shaded = main",
+    groupNational: "National teams",
+    roundsLegend: "Click a round to change it:",
     roundChip: (competition, round, tier) => `${competition}, ${round}: ${tier}`,
     displaySection: "Display",
     topColumns: "Table columns",

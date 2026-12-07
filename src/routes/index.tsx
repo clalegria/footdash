@@ -240,6 +240,7 @@ function Dashboard() {
   // Rounds the owner counts as main or secondary; their matches skip the secondary-view rule.
   const rounds = roundMatches(
     snapshot.phases,
+    snapshot.matches,
     effectiveRoundTiers(storedRoundTiers, snapshot.competitions),
   );
   const roundMatchIds = new Set([...rounds.main, ...rounds.secondary]);

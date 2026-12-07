@@ -1,4 +1,12 @@
-import type { Competition, Phase, Round, RoundId, RoundInterest, RoundTier } from "../model.js";
+import type {
+  Competition,
+  Match,
+  Phase,
+  Round,
+  RoundId,
+  RoundInterest,
+  RoundTier,
+} from "../model.js";
 
 /**
  * Which knockout rounds of each cup count as main or secondary matches whoever plays,
@@ -12,6 +20,9 @@ export type RoundTiers = Record<string, RoundInterest>;
 
 /** Match ids of the rounds chosen as main and as secondary. */
 export type RoundMatches = { main: Set<string>; secondary: Set<string> };
+
+/** The round id for every table phase of a competition (group stage, league phase); not a knockout round. */
+export const GROUP_STAGE: RoundId = "group-stage";
 
 /** The rounds every cup shares, in playing order, with the name ESPN gives them. */
 export const SHARED_ROUNDS: Round[] = [
@@ -131,9 +142,28 @@ export function setRoundTier(
   return { ...tiers, [competitionId]: rounds };
 }
 
-/** Ids of the matches in phases whose round is set to main, and to secondary, for their competition. */
-export function roundMatches(phases: Phase[], tiers: RoundTiers): RoundMatches {
+/**
+ * Ids of the matches in phases whose round is set to main, and to secondary, for their competition.
+ * The group stage is every table phase: a table phase holds no matches, so its matches are the
+ * competition's whose `round` is the table phase's name.
+ */
+export function roundMatches(phases: Phase[], matches: Match[], tiers: RoundTiers): RoundMatches {
   const result: RoundMatches = { main: new Set(), secondary: new Set() };
+  const tableNames = new Set<string>();
+  for (const phase of phases) {
+    if (phase.kind === "table") {
+      tableNames.add(`${phase.competitionId}|${phase.name}`);
+    }
+  }
+  for (const match of matches) {
+    if (match.round === undefined || !tableNames.has(`${match.competitionId}|${match.round}`)) {
+      continue;
+    }
+    const tier = roundTierOf(tiers, match.competitionId, GROUP_STAGE);
+    if (tier !== "none") {
+      result[tier].add(match.id);
+    }
+  }
   for (const phase of phases) {
     if (phase.round === undefined) {
       continue;
@@ -162,9 +192,15 @@ function sharedPosition(roundId: RoundId): number {
 export function offeredRounds(competition: Competition, phases: Phase[]): Round[] {
   const rounds: Round[] = [...(competition.rounds ?? [])];
   const extra: Round[] = [];
+  const tablePhase = phases.find(
+    (phase) => phase.competitionId === competition.id && phase.kind === "table",
+  );
+  const hasGroupStage =
+    tablePhase !== undefined || competition.roundInterest?.[GROUP_STAGE] !== undefined;
   function add(roundId: RoundId, name: string | undefined) {
     const known = [...rounds, ...extra].some((round) => round.id === roundId);
-    if (known) {
+    // The group stage is added first below, not among the knockout rounds.
+    if (known || roundId === GROUP_STAGE) {
       return;
     }
     const shared = SHARED_ROUNDS.find((round) => round.id === roundId);
@@ -180,15 +216,21 @@ export function offeredRounds(competition: Competition, phases: Phase[]): Round[
   }
   // Array.prototype.sort is stable, so rounds that are not shared keep the order found.
   extra.sort((a, b) => sharedPosition(a.id) - sharedPosition(b.id));
-  return [...rounds, ...extra];
+  const offered = [...rounds, ...extra];
+  // The group stage is played first.
+  if (hasGroupStage) {
+    // A league phase keeps its name; any other table phase (a qualifier's table rounds) reads as the group stage.
+    const name = tablePhase?.name === "League Phase" ? "League Phase" : "Group";
+    offered.unshift({ id: GROUP_STAGE, name });
+  }
+  return offered;
 }
 
-/** The competitions to offer in settings: cups and tournaments, not tier N, with a round to offer; snapshot order. */
+/** The competitions to offer in settings: cups and tournaments, national ones too, with a round to offer; snapshot order. */
 export function offeredCompetitions(competitions: Competition[], phases: Phase[]): Competition[] {
   return competitions.filter(
     (competition) =>
       (competition.type === "cup" || competition.type === "tournament") &&
-      competition.tier !== "N" &&
       offeredRounds(competition, phases).length > 0,
   );
 }
@@ -197,7 +239,7 @@ export function offeredCompetitions(competitions: Competition[], phases: Phase[]
 export type CupGroup = {
   /** Stable key; also what the heading is looked up by. */
   key: string;
-  kind: "uefa" | "host" | "conmebol" | "other";
+  kind: "uefa" | "host" | "conmebol" | "other" | "national";
   /** The host league's flag code, for kind "host". */
   flag?: string;
   competitions: Competition[];
@@ -206,13 +248,16 @@ export type CupGroup = {
 /**
  * Groups the offered competitions for display: UEFA ones first, then each Tier A league's
  * cups (under its country, in the snapshot's order of those leagues), then CONMEBOL, then the
- * rest. `all` is every competition in the snapshot, to find the host leagues.
+ * rest, then the national teams' competitions (tier N, whatever their flag). `all` is every competition in the snapshot, to find the host leagues.
  */
 export function groupOfferedCompetitions(offered: Competition[], all: Competition[]): CupGroup[] {
   const groups: CupGroup[] = [];
   const placed = new Set<string>();
 
-  const uefa = offered.filter((competition) => competition.flag?.startsWith("eu") === true);
+  const national = offered.filter((competition) => competition.tier === "N");
+  const club = offered.filter((competition) => competition.tier !== "N");
+
+  const uefa = club.filter((competition) => competition.flag?.startsWith("eu") === true);
   if (uefa.length > 0) {
     groups.push({ key: "uefa", kind: "uefa", competitions: uefa });
   }
@@ -224,7 +269,7 @@ export function groupOfferedCompetitions(offered: Competition[], all: Competitio
     if (league.type !== "league" || league.tier !== "A") {
       continue;
     }
-    const cups = offered.filter(
+    const cups = club.filter(
       (competition) => competition.hostId === league.id && !placed.has(competition.id),
     );
     if (cups.length === 0) {
@@ -240,7 +285,7 @@ export function groupOfferedCompetitions(offered: Competition[], all: Competitio
     }
   }
 
-  const conmebol = offered.filter(
+  const conmebol = club.filter(
     (competition) => competition.flag === "conmebol" && !placed.has(competition.id),
   );
   if (conmebol.length > 0) {
@@ -250,9 +295,12 @@ export function groupOfferedCompetitions(offered: Competition[], all: Competitio
     placed.add(competition.id);
   }
 
-  const other = offered.filter((competition) => !placed.has(competition.id));
+  const other = club.filter((competition) => !placed.has(competition.id));
   if (other.length > 0) {
     groups.push({ key: "other", kind: "other", competitions: other });
+  }
+  if (national.length > 0) {
+    groups.push({ key: "national", kind: "national", competitions: national });
   }
   return groups;
 }

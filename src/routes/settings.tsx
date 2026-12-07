@@ -37,7 +37,7 @@ import {
 } from "../lib/roundTiers.js";
 import { SETTINGS_TABS, settingsSearch } from "../lib/settingsTabs.js";
 import { loadSnapshot } from "../lib/snapshot.js";
-import { localiseTeams } from "../lib/teamNames.js";
+import { settingsTeams } from "../lib/teamNames.js";
 import {
   clearTeamTiers,
   effectiveTiers,
@@ -306,8 +306,8 @@ function TeamsSection({ snapshot }: { snapshot: Snapshot }) {
     setTiers(effectiveTiers(null, snapshot));
   }
 
-  // National teams are named for the language (Espanha), so search and sorting use that name.
-  const teams = localiseTeams(snapshot.teams, lang);
+  // National teams are named for the language (Espanha, Espanha Sub-21), so search and sorting use that name.
+  const teams = settingsTeams(snapshot.teams, lang);
   const groups = groupTeams(teams, snapshot.competitions, snapshot.standings)
     .map((group) => ({
       ...group,
@@ -513,7 +513,11 @@ function RoundsSection({ snapshot }: { snapshot: Snapshot }) {
         </button>
       </div>
       <p className="hint">{t.roundsHint}</p>
-      <p className="hint">{t.roundsLegend}</p>
+      <p className="hint round-legend">
+        {t.roundsLegend} <span className="round-chip none">{t.tierNone}</span>
+        <span className="round-chip secondary">{t.tierSecondary}</span>
+        <span className="round-chip main">{t.tierMain}</span>
+      </p>
       {groups.map((group) => {
         const flag = group.flag;
         const country = flag === undefined ? undefined : t.countryName[flag];
@@ -523,6 +527,7 @@ function RoundsSection({ snapshot }: { snapshot: Snapshot }) {
               {group.kind === "uefa" ? t.groupUefa : null}
               {group.kind === "conmebol" ? t.groupConmebol : null}
               {group.kind === "other" ? t.groupOther : null}
+              {group.kind === "national" ? t.groupNational : null}
               {group.kind === "host" ? (
                 <>
                   {flag !== undefined && hasFlag(flag) ? (

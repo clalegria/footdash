@@ -133,15 +133,49 @@ describe("roundMatches", () => {
   const tiers = { libertadores: { final: "main" as const, "semi-final": "secondary" as const } };
 
   it("collects match ids by the tier of their phase's round, per competition", () => {
-    const result = roundMatches(phases, tiers);
+    const result = roundMatches(phases, [], tiers);
     expect([...result.main]).toEqual(["final"]);
     expect([...result.secondary]).toEqual(["semi1", "semi2"]);
   });
 
   it("is empty with no choice", () => {
-    const result = roundMatches(phases, {});
+    const result = roundMatches(phases, [], {});
     expect(result.main.size).toBe(0);
     expect(result.secondary.size).toBe(0);
+  });
+});
+
+describe("roundMatches, the group stage", () => {
+  function inRound(id: string, competitionId: string, round: string | undefined): Match {
+    const base = { ...match(id), competitionId };
+    return round === undefined ? base : { ...base, round };
+  }
+  const phases: Phase[] = [
+    { competitionId: "ucl", order: 1, name: "League Phase", kind: "table", matches: [] },
+    { competitionId: "ucl", order: 2, name: "Final", kind: "ties", round: "final", matches: [] },
+    { competitionId: "uel", order: 1, name: "League Phase", kind: "table", matches: [] },
+  ];
+  const matches = [
+    inRound("ucl-lp", "ucl", "League Phase"),
+    inRound("ucl-final", "ucl", "Final"),
+    inRound("ucl-none", "ucl", undefined),
+    inRound("uel-lp", "uel", "League Phase"),
+    inRound("other-lp", "libertadores", "League Phase"),
+  ];
+
+  it("picks a competition's matches whose round is the name of its table phase", () => {
+    const result = roundMatches(phases, matches, { ucl: { "group-stage": "secondary" } });
+    expect([...result.secondary]).toEqual(["ucl-lp"]);
+    expect(result.main.size).toBe(0);
+  });
+
+  it("uses the tier set for group-stage, per competition", () => {
+    const result = roundMatches(phases, matches, {
+      ucl: { "group-stage": "main" },
+      uel: { "group-stage": "secondary" },
+    });
+    expect([...result.main]).toEqual(["ucl-lp"]);
+    expect([...result.secondary]).toEqual(["uel-lp"]);
   });
 });
 
@@ -182,7 +216,29 @@ describe("offeredRounds and offeredCompetitions", () => {
     ]);
   });
 
-  it("offers cups and tournaments of tier A to C with a round, in snapshot order", () => {
+  it("offers the group stage first when the competition has a table phase, named after it", () => {
+    const lib = competition("lib", "cup", "A", { final: "main" });
+    const table: Phase = {
+      competitionId: "lib",
+      order: 1,
+      name: "League Phase",
+      kind: "table",
+      matches: [],
+    };
+    expect(offeredRounds(lib, [phase("lib", "semi-final", []), table])).toEqual([
+      { id: "group-stage", name: "League Phase" },
+      { id: "semi-final", name: "Phase" },
+      { id: "final", name: "Final" },
+    ]);
+  });
+
+  it("offers the group stage, named Group, when only the defaults set it", () => {
+    const cup = competition("euros", "tournament", "N", { "group-stage": "main", final: "main" });
+    expect(offeredRounds(cup, []).map((r) => r.id)).toEqual(["group-stage", "final"]);
+    expect(offeredRounds(cup, [])[0]?.name).toBe("Group");
+  });
+
+  it("offers cups and tournaments of every tier with a round, in snapshot order", () => {
     const competitions = [
       competition("premier-league", "league", "A", { final: "main" }),
       competition("libertadores", "cup", "A"),
@@ -193,6 +249,7 @@ describe("offeredRounds and offeredCompetitions", () => {
     expect(offeredCompetitions(competitions, phases).map((c) => c.id)).toEqual([
       "libertadores",
       "world-cup",
+      "fa-cup",
     ]);
   });
 });
@@ -220,6 +277,22 @@ describe("groupOfferedCompetitions", () => {
     expect(groups[1]?.flag).toBe("pt");
     expect(groups[1]?.competitions.map((c) => c.id)).toEqual(["taca"]);
     expect(groups[4]?.competitions.map((c) => c.id)).toEqual(["world-cup"]);
+  });
+
+  it("puts tier N last, in its own group, even with an eu flag", () => {
+    const nations = flagged(competition("nations-league", "tournament", "N"), "eu");
+    const groups = groupOfferedCompetitions([...offered, nations], all);
+    expect(groups.map((g) => g.key)).toEqual([
+      "uefa",
+      "liga",
+      "premier",
+      "conmebol",
+      "other",
+      "national",
+    ]);
+    expect(groups[0]?.competitions.map((c) => c.id)).toEqual(["ucl"]);
+    expect(groups[5]?.kind).toBe("national");
+    expect(groups[5]?.competitions.map((c) => c.id)).toEqual(["nations-league"]);
   });
 
   it("leaves out empty groups", () => {

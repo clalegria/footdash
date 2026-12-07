@@ -23,3 +23,22 @@ export function localiseTeams(teams: Team[], lang: Lang): Team[] {
     return name === team.name ? team : { ...team, name, shortName: name };
   });
 }
+
+/**
+ * The teams named for the settings page, where a youth side sits beside the senior one: a
+ * national youth team keeps its age ("Portugal Sub-21" in PT; EN keeps ESPN's "Portugal U21").
+ * Everywhere else the competition already says the age, so the plain country name is enough.
+ */
+export function settingsTeams(teams: Team[], lang: Lang): Team[] {
+  return teams.map((team) => {
+    const country = teamNameFor(team, lang);
+    if (country === team.name) {
+      return team;
+    }
+    const age = /\bU-?(\d{2})$/.exec(team.name);
+    const ageNumber = age?.[1];
+    const name =
+      ageNumber === undefined ? country : DICTIONARY[lang].youthTeamName(country, ageNumber);
+    return { ...team, name, shortName: name };
+  });
+}

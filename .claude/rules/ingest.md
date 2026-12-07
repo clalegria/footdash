@@ -38,7 +38,7 @@ Node scripts (run with `tsx`) that fetch providers and write the snapshot the UI
   A cup also refetches its whole season once while a finished ESPN match has no `redCards`
   (`needsFullHistory`); after that run every finished match has the field.
 - **Rounds**: a match's round is its event's `season.slug`, not its date (`roundIdOf`); a
-  round id (`quarter-final`, `4th-round`) is the key of config `rounds:` and of settings.
+  round id (`quarter-final`, `4th-round`, or `group-stage` for every table phase, UI only) keys config `rounds:` and settings.
 - **TV** (`tv.ts`, run on every match of the snapshot, carried-over ones too): PT is
   `tv-overrides.yaml` (confirmed) → `broadcasters-pt.yaml` (likely) → none; UK/ES/US is the
   provider's own listing (confirmed; ESPN's are US-only) → `broadcasters-abroad.yaml` (likely).

@@ -14,7 +14,6 @@ Built and live since 2026-11-30 (Tier B cups 2026-12-06); what's left:
 ## Open
 - Belgian, Greek and Austrian cups: TheSportsDB only, if `eventsround.php` reaches the later
   rounds ([sources](../sources.md)). Turkish Cup: no free source.
-- Legend wording in the rounds tab ("plain = none, bar = secondary, shaded = main"); the owner may reword it.
 - A new edition with nothing played still shows the previous edition's phases (`keepPhases`), by design.
 - Calendar lines of a cup use the country flag, so they look like the league's; the
   tooltip names the cup. OPEN: show the cup's code instead.

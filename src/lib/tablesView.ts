@@ -206,8 +206,9 @@ export function swapInOrder(ordered: Competition[], aId: string, bId: string): s
  * The matches the calendar starts from. A match of a competition in the "secondary" view is
  * left out, unless one of its teams is a chosen team (main or secondary tier), the match is in
  * a round counted as main or secondary (`roundMatchIds`) or the calendar is filtered to that
- * competition. Main and national competitions are never left out. A cup hosted by a league
- * (FA Cup, Taça de Portugal) counts as secondary whatever its host's view.
+ * competition. Main and national competitions are never left out, except a national one
+ * config marks `calendarSecondary`. A cup hosted by a league (FA Cup, Taça de Portugal)
+ * counts as secondary whatever its host's view.
  */
 export function calendarMatches(
   matches: Match[],
@@ -219,7 +220,11 @@ export function calendarMatches(
 ): Match[] {
   const secondaryIds = new Set<string>();
   for (const competition of competitions) {
-    if (competition.hostId !== undefined || viewOf(competition, overrides) === "secondary") {
+    if (
+      competition.hostId !== undefined ||
+      competition.calendarSecondary === true ||
+      viewOf(competition, overrides) === "secondary"
+    ) {
       secondaryIds.add(competition.id);
     }
   }

@@ -122,6 +122,7 @@ export const snapshotSchema = z.object({
       id: z.string(),
       name: z.string(),
       namePt: z.string().optional(),
+      calendarSecondary: z.boolean().optional(),
       tier: z.enum(["A", "B", "C", "N"]),
       type: z.enum(["league", "cup", "tournament"]),
       season: z.string(),

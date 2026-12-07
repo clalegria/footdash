@@ -40,6 +40,11 @@ export function roundInterestField(config: CompetitionConfig): { roundInterest?:
   return { roundInterest: { ...config.rounds } };
 }
 
+/** Config's `calendar: secondary` as a field for Competition: `{ calendarSecondary: true }` when set, or nothing. */
+export function calendarField(config: CompetitionConfig): { calendarSecondary?: boolean } {
+  return config.calendar === "secondary" ? { calendarSecondary: true } : {};
+}
+
 /** Config's `flag_mark` as a field for Competition: `{ flagMark }` when set, or nothing. */
 export function flagMarkField(config: CompetitionConfig): { flagMark?: string } {
   return config.flag_mark === undefined ? {} : { flagMark: config.flag_mark };
@@ -286,6 +291,7 @@ export function buildCompetitionData(
       ...tiebreakField(config),
       defaultView: defaultViewOf(config, host),
       ...roundInterestField(config),
+      ...calendarField(config),
       ...(rounds.length > 0 ? { rounds } : {}),
       ...hostIdField(host),
       ...espnLiveField(config),

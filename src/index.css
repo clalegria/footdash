@@ -2000,16 +2000,29 @@ button {
   color: var(--color-foreground);
   background: var(--color-accent);
 }
-/* Same looks as the calendar: secondary a bar, main a shaded row with a thicker bar. */
+/* The same looks as the Teams tab: secondary outlined and tinted, main solid. */
 .round-chip.secondary {
   color: var(--color-foreground);
-  box-shadow: inset 2px 0 0 var(--color-primary);
+  border-color: var(--color-primary);
+  background: var(--color-primary-soft);
 }
 .round-chip.main {
-  color: var(--color-foreground);
+  color: var(--color-primary-foreground);
   font-weight: 700;
-  background: var(--color-primary-soft);
-  box-shadow: inset 3px 0 0 var(--color-primary);
+  border-color: var(--color-primary);
+  background: var(--color-primary);
+}
+/* The legend at the top of the list: sample chips, not buttons. */
+.round-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+}
+.round-legend .round-chip {
+  display: inline-flex;
+  align-items: center;
+  cursor: default;
 }
 
 /* Phase browser of a cup card: ‹ name › under the header. */

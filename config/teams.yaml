@@ -67,6 +67,11 @@ national_follow: # national teams of secondary interest
   - switzerland
   - senegal
   - japan
+  - portugal-u23 # verify: slug of ESPN's English name
+  - portugal-u21 # verify
+  - portugal-u20 # verify
+  - portugal-u19 # verify
+  - portugal-u17 # verify
 hidden_competitions: []
 derbies:
   - [fc-porto, sl-benfica]

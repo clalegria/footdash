@@ -43,6 +43,8 @@ export type Competition = {
   defaultView: TablesView;
   /** Knockout rounds that count as main or secondary matches whoever plays; from config, the owner can change them in settings. Absent = none. */
   roundInterest?: RoundInterest;
+  /** The calendar treats it like a secondary-view competition: its matches show only when a chosen team plays, its round is main or secondary, or the calendar is filtered to it. From config `calendar: secondary`; absent = follows its view. */
+  calendarSecondary?: boolean;
   /** Every knockout round of this edition in playing order, played or not (settings offers each); absent for a league. */
   rounds?: Round[];
   /** A cup shown inside this league's card (config `cups:`), not as a column of its own; absent for everything else. */

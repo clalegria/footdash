@@ -32,3 +32,14 @@ interest in `config/teams.yaml`, flags in `config/national-teams.yaml`.
 - DECIDED (2026-12-07): confederation flags `world`, `caf`, `afc`, `concacaf`, `ofc` and
   `olympics`; youth editions add a corner mark ("20"). Inactive rows are two lines (name,
   then status), and a long name wraps rather than being cut.
+- DECIDED (2026-12-07): the youth tournaments, the Olympics and the other confederations'
+  cups and qualifiers count as secondary in the calendar (config `calendar: secondary`): their
+  matches show only when a chosen team plays, their round is main or secondary, or the
+  calendar is filtered to them. The World Cup, the Euros, the Nations League, the Copa América
+  and the UEFA qualifiers show always.
+- DECIDED (2026-12-07): national competitions' rounds, the group stage included, are set in
+  Settings → Cup rounds like the cups' (their own "National teams" group, last), with the
+  defaults in config `rounds:` (`group-stage` is every table phase of the competition).
+- DECIDED (2026-12-07): Portugal's age-group sides (U23, U21, U20, U19, U17) are secondary
+  national teams by default (`national_follow`); other youth sides are picked one by one. A
+  youth side's name keeps its age only in Settings ("Portugal Sub-21").

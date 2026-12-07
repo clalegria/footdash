@@ -349,6 +349,20 @@ describe("calendarMatches", () => {
     expect(ids(calendarMatches([inPremier, inWorldCup], all, {}, [], null))).toEqual(["m2", "m4"]);
   });
 
+  it("hides a national competition flagged calendarSecondary, unless a chosen team plays or it is filtered", () => {
+    const youth: Competition = {
+      ...competition("u21-euros", "N", "national"),
+      calendarSecondary: true,
+    };
+    const inYouth = match("y1", "u21-euros", "x", "y");
+    const withTeam = match("y2", "u21-euros", "portugal-u21", "y");
+    const list = [inYouth, withTeam];
+    expect(ids(calendarMatches(list, [youth], {}, [], null))).toEqual([]);
+    expect(ids(calendarMatches(list, [youth], {}, ["portugal-u21"], null))).toEqual(["y2"]);
+    expect(ids(calendarMatches(list, [youth], {}, [], "u21-euros"))).toEqual(["y1", "y2"]);
+    expect(ids(calendarMatches(list, [youth], {}, [], null, new Set(["y1"])))).toEqual(["y1"]);
+  });
+
   it("shows a Tier B league moved to main", () => {
     expect(ids(calendarMatches([inEredivisie], all, { eredivisie: "main" }, [], null))).toEqual([
       "m3",

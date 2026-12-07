@@ -30,6 +30,8 @@ const competitionObjectSchema = z.object({
   view: z.enum(["main", "secondary", "national"]).optional(),
   /** Knockout rounds that count as main or secondary matches whoever plays, by round id ("final", "4th-round"); a value other than main or secondary fails. */
   rounds: z.record(z.string(), roundTierSchema).optional(),
+  /** "secondary": the calendar treats it like a secondary-view competition (for national ones, which cannot change view); absent = follows its view. */
+  calendar: z.enum(["secondary"]).optional(),
   /** How many matches each round has, in kick-off order (round id: count); needed by a provider that does not label rounds (TheSportsDB). */
   round_sizes: z.record(z.string(), z.number().int().positive()).optional(),
   /** On a league: the cups shown inside its card (ids of `type: cup` competitions). */
