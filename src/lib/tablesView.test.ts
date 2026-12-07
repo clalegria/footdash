@@ -106,6 +106,8 @@ describe("splitForView", () => {
       full: [uel],
       minis: [eredivisie],
       lines: [],
+      ageGroupFull: [],
+      ageGroupLines: [],
       overflow: [],
     });
   });
@@ -115,6 +117,8 @@ describe("splitForView", () => {
       full: [premier],
       minis: [],
       lines: [],
+      ageGroupFull: [],
+      ageGroupLines: [],
       overflow: [],
     });
   });
@@ -126,12 +130,16 @@ describe("splitForView", () => {
       full: [eredivisie],
       minis: [],
       lines: [],
+      ageGroupFull: [],
+      ageGroupLines: [],
       overflow: [],
     });
     expect(splitForView(all, moved, "secondary", 7)).toEqual({
       full: [uel],
       minis: [premier],
       lines: [],
+      ageGroupFull: [],
+      ageGroupLines: [],
       overflow: [],
     });
   });
@@ -141,6 +149,8 @@ describe("splitForView", () => {
       full: [worldCup],
       minis: [],
       lines: [],
+      ageGroupFull: [],
+      ageGroupLines: [],
       overflow: [],
     });
     expect(splitForView(all, {}, "main", 7).full).not.toContain(worldCup);
@@ -167,6 +177,26 @@ describe("splitForView", () => {
     const split = splitForView([euro, nations], {}, "national", 7);
     expect(split.full).toEqual([nations]);
     expect(split.lines).toEqual([euro]);
+  });
+
+  it("splits the national view into senior and age-group, active and lines, in the order given", () => {
+    const young = (id: string, active: boolean): Competition => ({
+      ...competition(id, "N", "national"),
+      active,
+      ageGroup: true,
+    });
+    const euro: Competition = { ...competition("euro", "N", "national"), active: false };
+    const u21 = young("u21", true);
+    const olympics = young("olympics", false);
+    const u19 = young("u19", true);
+    const split = splitForView([u19, euro, olympics, worldCup, u21, premier], {}, "national", 7);
+    expect(split.full).toEqual([worldCup]);
+    expect(split.lines).toEqual([euro]);
+    expect(split.ageGroupFull).toEqual([u19, u21]);
+    expect(split.ageGroupLines).toEqual([olympics]);
+    // The other views have no age-group groups.
+    expect(splitForView([u21, premier], {}, "main", 7).ageGroupFull).toEqual([]);
+    expect(splitForView([u21, eredivisie], {}, "secondary", 7).ageGroupLines).toEqual([]);
   });
 
   describe("with more main competitions than columns", () => {

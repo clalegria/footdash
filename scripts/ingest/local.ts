@@ -8,6 +8,7 @@ import { isContinentalFlag } from "../../src/lib/flags.js";
 import type { Competition, Match, Phase, Snapshot, StandingRow, Team } from "../../src/model.js";
 import type { CompetitionConfig } from "../lib/config.js";
 import {
+  ageGroupField,
   calendarField,
   defaultViewOf,
   espnLiveField,
@@ -75,6 +76,7 @@ function withConfig(
     code: config.code,
     ...(config.flag !== undefined ? { flag: config.flag } : {}),
     ...flagMarkField(config),
+    ...ageGroupField(config),
     cutLines: config.cut_lines,
     ...tiebreakField(config),
     defaultView: defaultViewOf(config, host),

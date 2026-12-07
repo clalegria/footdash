@@ -43,3 +43,7 @@ interest in `config/teams.yaml`, flags in `config/national-teams.yaml`.
 - DECIDED (2026-12-07): Portugal's age-group sides (U23, U21, U20, U19, U17) are secondary
   national teams by default (`national_follow`); other youth sides are picked one by one. A
   youth side's name keeps its age only in Settings ("Portugal Sub-21").
+- DECIDED (2026-12-07): the national view shows senior competitions first (active as columns,
+  then inactive as lines), then the age-group ones (config `age_group`) the same way, in config
+  order, which cannot be changed. The World Cup intercontinental play-offs (ESPN
+  `fifa.wcq.ply`) are Tier N; a line names both winners of a two-path final.

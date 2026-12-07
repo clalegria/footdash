@@ -276,7 +276,13 @@ function Dashboard() {
   });
   // Config order, with the saved order of the owner applied on top.
   const orderedCompetitions = orderCompetitions(snapshot.competitions, order);
-  const split = splitForView(orderedCompetitions, overrides, view, topColumns);
+  // The national view ignores the saved order: its groups follow the snapshot's (config) order.
+  const split = splitForView(
+    view === "national" ? snapshot.competitions : orderedCompetitions,
+    overrides,
+    view,
+    topColumns,
+  );
   const inMain = mainCount(snapshot.competitions, overrides);
   const fullColumns = split.full;
   const miniColumns = stackMinis(
@@ -289,12 +295,22 @@ function Dashboard() {
     split.minis,
     compact ? split.minis.length : Math.ceil(split.minis.length / 2),
   );
-  // The national view's inactive competitions: lines, dealt into as few columns as fit them.
-  const lineColumns = stackMinis(
-    split.lines,
-    lineColumnCount(split.lines.length, compact ? LINES_PER_COLUMN_COMPACT : LINES_PER_COLUMN),
+  // The national view's inactive competitions: lines, dealt into as few columns as fit them,
+  // the senior ones and the age-group ones each in their own columns.
+  const perColumn = compact ? LINES_PER_COLUMN_COMPACT : LINES_PER_COLUMN;
+  const lineColumns = stackMinis(split.lines, lineColumnCount(split.lines.length, perColumn));
+  const ageGroupColumns = split.ageGroupFull;
+  const ageGroupLineColumns = stackMinis(
+    split.ageGroupLines,
+    lineColumnCount(split.ageGroupLines.length, perColumn),
   );
-  const columnCount = fullColumns.length + miniColumns.length + lineColumns.length;
+  const allLineColumns = lineColumns.length + ageGroupLineColumns.length;
+  const columnCount =
+    fullColumns.length +
+    miniColumns.length +
+    lineColumns.length +
+    ageGroupColumns.length +
+    ageGroupLineColumns.length;
   // Main competitions that did not fit in the main view and show first in secondary.
   const overflowIds = new Set(view === "secondary" ? split.overflow.map((c) => c.id) : []);
   // The calendar's arrows stop at the snapshot's own first and last day, before any filter.
@@ -305,12 +321,12 @@ function Dashboard() {
   const leaguesStyle = {
     "--cols": Math.max(1, columnCount),
     // Lines never stretch over the whole width: they keep an ordinary column's width.
-    "--fit": Math.max(1, lineColumns.length > 0 ? topColumns : Math.min(topColumns, columnCount)),
+    "--fit": Math.max(1, allLineColumns > 0 ? topColumns : Math.min(topColumns, columnCount)),
   } as CSSProperties;
   const leaguesClass = ["leagues"];
   if (compact) leaguesClass.push("compact");
   if (columnCount > topColumns) leaguesClass.push("scroll");
-  if (fullColumns.length > 0 && miniColumns.length + lineColumns.length > 0) {
+  if (fullColumns.length + ageGroupColumns.length > 0 && miniColumns.length + allLineColumns > 0) {
     leaguesClass.push("has-full");
   }
   // The other view a competition can be moved to; national ones cannot be moved.
@@ -344,6 +360,8 @@ function Dashboard() {
   // The left and right handlers for the competition at index of group; none at an end.
   // Overflow always shows first, so its cards only swap among themselves, and the rest likewise.
   function reorderWithin(shown: Competition[], competition: Competition) {
+    // The national view's order is fixed by config: no arrows.
+    if (view === "national") return {};
     const overflowed = overflowIds.has(competition.id);
     const group = shown.filter((c) => overflowIds.has(c.id) === overflowed);
     return reorderHandlers(group, group.indexOf(competition));
@@ -512,7 +530,8 @@ function Dashboard() {
     );
   }
 
-  // The phone's top half: a page per full competition, then the stacked minis, then the lines.
+  // The phone's top half: a page per full competition, then the stacked minis, then the lines;
+  // in the national view the age-group full cards and lines follow the senior ones.
   const phonePages = [
     ...fullColumns.map((competition) => ({ key: competition.id, node: fullCard(competition) })),
     ...phoneMiniPages.map((stack) => ({
@@ -520,6 +539,13 @@ function Dashboard() {
       node: miniStack(stack),
     })),
     ...(split.lines.length === 0 ? [] : [{ key: "lines", node: lineStack(split.lines) }]),
+    ...ageGroupColumns.map((competition) => ({
+      key: competition.id,
+      node: fullCard(competition),
+    })),
+    ...(split.ageGroupLines.length === 0
+      ? []
+      : [{ key: "age-group-lines", node: lineStack(split.ageGroupLines) }]),
   ];
 
   const calendarProps = {
@@ -581,6 +607,8 @@ function Dashboard() {
           {fullColumns.map(fullCard)}
           {miniColumns.map(miniStack)}
           {lineColumns.map(lineStack)}
+          {ageGroupColumns.map(fullCard)}
+          {ageGroupLineColumns.map(lineStack)}
         </main>
       )}
       <button type="button" className="split" onClick={toggleCompact}>

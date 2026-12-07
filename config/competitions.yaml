@@ -52,7 +52,10 @@ national_refetch_days: 7
 #              cup winners shift the real European places every season
 #   tiebreak:  how a league orders teams level on points: goal-difference (the
 #              default), head-to-head (results between them) or wins
-# The dashboard shows Tier A left to right in the order listed here.
+#   age_group: true on a youth or Olympic competition (Tier N): the national
+#              view shows it after the senior ones
+# The dashboard shows Tier A left to right in the order listed here, and the
+# national view Tier N in this order (senior, then age group).
 competitions:
   # ── Tier A: table + trends + week view + scorers/assists + TV + highlights ──
   - id: liga-portugal
@@ -444,26 +447,6 @@ competitions:
         final: main,
       }
     providers: { footballData: WC, espn: fifa.world } # espn slug: verify
-  - id: euros
-    name: Euro
-    code: EURO
-    flag: eu
-    tier: N
-    type: tournament
-    rounds: # verify
-      { group-stage: main, round-of-16: main, quarter-final: main, semi-final: main, final: main }
-    providers: { footballData: EC, espn: uefa.euro } # espn slug: verify
-  - id: nations-league
-    name: Nations League
-    name_pt: Liga das Nações
-    code: UNL
-    flag: eu
-    tier: N
-    type: tournament
-    rounds: # verify
-      { quarter-final: main, semi-final: main, 3rd-place-match: main, final: main }
-    providers: { apiFootball: null, espn: uefa.nations }
-    apiFootballSearch: { name: "UEFA Nations League", country: World } # verify
   - id: wc-qualifiers-uefa
     name: WC qualifiers UEFA
     name_pt: Qualif. Mundial UEFA
@@ -473,73 +456,6 @@ competitions:
     type: tournament
     providers: { apiFootball: null, espn: fifa.worldq.uefa }
     apiFootballSearch: { name: "World Cup - Qualification Europe", country: World } # verify
-  - id: euro-qualifiers
-    name: Euro qualifiers
-    name_pt: Qualificação Euro
-    code: ECQ
-    flag: eu
-    tier: N
-    type: tournament
-    providers: { apiFootball: null, espn: uefa.euroq } # espn slug: verify
-    apiFootballSearch: { name: "Euro Championship - Qualification", country: World } # verify
-  - id: copa-america
-    name: Copa América
-    code: CA
-    flag: conmebol
-    tier: N
-    type: tournament
-    rounds: # verify
-      {
-        group-stage: main,
-        quarter-final: main,
-        semi-final: main,
-        3rd-place-match: main,
-        final: main,
-      }
-    providers: { apiFootball: null, espn: conmebol.america }
-    apiFootballSearch: { name: "Copa America", country: World } # verify
-  - id: afcon
-    name: AFCON
-    name_pt: Taça CAN
-    code: AFCON
-    flag: caf
-    tier: N
-    type: tournament
-    calendar: secondary
-    rounds: # verify
-      {
-        group-stage: secondary,
-        round-of-16: main,
-        quarter-final: main,
-        semi-final: main,
-        3rd-place-match: main,
-        final: main,
-      }
-    providers: { apiFootball: null, espn: caf.nations }
-    apiFootballSearch: { name: "Africa Cup of Nations", country: World } # verify
-
-  # Added 2026-12-07; ESPN slugs checked against its scoreboard that day.
-  - id: asian-cup
-    name: Asian Cup
-    name_pt: Taça da Ásia
-    code: ASC
-    flag: afc
-    tier: N
-    type: tournament
-    calendar: secondary
-    rounds: # verify
-      { quarter-final: secondary, semi-final: main, final: main }
-    providers: { espn: afc.asian.cup }
-  - id: gold-cup
-    name: Gold Cup
-    code: GC
-    flag: concacaf
-    tier: N
-    type: tournament
-    calendar: secondary
-    rounds: # verify
-      { quarter-final: secondary, semi-final: main, final: main }
-    providers: { espn: concacaf.gold }
   - id: wc-qualifiers-conmebol
     name: WC qualifiers CONMEBOL
     name_pt: Qualif. Mundial CONMEBOL
@@ -585,12 +501,111 @@ competitions:
     type: tournament
     calendar: secondary
     providers: { espn: fifa.worldq.ofc }
+  - id: wc-qualifiers-playoff
+    name: WC qualifiers play-offs
+    name_pt: Qualif. Mundial play-off
+    code: WQPO
+    flag: world
+    tier: N
+    type: tournament
+    calendar: secondary
+    rounds: # verify
+      { semi-final: secondary, final: main }
+    providers: { espn: fifa.wcq.ply } # checked 2026-12-07: 2026 edition, two paths
+  - id: euros
+    name: Euro
+    code: EURO
+    flag: eu
+    tier: N
+    type: tournament
+    rounds: # verify
+      { group-stage: main, round-of-16: main, quarter-final: main, semi-final: main, final: main }
+    providers: { footballData: EC, espn: uefa.euro } # espn slug: verify
+  - id: euro-qualifiers
+    name: Euro qualifiers
+    name_pt: Qualificação Euro
+    code: ECQ
+    flag: eu
+    tier: N
+    type: tournament
+    providers: { apiFootball: null, espn: uefa.euroq } # espn slug: verify
+    apiFootballSearch: { name: "Euro Championship - Qualification", country: World } # verify
+  - id: nations-league
+    name: Nations League
+    name_pt: Liga das Nações
+    code: UNL
+    flag: eu
+    tier: N
+    type: tournament
+    rounds: # verify
+      { quarter-final: main, semi-final: main, 3rd-place-match: main, final: main }
+    providers: { apiFootball: null, espn: uefa.nations }
+    apiFootballSearch: { name: "UEFA Nations League", country: World } # verify
+  - id: copa-america
+    name: Copa América
+    code: CA
+    flag: conmebol
+    tier: N
+    type: tournament
+    rounds: # verify
+      {
+        group-stage: main,
+        quarter-final: main,
+        semi-final: main,
+        3rd-place-match: main,
+        final: main,
+      }
+    providers: { apiFootball: null, espn: conmebol.america }
+    apiFootballSearch: { name: "Copa America", country: World } # verify
+  - id: afcon
+    name: AFCON
+    name_pt: Taça CAN
+    code: AFCON
+    flag: caf
+    tier: N
+    type: tournament
+    calendar: secondary
+    rounds: # verify
+      {
+        group-stage: secondary,
+        round-of-16: main,
+        quarter-final: main,
+        semi-final: main,
+        3rd-place-match: main,
+        final: main,
+      }
+    providers: { apiFootball: null, espn: caf.nations }
+    apiFootballSearch: { name: "Africa Cup of Nations", country: World } # verify
+  - id: asian-cup
+    name: Asian Cup
+    name_pt: Taça da Ásia
+    code: ASC
+    flag: afc
+    tier: N
+    type: tournament
+    calendar: secondary
+    rounds: # verify
+      { quarter-final: secondary, semi-final: main, final: main }
+    providers: { espn: afc.asian.cup }
+  - id: gold-cup
+    name: Gold Cup
+    code: GC
+    flag: concacaf
+    tier: N
+    type: tournament
+    calendar: secondary
+    rounds: # verify
+      { quarter-final: secondary, semi-final: main, final: main }
+    providers: { espn: concacaf.gold }
+
+  # Age-group competitions: after the senior ones in the national view.
   - id: olympics
     name: Olympics
     name_pt: Jogos Olímpicos
     code: OLY
     flag: olympics
     tier: N
+    age_group: true
     type: tournament
     calendar: secondary
     rounds: # verify
@@ -601,18 +616,6 @@ competitions:
         gold-medal-match: main,
       }
     providers: { espn: fifa.olympics }
-  - id: u21-euros
-    name: Euro U21
-    name_pt: Euro Sub-21
-    code: U21
-    flag: eu
-    flag_mark: "21"
-    tier: N
-    type: tournament
-    calendar: secondary
-    rounds: # verify
-      { semi-final: secondary, final: main }
-    providers: { espn: uefa.euro_u21 }
   - id: u20-world-cup
     name: U20 World Cup
     name_pt: Mundial Sub-20
@@ -620,23 +623,12 @@ competitions:
     flag: world
     flag_mark: "20"
     tier: N
+    age_group: true
     type: tournament
     calendar: secondary
     rounds: # verify
       { semi-final: secondary, final: main }
     providers: { espn: fifa.world.u20 }
-  - id: u19-euros
-    name: Euro U19
-    name_pt: Euro Sub-19
-    code: U19
-    flag: eu
-    flag_mark: "19"
-    tier: N
-    type: tournament
-    calendar: secondary
-    rounds: # verify
-      { semi-final: secondary, final: main }
-    providers: { espn: uefa.euro.u19 }
   - id: u17-world-cup
     name: U17 World Cup
     name_pt: Mundial Sub-17
@@ -644,8 +636,35 @@ competitions:
     flag: world
     flag_mark: "17"
     tier: N
+    age_group: true
     type: tournament
     calendar: secondary
     rounds: # verify
       { semi-final: secondary, final: main }
     providers: { espn: fifa.world.u17 }
+  - id: u21-euros
+    name: Euro U21
+    name_pt: Euro Sub-21
+    code: U21
+    flag: eu
+    flag_mark: "21"
+    tier: N
+    age_group: true
+    type: tournament
+    calendar: secondary
+    rounds: # verify
+      { semi-final: secondary, final: main }
+    providers: { espn: uefa.euro_u21 }
+  - id: u19-euros
+    name: Euro U19
+    name_pt: Euro Sub-19
+    code: U19
+    flag: eu
+    flag_mark: "19"
+    tier: N
+    age_group: true
+    type: tournament
+    calendar: secondary
+    rounds: # verify
+      { semi-final: secondary, final: main }
+    providers: { espn: uefa.euro.u19 }

@@ -28,7 +28,8 @@ export function NationalLine({ competition, rows, phases, teams, expand }: Props
   if (status.kind === "next") {
     text = t.nationalNext(formatMonthYear(status.kickoffUtc, lang));
   } else if (status.kind === "winner") {
-    text = t.nationalWinner(teams.get(status.teamId)?.name ?? status.teamId, status.year);
+    const names = status.teamIds.map((id) => teams.get(id)?.name ?? id);
+    text = t.nationalWinner(names, status.year);
   } else {
     text = status.year;
   }

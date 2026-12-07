@@ -24,6 +24,8 @@ const competitionObjectSchema = z.object({
   flag: z.string().optional(),
   /** One or two characters drawn on the corner of the flag, e.g. "2" for a second tier sharing its country's flag. */
   flag_mark: z.string().min(1).max(2).optional(),
+  /** An age-group national competition (U21, Olympics...): the national view groups these after the senior ones. */
+  age_group: z.boolean().optional(),
   tier: tierSchema,
   type: z.enum(["league", "cup", "tournament"]),
   /** The tables view it starts in; omitted = main for Tier A, secondary for B, national for N. */

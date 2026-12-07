@@ -248,13 +248,19 @@ export function calendarMatches(
  * competition as a full column; secondary shows leagues as mini cards and cups (UEL, UECL)
  * as full columns. `overflow` is the main competitions beyond the column setting; the
  * secondary view shows them first, leagues as minis and cups as full columns. In the national
- * view a competition that is neither active nor in progress is a one-line row (`lines`) instead of a full column.
+ * view a competition that is neither active nor in progress is a one-line row (`lines`) instead of a full column,
+ * and the age-group ones (config `age_group`) are split off into `ageGroupFull` and `ageGroupLines`.
  */
 export type ViewSplit = {
+  /** Full columns; in the national view only the senior competitions. */
   full: Competition[];
   minis: Competition[];
-  /** One-line rows of the national view: its competitions neither active nor in progress; empty in the other views. */
+  /** One-line rows of the national view: its senior competitions neither active nor in progress; empty in the other views. */
   lines: Competition[];
+  /** The national view's age-group competitions that are active or in progress; empty in the other views. */
+  ageGroupFull: Competition[];
+  /** The national view's age-group competitions neither active nor in progress, as lines; empty in the other views. */
+  ageGroupLines: Competition[];
   overflow: Competition[];
 };
 
@@ -274,21 +280,26 @@ export function splitForView(
   const shownMain = inMain.slice(0, columns);
   const overflow = inMain.slice(columns);
   if (view === "main") {
-    return { full: shownMain, minis: [], lines: [], overflow };
+    return { full: shownMain, minis: [], lines: [], ageGroupFull: [], ageGroupLines: [], overflow };
   }
   const inView = own.filter((c) => viewOf(c, overrides) === view);
   if (view === "national") {
     // A national competition that is active or still has matches to come is a full column; the rest are lines.
+    // Senior ones first, then age-group ones, each in the order given (the caller passes config order).
     const underway = (c: Competition): boolean => c.active || c.inProgress === true;
+    const senior = inView.filter((c) => c.ageGroup !== true);
+    const young = inView.filter((c) => c.ageGroup === true);
     return {
-      full: inView.filter(underway),
+      full: senior.filter(underway),
       minis: [],
-      lines: inView.filter((c) => !underway(c)),
+      lines: senior.filter((c) => !underway(c)),
+      ageGroupFull: young.filter(underway),
+      ageGroupLines: young.filter((c) => !underway(c)),
       overflow,
     };
   }
   if (view !== "secondary") {
-    return { full: inView, minis: [], lines: [], overflow };
+    return { full: inView, minis: [], lines: [], ageGroupFull: [], ageGroupLines: [], overflow };
   }
   // Overflowed competitions go first, and like the rest: leagues as minis, cups as full columns.
   const shown = [...overflow, ...inView];
@@ -296,6 +307,8 @@ export function splitForView(
     full: shown.filter((c) => c.type !== "league"),
     minis: shown.filter((c) => c.type === "league"),
     lines: [],
+    ageGroupFull: [],
+    ageGroupLines: [],
     overflow,
   };
 }

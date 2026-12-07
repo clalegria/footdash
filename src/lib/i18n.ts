@@ -112,7 +112,7 @@ export type Dictionary = {
   nationalSoon: string;
   /** A national competition's one-line row: its next match's month, its last winner. */
   nationalNext: (monthYear: string) => string;
-  nationalWinner: (team: string, year: string) => string;
+  nationalWinner: (teams: string[], year: string) => string;
   /** The expand popup a line opens, named after the competition. */
   nationalLineOpen: (competition: string, status: string) => string;
   /** The divider's action while tables are full: shrink them. */
@@ -368,7 +368,8 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     viewNational: "Seleções",
     nationalSoon: "Seleções: em breve",
     nationalNext: (monthYear) => `Próximo jogo: ${monthYear}`,
-    nationalWinner: (team, year) => `Vencedor: ${team} (${year})`,
+    nationalWinner: (teams, year) =>
+      `${teams.length > 1 ? "Vencedores" : "Vencedor"}: ${teams.join(", ")} (${year})`,
     nationalLineOpen: (competition, status) => `${competition}, ${status}: abrir`,
     moreRoomForMatches: "Mais espaço para os jogos",
     fullTables: "Classificações completas",
@@ -775,7 +776,8 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     viewNational: "National teams",
     nationalSoon: "National teams: coming soon",
     nationalNext: (monthYear) => `Next match: ${monthYear}`,
-    nationalWinner: (team, year) => `Winner: ${team} (${year})`,
+    nationalWinner: (teams, year) =>
+      `${teams.length > 1 ? "Winners" : "Winner"}: ${teams.join(", ")} (${year})`,
     nationalLineOpen: (competition, status) => `${competition}, ${status}: open`,
     moreRoomForMatches: "More room for matches",
     fullTables: "Full tables",

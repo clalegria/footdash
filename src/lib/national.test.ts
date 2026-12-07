@@ -77,7 +77,7 @@ describe("nationalStatus", () => {
     const final = match("f", { score: { home: 2, away: 1 } });
     expect(nationalStatus(euro, [phase("final", [final])], [], now)).toEqual({
       kind: "winner",
-      teamId: "spain",
+      teamIds: ["spain"],
       year: "2024",
     });
   });
@@ -85,11 +85,26 @@ describe("nationalStatus", () => {
   it("prefers the tie winner, then the shoot-out", () => {
     const tie = match("f", { score: { home: 1, away: 1 }, tieWinnerId: "england" });
     expect(nationalStatus(euro, [phase("final", [tie])], [], now)).toMatchObject({
-      teamId: "england",
+      teamIds: ["england"],
     });
     const pens = match("g", { score: { home: 1, away: 1, pens: { home: 3, away: 4 } } });
     expect(nationalStatus(euro, [phase("final", [pens])], [], now)).toMatchObject({
-      teamId: "england",
+      teamIds: ["england"],
+    });
+  });
+
+  it("gives both winners when the final phase has two finals", () => {
+    const pathA = match("a", { score: { home: 2, away: 1 }, kickoffUtc: "2026-03-26T19:00:00Z" });
+    const pathB = match("b", {
+      home: { id: "italy", name: "Italy" },
+      away: { id: "wales", name: "Wales" },
+      score: { home: 0, away: 1 },
+      kickoffUtc: "2026-03-26T19:45:00Z",
+    });
+    expect(nationalStatus(euro, [phase("final", [pathA, pathB])], [], now)).toEqual({
+      kind: "winner",
+      teamIds: ["spain", "wales"],
+      year: "2024",
     });
   });
 

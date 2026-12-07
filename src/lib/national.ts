@@ -6,7 +6,7 @@ import type { Competition, Match, Phase } from "../model.js";
 
 export type NationalStatus =
   | { kind: "next"; kickoffUtc: string }
-  | { kind: "winner"; teamId: string; year: string }
+  | { kind: "winner"; teamIds: string[]; year: string }
   | { kind: "season"; year: string };
 
 /** The first "2024" or "2026-27" in a season label; the whole label when it has none. */
@@ -67,10 +67,16 @@ export function nationalStatus(
     .flatMap((p) => p.matches)
     .filter((m) => m.status === "FINISHED")
     .sort((a, b) => a.kickoffUtc.localeCompare(b.kickoffUtc));
-  const last = finals[finals.length - 1];
-  const winnerId = last === undefined ? undefined : matchWinnerId(last);
-  if (winnerId !== undefined) {
-    return { kind: "winner", teamId: winnerId, year };
+  // Usually one final; the World Cup play-offs have one per path, so every final's winner counts.
+  const winnerIds: string[] = [];
+  for (const final of finals) {
+    const winnerId = matchWinnerId(final);
+    if (winnerId !== undefined && !winnerIds.includes(winnerId)) {
+      winnerIds.push(winnerId);
+    }
+  }
+  if (winnerIds.length > 0) {
+    return { kind: "winner", teamIds: winnerIds, year };
   }
   return { kind: "season", year };
 }
