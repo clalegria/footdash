@@ -22,6 +22,21 @@ const ROOT = resolve(import.meta.dirname, "../..");
 const START_TIMEOUT_MS = 60_000;
 
 /** A quick tunnel's address: hyphenated words under trycloudflare.com. */
+/**
+ * Run by a separate node process: every 2 s it checks that this script (argv[1]) is alive, and
+ * when it is not, stops cloudflared (argv[2]). A hard stop of this script runs none of its own
+ * handlers and would leave the tunnel up, public, with nothing behind it. It exits once
+ * cloudflared is gone.
+ */
+const WATCHDOG = `
+const [parent, child] = process.argv.slice(1).map(Number);
+const alive = (pid) => { try { process.kill(pid, 0); return true; } catch { return false; } };
+setInterval(() => {
+  if (!alive(child)) process.exit(0);
+  if (!alive(parent)) { try { process.kill(child); } catch {} process.exit(0); }
+}, 2000);
+`;
+
 const TUNNEL_URL = /https:\/\/[a-z0-9]+(?:-[a-z0-9]+)+\.trycloudflare\.com/;
 
 /** Where `cloudflared` lands when it isn't on PATH: the no-admin install, then winget's. */
@@ -68,6 +83,18 @@ async function main(): Promise<void> {
     },
   );
   const exited = once(tunnel, "exit");
+  if (tunnel.pid !== undefined) {
+    const watchdog = spawn(
+      process.execPath,
+      ["-e", WATCHDOG, String(process.pid), String(tunnel.pid)],
+      {
+        detached: true,
+        stdio: "ignore",
+        windowsHide: true,
+      },
+    );
+    watchdog.unref();
+  }
 
   let log = "";
   let url: string | undefined;
@@ -90,6 +117,7 @@ async function main(): Promise<void> {
   };
   process.on("SIGINT", stopTunnel);
   process.on("SIGTERM", stopTunnel);
+  process.on("exit", stopTunnel);
   const timeout = setTimeout(() => {
     if (url === undefined) {
       stopTunnel();
