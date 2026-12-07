@@ -2,81 +2,99 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-06T23:17:51.911Z",
+      "lastSuccessUtc": "2026-12-07T00:17:43.229Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-06T23:17:51.911Z",
+      "lastSuccessUtc": "2026-12-07T00:17:43.229Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-06T23:17:51.911Z",
+      "lastSuccessUtc": "2026-12-07T00:17:43.229Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-06T23:17:51.911Z",
+      "lastSuccessUtc": "2026-12-07T00:17:43.229Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-06T23:17:51.911Z",
+      "lastSuccessUtc": "2026-12-07T00:17:43.229Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-06T23:17:51.911Z",
+      "lastSuccessUtc": "2026-12-07T00:17:43.229Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-06T23:17:51.911Z",
+      "lastSuccessUtc": "2026-12-07T00:17:43.229Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-06T23:17:51.911Z",
+      "lastSuccessUtc": "2026-12-07T00:17:43.229Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-06T23:17:51.911Z",
+      "lastSuccessUtc": "2026-12-07T00:17:43.229Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-06T23:17:51.911Z",
+      "lastSuccessUtc": "2026-12-07T00:17:43.229Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-06T23:17:51.911Z",
+      "lastSuccessUtc": "2026-12-07T00:17:43.229Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-06T23:17:51.911Z",
+      "lastSuccessUtc": "2026-12-07T00:17:43.229Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-06T23:17:51.911Z",
+      "lastSuccessUtc": "2026-12-07T00:17:43.229Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-06T23:17:51.911Z",
+      "lastSuccessUtc": "2026-12-07T00:17:43.229Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-06T23:17:51.911Z",
+      "lastSuccessUtc": "2026-12-07T00:17:43.229Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "Bu_tdSyxNsM",
+      "title": "ESTAC TROYES - OLYMPIQUE LYONNAIS (1-2) | Week 13 - Ligue 1 McDonald's 26/27",
+      "publishedUtc": "2026-12-07T00:13:52Z",
+      "channel": "Ligue 1"
+    },
+    {
+      "id": "68efhxlDkGY",
+      "title": "OLYMPIQUE DE MARSEILLE - OGC NICE (1-0) | Week 13 - Ligue 1 McDonald's 26/27",
+      "publishedUtc": "2026-12-07T00:09:46Z",
+      "channel": "Ligue 1"
+    },
+    {
+      "id": "4WBrEK1pTmA",
+      "title": "Le TOP ARRÊTS de la 13ème journée | Ligue 1 McDonald's 26/27",
+      "publishedUtc": "2026-12-06T23:24:35Z",
+      "channel": "Ligue 1"
+    },
     {
       "id": "HJ30-TkWnn0",
       "title": "Höjbjerg FAIT CHAVIRER l’OM avec un BIJOU et DOUCHE Nice | 13ème journée - Ligue 1 McDonald's 26/27",
@@ -109,7 +127,7 @@
     },
     {
       "id": "It5tcqPc9sc",
-      "title": "Vasso PIÈGE Lens, Bodart EN FEU, 1er SUCCÈS pour Le Havre | 13ème journée - Ligue 1 McDonald's 26/27",
+      "title": "Sasso PIÈGE Lens, Bodart EN FEU, 1er SUCCÈS pour Le Havre | 13ème journée - Ligue 1 McDonald's 26/27",
       "publishedUtc": "2026-12-06T23:00:34Z",
       "channel": "Ligue 1"
     },
@@ -268,6 +286,12 @@
       "title": "Golo Paulinho: Famalicão 2-(1) Académico (Liga 26/27 #13)",
       "publishedUtc": "2026-12-06T22:48:58Z",
       "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "bolGmKskCjs",
+      "title": "Miretti'nin 3 Golü, Trabzonspor'un 3-5-3 Sistemi (?) Fenerbahçe'nin Takım Savunması | beIN Teknik",
+      "publishedUtc": "2026-12-06T22:47:52Z",
+      "channel": "beIN SPORTS Türkiye"
     },
     {
       "id": "EQWKE4uTsEc",
@@ -5704,42 +5728,6 @@
       "title": "Résumé 11ème journée | Ligue 1 McDonald's 26/27",
       "publishedUtc": "2026-11-23T01:35:10Z",
       "channel": "Ligue 1"
-    },
-    {
-      "id": "fjs6WkFFpJw",
-      "title": "Taça de Portugal (4ª Eliminatória) | Torreense 1-3 Benfica: Flash Interview João Nuno",
-      "publishedUtc": "2026-11-23T00:04:59Z",
-      "channel": "Sport TV"
-    },
-    {
-      "id": "OTJLPTkGnYs",
-      "title": "OLYMPIQUE DE MARSEILLE - LE MANS FC (2-3) | Week 11 - Ligue 1 McDonald's 26/27",
-      "publishedUtc": "2026-11-23T00:03:03Z",
-      "channel": "Ligue 1"
-    },
-    {
-      "id": "Gh1NNYM3Hbo",
-      "title": "Taça de Portugal (4ª Eliminatória) | Torreense 1-3 Benfica: Flash Interview Marco Silva",
-      "publishedUtc": "2026-11-22T23:59:17Z",
-      "channel": "Sport TV"
-    },
-    {
-      "id": "pAlOf6pUjzw",
-      "title": "FC LORIENT - STADE RENNAIS (1-1) | Week 11 - Ligue 1 McDonald's 26/27",
-      "publishedUtc": "2026-11-22T23:52:25Z",
-      "channel": "Ligue 1"
-    },
-    {
-      "id": "ztYTFg8pJzg",
-      "title": "Taça de Portugal (4ª Eliminatória) | Torreense 1-3 Benfica: Flash Interview David Bruno",
-      "publishedUtc": "2026-11-22T23:48:02Z",
-      "channel": "Sport TV"
-    },
-    {
-      "id": "6MJjpAJPhCU",
-      "title": "Taça de Portugal (4ª Eliminatória) | Torreense 1-3 Benfica: Flash Interview J. Durán",
-      "publishedUtc": "2026-11-22T23:46:36Z",
-      "channel": "Sport TV"
     }
   ]
 }
