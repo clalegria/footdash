@@ -318,13 +318,14 @@ export function miniColumnCount(fullCount: number, miniCount: number, columns: n
 }
 
 /**
- * A line is about one table row tall, so a column of lines holds about as many lines as a
- * full table shows rows (a full table is up to 20 rows; 16 keeps a line column no taller).
+ * A line is about two table rows tall, so a column of lines holds half as many lines as a
+ * full table shows rows (a full table is up to 20 rows; 8 two-row lines keep a line column
+ * no taller).
  */
-export const LINES_PER_COLUMN = 16;
+export const LINES_PER_COLUMN = 8;
 
 /** In matches mode the tables are 5 rows, so a line column is short too. */
-export const LINES_PER_COLUMN_COMPACT = 6;
+export const LINES_PER_COLUMN_COMPACT = 3;
 
 /** Columns for `lineCount` lines at `perColumn` a column; none for no lines. */
 export function lineColumnCount(lineCount: number, perColumn: number): number {

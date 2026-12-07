@@ -2,7 +2,7 @@
  * Display of kick-off times. Everything stored is a UTC ISO string; it becomes
  * Madeira local time only here, at the edge of the UI.
  */
-import { addDays, format } from "date-fns";
+import { addDays, differenceInCalendarDays, format } from "date-fns";
 import { enGB, pt } from "date-fns/locale";
 
 /** The owner's zone. Always the same offset as Lisbon (UTC+0 winter, UTC+1 summer). */
@@ -56,11 +56,24 @@ function capitalizeWords(text: string): string {
   );
 }
 
-/** "Sáb 21 Nov" (pt) or "Sat 21 Nov" (en): short weekday, day, short month, Madeira time. */
-export function formatMatchDay(kickoffUtc: string, lang: TimeLang = "pt"): string {
+/** A day further than this from today (either way) is shown with its year. */
+const YEAR_SHOWN_AFTER_DAYS = 180;
+
+/** "EEE d MMM", plus the year when `day` is more than 180 calendar days from `now`'s Madeira day. */
+function formatDay(day: Date, now: Date, lang: TimeLang): string {
+  const far =
+    Math.abs(differenceInCalendarDays(day, madeiraWallClock(now))) > YEAR_SHOWN_AFTER_DAYS;
   return capitalizeWords(
-    format(madeiraWallClock(kickoffUtc), "EEE d MMM", { locale: localeFor(lang) }),
+    format(day, far ? "EEE d MMM yyyy" : "EEE d MMM", { locale: localeFor(lang) }),
   );
+}
+
+/**
+ * "Sáb 21 Nov" (pt) or "Sat 21 Nov" (en): short weekday, day, short month, Madeira time.
+ * More than 180 days from `now` it adds the year: "Sáb 21 Nov 2023".
+ */
+export function formatMatchDay(kickoffUtc: string, now: Date, lang: TimeLang = "pt"): string {
+  return formatDay(madeiraWallClock(kickoffUtc), now, lang);
 }
 
 /** "Set 2027" (pt) or "Sep 2027" (en): short month and year, Madeira time. */
@@ -115,12 +128,12 @@ export function calendarDays(now: string | Date, before = 3, after = 3, shift = 
   return days;
 }
 
-/** "Sáb 21 Nov" / "Sat 21 Nov" for a day key from `calendarDays`. */
-export function formatDayKey(key: string, lang: TimeLang = "pt"): string {
+/** "Sáb 21 Nov" / "Sat 21 Nov" for a day key from `calendarDays`; with the year when over 180 days from `now`. */
+export function formatDayKey(key: string, now: Date, lang: TimeLang = "pt"): string {
   const [year, month, day] = key.split("-").map(Number);
   // Built at noon in the machine's own zone: the date parts then print back unchanged.
   const date = new Date(year ?? 1970, (month ?? 1) - 1, day ?? 1, 12);
-  return capitalizeWords(format(date, "EEE d MMM", { locale: localeFor(lang) }));
+  return formatDay(date, now, lang);
 }
 
 /** "29 November 2026" (en) or "29 de novembro de 2026" (pt) for a day key. */

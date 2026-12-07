@@ -367,19 +367,20 @@ button {
   }
 }
 /*
- * A national competition that is not under way: one line, about as tall as a table row
- * (20px with its border, 2px apart), in the card's look.
+ * A national competition that is not under way: two lines (name, then status), about two
+ * table rows tall, in the card's look.
  */
 .lg-stack.nat-stack {
   gap: 2px;
 }
 .nat-line {
   display: flex;
-  align-items: center;
-  gap: 6px;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+  gap: 1px;
   width: 100%;
-  height: 20px;
-  padding: 0 6px;
+  padding: 3px 6px;
   box-sizing: border-box;
   background: var(--color-card);
   border: 1px solid var(--color-border);
@@ -392,6 +393,12 @@ button {
 .nat-line:hover {
   background: var(--color-card-header);
 }
+.nat-top {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
 .nat-flag {
   flex: none;
   display: inline-flex;
@@ -400,17 +407,22 @@ button {
   font-size: 9px;
   font-weight: 700;
 }
+/* A long name wraps rather than being cut (narrow columns, zoomed screens); three lines at most. */
 .nat-name {
   flex: 1;
   min-width: 0;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
   overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  line-height: 1.25;
   font-weight: 600;
 }
+/* Indented to the name: the flag's 16px minimum width plus the 6px gap. */
 .nat-status {
-  flex: none;
-  white-space: nowrap;
+  padding-left: 22px;
+  line-height: 1.25;
+  font-size: 10px;
   color: var(--color-subtle);
 }
 .empty-view {
@@ -1160,6 +1172,12 @@ button {
   display: inline-flex;
 }
 .lg-head .flag-mark {
+  background: var(--color-card-header);
+}
+.nat-line .flag-mark {
+  background: var(--color-card);
+}
+.nat-line:hover .flag-mark {
   background: var(--color-card-header);
 }
 .m .n {
@@ -2126,6 +2144,15 @@ button {
 .ties .team-pick.sel {
   background: var(--color-primary);
   color: var(--color-primary-foreground);
+}
+/* A picked team with a colour fills with it, like a table row; a faint one gets a text-coloured outline. */
+.ties .team-pick.sel.sel-colour {
+  background: var(--c);
+  color: var(--on-c);
+}
+:root[data-theme="light"] .ties .team-pick.sel.sel-colour.faint-light,
+:root:not([data-theme="light"]) .ties .team-pick.sel.sel-colour.faint-dark {
+  box-shadow: inset 0 0 0 1px var(--color-foreground);
 }
 .ties .team-pick:hover:not(.sel) {
   background: var(--color-accent);

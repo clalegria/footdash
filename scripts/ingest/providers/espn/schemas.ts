@@ -16,6 +16,8 @@ const espnTeamSchema = z.object({
   logos: z.array(z.object({ href: z.string() })).optional(),
   /** Hex without "#" ("008127"); the scoreboard only, standings and leaders have none. */
   color: z.string().optional(),
+  /** False for a draw placeholder ("Group C Winner", "TBD"), which also has an empty logo. */
+  isActive: z.boolean().optional(),
 });
 
 export type EspnTeam = z.infer<typeof espnTeamSchema>;

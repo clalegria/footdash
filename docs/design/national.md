@@ -25,7 +25,10 @@ interest in `config/teams.yaml`, flags in `config/national-teams.yaml`.
 ## Phase 2
 - DECIDED (2026-12-06): **friendlies** (ESPN `fifa.friendly`, verify) get no card; only
   friendlies with a main or secondary national team are ingested, into the calendar.
-- PROPOSED: World Cup qualifiers of the other confederations (CONMEBOL, CONCACAF, CAF,
-  AFC, OFC), the U20 World Cup and the U21 Euro, as more Tier N competitions; ESPN slugs to
-  be confirmed by `pnpm probe` first.
-- OPEN: flags for the nations still without a drawing (Africa, Asia, CONCACAF).
+- DECIDED (2026-12-07): the other confederations' World Cup qualifiers, the U20 and U17
+  World Cups, the U21 and U19 Euros, the Olympics, the Asian Cup and the Gold Cup are Tier N
+  too (ESPN slugs checked that day). ESPN has no U17 Euro. A qualifier round where a team
+  meets two or more opponents is a group round, shown as a table (`groupRoundsAsTables`).
+- DECIDED (2026-12-07): confederation flags `world`, `caf`, `afc`, `concacaf`, `ofc` and
+  `olympics`; youth editions add a corner mark ("20"). Inactive rows are two lines (name,
+  then status), and a long name wraps rather than being cut.

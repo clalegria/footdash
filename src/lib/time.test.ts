@@ -23,17 +23,28 @@ describe("formatMonthYear", () => {
 });
 
 describe("formatMatchDay", () => {
+  const now = new Date("2026-11-21T12:00:00Z");
+
   it("formats a winter date Portuguese-style", () => {
-    expect(formatMatchDay("2026-11-21T20:00:00Z")).toBe("Sáb 21 Nov");
+    expect(formatMatchDay("2026-11-21T20:00:00Z", now)).toBe("Sáb 21 Nov");
   });
 
   it("formats the same date English-style when asked", () => {
-    expect(formatMatchDay("2026-11-21T20:00:00Z", "en")).toBe("Sat 21 Nov");
+    expect(formatMatchDay("2026-11-21T20:00:00Z", now, "en")).toBe("Sat 21 Nov");
   });
 
   it("uses Madeira's date, not UTC's, around midnight in summer", () => {
     // 23:30 UTC on a Saturday in August is 00:30 Sunday in Madeira (UTC+1).
-    expect(formatMatchDay("2026-08-22T23:30:00Z")).toBe("Dom 23 Ago");
+    expect(formatMatchDay("2026-08-22T23:30:00Z", now)).toBe("Dom 23 Ago");
+  });
+
+  it("adds the year beyond 180 days, in the past and in the future", () => {
+    // 180 days before `now` is 2026-05-25, 180 days after is 2027-05-20.
+    expect(formatMatchDay("2026-05-25T20:00:00Z", now, "en")).toBe("Mon 25 May");
+    expect(formatMatchDay("2026-05-24T20:00:00Z", now, "en")).toBe("Sun 24 May 2026");
+    expect(formatMatchDay("2027-05-20T20:00:00Z", now)).toBe("Qui 20 Mai");
+    expect(formatMatchDay("2027-05-21T20:00:00Z", now)).toBe("Sex 21 Mai 2027");
+    expect(formatMatchDay("2023-11-21T20:00:00Z", now)).toBe("Ter 21 Nov 2023");
   });
 });
 
@@ -137,8 +148,18 @@ describe("calendarDays", () => {
 
 describe("formatDayKey", () => {
   it("follows the language", () => {
-    expect(formatDayKey("2026-11-21", "pt")).toBe("Sáb 21 Nov");
-    expect(formatDayKey("2026-11-21", "en")).toBe("Sat 21 Nov");
+    const now = new Date("2026-11-21T12:00:00Z");
+    expect(formatDayKey("2026-11-21", now, "pt")).toBe("Sáb 21 Nov");
+    expect(formatDayKey("2026-11-21", now, "en")).toBe("Sat 21 Nov");
+  });
+
+  it("adds the year beyond 180 days, either way", () => {
+    const now = new Date("2026-11-21T12:00:00Z");
+    // 180 days before 2026-11-21 is 2026-05-25, 180 days after is 2027-05-20.
+    expect(formatDayKey("2026-05-25", now, "en")).toBe("Mon 25 May");
+    expect(formatDayKey("2026-05-24", now, "en")).toBe("Sun 24 May 2026");
+    expect(formatDayKey("2027-05-20", now, "pt")).toBe("Qui 20 Mai");
+    expect(formatDayKey("2027-05-21", now, "pt")).toBe("Sex 21 Mai 2027");
   });
 });
 

@@ -40,6 +40,7 @@ const OPTIONAL_MS = 1_500;
 /** The labels these steps click, as `i18n.ts` words them in PT. */
 const VIEW_MAIN = "Clubes (principal)";
 const VIEW_SECONDARY = "Clubes (secundária)";
+const VIEW_NATIONAL = "Seleções";
 const MORE_ROOM_FOR_MATCHES = "Mais espaço para os jogos";
 const FULL_TABLES = "Classificações completas";
 const EXPAND = "Expandir";
@@ -266,6 +267,25 @@ export const STEPS: readonly Step[] = [
         page.getByRole("dialog").getByRole("button", { name: SHOW_GOALS }),
       );
       await goals.click();
+      return undefined;
+    },
+  },
+  {
+    // The national teams view: full cards for those under way, two-line rows for the rest.
+    name: "national",
+    reach: async (page) => {
+      await page.keyboard.press("Escape");
+      const button = await need(
+        "national",
+        `the "${VIEW_NATIONAL}" button`,
+        page.getByRole("button", { name: VIEW_NATIONAL, exact: true }),
+      );
+      await button.click();
+      await need(
+        "national",
+        `the "${VIEW_NATIONAL}" button pressed`,
+        page.getByRole("button", { name: VIEW_NATIONAL, exact: true, pressed: true }),
+      );
       return undefined;
     },
   },

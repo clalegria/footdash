@@ -266,7 +266,8 @@ function tally(store: GoalStore, kind: "goals" | "assists"): Leader[] {
  * The competition's leaderboards counted from the store. Goals always come from the store
  * (it holds the whole season every run); an empty store, a new season with nothing played,
  * gives empty lists, as ESPN's /statistics may still hold last season's. Assists are ours only when the league has them (`assistsAvailable`) and every match in the
- * store is "full"; until the backfill has caught up, ESPN's assists stay.
+ * store is "full"; until the backfill has caught up, ESPN's assists stay. A full store with no
+ * assist at all (ESPN's youth summaries have none) keeps ESPN's assists too.
  */
 export function countLeaders(
   store: GoalStore,
@@ -277,9 +278,11 @@ export function countLeaders(
   const stored = Object.values(store.matches);
   if (stored.length === 0) return { competitionId, goals: [], assists: [] };
   const complete = stored.every((match) => match.detail === "full");
+  const ownAssists = tally(store, "assists");
+  const useOwn = assistsAvailable && complete && ownAssists.length > 0;
   return {
     competitionId,
     goals: tally(store, "goals"),
-    assists: assistsAvailable && complete ? tally(store, "assists") : espnLeaders.assists,
+    assists: useOwn ? ownAssists : espnLeaders.assists,
   };
 }

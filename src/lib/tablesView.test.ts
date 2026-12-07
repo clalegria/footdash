@@ -211,14 +211,14 @@ describe("lineColumnCount", () => {
     expect(lineColumnCount(1, 16)).toBe(1);
     expect(lineColumnCount(16, 16)).toBe(1);
     expect(lineColumnCount(17, 16)).toBe(2);
-    expect(lineColumnCount(7, LINES_PER_COLUMN_COMPACT)).toBe(2);
-    expect(lineColumnCount(7, LINES_PER_COLUMN)).toBe(1);
+    expect(lineColumnCount(LINES_PER_COLUMN_COMPACT + 1, LINES_PER_COLUMN_COMPACT)).toBe(2);
+    expect(lineColumnCount(LINES_PER_COLUMN, LINES_PER_COLUMN)).toBe(1);
   });
 
   it("deals into balanced columns with stackMinis", () => {
     const lines = Array.from({ length: 7 }, (_, i) => competition(`l${i}`, "N", "national"));
     const stacks = stackMinis(lines, lineColumnCount(lines.length, LINES_PER_COLUMN_COMPACT));
-    expect(stacks.map((s) => s.length)).toEqual([4, 3]);
+    expect(stacks.map((s) => s.length)).toEqual([3, 2, 2]);
   });
 });
 

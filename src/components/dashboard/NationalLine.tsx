@@ -17,8 +17,8 @@ type Props = {
 };
 
 /**
- * An inactive national competition as one line: flag, name and its status (next match's
- * month, last winner or season). It opens the same popup as a card's expand button.
+ * An inactive national competition as two lines: flag and name, then its status (next
+ * match's month, last winner or season). It opens the same popup as a card's expand button.
  */
 export function NationalLine({ competition, rows, phases, teams, expand }: Props) {
   const { lang, t } = useLang();
@@ -41,14 +41,21 @@ export function NationalLine({ competition, rows, phases, teams, expand }: Props
         title={competitionName(competition, lang)}
         onClick={() => setOpen(true)}
       >
-        <span className="nat-flag">
-          {hasFlag(competition.flag) ? (
-            <Flag code={competition.flag} title={competitionName(competition, lang)} />
-          ) : (
-            competition.code
-          )}
+        <span className="nat-top">
+          <span className="nat-flag">
+            {hasFlag(competition.flag) ? (
+              <span className="flag-box">
+                <Flag code={competition.flag} title={competitionName(competition, lang)} />
+                {competition.flagMark === undefined ? null : (
+                  <span className="flag-mark">{competition.flagMark}</span>
+                )}
+              </span>
+            ) : (
+              competition.code
+            )}
+          </span>
+          <span className="nat-name">{competitionName(competition, lang)}</span>
         </span>
-        <span className="nat-name">{competitionName(competition, lang)}</span>
         <span className="nat-status">{text}</span>
       </button>
       <ExpandDialog

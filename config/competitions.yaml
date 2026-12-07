@@ -23,7 +23,8 @@ national_refetch_days: 7
 #              code (pt, gb-eng, es...), or eu for a European competition, which
 #              also gets its own header colour (eu-ucl, eu-uel, eu-uecl are the
 #              three UEFA club cups, each a different colour), or conmebol for
-#              a South American competition; omitted means
+#              a South American competition; for the other confederations:
+#              world (FIFA), caf, afc, concacaf, ofc, olympics; omitted means
 #              the code is shown
 #   view:      main | secondary | national, the tables view it starts in;
 #              omitted = main for Tier A, secondary for Tier B, national for Tier N
@@ -422,6 +423,7 @@ competitions:
     name: FIFA World Cup
     name_pt: Campeonato do Mundo
     code: WC
+    flag: world
     tier: N
     type: tournament
     providers: { footballData: WC, espn: fifa.world } # espn slug: verify
@@ -463,6 +465,7 @@ competitions:
   - id: copa-america
     name: Copa América
     code: CA
+    flag: conmebol
     tier: N
     type: tournament
     providers: { apiFootball: null, espn: conmebol.america }
@@ -471,7 +474,110 @@ competitions:
     name: Africa Cup of Nations
     name_pt: Taça das Nações Africanas
     code: AFCON
+    flag: caf
     tier: N
     type: tournament
     providers: { apiFootball: null, espn: caf.nations }
     apiFootballSearch: { name: "Africa Cup of Nations", country: World } # verify
+
+  # Added 2026-12-07; ESPN slugs checked against its scoreboard that day.
+  - id: asian-cup
+    name: AFC Asian Cup
+    name_pt: Taça da Ásia
+    code: ASC
+    flag: afc
+    tier: N
+    type: tournament
+    providers: { espn: afc.asian.cup }
+  - id: gold-cup
+    name: CONCACAF Gold Cup
+    name_pt: Gold Cup da CONCACAF
+    code: GC
+    flag: concacaf
+    tier: N
+    type: tournament
+    providers: { espn: concacaf.gold }
+  - id: wc-qualifiers-conmebol
+    name: World Cup qualifiers (CONMEBOL)
+    name_pt: Qualificação Mundial (CONMEBOL)
+    code: WQSA
+    flag: conmebol
+    tier: N
+    type: tournament
+    providers: { espn: fifa.worldq.conmebol }
+  - id: wc-qualifiers-caf
+    name: World Cup qualifiers (CAF)
+    name_pt: Qualificação Mundial (CAF)
+    code: WQAF
+    flag: caf
+    tier: N
+    type: tournament
+    providers: { espn: fifa.worldq.caf }
+  - id: wc-qualifiers-afc
+    name: World Cup qualifiers (AFC)
+    name_pt: Qualificação Mundial (AFC)
+    code: WQAS
+    flag: afc
+    tier: N
+    type: tournament
+    providers: { espn: fifa.worldq.afc }
+  - id: wc-qualifiers-concacaf
+    name: World Cup qualifiers (CONCACAF)
+    name_pt: Qualificação Mundial (CONCACAF)
+    code: WQNA
+    flag: concacaf
+    tier: N
+    type: tournament
+    providers: { espn: fifa.worldq.concacaf }
+  - id: wc-qualifiers-ofc
+    name: World Cup qualifiers (OFC)
+    name_pt: Qualificação Mundial (OFC)
+    code: WQOC
+    flag: ofc
+    tier: N
+    type: tournament
+    providers: { espn: fifa.worldq.ofc }
+  - id: olympics
+    name: Olympic football tournament
+    name_pt: Jogos Olímpicos (futebol)
+    code: OLY
+    flag: olympics
+    tier: N
+    type: tournament
+    providers: { espn: fifa.olympics }
+  - id: u21-euros
+    name: UEFA European Under-21 Championship
+    name_pt: Campeonato da Europa Sub-21
+    code: U21
+    flag: eu
+    flag_mark: "21"
+    tier: N
+    type: tournament
+    providers: { espn: uefa.euro_u21 }
+  - id: u20-world-cup
+    name: FIFA U-20 World Cup
+    name_pt: Campeonato do Mundo Sub-20
+    code: U20
+    flag: world
+    flag_mark: "20"
+    tier: N
+    type: tournament
+    providers: { espn: fifa.world.u20 }
+  - id: u19-euros
+    name: UEFA European Under-19 Championship
+    name_pt: Campeonato da Europa Sub-19
+    code: U19
+    flag: eu
+    flag_mark: "19"
+    tier: N
+    type: tournament
+    providers: { espn: uefa.euro.u19 }
+  - id: u17-world-cup
+    name: FIFA U-17 World Cup
+    name_pt: Campeonato do Mundo Sub-17
+    code: U17
+    flag: world
+    flag_mark: "17"
+    tier: N
+    type: tournament
+    providers: { espn: fifa.world.u17 }

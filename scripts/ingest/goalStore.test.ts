@@ -390,6 +390,17 @@ const espn: CompetitionLeaders = {
 };
 
 describe("countLeaders", () => {
+  it("keeps ESPN's assists when every summary is in but none has an assist", () => {
+    const leaders = countLeaders(
+      storeOf([{ id: "m1", kickoffUtc: "2026-11-01T15:00:00Z", goals: [stored("Zed", "a")] }]),
+      "x",
+      espn,
+      true,
+    );
+    expect(leaders.assists).toEqual(espn.assists);
+    expect(leaders.goals.map((l) => l.playerName)).toEqual(["Zed"]);
+  });
+
   it("counts goals and assists, most first, then by name", () => {
     const leaders = countLeaders(
       storeOf([
@@ -446,7 +457,7 @@ describe("countLeaders", () => {
           kickoffUtc: "2026-11-01T15:00:00Z",
           goals: [
             stored("Defender", "a", { ownGoal: true, assistName: "Nobody" }),
-            stored("Striker", "a"),
+            stored("Striker", "a", { assistName: "Winger", assistId: "espn-Winger" }),
           ],
         },
       ]),
@@ -455,7 +466,7 @@ describe("countLeaders", () => {
       true,
     );
     expect(leaders.goals.map((l) => l.playerName)).toEqual(["Striker"]);
-    expect(leaders.assists).toEqual([]);
+    expect(leaders.assists.map((l) => l.playerName)).toEqual(["Winger"]);
   });
 
   it("groups by id, and takes the latest name and team in kickoff order", () => {

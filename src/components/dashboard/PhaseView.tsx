@@ -1,3 +1,4 @@
+import { pickedProps } from "../../lib/clubColour.js";
 import { liveMinuteLabel, withClockStatus } from "../../lib/dashboard.js";
 import { tiesOf } from "../../lib/phases.js";
 import { formatKickoffTime, formatMatchDay } from "../../lib/time.js";
@@ -41,13 +42,21 @@ export function PhaseView({ phase, teams, showClubFlags, selectedTeamId, onSelec
         </span>
       );
     }
-    const classes = ["team-pick", teamId === winnerId ? "win" : "", selected ? "sel" : ""]
+    // A picked team with a colour fills with it; without one it keeps the green fill.
+    const picked = selected ? pickedProps(team?.colour) : undefined;
+    const classes = [
+      "team-pick",
+      teamId === winnerId ? "win" : "",
+      selected ? "sel" : "",
+      picked?.className ?? "",
+    ]
       .filter((c) => c !== "")
       .join(" ");
     return (
       <button
         type="button"
         className={classes}
+        style={picked?.style}
         title={name}
         aria-pressed={selected}
         aria-label={selected ? t.clearTeamFilter : t.showTeamMatches(name)}
@@ -98,7 +107,7 @@ export function PhaseView({ phase, teams, showClubFlags, selectedTeamId, onSelec
               return (
                 <div className={live ? "tie-leg live" : "tie-leg"} key={match.id}>
                   <span className="tie-day">
-                    {formatMatchDay(match.kickoffUtc, lang)}
+                    {formatMatchDay(match.kickoffUtc, now, lang)}
                     {live ? (
                       <>
                         <span className="live-dot" title={t.liveNow} aria-hidden="true" />

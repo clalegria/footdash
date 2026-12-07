@@ -75,6 +75,7 @@ export function MatchesTab({ matches, lookups, now, goalsOpen: initialGoalsOpen 
             key={bucket.key}
             bucket={bucket}
             nowTime={nowTime}
+            now={now}
             lookups={lookups}
             goalsOpen={goalsOpen}
             flippedGoals={flipped}

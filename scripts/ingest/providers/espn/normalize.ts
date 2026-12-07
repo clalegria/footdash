@@ -418,7 +418,12 @@ function buildPhases(
     const slug = slugs.get(match.id);
     const id = slug === undefined ? undefined : roundIdOf(slug);
     let target: Phase | undefined = windows.find((w) => w.phase.round === id)?.phase;
-    const tableName = id === undefined ? undefined : tableNames.get(id);
+    // A group slug the calendar spells differently ("group-stage" for "Group") is still the
+    // table phase, never the knockout window its date falls in.
+    const tableName =
+      id === undefined
+        ? undefined
+        : (tableNames.get(id) ?? (TABLE_PHASE.test(id) ? [...tableNames.values()][0] : undefined));
     if (target === undefined && tableName !== undefined) {
       rounded.push(withRound(match, tableName));
       continue;
@@ -493,6 +498,9 @@ export function normalizeScoreboard(
   const teams: Team[] = [];
   const slugs = new Map<string, string>();
   for (const event of parsed.data.events) {
+    // A knockout match between two draw placeholders ("Group C Winner" v "3rd Place Group A")
+    // says nothing yet: it is left out until ESPN names a team.
+    if (isPlaceholderMatch(event)) continue;
     const result = normalizeEvent(event, competitionId, resolver);
     if (!result.ok) return { ok: false, error: `scoreboard: ${result.error}` };
     matches.push(result.data.match);
@@ -524,6 +532,17 @@ export function normalizeScoreboard(
       teams: uniqueTeams(teams),
     },
   };
+}
+
+/** A draw placeholder team: ESPN marks it inactive and gives it no logo. */
+function isPlaceholderTeam(team: EspnTeam): boolean {
+  return team.isActive === false && (team.logo ?? "") === "";
+}
+
+/** True when both sides of the event are draw placeholders. */
+function isPlaceholderMatch(event: EspnEvent): boolean {
+  const competitors = event.competitions[0]?.competitors ?? [];
+  return competitors.length > 0 && competitors.every((c) => isPlaceholderTeam(c.team));
 }
 
 /**
@@ -567,6 +586,46 @@ export function mergePhases(perMonth: Phase[][]): Phase[] {
       const matches = [...unique.values()].sort((a, b) => a.kickoffUtc.localeCompare(b.kickoffUtc));
       return { ...phase, matches };
     });
+}
+
+/**
+ * ESPN calls some qualifier group rounds "Third Round" or, with no calendar, "Final", so they
+ * come out as knockout phases. In a knockout phase each team meets one opponent; a phase
+ * where a team meets two or more is a group round, and becomes a table phase (its matches
+ * stay on the match list, as for any table phase). One named "Final" becomes "League Phase".
+ */
+export function groupRoundsAsTables(phases: Phase[]): Phase[] {
+  return phases.map((phase) => {
+    if (phase.kind !== "ties") return phase;
+    const opponents = new Map<string, Set<string>>();
+    for (const match of phase.matches) {
+      const pairs: [string, string][] = [
+        [match.home.id, match.away.id],
+        [match.away.id, match.home.id],
+      ];
+      for (const [team, opponent] of pairs) {
+        const seen = opponents.get(team) ?? new Set<string>();
+        seen.add(opponent);
+        opponents.set(team, seen);
+      }
+    }
+    const isGroupRound = [...opponents.values()].some((seen) => seen.size >= 2);
+    if (!isGroupRound) return phase;
+    const name = phase.round === "final" ? "League Phase" : phase.name;
+    return {
+      competitionId: phase.competitionId,
+      order: phase.order,
+      name,
+      kind: "table",
+      matches: [],
+    };
+  });
+}
+
+/** "2026 FIFA World Cup¤ CAF Qualifying - Group A" → "Group A"; other names unchanged. */
+export function shortGroupName(name: string): string {
+  const group = /\bGroup\s+\S+$/.exec(name);
+  return group === null ? name : group[0];
 }
 
 /**
@@ -684,7 +743,7 @@ export function normalizeStandings(
         points,
         form: [],
       };
-      if (hasGroups) row.group = child.name;
+      if (hasGroups) row.group = shortGroupName(child.name);
       rows.push(row);
     }
   }

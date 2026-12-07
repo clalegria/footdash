@@ -632,6 +632,76 @@ function shapes(code: string): ReactNode | undefined {
           {conmebolDots()}
         </>
       );
+    case "world":
+      return (
+        <>
+          <rect width="24" height="16" fill="#0b3d91" />
+          <g fill="none" stroke="#ffffff" strokeWidth="0.9">
+            <circle cx="12" cy="8" r="5.5" />
+            <ellipse cx="12" cy="8" rx="2.4" ry="5.5" />
+            <path d="M6.5 8H17.5" />
+          </g>
+        </>
+      );
+    case "caf":
+      return (
+        <>
+          <rect width="24" height="16" fill="#fcd116" />
+          <path
+            d="M7.5 3L12 2L15 3L17.5 5.5L19.5 7L17 9L15.5 9.5L15 12L13.5 14.5L11.5 14.5L10.5 11.5L10 8.5L7 7.5L5.5 5.5Z"
+            fill="#009a44"
+          />
+        </>
+      );
+    case "afc":
+      return (
+        <>
+          <rect width="24" height="16" fill="#00529b" />
+          <path d="M7 11.5A5 5 0 0 1 17 11.5Z" fill="#f2b705" />
+          <path
+            d="M12 4V2.2M6.5 6L5.2 4.8M17.5 6L18.8 4.8M4 11.5H20"
+            fill="none"
+            stroke="#f2b705"
+            strokeWidth="1"
+          />
+        </>
+      );
+    case "concacaf":
+      return (
+        <>
+          <rect width="24" height="16" fill="#000000" />
+          <path
+            d="M15.2 4.8A4.5 4.5 0 1 0 15.2 11.2"
+            fill="none"
+            stroke="#ffffff"
+            strokeWidth="2.4"
+          />
+        </>
+      );
+    case "ofc":
+      return (
+        <>
+          <rect width="24" height="16" fill="#0077c8" />
+          <polygon points={starPoints(12, 3.5, 2)} fill="#ffffff" />
+          <polygon points={starPoints(12, 12.5, 2)} fill="#ffffff" />
+          <polygon points={starPoints(7.5, 8, 1.8)} fill="#ffffff" />
+          <polygon points={starPoints(16.5, 8, 1.8)} fill="#ffffff" />
+          <polygon points={starPoints(14.5, 10.5, 1)} fill="#ffffff" />
+        </>
+      );
+    case "olympics":
+      return (
+        <>
+          <rect width="24" height="16" fill="#ffffff" />
+          <g fill="none" strokeWidth="0.9">
+            <circle cx="6.5" cy="6" r="2.4" stroke="#0085c7" />
+            <circle cx="12" cy="6" r="2.4" stroke="#000000" />
+            <circle cx="17.5" cy="6" r="2.4" stroke="#df0024" />
+            <circle cx="9.25" cy="9.6" r="2.4" stroke="#f4c300" />
+            <circle cx="14.75" cy="9.6" r="2.4" stroke="#009f3d" />
+          </g>
+        </>
+      );
     case "ar":
       return (
         <>

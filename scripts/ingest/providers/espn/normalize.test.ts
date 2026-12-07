@@ -6,6 +6,7 @@ import { loadEspnFixture } from "../../testFixtures.js";
 import {
   asQualifyingPhases,
   formatMinute,
+  groupRoundsAsTables,
   joinQualifyingPhases,
   LEADERS_TOP_N,
   mapStatus,
@@ -17,6 +18,7 @@ import {
   redCardsFromDetails,
   roundIdOf,
   seasonLabel,
+  shortGroupName,
   toUtcIso,
 } from "./normalize.js";
 import type { EspnDetail } from "./schemas.js";
@@ -1066,5 +1068,92 @@ describe("calendarEntryEndsUtc and the Nations League's March phases", () => {
   it("maps the event slugs to round ids", () => {
     expect(roundIdOf("quarterfinals")).toBe("quarter-final");
     expect(roundIdOf("promotionrelegation-playoffs")).toBe("promotion-relegation-playoffs");
+  });
+});
+
+describe("groupRoundsAsTables", () => {
+  // A ties phase holding one match for each pair of team ids.
+  function phaseOf(round: string, pairs: [string, string][]): Phase {
+    const [sample] = libertadoresBoard("202610").matches;
+    if (sample === undefined) throw new Error("fixture too small");
+    const matches = pairs.map(([home, away], i) => ({
+      ...sample,
+      id: `m${i}`,
+      home: { ...sample.home, id: home },
+      away: { ...sample.away, id: away },
+    }));
+    return { competitionId: "x", order: 1, name: "Third Round", kind: "ties", round, matches };
+  }
+
+  it("keeps a knockout round, where each team meets one opponent over two legs", () => {
+    const phase = phaseOf("playoff", [
+      ["a", "b"],
+      ["b", "a"],
+      ["c", "d"],
+    ]);
+    expect(groupRoundsAsTables([phase])).toEqual([phase]);
+  });
+
+  it("turns a round where a team meets two opponents into a table phase", () => {
+    const phase = phaseOf("third-round", [
+      ["a", "b"],
+      ["a", "c"],
+    ]);
+    expect(groupRoundsAsTables([phase])).toEqual([
+      { competitionId: "x", order: 1, name: "Third Round", kind: "table", matches: [] },
+    ]);
+  });
+
+  it("names a group round ESPN calls Final the league phase", () => {
+    const phase = phaseOf("final", [
+      ["a", "b"],
+      ["c", "a"],
+    ]);
+    expect(groupRoundsAsTables([phase])[0]?.name).toBe("League Phase");
+  });
+});
+
+describe("shortGroupName", () => {
+  it("keeps only the group from ESPN's long names", () => {
+    expect(shortGroupName("2026 FIFA World Cup¤ CAF Qualifying - Group A")).toBe("Group A");
+    expect(shortGroupName("Group B")).toBe("Group B");
+    expect(shortGroupName("Eastern Conference")).toBe("Eastern Conference");
+  });
+});
+
+describe("a group match the calendar spells differently", () => {
+  it("goes to the table phase, not the knockout window its date falls in", () => {
+    // ESPN's CAF qualifiers tag group matches "group-stage" while the calendar says "Group".
+    const json = structuredClone(loadEspnFixture("lib-scoreboard-202610")) as {
+      events: { season?: { slug: string } }[];
+    };
+    const [first] = json.events;
+    if (first === undefined) throw new Error("fixture has no events");
+    first.season = { slug: "group-stage" };
+    const result = normalizeScoreboard(json, "libertadores", newResolver());
+    if (!result.ok) throw new Error(result.error);
+    const [match] = result.data.matches;
+    expect(match?.round).toBe("Group");
+    const inTies = result.data.phases.flatMap((p) => p.matches).some((m) => m.id === match?.id);
+    expect(inTies).toBe(false);
+  });
+});
+
+describe("draw placeholders", () => {
+  it("leaves out a match between two placeholder teams, and keeps the rest", () => {
+    type Competitor = { team: { isActive?: boolean; logo?: string } };
+    const json = structuredClone(loadEspnFixture("lib-scoreboard-202610")) as {
+      events: { id: string; competitions: { competitors: Competitor[] }[] }[];
+    };
+    const [first] = json.events;
+    if (first === undefined) throw new Error("fixture has no events");
+    for (const competitor of first.competitions[0]?.competitors ?? []) {
+      competitor.team.isActive = false;
+      competitor.team.logo = "";
+    }
+    const result = normalizeScoreboard(json, "libertadores", newResolver());
+    if (!result.ok) throw new Error(result.error);
+    expect(result.data.matches.map((m) => m.id)).not.toContain(`espn-${first.id}`);
+    expect(result.data.matches).toHaveLength(json.events.length - 1);
   });
 });

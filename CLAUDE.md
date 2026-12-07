@@ -20,7 +20,7 @@ competitions, at `footdash.clalegria.dev`. One user: Cláudio (`clalegria`).
 pnpm pull-data     # the live snapshot into public/data/dashboard.json (gitignored)
 pnpm dev           # Vite dev server on whatever is in public/data
 pnpm probe         # provider coverage check → docs/probe/latest.md
-pnpm tunnel        # the dev server on a public trycloudflare.com address (needs cloudflared)
+pnpm tunnel        # a production build on a public trycloudflare.com address (needs cloudflared; restart after a change)
 pnpm test          # Vitest, never the network
 pnpm test:changed  # only the tests that import an uncommitted change
 pnpm typecheck     # tsc for the app and for scripts/

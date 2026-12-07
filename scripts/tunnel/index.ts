@@ -1,9 +1,11 @@
 /**
- * Puts the Vite dev server on a public https address, so the dashboard can be opened from any
+ * Puts a production build of the dashboard on a public https address, so the dashboard can be opened from any
  * device: a Cloudflare quick tunnel, which needs no account.
  *
- * This is a dev tool, not a provider. The dev server is this checkout's own, so the tunnel shows
- * exactly what is on disk here, committed or not. `cloudflared` connects outward to Cloudflare and
+ * This is a dev tool, not a provider. It builds this checkout (as `pnpm build`) and serves it with
+ * `vite preview`, so the tunnel shows what is on disk here, committed or not; restart it after a
+ * change. Not the dev server: that serves each module and each flag SVG as its own request, and the
+ * quick tunnel answers such a burst with 429, leaving a blank page. `cloudflared` connects outward to Cloudflare and
  * prints a random `*.trycloudflare.com` address that forwards to it. That link bypasses
  * Cloudflare Access: anyone holding it sees the dashboard until this stops.
  */
@@ -12,7 +14,7 @@ import { type ChildProcess, spawn, spawnSync } from "node:child_process";
 import { once } from "node:events";
 import { existsSync } from "node:fs";
 import { join, resolve } from "node:path";
-import { createServer } from "vite";
+import { build, preview } from "vite";
 
 const ROOT = resolve(import.meta.dirname, "../..");
 
@@ -47,12 +49,12 @@ async function main(): Promise<void> {
     return;
   }
 
-  // Vite's own API; it picks up vite.config.ts. No strictPort: a busy 5173 moves to the next port.
-  const server = await createServer({ root: ROOT });
-  await server.listen();
+  // Vite's own API; it picks up vite.config.ts. No strictPort: a busy port moves to the next one.
+  await build({ root: ROOT, logLevel: "warn" });
+  const server = await preview({ root: ROOT });
   const localUrl = server.resolvedUrls?.local[0];
   if (localUrl === undefined) {
-    console.error("The Vite dev server did not report a local address.");
+    console.error("The Vite preview server did not report a local address.");
     process.exitCode = 1;
     await server.close();
     return;

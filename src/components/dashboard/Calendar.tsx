@@ -432,7 +432,7 @@ export function DayColumn({
       <div className="day-head">
         {before}
         <span className="day-name">
-          {formatDayKey(bucket.key, lang)}
+          {formatDayKey(bucket.key, now ?? new Date(), lang)}
           {bucket.isToday ? <span className="rel">{` · ${t.today}`}</span> : null}
         </span>
         {center}

@@ -22,6 +22,7 @@ import { type TeamResolver, uniqueTeams } from "../../teamIdentity.js";
 import type { Parsed, ProviderCompetition } from "../../types.js";
 import {
   asQualifyingPhases,
+  groupRoundsAsTables,
   joinQualifyingPhases,
   mergePhases,
   normalizeLeaders,
@@ -148,6 +149,8 @@ export async function fetchEspnCompetition(
   }
 
   let phases = mergePhases(boards.map((board) => board.phases));
+  // Only national competitions: their qualifier group rounds can look like knockout rounds.
+  if (config.tier === "N") phases = groupRoundsAsTables(phases);
 
   // UEFA qualifying joins as the first phases, when it is the same edition as the main board.
   const qualifyingSlug = config.providers.espn_qualifying;
@@ -193,7 +196,17 @@ export async function fetchEspnCompetition(
   if (!standingsResponse.ok) {
     return { ok: false, error: `standings: ${standingsResponse.error}` };
   }
-  const standings = normalizeStandings(standingsResponse.data, config.id, resolver);
+  let standings = normalizeStandings(standingsResponse.data, config.id, resolver);
+  // Some national competitions (OFC qualifiers) answer with no `children` at all: no tables,
+  // not a failure. Any other bad answer still fails, keeping the last good tables.
+  const noTables =
+    typeof standingsResponse.data === "object" &&
+    standingsResponse.data !== null &&
+    !("children" in standingsResponse.data);
+  if (!standings.ok && config.tier === "N" && noTables) {
+    console.warn(`${config.id}: no ESPN standings (${standings.error})`);
+    standings = { ok: true, data: { rows: [], teams: [] } };
+  }
   if (!standings.ok) return standings;
 
   const statisticsResponse = await getJson(`${SITE}/${slug}/statistics`);
