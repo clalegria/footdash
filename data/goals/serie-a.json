@@ -3998,6 +3998,42 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401875107": {
+      "kickoffUtc": "2026-12-07T19:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-272745",
+          "scorerName": "Michel Adopo",
+          "assistId": "espn-290545",
+          "assistName": "Daniel Maldini",
+          "teamId": "cagliari",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-312757",
+          "scorerName": "Mateo Pellegrino",
+          "assistId": "espn-367861",
+          "assistName": "Álex Jiménez",
+          "teamId": "fiorentina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-312757",
+          "scorerName": "Mateo Pellegrino",
+          "teamId": "fiorentina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-386989",
+          "scorerName": "Christ Inao Oulaï",
+          "assistId": "espn-289511",
+          "assistName": "Beto",
+          "teamId": "fiorentina",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

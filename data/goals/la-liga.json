@@ -4207,6 +4207,66 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401882778": {
+      "kickoffUtc": "2026-12-07T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-259513",
+          "scorerName": "Rubén Vargas",
+          "assistId": "espn-323033",
+          "assistName": "Lucas Stassin",
+          "teamId": "sevilla",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-334163",
+          "scorerName": "Enrique Salas",
+          "teamId": "malaga",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-222037",
+          "scorerName": "Gabriel Suazo",
+          "assistId": "espn-279738",
+          "assistName": "Juan Iglesias",
+          "teamId": "sevilla",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-277307",
+          "scorerName": "Youssouf Fofana",
+          "assistId": "espn-288900",
+          "assistName": "Felix Correia",
+          "teamId": "sevilla",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259513",
+          "scorerName": "Rubén Vargas",
+          "assistId": "espn-254270",
+          "assistName": "Chidera Ejuke",
+          "teamId": "sevilla",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-347359",
+          "scorerName": "Peque",
+          "assistId": "espn-254270",
+          "assistName": "Chidera Ejuke",
+          "teamId": "sevilla",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-365821",
+          "scorerName": "Isaac Romero",
+          "assistId": "espn-334163",
+          "assistName": "Enrique Salas",
+          "teamId": "sevilla",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

@@ -2941,6 +2941,56 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401885384": {
+      "kickoffUtc": "2026-12-07T20:15:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-260804",
+          "scorerName": "André Vidigal",
+          "teamId": "alverca",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-329667",
+          "scorerName": "Dawda Camara",
+          "assistId": "espn-380857",
+          "assistName": "Isaac James",
+          "teamId": "alverca",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-314864",
+          "scorerName": "Lucas Figueiredo",
+          "teamId": "alverca",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-420165",
+          "scorerName": "Tiago Andrade",
+          "assistId": "espn-306836",
+          "assistName": "Alexandre Parsemain",
+          "teamId": "moreirense",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-366820",
+          "scorerName": "Leonardo Vonic",
+          "assistId": "espn-420165",
+          "assistName": "Tiago Andrade",
+          "teamId": "moreirense",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-318087",
+          "scorerName": "Matheus França",
+          "assistId": "espn-120708",
+          "assistName": "Sergi Gómez",
+          "teamId": "alverca",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

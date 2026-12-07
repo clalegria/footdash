@@ -2488,6 +2488,30 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401878317": {
+      "kickoffUtc": "2026-12-07T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-392280",
+          "scorerName": "Ryan Naderi",
+          "teamId": "rangers",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-392280",
+          "scorerName": "Ryan Naderi",
+          "teamId": "rangers",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-418350",
+          "scorerName": "Owen Elding",
+          "teamId": "hibernian",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
