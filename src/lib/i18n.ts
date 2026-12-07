@@ -89,6 +89,8 @@ export type Dictionary = {
   phaseName: Record<string, string>;
   prevPhase: string;
   nextPhase: string;
+  /** Under a table phase that has not started: its first match's day. */
+  phaseStarts: (day: string) => string;
   aggregate: string;
   pensShort: string;
   /** A standings group as the provider names it ("Group A"), shown as "Grupo A" in PT. */
@@ -348,6 +350,7 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
       "U-20 World Cup Playoff": "Play-off do Mundial Sub-20",
     },
     prevPhase: "Fase anterior",
+    phaseStarts: (day) => `Os jogos começam a ${day}`,
     nextPhase: "Fase seguinte",
     aggregate: "Agregado",
     pensShort: "g.p.",
@@ -755,6 +758,7 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
       "U-20 World Cup Playoff": "U20 World Cup play-off",
     },
     prevPhase: "Previous phase",
+    phaseStarts: (day) => `Matches start ${day}`,
     nextPhase: "Next phase",
     aggregate: "Aggregate",
     pensShort: "pens",

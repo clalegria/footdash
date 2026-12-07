@@ -1156,4 +1156,13 @@ describe("draw placeholders", () => {
     expect(result.data.matches.map((m) => m.id)).not.toContain(`espn-${first.id}`);
     expect(result.data.matches).toHaveLength(json.events.length - 1);
   });
+
+  it("leaves out a TBD Home v TBD Away match, which ESPN keeps active", () => {
+    const json = loadEspnFixture("u21-scoreboard-202706-tbd") as { events: { name: string }[] };
+    const real = json.events.filter((event) => !event.name.includes("TBD"));
+    const result = normalizeScoreboard(json, "u21-euros", newResolver(), "tournament");
+    if (!result.ok) throw new Error(result.error);
+    expect(result.data.matches).toHaveLength(real.length);
+    expect(result.data.phases.flatMap((phase) => phase.matches)).toHaveLength(0);
+  });
 });

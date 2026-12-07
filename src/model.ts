@@ -239,6 +239,8 @@ export type Phase = {
   kind: "table" | "ties";
   /** The knockout round this phase is (one of the competition's `rounds`); absent for a table phase. */
   round?: RoundId;
+  /** A table phase only: the kickoff of its earliest match, UTC ISO; absent when unknown or for a knockout phase. */
+  firstKickoffUtc?: string;
   /** The phase's matches, oldest first; always empty for a table phase. */
   matches: Match[];
 };

@@ -2074,6 +2074,12 @@ button {
   overflow: hidden;
   text-overflow: ellipsis;
 }
+.phase-starts {
+  padding: 3px 6px;
+  color: var(--color-subtle);
+  font-size: 10px;
+  text-align: center;
+}
 .tbl tbody tr.grp td {
   height: 15px;
   background: var(--color-card-header);

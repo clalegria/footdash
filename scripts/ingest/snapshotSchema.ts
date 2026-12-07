@@ -83,6 +83,7 @@ const phaseSchema = z.preprocess(
     name: z.string(),
     kind: z.enum(["table", "ties"]),
     round: z.string().optional(),
+    firstKickoffUtc: z.string().optional(),
     matches: z.array(matchSchema),
   }),
 );

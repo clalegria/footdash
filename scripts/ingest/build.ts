@@ -146,22 +146,43 @@ export function defaultViewOf(config: CompetitionConfig, host?: CompetitionConfi
  * The phases worth keeping, built from every match fetched (not the week window): a
  * knockout phase with at least one match, a table phase when the competition has a table.
  * In a new season with nothing played yet (no knockout match, no game in the table) the
- * previous phases stay, so the last final is shown until the new edition starts.
+ * previous phases stay, so the last final is shown until the new edition starts. Within the
+ * same edition the fetch wins: its placeholder ties are gone once the provider drops them.
  */
 function keepPhases(
   fetched: Phase[],
   standings: StandingRow[],
   previousPhases: Phase[],
+  newEdition: boolean,
 ): { phases: Phase[]; usedPrevious: boolean } {
   const hasTies = fetched.some((phase) => phase.kind === "ties" && phase.matches.length > 0);
   const hasPlayed = standings.some((row) => row.played > 0);
-  if (fetched.length > 0 && !hasTies && !hasPlayed && previousPhases.length > 0) {
+  if (newEdition && fetched.length > 0 && !hasTies && !hasPlayed && previousPhases.length > 0) {
     return { phases: previousPhases, usedPrevious: true };
   }
   const phases = fetched.filter((phase) =>
     phase.kind === "ties" ? phase.matches.length > 0 : standings.length > 0,
   );
   return { phases, usedPrevious: false };
+}
+
+/**
+ * Each table phase with the kickoff of its earliest match (a match's round is its table
+ * phase's name), so the UI can say when a stage that has not started begins. A knockout
+ * phase, or a table phase with no matching match, comes back unchanged.
+ */
+export function withFirstKickoffs(phases: Phase[], matches: Match[]): Phase[] {
+  return phases.map((phase) => {
+    if (phase.kind !== "table") return phase;
+    let first: string | undefined;
+    for (const match of matches) {
+      if (match.round !== phase.name) continue;
+      if (first === undefined || match.kickoffUtc < first) first = match.kickoffUtc;
+    }
+    if (first === undefined) return phase;
+    const { matches: phaseMatches, ...rest } = phase;
+    return { ...rest, firstKickoffUtc: first, matches: phaseMatches };
+  });
 }
 
 /** Every knockout round of the calendar in playing order, played or not; none for a league. */
@@ -254,8 +275,14 @@ export function buildCompetitionData(
     config.tier === "C"
       ? carryOverPhases(provider.phases, previous.phases, previous.season === provider.season)
       : provider.phases;
-  const kept = keepPhases(fetchedPhases, provider.standings, previous.phases);
-  const phases = kept.phases;
+  const kept = keepPhases(
+    fetchedPhases,
+    provider.standings,
+    previous.phases,
+    previous.season !== provider.season,
+  );
+  // Kept previous phases too: a new edition not started yet keeps them, and its first kickoff is the news.
+  const phases = withFirstKickoffs(kept.phases, provider.matches);
   // The rounds stay with the phases: when the previous phases are kept, so are their rounds.
   const fetchedRounds = roundsOf(fetchedPhases);
   const rounds =

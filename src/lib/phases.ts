@@ -27,10 +27,26 @@ export function hasPhases(phases: Phase[]): boolean {
 }
 
 /**
- * The phase to show first: one under way, else the next one once all of a phase's
- * matches are done. After the final, the final stays. -1 for an empty list.
+ * The kickoff to announce under a table phase that has not started: its first match's, when
+ * that is still ahead of `now`. Undefined for a knockout phase, an unknown start or a stage
+ * already under way.
  */
-export function currentPhaseIndex(phases: Phase[]): number {
+export function upcomingStart(phase: Phase, now: Date): string | undefined {
+  if (phase.kind !== "table" || phase.firstKickoffUtc === undefined) {
+    return undefined;
+  }
+  return new Date(phase.firstKickoffUtc).getTime() > now.getTime()
+    ? phase.firstKickoffUtc
+    : undefined;
+}
+
+/**
+ * The phase to show first: one under way, else the next one once all of a phase's
+ * matches are done. After the final, the final stays. -1 for an empty list. A table phase
+ * that has not started yet is shown even when later rounds already list placeholder ties
+ * ("TBD v TBD", the U21 Euro months ahead).
+ */
+export function currentPhaseIndex(phases: Phase[], now: Date = new Date()): number {
   if (phases.length === 0) {
     return -1;
   }
@@ -45,6 +61,9 @@ export function currentPhaseIndex(phases: Phase[]): number {
         return i;
       }
     } else {
+      if (upcomingStart(phase, now) !== undefined) {
+        return i;
+      }
       const laterTies = phases.slice(i + 1).some((p) => p.kind === "ties" && p.matches.length > 0);
       if (!laterTies) {
         return i;

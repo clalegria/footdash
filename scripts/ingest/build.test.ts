@@ -13,6 +13,7 @@ import {
   needsFullHistory,
   tiebreakField,
   type Windows,
+  withFirstKickoffs,
 } from "./build.js";
 import { createTeamResolver } from "./teamIdentity.js";
 import { libertadoresFromFixtures, providerCompetitionFromFixtures } from "./testFixtures.js";
@@ -278,6 +279,18 @@ describe("buildCompetitionData phases", () => {
     expect(data.phases).toEqual(old);
   });
 
+  it("uses the fetched phases of the same edition with nothing played (its placeholder ties dropped)", () => {
+    const old = oldPhases();
+    const fresh = libertadoresFromFixtures(resolver(), "unplayed");
+    for (const phase of fresh.phases) phase.matches = [];
+    const data = buildCompetitionData(configOf("libertadores"), fresh, beforeFinal, windows, {
+      phases: old,
+      season: fresh.season,
+    });
+    expect(data.phases).not.toEqual(old);
+    expect(data.phases.every((phase) => phase.kind === "table")).toBe(true);
+  });
+
   it("uses the fetched phases once a knockout match exists, even with nothing in the table", () => {
     const old: Phase[] = [
       { competitionId: "libertadores", order: 99, name: "Old", kind: "ties", matches: [] },
@@ -528,6 +541,57 @@ describe("carryOverPhases", () => {
       season: "2025-26",
     });
     expect(next.phases.flatMap((p) => p.matches.map((m) => m.id))).toEqual(["n"]);
+  });
+});
+
+describe("withFirstKickoffs", () => {
+  const matchOf = (id: string, round: string | undefined, kickoffUtc: string): Match => ({
+    id,
+    competitionId: "asian-cup",
+    ...(round === undefined ? {} : { round }),
+    kickoffUtc,
+    status: "SCHEDULED",
+    home: { id: "a", name: "A" },
+    away: { id: "b", name: "B" },
+    importance: 0,
+    source: "espn",
+  });
+  const phaseOf = (order: number, name: string, kind: Phase["kind"]): Phase => ({
+    competitionId: "asian-cup",
+    order,
+    name,
+    kind,
+    matches: [],
+  });
+
+  it("gives a table phase its earliest match, whatever the order of the matches", () => {
+    const matches = [
+      matchOf("m2", "Group Stage", "2027-01-12T15:00:00Z"),
+      matchOf("m1", "Group Stage", "2027-01-10T15:00:00Z"),
+      matchOf("m3", "Group Stage", "2027-01-14T15:00:00Z"),
+    ];
+    const [phase] = withFirstKickoffs([phaseOf(1, "Group Stage", "table")], matches);
+    expect(phase?.firstKickoffUtc).toBe("2027-01-10T15:00:00Z");
+  });
+
+  it("ignores matches of other rounds and leaves a knockout phase unchanged", () => {
+    const table = phaseOf(1, "Group Stage", "table");
+    const ties = phaseOf(2, "Final", "ties");
+    const matches = [
+      matchOf("m1", "Group Stage", "2027-01-10T15:00:00Z"),
+      matchOf("m2", "Final", "2027-02-01T15:00:00Z"),
+    ];
+    const result = withFirstKickoffs([table, ties], matches);
+    expect(result[0]?.firstKickoffUtc).toBe("2027-01-10T15:00:00Z");
+    expect(result[1]).toBe(ties);
+    expect(result[1]?.firstKickoffUtc).toBeUndefined();
+  });
+
+  it("leaves a table phase with no matching match unchanged", () => {
+    const table = phaseOf(1, "Group Stage", "table");
+    const result = withFirstKickoffs([table], [matchOf("m1", undefined, "2027-01-10T15:00:00Z")]);
+    expect(result[0]).toBe(table);
+    expect(result[0]?.firstKickoffUtc).toBeUndefined();
   });
 });
 

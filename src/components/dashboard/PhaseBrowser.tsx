@@ -2,7 +2,8 @@ import { Fragment, useState } from "react";
 import { pickedProps, rowProps } from "../../lib/clubColour.js";
 import { pickTableLines, type TableLine } from "../../lib/dashboard.js";
 import { showsTeamFlags } from "../../lib/flags.js";
-import { currentPhaseIndex, hasPhases } from "../../lib/phases.js";
+import { currentPhaseIndex, hasPhases, upcomingStart } from "../../lib/phases.js";
+import { formatMatchDay } from "../../lib/time.js";
 import type { Competition, Phase, ResultLetter, StandingRow, Team } from "../../model.js";
 import { Flag, hasFlag } from "../Flag.js";
 import { useLang } from "../LangProvider.js";
@@ -77,15 +78,21 @@ export function PhaseBrowser({
   selectedTeamId,
   onSelectTeam,
 }: Props) {
-  const { t } = useLang();
+  const { lang, t } = useLang();
   const grouped = rows.some((r) => r.group !== undefined);
   const allLines = grouped ? groupedLines(rows) : pickTableLines(rows, competition.cutLines);
   const lines = compact && !grouped ? allLines.slice(0, COMPACT_ROWS) : allLines;
   // Cups and tournaments with a knockout browse their phases, starting at the current one.
   const withPhases = hasPhases(phases);
   const [chosenPhase, setChosenPhase] = useState<number | null>(null);
-  const phaseIndex = Math.min(chosenPhase ?? currentPhaseIndex(phases), phases.length - 1);
+  const now = new Date();
+  const phaseIndex = Math.min(chosenPhase ?? currentPhaseIndex(phases, now), phases.length - 1);
   const phase = withPhases ? phases[phaseIndex] : undefined;
+  // The line sits inside the scroll box, not between it and the bar, which the card's CSS
+  // sizes by adjacency (`.phase-bar + .tbl-scroll`).
+  // With no knockout phase yet there is no bar, but a group stage still says when it starts.
+  const tablePhase = phase ?? phases.find((p) => p.kind === "table");
+  const starts = tablePhase === undefined ? undefined : upcomingStart(tablePhase, now);
 
   return (
     <>
@@ -124,6 +131,9 @@ export function PhaseBrowser({
         />
       ) : (
         <div className="tbl-scroll">
+          {starts === undefined ? null : (
+            <div className="phase-starts">{t.phaseStarts(formatMatchDay(starts, now, lang))}</div>
+          )}
           <table className={full ? "tbl tbl-full" : "tbl"}>
             {full ? null : (
               <colgroup>

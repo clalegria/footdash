@@ -498,7 +498,8 @@ export function normalizeScoreboard(
   const teams: Team[] = [];
   const slugs = new Map<string, string>();
   for (const event of parsed.data.events) {
-    // A knockout match between two draw placeholders ("Group C Winner" v "3rd Place Group A")
+    // A knockout match between two draw placeholders ("Group C Winner" v "3rd Place Group A",
+    // "TBD Home" v "TBD Away")
     // says nothing yet: it is left out until ESPN names a team.
     if (isPlaceholderMatch(event)) continue;
     const result = normalizeEvent(event, competitionId, resolver);
@@ -534,9 +535,13 @@ export function normalizeScoreboard(
   };
 }
 
-/** A draw placeholder team: ESPN marks it inactive and gives it no logo. */
+/**
+ * A draw placeholder team, with no logo: ESPN marks it inactive ("Group C Winner"), or names
+ * it "TBD Home" / "TBD Away" and leaves it active (the U21 Euro's knockout months ahead).
+ */
 function isPlaceholderTeam(team: EspnTeam): boolean {
-  return team.isActive === false && (team.logo ?? "") === "";
+  if ((team.logo ?? "") !== "") return false;
+  return team.isActive === false || /^TBD\b/.test(team.displayName);
 }
 
 /** True when both sides of the event are draw placeholders. */

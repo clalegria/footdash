@@ -82,6 +82,9 @@ for the Taça da Liga and Supertaça only; API-Football is not used.
   Super Cup (5923), Greek Cup (5830) and ÖFB-Cup (5883), but its free key returns a season's
   *first* 15 matches, the early rounds; whether `eventsround.php` reaches the later rounds is
   untested (rate-limited). No free source found for the Turkish Cup.
+- **Draw placeholders** (checked 2026-12-07): knockout matches before the draw have two
+  placeholder teams with no logo, either inactive ("Group C Winner", Asian Cup) or active and
+  named "TBD Home" / "TBD Away" (U21 Euro); both kinds are left out.
 - **Standings stats**: `gamesPlayed wins ties losses pointsFor pointsAgainst
   pointDifferential points rank`. **Leaders**: the team is on `athlete.team` (no short name);
   50 per list; no nationality (athlete has only id, name, headshot, jersey; checked 2026-12-04).
