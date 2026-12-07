@@ -2,81 +2,117 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-07T00:17:43.229Z",
+      "lastSuccessUtc": "2026-12-07T05:42:04.209Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-07T00:17:43.229Z",
+      "lastSuccessUtc": "2026-12-07T05:42:04.209Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-07T00:17:43.229Z",
+      "lastSuccessUtc": "2026-12-07T05:42:04.209Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-07T00:17:43.229Z",
+      "lastSuccessUtc": "2026-12-07T05:42:04.209Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-07T00:17:43.229Z",
+      "lastSuccessUtc": "2026-12-07T05:42:04.209Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-07T00:17:43.229Z",
+      "lastSuccessUtc": "2026-12-07T05:42:04.209Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-07T00:17:43.229Z",
+      "lastSuccessUtc": "2026-12-07T05:42:04.209Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-07T00:17:43.229Z",
+      "lastSuccessUtc": "2026-12-07T05:42:04.209Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-07T00:17:43.229Z",
+      "lastSuccessUtc": "2026-12-07T05:42:04.209Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-07T00:17:43.229Z",
+      "lastSuccessUtc": "2026-12-07T05:42:04.209Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-07T00:17:43.229Z",
+      "lastSuccessUtc": "2026-12-07T05:42:04.209Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-07T00:17:43.229Z",
+      "lastSuccessUtc": "2026-12-07T05:42:04.209Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-07T00:17:43.229Z",
+      "lastSuccessUtc": "2026-12-07T05:42:04.209Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-07T00:17:43.229Z",
+      "lastSuccessUtc": "2026-12-07T05:42:04.209Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-07T00:17:43.229Z",
+      "lastSuccessUtc": "2026-12-07T05:42:04.209Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "bolGmKskCjs",
+      "title": "Miretti'nin 3 Golü, Trabzonspor'un 3-5-3 Sistemi (?) Fenerbahçe'nin Takım Savunması | beIN Teknik",
+      "publishedUtc": "2026-12-07T04:00:11Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "eC4eTULutzU",
+      "title": "Beşiktaş - Samsunspor | Trabzonspor - Çorum FK | Tartışmalı Pozisyonlar | Trio",
+      "publishedUtc": "2026-12-07T03:00:19Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "oRQMYNbrwgI",
+      "title": "Jashari Infiamma San Siro! | MILAN-PARMA | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
+      "publishedUtc": "2026-12-07T01:44:07Z",
+      "channel": "Serie A"
+    },
+    {
+      "id": "xS0qdq9wFRk",
+      "title": "Résumé 13ème journée | Ligue 1 McDonald's 26/27",
+      "publishedUtc": "2026-12-07T01:10:02Z",
+      "channel": "Ligue 1"
+    },
+    {
+      "id": "L0ENLg2uDRQ",
+      "title": "Todos os Golos da Jornada 14 | Premier League 26/27",
+      "publishedUtc": "2026-12-07T00:42:21Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "ASf69YWcAPc",
+      "title": "STADE RENNAIS - STADE BRESTOIS 29 (4-3) | Week 13 - Ligue 1 McDonald's 26/27",
+      "publishedUtc": "2026-12-07T00:20:28Z",
+      "channel": "Ligue 1"
+    },
     {
       "id": "Bu_tdSyxNsM",
       "title": "ESTAC TROYES - OLYMPIQUE LYONNAIS (1-2) | Week 13 - Ligue 1 McDonald's 26/27",
@@ -288,22 +324,10 @@
       "channel": "VSPORTS - Liga Portugal"
     },
     {
-      "id": "bolGmKskCjs",
-      "title": "Miretti'nin 3 Golü, Trabzonspor'un 3-5-3 Sistemi (?) Fenerbahçe'nin Takım Savunması | beIN Teknik",
-      "publishedUtc": "2026-12-06T22:47:52Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
       "id": "EQWKE4uTsEc",
       "title": "Golo G. Koutsias: Famalicão (2)-0 Académico (Liga 26/27 #13)",
       "publishedUtc": "2026-12-06T22:45:11Z",
       "channel": "VSPORTS - Liga Portugal"
-    },
-    {
-      "id": "oRQMYNbrwgI",
-      "title": "Jashari Infiamma San Siro! | MILAN-PARMA | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
-      "publishedUtc": "2026-12-06T22:40:29Z",
-      "channel": "Serie A"
     },
     {
       "id": "GsGTtHWwaqc",
@@ -5716,18 +5740,6 @@
       "title": "BIG win in Doetinchem! 👊 | Highlights De Graafschap Vrouwen - Ajax Vrouwen | Vrouwen Eredivisie",
       "publishedUtc": "2026-11-23T09:00:35Z",
       "channel": "AFC Ajax"
-    },
-    {
-      "id": "KgnLPDco0PU",
-      "title": "Una Partita Fuori Di Testa A Bergamo | ATALANTA-INTER | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
-      "publishedUtc": "2026-11-23T01:44:08Z",
-      "channel": "Serie A"
-    },
-    {
-      "id": "36NzlVhZGzk",
-      "title": "Résumé 11ème journée | Ligue 1 McDonald's 26/27",
-      "publishedUtc": "2026-11-23T01:35:10Z",
-      "channel": "Ligue 1"
     }
   ]
 }

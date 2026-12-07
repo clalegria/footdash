@@ -2812,11 +2812,13 @@
     },
     "espn-401915293": {
       "kickoffUtc": "2026-11-25T17:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-284769",
           "scorerName": "Tajon Buchanan",
+          "assistId": "espn-192133",
+          "assistName": "Ayoze Pérez",
           "teamId": "villarreal",
           "ownGoal": false
         }
@@ -2824,7 +2826,7 @@
     },
     "espn-401915378": {
       "kickoffUtc": "2026-11-25T17:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-268782",
@@ -2841,6 +2843,8 @@
         {
           "scorerId": "espn-274913",
           "scorerName": "Karim Adeyemi",
+          "assistId": "espn-323703",
+          "assistName": "Alejandro Balde",
           "teamId": "fc-barcelona",
           "ownGoal": false
         },
@@ -2853,6 +2857,8 @@
         {
           "scorerId": "espn-291791",
           "scorerName": "Joy-Lance Mickels",
+          "assistId": "espn-385377",
+          "assistName": "Christian Nwachukwu",
           "teamId": "sabah-fk",
           "ownGoal": false
         }
@@ -2860,11 +2866,13 @@
     },
     "espn-401915291": {
       "kickoffUtc": "2026-11-25T20:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-188230",
           "scorerName": "Alexander Sørloth",
+          "assistId": "espn-166396",
+          "assistName": "Alejandro Grimaldo",
           "teamId": "atletico-madrid",
           "ownGoal": false
         },
@@ -2878,23 +2886,29 @@
     },
     "espn-401915292": {
       "kickoffUtc": "2026-11-25T20:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-235662",
           "scorerName": "Alexander Isak",
+          "assistId": "espn-257206",
+          "assistName": "Dominik Szoboszlai",
           "teamId": "liverpool",
           "ownGoal": false
         },
         {
           "scorerId": "espn-303748",
           "scorerName": "Florian Wirtz",
+          "assistId": "espn-379588",
+          "assistName": "Rio Ngumoha",
           "teamId": "liverpool",
           "ownGoal": false
         },
         {
           "scorerId": "espn-235662",
           "scorerName": "Alexander Isak",
+          "assistId": "espn-196876",
+          "assistName": "Alisson Becker",
           "teamId": "liverpool",
           "ownGoal": false
         }
@@ -2902,7 +2916,7 @@
     },
     "espn-401915373": {
       "kickoffUtc": "2026-11-25T20:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-272722",
@@ -2919,6 +2933,8 @@
         {
           "scorerId": "espn-124091",
           "scorerName": "Bruno Fernandes",
+          "assistId": "espn-291630",
+          "assistName": "Amad Diallo",
           "teamId": "manchester-united",
           "ownGoal": false
         },
@@ -2932,17 +2948,21 @@
     },
     "espn-401915374": {
       "kickoffUtc": "2026-11-25T20:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-222529",
           "scorerName": "Mario Hermoso",
+          "assistId": "espn-323974",
+          "assistName": "Matìas Soulè",
           "teamId": "as-roma",
           "ownGoal": false
         },
         {
           "scorerId": "espn-304503",
           "scorerName": "Illia Zabarnyi",
+          "assistId": "espn-379088",
+          "assistName": "Senny Mayulu",
           "teamId": "paris-saint-germain",
           "ownGoal": false
         },
@@ -2962,7 +2982,7 @@
     },
     "espn-401915375": {
       "kickoffUtc": "2026-11-25T20:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-240209",
@@ -2974,7 +2994,7 @@
     },
     "espn-401915376": {
       "kickoffUtc": "2026-11-25T20:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-341494",
@@ -2985,6 +3005,8 @@
         {
           "scorerId": "espn-219713",
           "scorerName": "Lautaro Martínez",
+          "assistId": "espn-194748",
+          "assistName": "Federico Dimarco",
           "teamId": "internazionale",
           "ownGoal": false
         }
@@ -2992,17 +3014,21 @@
     },
     "espn-401915377": {
       "kickoffUtc": "2026-11-25T20:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-222793",
           "scorerName": "Dayot Upamecano",
+          "assistId": "espn-324660",
+          "assistName": "Tom Bischof",
           "teamId": "bayern-munich",
           "ownGoal": false
         },
         {
           "scorerId": "espn-274277",
           "scorerName": "Ayase Ueda",
+          "assistId": "espn-318577",
+          "assistName": "Nathan Ngoy",
           "teamId": "lille",
           "ownGoal": false
         },
