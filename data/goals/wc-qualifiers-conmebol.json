@@ -1,0 +1,526 @@
+{
+  "season": "2026",
+  "matches": {
+    "espn-684640": {
+      "kickoffUtc": "2025-03-20T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-215401",
+          "scorerName": "Omar Alderete",
+          "teamId": "paraguay",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-684638": {
+      "kickoffUtc": "2025-03-21T00:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-231050",
+          "scorerName": "Raphinha",
+          "teamId": "brazil",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-257390",
+          "scorerName": "Luis Díaz",
+          "teamId": "colombia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-252107",
+          "scorerName": "Vinícius Júnior",
+          "teamId": "brazil",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-684641": {
+      "kickoffUtc": "2025-03-21T01:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-204904",
+          "scorerName": "Andy Polo",
+          "teamId": "peru",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-40270",
+          "scorerName": "Paolo Guerrero",
+          "teamId": "peru",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-330665",
+          "scorerName": "Miguel Terceros",
+          "teamId": "bolivia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-178225",
+          "scorerName": "Edison Flores",
+          "teamId": "peru",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-684639": {
+      "kickoffUtc": "2025-03-21T21:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-171771",
+          "scorerName": "Enner Valencia",
+          "teamId": "ecuador",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-171771",
+          "scorerName": "Enner Valencia",
+          "teamId": "ecuador",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-173239",
+          "scorerName": "Jhonder Cádiz",
+          "teamId": "venezuela",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-684642": {
+      "kickoffUtc": "2025-03-21T23:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-277208",
+          "scorerName": "Thiago Almada",
+          "teamId": "argentina",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-684644": {
+      "kickoffUtc": "2025-03-25T20:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-684643": {
+      "kickoffUtc": "2025-03-26T00:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-277206",
+          "scorerName": "Julián Álvarez",
+          "teamId": "argentina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-285450",
+          "scorerName": "Enzo Fernández",
+          "teamId": "argentina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259902",
+          "scorerName": "Matheus Cunha",
+          "teamId": "brazil",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-249299",
+          "scorerName": "Alexis Mac Allister",
+          "teamId": "argentina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-323838",
+          "scorerName": "Giuliano Simeone",
+          "teamId": "argentina",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-684645": {
+      "kickoffUtc": "2025-03-26T00:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-684646": {
+      "kickoffUtc": "2025-03-26T00:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-257390",
+          "scorerName": "Luis Díaz",
+          "teamId": "colombia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-285629",
+          "scorerName": "Jhon Durán",
+          "teamId": "colombia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-181657",
+          "scorerName": "Júnior Alonso",
+          "teamId": "paraguay",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-20975",
+          "scorerName": "Julio Enciso",
+          "teamId": "paraguay",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-684647": {
+      "kickoffUtc": "2025-03-26T00:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-127570",
+          "scorerName": "Salomón Rondón",
+          "teamId": "venezuela",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-684650": {
+      "kickoffUtc": "2025-06-05T23:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-684651": {
+      "kickoffUtc": "2025-06-05T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-297328",
+          "scorerName": "Matías Galarza",
+          "teamId": "paraguay",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-20975",
+          "scorerName": "Julio Enciso",
+          "teamId": "paraguay",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-684648": {
+      "kickoffUtc": "2025-06-06T01:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-277206",
+          "scorerName": "Julián Álvarez",
+          "teamId": "argentina",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-684649": {
+      "kickoffUtc": "2025-06-06T20:30:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-684652": {
+      "kickoffUtc": "2025-06-06T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-363774",
+          "scorerName": "Héctor Cuéllar",
+          "teamId": "venezuela",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-127570",
+          "scorerName": "Salomón Rondón",
+          "teamId": "venezuela",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-684654": {
+      "kickoffUtc": "2025-06-10T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-330665",
+          "scorerName": "Miguel Terceros",
+          "teamId": "bolivia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-368894",
+          "scorerName": "Enzo Monteiro",
+          "teamId": "bolivia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-684657": {
+      "kickoffUtc": "2025-06-10T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-159042",
+          "scorerName": "Rodrigo Aguirre",
+          "teamId": "uruguay",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-179767",
+          "scorerName": "Giorgian de Arrascaeta",
+          "teamId": "uruguay",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-684653": {
+      "kickoffUtc": "2025-06-11T00:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-257390",
+          "scorerName": "Luis Díaz",
+          "teamId": "colombia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-277208",
+          "scorerName": "Thiago Almada",
+          "teamId": "argentina",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-684655": {
+      "kickoffUtc": "2025-06-11T00:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-252107",
+          "scorerName": "Vinícius Júnior",
+          "teamId": "brazil",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-684656": {
+      "kickoffUtc": "2025-06-11T01:30:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-684658": {
+      "kickoffUtc": "2025-09-04T23:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-45843",
+          "scorerName": "Lionel Messi",
+          "teamId": "argentina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-219713",
+          "scorerName": "Lautaro Martínez",
+          "teamId": "argentina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-45843",
+          "scorerName": "Lionel Messi",
+          "teamId": "argentina",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-684660": {
+      "kickoffUtc": "2025-09-04T23:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-82816",
+          "scorerName": "James Rodríguez",
+          "teamId": "colombia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-176058",
+          "scorerName": "Jhon Córdoba",
+          "teamId": "colombia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-177780",
+          "scorerName": "Juan Fernando Quintero",
+          "teamId": "colombia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-684661": {
+      "kickoffUtc": "2025-09-04T23:30:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-684662": {
+      "kickoffUtc": "2025-09-04T23:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-159042",
+          "scorerName": "Rodrigo Aguirre",
+          "teamId": "uruguay",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-179767",
+          "scorerName": "Giorgian de Arrascaeta",
+          "teamId": "uruguay",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-295847",
+          "scorerName": "Federico Viñas",
+          "teamId": "uruguay",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-684659": {
+      "kickoffUtc": "2025-09-05T00:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-376481",
+          "scorerName": "Estêvão",
+          "teamId": "brazil",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-234715",
+          "scorerName": "Lucas Paquetá",
+          "teamId": "brazil",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-218522",
+          "scorerName": "Bruno Guimarães",
+          "teamId": "brazil",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-684665": {
+      "kickoffUtc": "2025-09-09T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-171771",
+          "scorerName": "Enner Valencia",
+          "teamId": "ecuador",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-684663": {
+      "kickoffUtc": "2025-09-09T23:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-330665",
+          "scorerName": "Miguel Terceros",
+          "teamId": "bolivia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-684664": {
+      "kickoffUtc": "2025-09-09T23:30:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-684666": {
+      "kickoffUtc": "2025-09-09T23:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-297328",
+          "scorerName": "Matías Galarza",
+          "teamId": "paraguay",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-684667": {
+      "kickoffUtc": "2025-09-09T23:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-315594",
+          "scorerName": "Telasco Segovia",
+          "teamId": "venezuela",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-196901",
+          "scorerName": "Yerry Mina",
+          "teamId": "colombia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-172688",
+          "scorerName": "Josef Martínez",
+          "teamId": "venezuela",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-272722",
+          "scorerName": "Luis Suárez",
+          "teamId": "colombia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-272722",
+          "scorerName": "Luis Suárez",
+          "teamId": "colombia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-272722",
+          "scorerName": "Luis Suárez",
+          "teamId": "colombia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-272722",
+          "scorerName": "Luis Suárez",
+          "teamId": "colombia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-127570",
+          "scorerName": "Salomón Rondón",
+          "teamId": "venezuela",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-176058",
+          "scorerName": "Jhon Córdoba",
+          "teamId": "colombia",
+          "ownGoal": false
+        }
+      ]
+    }
+  }
+}

@@ -3030,6 +3030,24 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401888235": {
+      "kickoffUtc": "2026-12-07T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-378208",
+          "scorerName": "Thiemoko Diarra",
+          "teamId": "kasimpasa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-361901",
+          "scorerName": "André Henrique",
+          "teamId": "goztepe",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

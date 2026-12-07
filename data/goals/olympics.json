@@ -1,0 +1,772 @@
+{
+  "season": "2024",
+  "matches": {
+    "espn-699801": {
+      "kickoffUtc": "2024-07-24T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-332613",
+          "scorerName": "Marc Pubill",
+          "teamId": "spain-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-216937",
+          "scorerName": "Eldor Shomurodov",
+          "teamId": "uzbekistan-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-265993",
+          "scorerName": "Sergio Gómez",
+          "teamId": "spain-u23",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-699802": {
+      "kickoffUtc": "2024-07-24T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-276139",
+          "scorerName": "Soufiane Rahimi",
+          "teamId": "morocco-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-276139",
+          "scorerName": "Soufiane Rahimi",
+          "teamId": "morocco-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-323838",
+          "scorerName": "Giuliano Simeone",
+          "teamId": "argentina-u23",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-699803": {
+      "kickoffUtc": "2024-07-24T15:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-699804": {
+      "kickoffUtc": "2024-07-24T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-297803",
+          "scorerName": "Matthew Garbett",
+          "teamId": "new-zealand-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-224418",
+          "scorerName": "Amadou Diawara",
+          "teamId": "guinea-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-277113",
+          "scorerName": "Ben Waine",
+          "teamId": "new-zealand-u23",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-699805": {
+      "kickoffUtc": "2024-07-24T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-297252",
+          "scorerName": "Shunsuke Mito",
+          "teamId": "japan-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297252",
+          "scorerName": "Shunsuke Mito",
+          "teamId": "japan-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-347980",
+          "scorerName": "Rihito Yamamoto",
+          "teamId": "japan-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-303013",
+          "scorerName": "Shota Fujio",
+          "teamId": "japan-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-303013",
+          "scorerName": "Shota Fujio",
+          "teamId": "japan-u23",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-699806": {
+      "kickoffUtc": "2024-07-24T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-347562",
+          "scorerName": "Valentyn Rubchynskyi",
+          "teamId": "ukraine-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-244677",
+          "scorerName": "Aymen Hussein",
+          "teamId": "iraq-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-307750",
+          "scorerName": "Ali Jasim",
+          "teamId": "iraq-u23",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-699807": {
+      "kickoffUtc": "2024-07-24T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-365809",
+          "scorerName": "Hamidou Diallo",
+          "teamId": "israel-u23",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-336198",
+          "scorerName": "Cheickna Doumbia",
+          "teamId": "mali-u23",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-699808": {
+      "kickoffUtc": "2024-07-24T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-131752",
+          "scorerName": "Alexandre Lacazette",
+          "teamId": "france-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-286831",
+          "scorerName": "Michael Olise",
+          "teamId": "france-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-300410",
+          "scorerName": "Loïc Badé",
+          "teamId": "france-u23",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-699809": {
+      "kickoffUtc": "2024-07-27T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-354334",
+          "scorerName": "Fermín López",
+          "teamId": "spain-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-347532",
+          "scorerName": "Ángel Montes de Oca",
+          "teamId": "dominican-republic-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297373",
+          "scorerName": "Álex Baena",
+          "teamId": "spain-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-290044",
+          "scorerName": "Miguel Gutiérrez",
+          "teamId": "spain-u23",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-699810": {
+      "kickoffUtc": "2024-07-27T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-277208",
+          "scorerName": "Thiago Almada",
+          "teamId": "argentina-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-244677",
+          "scorerName": "Aymen Hussein",
+          "teamId": "iraq-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-312227",
+          "scorerName": "Luciano Gondou",
+          "teamId": "argentina-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-364080",
+          "scorerName": "Ezequiel Fernández",
+          "teamId": "argentina-u23",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-699811": {
+      "kickoffUtc": "2024-07-27T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-312563",
+          "scorerName": "Ahmed Koka",
+          "teamId": "egypt-u23",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-699812": {
+      "kickoffUtc": "2024-07-27T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-326670",
+          "scorerName": "Dmytro Kryskiv",
+          "teamId": "ukraine-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-276139",
+          "scorerName": "Soufiane Rahimi",
+          "teamId": "morocco-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-370128",
+          "scorerName": "Ihor Krasnopir",
+          "teamId": "ukraine-u23",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-699813": {
+      "kickoffUtc": "2024-07-27T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-252351",
+          "scorerName": "Djordje Mihailovic",
+          "teamId": "united-states-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-183764",
+          "scorerName": "Walker Zimmerman",
+          "teamId": "united-states-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-263705",
+          "scorerName": "Gianluca Busio",
+          "teamId": "united-states-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-304129",
+          "scorerName": "Paxten Aaronson",
+          "teamId": "united-states-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297794",
+          "scorerName": "Jesse Randall",
+          "teamId": "new-zealand-u23",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-699814": {
+      "kickoffUtc": "2024-07-27T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-307326",
+          "scorerName": "Fabian Fernandez",
+          "teamId": "paraguay-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-326642",
+          "scorerName": "Omri Gandelman",
+          "teamId": "israel-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-20975",
+          "scorerName": "Julio Enciso",
+          "teamId": "paraguay-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-325609",
+          "scorerName": "Oscar Gloukh",
+          "teamId": "israel-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-199101",
+          "scorerName": "Fabián Balbuena",
+          "teamId": "paraguay-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-307326",
+          "scorerName": "Fabian Fernandez",
+          "teamId": "paraguay-u23",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-699815": {
+      "kickoffUtc": "2024-07-27T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-301279",
+          "scorerName": "Kiliann Sildillia",
+          "teamId": "france-u23",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-699816": {
+      "kickoffUtc": "2024-07-27T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-347980",
+          "scorerName": "Rihito Yamamoto",
+          "teamId": "japan-u23",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-699817": {
+      "kickoffUtc": "2024-07-30T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-299619",
+          "scorerName": "Ibrahim Adel",
+          "teamId": "egypt-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-299619",
+          "scorerName": "Ibrahim Adel",
+          "teamId": "egypt-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-364815",
+          "scorerName": "Samu Aghehowa",
+          "teamId": "spain-u23",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-699818": {
+      "kickoffUtc": "2024-07-30T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-379842",
+          "scorerName": "Rafael Núñez",
+          "teamId": "dominican-republic-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-307571",
+          "scorerName": "Alisher Odilov",
+          "teamId": "uzbekistan-u23",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-699819": {
+      "kickoffUtc": "2024-07-30T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-277208",
+          "scorerName": "Thiago Almada",
+          "teamId": "argentina-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-361355",
+          "scorerName": "Claudio Echeverri",
+          "teamId": "argentina-u23",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-699820": {
+      "kickoffUtc": "2024-07-30T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-319285",
+          "scorerName": "Amir Richardson",
+          "teamId": "morocco-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-276139",
+          "scorerName": "Soufiane Rahimi",
+          "teamId": "morocco-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-300912",
+          "scorerName": "Abde Ezzalzouli",
+          "teamId": "morocco-u23",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-699821": {
+      "kickoffUtc": "2024-07-30T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-252351",
+          "scorerName": "Djordje Mihailovic",
+          "teamId": "united-states-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-183529",
+          "scorerName": "Kevin Paredes",
+          "teamId": "united-states-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-183529",
+          "scorerName": "Kevin Paredes",
+          "teamId": "united-states-u23",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-699822": {
+      "kickoffUtc": "2024-07-30T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-241187",
+          "scorerName": "Jean-Philippe Mateta",
+          "teamId": "france-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-336388",
+          "scorerName": "Désiré Doué",
+          "teamId": "france-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-296321",
+          "scorerName": "Arnaud Kalimuendo",
+          "teamId": "france-u23",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-699823": {
+      "kickoffUtc": "2024-07-30T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-303020",
+          "scorerName": "Mao Hosoya",
+          "teamId": "japan-u23",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-699824": {
+      "kickoffUtc": "2024-07-30T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-307326",
+          "scorerName": "Fabian Fernandez",
+          "teamId": "paraguay-u23",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-699825": {
+      "kickoffUtc": "2024-08-02T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-276139",
+          "scorerName": "Soufiane Rahimi",
+          "teamId": "morocco-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-331047",
+          "scorerName": "Ilias Akhomach",
+          "teamId": "morocco-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-240233",
+          "scorerName": "Achraf Hakimi",
+          "teamId": "morocco-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-385052",
+          "scorerName": "Mehdi Maouhoub",
+          "teamId": "morocco-u23",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-699826": {
+      "kickoffUtc": "2024-08-02T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-354334",
+          "scorerName": "Fermín López",
+          "teamId": "spain-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-354334",
+          "scorerName": "Fermín López",
+          "teamId": "spain-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-261613",
+          "scorerName": "Abel Ruiz",
+          "teamId": "spain-u23",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-699827": {
+      "kickoffUtc": "2024-08-02T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-192278",
+          "scorerName": "Diego Gómez",
+          "teamId": "paraguay-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-299619",
+          "scorerName": "Ibrahim Adel",
+          "teamId": "egypt-u23",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-699828": {
+      "kickoffUtc": "2024-08-02T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-241187",
+          "scorerName": "Jean-Philippe Mateta",
+          "teamId": "france-u23",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-699829": {
+      "kickoffUtc": "2024-08-05T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-276139",
+          "scorerName": "Soufiane Rahimi",
+          "teamId": "morocco-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-354334",
+          "scorerName": "Fermín López",
+          "teamId": "spain-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-303804",
+          "scorerName": "Juanlu Sanchez",
+          "teamId": "spain-u23",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-699830": {
+      "kickoffUtc": "2024-08-05T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-314444",
+          "scorerName": "Mahmoud Saber",
+          "teamId": "egypt-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-241187",
+          "scorerName": "Jean-Philippe Mateta",
+          "teamId": "france-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-241187",
+          "scorerName": "Jean-Philippe Mateta",
+          "teamId": "france-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-286831",
+          "scorerName": "Michael Olise",
+          "teamId": "france-u23",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-699831": {
+      "kickoffUtc": "2024-08-08T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-300912",
+          "scorerName": "Abde Ezzalzouli",
+          "teamId": "morocco-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-276139",
+          "scorerName": "Soufiane Rahimi",
+          "teamId": "morocco-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-336595",
+          "scorerName": "Bilal El Khannouss",
+          "teamId": "morocco-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-276139",
+          "scorerName": "Soufiane Rahimi",
+          "teamId": "morocco-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-385051",
+          "scorerName": "Akram Nakach",
+          "teamId": "morocco-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-240233",
+          "scorerName": "Achraf Hakimi",
+          "teamId": "morocco-u23",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-699832": {
+      "kickoffUtc": "2024-08-09T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-297158",
+          "scorerName": "Enzo Millot",
+          "teamId": "france-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-354334",
+          "scorerName": "Fermín López",
+          "teamId": "spain-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-354334",
+          "scorerName": "Fermín López",
+          "teamId": "spain-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297373",
+          "scorerName": "Álex Baena",
+          "teamId": "spain-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-329690",
+          "scorerName": "Maghnes Akliouche",
+          "teamId": "france-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-241187",
+          "scorerName": "Jean-Philippe Mateta",
+          "teamId": "france-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-276652",
+          "scorerName": "Sergio Camello",
+          "teamId": "spain-u23",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-276652",
+          "scorerName": "Sergio Camello",
+          "teamId": "spain-u23",
+          "ownGoal": false
+        }
+      ]
+    }
+  }
+}

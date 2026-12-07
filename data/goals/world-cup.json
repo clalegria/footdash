@@ -1,0 +1,2469 @@
+{
+  "season": "2026",
+  "matches": {
+    "espn-760415": {
+      "kickoffUtc": "2026-06-11T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-233075",
+          "scorerName": "Julián Quiñones",
+          "teamId": "mexico",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-167060",
+          "scorerName": "Raúl Jiménez",
+          "teamId": "mexico",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760414": {
+      "kickoffUtc": "2026-06-12T02:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-151714",
+          "scorerName": "Ladislav Krejcí",
+          "teamId": "czechia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-280061",
+          "scorerName": "Hwang In-Beom",
+          "teamId": "south-korea",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-302434",
+          "scorerName": "Oh Hyeon-Gyu",
+          "teamId": "south-korea",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760416": {
+      "kickoffUtc": "2026-06-12T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-305118",
+          "scorerName": "Jovo Lukic",
+          "teamId": "bosnia-herzegovina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-205024",
+          "scorerName": "Cyle Larin",
+          "teamId": "canada",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760417": {
+      "kickoffUtc": "2026-06-13T01:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-301516",
+          "scorerName": "Damián Bobadilla",
+          "teamId": "united-states",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-282643",
+          "scorerName": "Folarin Balogun",
+          "teamId": "united-states",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-282643",
+          "scorerName": "Folarin Balogun",
+          "teamId": "united-states",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-289046",
+          "scorerName": "Maurício",
+          "teamId": "paraguay",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-290230",
+          "scorerName": "Giovanni Reyna",
+          "teamId": "united-states",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760420": {
+      "kickoffUtc": "2026-06-13T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-202099",
+          "scorerName": "Breel Embolo",
+          "teamId": "switzerland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-243626",
+          "scorerName": "Miro Muheim",
+          "teamId": "qatar",
+          "ownGoal": true
+        }
+      ]
+    },
+    "espn-760419": {
+      "kickoffUtc": "2026-06-13T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-304572",
+          "scorerName": "Ismael Saibari",
+          "teamId": "morocco",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-252107",
+          "scorerName": "Vinícius Júnior",
+          "teamId": "brazil",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760418": {
+      "kickoffUtc": "2026-06-14T01:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-162843",
+          "scorerName": "John McGinn",
+          "teamId": "scotland",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760421": {
+      "kickoffUtc": "2026-06-14T04:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-328535",
+          "scorerName": "Nestory Irankunda",
+          "teamId": "australia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-260643",
+          "scorerName": "Connor Metcalfe",
+          "teamId": "australia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760422": {
+      "kickoffUtc": "2026-06-14T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-281122",
+          "scorerName": "Felix Nmecha",
+          "teamId": "germany",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-317285",
+          "scorerName": "Livano Comenencia",
+          "teamId": "curacao",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-286828",
+          "scorerName": "Nico Schlotterbeck",
+          "teamId": "germany",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231182",
+          "scorerName": "Kai Havertz",
+          "teamId": "germany",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-303821",
+          "scorerName": "Jamal Musiala",
+          "teamId": "germany",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-120829",
+          "scorerName": "Nathaniel Brown",
+          "teamId": "germany",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-273300",
+          "scorerName": "Deniz Undav",
+          "teamId": "germany",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231182",
+          "scorerName": "Kai Havertz",
+          "teamId": "germany",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760425": {
+      "kickoffUtc": "2026-06-14T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-157892",
+          "scorerName": "Virgil van Dijk",
+          "teamId": "netherlands",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-265953",
+          "scorerName": "Keito Nakamura",
+          "teamId": "japan",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-284792",
+          "scorerName": "Crysencio Summerville",
+          "teamId": "netherlands",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-219362",
+          "scorerName": "Daichi Kamada",
+          "teamId": "japan",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760423": {
+      "kickoffUtc": "2026-06-14T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-291630",
+          "scorerName": "Amad Diallo",
+          "teamId": "ivory-coast",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760424": {
+      "kickoffUtc": "2026-06-15T02:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-304242",
+          "scorerName": "Yasin Ayari",
+          "teamId": "sweden",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-235662",
+          "scorerName": "Alexander Isak",
+          "teamId": "sweden",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-303848",
+          "scorerName": "Omar Rekik",
+          "teamId": "tunisia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-258906",
+          "scorerName": "Viktor Gyökeres",
+          "teamId": "sweden",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-220120",
+          "scorerName": "Mattias Svanberg",
+          "teamId": "sweden",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-304242",
+          "scorerName": "Yasin Ayari",
+          "teamId": "sweden",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760428": {
+      "kickoffUtc": "2026-06-15T16:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-760426": {
+      "kickoffUtc": "2026-06-15T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-299365",
+          "scorerName": "Emam Ashour",
+          "teamId": "egypt",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-119993",
+          "scorerName": "Mohamed Hany",
+          "teamId": "belgium",
+          "ownGoal": true
+        }
+      ]
+    },
+    "espn-760429": {
+      "kickoffUtc": "2026-06-15T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-256667",
+          "scorerName": "Abdulelah Al-Amri",
+          "teamId": "saudi-arabia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-287025",
+          "scorerName": "Maxi Araújo",
+          "teamId": "uruguay",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760427": {
+      "kickoffUtc": "2026-06-16T01:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-266555",
+          "scorerName": "Elijah Just",
+          "teamId": "new-zealand",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-218086",
+          "scorerName": "Ramin Rezaeian",
+          "teamId": "iran",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-266555",
+          "scorerName": "Elijah Just",
+          "teamId": "new-zealand",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-296999",
+          "scorerName": "Mohammad Mohebbi",
+          "teamId": "iran",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760432": {
+      "kickoffUtc": "2026-06-16T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-231388",
+          "scorerName": "Kylian Mbappé",
+          "teamId": "france",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-328238",
+          "scorerName": "Bradley Barcola",
+          "teamId": "france",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-388522",
+          "scorerName": "Ibrahim Mbaye",
+          "teamId": "senegal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231388",
+          "scorerName": "Kylian Mbappé",
+          "teamId": "france",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760430": {
+      "kickoffUtc": "2026-06-16T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-253989",
+          "scorerName": "Erling Haaland",
+          "teamId": "norway",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-244677",
+          "scorerName": "Aymen Hussein",
+          "teamId": "iraq",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-253989",
+          "scorerName": "Erling Haaland",
+          "teamId": "norway",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-281736",
+          "scorerName": "Leo Østigard",
+          "teamId": "norway",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-244677",
+          "scorerName": "Aymen Hussein",
+          "teamId": "norway",
+          "ownGoal": true
+        }
+      ]
+    },
+    "espn-760433": {
+      "kickoffUtc": "2026-06-17T01:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-45843",
+          "scorerName": "Lionel Messi",
+          "teamId": "argentina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-45843",
+          "scorerName": "Lionel Messi",
+          "teamId": "argentina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-45843",
+          "scorerName": "Lionel Messi",
+          "teamId": "argentina",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760431": {
+      "kickoffUtc": "2026-06-17T04:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-238296",
+          "scorerName": "Romano Schmid",
+          "teamId": "austria",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-320908",
+          "scorerName": "Ali Olwan",
+          "teamId": "jordan",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-274269",
+          "scorerName": "Yazan Al-Arab",
+          "teamId": "austria",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-98193",
+          "scorerName": "Marko Arnautovic",
+          "teamId": "austria",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760435": {
+      "kickoffUtc": "2026-06-17T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-355061",
+          "scorerName": "João Neves",
+          "teamId": "portugal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-224077",
+          "scorerName": "Yoane Wissa",
+          "teamId": "congo-dr",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760437": {
+      "kickoffUtc": "2026-06-17T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-142200",
+          "scorerName": "Harry Kane",
+          "teamId": "england",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-311475",
+          "scorerName": "Martin Baturina",
+          "teamId": "croatia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-142200",
+          "scorerName": "Harry Kane",
+          "teamId": "england",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-277128",
+          "scorerName": "Petar Musa",
+          "teamId": "croatia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291281",
+          "scorerName": "Jude Bellingham",
+          "teamId": "england",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-230945",
+          "scorerName": "Marcus Rashford",
+          "teamId": "england",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760434": {
+      "kickoffUtc": "2026-06-17T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-387659",
+          "scorerName": "Caleb Yirenkyi",
+          "teamId": "ghana",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760436": {
+      "kickoffUtc": "2026-06-18T02:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-146679",
+          "scorerName": "Daniel Muñoz",
+          "teamId": "colombia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-317793",
+          "scorerName": "Abbosbek Fayzullaev",
+          "teamId": "uzbekistan",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-257390",
+          "scorerName": "Luis Díaz",
+          "teamId": "colombia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-255295",
+          "scorerName": "Jáminton Campaz",
+          "teamId": "colombia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760438": {
+      "kickoffUtc": "2026-06-18T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-249525",
+          "scorerName": "Michal Sadílek",
+          "teamId": "czechia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-256691",
+          "scorerName": "Teboho Mokoena",
+          "teamId": "south-africa",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760439": {
+      "kickoffUtc": "2026-06-18T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-386992",
+          "scorerName": "Johan Manzambi",
+          "teamId": "switzerland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259513",
+          "scorerName": "Rubén Vargas",
+          "teamId": "switzerland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-386992",
+          "scorerName": "Johan Manzambi",
+          "teamId": "switzerland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-414676",
+          "scorerName": "Ermin Mahmic",
+          "teamId": "bosnia-herzegovina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-149981",
+          "scorerName": "Granit Xhaka",
+          "teamId": "switzerland",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760440": {
+      "kickoffUtc": "2026-06-18T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-205024",
+          "scorerName": "Cyle Larin",
+          "teamId": "canada",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-273499",
+          "scorerName": "Jonathan David",
+          "teamId": "canada",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-273499",
+          "scorerName": "Jonathan David",
+          "teamId": "canada",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-311163",
+          "scorerName": "Nathan Saliba",
+          "teamId": "canada",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-309315",
+          "scorerName": "Mohamed Manai",
+          "teamId": "canada",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-273499",
+          "scorerName": "Jonathan David",
+          "teamId": "canada",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760441": {
+      "kickoffUtc": "2026-06-19T01:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-242614",
+          "scorerName": "Luis Romo",
+          "teamId": "mexico",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760442": {
+      "kickoffUtc": "2026-06-19T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-207350",
+          "scorerName": "Cameron Burgess",
+          "teamId": "united-states",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-248276",
+          "scorerName": "Alex Freeman",
+          "teamId": "united-states",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760445": {
+      "kickoffUtc": "2026-06-19T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-304572",
+          "scorerName": "Ismael Saibari",
+          "teamId": "morocco",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760444": {
+      "kickoffUtc": "2026-06-20T00:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-259902",
+          "scorerName": "Matheus Cunha",
+          "teamId": "brazil",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259902",
+          "scorerName": "Matheus Cunha",
+          "teamId": "brazil",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-252107",
+          "scorerName": "Vinícius Júnior",
+          "teamId": "brazil",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760443": {
+      "kickoffUtc": "2026-06-20T03:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-297328",
+          "scorerName": "Matías Galarza",
+          "teamId": "paraguay",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760447": {
+      "kickoffUtc": "2026-06-20T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-282229",
+          "scorerName": "Brian Brobbey",
+          "teamId": "netherlands",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-282229",
+          "scorerName": "Brian Brobbey",
+          "teamId": "netherlands",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-249524",
+          "scorerName": "Cody Gakpo",
+          "teamId": "netherlands",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-249524",
+          "scorerName": "Cody Gakpo",
+          "teamId": "netherlands",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-296622",
+          "scorerName": "Anthony Elanga",
+          "teamId": "sweden",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-284792",
+          "scorerName": "Crysencio Summerville",
+          "teamId": "netherlands",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760448": {
+      "kickoffUtc": "2026-06-20T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-194711",
+          "scorerName": "Franck Kessié",
+          "teamId": "ivory-coast",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-273300",
+          "scorerName": "Deniz Undav",
+          "teamId": "germany",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-273300",
+          "scorerName": "Deniz Undav",
+          "teamId": "germany",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760446": {
+      "kickoffUtc": "2026-06-21T00:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-760449": {
+      "kickoffUtc": "2026-06-21T04:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-219362",
+          "scorerName": "Daichi Kamada",
+          "teamId": "japan",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-274277",
+          "scorerName": "Ayase Ueda",
+          "teamId": "japan",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-219350",
+          "scorerName": "Junya Ito",
+          "teamId": "japan",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-274277",
+          "scorerName": "Ayase Ueda",
+          "teamId": "japan",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760453": {
+      "kickoffUtc": "2026-06-21T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-362150",
+          "scorerName": "Lamine Yamal",
+          "teamId": "spain",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-229018",
+          "scorerName": "Mikel Oyarzabal",
+          "teamId": "spain",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-229018",
+          "scorerName": "Mikel Oyarzabal",
+          "teamId": "spain",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-256666",
+          "scorerName": "Hassan Al-Tambakti",
+          "teamId": "spain",
+          "ownGoal": true
+        }
+      ]
+    },
+    "espn-760451": {
+      "kickoffUtc": "2026-06-21T19:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-760450": {
+      "kickoffUtc": "2026-06-21T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-327173",
+          "scorerName": "Kevin Pina",
+          "teamId": "cape-verde",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-287025",
+          "scorerName": "Maxi Araújo",
+          "teamId": "uruguay",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-241466",
+          "scorerName": "Agustín Canobbio",
+          "teamId": "uruguay",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-366092",
+          "scorerName": "Hélio Varela",
+          "teamId": "cape-verde",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760452": {
+      "kickoffUtc": "2026-06-22T01:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-332367",
+          "scorerName": "Finn Surman",
+          "teamId": "new-zealand",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-378495",
+          "scorerName": "Mostafa Zico",
+          "teamId": "egypt",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-173896",
+          "scorerName": "Mohamed Salah",
+          "teamId": "egypt",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-157825",
+          "scorerName": "Trézéguet",
+          "teamId": "egypt",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760456": {
+      "kickoffUtc": "2026-06-22T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-45843",
+          "scorerName": "Lionel Messi",
+          "teamId": "argentina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-45843",
+          "scorerName": "Lionel Messi",
+          "teamId": "argentina",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760457": {
+      "kickoffUtc": "2026-06-22T21:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-231388",
+          "scorerName": "Kylian Mbappé",
+          "teamId": "france",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231388",
+          "scorerName": "Kylian Mbappé",
+          "teamId": "france",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-229744",
+          "scorerName": "Ousmane Dembélé",
+          "teamId": "france",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760454": {
+      "kickoffUtc": "2026-06-23T00:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-129285",
+          "scorerName": "Marcus Holmgren Pedersen",
+          "teamId": "norway",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-253989",
+          "scorerName": "Erling Haaland",
+          "teamId": "norway",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-241012",
+          "scorerName": "Ismaïla Sarr",
+          "teamId": "senegal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-253989",
+          "scorerName": "Erling Haaland",
+          "teamId": "norway",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-241012",
+          "scorerName": "Ismaïla Sarr",
+          "teamId": "senegal",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760455": {
+      "kickoffUtc": "2026-06-23T03:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-321515",
+          "scorerName": "Nizar Al-Rashdan",
+          "teamId": "jordan",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-346186",
+          "scorerName": "Nadhir Benbouali",
+          "teamId": "algeria",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259743",
+          "scorerName": "Amine Gouiri",
+          "teamId": "algeria",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760461": {
+      "kickoffUtc": "2026-06-23T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-22774",
+          "scorerName": "Cristiano Ronaldo",
+          "teamId": "portugal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-290591",
+          "scorerName": "Nuno Mendes",
+          "teamId": "portugal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-22774",
+          "scorerName": "Cristiano Ronaldo",
+          "teamId": "portugal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-308612",
+          "scorerName": "Abduvohid Nematov",
+          "teamId": "portugal",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-258917",
+          "scorerName": "Rafael Leão",
+          "teamId": "portugal",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760458": {
+      "kickoffUtc": "2026-06-23T20:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-760460": {
+      "kickoffUtc": "2026-06-23T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-207288",
+          "scorerName": "Ante Budimir",
+          "teamId": "croatia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760459": {
+      "kickoffUtc": "2026-06-24T02:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-146679",
+          "scorerName": "Daniel Muñoz",
+          "teamId": "colombia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760462": {
+      "kickoffUtc": "2026-06-24T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-391034",
+          "scorerName": "Kerim Alajbegovic",
+          "teamId": "bosnia-herzegovina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-310372",
+          "scorerName": "Mahmoud Abunada",
+          "teamId": "bosnia-herzegovina",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-236586",
+          "scorerName": "Hassan Al-Haydos",
+          "teamId": "qatar",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-414676",
+          "scorerName": "Ermin Mahmic",
+          "teamId": "bosnia-herzegovina",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760463": {
+      "kickoffUtc": "2026-06-24T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-259513",
+          "scorerName": "Rubén Vargas",
+          "teamId": "switzerland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-386992",
+          "scorerName": "Johan Manzambi",
+          "teamId": "switzerland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-318522",
+          "scorerName": "Promise David",
+          "teamId": "canada",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760464": {
+      "kickoffUtc": "2026-06-24T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-175149",
+          "scorerName": "Yassine Bounou",
+          "teamId": "haiti",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-240233",
+          "scorerName": "Achraf Hakimi",
+          "teamId": "morocco",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-265915",
+          "scorerName": "Wilson Isidor",
+          "teamId": "haiti",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-304572",
+          "scorerName": "Ismael Saibari",
+          "teamId": "morocco",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-276139",
+          "scorerName": "Soufiane Rahimi",
+          "teamId": "morocco",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-379012",
+          "scorerName": "Gessime Yassine",
+          "teamId": "morocco",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760465": {
+      "kickoffUtc": "2026-06-24T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-252107",
+          "scorerName": "Vinícius Júnior",
+          "teamId": "brazil",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-252107",
+          "scorerName": "Vinícius Júnior",
+          "teamId": "brazil",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259902",
+          "scorerName": "Matheus Cunha",
+          "teamId": "brazil",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760466": {
+      "kickoffUtc": "2026-06-25T01:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-335450",
+          "scorerName": "Thapelo Maseko",
+          "teamId": "south-africa",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760467": {
+      "kickoffUtc": "2026-06-25T01:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-379193",
+          "scorerName": "Mateo Chávez",
+          "teamId": "mexico",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-233075",
+          "scorerName": "Julián Quiñones",
+          "teamId": "mexico",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-283827",
+          "scorerName": "Álvaro Fidalgo",
+          "teamId": "mexico",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760468": {
+      "kickoffUtc": "2026-06-25T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-202641",
+          "scorerName": "Leroy Sané",
+          "teamId": "germany",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-318090",
+          "scorerName": "Nilson Angulo",
+          "teamId": "ecuador",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-277352",
+          "scorerName": "Gonzalo Plata",
+          "teamId": "ecuador",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760473": {
+      "kickoffUtc": "2026-06-25T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-210397",
+          "scorerName": "Nicolas Pépé",
+          "teamId": "ivory-coast",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-210397",
+          "scorerName": "Nicolas Pépé",
+          "teamId": "ivory-coast",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760471": {
+      "kickoffUtc": "2026-06-25T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-286347",
+          "scorerName": "Daizen Maeda",
+          "teamId": "japan",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-296622",
+          "scorerName": "Anthony Elanga",
+          "teamId": "sweden",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760472": {
+      "kickoffUtc": "2026-06-25T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-209595",
+          "scorerName": "Ellyes Skhiri",
+          "teamId": "netherlands",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-282229",
+          "scorerName": "Brian Brobbey",
+          "teamId": "netherlands",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-396085",
+          "scorerName": "Hazem Mastouri",
+          "teamId": "tunisia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-282583",
+          "scorerName": "Jan Paul van Hecke",
+          "teamId": "netherlands",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760469": {
+      "kickoffUtc": "2026-06-26T02:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-760470": {
+      "kickoffUtc": "2026-06-26T02:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-228619",
+          "scorerName": "Auston Trusty",
+          "teamId": "united-states",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-310452",
+          "scorerName": "Arda Güler",
+          "teamId": "turkiye",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-322538",
+          "scorerName": "Baris Alper Yilmaz",
+          "teamId": "turkiye",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-295771",
+          "scorerName": "Sebastian Berhalter",
+          "teamId": "united-states",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-159146",
+          "scorerName": "Kaan Ayhan",
+          "teamId": "turkiye",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760474": {
+      "kickoffUtc": "2026-06-26T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-324991",
+          "scorerName": "Habib Diarra",
+          "teamId": "senegal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-241012",
+          "scorerName": "Ismaïla Sarr",
+          "teamId": "senegal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-255889",
+          "scorerName": "Pape Gueye",
+          "teamId": "senegal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-255889",
+          "scorerName": "Pape Gueye",
+          "teamId": "senegal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-268641",
+          "scorerName": "Iliman Ndiaye",
+          "teamId": "senegal",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760475": {
+      "kickoffUtc": "2026-06-26T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-229744",
+          "scorerName": "Ousmane Dembélé",
+          "teamId": "france",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-229744",
+          "scorerName": "Ousmane Dembélé",
+          "teamId": "france",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-307477",
+          "scorerName": "Thelo Aasgaard",
+          "teamId": "norway",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-229744",
+          "scorerName": "Ousmane Dembélé",
+          "teamId": "france",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-336388",
+          "scorerName": "Désiré Doué",
+          "teamId": "france",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760478": {
+      "kickoffUtc": "2026-06-27T00:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-760479": {
+      "kickoffUtc": "2026-06-27T00:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-297373",
+          "scorerName": "Álex Baena",
+          "teamId": "spain",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760476": {
+      "kickoffUtc": "2026-06-27T03:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-314444",
+          "scorerName": "Mahmoud Saber",
+          "teamId": "egypt",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-218086",
+          "scorerName": "Ramin Rezaeian",
+          "teamId": "iran",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760477": {
+      "kickoffUtc": "2026-06-27T03:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-174980",
+          "scorerName": "Leandro Trossard",
+          "teamId": "belgium",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-174980",
+          "scorerName": "Leandro Trossard",
+          "teamId": "belgium",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-134947",
+          "scorerName": "Kevin De Bruyne",
+          "teamId": "belgium",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-266555",
+          "scorerName": "Elijah Just",
+          "teamId": "new-zealand",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-139437",
+          "scorerName": "Romelu Lukaku",
+          "teamId": "belgium",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-271132",
+          "scorerName": "Alexis Saelemaekers",
+          "teamId": "belgium",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760480": {
+      "kickoffUtc": "2026-06-27T21:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-341494",
+          "scorerName": "Petar Sucic",
+          "teamId": "croatia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-205737",
+          "scorerName": "Derrick Luckassen",
+          "teamId": "ghana",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-206378",
+          "scorerName": "Nikola Vlasic",
+          "teamId": "croatia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760485": {
+      "kickoffUtc": "2026-06-27T21:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-291281",
+          "scorerName": "Jude Bellingham",
+          "teamId": "england",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-142200",
+          "scorerName": "Harry Kane",
+          "teamId": "england",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760481": {
+      "kickoffUtc": "2026-06-27T23:30:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-760482": {
+      "kickoffUtc": "2026-06-27T23:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-216937",
+          "scorerName": "Eldor Shomurodov",
+          "teamId": "uzbekistan",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-224077",
+          "scorerName": "Yoane Wissa",
+          "teamId": "congo-dr",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-299324",
+          "scorerName": "Fiston Mayele",
+          "teamId": "congo-dr",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-224077",
+          "scorerName": "Yoane Wissa",
+          "teamId": "congo-dr",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760483": {
+      "kickoffUtc": "2026-06-28T02:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-207343",
+          "scorerName": "Giovani Lo Celso",
+          "teamId": "argentina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-219713",
+          "scorerName": "Lautaro Martínez",
+          "teamId": "argentina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-257489",
+          "scorerName": "Mousa Al-Tamari",
+          "teamId": "jordan",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-45843",
+          "scorerName": "Lionel Messi",
+          "teamId": "argentina",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760484": {
+      "kickoffUtc": "2026-06-28T02:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-98193",
+          "scorerName": "Marko Arnautovic",
+          "teamId": "austria",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-364590",
+          "scorerName": "Rafik Belghali",
+          "teamId": "algeria",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-173907",
+          "scorerName": "Marcel Sabitzer",
+          "teamId": "austria",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-163940",
+          "scorerName": "Riyad Mahrez",
+          "teamId": "algeria",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-163940",
+          "scorerName": "Riyad Mahrez",
+          "teamId": "algeria",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259131",
+          "scorerName": "Sasa Kalajdzic",
+          "teamId": "austria",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760486": {
+      "kickoffUtc": "2026-06-28T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-270505",
+          "scorerName": "Stephen Eustáquio",
+          "teamId": "canada",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760487": {
+      "kickoffUtc": "2026-06-29T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-357030",
+          "scorerName": "Kaishu Sano",
+          "teamId": "japan",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-173666",
+          "scorerName": "Casemiro",
+          "teamId": "brazil",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-269844",
+          "scorerName": "Gabriel Martinelli",
+          "teamId": "brazil",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760489": {
+      "kickoffUtc": "2026-06-29T20:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-20975",
+          "scorerName": "Julio Enciso",
+          "teamId": "paraguay",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231182",
+          "scorerName": "Kai Havertz",
+          "teamId": "germany",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760488": {
+      "kickoffUtc": "2026-06-30T01:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-249524",
+          "scorerName": "Cody Gakpo",
+          "teamId": "netherlands",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-230963",
+          "scorerName": "Issa Diop",
+          "teamId": "morocco",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760490": {
+      "kickoffUtc": "2026-06-30T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-319368",
+          "scorerName": "Antonio Nusa",
+          "teamId": "norway",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291630",
+          "scorerName": "Amad Diallo",
+          "teamId": "ivory-coast",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-253989",
+          "scorerName": "Erling Haaland",
+          "teamId": "norway",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760492": {
+      "kickoffUtc": "2026-06-30T21:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-231388",
+          "scorerName": "Kylian Mbappé",
+          "teamId": "france",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-328238",
+          "scorerName": "Bradley Barcola",
+          "teamId": "france",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231388",
+          "scorerName": "Kylian Mbappé",
+          "teamId": "france",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760491": {
+      "kickoffUtc": "2026-07-01T02:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-233075",
+          "scorerName": "Julián Quiñones",
+          "teamId": "mexico",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-167060",
+          "scorerName": "Raúl Jiménez",
+          "teamId": "mexico",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760495": {
+      "kickoffUtc": "2026-07-01T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-352285",
+          "scorerName": "Brian Cipenga",
+          "teamId": "congo-dr",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-142200",
+          "scorerName": "Harry Kane",
+          "teamId": "england",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-142200",
+          "scorerName": "Harry Kane",
+          "teamId": "england",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760493": {
+      "kickoffUtc": "2026-07-01T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-324991",
+          "scorerName": "Habib Diarra",
+          "teamId": "senegal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-241012",
+          "scorerName": "Ismaïla Sarr",
+          "teamId": "senegal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-139437",
+          "scorerName": "Romelu Lukaku",
+          "teamId": "belgium",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-193297",
+          "scorerName": "Youri Tielemans",
+          "teamId": "belgium",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-193297",
+          "scorerName": "Youri Tielemans",
+          "teamId": "belgium",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760494": {
+      "kickoffUtc": "2026-07-02T00:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-282643",
+          "scorerName": "Folarin Balogun",
+          "teamId": "united-states",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-301416",
+          "scorerName": "Malik Tillman",
+          "teamId": "united-states",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760497": {
+      "kickoffUtc": "2026-07-02T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-229018",
+          "scorerName": "Mikel Oyarzabal",
+          "teamId": "spain",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-268533",
+          "scorerName": "Pedro Porro",
+          "teamId": "spain",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-229018",
+          "scorerName": "Mikel Oyarzabal",
+          "teamId": "spain",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760496": {
+      "kickoffUtc": "2026-07-02T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-103485",
+          "scorerName": "Ivan Perisic",
+          "teamId": "croatia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-22774",
+          "scorerName": "Cristiano Ronaldo",
+          "teamId": "portugal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-288896",
+          "scorerName": "Gonçalo Ramos",
+          "teamId": "portugal",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760498": {
+      "kickoffUtc": "2026-07-03T03:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-202099",
+          "scorerName": "Breel Embolo",
+          "teamId": "switzerland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-275842",
+          "scorerName": "Dan Ndoye",
+          "teamId": "switzerland",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760499": {
+      "kickoffUtc": "2026-07-03T18:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-299365",
+          "scorerName": "Emam Ashour",
+          "teamId": "egypt",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-119993",
+          "scorerName": "Mohamed Hany",
+          "teamId": "australia",
+          "ownGoal": true
+        }
+      ]
+    },
+    "espn-760500": {
+      "kickoffUtc": "2026-07-03T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-45843",
+          "scorerName": "Lionel Messi",
+          "teamId": "argentina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-246442",
+          "scorerName": "Deroy Duarte",
+          "teamId": "cape-verde",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-233937",
+          "scorerName": "Lisandro Martínez",
+          "teamId": "argentina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-332394",
+          "scorerName": "Sidny Lopes Cabral",
+          "teamId": "cape-verde",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-214683",
+          "scorerName": "Diney Borges",
+          "teamId": "argentina",
+          "ownGoal": true
+        }
+      ]
+    },
+    "espn-760501": {
+      "kickoffUtc": "2026-07-04T01:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-239566",
+          "scorerName": "Jhon Arias",
+          "teamId": "colombia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760502": {
+      "kickoffUtc": "2026-07-04T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-291552",
+          "scorerName": "Azzedine Ounahi",
+          "teamId": "morocco",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291552",
+          "scorerName": "Azzedine Ounahi",
+          "teamId": "morocco",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-276139",
+          "scorerName": "Soufiane Rahimi",
+          "teamId": "morocco",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760503": {
+      "kickoffUtc": "2026-07-04T21:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-231388",
+          "scorerName": "Kylian Mbappé",
+          "teamId": "france",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760504": {
+      "kickoffUtc": "2026-07-05T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-253989",
+          "scorerName": "Erling Haaland",
+          "teamId": "norway",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-253989",
+          "scorerName": "Erling Haaland",
+          "teamId": "norway",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-132948",
+          "scorerName": "Neymar",
+          "teamId": "brazil",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760505": {
+      "kickoffUtc": "2026-07-06T01:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-291281",
+          "scorerName": "Jude Bellingham",
+          "teamId": "england",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291281",
+          "scorerName": "Jude Bellingham",
+          "teamId": "england",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-233075",
+          "scorerName": "Julián Quiñones",
+          "teamId": "mexico",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-142200",
+          "scorerName": "Harry Kane",
+          "teamId": "england",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-167060",
+          "scorerName": "Raúl Jiménez",
+          "teamId": "mexico",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760506": {
+      "kickoffUtc": "2026-07-06T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-209581",
+          "scorerName": "Mikel Merino",
+          "teamId": "spain",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760507": {
+      "kickoffUtc": "2026-07-07T00:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-296319",
+          "scorerName": "Charles De Ketelaere",
+          "teamId": "belgium",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-301416",
+          "scorerName": "Malik Tillman",
+          "teamId": "united-states",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-296319",
+          "scorerName": "Charles De Ketelaere",
+          "teamId": "belgium",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-193849",
+          "scorerName": "Hans Vanaken",
+          "teamId": "belgium",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-139437",
+          "scorerName": "Romelu Lukaku",
+          "teamId": "belgium",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760509": {
+      "kickoffUtc": "2026-07-07T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-265417",
+          "scorerName": "Yasser Ibrahim",
+          "teamId": "egypt",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-378495",
+          "scorerName": "Mostafa Zico",
+          "teamId": "egypt",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-96970",
+          "scorerName": "Cristian Romero",
+          "teamId": "argentina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-45843",
+          "scorerName": "Lionel Messi",
+          "teamId": "argentina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-285450",
+          "scorerName": "Enzo Fernández",
+          "teamId": "argentina",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760508": {
+      "kickoffUtc": "2026-07-07T20:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-760510": {
+      "kickoffUtc": "2026-07-09T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-231388",
+          "scorerName": "Kylian Mbappé",
+          "teamId": "france",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-229744",
+          "scorerName": "Ousmane Dembélé",
+          "teamId": "france",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760511": {
+      "kickoffUtc": "2026-07-10T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-214596",
+          "scorerName": "Fabián Ruiz",
+          "teamId": "spain",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-296319",
+          "scorerName": "Charles De Ketelaere",
+          "teamId": "belgium",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-209581",
+          "scorerName": "Mikel Merino",
+          "teamId": "spain",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760512": {
+      "kickoffUtc": "2026-07-11T21:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-313415",
+          "scorerName": "Andreas Schjelderup",
+          "teamId": "norway",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291281",
+          "scorerName": "Jude Bellingham",
+          "teamId": "england",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291281",
+          "scorerName": "Jude Bellingham",
+          "teamId": "england",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760513": {
+      "kickoffUtc": "2026-07-12T01:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-249299",
+          "scorerName": "Alexis Mac Allister",
+          "teamId": "argentina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-275842",
+          "scorerName": "Dan Ndoye",
+          "teamId": "switzerland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-277206",
+          "scorerName": "Julián Álvarez",
+          "teamId": "argentina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-219713",
+          "scorerName": "Lautaro Martínez",
+          "teamId": "argentina",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760514": {
+      "kickoffUtc": "2026-07-14T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-229018",
+          "scorerName": "Mikel Oyarzabal",
+          "teamId": "spain",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-268533",
+          "scorerName": "Pedro Porro",
+          "teamId": "spain",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760515": {
+      "kickoffUtc": "2026-07-15T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-268782",
+          "scorerName": "Anthony Gordon",
+          "teamId": "england",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-285450",
+          "scorerName": "Enzo Fernández",
+          "teamId": "argentina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-219713",
+          "scorerName": "Lautaro Martínez",
+          "teamId": "argentina",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760516": {
+      "kickoffUtc": "2026-07-18T21:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-238262",
+          "scorerName": "Declan Rice",
+          "teamId": "england",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231859",
+          "scorerName": "Ezri Konsa",
+          "teamId": "england",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-280555",
+          "scorerName": "Bukayo Saka",
+          "teamId": "england",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-280555",
+          "scorerName": "Bukayo Saka",
+          "teamId": "england",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231388",
+          "scorerName": "Kylian Mbappé",
+          "teamId": "france",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-328238",
+          "scorerName": "Bradley Barcola",
+          "teamId": "france",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231388",
+          "scorerName": "Kylian Mbappé",
+          "teamId": "france",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-280555",
+          "scorerName": "Bukayo Saka",
+          "teamId": "england",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-229744",
+          "scorerName": "Ousmane Dembélé",
+          "teamId": "france",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291281",
+          "scorerName": "Jude Bellingham",
+          "teamId": "england",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760517": {
+      "kickoffUtc": "2026-07-19T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-265869",
+          "scorerName": "Ferran Torres",
+          "teamId": "spain",
+          "ownGoal": false
+        }
+      ]
+    }
+  }
+}

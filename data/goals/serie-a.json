@@ -3972,6 +3972,32 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401875011": {
+      "kickoffUtc": "2026-12-07T17:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-283375",
+          "scorerName": "Kieron Bowie",
+          "teamId": "sassuolo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-286317",
+          "scorerName": "Andrea Adorante",
+          "assistId": "espn-346916",
+          "assistName": "Antoine Hainaut",
+          "teamId": "venezia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-286317",
+          "scorerName": "Andrea Adorante",
+          "teamId": "venezia",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

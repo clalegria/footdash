@@ -1,0 +1,77 @@
+{
+  "season": "2026",
+  "matches": {
+    "espn-761387": {
+      "kickoffUtc": "2026-03-26T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-283029",
+          "scorerName": "Liam van Gelderen",
+          "teamId": "suriname",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-353041",
+          "scorerName": "Moises Paniagua",
+          "teamId": "bolivia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-330665",
+          "scorerName": "Miguel Terceros",
+          "teamId": "bolivia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-761388": {
+      "kickoffUtc": "2026-03-27T03:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-352804",
+          "scorerName": "Bailey Cadamarteri",
+          "teamId": "jamaica",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-761389": {
+      "kickoffUtc": "2026-03-31T21:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-229524",
+          "scorerName": "Axel Tuanzebe",
+          "teamId": "congo-dr",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-761390": {
+      "kickoffUtc": "2026-04-01T03:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-330579",
+          "scorerName": "Ali Al-Hamadi",
+          "teamId": "iraq",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-353041",
+          "scorerName": "Moises Paniagua",
+          "teamId": "bolivia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-244677",
+          "scorerName": "Aymen Hussein",
+          "teamId": "iraq",
+          "ownGoal": false
+        }
+      ]
+    }
+  }
+}

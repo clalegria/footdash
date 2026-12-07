@@ -1,0 +1,1007 @@
+{
+  "season": "2024",
+  "matches": {
+    "espn-690573": {
+      "kickoffUtc": "2024-06-14T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-303748",
+          "scorerName": "Florian Wirtz",
+          "teamId": "germany",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-303821",
+          "scorerName": "Jamal Musiala",
+          "teamId": "germany",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231182",
+          "scorerName": "Kai Havertz",
+          "teamId": "germany",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-170257",
+          "scorerName": "Niclas Füllkrug",
+          "teamId": "germany",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-169438",
+          "scorerName": "Antonio Rüdiger",
+          "teamId": "scotland",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-159142",
+          "scorerName": "Emre Can",
+          "teamId": "germany",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690574": {
+      "kickoffUtc": "2024-06-15T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-239533",
+          "scorerName": "Kwadwo Duah",
+          "teamId": "switzerland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-245623",
+          "scorerName": "Michel Aebischer",
+          "teamId": "switzerland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-246666",
+          "scorerName": "Barnabás Varga",
+          "teamId": "hungary",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-202099",
+          "scorerName": "Breel Embolo",
+          "teamId": "switzerland",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690575": {
+      "kickoffUtc": "2024-06-15T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-154446",
+          "scorerName": "Álvaro Morata",
+          "teamId": "spain",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-214596",
+          "scorerName": "Fabián Ruiz",
+          "teamId": "spain",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-168531",
+          "scorerName": "Dani Carvajal",
+          "teamId": "spain",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690576": {
+      "kickoffUtc": "2024-06-15T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-252559",
+          "scorerName": "Nedim Bajrami",
+          "teamId": "albania",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-249280",
+          "scorerName": "Alessandro Bastoni",
+          "teamId": "italy",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-204441",
+          "scorerName": "Nicolò Barella",
+          "teamId": "italy",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690579": {
+      "kickoffUtc": "2024-06-16T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-257211",
+          "scorerName": "Adam Buksa",
+          "teamId": "poland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-249524",
+          "scorerName": "Cody Gakpo",
+          "teamId": "netherlands",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-177042",
+          "scorerName": "Wout Weghorst",
+          "teamId": "netherlands",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690577": {
+      "kickoffUtc": "2024-06-16T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-144130",
+          "scorerName": "Christian Eriksen",
+          "teamId": "denmark",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-177994",
+          "scorerName": "Erik Janza",
+          "teamId": "slovenia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690578": {
+      "kickoffUtc": "2024-06-16T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-291281",
+          "scorerName": "Jude Bellingham",
+          "teamId": "england",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690582": {
+      "kickoffUtc": "2024-06-17T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-176678",
+          "scorerName": "Nicolae Stanciu",
+          "teamId": "romania",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-239738",
+          "scorerName": "Razvan Marin",
+          "teamId": "romania",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-262595",
+          "scorerName": "Denis Dragus",
+          "teamId": "romania",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690581": {
+      "kickoffUtc": "2024-06-17T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-175766",
+          "scorerName": "Ivan Schranz",
+          "teamId": "slovakia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690580": {
+      "kickoffUtc": "2024-06-17T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-231674",
+          "scorerName": "Maximilian Wöber",
+          "teamId": "france",
+          "ownGoal": true
+        }
+      ]
+    },
+    "espn-690583": {
+      "kickoffUtc": "2024-06-18T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-266002",
+          "scorerName": "Mert Müldür",
+          "teamId": "turkiye",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-300002",
+          "scorerName": "Georges Mikautadze",
+          "teamId": "georgia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-310452",
+          "scorerName": "Arda Güler",
+          "teamId": "turkiye",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-306789",
+          "scorerName": "Kerem Aktürkoglu",
+          "teamId": "turkiye",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690584": {
+      "kickoffUtc": "2024-06-18T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-294618",
+          "scorerName": "Lukás Provod",
+          "teamId": "czechia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-322510",
+          "scorerName": "Robin Hranác",
+          "teamId": "portugal",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-312659",
+          "scorerName": "Francisco Conceição",
+          "teamId": "portugal",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690586": {
+      "kickoffUtc": "2024-06-19T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-226180",
+          "scorerName": "Qazim Laçi",
+          "teamId": "albania",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-139520",
+          "scorerName": "Andrej Kramaric",
+          "teamId": "croatia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-208608",
+          "scorerName": "Klaus Gjasula",
+          "teamId": "croatia",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-208608",
+          "scorerName": "Klaus Gjasula",
+          "teamId": "albania",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690587": {
+      "kickoffUtc": "2024-06-19T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-303821",
+          "scorerName": "Jamal Musiala",
+          "teamId": "germany",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-131424",
+          "scorerName": "Ilkay Gündogan",
+          "teamId": "germany",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690585": {
+      "kickoffUtc": "2024-06-19T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-255850",
+          "scorerName": "Scott McTominay",
+          "teamId": "scotland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-136775",
+          "scorerName": "Xherdan Shaqiri",
+          "teamId": "switzerland",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690589": {
+      "kickoffUtc": "2024-06-20T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-289791",
+          "scorerName": "Zan Karnicnik",
+          "teamId": "slovenia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-221332",
+          "scorerName": "Luka Jovic",
+          "teamId": "serbia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690590": {
+      "kickoffUtc": "2024-06-20T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-142200",
+          "scorerName": "Harry Kane",
+          "teamId": "england",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-274911",
+          "scorerName": "Morten Hjulmand",
+          "teamId": "denmark",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690588": {
+      "kickoffUtc": "2024-06-20T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-298329",
+          "scorerName": "Riccardo Calafiori",
+          "teamId": "spain",
+          "ownGoal": true
+        }
+      ]
+    },
+    "espn-690593": {
+      "kickoffUtc": "2024-06-21T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-175766",
+          "scorerName": "Ivan Schranz",
+          "teamId": "slovakia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-262505",
+          "scorerName": "Mykola Shaparenko",
+          "teamId": "ukraine",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-219543",
+          "scorerName": "Roman Yaremchuk",
+          "teamId": "ukraine",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690591": {
+      "kickoffUtc": "2024-06-21T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-149904",
+          "scorerName": "Gernot Trauner",
+          "teamId": "austria",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-237666",
+          "scorerName": "Krzysztof Piatek",
+          "teamId": "poland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-274897",
+          "scorerName": "Christoph Baumgartner",
+          "teamId": "austria",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-98193",
+          "scorerName": "Marko Arnautovic",
+          "teamId": "austria",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690592": {
+      "kickoffUtc": "2024-06-21T19:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-690596": {
+      "kickoffUtc": "2024-06-22T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-300002",
+          "scorerName": "Georges Mikautadze",
+          "teamId": "georgia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-212330",
+          "scorerName": "Patrik Schick",
+          "teamId": "czechia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690595": {
+      "kickoffUtc": "2024-06-22T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-199833",
+          "scorerName": "Bernardo Silva",
+          "teamId": "portugal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-322807",
+          "scorerName": "Samet Akaydin",
+          "teamId": "portugal",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-124091",
+          "scorerName": "Bruno Fernandes",
+          "teamId": "portugal",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690594": {
+      "kickoffUtc": "2024-06-22T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-193297",
+          "scorerName": "Youri Tielemans",
+          "teamId": "belgium",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-134947",
+          "scorerName": "Kevin De Bruyne",
+          "teamId": "belgium",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690597": {
+      "kickoffUtc": "2024-06-23T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-328290",
+          "scorerName": "Kevin Csoboth",
+          "teamId": "hungary",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690598": {
+      "kickoffUtc": "2024-06-23T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-275842",
+          "scorerName": "Dan Ndoye",
+          "teamId": "switzerland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-170257",
+          "scorerName": "Niclas Füllkrug",
+          "teamId": "germany",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690599": {
+      "kickoffUtc": "2024-06-24T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-76762",
+          "scorerName": "Luka Modric",
+          "teamId": "croatia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-204669",
+          "scorerName": "Mattia Zaccagni",
+          "teamId": "italy",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690600": {
+      "kickoffUtc": "2024-06-24T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-265869",
+          "scorerName": "Ferran Torres",
+          "teamId": "spain",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690603": {
+      "kickoffUtc": "2024-06-25T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-259481",
+          "scorerName": "Donyell Malen",
+          "teamId": "austria",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-249524",
+          "scorerName": "Cody Gakpo",
+          "teamId": "netherlands",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-238296",
+          "scorerName": "Romano Schmid",
+          "teamId": "austria",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-159255",
+          "scorerName": "Memphis Depay",
+          "teamId": "netherlands",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-173907",
+          "scorerName": "Marcel Sabitzer",
+          "teamId": "austria",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690604": {
+      "kickoffUtc": "2024-06-25T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-231388",
+          "scorerName": "Kylian Mbappé",
+          "teamId": "france",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-125824",
+          "scorerName": "Robert Lewandowski",
+          "teamId": "poland",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690601": {
+      "kickoffUtc": "2024-06-25T19:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-690602": {
+      "kickoffUtc": "2024-06-25T19:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-690605": {
+      "kickoffUtc": "2024-06-26T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-206072",
+          "scorerName": "Ondrej Duda",
+          "teamId": "slovakia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-239738",
+          "scorerName": "Razvan Marin",
+          "teamId": "romania",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690606": {
+      "kickoffUtc": "2024-06-26T16:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-690607": {
+      "kickoffUtc": "2024-06-26T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-274745",
+          "scorerName": "Khvicha Kvaratskhelia",
+          "teamId": "georgia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-300002",
+          "scorerName": "Georges Mikautadze",
+          "teamId": "georgia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690608": {
+      "kickoffUtc": "2024-06-26T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-170785",
+          "scorerName": "Hakan Çalhanoglu",
+          "teamId": "turkiye",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-230666",
+          "scorerName": "Tomás Soucek",
+          "teamId": "czechia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-136585",
+          "scorerName": "Cenk Tosun",
+          "teamId": "turkiye",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-703931": {
+      "kickoffUtc": "2024-06-29T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-152600",
+          "scorerName": "Remo Freuler",
+          "teamId": "switzerland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259513",
+          "scorerName": "Rubén Vargas",
+          "teamId": "switzerland",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-703932": {
+      "kickoffUtc": "2024-06-29T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-231182",
+          "scorerName": "Kai Havertz",
+          "teamId": "germany",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-303821",
+          "scorerName": "Jamal Musiala",
+          "teamId": "germany",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-703933": {
+      "kickoffUtc": "2024-06-30T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-175766",
+          "scorerName": "Ivan Schranz",
+          "teamId": "slovakia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291281",
+          "scorerName": "Jude Bellingham",
+          "teamId": "england",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-142200",
+          "scorerName": "Harry Kane",
+          "teamId": "england",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-703934": {
+      "kickoffUtc": "2024-06-30T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-214888",
+          "scorerName": "Robin Le Normand",
+          "teamId": "georgia",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-231828",
+          "scorerName": "Rodri",
+          "teamId": "spain",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-214596",
+          "scorerName": "Fabián Ruiz",
+          "teamId": "spain",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-312146",
+          "scorerName": "Nico Williams",
+          "teamId": "spain",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-227765",
+          "scorerName": "Dani Olmo",
+          "teamId": "spain",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-703935": {
+      "kickoffUtc": "2024-07-01T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-125086",
+          "scorerName": "Jan Vertonghen",
+          "teamId": "france",
+          "ownGoal": true
+        }
+      ]
+    },
+    "espn-703936": {
+      "kickoffUtc": "2024-07-01T19:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-703937": {
+      "kickoffUtc": "2024-07-02T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-249524",
+          "scorerName": "Cody Gakpo",
+          "teamId": "netherlands",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259481",
+          "scorerName": "Donyell Malen",
+          "teamId": "netherlands",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259481",
+          "scorerName": "Donyell Malen",
+          "teamId": "netherlands",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-703938": {
+      "kickoffUtc": "2024-07-02T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-267178",
+          "scorerName": "Merih Demiral",
+          "teamId": "turkiye",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-267178",
+          "scorerName": "Merih Demiral",
+          "teamId": "turkiye",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-146804",
+          "scorerName": "Michael Gregoritsch",
+          "teamId": "austria",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-703939": {
+      "kickoffUtc": "2024-07-05T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-227765",
+          "scorerName": "Dani Olmo",
+          "teamId": "spain",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-303748",
+          "scorerName": "Florian Wirtz",
+          "teamId": "germany",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-209581",
+          "scorerName": "Mikel Merino",
+          "teamId": "spain",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-703940": {
+      "kickoffUtc": "2024-07-05T19:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-703941": {
+      "kickoffUtc": "2024-07-06T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-202099",
+          "scorerName": "Breel Embolo",
+          "teamId": "switzerland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-280555",
+          "scorerName": "Bukayo Saka",
+          "teamId": "england",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-703942": {
+      "kickoffUtc": "2024-07-06T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-322807",
+          "scorerName": "Samet Akaydin",
+          "teamId": "turkiye",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-141443",
+          "scorerName": "Stefan de Vrij",
+          "teamId": "netherlands",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-266002",
+          "scorerName": "Mert Müldür",
+          "teamId": "netherlands",
+          "ownGoal": true
+        }
+      ]
+    },
+    "espn-703943": {
+      "kickoffUtc": "2024-07-09T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-252971",
+          "scorerName": "Randal Kolo Muani",
+          "teamId": "france",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-362150",
+          "scorerName": "Lamine Yamal",
+          "teamId": "spain",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-227765",
+          "scorerName": "Dani Olmo",
+          "teamId": "spain",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-703944": {
+      "kickoffUtc": "2024-07-10T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-332962",
+          "scorerName": "Xavi Simons",
+          "teamId": "netherlands",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-142200",
+          "scorerName": "Harry Kane",
+          "teamId": "england",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-198825",
+          "scorerName": "Ollie Watkins",
+          "teamId": "england",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-703945": {
+      "kickoffUtc": "2024-07-14T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-312146",
+          "scorerName": "Nico Williams",
+          "teamId": "spain",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-296395",
+          "scorerName": "Cole Palmer",
+          "teamId": "england",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-229018",
+          "scorerName": "Mikel Oyarzabal",
+          "teamId": "spain",
+          "ownGoal": false
+        }
+      ]
+    }
+  }
+}

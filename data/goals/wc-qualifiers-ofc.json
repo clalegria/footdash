@@ -1,0 +1,551 @@
+{
+  "season": "2026",
+  "matches": {
+    "espn-715878": {
+      "kickoffUtc": "2024-09-05T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-391513",
+          "scorerName": "Viliami Tikoipau",
+          "teamId": "tonga",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-254961",
+          "scorerName": "Hemaloto Polovili",
+          "teamId": "tonga",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-391486",
+          "scorerName": "Tacettin Kumsuz",
+          "teamId": "cook-islands",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-391531",
+          "scorerName": "Christopher Kefu",
+          "teamId": "tonga",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-715877": {
+      "kickoffUtc": "2024-09-06T02:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-391560",
+          "scorerName": "Dilo Tumua",
+          "teamId": "samoa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-391559",
+          "scorerName": "Jarvis Vaai Filimalae",
+          "teamId": "samoa",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-720813": {
+      "kickoffUtc": "2024-09-09T02:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-391516",
+          "scorerName": "Ulafala Sonasi",
+          "teamId": "tonga",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-391554",
+          "scorerName": "Luke Salisbury",
+          "teamId": "samoa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-391568",
+          "scorerName": "Jefferson Fa'amatau",
+          "teamId": "samoa",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-720815": {
+      "kickoffUtc": "2024-10-10T04:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-236543",
+          "scorerName": "Joseph Athalé",
+          "teamId": "new-caledonia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-173885",
+          "scorerName": "Georges Gope-Fenepej",
+          "teamId": "new-caledonia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-236533",
+          "scorerName": "Tommy Semmy",
+          "teamId": "papua-new-guinea",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-338010",
+          "scorerName": "Germain Haéwégéné",
+          "teamId": "new-caledonia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-720816": {
+      "kickoffUtc": "2024-10-10T07:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-391478",
+          "scorerName": "Rahul Krishna",
+          "teamId": "fiji",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-720817": {
+      "kickoffUtc": "2024-10-11T02:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-266555",
+          "scorerName": "Elijah Just",
+          "teamId": "new-zealand",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-134190",
+          "scorerName": "Chris Wood",
+          "teamId": "new-zealand",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-277113",
+          "scorerName": "Ben Waine",
+          "teamId": "new-zealand",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-720818": {
+      "kickoffUtc": "2024-10-12T03:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-268456",
+          "scorerName": "Alex Saniel",
+          "teamId": "vanuatu",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-268457",
+          "scorerName": "John Alick",
+          "teamId": "vanuatu",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-391558",
+          "scorerName": "Nathan Viliamu",
+          "teamId": "samoa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-268457",
+          "scorerName": "John Alick",
+          "teamId": "vanuatu",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-236497",
+          "scorerName": "Bong Kalo",
+          "teamId": "vanuatu",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-720819": {
+      "kickoffUtc": "2024-11-14T03:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-236543",
+          "scorerName": "Joseph Athalé",
+          "teamId": "new-caledonia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297572",
+          "scorerName": "Raphael Le'ai",
+          "teamId": "solomon-islands",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-338157",
+          "scorerName": "Javin Alick",
+          "teamId": "solomon-islands",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-236543",
+          "scorerName": "Joseph Athalé",
+          "teamId": "new-caledonia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-382681",
+          "scorerName": "Gérard Waia",
+          "teamId": "new-caledonia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-720820": {
+      "kickoffUtc": "2024-11-14T06:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-382670",
+          "scorerName": "Joseph Joe",
+          "teamId": "papua-new-guinea",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-19376",
+          "scorerName": "Thomas Dunn",
+          "teamId": "fiji",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-337977",
+          "scorerName": "Ati Kepo",
+          "teamId": "papua-new-guinea",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-197133",
+          "scorerName": "Roy Krishna",
+          "teamId": "fiji",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-173950",
+          "scorerName": "Raymond Gunemba",
+          "teamId": "papua-new-guinea",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-393842",
+          "scorerName": "Merrill Nand",
+          "teamId": "fiji",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-720821": {
+      "kickoffUtc": "2024-11-15T03:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-288547",
+          "scorerName": "Eddy Kaspard",
+          "teamId": "tahiti",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-335050",
+          "scorerName": "Benoît Mathon",
+          "teamId": "tahiti",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-141286",
+          "scorerName": "Teaonui Tehau",
+          "teamId": "tahiti",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-720822": {
+      "kickoffUtc": "2024-11-15T06:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-297803",
+          "scorerName": "Matthew Garbett",
+          "teamId": "new-zealand",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-355442",
+          "scorerName": "Jordy Tasip",
+          "teamId": "vanuatu",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-134190",
+          "scorerName": "Chris Wood",
+          "teamId": "new-zealand",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-134190",
+          "scorerName": "Chris Wood",
+          "teamId": "new-zealand",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-367427",
+          "scorerName": "Tyler Bindon",
+          "teamId": "new-zealand",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-367427",
+          "scorerName": "Tyler Bindon",
+          "teamId": "new-zealand",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-266555",
+          "scorerName": "Elijah Just",
+          "teamId": "new-zealand",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-228283",
+          "scorerName": "Sarpreet Singh",
+          "teamId": "new-zealand",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-228279",
+          "scorerName": "Callum McCowatt",
+          "teamId": "new-zealand",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-720823": {
+      "kickoffUtc": "2024-11-17T03:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-197133",
+          "scorerName": "Roy Krishna",
+          "teamId": "fiji",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-270619",
+          "scorerName": "Jean-Jacques Katrawa",
+          "teamId": "new-caledonia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-720824": {
+      "kickoffUtc": "2024-11-17T06:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-217025",
+          "scorerName": "Junior David",
+          "teamId": "solomon-islands",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231354",
+          "scorerName": "Micah Lea'alafa",
+          "teamId": "solomon-islands",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-236533",
+          "scorerName": "Tommy Semmy",
+          "teamId": "papua-new-guinea",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-720825": {
+      "kickoffUtc": "2024-11-18T03:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-256620",
+          "scorerName": "Jonathan Spokeyjack",
+          "teamId": "tahiti",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-335050",
+          "scorerName": "Benoît Mathon",
+          "teamId": "tahiti",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-720826": {
+      "kickoffUtc": "2024-11-18T06:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-228279",
+          "scorerName": "Callum McCowatt",
+          "teamId": "new-zealand",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-134190",
+          "scorerName": "Chris Wood",
+          "teamId": "new-zealand",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-134190",
+          "scorerName": "Chris Wood",
+          "teamId": "new-zealand",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-134190",
+          "scorerName": "Chris Wood",
+          "teamId": "new-zealand",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297798",
+          "scorerName": "Marko Stamenic",
+          "teamId": "new-zealand",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-254441",
+          "scorerName": "Francis de Vries",
+          "teamId": "new-zealand",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-266555",
+          "scorerName": "Elijah Just",
+          "teamId": "new-zealand",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-277113",
+          "scorerName": "Ben Waine",
+          "teamId": "new-zealand",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-723663": {
+      "kickoffUtc": "2025-03-21T02:10:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-173885",
+          "scorerName": "Georges Gope-Fenepej",
+          "teamId": "new-caledonia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-173885",
+          "scorerName": "Georges Gope-Fenepej",
+          "teamId": "new-caledonia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-338170",
+          "scorerName": "Lues Waya",
+          "teamId": "new-caledonia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-723664": {
+      "kickoffUtc": "2025-03-21T06:10:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-134190",
+          "scorerName": "Chris Wood",
+          "teamId": "new-zealand",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-228283",
+          "scorerName": "Sarpreet Singh",
+          "teamId": "new-zealand",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-367427",
+          "scorerName": "Tyler Bindon",
+          "teamId": "new-zealand",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-159470",
+          "scorerName": "Tim Payne",
+          "teamId": "new-zealand",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-134190",
+          "scorerName": "Chris Wood",
+          "teamId": "new-zealand",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-134190",
+          "scorerName": "Chris Wood",
+          "teamId": "new-zealand",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-175958",
+          "scorerName": "Kosta Barbarouses",
+          "teamId": "new-zealand",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-734945": {
+      "kickoffUtc": "2025-03-24T06:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-101934",
+          "scorerName": "Michael Boxall",
+          "teamId": "new-zealand",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-175958",
+          "scorerName": "Kosta Barbarouses",
+          "teamId": "new-zealand",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-266555",
+          "scorerName": "Elijah Just",
+          "teamId": "new-zealand",
+          "ownGoal": false
+        }
+      ]
+    }
+  }
+}

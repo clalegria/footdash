@@ -1,0 +1,393 @@
+{
+  "season": "2026",
+  "matches": {
+    "espn-401869753": {
+      "kickoffUtc": "2026-06-28T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-376422",
+          "scorerName": "Daniel Yañez",
+          "teamId": "spain-u19",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-403582",
+          "scorerName": "Xavi Espart",
+          "teamId": "spain-u19",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-411284",
+          "scorerName": "José Morante",
+          "teamId": "spain-u19",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-411284",
+          "scorerName": "José Morante",
+          "teamId": "spain-u19",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-376425",
+          "scorerName": "Quim Junyent",
+          "teamId": "spain-u19",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-417403",
+          "scorerName": "Sergio Esteban",
+          "teamId": "spain-u19",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-421875",
+          "scorerName": "Luis Lines",
+          "teamId": "spain-u19",
+          "ownGoal": true
+        }
+      ]
+    },
+    "espn-401869419": {
+      "kickoffUtc": "2026-06-28T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-379180",
+          "scorerName": "Francis-Ikechukwu Onyeka",
+          "teamId": "germany-u19",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3099571",
+          "scorerName": "Gustav Schjøtt",
+          "teamId": "germany-u19",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-376056",
+          "scorerName": "Otto Stange",
+          "teamId": "germany-u19",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-386359",
+          "scorerName": "Olti Hyseni",
+          "teamId": "denmark-u19",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-7421",
+          "scorerName": "William Martin",
+          "teamId": "denmark-u19",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-376056",
+          "scorerName": "Otto Stange",
+          "teamId": "germany-u19",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3099572",
+          "scorerName": "Alfred Gøthler",
+          "teamId": "denmark-u19",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401869420": {
+      "kickoffUtc": "2026-06-29T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-387723",
+          "scorerName": "Mattia Liberali",
+          "teamId": "italy-u19",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-410613",
+          "scorerName": "Jamal Iddrissou",
+          "teamId": "italy-u19",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401869421": {
+      "kickoffUtc": "2026-06-29T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-388564",
+          "scorerName": "Ivan Baric",
+          "teamId": "croatia-u19",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-386460",
+          "scorerName": "Dmytro Bohdanov",
+          "teamId": "ukraine-u19",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3098514",
+          "scorerName": "Nikita Kaliuzhnyi",
+          "teamId": "ukraine-u19",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422264",
+          "scorerName": "Pavlo Liusyn",
+          "teamId": "ukraine-u19",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401869422": {
+      "kickoffUtc": "2026-07-01T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-194253",
+          "scorerName": "Hugo López",
+          "teamId": "spain-u19",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-194718",
+          "scorerName": "Ousmane Diallo",
+          "teamId": "spain-u19",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-411284",
+          "scorerName": "José Morante",
+          "teamId": "spain-u19",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401869754": {
+      "kickoffUtc": "2026-07-01T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-379180",
+          "scorerName": "Francis-Ikechukwu Onyeka",
+          "teamId": "germany-u19",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-408703",
+          "scorerName": "Montrell Culbreath",
+          "teamId": "germany-u19",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-376056",
+          "scorerName": "Otto Stange",
+          "teamId": "germany-u19",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3099575",
+          "scorerName": "Jykese Fields",
+          "teamId": "germany-u19",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401869423": {
+      "kickoffUtc": "2026-07-02T13:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401869424": {
+      "kickoffUtc": "2026-07-02T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-421869",
+          "scorerName": "Dorde Rankovic",
+          "teamId": "serbia-u19",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-381700",
+          "scorerName": "Vitaliy Hlyut",
+          "teamId": "ukraine-u19",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-381700",
+          "scorerName": "Vitaliy Hlyut",
+          "teamId": "ukraine-u19",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401869425": {
+      "kickoffUtc": "2026-07-04T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-417403",
+          "scorerName": "Sergio Esteban",
+          "teamId": "spain-u19",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-417403",
+          "scorerName": "Sergio Esteban",
+          "teamId": "spain-u19",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-194718",
+          "scorerName": "Ousmane Diallo",
+          "teamId": "spain-u19",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-411284",
+          "scorerName": "José Morante",
+          "teamId": "spain-u19",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401869755": {
+      "kickoffUtc": "2026-07-04T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-386359",
+          "scorerName": "Olti Hyseni",
+          "teamId": "denmark-u19",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3099569",
+          "scorerName": "Hjalte Morel Lærke",
+          "teamId": "denmark-u19",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-386359",
+          "scorerName": "Olti Hyseni",
+          "teamId": "denmark-u19",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401869426": {
+      "kickoffUtc": "2026-07-05T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-416504",
+          "scorerName": "Lovro Chelfi",
+          "teamId": "croatia-u19",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3098578",
+          "scorerName": "Dino Godec",
+          "teamId": "croatia-u19",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-398005",
+          "scorerName": "Patrice Covic",
+          "teamId": "croatia-u19",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401869747": {
+      "kickoffUtc": "2026-07-05T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-3098516",
+          "scorerName": "Bohdan Olychenko",
+          "teamId": "ukraine-u19",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401869748": {
+      "kickoffUtc": "2026-07-08T13:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401869749": {
+      "kickoffUtc": "2026-07-08T15:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-403582",
+          "scorerName": "Xavi Espart",
+          "teamId": "spain-u19",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-178237",
+          "scorerName": "Jorge Salinas",
+          "teamId": "spain-u19",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-194718",
+          "scorerName": "Ousmane Diallo",
+          "teamId": "spain-u19",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401869750": {
+      "kickoffUtc": "2026-07-08T18:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-381700",
+          "scorerName": "Vitaliy Hlyut",
+          "teamId": "ukraine-u19",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-376056",
+          "scorerName": "Otto Stange",
+          "teamId": "germany-u19",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-379180",
+          "scorerName": "Francis-Ikechukwu Onyeka",
+          "teamId": "germany-u19",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401869751": {
+      "kickoffUtc": "2026-07-11T18:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-194253",
+          "scorerName": "Hugo López",
+          "teamId": "spain-u19",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-330352",
+          "scorerName": "Mario Rivas",
+          "teamId": "spain-u19",
+          "ownGoal": false
+        }
+      ]
+    }
+  }
+}

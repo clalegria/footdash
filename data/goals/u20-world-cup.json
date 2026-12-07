@@ -1,0 +1,1209 @@
+{
+  "season": "2025",
+  "matches": {
+    "espn-736132": {
+      "kickoffUtc": "2025-09-27T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-384984",
+          "scorerName": "Hennadii Synchuk",
+          "teamId": "ukraine-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-406305",
+          "scorerName": "Oleksandr Pishchur",
+          "teamId": "ukraine-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-371576",
+          "scorerName": "Kim Myeong-Jun",
+          "teamId": "south-korea-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-736151": {
+      "kickoffUtc": "2025-09-27T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-362961",
+          "scorerName": "Rion Ichihara",
+          "teamId": "japan-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-359859",
+          "scorerName": "Hisatsugu Ishii",
+          "teamId": "japan-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-736133": {
+      "kickoffUtc": "2025-09-27T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-384667",
+          "scorerName": "Lautaro Millán",
+          "teamId": "chile-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-32752",
+          "scorerName": "Nathan Walker",
+          "teamId": "new-zealand-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-380433",
+          "scorerName": "Ian Gargues",
+          "teamId": "chile-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-736152": {
+      "kickoffUtc": "2025-09-27T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-372110",
+          "scorerName": "Martín Krug",
+          "teamId": "panama-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-399687",
+          "scorerName": "Alexandro Maidana",
+          "teamId": "paraguay-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-349723",
+          "scorerName": "Enso González",
+          "teamId": "paraguay-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-362943",
+          "scorerName": "Giovani Herbert",
+          "teamId": "panama-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-358640",
+          "scorerName": "Tiago Caballero",
+          "teamId": "paraguay-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-736153": {
+      "kickoffUtc": "2025-09-28T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-390389",
+          "scorerName": "Yassir Zabiri",
+          "teamId": "morocco-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-379012",
+          "scorerName": "Gessime Yassine",
+          "teamId": "morocco-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-736154": {
+      "kickoffUtc": "2025-09-28T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-372786",
+          "scorerName": "Mattia Mannini",
+          "teamId": "italy-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-736134": {
+      "kickoffUtc": "2025-09-28T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-371484",
+          "scorerName": "Alejo Sarco",
+          "teamId": "argentina-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-371484",
+          "scorerName": "Alejo Sarco",
+          "teamId": "argentina-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-370211",
+          "scorerName": "Karel Pérez",
+          "teamId": "cuba-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-371489",
+          "scorerName": "Ian Subiabre",
+          "teamId": "argentina-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-736135": {
+      "kickoffUtc": "2025-09-28T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-365134",
+          "scorerName": "Alexéi Domínguez",
+          "teamId": "mexico-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-382963",
+          "scorerName": "Rafael Coutinho",
+          "teamId": "brazil-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-376480",
+          "scorerName": "Luighi Hanri",
+          "teamId": "brazil-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-372152",
+          "scorerName": "Diego Ochoa",
+          "teamId": "mexico-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-736136": {
+      "kickoffUtc": "2025-09-29T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-379227",
+          "scorerName": "Anthony Bermont",
+          "teamId": "france-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-382821",
+          "scorerName": "Ahshene Jody Lee",
+          "teamId": "south-africa-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-356651",
+          "scorerName": "Lucas Michel",
+          "teamId": "france-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-736137": {
+      "kickoffUtc": "2025-09-29T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-356399",
+          "scorerName": "Rasmus Holten",
+          "teamId": "norway-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-736138": {
+      "kickoffUtc": "2025-09-29T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-336456",
+          "scorerName": "Óscar Perea",
+          "teamId": "colombia-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-736155": {
+      "kickoffUtc": "2025-09-29T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-356358",
+          "scorerName": "Benjamin Cremaschi",
+          "teamId": "united-states-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-356358",
+          "scorerName": "Benjamin Cremaschi",
+          "teamId": "united-states-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-333752",
+          "scorerName": "Niko Tsakiris",
+          "teamId": "united-states-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-366034",
+          "scorerName": "Frankie Westfield",
+          "teamId": "united-states-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-356357",
+          "scorerName": "Nolan Norris",
+          "teamId": "united-states-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-356358",
+          "scorerName": "Benjamin Cremaschi",
+          "teamId": "united-states-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-356357",
+          "scorerName": "Nolan Norris",
+          "teamId": "united-states-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-362812",
+          "scorerName": "Taha Habroune",
+          "teamId": "united-states-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-411054",
+          "scorerName": "Antoine Simane",
+          "teamId": "new-caledonia-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-379024",
+          "scorerName": "Cole Campbell",
+          "teamId": "united-states-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-736139": {
+      "kickoffUtc": "2025-09-30T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-384984",
+          "scorerName": "Hennadii Synchuk",
+          "teamId": "ukraine-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-141631",
+          "scorerName": "Gustavo Herrera",
+          "teamId": "panama-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-736156": {
+      "kickoffUtc": "2025-09-30T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-379200",
+          "scorerName": "Ahmed Gomma",
+          "teamId": "egypt-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-390608",
+          "scorerName": "Luke Brooke-Smith",
+          "teamId": "new-zealand-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-388502",
+          "scorerName": "Xuan Loke",
+          "teamId": "new-zealand-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-736140": {
+      "kickoffUtc": "2025-09-30T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-362961",
+          "scorerName": "Rion Ichihara",
+          "teamId": "japan-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-404834",
+          "scorerName": "Yumeki Yokoyama",
+          "teamId": "japan-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-736157": {
+      "kickoffUtc": "2025-09-30T23:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-736141": {
+      "kickoffUtc": "2025-10-01T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-386238",
+          "scorerName": "Andrea Natali",
+          "teamId": "italy-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-410613",
+          "scorerName": "Jamal Iddrissou",
+          "teamId": "italy-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-391055",
+          "scorerName": "Michael Camejo",
+          "teamId": "cuba-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-391055",
+          "scorerName": "Michael Camejo",
+          "teamId": "cuba-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-736158": {
+      "kickoffUtc": "2025-10-01T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-389575",
+          "scorerName": "Gilberto Mora",
+          "teamId": "mexico-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-399278",
+          "scorerName": "Pablo García",
+          "teamId": "spain-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-330242",
+          "scorerName": "Iker Bravo",
+          "teamId": "spain-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-389575",
+          "scorerName": "Gilberto Mora",
+          "teamId": "mexico-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-736159": {
+      "kickoffUtc": "2025-10-01T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-371484",
+          "scorerName": "Alejo Sarco",
+          "teamId": "argentina-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-361299",
+          "scorerName": "Tomas Perez",
+          "teamId": "argentina-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-358656",
+          "scorerName": "Daniel Bennie",
+          "teamId": "australia-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-371489",
+          "scorerName": "Ian Subiabre",
+          "teamId": "argentina-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-392253",
+          "scorerName": "Santino Andino",
+          "teamId": "argentina-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-736160": {
+      "kickoffUtc": "2025-10-01T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-376535",
+          "scorerName": "Othmane Maamma",
+          "teamId": "morocco-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-390389",
+          "scorerName": "Yassir Zabiri",
+          "teamId": "morocco-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-340588",
+          "scorerName": "Iago Teodoro",
+          "teamId": "brazil-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-736142": {
+      "kickoffUtc": "2025-10-02T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-374519",
+          "scorerName": "Zavier Gozo",
+          "teamId": "united-states-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-329364",
+          "scorerName": "Brooklyn Raines",
+          "teamId": "united-states-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-404655",
+          "scorerName": "Marcos Zambrano-Delgado",
+          "teamId": "united-states-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-736143": {
+      "kickoffUtc": "2025-10-02T20:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-736144": {
+      "kickoffUtc": "2025-10-02T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-411046",
+          "scorerName": "Salihu Nasiru",
+          "teamId": "nigeria-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-391947",
+          "scorerName": "Amar Al Yuhaybi",
+          "teamId": "saudi-arabia-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-411058",
+          "scorerName": "Amos Ochoche",
+          "teamId": "nigeria-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-371390",
+          "scorerName": "Talal Haji",
+          "teamId": "saudi-arabia-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-354311",
+          "scorerName": "Daniel Bameyi",
+          "teamId": "nigeria-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-736161": {
+      "kickoffUtc": "2025-10-02T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-380651",
+          "scorerName": "Siviwe Nkwali",
+          "teamId": "south-africa-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-373828",
+          "scorerName": "Shakeel April",
+          "teamId": "south-africa-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-381646",
+          "scorerName": "Siviwe Magidigidi",
+          "teamId": "south-africa-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-381646",
+          "scorerName": "Siviwe Magidigidi",
+          "teamId": "south-africa-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-404672",
+          "scorerName": "Lazola Maku",
+          "teamId": "south-africa-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-736145": {
+      "kickoffUtc": "2025-10-03T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-371581",
+          "scorerName": "Kim Hyun-Min",
+          "teamId": "south-korea-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-372111",
+          "scorerName": "Kevin Walder",
+          "teamId": "panama-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-404684",
+          "scorerName": "Shin Min-Ha",
+          "teamId": "south-korea-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-736162": {
+      "kickoffUtc": "2025-10-03T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-387501",
+          "scorerName": "Maksym Derkach",
+          "teamId": "ukraine-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-344502",
+          "scorerName": "Cesar Mino",
+          "teamId": "paraguay-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-381333",
+          "scorerName": "Matvii Ponomarenko",
+          "teamId": "ukraine-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-736146": {
+      "kickoffUtc": "2025-10-03T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-384810",
+          "scorerName": "Kosei Ogura",
+          "teamId": "japan-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-328031",
+          "scorerName": "Jayden Smith",
+          "teamId": "japan-u20",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-359859",
+          "scorerName": "Hisatsugu Ishii",
+          "teamId": "japan-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-736163": {
+      "kickoffUtc": "2025-10-03T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-380274",
+          "scorerName": "Nicolás Cárcamo",
+          "teamId": "chile-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-392355",
+          "scorerName": "Ahmed Abdin",
+          "teamId": "egypt-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-397612",
+          "scorerName": "Omar Khedr",
+          "teamId": "egypt-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-736164": {
+      "kickoffUtc": "2025-10-04T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-389575",
+          "scorerName": "Gilberto Mora",
+          "teamId": "mexico-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-736165": {
+      "kickoffUtc": "2025-10-04T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-330242",
+          "scorerName": "Iker Bravo",
+          "teamId": "spain-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-736147": {
+      "kickoffUtc": "2025-10-04T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-371485",
+          "scorerName": "Dylan Gorosito",
+          "teamId": "argentina-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-736166": {
+      "kickoffUtc": "2025-10-04T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-319968",
+          "scorerName": "Max Caputo",
+          "teamId": "australia-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-358656",
+          "scorerName": "Daniel Bennie",
+          "teamId": "australia-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-319968",
+          "scorerName": "Max Caputo",
+          "teamId": "australia-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-398119",
+          "scorerName": "Alessio Raballo",
+          "teamId": "cuba-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-736148": {
+      "kickoffUtc": "2025-10-05T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-319441",
+          "scorerName": "Noah Cobb",
+          "teamId": "united-states-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-318374",
+          "scorerName": "Joshua Wynder",
+          "teamId": "south-africa-u20",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-404669",
+          "scorerName": "Gomolemo Kekana",
+          "teamId": "south-africa-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-736167": {
+      "kickoffUtc": "2025-10-05T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-408181",
+          "scorerName": "Andréa Leborgne",
+          "teamId": "france-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-356651",
+          "scorerName": "Lucas Michel",
+          "teamId": "france-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-408181",
+          "scorerName": "Andréa Leborgne",
+          "teamId": "france-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-356651",
+          "scorerName": "Lucas Michel",
+          "teamId": "france-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-397392",
+          "scorerName": "Gabin Bernardeau",
+          "teamId": "france-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-408181",
+          "scorerName": "Andréa Leborgne",
+          "teamId": "france-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-736149": {
+      "kickoffUtc": "2025-10-05T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-404712",
+          "scorerName": "Kener González",
+          "teamId": "colombia-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-354311",
+          "scorerName": "Daniel Bameyi",
+          "teamId": "nigeria-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-736150": {
+      "kickoffUtc": "2025-10-05T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-386923",
+          "scorerName": "Niklas Fuglestad",
+          "teamId": "norway-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-371390",
+          "scorerName": "Talal Haji",
+          "teamId": "saudi-arabia-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-759740": {
+      "kickoffUtc": "2025-10-07T19:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-399278",
+          "scorerName": "Pablo García",
+          "teamId": "spain-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-759739": {
+      "kickoffUtc": "2025-10-07T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-376557",
+          "scorerName": "Tahiel Jiménez",
+          "teamId": "mexico-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-365476",
+          "scorerName": "Iker Fimbres",
+          "teamId": "mexico-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-387984",
+          "scorerName": "Hugo Camberos",
+          "teamId": "mexico-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-387984",
+          "scorerName": "Hugo Camberos",
+          "teamId": "mexico-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-361187",
+          "scorerName": "Juan Rossel",
+          "teamId": "chile-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-759741": {
+      "kickoffUtc": "2025-10-08T19:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-371484",
+          "scorerName": "Alejo Sarco",
+          "teamId": "argentina-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-376476",
+          "scorerName": "Maher Carrizo",
+          "teamId": "argentina-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-376476",
+          "scorerName": "Maher Carrizo",
+          "teamId": "argentina-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-387661",
+          "scorerName": "Mateo Silvetti",
+          "teamId": "argentina-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-759742": {
+      "kickoffUtc": "2025-10-08T19:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-388427",
+          "scorerName": "Joel Canchimbo",
+          "teamId": "colombia-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-380673",
+          "scorerName": "Mfundo Vilakazi",
+          "teamId": "south-africa-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-370814",
+          "scorerName": "Neyser Villareal",
+          "teamId": "colombia-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-370814",
+          "scorerName": "Neyser Villareal",
+          "teamId": "colombia-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-759743": {
+      "kickoffUtc": "2025-10-08T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-356651",
+          "scorerName": "Lucas Michel",
+          "teamId": "france-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-759744": {
+      "kickoffUtc": "2025-10-08T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-386923",
+          "scorerName": "Niklas Fuglestad",
+          "teamId": "norway-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-759738": {
+      "kickoffUtc": "2025-10-09T19:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-356358",
+          "scorerName": "Benjamin Cremaschi",
+          "teamId": "united-states-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-333752",
+          "scorerName": "Niko Tsakiris",
+          "teamId": "united-states-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-356358",
+          "scorerName": "Benjamin Cremaschi",
+          "teamId": "united-states-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-759745": {
+      "kickoffUtc": "2025-10-09T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-404684",
+          "scorerName": "Shin Min-Ha",
+          "teamId": "morocco-u20",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-390389",
+          "scorerName": "Yassir Zabiri",
+          "teamId": "morocco-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-404705",
+          "scorerName": "Kim Tae-won",
+          "teamId": "south-korea-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-759976": {
+      "kickoffUtc": "2025-10-11T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-370814",
+          "scorerName": "Neyser Villareal",
+          "teamId": "colombia-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-377843",
+          "scorerName": "Rayane Belaid",
+          "teamId": "spain-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-403592",
+          "scorerName": "Jan Virgili",
+          "teamId": "spain-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-370814",
+          "scorerName": "Neyser Villareal",
+          "teamId": "colombia-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-370814",
+          "scorerName": "Neyser Villareal",
+          "teamId": "colombia-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-759977": {
+      "kickoffUtc": "2025-10-11T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-376476",
+          "scorerName": "Maher Carrizo",
+          "teamId": "argentina-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-387661",
+          "scorerName": "Mateo Silvetti",
+          "teamId": "argentina-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-759979": {
+      "kickoffUtc": "2025-10-12T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-376342",
+          "scorerName": "Fouad Zahouani",
+          "teamId": "morocco-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-379024",
+          "scorerName": "Cole Campbell",
+          "teamId": "united-states-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-318374",
+          "scorerName": "Joshua Wynder",
+          "teamId": "morocco-u20",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-379012",
+          "scorerName": "Gessime Yassine",
+          "teamId": "morocco-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-759978": {
+      "kickoffUtc": "2025-10-12T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-371472",
+          "scorerName": "Saïmon Bouabré",
+          "teamId": "france-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-371472",
+          "scorerName": "Saïmon Bouabré",
+          "teamId": "france-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-356399",
+          "scorerName": "Rasmus Holten",
+          "teamId": "norway-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-759984": {
+      "kickoffUtc": "2025-10-15T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-377847",
+          "scorerName": "Lisandru Olmeta",
+          "teamId": "morocco-u20",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-356651",
+          "scorerName": "Lucas Michel",
+          "teamId": "france-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-759983": {
+      "kickoffUtc": "2025-10-15T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-387661",
+          "scorerName": "Mateo Silvetti",
+          "teamId": "argentina-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-759985": {
+      "kickoffUtc": "2025-10-18T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-336456",
+          "scorerName": "Óscar Perea",
+          "teamId": "colombia-u20",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-759986": {
+      "kickoffUtc": "2025-10-19T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-390389",
+          "scorerName": "Yassir Zabiri",
+          "teamId": "morocco-u20",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-390389",
+          "scorerName": "Yassir Zabiri",
+          "teamId": "morocco-u20",
+          "ownGoal": false
+        }
+      ]
+    }
+  }
+}

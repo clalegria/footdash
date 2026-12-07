@@ -1,0 +1,3396 @@
+{
+  "season": "2026-27",
+  "matches": {
+    "espn-401861047": {
+      "kickoffUtc": "2026-09-24T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-305877",
+          "scorerName": "Guillaume Lopez",
+          "teamId": "andorra",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-252441",
+          "scorerName": "Irvin Cardona",
+          "teamId": "malta",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-232231",
+          "scorerName": "Teddy Teuma",
+          "teamId": "malta",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861041": {
+      "kickoffUtc": "2026-09-24T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-281122",
+          "scorerName": "Felix Nmecha",
+          "teamId": "germany",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-249524",
+          "scorerName": "Cody Gakpo",
+          "teamId": "netherlands",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861042": {
+      "kickoffUtc": "2026-09-24T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-193282",
+          "scorerName": "Andrija Zivkovic",
+          "teamId": "serbia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-303793",
+          "scorerName": "Christos Tzolis",
+          "teamId": "greece",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-262071",
+          "scorerName": "Tasos Douvikas",
+          "teamId": "greece",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861043": {
+      "kickoffUtc": "2026-09-24T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-398040",
+          "scorerName": "Lukas Michelbrink",
+          "teamId": "lithuania",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-305215",
+          "scorerName": "Artur Dolznikov",
+          "teamId": "lithuania",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861044": {
+      "kickoffUtc": "2026-09-24T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-276350",
+          "scorerName": "João Félix",
+          "teamId": "portugal",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861045": {
+      "kickoffUtc": "2026-09-24T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-240209",
+          "scorerName": "Vedat Muriqi",
+          "teamId": "kosovo",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861046": {
+      "kickoffUtc": "2026-09-24T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-307111",
+          "scorerName": "Oscar Bobb",
+          "teamId": "norway",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-253989",
+          "scorerName": "Erling Haaland",
+          "teamId": "norway",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-308932",
+          "scorerName": "Mikkel Damsgaard",
+          "teamId": "denmark",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-309273",
+          "scorerName": "Rasmus Højlund",
+          "teamId": "denmark",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-253989",
+          "scorerName": "Erling Haaland",
+          "teamId": "norway",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861048": {
+      "kickoffUtc": "2026-09-24T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-238296",
+          "scorerName": "Romano Schmid",
+          "teamId": "austria",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-366252",
+          "scorerName": "Saied Abu Farchi",
+          "teamId": "israel",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-239574",
+          "scorerName": "Phillipp Mwene",
+          "teamId": "austria",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259131",
+          "scorerName": "Sasa Kalajdzic",
+          "teamId": "austria",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861049": {
+      "kickoffUtc": "2026-09-25T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-324164",
+          "scorerName": "Shea Charles",
+          "teamId": "northern-ireland",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861050": {
+      "kickoffUtc": "2026-09-25T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-360446",
+          "scorerName": "Georgii Harutyunyan",
+          "teamId": "armenia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-412084",
+          "scorerName": "Artur Gharibyan",
+          "teamId": "armenia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861051": {
+      "kickoffUtc": "2026-09-25T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-235662",
+          "scorerName": "Alexander Isak",
+          "teamId": "sweden",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-245805",
+          "scorerName": "Dennis Man",
+          "teamId": "romania",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-258906",
+          "scorerName": "Viktor Gyökeres",
+          "teamId": "sweden",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861052": {
+      "kickoffUtc": "2026-09-25T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-353363",
+          "scorerName": "Mika Godts",
+          "teamId": "belgium",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-229443",
+          "scorerName": "Dodi Lukébakio",
+          "teamId": "belgium",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861053": {
+      "kickoffUtc": "2026-09-25T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-231388",
+          "scorerName": "Kylian Mbappé",
+          "teamId": "france",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861054": {
+      "kickoffUtc": "2026-09-25T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-288490",
+          "scorerName": "Danylo Sikan",
+          "teamId": "ukraine",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861055": {
+      "kickoffUtc": "2026-09-25T18:45:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401861056": {
+      "kickoffUtc": "2026-09-25T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-225552",
+          "scorerName": "Marcus Edwards",
+          "teamId": "cyprus",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-258158",
+          "scorerName": "Nikola Krstovic",
+          "teamId": "montenegro",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-275444",
+          "scorerName": "Milutin Osmajic",
+          "teamId": "montenegro",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861057": {
+      "kickoffUtc": "2026-09-26T13:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401861058": {
+      "kickoffUtc": "2026-09-26T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-326075",
+          "scorerName": "Andri Gudjohnsen",
+          "teamId": "iceland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-305459",
+          "scorerName": "Maksim Paskotši",
+          "teamId": "estonia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861059": {
+      "kickoffUtc": "2026-09-26T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-175176",
+          "scorerName": "Joel Pohjanpalo",
+          "teamId": "finland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-407050",
+          "scorerName": "Adrian Svanbäck",
+          "teamId": "finland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-278038",
+          "scorerName": "Benjamin Kallman",
+          "teamId": "finland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-323176",
+          "scorerName": "Leo Walta",
+          "teamId": "finland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-323176",
+          "scorerName": "Leo Walta",
+          "teamId": "finland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-175176",
+          "scorerName": "Joel Pohjanpalo",
+          "teamId": "finland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-175176",
+          "scorerName": "Joel Pohjanpalo",
+          "teamId": "finland",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861060": {
+      "kickoffUtc": "2026-09-26T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-305836",
+          "scorerName": "Áki Debes Samuelsen",
+          "teamId": "faroe-islands",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-237805",
+          "scorerName": "Temirlan Erlanov",
+          "teamId": "kazakhstan",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861061": {
+      "kickoffUtc": "2026-09-26T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-257928",
+          "scorerName": "Asen Chandarov",
+          "teamId": "bulgaria",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-271854",
+          "scorerName": "Leandro Barreiro",
+          "teamId": "luxembourg",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-235300",
+          "scorerName": "Vincent Thill",
+          "teamId": "luxembourg",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861062": {
+      "kickoffUtc": "2026-09-26T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-308881",
+          "scorerName": "Kristjan Asllani",
+          "teamId": "albania",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-305542",
+          "scorerName": "Ernest Muçi",
+          "teamId": "albania",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861063": {
+      "kickoffUtc": "2026-09-26T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-76762",
+          "scorerName": "Luka Modric",
+          "teamId": "croatia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-306895",
+          "scorerName": "Adam Karabec",
+          "teamId": "czechia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-324270",
+          "scorerName": "Marco Pasalic",
+          "teamId": "croatia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861064": {
+      "kickoffUtc": "2026-09-26T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-175766",
+          "scorerName": "Ivan Schranz",
+          "teamId": "slovakia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-206072",
+          "scorerName": "Ondrej Duda",
+          "teamId": "slovakia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861065": {
+      "kickoffUtc": "2026-09-26T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-152600",
+          "scorerName": "Remo Freuler",
+          "teamId": "switzerland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-320757",
+          "scorerName": "Zeki Amdouni",
+          "teamId": "switzerland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-320757",
+          "scorerName": "Zeki Amdouni",
+          "teamId": "switzerland",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861066": {
+      "kickoffUtc": "2026-09-26T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-362150",
+          "scorerName": "Lamine Yamal",
+          "teamId": "spain",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-268782",
+          "scorerName": "Anthony Gordon",
+          "teamId": "england",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-142200",
+          "scorerName": "Harry Kane",
+          "teamId": "england",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297373",
+          "scorerName": "Álex Baena",
+          "teamId": "spain",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-229018",
+          "scorerName": "Mikel Oyarzabal",
+          "teamId": "spain",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861067": {
+      "kickoffUtc": "2026-09-27T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-330626",
+          "scorerName": "Armandas Kucys",
+          "teamId": "lithuania",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-226974",
+          "scorerName": "Mahir Emreli",
+          "teamId": "azerbaijan",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861068": {
+      "kickoffUtc": "2026-09-27T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-332465",
+          "scorerName": "Mexx Meerdink",
+          "teamId": "netherlands",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-221332",
+          "scorerName": "Luka Jovic",
+          "teamId": "serbia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-332465",
+          "scorerName": "Mexx Meerdink",
+          "teamId": "netherlands",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861069": {
+      "kickoffUtc": "2026-09-27T16:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401861070": {
+      "kickoffUtc": "2026-09-27T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-6327",
+          "scorerName": "Ben Davies",
+          "teamId": "denmark",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-291550",
+          "scorerName": "Gustav Isaksen",
+          "teamId": "denmark",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861071": {
+      "kickoffUtc": "2026-09-27T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-313230",
+          "scorerName": "David Affengruber",
+          "teamId": "austria",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-305957",
+          "scorerName": "Junior Adamu",
+          "teamId": "austria",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-294317",
+          "scorerName": "Carney Chukwuemeka",
+          "teamId": "austria",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-260300",
+          "scorerName": "Edon Zhegrova",
+          "teamId": "kosovo",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861072": {
+      "kickoffUtc": "2026-09-27T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-279790",
+          "scorerName": "Troy Parrott",
+          "teamId": "republic-of-ireland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-288958",
+          "scorerName": "Adam Idah",
+          "teamId": "republic-of-ireland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-378638",
+          "scorerName": "Jack Moylan",
+          "teamId": "republic-of-ireland",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861073": {
+      "kickoffUtc": "2026-09-27T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-276350",
+          "scorerName": "João Félix",
+          "teamId": "portugal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-253989",
+          "scorerName": "Erling Haaland",
+          "teamId": "norway",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-288896",
+          "scorerName": "Gonçalo Ramos",
+          "teamId": "portugal",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861074": {
+      "kickoffUtc": "2026-09-27T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-206928",
+          "scorerName": "Dimitrios Kourbelis",
+          "teamId": "greece",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861075": {
+      "kickoffUtc": "2026-09-28T16:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401861076": {
+      "kickoffUtc": "2026-09-28T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-322479",
+          "scorerName": "Erik Piloyan",
+          "teamId": "montenegro",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-305632",
+          "scorerName": "Artur Serobyan",
+          "teamId": "armenia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-258158",
+          "scorerName": "Nikola Krstovic",
+          "teamId": "montenegro",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-307806",
+          "scorerName": "Eduard Spertsyan",
+          "teamId": "armenia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-326726",
+          "scorerName": "Aleksa Latkovic",
+          "teamId": "montenegro",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861082": {
+      "kickoffUtc": "2026-09-28T16:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401861077": {
+      "kickoffUtc": "2026-09-28T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-249280",
+          "scorerName": "Alessandro Bastoni",
+          "teamId": "italy",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-250850",
+          "scorerName": "Davide Frattesi",
+          "teamId": "italy",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-356640",
+          "scorerName": "Michael Kayode",
+          "teamId": "italy",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-322538",
+          "scorerName": "Baris Alper Yilmaz",
+          "teamId": "turkiye",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-362674",
+          "scorerName": "Pio Esposito",
+          "teamId": "italy",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861078": {
+      "kickoffUtc": "2026-09-28T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-288932",
+          "scorerName": "Armin Gigovic",
+          "teamId": "bosnia-herzegovina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-318390",
+          "scorerName": "Tarik Muharemovic",
+          "teamId": "bosnia-herzegovina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-335061",
+          "scorerName": "Daniel Birligea",
+          "teamId": "romania",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-184869",
+          "scorerName": "Haris Tabakovic",
+          "teamId": "bosnia-herzegovina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-414676",
+          "scorerName": "Ermin Mahmic",
+          "teamId": "bosnia-herzegovina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-239724",
+          "scorerName": "Alexandru Cicaldau",
+          "teamId": "romania",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861079": {
+      "kickoffUtc": "2026-09-28T18:45:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401861080": {
+      "kickoffUtc": "2026-09-28T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-274522",
+          "scorerName": "Benjamin Nygren",
+          "teamId": "sweden",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-243844",
+          "scorerName": "Sebastian Szymanski",
+          "teamId": "poland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-304242",
+          "scorerName": "Yasin Ayari",
+          "teamId": "sweden",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-258906",
+          "scorerName": "Viktor Gyökeres",
+          "teamId": "sweden",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861081": {
+      "kickoffUtc": "2026-09-28T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-286831",
+          "scorerName": "Michael Olise",
+          "teamId": "france",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861089": {
+      "kickoffUtc": "2026-09-29T16:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401861090": {
+      "kickoffUtc": "2026-09-29T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-158338",
+          "scorerName": "Viljormur Davidsen",
+          "teamId": "faroe-islands",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-389461",
+          "scorerName": "Sergiu Perciun",
+          "teamId": "moldova",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861083": {
+      "kickoffUtc": "2026-09-29T18:45:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401861084": {
+      "kickoffUtc": "2026-09-29T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-362150",
+          "scorerName": "Lamine Yamal",
+          "teamId": "spain",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-306647",
+          "scorerName": "Dion Drena Beljo",
+          "teamId": "croatia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-332613",
+          "scorerName": "Marc Pubill",
+          "teamId": "spain",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-362150",
+          "scorerName": "Lamine Yamal",
+          "teamId": "spain",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-312146",
+          "scorerName": "Nico Williams",
+          "teamId": "spain",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861085": {
+      "kickoffUtc": "2026-09-29T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-355487",
+          "scorerName": "Leo Sauer",
+          "teamId": "slovakia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-278477",
+          "scorerName": "Ramazan Karimov",
+          "teamId": "kazakhstan",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-257786",
+          "scorerName": "Dávid Hancko",
+          "teamId": "slovakia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861086": {
+      "kickoffUtc": "2026-09-29T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-326075",
+          "scorerName": "Andri Gudjohnsen",
+          "teamId": "iceland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-341367",
+          "scorerName": "Orri Óskarsson",
+          "teamId": "iceland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-153510",
+          "scorerName": "Victor Palsson",
+          "teamId": "iceland",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861087": {
+      "kickoffUtc": "2026-09-29T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-219725",
+          "scorerName": "Sandi Lovric",
+          "teamId": "slovenia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-306245",
+          "scorerName": "Aljosa Matko",
+          "teamId": "slovenia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861088": {
+      "kickoffUtc": "2026-09-29T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-308891",
+          "scorerName": "Anis Mehmeti",
+          "teamId": "albania",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-275500",
+          "scorerName": "Myrto Uzuni",
+          "teamId": "albania",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-210042",
+          "scorerName": "Rey Manaj",
+          "teamId": "albania",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861091": {
+      "kickoffUtc": "2026-09-29T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-136865",
+          "scorerName": "Ricardo Rodríguez",
+          "teamId": "switzerland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-212237",
+          "scorerName": "Nico Elvedi",
+          "teamId": "switzerland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-320757",
+          "scorerName": "Zeki Amdouni",
+          "teamId": "switzerland",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861092": {
+      "kickoffUtc": "2026-09-29T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-268782",
+          "scorerName": "Anthony Gordon",
+          "teamId": "england",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-142200",
+          "scorerName": "Harry Kane",
+          "teamId": "england",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861093": {
+      "kickoffUtc": "2026-10-01T16:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401861094": {
+      "kickoffUtc": "2026-10-01T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-279790",
+          "scorerName": "Troy Parrott",
+          "teamId": "republic-of-ireland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-279790",
+          "scorerName": "Troy Parrott",
+          "teamId": "republic-of-ireland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-320939",
+          "scorerName": "Alexander Prass",
+          "teamId": "austria",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-146804",
+          "scorerName": "Michael Gregoritsch",
+          "teamId": "austria",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861095": {
+      "kickoffUtc": "2026-10-01T18:45:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401861096": {
+      "kickoffUtc": "2026-10-01T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-176399",
+          "scorerName": "João Cancelo",
+          "teamId": "portugal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-308932",
+          "scorerName": "Mikkel Damsgaard",
+          "teamId": "denmark",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-288896",
+          "scorerName": "Gonçalo Ramos",
+          "teamId": "portugal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-309273",
+          "scorerName": "Rasmus Højlund",
+          "teamId": "denmark",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-288897",
+          "scorerName": "Vitinha",
+          "teamId": "portugal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-276350",
+          "scorerName": "João Félix",
+          "teamId": "portugal",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861097": {
+      "kickoffUtc": "2026-10-01T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-324660",
+          "scorerName": "Tom Bischof",
+          "teamId": "germany",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-303748",
+          "scorerName": "Florian Wirtz",
+          "teamId": "germany",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861098": {
+      "kickoffUtc": "2026-10-01T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-266318",
+          "scorerName": "Fotis Ioannidis",
+          "teamId": "greece",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-239483",
+          "scorerName": "Georgios Masouras",
+          "teamId": "greece",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-157892",
+          "scorerName": "Virgil van Dijk",
+          "teamId": "netherlands",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-261328",
+          "scorerName": "Tijjani Reijnders",
+          "teamId": "netherlands",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861099": {
+      "kickoffUtc": "2026-10-01T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-218108",
+          "scorerName": "Joseph Mbong",
+          "teamId": "malta",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-358179",
+          "scorerName": "James Scanlon",
+          "teamId": "gibraltar",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861100": {
+      "kickoffUtc": "2026-10-01T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-307111",
+          "scorerName": "Oscar Bobb",
+          "teamId": "norway",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-203072",
+          "scorerName": "Daniel James",
+          "teamId": "wales",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291638",
+          "scorerName": "Neco Williams",
+          "teamId": "wales",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861101": {
+      "kickoffUtc": "2026-10-02T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-319855",
+          "scorerName": "Nicky Clescenco",
+          "teamId": "moldova",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-401267",
+          "scorerName": "Petru Popescu",
+          "teamId": "moldova",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-272045",
+          "scorerName": "Nuraly Alip",
+          "teamId": "kazakhstan",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861104": {
+      "kickoffUtc": "2026-10-02T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-411782",
+          "scorerName": "Leonidas Konomis",
+          "teamId": "cyprus",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-305500",
+          "scorerName": "Andronikos Kakoulis",
+          "teamId": "cyprus",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861105": {
+      "kickoffUtc": "2026-10-02T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-344917",
+          "scorerName": "Vasilije Adzic",
+          "teamId": "montenegro",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-344917",
+          "scorerName": "Vasilije Adzic",
+          "teamId": "montenegro",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-410509",
+          "scorerName": "Markuss Strods",
+          "teamId": "latvia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861102": {
+      "kickoffUtc": "2026-10-02T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-323110",
+          "scorerName": "Milos Kerkez",
+          "teamId": "hungary",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861103": {
+      "kickoffUtc": "2026-10-02T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-286831",
+          "scorerName": "Michael Olise",
+          "teamId": "france",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-249280",
+          "scorerName": "Alessandro Bastoni",
+          "teamId": "italy",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861106": {
+      "kickoffUtc": "2026-10-02T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-269461",
+          "scorerName": "Ciaron Brown",
+          "teamId": "northern-ireland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-317857",
+          "scorerName": "Isaac Price",
+          "teamId": "northern-ireland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-269461",
+          "scorerName": "Ciaron Brown",
+          "teamId": "northern-ireland",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861107": {
+      "kickoffUtc": "2026-10-02T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-258906",
+          "scorerName": "Viktor Gyökeres",
+          "teamId": "sweden",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-391034",
+          "scorerName": "Kerim Alajbegovic",
+          "teamId": "bosnia-herzegovina",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861108": {
+      "kickoffUtc": "2026-10-02T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-125824",
+          "scorerName": "Robert Lewandowski",
+          "teamId": "poland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-125824",
+          "scorerName": "Robert Lewandowski",
+          "teamId": "poland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259802",
+          "scorerName": "Virgil Ghita",
+          "teamId": "poland",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-177782",
+          "scorerName": "Piotr Zielinski",
+          "teamId": "poland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-221788",
+          "scorerName": "Jan Bednarek",
+          "teamId": "poland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-125824",
+          "scorerName": "Robert Lewandowski",
+          "teamId": "poland",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861109": {
+      "kickoffUtc": "2026-10-02T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-134947",
+          "scorerName": "Kevin De Bruyne",
+          "teamId": "belgium",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-134947",
+          "scorerName": "Kevin De Bruyne",
+          "teamId": "belgium",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-139437",
+          "scorerName": "Romelu Lukaku",
+          "teamId": "belgium",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861110": {
+      "kickoffUtc": "2026-10-02T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-221301",
+          "scorerName": "Gunnar Vatnhamar",
+          "teamId": "slovakia",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-221215",
+          "scorerName": "Adrian Justinussen",
+          "teamId": "faroe-islands",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861111": {
+      "kickoffUtc": "2026-10-03T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-210042",
+          "scorerName": "Rey Manaj",
+          "teamId": "albania",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-323176",
+          "scorerName": "Leo Walta",
+          "teamId": "finland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-323176",
+          "scorerName": "Leo Walta",
+          "teamId": "finland",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861112": {
+      "kickoffUtc": "2026-10-03T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-341367",
+          "scorerName": "Orri Óskarsson",
+          "teamId": "iceland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-341367",
+          "scorerName": "Orri Óskarsson",
+          "teamId": "iceland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-324256",
+          "scorerName": "Mikael Ellertsson",
+          "teamId": "iceland",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861113": {
+      "kickoffUtc": "2026-10-03T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-142200",
+          "scorerName": "Harry Kane",
+          "teamId": "england",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291281",
+          "scorerName": "Jude Bellingham",
+          "teamId": "england",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-268782",
+          "scorerName": "Anthony Gordon",
+          "teamId": "england",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-280555",
+          "scorerName": "Bukayo Saka",
+          "teamId": "england",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-142200",
+          "scorerName": "Harry Kane",
+          "teamId": "england",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-280555",
+          "scorerName": "Bukayo Saka",
+          "teamId": "england",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-265653",
+          "scorerName": "Morgan Rogers",
+          "teamId": "england",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861114": {
+      "kickoffUtc": "2026-10-03T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-325869",
+          "scorerName": "Artem Kontsevoy",
+          "teamId": "belarus",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-342938",
+          "scorerName": "Artem Shumanskiy",
+          "teamId": "belarus",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-274583",
+          "scorerName": "Max Ebong",
+          "teamId": "belarus",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-325869",
+          "scorerName": "Artem Kontsevoy",
+          "teamId": "belarus",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861115": {
+      "kickoffUtc": "2026-10-03T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-220644",
+          "scorerName": "Rasmus Peetson",
+          "teamId": "estonia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861116": {
+      "kickoffUtc": "2026-10-03T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-283375",
+          "scorerName": "Kieron Bowie",
+          "teamId": "scotland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-162843",
+          "scorerName": "John McGinn",
+          "teamId": "scotland",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861117": {
+      "kickoffUtc": "2026-10-03T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-322158",
+          "scorerName": "Zan Vipotnik",
+          "teamId": "slovenia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-177994",
+          "scorerName": "Erik Janza",
+          "teamId": "switzerland",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-275842",
+          "scorerName": "Dan Ndoye",
+          "teamId": "switzerland",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861118": {
+      "kickoffUtc": "2026-10-03T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-362150",
+          "scorerName": "Lamine Yamal",
+          "teamId": "spain",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231828",
+          "scorerName": "Rodri",
+          "teamId": "spain",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-276602",
+          "scorerName": "Jiri Sláma",
+          "teamId": "czechia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-209581",
+          "scorerName": "Mikel Merino",
+          "teamId": "spain",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861119": {
+      "kickoffUtc": "2026-10-04T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-338216",
+          "scorerName": "Abdulakh Khaybulaev",
+          "teamId": "azerbaijan",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861120": {
+      "kickoffUtc": "2026-10-04T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-232231",
+          "scorerName": "Teddy Teuma",
+          "teamId": "malta",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861121": {
+      "kickoffUtc": "2026-10-04T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-331057",
+          "scorerName": "Fisnik Asllani",
+          "teamId": "kosovo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-37442",
+          "scorerName": "Christoph Lang",
+          "teamId": "austria",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861122": {
+      "kickoffUtc": "2026-10-04T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-258968",
+          "scorerName": "Teun Koopmeiners",
+          "teamId": "netherlands",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-369978",
+          "scorerName": "Mihajlo Cvetkovic",
+          "teamId": "serbia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-276327",
+          "scorerName": "Joshua Zirkzee",
+          "teamId": "netherlands",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861123": {
+      "kickoffUtc": "2026-10-04T18:45:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401861124": {
+      "kickoffUtc": "2026-10-04T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-279790",
+          "scorerName": "Troy Parrott",
+          "teamId": "republic-of-ireland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-221813",
+          "scorerName": "Dor Peretz",
+          "teamId": "israel",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861125": {
+      "kickoffUtc": "2026-10-04T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-309273",
+          "scorerName": "Rasmus Højlund",
+          "teamId": "denmark",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861126": {
+      "kickoffUtc": "2026-10-04T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-206173",
+          "scorerName": "Kristoffer Ajer",
+          "teamId": "norway",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-176399",
+          "scorerName": "João Cancelo",
+          "teamId": "portugal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-288896",
+          "scorerName": "Gonçalo Ramos",
+          "teamId": "portugal",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861127": {
+      "kickoffUtc": "2026-10-05T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-333788",
+          "scorerName": "Eduards Daskevics",
+          "teamId": "latvia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-289061",
+          "scorerName": "Ioannis Kosti",
+          "teamId": "cyprus",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-225552",
+          "scorerName": "Marcus Edwards",
+          "teamId": "cyprus",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861128": {
+      "kickoffUtc": "2026-10-05T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-258906",
+          "scorerName": "Viktor Gyökeres",
+          "teamId": "sweden",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861129": {
+      "kickoffUtc": "2026-10-05T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-229443",
+          "scorerName": "Dodi Lukébakio",
+          "teamId": "belgium",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-336388",
+          "scorerName": "Désiré Doué",
+          "teamId": "france",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-298008",
+          "scorerName": "Rayan Cherki",
+          "teamId": "france",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-286831",
+          "scorerName": "Michael Olise",
+          "teamId": "france",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-286831",
+          "scorerName": "Michael Olise",
+          "teamId": "france",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861130": {
+      "kickoffUtc": "2026-10-05T18:45:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401861131": {
+      "kickoffUtc": "2026-10-05T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-233140",
+          "scorerName": "Gianluca Scamacca",
+          "teamId": "italy",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-303000",
+          "scorerName": "Aral Simsir",
+          "teamId": "turkiye",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-298329",
+          "scorerName": "Riccardo Calafiori",
+          "teamId": "italy",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-362674",
+          "scorerName": "Pio Esposito",
+          "teamId": "italy",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861132": {
+      "kickoffUtc": "2026-10-05T18:45:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401861133": {
+      "kickoffUtc": "2026-10-05T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-306256",
+          "scorerName": "Ivan Basic",
+          "teamId": "bosnia-herzegovina",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861134": {
+      "kickoffUtc": "2026-10-05T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-373752",
+          "scorerName": "Milán Tóth",
+          "teamId": "hungary",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-219543",
+          "scorerName": "Roman Yaremchuk",
+          "teamId": "ukraine",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-341423",
+          "scorerName": "Márk Csinger",
+          "teamId": "hungary",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861135": {
+      "kickoffUtc": "2026-10-06T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-237768",
+          "scorerName": "Petur Knudsen",
+          "teamId": "faroe-islands",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-342514",
+          "scorerName": "Géza Dávid Turi",
+          "teamId": "faroe-islands",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-194146",
+          "scorerName": "Sergiy Malyi",
+          "teamId": "kazakhstan",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-272045",
+          "scorerName": "Nuraly Alip",
+          "teamId": "kazakhstan",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861136": {
+      "kickoffUtc": "2026-10-06T18:45:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401861137": {
+      "kickoffUtc": "2026-10-06T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-103485",
+          "scorerName": "Ivan Perisic",
+          "teamId": "croatia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-209581",
+          "scorerName": "Mikel Merino",
+          "teamId": "spain",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-209581",
+          "scorerName": "Mikel Merino",
+          "teamId": "spain",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861138": {
+      "kickoffUtc": "2026-10-06T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-342938",
+          "scorerName": "Artem Shumanskiy",
+          "teamId": "belarus",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861139": {
+      "kickoffUtc": "2026-10-06T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-308908",
+          "scorerName": "Fabian Rieder",
+          "teamId": "switzerland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-386992",
+          "scorerName": "Johan Manzambi",
+          "teamId": "switzerland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-275842",
+          "scorerName": "Dan Ndoye",
+          "teamId": "switzerland",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861140": {
+      "kickoffUtc": "2026-10-06T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-308881",
+          "scorerName": "Kristjan Asllani",
+          "teamId": "albania",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-338300",
+          "scorerName": "Lorenzo Lazzari",
+          "teamId": "san-marino",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-308881",
+          "scorerName": "Kristjan Asllani",
+          "teamId": "albania",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861141": {
+      "kickoffUtc": "2026-10-06T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-410123",
+          "scorerName": "Kristiyan Balov",
+          "teamId": "bulgaria",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-316393",
+          "scorerName": "Atanas Iliev",
+          "teamId": "bulgaria",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861142": {
+      "kickoffUtc": "2026-10-06T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-191209",
+          "scorerName": "Vladimír Coufal",
+          "teamId": "england",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-142200",
+          "scorerName": "Harry Kane",
+          "teamId": "england",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-142200",
+          "scorerName": "Harry Kane",
+          "teamId": "england",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861143": {
+      "kickoffUtc": "2026-10-06T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-93435",
+          "scorerName": "Ryan Christie",
+          "teamId": "scotland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-306245",
+          "scorerName": "Aljosa Matko",
+          "teamId": "slovenia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-322169",
+          "scorerName": "Danijel Sturm",
+          "teamId": "slovenia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861144": {
+      "kickoffUtc": "2026-10-06T18:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-289637",
+          "scorerName": "David Strelec",
+          "teamId": "slovakia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-301665",
+          "scorerName": "Tomás Suslov",
+          "teamId": "slovakia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-257786",
+          "scorerName": "Dávid Hancko",
+          "teamId": "slovakia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-194966",
+          "scorerName": "Lukás Haraslín",
+          "teamId": "slovakia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861145": {
+      "kickoffUtc": "2026-11-12T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-310452",
+          "scorerName": "Arda Güler",
+          "teamId": "turkiye",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-134947",
+          "scorerName": "Kevin De Bruyne",
+          "teamId": "belgium",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-296319",
+          "scorerName": "Charles De Ketelaere",
+          "teamId": "belgium",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861146": {
+      "kickoffUtc": "2026-11-12T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-326589",
+          "scorerName": "Iasonas Pikis",
+          "teamId": "cyprus",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-412084",
+          "scorerName": "Artur Gharibyan",
+          "teamId": "armenia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861147": {
+      "kickoffUtc": "2026-11-12T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-305542",
+          "scorerName": "Ernest Muçi",
+          "teamId": "albania",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-210042",
+          "scorerName": "Rey Manaj",
+          "teamId": "albania",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861148": {
+      "kickoffUtc": "2026-11-12T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-297373",
+          "scorerName": "Álex Baena",
+          "teamId": "spain",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-332613",
+          "scorerName": "Marc Pubill",
+          "teamId": "spain",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861149": {
+      "kickoffUtc": "2026-11-12T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-382353",
+          "scorerName": "Kirill Gomanov",
+          "teamId": "belarus",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-325869",
+          "scorerName": "Artem Kontsevoy",
+          "teamId": "belarus",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861150": {
+      "kickoffUtc": "2026-11-12T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-265653",
+          "scorerName": "Morgan Rogers",
+          "teamId": "england",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-341494",
+          "scorerName": "Petar Sucic",
+          "teamId": "croatia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-142200",
+          "scorerName": "Harry Kane",
+          "teamId": "england",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861151": {
+      "kickoffUtc": "2026-11-12T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-286831",
+          "scorerName": "Michael Olise",
+          "teamId": "france",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-362674",
+          "scorerName": "Pio Esposito",
+          "teamId": "italy",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-250850",
+          "scorerName": "Davide Frattesi",
+          "teamId": "italy",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-362674",
+          "scorerName": "Pio Esposito",
+          "teamId": "italy",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861152": {
+      "kickoffUtc": "2026-11-12T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-258158",
+          "scorerName": "Nikola Krstovic",
+          "teamId": "montenegro",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-326507",
+          "scorerName": "Deniss Melniks",
+          "teamId": "latvia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-321931",
+          "scorerName": "Aleksa Maras",
+          "teamId": "montenegro",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861162": {
+      "kickoffUtc": "2026-11-13T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-401267",
+          "scorerName": "Petru Popescu",
+          "teamId": "moldova",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-363855",
+          "scorerName": "Islam Chesnokov",
+          "teamId": "kazakhstan",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-401267",
+          "scorerName": "Petru Popescu",
+          "teamId": "moldova",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861153": {
+      "kickoffUtc": "2026-11-13T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-226974",
+          "scorerName": "Mahir Emreli",
+          "teamId": "azerbaijan",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861154": {
+      "kickoffUtc": "2026-11-13T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-305459",
+          "scorerName": "Maksim Paskotši",
+          "teamId": "estonia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861155": {
+      "kickoffUtc": "2026-11-13T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-305877",
+          "scorerName": "Guillaume Lopez",
+          "teamId": "andorra",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-326550",
+          "scorerName": "Albert Rosas",
+          "teamId": "andorra",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861156": {
+      "kickoffUtc": "2026-11-13T19:45:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401861157": {
+      "kickoffUtc": "2026-11-13T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-326075",
+          "scorerName": "Andri Gudjohnsen",
+          "teamId": "iceland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-341367",
+          "scorerName": "Orri Óskarsson",
+          "teamId": "iceland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-364237",
+          "scorerName": "Emil Tsenov",
+          "teamId": "iceland",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-326075",
+          "scorerName": "Andri Gudjohnsen",
+          "teamId": "iceland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-326075",
+          "scorerName": "Andri Gudjohnsen",
+          "teamId": "iceland",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861158": {
+      "kickoffUtc": "2026-11-13T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-219535",
+          "scorerName": "Srjdan Babic",
+          "teamId": "germany",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-303748",
+          "scorerName": "Florian Wirtz",
+          "teamId": "germany",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-357683",
+          "scorerName": "Brajan Gruda",
+          "teamId": "germany",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-219535",
+          "scorerName": "Srjdan Babic",
+          "teamId": "serbia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861159": {
+      "kickoffUtc": "2026-11-13T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-284792",
+          "scorerName": "Crysencio Summerville",
+          "teamId": "netherlands",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-261328",
+          "scorerName": "Tijjani Reijnders",
+          "teamId": "netherlands",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-261328",
+          "scorerName": "Tijjani Reijnders",
+          "teamId": "netherlands",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-261328",
+          "scorerName": "Tijjani Reijnders",
+          "teamId": "netherlands",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-282716",
+          "scorerName": "Jurriën Timber",
+          "teamId": "netherlands",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-282716",
+          "scorerName": "Jurriën Timber",
+          "teamId": "netherlands",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259481",
+          "scorerName": "Donyell Malen",
+          "teamId": "netherlands",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861160": {
+      "kickoffUtc": "2026-11-13T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-239044",
+          "scorerName": "Erik Prekop",
+          "teamId": "slovakia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-158338",
+          "scorerName": "Viljormur Davidsen",
+          "teamId": "faroe-islands",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-305836",
+          "scorerName": "Áki Debes Samuelsen",
+          "teamId": "faroe-islands",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-194966",
+          "scorerName": "Lukás Haraslín",
+          "teamId": "slovakia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861161": {
+      "kickoffUtc": "2026-11-13T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-162843",
+          "scorerName": "John McGinn",
+          "teamId": "scotland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-320850",
+          "scorerName": "Elmin Rastoder",
+          "teamId": "north-macedonia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-162843",
+          "scorerName": "John McGinn",
+          "teamId": "scotland",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861163": {
+      "kickoffUtc": "2026-11-14T14:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401861164": {
+      "kickoffUtc": "2026-11-14T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-212968",
+          "scorerName": "Lasha Dvali",
+          "teamId": "hungary",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-246666",
+          "scorerName": "Barnabás Varga",
+          "teamId": "hungary",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861165": {
+      "kickoffUtc": "2026-11-14T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-319368",
+          "scorerName": "Antonio Nusa",
+          "teamId": "norway",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-313415",
+          "scorerName": "Andreas Schjelderup",
+          "teamId": "norway",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-72487",
+          "scorerName": "David Brooks",
+          "teamId": "wales",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-253989",
+          "scorerName": "Erling Haaland",
+          "teamId": "norway",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861166": {
+      "kickoffUtc": "2026-11-14T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-310709",
+          "scorerName": "Daniel Svensson",
+          "teamId": "sweden",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-258906",
+          "scorerName": "Viktor Gyökeres",
+          "teamId": "sweden",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-258906",
+          "scorerName": "Viktor Gyökeres",
+          "teamId": "sweden",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-288932",
+          "scorerName": "Armin Gigovic",
+          "teamId": "bosnia-herzegovina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-170553",
+          "scorerName": "Sead Kolasinac",
+          "teamId": "bosnia-herzegovina",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861167": {
+      "kickoffUtc": "2026-11-14T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-159543",
+          "scorerName": "Pierre-Emile Højbjerg",
+          "teamId": "denmark",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-309273",
+          "scorerName": "Rasmus Højlund",
+          "teamId": "denmark",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-309273",
+          "scorerName": "Rasmus Højlund",
+          "teamId": "denmark",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-196081",
+          "scorerName": "Joachim Andersen",
+          "teamId": "denmark",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-199833",
+          "scorerName": "Bernardo Silva",
+          "teamId": "portugal",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861168": {
+      "kickoffUtc": "2026-11-14T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-239724",
+          "scorerName": "Alexandru Cicaldau",
+          "teamId": "romania",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-245805",
+          "scorerName": "Dennis Man",
+          "teamId": "romania",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-376471",
+          "scorerName": "Marcel Regula",
+          "teamId": "poland",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861169": {
+      "kickoffUtc": "2026-11-14T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-338292",
+          "scorerName": "Terry Devlin",
+          "teamId": "northern-ireland",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861170": {
+      "kickoffUtc": "2026-11-14T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-259131",
+          "scorerName": "Sasa Kalajdzic",
+          "teamId": "austria",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861171": {
+      "kickoffUtc": "2026-11-15T14:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401861172": {
+      "kickoffUtc": "2026-11-15T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-275444",
+          "scorerName": "Milutin Osmajic",
+          "teamId": "montenegro",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-221149",
+          "scorerName": "Ioannis Pittas",
+          "teamId": "cyprus",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-305207",
+          "scorerName": "Milan Vukotic",
+          "teamId": "montenegro",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-258158",
+          "scorerName": "Nikola Krstovic",
+          "teamId": "montenegro",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-258158",
+          "scorerName": "Nikola Krstovic",
+          "teamId": "montenegro",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861173": {
+      "kickoffUtc": "2026-11-15T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-210042",
+          "scorerName": "Rey Manaj",
+          "teamId": "albania",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-167601",
+          "scorerName": "Elseid Hysaj",
+          "teamId": "albania",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861174": {
+      "kickoffUtc": "2026-11-15T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-407050",
+          "scorerName": "Adrian Svanbäck",
+          "teamId": "finland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-323176",
+          "scorerName": "Leo Walta",
+          "teamId": "finland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-407050",
+          "scorerName": "Adrian Svanbäck",
+          "teamId": "finland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-277478",
+          "scorerName": "Nicola Nanni",
+          "teamId": "san-marino",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-175176",
+          "scorerName": "Joel Pohjanpalo",
+          "teamId": "finland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-175176",
+          "scorerName": "Joel Pohjanpalo",
+          "teamId": "finland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-326624",
+          "scorerName": "Daniel Håkans",
+          "teamId": "finland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-277478",
+          "scorerName": "Nicola Nanni",
+          "teamId": "san-marino",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-407050",
+          "scorerName": "Adrian Svanbäck",
+          "teamId": "finland",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861175": {
+      "kickoffUtc": "2026-11-15T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-142200",
+          "scorerName": "Harry Kane",
+          "teamId": "england",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231859",
+          "scorerName": "Ezri Konsa",
+          "teamId": "england",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-241077",
+          "scorerName": "Ben White",
+          "teamId": "england",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-229018",
+          "scorerName": "Mikel Oyarzabal",
+          "teamId": "spain",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-312146",
+          "scorerName": "Nico Williams",
+          "teamId": "spain",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861176": {
+      "kickoffUtc": "2026-11-15T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-362674",
+          "scorerName": "Pio Esposito",
+          "teamId": "italy",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-301327",
+          "scorerName": "Maxim De Cuyper",
+          "teamId": "belgium",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-318577",
+          "scorerName": "Nathan Ngoy",
+          "teamId": "belgium",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-283672",
+          "scorerName": "Jérémy Doku",
+          "teamId": "belgium",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-340678",
+          "scorerName": "Diego Moreira",
+          "teamId": "belgium",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861177": {
+      "kickoffUtc": "2026-11-15T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-280711",
+          "scorerName": "Emir Han Topcu",
+          "teamId": "france",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-361809",
+          "scorerName": "Junior Kroupi",
+          "teamId": "france",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-193149",
+          "scorerName": "Abdülkerim Bardakçi",
+          "teamId": "turkiye",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861178": {
+      "kickoffUtc": "2026-11-15T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-103485",
+          "scorerName": "Ivan Perisic",
+          "teamId": "croatia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-292169",
+          "scorerName": "Adam Hlozek",
+          "teamId": "czechia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-237549",
+          "scorerName": "Lovro Majer",
+          "teamId": "croatia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861180": {
+      "kickoffUtc": "2026-11-16T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-305836",
+          "scorerName": "Áki Debes Samuelsen",
+          "teamId": "faroe-islands",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861181": {
+      "kickoffUtc": "2026-11-16T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-363855",
+          "scorerName": "Islam Chesnokov",
+          "teamId": "kazakhstan",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-277100",
+          "scorerName": "Róbert Bozeník",
+          "teamId": "slovakia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-238359",
+          "scorerName": "Yan Vorogovskiy",
+          "teamId": "kazakhstan",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-304966",
+          "scorerName": "Adrian Kapralik",
+          "teamId": "slovakia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861182": {
+      "kickoffUtc": "2026-11-16T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-289883",
+          "scorerName": "Brynjólfur Willumsson",
+          "teamId": "iceland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-326075",
+          "scorerName": "Andri Gudjohnsen",
+          "teamId": "iceland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-324256",
+          "scorerName": "Mikael Ellertsson",
+          "teamId": "iceland",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861183": {
+      "kickoffUtc": "2026-11-16T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-343261",
+          "scorerName": "Patrik Kristal",
+          "teamId": "estonia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-239427",
+          "scorerName": "Svetoslav Kovachev",
+          "teamId": "bulgaria",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-305035",
+          "scorerName": "Kevor Palumets",
+          "teamId": "estonia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861184": {
+      "kickoffUtc": "2026-11-16T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-237688",
+          "scorerName": "Eligijus Jankauskas",
+          "teamId": "lithuania",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-249918",
+          "scorerName": "Manfredas Ruzgis",
+          "teamId": "lithuania",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-236747",
+          "scorerName": "Aron Sele",
+          "teamId": "liechtenstein",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861179": {
+      "kickoffUtc": "2026-11-16T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-296834",
+          "scorerName": "Kurt Shaw",
+          "teamId": "malta",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-339893",
+          "scorerName": "Carlos Peliza Richards",
+          "teamId": "gibraltar",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861185": {
+      "kickoffUtc": "2026-11-16T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-346619",
+          "scorerName": "Derry Scherhant",
+          "teamId": "germany",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-303748",
+          "scorerName": "Florian Wirtz",
+          "teamId": "germany",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-286828",
+          "scorerName": "Nico Schlotterbeck",
+          "teamId": "germany",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-303748",
+          "scorerName": "Florian Wirtz",
+          "teamId": "germany",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-357683",
+          "scorerName": "Brajan Gruda",
+          "teamId": "germany",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861186": {
+      "kickoffUtc": "2026-11-16T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-202429",
+          "scorerName": "Lewis Ferguson",
+          "teamId": "switzerland",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-406530",
+          "scorerName": "Winsley Boteli",
+          "teamId": "switzerland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-310194",
+          "scorerName": "Alvyn Sanches",
+          "teamId": "switzerland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-320757",
+          "scorerName": "Zeki Amdouni",
+          "teamId": "switzerland",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861187": {
+      "kickoffUtc": "2026-11-16T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-322169",
+          "scorerName": "Danijel Sturm",
+          "teamId": "slovenia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-311534",
+          "scorerName": "David Zec",
+          "teamId": "slovenia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-322169",
+          "scorerName": "Danijel Sturm",
+          "teamId": "slovenia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861188": {
+      "kickoffUtc": "2026-11-16T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-239483",
+          "scorerName": "Georgios Masouras",
+          "teamId": "greece",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861189": {
+      "kickoffUtc": "2026-11-17T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-124091",
+          "scorerName": "Bruno Fernandes",
+          "teamId": "portugal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-72487",
+          "scorerName": "David Brooks",
+          "teamId": "wales",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-250478",
+          "scorerName": "Sorba Thomas",
+          "teamId": "wales",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-256115",
+          "scorerName": "Pedro Neto",
+          "teamId": "portugal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-78836",
+          "scorerName": "Carlos Forbs",
+          "teamId": "portugal",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861190": {
+      "kickoffUtc": "2026-11-17T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-288490",
+          "scorerName": "Danylo Sikan",
+          "teamId": "ukraine",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861191": {
+      "kickoffUtc": "2026-11-17T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-246666",
+          "scorerName": "Barnabás Varga",
+          "teamId": "hungary",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291468",
+          "scorerName": "Justin Devenny",
+          "teamId": "northern-ireland",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861192": {
+      "kickoffUtc": "2026-11-17T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-279790",
+          "scorerName": "Troy Parrott",
+          "teamId": "republic-of-ireland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-279790",
+          "scorerName": "Troy Parrott",
+          "teamId": "republic-of-ireland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-378638",
+          "scorerName": "Jack Moylan",
+          "teamId": "republic-of-ireland",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861193": {
+      "kickoffUtc": "2026-11-17T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-221813",
+          "scorerName": "Dor Peretz",
+          "teamId": "israel",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259131",
+          "scorerName": "Sasa Kalajdzic",
+          "teamId": "austria",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861194": {
+      "kickoffUtc": "2026-11-17T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-309273",
+          "scorerName": "Rasmus Højlund",
+          "teamId": "denmark",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-159543",
+          "scorerName": "Pierre-Emile Højbjerg",
+          "teamId": "denmark",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-253989",
+          "scorerName": "Erling Haaland",
+          "teamId": "norway",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-203669",
+          "scorerName": "Martin Ødegaard",
+          "teamId": "norway",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-253989",
+          "scorerName": "Erling Haaland",
+          "teamId": "norway",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861195": {
+      "kickoffUtc": "2026-11-17T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-288482",
+          "scorerName": "Adrian Benedyczak",
+          "teamId": "poland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-336460",
+          "scorerName": "Hugo Larsson",
+          "teamId": "sweden",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401861196": {
+      "kickoffUtc": "2026-11-17T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-335061",
+          "scorerName": "Daniel Birligea",
+          "teamId": "romania",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-352660",
+          "scorerName": "Benjamin Tahirovic",
+          "teamId": "bosnia-herzegovina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-325410",
+          "scorerName": "Esmir Bajraktarevic",
+          "teamId": "bosnia-herzegovina",
+          "ownGoal": false
+        }
+      ]
+    }
+  }
+}

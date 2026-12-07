@@ -1968,6 +1968,30 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401896715": {
+      "kickoffUtc": "2026-12-07T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-264237",
+          "scorerName": "Serginho",
+          "teamId": "atromitos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-311624",
+          "scorerName": "Nikola Stajic",
+          "teamId": "panetolikos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-311624",
+          "scorerName": "Nikola Stajic",
+          "teamId": "panetolikos",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

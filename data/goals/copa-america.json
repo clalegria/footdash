@@ -1,0 +1,612 @@
+{
+  "season": "2024",
+  "matches": {
+    "espn-690705": {
+      "kickoffUtc": "2024-06-21T00:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-277206",
+          "scorerName": "Julián Álvarez",
+          "teamId": "argentina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-219713",
+          "scorerName": "Lautaro Martínez",
+          "teamId": "argentina",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690706": {
+      "kickoffUtc": "2024-06-22T00:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-690708": {
+      "kickoffUtc": "2024-06-22T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-328013",
+          "scorerName": "Jeremy Sarmiento",
+          "teamId": "ecuador",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-173239",
+          "scorerName": "Jhonder Cádiz",
+          "teamId": "venezuela",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-144157",
+          "scorerName": "Eduard Bello",
+          "teamId": "venezuela",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690707": {
+      "kickoffUtc": "2024-06-23T01:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-245848",
+          "scorerName": "Gerardo Arteaga",
+          "teamId": "mexico",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690709": {
+      "kickoffUtc": "2024-06-23T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-225607",
+          "scorerName": "Christian Pulisic",
+          "teamId": "united-states",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-282643",
+          "scorerName": "Folarin Balogun",
+          "teamId": "united-states",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690710": {
+      "kickoffUtc": "2024-06-24T01:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-287025",
+          "scorerName": "Maxi Araújo",
+          "teamId": "uruguay",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-271788",
+          "scorerName": "Darwin Núñez",
+          "teamId": "uruguay",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-254032",
+          "scorerName": "Matías Viña",
+          "teamId": "uruguay",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-216420",
+          "scorerName": "Amir Murillo",
+          "teamId": "panama",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690711": {
+      "kickoffUtc": "2024-06-24T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-146679",
+          "scorerName": "Daniel Muñoz",
+          "teamId": "colombia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-197399",
+          "scorerName": "Jefferson Lerma",
+          "teamId": "colombia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-20975",
+          "scorerName": "Julio Enciso",
+          "teamId": "paraguay",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690712": {
+      "kickoffUtc": "2024-06-25T01:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-690714": {
+      "kickoffUtc": "2024-06-25T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-273499",
+          "scorerName": "Jonathan David",
+          "teamId": "canada",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690713": {
+      "kickoffUtc": "2024-06-26T01:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-219713",
+          "scorerName": "Lautaro Martínez",
+          "teamId": "argentina",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690716": {
+      "kickoffUtc": "2024-06-26T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-292062",
+          "scorerName": "Piero Hincapié",
+          "teamId": "ecuador",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-358746",
+          "scorerName": "Kendry Páez",
+          "teamId": "ecuador",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-129737",
+          "scorerName": "Michail Antonio",
+          "teamId": "jamaica",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-319422",
+          "scorerName": "Alan Minda",
+          "teamId": "ecuador",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690715": {
+      "kickoffUtc": "2024-06-27T01:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-127570",
+          "scorerName": "Salomón Rondón",
+          "teamId": "venezuela",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690717": {
+      "kickoffUtc": "2024-06-27T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-282643",
+          "scorerName": "Folarin Balogun",
+          "teamId": "united-states",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-260346",
+          "scorerName": "César Blackman",
+          "teamId": "panama",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-267996",
+          "scorerName": "José Fajardo",
+          "teamId": "panama",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690718": {
+      "kickoffUtc": "2024-06-28T01:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-290538",
+          "scorerName": "Facundo Pellistri",
+          "teamId": "uruguay",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-271788",
+          "scorerName": "Darwin Núñez",
+          "teamId": "uruguay",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-287025",
+          "scorerName": "Maxi Araújo",
+          "teamId": "uruguay",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-235818",
+          "scorerName": "Federico Valverde",
+          "teamId": "uruguay",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-215772",
+          "scorerName": "Rodrigo Bentancur",
+          "teamId": "uruguay",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690720": {
+      "kickoffUtc": "2024-06-28T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-257390",
+          "scorerName": "Luis Díaz",
+          "teamId": "colombia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-197105",
+          "scorerName": "Davinson Sánchez",
+          "teamId": "colombia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-176058",
+          "scorerName": "Jhon Córdoba",
+          "teamId": "colombia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690719": {
+      "kickoffUtc": "2024-06-29T01:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-252107",
+          "scorerName": "Vinícius Júnior",
+          "teamId": "brazil",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-304470",
+          "scorerName": "Sávio",
+          "teamId": "brazil",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-252107",
+          "scorerName": "Vinícius Júnior",
+          "teamId": "brazil",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-215401",
+          "scorerName": "Omar Alderete",
+          "teamId": "paraguay",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-234715",
+          "scorerName": "Lucas Paquetá",
+          "teamId": "brazil",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690721": {
+      "kickoffUtc": "2024-06-30T00:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-219713",
+          "scorerName": "Lautaro Martínez",
+          "teamId": "argentina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-219713",
+          "scorerName": "Lautaro Martínez",
+          "teamId": "argentina",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690722": {
+      "kickoffUtc": "2024-06-30T00:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-690723": {
+      "kickoffUtc": "2024-07-01T00:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-690724": {
+      "kickoffUtc": "2024-07-01T00:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-144157",
+          "scorerName": "Eduard Bello",
+          "teamId": "venezuela",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-127570",
+          "scorerName": "Salomón Rondón",
+          "teamId": "venezuela",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-217573",
+          "scorerName": "Eric Ramírez",
+          "teamId": "venezuela",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690725": {
+      "kickoffUtc": "2024-07-02T01:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-234881",
+          "scorerName": "Mathías Olivera",
+          "teamId": "uruguay",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690726": {
+      "kickoffUtc": "2024-07-02T01:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-267996",
+          "scorerName": "José Fajardo",
+          "teamId": "panama",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-216321",
+          "scorerName": "Bruno Miranda",
+          "teamId": "bolivia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-260347",
+          "scorerName": "Eduardo Guerrero",
+          "teamId": "panama",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-303538",
+          "scorerName": "César Yanis",
+          "teamId": "panama",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690727": {
+      "kickoffUtc": "2024-07-03T01:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-159195",
+          "scorerName": "Francisco Calvo",
+          "teamId": "costa-rica",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-328393",
+          "scorerName": "Josimar Alcócer",
+          "teamId": "costa-rica",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-301653",
+          "scorerName": "Ramón Sosa",
+          "teamId": "paraguay",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-690728": {
+      "kickoffUtc": "2024-07-03T01:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-231050",
+          "scorerName": "Raphinha",
+          "teamId": "brazil",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-146679",
+          "scorerName": "Daniel Muñoz",
+          "teamId": "colombia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-703946": {
+      "kickoffUtc": "2024-07-05T01:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-233937",
+          "scorerName": "Lisandro Martínez",
+          "teamId": "argentina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-281316",
+          "scorerName": "Kevin Rodríguez",
+          "teamId": "ecuador",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-703947": {
+      "kickoffUtc": "2024-07-06T01:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-286214",
+          "scorerName": "Jacob Shaffelburg",
+          "teamId": "canada",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-127570",
+          "scorerName": "Salomón Rondón",
+          "teamId": "venezuela",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-703948": {
+      "kickoffUtc": "2024-07-06T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-176058",
+          "scorerName": "Jhon Córdoba",
+          "teamId": "colombia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-82816",
+          "scorerName": "James Rodríguez",
+          "teamId": "colombia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-257390",
+          "scorerName": "Luis Díaz",
+          "teamId": "colombia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-301520",
+          "scorerName": "Richard Ríos",
+          "teamId": "colombia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-167195",
+          "scorerName": "Miguel Borja",
+          "teamId": "colombia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-703949": {
+      "kickoffUtc": "2024-07-07T01:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-703950": {
+      "kickoffUtc": "2024-07-10T00:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-277206",
+          "scorerName": "Julián Álvarez",
+          "teamId": "argentina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-45843",
+          "scorerName": "Lionel Messi",
+          "teamId": "argentina",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-703951": {
+      "kickoffUtc": "2024-07-11T00:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-197399",
+          "scorerName": "Jefferson Lerma",
+          "teamId": "colombia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-703952": {
+      "kickoffUtc": "2024-07-14T00:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-215772",
+          "scorerName": "Rodrigo Bentancur",
+          "teamId": "uruguay",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-325001",
+          "scorerName": "Ismaël Koné",
+          "teamId": "canada",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-273499",
+          "scorerName": "Jonathan David",
+          "teamId": "canada",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-125088",
+          "scorerName": "Luis Suárez",
+          "teamId": "uruguay",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-703953": {
+      "kickoffUtc": "2024-07-15T01:15:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-219713",
+          "scorerName": "Lautaro Martínez",
+          "teamId": "argentina",
+          "ownGoal": false
+        }
+      ]
+    }
+  }
+}

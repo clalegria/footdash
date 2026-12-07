@@ -1,0 +1,3341 @@
+{
+  "season": "2026",
+  "matches": {
+    "espn-687253": {
+      "kickoffUtc": "2025-03-17T18:00:00Z",
+      "detail": "scorers",
+      "goals": []
+    },
+    "espn-687207": {
+      "kickoffUtc": "2025-03-19T16:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-687327": {
+      "kickoffUtc": "2025-03-19T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-396085",
+          "scorerName": "Hazem Mastouri",
+          "teamId": "tunisia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687373": {
+      "kickoffUtc": "2025-03-19T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-305776",
+          "scorerName": "Hugo Gambor",
+          "teamId": "central-african-republic",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-213101",
+          "scorerName": "Rayan Raveloson",
+          "teamId": "madagascar",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-213101",
+          "scorerName": "Rayan Raveloson",
+          "teamId": "madagascar",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-299101",
+          "scorerName": "Arnaud Randrianantenaina",
+          "teamId": "madagascar",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-345577",
+          "scorerName": "Lalaina Rafanomezantsoa",
+          "teamId": "madagascar",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687313": {
+      "kickoffUtc": "2025-03-20T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-318710",
+          "scorerName": "Pepo",
+          "teamId": "mozambique",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-250018",
+          "scorerName": "Muhammad Shaban",
+          "teamId": "uganda",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-318710",
+          "scorerName": "Pepo",
+          "teamId": "mozambique",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-255653",
+          "scorerName": "Stanley Ratifo",
+          "teamId": "mozambique",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687133": {
+      "kickoffUtc": "2025-03-20T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-245512",
+          "scorerName": "Mustapha Bundu",
+          "teamId": "sierra-leone",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-295196",
+          "scorerName": "Musa Kamara",
+          "teamId": "sierra-leone",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-353127",
+          "scorerName": "Tamble",
+          "teamId": "guinea-bissau",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-310269",
+          "scorerName": "Ibrahim Turay",
+          "teamId": "sierra-leone",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687194": {
+      "kickoffUtc": "2025-03-20T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-192672",
+          "scorerName": "Steve Mounié",
+          "teamId": "benin",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-360867",
+          "scorerName": "Dodo Dokou",
+          "teamId": "benin",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-266096",
+          "scorerName": "Marshall Munetsi",
+          "teamId": "zimbabwe",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-138157",
+          "scorerName": "Knowledge Musona",
+          "teamId": "zimbabwe",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687216": {
+      "kickoffUtc": "2025-03-20T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-101251",
+          "scorerName": "Yannick Semedo",
+          "teamId": "cape-verde",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687343": {
+      "kickoffUtc": "2025-03-20T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-316982",
+          "scorerName": "Prins Tjiueza",
+          "teamId": "namibia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687223": {
+      "kickoffUtc": "2025-03-20T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-230289",
+          "scorerName": "Moayad Allafi",
+          "teamId": "libya",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-205323",
+          "scorerName": "Fredy",
+          "teamId": "angola",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687276": {
+      "kickoffUtc": "2025-03-20T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-284333",
+          "scorerName": "Jim Allevinah",
+          "teamId": "gabon",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-213304",
+          "scorerName": "Denis Bouanga",
+          "teamId": "gabon",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-213304",
+          "scorerName": "Denis Bouanga",
+          "teamId": "gabon",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687283": {
+      "kickoffUtc": "2025-03-20T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-269072",
+          "scorerName": "Musa Barrow",
+          "teamId": "gambia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-348787",
+          "scorerName": "Yankuba Minteh",
+          "teamId": "gambia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-184910",
+          "scorerName": "Michael Olunga",
+          "teamId": "kenya",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-398351",
+          "scorerName": "Mohammed Bajaber",
+          "teamId": "kenya",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-269072",
+          "scorerName": "Musa Barrow",
+          "teamId": "gambia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-7348",
+          "scorerName": "Will Wilson",
+          "teamId": "kenya",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687357": {
+      "kickoffUtc": "2025-03-20T21:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-329486",
+          "scorerName": "Nene Dorgeles",
+          "teamId": "mali",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-330412",
+          "scorerName": "Kamory Doumbia",
+          "teamId": "mali",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-330412",
+          "scorerName": "Kamory Doumbia",
+          "teamId": "mali",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687297": {
+      "kickoffUtc": "2025-03-21T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-259743",
+          "scorerName": "Amine Gouiri",
+          "teamId": "algeria",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-315384",
+          "scorerName": "Mohamed Amoura",
+          "teamId": "algeria",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-341862",
+          "scorerName": "Tebogo Kopelang",
+          "teamId": "botswana",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-315384",
+          "scorerName": "Mohamed Amoura",
+          "teamId": "algeria",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687336": {
+      "kickoffUtc": "2025-03-21T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-111601",
+          "scorerName": "Emilio Nsue",
+          "teamId": "equatorial-guinea",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-233803",
+          "scorerName": "Iban Salvador",
+          "teamId": "equatorial-guinea",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687126": {
+      "kickoffUtc": "2025-03-21T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-390034",
+          "scorerName": "Josue Tiendrebeogo",
+          "teamId": "burkina-faso",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-169661",
+          "scorerName": "Bertrand Traoré",
+          "teamId": "burkina-faso",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-335613",
+          "scorerName": "Mohamed Zougrana",
+          "teamId": "burkina-faso",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-268019",
+          "scorerName": "Lassina Traoré",
+          "teamId": "burkina-faso",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-320702",
+          "scorerName": "Samuel Akinbinu",
+          "teamId": "djibouti",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687156": {
+      "kickoffUtc": "2025-03-21T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-182337",
+          "scorerName": "Théo Bongonda",
+          "teamId": "congo-dr",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687177": {
+      "kickoffUtc": "2025-03-21T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-228296",
+          "scorerName": "Victor Osimhen",
+          "teamId": "nigeria",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-228296",
+          "scorerName": "Victor Osimhen",
+          "teamId": "nigeria",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687186": {
+      "kickoffUtc": "2025-03-21T16:00:00Z",
+      "detail": "scorers",
+      "goals": []
+    },
+    "espn-687267": {
+      "kickoffUtc": "2025-03-21T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-288924",
+          "scorerName": "Evann Guessand",
+          "teamId": "ivory-coast",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687366": {
+      "kickoffUtc": "2025-03-21T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-273292",
+          "scorerName": "Antoine Semenyo",
+          "teamId": "ghana",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-214412",
+          "scorerName": "Iñaki Williams",
+          "teamId": "ghana",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-123518",
+          "scorerName": "Jordan Ayew",
+          "teamId": "ghana",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-277718",
+          "scorerName": "Mohammed Salisu",
+          "teamId": "ghana",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-333310",
+          "scorerName": "Ernest Nuamah",
+          "teamId": "ghana",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687117": {
+      "kickoffUtc": "2025-03-21T21:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-173896",
+          "scorerName": "Mohamed Salah",
+          "teamId": "egypt",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-195154",
+          "scorerName": "Zizo",
+          "teamId": "egypt",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687306": {
+      "kickoffUtc": "2025-03-21T21:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-687237": {
+      "kickoffUtc": "2025-03-21T21:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-233006",
+          "scorerName": "Youssouf Alio Oumarou",
+          "teamId": "niger",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-304572",
+          "scorerName": "Ismael Saibari",
+          "teamId": "morocco",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-336595",
+          "scorerName": "Bilal El Khannouss",
+          "teamId": "morocco",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687163": {
+      "kickoffUtc": "2025-03-22T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-272137",
+          "scorerName": "Thibault Klidje",
+          "teamId": "togo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-260026",
+          "scorerName": "Aboubakary Koita",
+          "teamId": "mauritania",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-284068",
+          "scorerName": "Abdallahi Mahmoud",
+          "teamId": "mauritania",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-251694",
+          "scorerName": "Kévin Denkey",
+          "teamId": "togo",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687147": {
+      "kickoffUtc": "2025-03-22T19:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-687232": {
+      "kickoffUtc": "2025-03-23T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-369528",
+          "scorerName": "Philani Mkhontfo",
+          "teamId": "eswatini",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-369528",
+          "scorerName": "Philani Mkhontfo",
+          "teamId": "eswatini",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-146614",
+          "scorerName": "Lindsay Rose",
+          "teamId": "mauritius",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-302110",
+          "scorerName": "Yannick Aristide",
+          "teamId": "mauritius",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-401868",
+          "scorerName": "Mayibongwe Mabuza",
+          "teamId": "eswatini",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-247286",
+          "scorerName": "Emmanuel Vincent",
+          "teamId": "mauritius",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687277": {
+      "kickoffUtc": "2025-03-23T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-122260",
+          "scorerName": "Pierre-Emerick Aubameyang",
+          "teamId": "gabon",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-122260",
+          "scorerName": "Pierre-Emerick Aubameyang",
+          "teamId": "gabon",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-184910",
+          "scorerName": "Michael Olunga",
+          "teamId": "kenya",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687337": {
+      "kickoffUtc": "2025-03-24T12:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-230158",
+          "scorerName": "Peter Shalulile",
+          "teamId": "namibia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-274258",
+          "scorerName": "Saúl Coco",
+          "teamId": "equatorial-guinea",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687127": {
+      "kickoffUtc": "2025-03-24T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-268019",
+          "scorerName": "Lassina Traoré",
+          "teamId": "burkina-faso",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-299919",
+          "scorerName": "Zidane Banjaqui",
+          "teamId": "guinea-bissau",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-268019",
+          "scorerName": "Lassina Traoré",
+          "teamId": "burkina-faso",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687349": {
+      "kickoffUtc": "2025-03-24T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-354423",
+          "scorerName": "Nicholas Andrews",
+          "teamId": "liberia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-381490",
+          "scorerName": "Jimmy Farkarlun",
+          "teamId": "liberia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-376869",
+          "scorerName": "Dola",
+          "teamId": "sao-tome-and-principe",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687354": {
+      "kickoffUtc": "2025-03-24T16:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-687247": {
+      "kickoffUtc": "2025-03-24T18:00:00Z",
+      "detail": "scorers",
+      "goals": []
+    },
+    "espn-687268": {
+      "kickoffUtc": "2025-03-24T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-164171",
+          "scorerName": "Sébastien Haller",
+          "teamId": "ivory-coast",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687367": {
+      "kickoffUtc": "2025-03-24T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-189972",
+          "scorerName": "Thomas Partey",
+          "teamId": "ghana",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-189972",
+          "scorerName": "Thomas Partey",
+          "teamId": "ghana",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-266599",
+          "scorerName": "Mohammed Kudus",
+          "teamId": "ghana",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687142": {
+      "kickoffUtc": "2025-03-24T21:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-310191",
+          "scorerName": "Bereket Desta",
+          "teamId": "ethiopia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-329338",
+          "scorerName": "Abubeker Nasser",
+          "teamId": "ethiopia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-329338",
+          "scorerName": "Abubeker Nasser",
+          "teamId": "ethiopia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-320702",
+          "scorerName": "Samuel Akinbinu",
+          "teamId": "djibouti",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-310191",
+          "scorerName": "Bereket Desta",
+          "teamId": "ethiopia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-329338",
+          "scorerName": "Abubeker Nasser",
+          "teamId": "ethiopia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-310191",
+          "scorerName": "Bereket Desta",
+          "teamId": "ethiopia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687328": {
+      "kickoffUtc": "2025-03-24T21:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-232612",
+          "scorerName": "Seifeddine Jaziri",
+          "teamId": "tunisia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-324510",
+          "scorerName": "Elias Achouri",
+          "teamId": "tunisia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687178": {
+      "kickoffUtc": "2025-03-25T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-228296",
+          "scorerName": "Victor Osimhen",
+          "teamId": "nigeria",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-298938",
+          "scorerName": "Tawanda Chirewa",
+          "teamId": "zimbabwe",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687187": {
+      "kickoffUtc": "2025-03-25T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-264751",
+          "scorerName": "Lyle Foster",
+          "teamId": "south-africa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-304736",
+          "scorerName": "Jayden Adams",
+          "teamId": "south-africa",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687202": {
+      "kickoffUtc": "2025-03-25T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-292944",
+          "scorerName": "Jojea Kwizera",
+          "teamId": "rwanda",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-281845",
+          "scorerName": "Lehlohonolo Fothoane",
+          "teamId": "lesotho",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687217": {
+      "kickoffUtc": "2025-03-25T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-330211",
+          "scorerName": "Dailon Livramento",
+          "teamId": "cape-verde",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-256089",
+          "scorerName": "Gelson Dala",
+          "teamId": "angola",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-330211",
+          "scorerName": "Dailon Livramento",
+          "teamId": "cape-verde",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687307": {
+      "kickoffUtc": "2025-03-25T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-265311",
+          "scorerName": "Allan Okello",
+          "teamId": "uganda",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687118": {
+      "kickoffUtc": "2025-03-25T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-195154",
+          "scorerName": "Zizo",
+          "teamId": "egypt",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687172": {
+      "kickoffUtc": "2025-03-25T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-181517",
+          "scorerName": "Mohamed Eisa",
+          "teamId": "sudan",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-292357",
+          "scorerName": "Omot David",
+          "teamId": "south-sudan",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687208": {
+      "kickoffUtc": "2025-03-25T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-147324",
+          "scorerName": "Vincent Aboubakar",
+          "teamId": "cameroon",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-271170",
+          "scorerName": "Bryan Mbeumo",
+          "teamId": "cameroon",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-147324",
+          "scorerName": "Vincent Aboubakar",
+          "teamId": "cameroon",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-377581",
+          "scorerName": "Ezoo El Mariamy",
+          "teamId": "libya",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687292": {
+      "kickoffUtc": "2025-03-25T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-247554",
+          "scorerName": "Christophe Nduwarugira",
+          "teamId": "burundi",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-273341",
+          "scorerName": "Bonfils-Caleb Bimenyimana",
+          "teamId": "burundi",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-273341",
+          "scorerName": "Bonfils-Caleb Bimenyimana",
+          "teamId": "burundi",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-287786",
+          "scorerName": "Bienvenue Kanakimana",
+          "teamId": "burundi",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-369593",
+          "scorerName": "Jean Girumugisha",
+          "teamId": "burundi",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687322": {
+      "kickoffUtc": "2025-03-25T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-247800",
+          "scorerName": "Gape Mohutsiwa",
+          "teamId": "botswana",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-263171",
+          "scorerName": "Mothusi Johnson",
+          "teamId": "botswana",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687148": {
+      "kickoffUtc": "2025-03-25T21:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-297337",
+          "scorerName": "Pape Matar Sarr",
+          "teamId": "senegal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-306030",
+          "scorerName": "Kévin Boma",
+          "teamId": "senegal",
+          "ownGoal": true
+        }
+      ]
+    },
+    "espn-687157": {
+      "kickoffUtc": "2025-03-25T21:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-235875",
+          "scorerName": "Charles Pickel",
+          "teamId": "congo-dr",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-299324",
+          "scorerName": "Fiston Mayele",
+          "teamId": "congo-dr",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687298": {
+      "kickoffUtc": "2025-03-25T21:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-315384",
+          "scorerName": "Mohamed Amoura",
+          "teamId": "algeria",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-150451",
+          "scorerName": "Aïssa Mandi",
+          "teamId": "algeria",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-315384",
+          "scorerName": "Mohamed Amoura",
+          "teamId": "algeria",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-296969",
+          "scorerName": "Geny Catamo",
+          "teamId": "mozambique",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-306033",
+          "scorerName": "Jaouen Hadjam",
+          "teamId": "algeria",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-315384",
+          "scorerName": "Mohamed Amoura",
+          "teamId": "algeria",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687382": {
+      "kickoffUtc": "2025-03-25T21:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-305692",
+          "scorerName": "Rafiki Said",
+          "teamId": "comoros",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687238": {
+      "kickoffUtc": "2025-03-25T21:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-245243",
+          "scorerName": "Nayef Aguerd",
+          "teamId": "morocco",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-246532",
+          "scorerName": "Brahim Díaz",
+          "teamId": "morocco",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687278": {
+      "kickoffUtc": "2025-09-03T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-213304",
+          "scorerName": "Denis Bouanga",
+          "teamId": "gabon",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-213304",
+          "scorerName": "Denis Bouanga",
+          "teamId": "gabon",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-213304",
+          "scorerName": "Denis Bouanga",
+          "teamId": "gabon",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-324394",
+          "scorerName": "Yannis M'Bemba",
+          "teamId": "gabon",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687368": {
+      "kickoffUtc": "2025-09-04T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-123518",
+          "scorerName": "Jordan Ayew",
+          "teamId": "ghana",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-398445",
+          "scorerName": "Célestin Ecua",
+          "teamId": "chad",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687134": {
+      "kickoffUtc": "2025-09-04T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-75574",
+          "scorerName": "Kei Kamara",
+          "teamId": "sierra-leone",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259960",
+          "scorerName": "Mama Baldé",
+          "teamId": "guinea-bissau",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687218": {
+      "kickoffUtc": "2025-09-04T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-250059",
+          "scorerName": "Jovane Cabral",
+          "teamId": "cape-verde",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-214683",
+          "scorerName": "Diney Borges",
+          "teamId": "cape-verde",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687224": {
+      "kickoffUtc": "2025-09-04T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-377581",
+          "scorerName": "Ezoo El Mariamy",
+          "teamId": "libya",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687338": {
+      "kickoffUtc": "2025-09-04T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-369519",
+          "scorerName": "Ronaldo Afonso",
+          "teamId": "sao-tome-and-principe",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-369519",
+          "scorerName": "Ronaldo Afonso",
+          "teamId": "sao-tome-and-principe",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-215345",
+          "scorerName": "Pablo Ganet",
+          "teamId": "equatorial-guinea",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-233803",
+          "scorerName": "Iban Salvador",
+          "teamId": "equatorial-guinea",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-378500",
+          "scorerName": "Jose Nabil",
+          "teamId": "equatorial-guinea",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687374": {
+      "kickoffUtc": "2025-09-04T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-218527",
+          "scorerName": "Warren Caddy",
+          "teamId": "madagascar",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-299101",
+          "scorerName": "Arnaud Randrianantenaina",
+          "teamId": "madagascar",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687209": {
+      "kickoffUtc": "2025-09-04T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-386089",
+          "scorerName": "Gift Gamedze",
+          "teamId": "cameroon",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-192055",
+          "scorerName": "Georges-Kévin N'Koudou",
+          "teamId": "cameroon",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-355870",
+          "scorerName": "Arthur Avom",
+          "teamId": "cameroon",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687299": {
+      "kickoffUtc": "2025-09-04T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-315384",
+          "scorerName": "Mohamed Amoura",
+          "teamId": "algeria",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-341862",
+          "scorerName": "Tebogo Kopelang",
+          "teamId": "botswana",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-230422",
+          "scorerName": "Baghdad Bounedjah",
+          "teamId": "algeria",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-230422",
+          "scorerName": "Baghdad Bounedjah",
+          "teamId": "algeria",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687329": {
+      "kickoffUtc": "2025-09-04T19:00:00Z",
+      "detail": "scorers",
+      "goals": []
+    },
+    "espn-687359": {
+      "kickoffUtc": "2025-09-04T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-329486",
+          "scorerName": "Nene Dorgeles",
+          "teamId": "mali",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-330412",
+          "scorerName": "Kamory Doumbia",
+          "teamId": "mali",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-223947",
+          "scorerName": "Lassana Coulibaly",
+          "teamId": "mali",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687158": {
+      "kickoffUtc": "2025-09-05T12:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-147193",
+          "scorerName": "Cédric Bakambu",
+          "teamId": "congo-dr",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-147193",
+          "scorerName": "Cédric Bakambu",
+          "teamId": "congo-dr",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291750",
+          "scorerName": "Nathanaël Mbuku",
+          "teamId": "congo-dr",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-224077",
+          "scorerName": "Yoane Wissa",
+          "teamId": "congo-dr",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-410075",
+          "scorerName": "Keer Majak",
+          "teamId": "south-sudan",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687308": {
+      "kickoffUtc": "2025-09-05T12:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-186381",
+          "scorerName": "Serhou Guirassy",
+          "teamId": "guinea",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-357541",
+          "scorerName": "Faisal Othman",
+          "teamId": "guinea",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-412237",
+          "scorerName": "Ousmane Camara",
+          "teamId": "guinea",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687284": {
+      "kickoffUtc": "2025-09-05T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-235765",
+          "scorerName": "Sheriff Sinyan",
+          "teamId": "gambia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-348787",
+          "scorerName": "Yankuba Minteh",
+          "teamId": "gambia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-269072",
+          "scorerName": "Musa Barrow",
+          "teamId": "gambia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-398134",
+          "scorerName": "Ryan Ogam",
+          "teamId": "kenya",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687344": {
+      "kickoffUtc": "2025-09-05T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-266654",
+          "scorerName": "Richard Mbulu",
+          "teamId": "malawi",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-185268",
+          "scorerName": "Frank Mhango",
+          "teamId": "malawi",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-384905",
+          "scorerName": "David Ndeunyema",
+          "teamId": "namibia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687128": {
+      "kickoffUtc": "2025-09-05T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-390031",
+          "scorerName": "Cyriaque Irié",
+          "teamId": "burkina-faso",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-390034",
+          "scorerName": "Josue Tiendrebeogo",
+          "teamId": "burkina-faso",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-257287",
+          "scorerName": "Edmond Tapsoba",
+          "teamId": "burkina-faso",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-257287",
+          "scorerName": "Edmond Tapsoba",
+          "teamId": "burkina-faso",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-315530",
+          "scorerName": "Dango Ouattara",
+          "teamId": "burkina-faso",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-315530",
+          "scorerName": "Dango Ouattara",
+          "teamId": "burkina-faso",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687188": {
+      "kickoffUtc": "2025-09-05T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-380803",
+          "scorerName": "Mohau Nkota",
+          "teamId": "south-africa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-264751",
+          "scorerName": "Lyle Foster",
+          "teamId": "south-africa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-288771",
+          "scorerName": "Oswin Appollis",
+          "teamId": "south-africa",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687195": {
+      "kickoffUtc": "2025-09-05T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-192672",
+          "scorerName": "Steve Mounié",
+          "teamId": "benin",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687254": {
+      "kickoffUtc": "2025-09-05T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-384803",
+          "scorerName": "Dechan Moussavou",
+          "teamId": "congo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-401615",
+          "scorerName": "Selemani Mwalimu",
+          "teamId": "tanzania",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687314": {
+      "kickoffUtc": "2025-09-05T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-265311",
+          "scorerName": "Allan Okello",
+          "teamId": "uganda",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-333609",
+          "scorerName": "Rogers Mato",
+          "teamId": "uganda",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-333609",
+          "scorerName": "Rogers Mato",
+          "teamId": "uganda",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-194750",
+          "scorerName": "Elio Capradossi",
+          "teamId": "uganda",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687119": {
+      "kickoffUtc": "2025-09-05T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-173896",
+          "scorerName": "Mohamed Salah",
+          "teamId": "egypt",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-303745",
+          "scorerName": "Omar Marmoush",
+          "teamId": "egypt",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687149": {
+      "kickoffUtc": "2025-09-05T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-150312",
+          "scorerName": "Kalidou Koulibaly",
+          "teamId": "senegal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297337",
+          "scorerName": "Pape Matar Sarr",
+          "teamId": "senegal",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687164": {
+      "kickoffUtc": "2025-09-05T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-291431",
+          "scorerName": "Papa Ndiaga Yade",
+          "teamId": "mauritania",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-246784",
+          "scorerName": "Aly Abeid",
+          "teamId": "mauritania",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687239": {
+      "kickoffUtc": "2025-09-05T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-304572",
+          "scorerName": "Ismael Saibari",
+          "teamId": "morocco",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-304572",
+          "scorerName": "Ismael Saibari",
+          "teamId": "morocco",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-269562",
+          "scorerName": "Ayoub El Kaabi",
+          "teamId": "morocco",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-358999",
+          "scorerName": "Hamza Igmane",
+          "teamId": "morocco",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291552",
+          "scorerName": "Azzedine Ounahi",
+          "teamId": "morocco",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687269": {
+      "kickoffUtc": "2025-09-05T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-263508",
+          "scorerName": "Bayo Youssouf",
+          "teamId": "ivory-coast",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687179": {
+      "kickoffUtc": "2025-09-06T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-305372",
+          "scorerName": "Tolu Arokodare",
+          "teamId": "nigeria",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687379": {
+      "kickoffUtc": "2025-09-07T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-172195",
+          "scorerName": "Youssouf M'Changama",
+          "teamId": "comoros",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-255654",
+          "scorerName": "Myziane Maolida",
+          "teamId": "comoros",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687240": {
+      "kickoffUtc": "2025-09-08T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-242736",
+          "scorerName": "Youssef En-Nesyri",
+          "teamId": "morocco",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-358999",
+          "scorerName": "Hamza Igmane",
+          "teamId": "morocco",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687319": {
+      "kickoffUtc": "2025-09-08T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-215279",
+          "scorerName": "Witi",
+          "teamId": "mozambique",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-318707",
+          "scorerName": "Faisal Bangal",
+          "teamId": "mozambique",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687330": {
+      "kickoffUtc": "2025-09-08T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-283953",
+          "scorerName": "Mohamed Ali Ben Romdhane",
+          "teamId": "tunisia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687135": {
+      "kickoffUtc": "2025-09-08T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-370704",
+          "scorerName": "Iano Imbene",
+          "teamId": "guinea-bissau",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-287677",
+          "scorerName": "Fali Candé",
+          "teamId": "guinea-bissau",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687300": {
+      "kickoffUtc": "2025-09-08T16:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-687315": {
+      "kickoffUtc": "2025-09-08T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-265311",
+          "scorerName": "Allan Okello",
+          "teamId": "uganda",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-391123",
+          "scorerName": "Jude Ssemugabi",
+          "teamId": "uganda",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687350": {
+      "kickoffUtc": "2025-09-08T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-304476",
+          "scorerName": "Ayouba Kosiah",
+          "teamId": "liberia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-304476",
+          "scorerName": "Ayouba Kosiah",
+          "teamId": "liberia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-185268",
+          "scorerName": "Frank Mhango",
+          "teamId": "malawi",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-338190",
+          "scorerName": "Junior Yeanaye",
+          "teamId": "malawi",
+          "ownGoal": true
+        }
+      ]
+    },
+    "espn-687375": {
+      "kickoffUtc": "2025-09-08T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-355446",
+          "scorerName": "Yves Allarabaye",
+          "teamId": "chad",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-218527",
+          "scorerName": "Warren Caddy",
+          "teamId": "madagascar",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-213101",
+          "scorerName": "Rayan Raveloson",
+          "teamId": "madagascar",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-243479",
+          "scorerName": "Hakim Abdallah",
+          "teamId": "madagascar",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687229": {
+      "kickoffUtc": "2025-09-08T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-318690",
+          "scorerName": "Muad Eisay",
+          "teamId": "libya",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-377581",
+          "scorerName": "Ezoo El Mariamy",
+          "teamId": "libya",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687360": {
+      "kickoffUtc": "2025-09-08T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-180573",
+          "scorerName": "Alexander Djiku",
+          "teamId": "ghana",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687139": {
+      "kickoffUtc": "2025-09-09T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-393735",
+          "scorerName": "Momoh Kamara",
+          "teamId": "sierra-leone",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-271872",
+          "scorerName": "Alhassan Koroma",
+          "teamId": "sierra-leone",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687199": {
+      "kickoffUtc": "2025-09-09T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-276143",
+          "scorerName": "Gilbert Mugisha",
+          "teamId": "rwanda",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687259": {
+      "kickoffUtc": "2025-09-09T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-329377",
+          "scorerName": "Daniel Sosah",
+          "teamId": "niger",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687285": {
+      "kickoffUtc": "2025-09-09T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-398134",
+          "scorerName": "Ryan Ogam",
+          "teamId": "kenya",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-308447",
+          "scorerName": "Collins Sichenje",
+          "teamId": "kenya",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-398134",
+          "scorerName": "Ryan Ogam",
+          "teamId": "kenya",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-184910",
+          "scorerName": "Michael Olunga",
+          "teamId": "kenya",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-184910",
+          "scorerName": "Michael Olunga",
+          "teamId": "kenya",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687345": {
+      "kickoffUtc": "2025-09-09T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-230158",
+          "scorerName": "Peter Shalulile",
+          "teamId": "namibia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-230158",
+          "scorerName": "Peter Shalulile",
+          "teamId": "namibia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-230158",
+          "scorerName": "Peter Shalulile",
+          "teamId": "namibia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687120": {
+      "kickoffUtc": "2025-09-09T16:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-687150": {
+      "kickoffUtc": "2025-09-09T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-147193",
+          "scorerName": "Cédric Bakambu",
+          "teamId": "congo-dr",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-224077",
+          "scorerName": "Yoane Wissa",
+          "teamId": "congo-dr",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-255889",
+          "scorerName": "Pape Gueye",
+          "teamId": "senegal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-308524",
+          "scorerName": "Nicolas Jackson",
+          "teamId": "senegal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297337",
+          "scorerName": "Pape Matar Sarr",
+          "teamId": "senegal",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687169": {
+      "kickoffUtc": "2025-09-09T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-324661",
+          "scorerName": "Sadik Fofana",
+          "teamId": "togo",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687180": {
+      "kickoffUtc": "2025-09-09T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-191507",
+          "scorerName": "William Troost-Ekong",
+          "teamId": "south-africa",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-212250",
+          "scorerName": "Cyriel Dessers",
+          "teamId": "nigeria",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687210": {
+      "kickoffUtc": "2025-09-09T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-330211",
+          "scorerName": "Dailon Livramento",
+          "teamId": "cape-verde",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687165": {
+      "kickoffUtc": "2025-09-09T19:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-687196": {
+      "kickoffUtc": "2025-09-09T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-192672",
+          "scorerName": "Steve Mounié",
+          "teamId": "benin",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-317322",
+          "scorerName": "Andreas Hountondji",
+          "teamId": "benin",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-360866",
+          "scorerName": "Hassane Imourane",
+          "teamId": "benin",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-319985",
+          "scorerName": "Junior Olaitan",
+          "teamId": "benin",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687225": {
+      "kickoffUtc": "2025-09-09T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-261173",
+          "scorerName": "M'Bala Nzola",
+          "teamId": "angola",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-385141",
+          "scorerName": "William Francois",
+          "teamId": "mauritius",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-205323",
+          "scorerName": "Fredy",
+          "teamId": "angola",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297754",
+          "scorerName": "Zini",
+          "teamId": "angola",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687270": {
+      "kickoffUtc": "2025-09-09T19:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-687289": {
+      "kickoffUtc": "2025-09-09T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-324705",
+          "scorerName": "Alieu Fadera",
+          "teamId": "gambia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-199193",
+          "scorerName": "Ebrima Adams",
+          "teamId": "gambia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687136": {
+      "kickoffUtc": "2025-10-08T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-370509",
+          "scorerName": "Ramkel James",
+          "teamId": "ethiopia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687211": {
+      "kickoffUtc": "2025-10-08T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-241119",
+          "scorerName": "Moumi Ngamaleu",
+          "teamId": "cameroon",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-271170",
+          "scorerName": "Bryan Mbeumo",
+          "teamId": "cameroon",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687219": {
+      "kickoffUtc": "2025-10-08T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-257716",
+          "scorerName": "Pico Lopes",
+          "teamId": "libya",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-304076",
+          "scorerName": "Telmo Arcanjo",
+          "teamId": "cape-verde",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-377581",
+          "scorerName": "Ezoo El Mariamy",
+          "teamId": "libya",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-369555",
+          "scorerName": "Mahmoud Al Shilw",
+          "teamId": "libya",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-332394",
+          "scorerName": "Sidny Lopes Cabral",
+          "teamId": "cape-verde",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-271675",
+          "scorerName": "Willy Semedo",
+          "teamId": "cape-verde",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687226": {
+      "kickoffUtc": "2025-10-08T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-279173",
+          "scorerName": "Justice Figuareido",
+          "teamId": "eswatini",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-279173",
+          "scorerName": "Justice Figuareido",
+          "teamId": "eswatini",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-183070",
+          "scorerName": "Buatu",
+          "teamId": "angola",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-187234",
+          "scorerName": "Ary Papel",
+          "teamId": "angola",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687121": {
+      "kickoffUtc": "2025-10-08T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-299619",
+          "scorerName": "Ibrahim Adel",
+          "teamId": "egypt",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-173896",
+          "scorerName": "Mohamed Salah",
+          "teamId": "egypt",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-173896",
+          "scorerName": "Mohamed Salah",
+          "teamId": "egypt",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687129": {
+      "kickoffUtc": "2025-10-08T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-335613",
+          "scorerName": "Mohamed Zougrana",
+          "teamId": "burkina-faso",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687361": {
+      "kickoffUtc": "2025-10-08T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-330412",
+          "scorerName": "Kamory Doumbia",
+          "teamId": "mali",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-330412",
+          "scorerName": "Kamory Doumbia",
+          "teamId": "mali",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687369": {
+      "kickoffUtc": "2025-10-08T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-277718",
+          "scorerName": "Mohammed Salisu",
+          "teamId": "ghana",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-189972",
+          "scorerName": "Thomas Partey",
+          "teamId": "ghana",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-180573",
+          "scorerName": "Alexander Djiku",
+          "teamId": "ghana",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-123518",
+          "scorerName": "Jordan Ayew",
+          "teamId": "ghana",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-303115",
+          "scorerName": "Kamaldeen Sulemana",
+          "teamId": "ghana",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687376": {
+      "kickoffUtc": "2025-10-08T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-213766",
+          "scorerName": "Clement Couturier",
+          "teamId": "madagascar",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-320794",
+          "scorerName": "El Hadary Raheriniaina",
+          "teamId": "madagascar",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-305692",
+          "scorerName": "Rafiki Said",
+          "teamId": "comoros",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687249": {
+      "kickoffUtc": "2025-10-08T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-256640",
+          "scorerName": "Fashion Sakala",
+          "teamId": "zambia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687256": {
+      "kickoffUtc": "2025-10-08T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-329377",
+          "scorerName": "Daniel Sosah",
+          "teamId": "niger",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-233006",
+          "scorerName": "Youssouf Alio Oumarou",
+          "teamId": "niger",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-230341",
+          "scorerName": "Victorien Adebayor",
+          "teamId": "niger",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-359002",
+          "scorerName": "Déo Bassinga",
+          "teamId": "congo",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687286": {
+      "kickoffUtc": "2025-10-09T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-398134",
+          "scorerName": "Ryan Ogam",
+          "teamId": "kenya",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687301": {
+      "kickoffUtc": "2025-10-09T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-315384",
+          "scorerName": "Mohamed Amoura",
+          "teamId": "algeria",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-163940",
+          "scorerName": "Riyad Mahrez",
+          "teamId": "algeria",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-315384",
+          "scorerName": "Mohamed Amoura",
+          "teamId": "algeria",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687309": {
+      "kickoffUtc": "2025-10-09T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-364234",
+          "scorerName": "Abdoul Traoré",
+          "teamId": "guinea",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-230081",
+          "scorerName": "Reinildo Mandava",
+          "teamId": "mozambique",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-364234",
+          "scorerName": "Abdoul Traoré",
+          "teamId": "guinea",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687316": {
+      "kickoffUtc": "2025-10-09T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-391123",
+          "scorerName": "Jude Ssemugabi",
+          "teamId": "uganda",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687339": {
+      "kickoffUtc": "2025-10-09T16:00:00Z",
+      "detail": "scorers",
+      "goals": []
+    },
+    "espn-687346": {
+      "kickoffUtc": "2025-10-09T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-304476",
+          "scorerName": "Ayouba Kosiah",
+          "teamId": "liberia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-409899",
+          "scorerName": "Sulahmana Bah",
+          "teamId": "liberia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297437",
+          "scorerName": "Edward Ledlum",
+          "teamId": "liberia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-384905",
+          "scorerName": "David Ndeunyema",
+          "teamId": "namibia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687151": {
+      "kickoffUtc": "2025-10-10T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-241012",
+          "scorerName": "Ismaïla Sarr",
+          "teamId": "senegal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-169797",
+          "scorerName": "Sadio Mané",
+          "teamId": "senegal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-241012",
+          "scorerName": "Ismaïla Sarr",
+          "teamId": "senegal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-308524",
+          "scorerName": "Nicolas Jackson",
+          "teamId": "senegal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-251924",
+          "scorerName": "Cherif Ndiaye",
+          "teamId": "senegal",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687159": {
+      "kickoffUtc": "2025-10-10T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-147193",
+          "scorerName": "Cédric Bakambu",
+          "teamId": "congo-dr",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687166": {
+      "kickoffUtc": "2025-10-10T13:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-687271": {
+      "kickoffUtc": "2025-10-10T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-213718",
+          "scorerName": "Ibrahim Sangaré",
+          "teamId": "ivory-coast",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-308449",
+          "scorerName": "Emmanuel Agbadou",
+          "teamId": "ivory-coast",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-329483",
+          "scorerName": "Oumar Diakité",
+          "teamId": "ivory-coast",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-288924",
+          "scorerName": "Evann Guessand",
+          "teamId": "ivory-coast",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-402479",
+          "scorerName": "Yan Diomande",
+          "teamId": "ivory-coast",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-317404",
+          "scorerName": "Simon Adingra",
+          "teamId": "ivory-coast",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-194711",
+          "scorerName": "Franck Kessié",
+          "teamId": "ivory-coast",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687279": {
+      "kickoffUtc": "2025-10-10T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-122260",
+          "scorerName": "Pierre-Emerick Aubameyang",
+          "teamId": "gabon",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-348787",
+          "scorerName": "Yankuba Minteh",
+          "teamId": "gambia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-122260",
+          "scorerName": "Pierre-Emerick Aubameyang",
+          "teamId": "gabon",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-380022",
+          "scorerName": "Adama Sidibeh",
+          "teamId": "gambia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-380022",
+          "scorerName": "Adama Sidibeh",
+          "teamId": "gambia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-122260",
+          "scorerName": "Pierre-Emerick Aubameyang",
+          "teamId": "gabon",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-122260",
+          "scorerName": "Pierre-Emerick Aubameyang",
+          "teamId": "gabon",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687181": {
+      "kickoffUtc": "2025-10-10T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-191507",
+          "scorerName": "William Troost-Ekong",
+          "teamId": "nigeria",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-288472",
+          "scorerName": "Akor Adams",
+          "teamId": "nigeria",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-247680",
+          "scorerName": "Hlompho Kalake",
+          "teamId": "lesotho",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687189": {
+      "kickoffUtc": "2025-10-10T16:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-687191": {
+      "kickoffUtc": "2025-10-10T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-258100",
+          "scorerName": "Tosin Aiyegun",
+          "teamId": "benin",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687331": {
+      "kickoffUtc": "2025-10-10T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-265207",
+          "scorerName": "Firas Chaouat",
+          "teamId": "tunisia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-323950",
+          "scorerName": "Elias Saad",
+          "teamId": "tunisia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-323950",
+          "scorerName": "Elias Saad",
+          "teamId": "tunisia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-317473",
+          "scorerName": "Ismaël Gharbi",
+          "teamId": "tunisia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-283953",
+          "scorerName": "Mohamed Ali Ben Romdhane",
+          "teamId": "tunisia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-283953",
+          "scorerName": "Mohamed Ali Ben Romdhane",
+          "teamId": "tunisia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687250": {
+      "kickoffUtc": "2025-10-12T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-329377",
+          "scorerName": "Daniel Sosah",
+          "teamId": "niger",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687380": {
+      "kickoffUtc": "2025-10-12T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-318638",
+          "scorerName": "Delphin Mokonou",
+          "teamId": "central-african-republic",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-364745",
+          "scorerName": "Vénuste Baboula",
+          "teamId": "central-african-republic",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-398445",
+          "scorerName": "Célestin Ecua",
+          "teamId": "chad",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-276831",
+          "scorerName": "Marius Mouandilmadji",
+          "teamId": "chad",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-328768",
+          "scorerName": "Karl Namnganda",
+          "teamId": "central-african-republic",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687122": {
+      "kickoffUtc": "2025-10-12T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-272960",
+          "scorerName": "Mohamed Hamdy",
+          "teamId": "egypt",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687130": {
+      "kickoffUtc": "2025-10-12T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-315335",
+          "scorerName": "Pierre Landry Kabore",
+          "teamId": "burkina-faso",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-315335",
+          "scorerName": "Pierre Landry Kabore",
+          "teamId": "burkina-faso",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-384821",
+          "scorerName": "Biniam Ayten",
+          "teamId": "ethiopia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-315335",
+          "scorerName": "Pierre Landry Kabore",
+          "teamId": "burkina-faso",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687140": {
+      "kickoffUtc": "2025-10-12T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-410111",
+          "scorerName": "Abdichakour Farah",
+          "teamId": "djibouti",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-370703",
+          "scorerName": "Juma Bah",
+          "teamId": "sierra-leone",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-276032",
+          "scorerName": "Sallieu Tarawallie",
+          "teamId": "sierra-leone",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687362": {
+      "kickoffUtc": "2025-10-12T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-271137",
+          "scorerName": "Lassine Sinayoko",
+          "teamId": "mali",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-329486",
+          "scorerName": "Nene Dorgeles",
+          "teamId": "mali",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-271137",
+          "scorerName": "Lassine Sinayoko",
+          "teamId": "mali",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-391114",
+          "scorerName": "Johan N'Zi",
+          "teamId": "madagascar",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-402344",
+          "scorerName": "Gaoussou Diarra",
+          "teamId": "mali",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687370": {
+      "kickoffUtc": "2025-10-12T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-266599",
+          "scorerName": "Mohammed Kudus",
+          "teamId": "ghana",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687170": {
+      "kickoffUtc": "2025-10-13T13:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-687332": {
+      "kickoffUtc": "2025-10-13T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-265234",
+          "scorerName": "Ali Abdi",
+          "teamId": "tunisia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-300007",
+          "scorerName": "Hannibal Mejbri",
+          "teamId": "tunisia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-187249",
+          "scorerName": "Ferjani Sassi",
+          "teamId": "tunisia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687340": {
+      "kickoffUtc": "2025-10-13T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-220090",
+          "scorerName": "Federico Bikoro",
+          "teamId": "equatorial-guinea",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-354423",
+          "scorerName": "Nicholas Andrews",
+          "teamId": "liberia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687352": {
+      "kickoffUtc": "2025-10-13T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-369519",
+          "scorerName": "Ronaldo Afonso",
+          "teamId": "sao-tome-and-principe",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687200": {
+      "kickoffUtc": "2025-10-13T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-247680",
+          "scorerName": "Hlompho Kalake",
+          "teamId": "lesotho",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687212": {
+      "kickoffUtc": "2025-10-13T16:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-687220": {
+      "kickoffUtc": "2025-10-13T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-330211",
+          "scorerName": "Dailon Livramento",
+          "teamId": "cape-verde",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-271675",
+          "scorerName": "Willy Semedo",
+          "teamId": "cape-verde",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-148146",
+          "scorerName": "Stopira",
+          "teamId": "cape-verde",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687230": {
+      "kickoffUtc": "2025-10-13T16:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-687290": {
+      "kickoffUtc": "2025-10-14T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-380022",
+          "scorerName": "Adama Sidibeh",
+          "teamId": "gambia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-380320",
+          "scorerName": "Abdoulie Manneh",
+          "teamId": "gambia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-380022",
+          "scorerName": "Adama Sidibeh",
+          "teamId": "gambia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-269072",
+          "scorerName": "Musa Barrow",
+          "teamId": "gambia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-269072",
+          "scorerName": "Musa Barrow",
+          "teamId": "gambia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-380320",
+          "scorerName": "Abdoulie Manneh",
+          "teamId": "gambia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-380320",
+          "scorerName": "Abdoulie Manneh",
+          "teamId": "gambia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687182": {
+      "kickoffUtc": "2025-10-14T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-228296",
+          "scorerName": "Victor Osimhen",
+          "teamId": "nigeria",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-228296",
+          "scorerName": "Victor Osimhen",
+          "teamId": "nigeria",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-228296",
+          "scorerName": "Victor Osimhen",
+          "teamId": "nigeria",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-258491",
+          "scorerName": "Frank Onyeka",
+          "teamId": "nigeria",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687190": {
+      "kickoffUtc": "2025-10-14T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-301321",
+          "scorerName": "Thalente Mbatha",
+          "teamId": "south-africa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-288771",
+          "scorerName": "Oswin Appollis",
+          "teamId": "south-africa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-303312",
+          "scorerName": "Evidence Makgopa",
+          "teamId": "south-africa",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687302": {
+      "kickoffUtc": "2025-10-14T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-320061",
+          "scorerName": "Steven Mukwala",
+          "teamId": "uganda",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-315384",
+          "scorerName": "Mohamed Amoura",
+          "teamId": "algeria",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-315384",
+          "scorerName": "Mohamed Amoura",
+          "teamId": "algeria",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687310": {
+      "kickoffUtc": "2025-10-14T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-230461",
+          "scorerName": "Segolame Boy",
+          "teamId": "botswana",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-364234",
+          "scorerName": "Abdoul Traoré",
+          "teamId": "guinea",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297335",
+          "scorerName": "Aliou Baldé",
+          "teamId": "guinea",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-247800",
+          "scorerName": "Gape Mohutsiwa",
+          "teamId": "botswana",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687320": {
+      "kickoffUtc": "2025-10-14T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-296969",
+          "scorerName": "Geny Catamo",
+          "teamId": "mozambique",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687152": {
+      "kickoffUtc": "2025-10-14T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-169797",
+          "scorerName": "Sadio Mané",
+          "teamId": "senegal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-169797",
+          "scorerName": "Sadio Mané",
+          "teamId": "senegal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-268641",
+          "scorerName": "Iliman Ndiaye",
+          "teamId": "senegal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-223376",
+          "scorerName": "Habib Diallo",
+          "teamId": "senegal",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687160": {
+      "kickoffUtc": "2025-10-14T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-182337",
+          "scorerName": "Théo Bongonda",
+          "teamId": "congo-dr",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687242": {
+      "kickoffUtc": "2025-10-14T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-242736",
+          "scorerName": "Youssef En-Nesyri",
+          "teamId": "morocco",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687272": {
+      "kickoffUtc": "2025-10-14T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-194711",
+          "scorerName": "Franck Kessié",
+          "teamId": "ivory-coast",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-402479",
+          "scorerName": "Yan Diomande",
+          "teamId": "ivory-coast",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291630",
+          "scorerName": "Amad Diallo",
+          "teamId": "ivory-coast",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-687280": {
+      "kickoffUtc": "2025-10-14T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-409855",
+          "scorerName": "Bryan Meyo",
+          "teamId": "gabon",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-181729",
+          "scorerName": "Mario Lemina",
+          "teamId": "gabon",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760049": {
+      "kickoffUtc": "2025-11-13T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-288472",
+          "scorerName": "Akor Adams",
+          "teamId": "nigeria",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-181729",
+          "scorerName": "Mario Lemina",
+          "teamId": "gabon",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-254270",
+          "scorerName": "Chidera Ejuke",
+          "teamId": "nigeria",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-228296",
+          "scorerName": "Victor Osimhen",
+          "teamId": "nigeria",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-228296",
+          "scorerName": "Victor Osimhen",
+          "teamId": "nigeria",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-760048": {
+      "kickoffUtc": "2025-11-13T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-174322",
+          "scorerName": "Chancel Mbemba",
+          "teamId": "congo-dr",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-761088": {
+      "kickoffUtc": "2025-11-16T19:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-258491",
+          "scorerName": "Frank Onyeka",
+          "teamId": "nigeria",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-232492",
+          "scorerName": "Meschack Elia",
+          "teamId": "congo-dr",
+          "ownGoal": false
+        }
+      ]
+    }
+  }
+}

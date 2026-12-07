@@ -1,0 +1,2688 @@
+{
+  "season": "2026",
+  "matches": {
+    "espn-401873510": {
+      "kickoffUtc": "2026-11-19T13:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-5326491",
+          "scorerName": "Steven Guerrero",
+          "teamId": "ecuador-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873513": {
+      "kickoffUtc": "2026-11-19T13:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-422977",
+          "scorerName": "Loan Merrifield",
+          "teamId": "france-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422977",
+          "scorerName": "Loan Merrifield",
+          "teamId": "france-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-423008",
+          "scorerName": "Noha Tiehi",
+          "teamId": "france-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5323036",
+          "scorerName": "Macenat Kensley Prophète",
+          "teamId": "haiti-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873517": {
+      "kickoffUtc": "2026-11-19T13:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-422368",
+          "scorerName": "Kim Ji-Ho",
+          "teamId": "south-korea-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422991",
+          "scorerName": "Mujaid Mbalire",
+          "teamId": "south-korea-u17",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-413892",
+          "scorerName": "Kim Ji-Woo",
+          "teamId": "south-korea-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873514": {
+      "kickoffUtc": "2026-11-19T14:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-422578",
+          "scorerName": "Faris Bu Shaqraa",
+          "teamId": "saudi-arabia-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422502",
+          "scorerName": "Pablo Barreiro",
+          "teamId": "uruguay-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422578",
+          "scorerName": "Faris Bu Shaqraa",
+          "teamId": "saudi-arabia-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422348",
+          "scorerName": "Jawad Al Hashim",
+          "teamId": "uruguay-u17",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-419698",
+          "scorerName": "Facundo Rodríguez",
+          "teamId": "uruguay-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873512": {
+      "kickoffUtc": "2026-11-19T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-417545",
+          "scorerName": "Khensane",
+          "teamId": "mozambique-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5331957",
+          "scorerName": "Alírio Cuna Júnior",
+          "teamId": "mozambique-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5331957",
+          "scorerName": "Alírio Cuna Júnior",
+          "teamId": "mozambique-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-423057",
+          "scorerName": "Joaquim Mubaí",
+          "teamId": "mozambique-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873515": {
+      "kickoffUtc": "2026-11-19T15:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-422376",
+          "scorerName": "Taha Nassir",
+          "teamId": "qatar-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5333617",
+          "scorerName": "Abdoulaye Babacar Ndiaye",
+          "teamId": "qatar-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873511": {
+      "kickoffUtc": "2026-11-19T16:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-418072",
+          "scorerName": "Alvaro Güich",
+          "teamId": "australia-u17",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-410621",
+          "scorerName": "Akol Akon",
+          "teamId": "australia-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873516": {
+      "kickoffUtc": "2026-11-19T16:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-422740",
+          "scorerName": "Konstantinos Souvlatzis",
+          "teamId": "greece-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3098506",
+          "scorerName": "Konstantinos Karangelis",
+          "teamId": "greece-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422634",
+          "scorerName": "Ziad Saudi",
+          "teamId": "egypt-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873519": {
+      "kickoffUtc": "2026-11-20T13:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-422806",
+          "scorerName": "Lê Sy Bách",
+          "teamId": "vietnam-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422485",
+          "scorerName": "Tinus Moorthamer",
+          "teamId": "belgium-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-410545",
+          "scorerName": "Kiyan Achahbar",
+          "teamId": "belgium-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3135529",
+          "scorerName": "Anthony Philips",
+          "teamId": "belgium-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422776",
+          "scorerName": "Chu Ngoc Nguyen Luc",
+          "teamId": "vietnam-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873521": {
+      "kickoffUtc": "2026-11-20T13:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-5323482",
+          "scorerName": "Yojanry González Jiménez",
+          "teamId": "cuba-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422598",
+          "scorerName": "Komiljon Sharipov",
+          "teamId": "tajikistan-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-404485",
+          "scorerName": "Parviz Bobonazarov",
+          "teamId": "tajikistan-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-414288",
+          "scorerName": "Asadbek Makhtumov",
+          "teamId": "tajikistan-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-414288",
+          "scorerName": "Asadbek Makhtumov",
+          "teamId": "tajikistan-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5323482",
+          "scorerName": "Yojanry González Jiménez",
+          "teamId": "cuba-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5323476",
+          "scorerName": "Yankarlos Iglesias Maneiro",
+          "teamId": "cuba-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422583",
+          "scorerName": "Bikhishti Radzhabzod",
+          "teamId": "tajikistan-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873518": {
+      "kickoffUtc": "2026-11-20T13:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-422672",
+          "scorerName": "Halidou Maïga",
+          "teamId": "mali-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422672",
+          "scorerName": "Halidou Maïga",
+          "teamId": "mali-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422657",
+          "scorerName": "Makan Sacko",
+          "teamId": "mali-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873520": {
+      "kickoffUtc": "2026-11-20T14:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-416511",
+          "scorerName": "Jordi Pesquer",
+          "teamId": "spain-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-416502",
+          "scorerName": "Ebrima Tunkara",
+          "teamId": "spain-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3094492",
+          "scorerName": "Owen Emeka",
+          "teamId": "spain-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3094492",
+          "scorerName": "Owen Emeka",
+          "teamId": "spain-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3121413",
+          "scorerName": "Guillermo Trujillano",
+          "teamId": "spain-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873524": {
+      "kickoffUtc": "2026-11-20T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-422953",
+          "scorerName": "Federico Croci",
+          "teamId": "italy-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422953",
+          "scorerName": "Federico Croci",
+          "teamId": "italy-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422972",
+          "scorerName": "Diego Perillo",
+          "teamId": "italy-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-421738",
+          "scorerName": "Jahmarie Nolan",
+          "teamId": "italy-u17",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-3112442",
+          "scorerName": "Gioele Giammattei",
+          "teamId": "italy-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422958",
+          "scorerName": "Thomas Corigliano",
+          "teamId": "italy-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873522": {
+      "kickoffUtc": "2026-11-20T15:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-414651",
+          "scorerName": "Luka Bartolovic",
+          "teamId": "croatia-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422665",
+          "scorerName": "Sega Mbodji",
+          "teamId": "senegal-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873523": {
+      "kickoffUtc": "2026-11-20T16:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-413830",
+          "scorerName": "Hubert Yao",
+          "teamId": "ivory-coast-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-404418",
+          "scorerName": "Mukhammad Khakimov",
+          "teamId": "uzbekistan-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5333528",
+          "scorerName": "Abass Luc Diarrassouba",
+          "teamId": "ivory-coast-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873525": {
+      "kickoffUtc": "2026-11-20T16:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-403944",
+          "scorerName": "Ismail El Aoud",
+          "teamId": "morocco-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-403810",
+          "scorerName": "Ibrahim Rabbaj",
+          "teamId": "morocco-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422645",
+          "scorerName": "Imran Talai",
+          "teamId": "morocco-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5331643",
+          "scorerName": "Ziyad Baha Abelhadj",
+          "teamId": "morocco-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5331643",
+          "scorerName": "Ziyad Baha Abelhadj",
+          "teamId": "morocco-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422299",
+          "scorerName": "Rami Lougmani",
+          "teamId": "morocco-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873530": {
+      "kickoffUtc": "2026-11-21T12:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-3097536",
+          "scorerName": "Tadija Samardžić",
+          "teamId": "serbia-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3097536",
+          "scorerName": "Tadija Samardžić",
+          "teamId": "serbia-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873531": {
+      "kickoffUtc": "2026-11-21T12:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-398761",
+          "scorerName": "Miguel Agámez",
+          "teamId": "colombia-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-410851",
+          "scorerName": "Kakeru Saito",
+          "teamId": "japan-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5323397",
+          "scorerName": "Samuel Martínez Valencia",
+          "teamId": "colombia-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873527": {
+      "kickoffUtc": "2026-11-21T13:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-422438",
+          "scorerName": "Jefrey Urbina",
+          "teamId": "costa-rica-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422429",
+          "scorerName": "Jorshuad Pilarte",
+          "teamId": "costa-rica-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5333279",
+          "scorerName": "Faraji Mohamedi Kayanda",
+          "teamId": "tanzania-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5333279",
+          "scorerName": "Faraji Mohamedi Kayanda",
+          "teamId": "tanzania-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873532": {
+      "kickoffUtc": "2026-11-21T13:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-404192",
+          "scorerName": "Román Lozada",
+          "teamId": "venezuela-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-180537",
+          "scorerName": "Santiago Sánchez",
+          "teamId": "venezuela-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3108854",
+          "scorerName": "Aviel Hentcho Nseke",
+          "teamId": "cameroon-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873526": {
+      "kickoffUtc": "2026-11-21T14:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-407106",
+          "scorerName": "Mark Dokaj",
+          "teamId": "montenegro-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3118753",
+          "scorerName": "Kamil Efraím Castillo Reynoso",
+          "teamId": "dominican-republic-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873528": {
+      "kickoffUtc": "2026-11-21T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-5327701",
+          "scorerName": "Rodrigo Júnior",
+          "teamId": "brazil-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-409622",
+          "scorerName": "Ryan Sheridan",
+          "teamId": "republic-of-ireland-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-421488",
+          "scorerName": "Eduardo",
+          "teamId": "brazil-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873529": {
+      "kickoffUtc": "2026-11-21T15:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-422888",
+          "scorerName": "Ilyes Mekkaoui",
+          "teamId": "algeria-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422895",
+          "scorerName": "Yacine Abed",
+          "teamId": "algeria-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-421101",
+          "scorerName": "Rodrigo Catalán",
+          "teamId": "chile-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-418520",
+          "scorerName": "Lucas López",
+          "teamId": "chile-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-404150",
+          "scorerName": "Amaro Pérez",
+          "teamId": "chile-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5324415",
+          "scorerName": "Jonathan Guerrero Cárdenas",
+          "teamId": "chile-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873533": {
+      "kickoffUtc": "2026-11-21T15:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-422421",
+          "scorerName": "Adán Sánchez",
+          "teamId": "mexico-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873535": {
+      "kickoffUtc": "2026-11-22T12:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-422739",
+          "scorerName": "Georgios Siozios",
+          "teamId": "greece-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-404103",
+          "scorerName": "Estevis López",
+          "teamId": "panama-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-411461",
+          "scorerName": "Sarafianos Papasarafianos",
+          "teamId": "greece-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873538": {
+      "kickoffUtc": "2026-11-22T12:30:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401873540": {
+      "kickoffUtc": "2026-11-22T13:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401873537": {
+      "kickoffUtc": "2026-11-22T13:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-5333615",
+          "scorerName": "Shaman Mohammed Al Kahtani",
+          "teamId": "saudi-arabia-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873536": {
+      "kickoffUtc": "2026-11-22T14:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-5327752",
+          "scorerName": "Joo-Ho Park",
+          "teamId": "south-korea-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-413892",
+          "scorerName": "Kim Ji-Woo",
+          "teamId": "south-korea-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-413892",
+          "scorerName": "Kim Ji-Woo",
+          "teamId": "south-korea-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422591",
+          "scorerName": "An Sun-Hyun",
+          "teamId": "south-korea-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422589",
+          "scorerName": "Han Seung-Min",
+          "teamId": "south-korea-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-413892",
+          "scorerName": "Kim Ji-Woo",
+          "teamId": "south-korea-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873534": {
+      "kickoffUtc": "2026-11-22T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-422630",
+          "scorerName": "Ahmed Safwat",
+          "teamId": "egypt-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422638",
+          "scorerName": "Khaled Mokhtar",
+          "teamId": "egypt-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873539": {
+      "kickoffUtc": "2026-11-22T15:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-422523",
+          "scorerName": "Matheo Machuca",
+          "teamId": "argentina-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-413772",
+          "scorerName": "Simon Escobar",
+          "teamId": "argentina-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5331957",
+          "scorerName": "Alírio Cuna Júnior",
+          "teamId": "mozambique-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873541": {
+      "kickoffUtc": "2026-11-22T15:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-5323035",
+          "scorerName": "Exilas Marvenly",
+          "teamId": "haiti-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422497",
+          "scorerName": "Lautaro Muñiz",
+          "teamId": "uruguay-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422502",
+          "scorerName": "Pablo Barreiro",
+          "teamId": "uruguay-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5332580",
+          "scorerName": "Nicolás Rodríguez Gómez",
+          "teamId": "uruguay-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-419686",
+          "scorerName": "Alan Soares De Lima",
+          "teamId": "uruguay-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873542": {
+      "kickoffUtc": "2026-11-23T12:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-422046",
+          "scorerName": "Rafa Cruz",
+          "teamId": "spain-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422046",
+          "scorerName": "Rafa Cruz",
+          "teamId": "spain-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-416501",
+          "scorerName": "Roberto Tomás",
+          "teamId": "spain-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-416501",
+          "scorerName": "Roberto Tomás",
+          "teamId": "spain-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422046",
+          "scorerName": "Rafa Cruz",
+          "teamId": "spain-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3121413",
+          "scorerName": "Guillermo Trujillano",
+          "teamId": "spain-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-416501",
+          "scorerName": "Roberto Tomás",
+          "teamId": "spain-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3121413",
+          "scorerName": "Guillermo Trujillano",
+          "teamId": "spain-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3118111",
+          "scorerName": "Marco Company",
+          "teamId": "spain-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3121413",
+          "scorerName": "Guillermo Trujillano",
+          "teamId": "spain-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-354378",
+          "scorerName": "Jorge Domínguez",
+          "teamId": "spain-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422046",
+          "scorerName": "Rafa Cruz",
+          "teamId": "spain-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422046",
+          "scorerName": "Rafa Cruz",
+          "teamId": "spain-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-354378",
+          "scorerName": "Jorge Domínguez",
+          "teamId": "spain-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3118122",
+          "scorerName": "Yeremaiah Ramos",
+          "teamId": "spain-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873545": {
+      "kickoffUtc": "2026-11-23T12:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-413777",
+          "scorerName": "Jona Benkotic",
+          "teamId": "croatia-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-413777",
+          "scorerName": "Jona Benkotic",
+          "teamId": "croatia-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-413777",
+          "scorerName": "Jona Benkotic",
+          "teamId": "croatia-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-414650",
+          "scorerName": "Jakov Dedic",
+          "teamId": "croatia-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873547": {
+      "kickoffUtc": "2026-11-23T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-3145862",
+          "scorerName": "Kelvin",
+          "teamId": "jamaica-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422356",
+          "scorerName": "Laziz Abduraimov",
+          "teamId": "uzbekistan-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3145862",
+          "scorerName": "Kelvin",
+          "teamId": "jamaica-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-411375",
+          "scorerName": "Sukhrob Sadirzhonov",
+          "teamId": "uzbekistan-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-411375",
+          "scorerName": "Sukhrob Sadirzhonov",
+          "teamId": "uzbekistan-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-411375",
+          "scorerName": "Sukhrob Sadirzhonov",
+          "teamId": "uzbekistan-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-411365",
+          "scorerName": "Amirkhon Erkinov",
+          "teamId": "uzbekistan-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422355",
+          "scorerName": "Akhrorbek Ravshanbekov",
+          "teamId": "uzbekistan-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873546": {
+      "kickoffUtc": "2026-11-23T13:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-422670",
+          "scorerName": "Ibrahima Dione",
+          "teamId": "senegal-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5333694",
+          "scorerName": "Mouhamed Faye",
+          "teamId": "senegal-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5333686",
+          "scorerName": "Sidy Barhama Ndiaye",
+          "teamId": "senegal-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422665",
+          "scorerName": "Sega Mbodji",
+          "teamId": "senegal-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422670",
+          "scorerName": "Ibrahima Dione",
+          "teamId": "senegal-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5333698",
+          "scorerName": "Ibrahima Konté",
+          "teamId": "senegal-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422665",
+          "scorerName": "Sega Mbodji",
+          "teamId": "senegal-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-404333",
+          "scorerName": "El Hadji Sow",
+          "teamId": "senegal-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-404341",
+          "scorerName": "Maurice Biaye",
+          "teamId": "senegal-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873548": {
+      "kickoffUtc": "2026-11-23T14:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-422952",
+          "scorerName": "Francesco Gasparello",
+          "teamId": "italy-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5331996",
+          "scorerName": "Francesco Olivieri",
+          "teamId": "italy-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422618",
+          "scorerName": "Harafat Diabaté",
+          "teamId": "ivory-coast-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873549": {
+      "kickoffUtc": "2026-11-23T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-422822",
+          "scorerName": "Zhao Songyuan",
+          "teamId": "china-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422822",
+          "scorerName": "Zhao Songyuan",
+          "teamId": "china-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5331643",
+          "scorerName": "Ziyad Baha Abelhadj",
+          "teamId": "morocco-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422299",
+          "scorerName": "Rami Lougmani",
+          "teamId": "morocco-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873543": {
+      "kickoffUtc": "2026-11-23T15:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-5328166",
+          "scorerName": "Jack Robert Foy Clegg",
+          "teamId": "new-zealand-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422776",
+          "scorerName": "Chu Ngoc Nguyen Luc",
+          "teamId": "vietnam-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5328214",
+          "scorerName": "John Woldegiorgis",
+          "teamId": "new-zealand-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422799",
+          "scorerName": "Lê Trong Dai Nhân",
+          "teamId": "vietnam-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-413895",
+          "scorerName": "Ethan Dyer",
+          "teamId": "new-zealand-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422804",
+          "scorerName": "Truong Nguyen Duy Khang",
+          "teamId": "vietnam-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873544": {
+      "kickoffUtc": "2026-11-23T15:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-5331674",
+          "scorerName": "Niels Filippo",
+          "teamId": "belgium-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422678",
+          "scorerName": "Djigui Koïta",
+          "teamId": "mali-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5333558",
+          "scorerName": "Yaya Niang",
+          "teamId": "mali-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873551": {
+      "kickoffUtc": "2026-11-24T12:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-404192",
+          "scorerName": "Román Lozada",
+          "teamId": "venezuela-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873555": {
+      "kickoffUtc": "2026-11-24T12:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-3097170",
+          "scorerName": "Maxim Afonin",
+          "teamId": "republic-of-ireland-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-409617",
+          "scorerName": "Cillian Murphy",
+          "teamId": "republic-of-ireland-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873550": {
+      "kickoffUtc": "2026-11-24T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-422272",
+          "scorerName": "Dragan Anokic",
+          "teamId": "serbia-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873552": {
+      "kickoffUtc": "2026-11-24T13:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-5331852",
+          "scorerName": "Miguel De Jesús Rivera Cárdenas",
+          "teamId": "mexico-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422421",
+          "scorerName": "Adán Sánchez",
+          "teamId": "mexico-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422424",
+          "scorerName": "Gerson Gutiérrez",
+          "teamId": "mexico-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422424",
+          "scorerName": "Gerson Gutiérrez",
+          "teamId": "mexico-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873554": {
+      "kickoffUtc": "2026-11-24T14:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-5333911",
+          "scorerName": "Daniel Alejandro Fernández Santiago",
+          "teamId": "dominican-republic-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5333916",
+          "scorerName": "Gabriel Alberto Florentino Ortega",
+          "teamId": "dominican-republic-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-404150",
+          "scorerName": "Amaro Pérez",
+          "teamId": "chile-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873556": {
+      "kickoffUtc": "2026-11-24T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-422535",
+          "scorerName": "Richard Wendel",
+          "teamId": "brazil-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873553": {
+      "kickoffUtc": "2026-11-24T15:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-422902",
+          "scorerName": "Yazid Tifrani",
+          "teamId": "montenegro-u17",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-422895",
+          "scorerName": "Yacine Abed",
+          "teamId": "algeria-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422895",
+          "scorerName": "Yacine Abed",
+          "teamId": "algeria-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873557": {
+      "kickoffUtc": "2026-11-24T15:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-422548",
+          "scorerName": "Matías Caicedo",
+          "teamId": "colombia-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5323390",
+          "scorerName": "José Rafael Escorcia De La Cruz",
+          "teamId": "colombia-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873561": {
+      "kickoffUtc": "2026-11-25T12:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-422113",
+          "scorerName": "Carlos Medina",
+          "teamId": "south-korea-u17",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-413904",
+          "scorerName": "Nam Ian",
+          "teamId": "south-korea-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5326485",
+          "scorerName": "Jhon Armando Chica Monrroy",
+          "teamId": "south-korea-u17",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-5326491",
+          "scorerName": "Steven Guerrero",
+          "teamId": "ecuador-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-401344",
+          "scorerName": "Luis Fragozo",
+          "teamId": "ecuador-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873562": {
+      "kickoffUtc": "2026-11-25T12:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-422998",
+          "scorerName": "Owen Mukisa",
+          "teamId": "uganda-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422998",
+          "scorerName": "Owen Mukisa",
+          "teamId": "uganda-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5331230",
+          "scorerName": "Joseph Dorongin",
+          "teamId": "uganda-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5331229",
+          "scorerName": "Isima Mulala Magala",
+          "teamId": "uganda-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5331232",
+          "scorerName": "Junior Ofoyrwoth",
+          "teamId": "uganda-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422998",
+          "scorerName": "Owen Mukisa",
+          "teamId": "uganda-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873558": {
+      "kickoffUtc": "2026-11-25T13:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-5333549",
+          "scorerName": "Stephen Óscar Ramos",
+          "teamId": "haiti-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-392469",
+          "scorerName": "Abdullah Al Dawsari",
+          "teamId": "saudi-arabia-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422575",
+          "scorerName": "Zaid Al Buri",
+          "teamId": "saudi-arabia-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873565": {
+      "kickoffUtc": "2026-11-25T13:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-422969",
+          "scorerName": "Aymen Ammaouch",
+          "teamId": "france-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-414337",
+          "scorerName": "Aly Traore",
+          "teamId": "france-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3144199",
+          "scorerName": "Idrissa Dia Aissaoui",
+          "teamId": "france-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873563": {
+      "kickoffUtc": "2026-11-25T14:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-5323806",
+          "scorerName": "Omar Ayman Kamal Mahmoud",
+          "teamId": "qatar-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422740",
+          "scorerName": "Konstantinos Souvlatzis",
+          "teamId": "greece-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3137951",
+          "scorerName": "Argyris Argyriou",
+          "teamId": "greece-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3098506",
+          "scorerName": "Konstantinos Karangelis",
+          "teamId": "greece-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422740",
+          "scorerName": "Konstantinos Souvlatzis",
+          "teamId": "greece-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873564": {
+      "kickoffUtc": "2026-11-25T14:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-5332319",
+          "scorerName": "Youssef Abdullah",
+          "teamId": "egypt-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5332319",
+          "scorerName": "Youssef Abdullah",
+          "teamId": "egypt-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422464",
+          "scorerName": "Thiago Chalmers",
+          "teamId": "panama-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422638",
+          "scorerName": "Khaled Mokhtar",
+          "teamId": "egypt-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422633",
+          "scorerName": "Mohamed Gamal",
+          "teamId": "egypt-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873559": {
+      "kickoffUtc": "2026-11-25T15:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-379259",
+          "scorerName": "Noah Madsen",
+          "teamId": "denmark-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5330632",
+          "scorerName": "Ekene Russel Chukwuani",
+          "teamId": "denmark-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-402605",
+          "scorerName": "Giovanni Baroni",
+          "teamId": "argentina-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422531",
+          "scorerName": "Juan Policella",
+          "teamId": "argentina-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422526",
+          "scorerName": "Alan Alcaraz",
+          "teamId": "argentina-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422975",
+          "scorerName": "Omran Khattar",
+          "teamId": "denmark-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873560": {
+      "kickoffUtc": "2026-11-25T15:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-423056",
+          "scorerName": "Antonio Nhampule",
+          "teamId": "mozambique-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-417545",
+          "scorerName": "Khensane",
+          "teamId": "mozambique-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-410796",
+          "scorerName": "Luke Becvinovski",
+          "teamId": "australia-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422346",
+          "scorerName": "Georgio Hassarati",
+          "teamId": "australia-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873570": {
+      "kickoffUtc": "2026-11-26T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-5333564",
+          "scorerName": "Sanaba Keita",
+          "teamId": "mali-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422678",
+          "scorerName": "Djigui Koïta",
+          "teamId": "mali-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873571": {
+      "kickoffUtc": "2026-11-26T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-410548",
+          "scorerName": "Preben Blondeel",
+          "teamId": "belgium-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3131807",
+          "scorerName": "Matteo Soria",
+          "teamId": "belgium-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3131807",
+          "scorerName": "Matteo Soria",
+          "teamId": "belgium-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422485",
+          "scorerName": "Tinus Moorthamer",
+          "teamId": "belgium-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-410545",
+          "scorerName": "Kiyan Achahbar",
+          "teamId": "belgium-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422289",
+          "scorerName": "Jelle Driessen",
+          "teamId": "belgium-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873566": {
+      "kickoffUtc": "2026-11-26T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-422607",
+          "scorerName": "Abdoul Doumbia",
+          "teamId": "ivory-coast-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5323488",
+          "scorerName": "Christ Drebo Koudougnon",
+          "teamId": "ivory-coast-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5323488",
+          "scorerName": "Christ Drebo Koudougnon",
+          "teamId": "ivory-coast-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422834",
+          "scorerName": "Jamone Lyle",
+          "teamId": "jamaica-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873567": {
+      "kickoffUtc": "2026-11-26T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-422978",
+          "scorerName": "Tommaso Casagrande",
+          "teamId": "italy-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422953",
+          "scorerName": "Federico Croci",
+          "teamId": "italy-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422958",
+          "scorerName": "Thomas Corigliano",
+          "teamId": "italy-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-411375",
+          "scorerName": "Sukhrob Sadirzhonov",
+          "teamId": "uzbekistan-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873568": {
+      "kickoffUtc": "2026-11-26T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-416502",
+          "scorerName": "Ebrima Tunkara",
+          "teamId": "spain-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3121413",
+          "scorerName": "Guillermo Trujillano",
+          "teamId": "spain-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873569": {
+      "kickoffUtc": "2026-11-26T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-422822",
+          "scorerName": "Zhao Songyuan",
+          "teamId": "china-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-414028",
+          "scorerName": "Kuang Zhaolei",
+          "teamId": "china-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422726",
+          "scorerName": "Wan Xiang",
+          "teamId": "china-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-413825",
+          "scorerName": "Sialesi Vatanitawake",
+          "teamId": "china-u17",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-414028",
+          "scorerName": "Kuang Zhaolei",
+          "teamId": "china-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3100760",
+          "scorerName": "Junhao Zhang",
+          "teamId": "china-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422726",
+          "scorerName": "Wan Xiang",
+          "teamId": "china-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5333461",
+          "scorerName": "Shiyu Liang",
+          "teamId": "china-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873572": {
+      "kickoffUtc": "2026-11-26T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-5333686",
+          "scorerName": "Sidy Barhama Ndiaye",
+          "teamId": "senegal-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-404481",
+          "scorerName": "Mehrubon Odilzoda",
+          "teamId": "tajikistan-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873573": {
+      "kickoffUtc": "2026-11-26T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-422945",
+          "scorerName": "Toni Ruso",
+          "teamId": "croatia-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422945",
+          "scorerName": "Toni Ruso",
+          "teamId": "croatia-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3139299",
+          "scorerName": "Izak Ježić",
+          "teamId": "croatia-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-414657",
+          "scorerName": "Vito Jakovljevic",
+          "teamId": "croatia-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3139299",
+          "scorerName": "Izak Ježić",
+          "teamId": "croatia-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422945",
+          "scorerName": "Toni Ruso",
+          "teamId": "croatia-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5327712",
+          "scorerName": "Patrik Lačić",
+          "teamId": "croatia-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873575": {
+      "kickoffUtc": "2026-11-27T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-3097473",
+          "scorerName": "Nebojša Grujić",
+          "teamId": "serbia-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873581": {
+      "kickoffUtc": "2026-11-27T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-410851",
+          "scorerName": "Kakeru Saito",
+          "teamId": "japan-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5327751",
+          "scorerName": "Riku Nakashima",
+          "teamId": "japan-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-400914",
+          "scorerName": "Maki Kitahara",
+          "teamId": "japan-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-400914",
+          "scorerName": "Maki Kitahara",
+          "teamId": "japan-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-410851",
+          "scorerName": "Kakeru Saito",
+          "teamId": "japan-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-400914",
+          "scorerName": "Maki Kitahara",
+          "teamId": "japan-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-405568",
+          "scorerName": "Takeshi Wada",
+          "teamId": "japan-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873574": {
+      "kickoffUtc": "2026-11-27T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-409617",
+          "scorerName": "Cillian Murphy",
+          "teamId": "republic-of-ireland-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422879",
+          "scorerName": "Luqman Mbalasalu",
+          "teamId": "tanzania-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-409617",
+          "scorerName": "Cillian Murphy",
+          "teamId": "republic-of-ireland-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-81683",
+          "scorerName": "Desmond Armstrong",
+          "teamId": "republic-of-ireland-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873580": {
+      "kickoffUtc": "2026-11-27T14:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-5327701",
+          "scorerName": "Rodrigo Júnior",
+          "teamId": "brazil-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-407479",
+          "scorerName": "Kaue Furquim",
+          "teamId": "brazil-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3102504",
+          "scorerName": "Lucas Emanuel",
+          "teamId": "brazil-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873578": {
+      "kickoffUtc": "2026-11-27T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-422895",
+          "scorerName": "Yacine Abed",
+          "teamId": "algeria-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873579": {
+      "kickoffUtc": "2026-11-27T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-5324414",
+          "scorerName": "Baltazar Orostica Jiménez",
+          "teamId": "chile-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401873576": {
+      "kickoffUtc": "2026-11-27T16:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401873577": {
+      "kickoffUtc": "2026-11-27T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-3097222",
+          "scorerName": "Matei Pădure",
+          "teamId": "romania-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3097214",
+          "scorerName": "Eduardo Bodnar",
+          "teamId": "romania-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5331181",
+          "scorerName": "Denis Aevoei",
+          "teamId": "romania-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5333503",
+          "scorerName": "Bassirou Nkoto Abdoulaye",
+          "teamId": "cameroon-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401937003": {
+      "kickoffUtc": "2026-11-30T12:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-5331995",
+          "scorerName": "Davide Rigo",
+          "teamId": "italy-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422972",
+          "scorerName": "Diego Perillo",
+          "teamId": "italy-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422956",
+          "scorerName": "Jacopo Landi",
+          "teamId": "italy-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401937028": {
+      "kickoffUtc": "2026-11-30T12:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-413777",
+          "scorerName": "Jona Benkotic",
+          "teamId": "croatia-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-419698",
+          "scorerName": "Facundo Rodríguez",
+          "teamId": "uruguay-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422502",
+          "scorerName": "Pablo Barreiro",
+          "teamId": "uruguay-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-413777",
+          "scorerName": "Jona Benkotic",
+          "teamId": "croatia-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401937027": {
+      "kickoffUtc": "2026-11-30T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-5327701",
+          "scorerName": "Rodrigo Júnior",
+          "teamId": "brazil-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-417895",
+          "scorerName": "João Vitor",
+          "teamId": "brazil-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-407479",
+          "scorerName": "Kaue Furquim",
+          "teamId": "brazil-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3102504",
+          "scorerName": "Lucas Emanuel",
+          "teamId": "brazil-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3102504",
+          "scorerName": "Lucas Emanuel",
+          "teamId": "brazil-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401937001": {
+      "kickoffUtc": "2026-11-30T13:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-422289",
+          "scorerName": "Jelle Driessen",
+          "teamId": "belgium-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-410554",
+          "scorerName": "Xander Dierckx",
+          "teamId": "belgium-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401937002": {
+      "kickoffUtc": "2026-11-30T14:30:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401937026": {
+      "kickoffUtc": "2026-11-30T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-402605",
+          "scorerName": "Giovanni Baroni",
+          "teamId": "argentina-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422421",
+          "scorerName": "Adán Sánchez",
+          "teamId": "mexico-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422526",
+          "scorerName": "Alan Alcaraz",
+          "teamId": "argentina-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-413772",
+          "scorerName": "Simon Escobar",
+          "teamId": "argentina-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422529",
+          "scorerName": "Tobias Goytia",
+          "teamId": "argentina-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401937000": {
+      "kickoffUtc": "2026-11-30T15:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-416502",
+          "scorerName": "Ebrima Tunkara",
+          "teamId": "spain-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422046",
+          "scorerName": "Rafa Cruz",
+          "teamId": "spain-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-404418",
+          "scorerName": "Mukhammad Khakimov",
+          "teamId": "uzbekistan-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-416502",
+          "scorerName": "Ebrima Tunkara",
+          "teamId": "spain-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3121413",
+          "scorerName": "Guillermo Trujillano",
+          "teamId": "spain-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401937025": {
+      "kickoffUtc": "2026-11-30T15:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-404150",
+          "scorerName": "Amaro Pérez",
+          "teamId": "chile-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422299",
+          "scorerName": "Rami Lougmani",
+          "teamId": "morocco-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5331644",
+          "scorerName": "Anas El Khazri",
+          "teamId": "morocco-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-403944",
+          "scorerName": "Ismail El Aoud",
+          "teamId": "morocco-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-403810",
+          "scorerName": "Ibrahim Rabbaj",
+          "teamId": "morocco-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401936999": {
+      "kickoffUtc": "2026-12-01T12:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-422665",
+          "scorerName": "Sega Mbodji",
+          "teamId": "senegal-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422670",
+          "scorerName": "Ibrahima Dione",
+          "teamId": "senegal-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401937024": {
+      "kickoffUtc": "2026-12-01T12:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-422678",
+          "scorerName": "Djigui Koïta",
+          "teamId": "mali-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422657",
+          "scorerName": "Makan Sacko",
+          "teamId": "mali-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5333561",
+          "scorerName": "Issiaka Kone",
+          "teamId": "mali-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3118753",
+          "scorerName": "Kamil Efraím Castillo Reynoso",
+          "teamId": "dominican-republic-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5333567",
+          "scorerName": "Cheick Oumar Coulibaly",
+          "teamId": "mali-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401937023": {
+      "kickoffUtc": "2026-12-01T13:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-410851",
+          "scorerName": "Kakeru Saito",
+          "teamId": "japan-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5327751",
+          "scorerName": "Riku Nakashima",
+          "teamId": "japan-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422306",
+          "scorerName": "Eito Takaki",
+          "teamId": "japan-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401937022": {
+      "kickoffUtc": "2026-12-01T13:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-3125489",
+          "scorerName": "Tadija Cojic",
+          "teamId": "serbia-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422272",
+          "scorerName": "Dragan Anokic",
+          "teamId": "serbia-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3125489",
+          "scorerName": "Tadija Cojic",
+          "teamId": "serbia-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-414028",
+          "scorerName": "Kuang Zhaolei",
+          "teamId": "china-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3097537",
+          "scorerName": "Dávid Vajagić",
+          "teamId": "serbia-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422726",
+          "scorerName": "Wan Xiang",
+          "teamId": "china-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401937021": {
+      "kickoffUtc": "2026-12-01T14:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-3098505",
+          "scorerName": "Nikolaos Chaldezos",
+          "teamId": "greece-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422113",
+          "scorerName": "Carlos Medina",
+          "teamId": "ecuador-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401937020": {
+      "kickoffUtc": "2026-12-01T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-419049",
+          "scorerName": "Adrián Mosquera",
+          "teamId": "colombia-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422632",
+          "scorerName": "Daniel Tamer",
+          "teamId": "egypt-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5323397",
+          "scorerName": "Samuel Martínez Valencia",
+          "teamId": "colombia-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401937018": {
+      "kickoffUtc": "2026-12-01T15:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-180537",
+          "scorerName": "Santiago Sánchez",
+          "teamId": "venezuela-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3133200",
+          "scorerName": "Daniel Alejandro Chirinos Rivas",
+          "teamId": "venezuela-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401937019": {
+      "kickoffUtc": "2026-12-01T15:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-422977",
+          "scorerName": "Loan Merrifield",
+          "teamId": "france-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401937029": {
+      "kickoffUtc": "2026-12-03T13:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-422953",
+          "scorerName": "Federico Croci",
+          "teamId": "italy-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422955",
+          "scorerName": "Giampaolo Bonifazi",
+          "teamId": "italy-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401937032": {
+      "kickoffUtc": "2026-12-03T14:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-402605",
+          "scorerName": "Giovanni Baroni",
+          "teamId": "argentina-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-414639",
+          "scorerName": "Juraj Frigan",
+          "teamId": "croatia-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-414648",
+          "scorerName": "Marin Modric",
+          "teamId": "croatia-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422527",
+          "scorerName": "Facundo Salinas",
+          "teamId": "argentina-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422527",
+          "scorerName": "Facundo Salinas",
+          "teamId": "argentina-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422527",
+          "scorerName": "Facundo Salinas",
+          "teamId": "argentina-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401937004": {
+      "kickoffUtc": "2026-12-03T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-3126748",
+          "scorerName": "Lucca Caramico",
+          "teamId": "brazil-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5327701",
+          "scorerName": "Rodrigo Júnior",
+          "teamId": "brazil-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401937007": {
+      "kickoffUtc": "2026-12-03T16:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-416502",
+          "scorerName": "Ebrima Tunkara",
+          "teamId": "spain-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401937006": {
+      "kickoffUtc": "2026-12-04T13:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-422668",
+          "scorerName": "Ismaël Kamissoko",
+          "teamId": "mali-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5333558",
+          "scorerName": "Yaya Niang",
+          "teamId": "mali-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401937031": {
+      "kickoffUtc": "2026-12-04T14:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-422665",
+          "scorerName": "Sega Mbodji",
+          "teamId": "senegal-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401937030": {
+      "kickoffUtc": "2026-12-04T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-5332066",
+          "scorerName": "Shaï Nkeng Etamé",
+          "teamId": "france-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401937005": {
+      "kickoffUtc": "2026-12-04T16:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-400914",
+          "scorerName": "Maki Kitahara",
+          "teamId": "japan-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422354",
+          "scorerName": "Kazato Kimura",
+          "teamId": "japan-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3100661",
+          "scorerName": "Jackie Muñoz",
+          "teamId": "colombia-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401937036": {
+      "kickoffUtc": "2026-12-07T13:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-423007",
+          "scorerName": "Noah Loufoundou",
+          "teamId": "france-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401937010": {
+      "kickoffUtc": "2026-12-07T14:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401937035": {
+      "kickoffUtc": "2026-12-07T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-422678",
+          "scorerName": "Djigui Koïta",
+          "teamId": "mali-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5333561",
+          "scorerName": "Issiaka Kone",
+          "teamId": "mali-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422665",
+          "scorerName": "Sega Mbodji",
+          "teamId": "senegal-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422665",
+          "scorerName": "Sega Mbodji",
+          "teamId": "senegal-u17",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401937011": {
+      "kickoffUtc": "2026-12-07T16:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-422531",
+          "scorerName": "Juan Policella",
+          "teamId": "argentina-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422526",
+          "scorerName": "Alan Alcaraz",
+          "teamId": "argentina-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3121413",
+          "scorerName": "Guillermo Trujillano",
+          "teamId": "spain-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422939",
+          "scorerName": "Holmes Zamorano",
+          "teamId": "spain-u17",
+          "ownGoal": false
+        }
+      ]
+    }
+  }
+}

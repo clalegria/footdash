@@ -1,0 +1,698 @@
+{
+  "season": "2025",
+  "matches": {
+    "espn-735318": {
+      "kickoffUtc": "2025-06-15T02:15:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-241627",
+          "scorerName": "Edson Álvarez",
+          "teamId": "mexico",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-167060",
+          "scorerName": "Raúl Jiménez",
+          "teamId": "mexico",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-332892",
+          "scorerName": "Peter Federico",
+          "teamId": "dominican-republic",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-224323",
+          "scorerName": "César Montes",
+          "teamId": "mexico",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-313043",
+          "scorerName": "Edison Azcona",
+          "teamId": "dominican-republic",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-735319": {
+      "kickoffUtc": "2025-06-15T22:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-301416",
+          "scorerName": "Malik Tillman",
+          "teamId": "united-states",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-301416",
+          "scorerName": "Malik Tillman",
+          "teamId": "united-states",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5289",
+          "scorerName": "Patrick Agyemang",
+          "teamId": "united-states",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259653",
+          "scorerName": "Brenden Aaronson",
+          "teamId": "united-states",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-220474",
+          "scorerName": "Haji Wright",
+          "teamId": "united-states",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-735320": {
+      "kickoffUtc": "2025-06-16T00:15:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-177897",
+          "scorerName": "Saleh Al-Shehri",
+          "teamId": "saudi-arabia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-735321": {
+      "kickoffUtc": "2025-06-16T03:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-310827",
+          "scorerName": "Alonso Martínez",
+          "teamId": "costa-rica",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291184",
+          "scorerName": "Manfred Ugalde",
+          "teamId": "costa-rica",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-199663",
+          "scorerName": "Gyrano Kerk",
+          "teamId": "suriname",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-285014",
+          "scorerName": "Richonell Margaret",
+          "teamId": "suriname",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-251758",
+          "scorerName": "Shaquille Pinas",
+          "teamId": "suriname",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-328393",
+          "scorerName": "Josimar Alcócer",
+          "teamId": "costa-rica",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291184",
+          "scorerName": "Manfred Ugalde",
+          "teamId": "costa-rica",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-735322": {
+      "kickoffUtc": "2025-06-16T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-176145",
+          "scorerName": "Cristian Martínez",
+          "teamId": "panama",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-195326",
+          "scorerName": "Ismael Díaz",
+          "teamId": "panama",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-195326",
+          "scorerName": "Ismael Díaz",
+          "teamId": "panama",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-260347",
+          "scorerName": "Eduardo Guerrero",
+          "teamId": "panama",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-222434",
+          "scorerName": "Jordan Leborgne",
+          "teamId": "guadeloupe",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-202665",
+          "scorerName": "Florian David",
+          "teamId": "guadeloupe",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-288563",
+          "scorerName": "Tomás Rodríguez",
+          "teamId": "panama",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-735323": {
+      "kickoffUtc": "2025-06-17T02:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-241950",
+          "scorerName": "Óscar Santis",
+          "teamId": "guatemala",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-735324": {
+      "kickoffUtc": "2025-06-18T00:15:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-735325": {
+      "kickoffUtc": "2025-06-18T02:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-363538",
+          "scorerName": "Niko Sigur",
+          "teamId": "canada",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-294039",
+          "scorerName": "Tani Oluwaseyi",
+          "teamId": "canada",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-284769",
+          "scorerName": "Tajon Buchanan",
+          "teamId": "canada",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-284769",
+          "scorerName": "Tajon Buchanan",
+          "teamId": "canada",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-318522",
+          "scorerName": "Promise David",
+          "teamId": "canada",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-311163",
+          "scorerName": "Nathan Saliba",
+          "teamId": "canada",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-735326": {
+      "kickoffUtc": "2025-06-18T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-316446",
+          "scorerName": "Joao Urbáez",
+          "teamId": "dominican-republic",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291184",
+          "scorerName": "Manfred Ugalde",
+          "teamId": "costa-rica",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-328393",
+          "scorerName": "Josimar Alcócer",
+          "teamId": "costa-rica",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-735327": {
+      "kickoffUtc": "2025-06-19T02:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-224323",
+          "scorerName": "César Montes",
+          "teamId": "mexico",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-224323",
+          "scorerName": "César Montes",
+          "teamId": "mexico",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-735328": {
+      "kickoffUtc": "2025-06-19T22:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-250241",
+          "scorerName": "Frantz Pierrot",
+          "teamId": "haiti",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-288797",
+          "scorerName": "Justin Garcia",
+          "teamId": "trinidad-and-tobago",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-735329": {
+      "kickoffUtc": "2025-06-20T01:15:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-272585",
+          "scorerName": "Chris Richards",
+          "teamId": "united-states",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-735330": {
+      "kickoffUtc": "2025-06-20T23:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-214764",
+          "scorerName": "Thierry Ambrose",
+          "teamId": "guadeloupe",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-224809",
+          "scorerName": "Leon Bailey",
+          "teamId": "jamaica",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291432",
+          "scorerName": "Jonathan Russell",
+          "teamId": "jamaica",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-735331": {
+      "kickoffUtc": "2025-06-21T02:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-288563",
+          "scorerName": "Tomás Rodríguez",
+          "teamId": "panama",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-735332": {
+      "kickoffUtc": "2025-06-21T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-311163",
+          "scorerName": "Nathan Saliba",
+          "teamId": "canada",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-310925",
+          "scorerName": "Jeremy Antonisse",
+          "teamId": "curacao",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-735333": {
+      "kickoffUtc": "2025-06-22T02:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-175968",
+          "scorerName": "Romell Quioto",
+          "teamId": "honduras",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-403600",
+          "scorerName": "Dixon Ramírez",
+          "teamId": "honduras",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-735334": {
+      "kickoffUtc": "2025-06-22T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-307221",
+          "scorerName": "Dante Sealy",
+          "teamId": "trinidad-and-tobago",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-283331",
+          "scorerName": "Feras Al-Brikan",
+          "teamId": "saudi-arabia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-735335": {
+      "kickoffUtc": "2025-06-22T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-301416",
+          "scorerName": "Malik Tillman",
+          "teamId": "united-states",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291608",
+          "scorerName": "Louicius Deedson",
+          "teamId": "haiti",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5289",
+          "scorerName": "Patrick Agyemang",
+          "teamId": "united-states",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-735336": {
+      "kickoffUtc": "2025-06-23T02:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-735337": {
+      "kickoffUtc": "2025-06-23T02:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-735338": {
+      "kickoffUtc": "2025-06-24T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-195326",
+          "scorerName": "Ismael Díaz",
+          "teamId": "panama",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-195326",
+          "scorerName": "Ismael Díaz",
+          "teamId": "panama",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-192034",
+          "scorerName": "Amari'i Bell",
+          "teamId": "jamaica",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-195326",
+          "scorerName": "Ismael Díaz",
+          "teamId": "panama",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-288563",
+          "scorerName": "Tomás Rodríguez",
+          "teamId": "panama",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-735339": {
+      "kickoffUtc": "2025-06-24T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-19562",
+          "scorerName": "José Pinto",
+          "teamId": "guatemala",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-377044",
+          "scorerName": "Olger Escobar",
+          "teamId": "guatemala",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-179019",
+          "scorerName": "Ange-Freddy Plumain",
+          "teamId": "guadeloupe",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-205657",
+          "scorerName": "Rubio Rubín",
+          "teamId": "guatemala",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-282382",
+          "scorerName": "Matthias Phaëton",
+          "teamId": "guadeloupe",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-735340": {
+      "kickoffUtc": "2025-06-25T02:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-118537",
+          "scorerName": "Jorge Álvarez",
+          "teamId": "honduras",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-217311",
+          "scorerName": "Edrick Menjivar",
+          "teamId": "curacao",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-133852",
+          "scorerName": "Luis Palma",
+          "teamId": "honduras",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-735341": {
+      "kickoffUtc": "2025-06-25T02:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-273499",
+          "scorerName": "Jonathan David",
+          "teamId": "canada",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-284769",
+          "scorerName": "Tajon Buchanan",
+          "teamId": "canada",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-735345": {
+      "kickoffUtc": "2025-06-28T23:15:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-195326",
+          "scorerName": "Ismael Díaz",
+          "teamId": "panama",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-207205",
+          "scorerName": "Choco Lozano",
+          "teamId": "honduras",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-735343": {
+      "kickoffUtc": "2025-06-29T02:15:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-229487",
+          "scorerName": "Alexis Vega",
+          "teamId": "mexico",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-236088",
+          "scorerName": "Abdullah Madu",
+          "teamId": "mexico",
+          "ownGoal": true
+        }
+      ]
+    },
+    "espn-735344": {
+      "kickoffUtc": "2025-06-29T20:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-273499",
+          "scorerName": "Jonathan David",
+          "teamId": "canada",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-205657",
+          "scorerName": "Rubio Rubín",
+          "teamId": "guatemala",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-735342": {
+      "kickoffUtc": "2025-06-29T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-159195",
+          "scorerName": "Francisco Calvo",
+          "teamId": "costa-rica",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-148356",
+          "scorerName": "Diego Luna",
+          "teamId": "united-states",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-359542",
+          "scorerName": "Max Arfsten",
+          "teamId": "united-states",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-310827",
+          "scorerName": "Alonso Martínez",
+          "teamId": "costa-rica",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-735346": {
+      "kickoffUtc": "2025-07-02T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-148356",
+          "scorerName": "Diego Luna",
+          "teamId": "united-states",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-148356",
+          "scorerName": "Diego Luna",
+          "teamId": "united-states",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-377044",
+          "scorerName": "Olger Escobar",
+          "teamId": "guatemala",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-735347": {
+      "kickoffUtc": "2025-07-03T02:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-167060",
+          "scorerName": "Raúl Jiménez",
+          "teamId": "mexico",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-735348": {
+      "kickoffUtc": "2025-07-06T23:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-272585",
+          "scorerName": "Chris Richards",
+          "teamId": "united-states",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-167060",
+          "scorerName": "Raúl Jiménez",
+          "teamId": "mexico",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-241627",
+          "scorerName": "Edson Álvarez",
+          "teamId": "mexico",
+          "ownGoal": false
+        }
+      ]
+    }
+  }
+}
