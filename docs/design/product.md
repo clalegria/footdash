@@ -17,8 +17,7 @@ domestic cup belongs to its league (the league's `cups:`) and follows that leagu
 - `tier` in the config is a leftover from the first plan (A top leagues and UCL, B other
   leagues, C cups, N national teams). The code still reads it as a default view and to
   tell cups and national teams apart. OPEN: replace it with `view`, `type` and `hostId`.
-- DECIDED: "active" = a match inside `active_window_days` (±14). National teams:
-  `national.md`.
+- DECIDED: "active" = a match inside `active_window_days` (±14).
 - DECIDED: never hardcode a season; Europe is Aug–May, Brazil and Libertadores the
   calendar year. Resolve the current season from the provider.
 

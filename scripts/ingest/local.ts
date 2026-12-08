@@ -10,6 +10,7 @@ import type { CompetitionConfig } from "../lib/config.js";
 import {
   ageGroupField,
   calendarField,
+  cardField,
   defaultViewOf,
   espnLiveField,
   flagMarkField,
@@ -82,6 +83,7 @@ function withConfig(
     defaultView: defaultViewOf(config, host),
     ...roundInterestField(config),
     ...calendarField(config),
+    ...cardField(config),
     ...(old.rounds === undefined ? {} : { rounds: old.rounds }),
     ...hostIdField(host),
     ...espnLiveField(config),

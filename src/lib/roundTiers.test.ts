@@ -252,6 +252,14 @@ describe("offeredRounds and offeredCompetitions", () => {
       "fa-cup",
     ]);
   });
+
+  it("leaves out a noCard competition", () => {
+    const friendlies: Competition = {
+      ...competition("libertadores", "cup", "A", { final: "main" }),
+      noCard: true,
+    };
+    expect(offeredCompetitions([friendlies], phases)).toEqual([]);
+  });
 });
 
 describe("groupOfferedCompetitions", () => {

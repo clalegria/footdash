@@ -47,6 +47,8 @@ export type Competition = {
   roundInterest?: RoundInterest;
   /** The calendar treats it like a secondary-view competition: its matches show only when a chosen team plays, its round is main or secondary, or the calendar is filtered to it. From config `calendar: secondary`; absent = follows its view. */
   calendarSecondary?: boolean;
+  /** From config `card: false` (friendlies): no column or line in the national view and nothing in settings; its matches show only in the calendar. */
+  noCard?: boolean;
   /** Every knockout round of this edition in playing order, played or not (settings offers each); absent for a league. */
   rounds?: Round[];
   /** A cup shown inside this league's card (config `cups:`), not as a column of its own; absent for everything else. */

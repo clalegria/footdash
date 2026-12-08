@@ -53,6 +53,15 @@ describe("parseSnapshot", () => {
     expect(legacy !== undefined && "stage" in legacy).toBe(false);
   });
 
+  it("reads a competition's noCard back", () => {
+    const [first, ...rest] = snapshot.competitions;
+    if (first === undefined) throw new Error("no competition");
+    const read = parseSnapshot(
+      JSON.stringify({ ...snapshot, competitions: [{ ...first, noCard: true }, ...rest] }),
+    );
+    expect(read?.competitions[0]?.noCard).toBe(true);
+  });
+
   it("reads a competition's rounds and hostId back", () => {
     const [first, ...rest] = snapshot.competitions;
     if (first === undefined) throw new Error("no competition");

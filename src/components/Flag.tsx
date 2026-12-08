@@ -643,6 +643,27 @@ function shapes(code: string): ReactNode | undefined {
           </g>
         </>
       );
+    case "friendly":
+      // Friendlies: the goals button's football (BallIcon in dashboard/Rail.tsx), shrunk to the flag's height.
+      return (
+        <>
+          <rect width="24" height="16" fill="#ffffff" />
+          <g
+            transform="translate(4 0) scale(0.6667)"
+            fill="none"
+            stroke="#111111"
+            strokeWidth="1.6"
+            strokeLinejoin="round"
+          >
+            <circle cx="12" cy="12" r="9.2" />
+            <path
+              fill="#111111"
+              strokeWidth="0.4"
+              d="M15 13l-1.1-3.6h-3.8L9 13l3 2.2ZM15 19.3l-3-1-3 1 1.1 1.6h3.8ZM13.9 4.3l1.8 2.6 3 1v-2l-3-2.2ZM5.3 7.9l3-1 1.8-2.6-1.8-.6-3 2.2ZM19.9 11.4L18 14v3.1l1.9-.6L21 13ZM6 17.1V14l-1.9-2.6L3 13l1.1 3.5Z"
+            />
+          </g>
+        </>
+      );
     case "caf":
       return (
         <>

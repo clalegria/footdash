@@ -359,8 +359,8 @@ async function fetchOne(
         previous,
         config.espn_assists,
       );
-      // A Tier C cup has no leaders.
-      if (config.tier !== "C") {
+      // A Tier C cup and a competition without a card have no leaders.
+      if (config.tier !== "C" && config.card !== false) {
         data.leaders = await countOwnLeaders(
           config,
           slug,
@@ -490,6 +490,7 @@ async function main(): Promise<void> {
       // An idle Tier N competition fetched recently is carried over, unless named.
       const fresh =
         !named &&
+        config.card !== false &&
         isNationalFresh(
           config.tier,
           config.id,

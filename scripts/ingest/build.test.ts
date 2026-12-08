@@ -4,6 +4,7 @@ import { loadCompetitions, loadTeams } from "../lib/config.js";
 import {
   buildCompetitionData,
   calendarField,
+  cardField,
   carryOverPhases,
   defaultViewOf,
   espnLiveField,
@@ -694,5 +695,14 @@ describe("calendarField", () => {
     const base = configOf("olympics");
     expect(calendarField({ ...base, calendar: "secondary" })).toEqual({ calendarSecondary: true });
     expect(calendarField({ ...base, calendar: undefined })).toEqual({});
+  });
+});
+
+describe("cardField", () => {
+  it("gives noCard for `card: false`, and nothing otherwise", () => {
+    const base = configOf("friendlies");
+    expect(cardField({ ...base, card: false })).toEqual({ noCard: true });
+    expect(cardField({ ...base, card: true })).toEqual({});
+    expect(cardField({ ...base, card: undefined })).toEqual({});
   });
 });

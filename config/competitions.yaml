@@ -668,3 +668,14 @@ competitions:
     rounds: # verify
       { semi-final: secondary, final: main }
     providers: { espn: uefa.euro.u19 }
+  - id: friendlies
+    name: Friendlies
+    name_pt: Amigáveis
+    code: FRI
+    flag: friendly
+    tier: N
+    type: tournament
+    card: false # no column or line: its matches show only in the calendar
+    calendar: secondary # only friendlies of a team picked in settings
+    espn_assists: false # scorers and red cards come with the scoreboard; no per-match summaries
+    providers: { espn: fifa.friendly } # verify: slug not yet fetched

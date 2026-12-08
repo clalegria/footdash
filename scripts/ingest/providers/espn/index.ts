@@ -5,6 +5,7 @@
  * response and hands back the canonical model. A Tier C cup has no table and no form:
  * it fetches only the months of the active window (all months while it has no phases), and no
  * standings or leaders. Any failure comes back as a value.
+ * A competition with `card: false` (friendlies) is fetched like a Tier C cup, with no phases.
  * Two more read match summaries for the goals and assists of finished matches: one for the
  * week window's matches, one for the slow backfill of older matches.
  */
@@ -121,11 +122,14 @@ export async function fetchEspnCompetition(
   const matches: Match[] = [...firstBoard.data.matches];
   const matchTeams = [...firstBoard.data.teams];
   // A cup has no form to compute: the window's months, unless it still needs its earlier rounds.
-  const isCup = config.tier === "C";
+  const noCard = config.card === false;
+  const isCup = config.tier === "C" || noCard;
   // A Tier N season may be over: stop at the end of its calendar.
   let months: string[];
   if (isCup) {
-    months = cupMonths(firstBoard.data.seasonStartUtc, now, pastDays, futureDays, fullHistory);
+    // Friendlies never have phases, so they would always look like they need their whole season.
+    const wholeSeason = fullHistory && !noCard;
+    months = cupMonths(firstBoard.data.seasonStartUtc, now, pastDays, futureDays, wholeSeason);
   } else if (config.tier === "N") {
     months = nationalMonths(
       firstBoard.data.seasonStartUtc,
@@ -148,9 +152,10 @@ export async function fetchEspnCompetition(
     matchTeams.push(...board.data.teams);
   }
 
-  let phases = mergePhases(boards.map((board) => board.phases));
+  // Friendlies have no meaningful phases.
+  let phases = noCard ? [] : mergePhases(boards.map((board) => board.phases));
   // Only national competitions: their qualifier group rounds can look like knockout rounds.
-  if (config.tier === "N") phases = groupRoundsAsTables(phases);
+  if (config.tier === "N" && !noCard) phases = groupRoundsAsTables(phases);
 
   // UEFA qualifying joins as the first phases, when it is the same edition as the main board.
   const qualifyingSlug = config.providers.espn_qualifying;

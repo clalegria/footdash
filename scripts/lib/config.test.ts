@@ -22,6 +22,11 @@ describe("config files", () => {
     expect(new Set(ids).size).toBe(ids.length);
   });
 
+  it("friendlies has no card", () => {
+    const friendlies = loadCompetitions().competitions.find((c) => c.id === "friendlies");
+    expect(friendlies?.card).toBe(false);
+  });
+
   it("highlight-channels.yaml is valid and names only known competitions", () => {
     const known = new Set(loadCompetitions().competitions.map((c) => c.id));
     for (const channel of loadHighlightChannels().channels) {
@@ -71,6 +76,7 @@ describe("config files", () => {
       "bel.1",
       "bra.copa_do_brazil",
       "bra.supercopa_do_brazil",
+      "fifa.friendly",
       "gre.1",
       "ned.cup",
       "ned.supercup",

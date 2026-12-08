@@ -101,6 +101,24 @@ describe("viewOf", () => {
 describe("splitForView", () => {
   const all = [premier, uel, eredivisie, worldCup];
 
+  it("leaves out a noCard competition from every view", () => {
+    const friendlies: Competition = { ...competition("friendlies", "N", "national"), noCard: true };
+    const withFriendlies = [...all, friendlies];
+    for (const view of ["main", "secondary", "national"] as const) {
+      const split = splitForView(withFriendlies, {}, view, 7);
+      const shown = [
+        ...split.full,
+        ...split.minis,
+        ...split.lines,
+        ...split.ageGroupFull,
+        ...split.ageGroupLines,
+        ...split.overflow,
+      ];
+      expect(shown.map((c) => c.id)).not.toContain("friendlies");
+    }
+    expect(mainCount([...withFriendlies], { friendlies: "main" })).toBe(mainCount(all, {}));
+  });
+
   it("makes secondary leagues mini cards and cups full columns, in config order", () => {
     expect(splitForView(all, {}, "secondary", 7)).toEqual({
       full: [uel],

@@ -37,7 +37,7 @@ https://claude.ai/artifact/5Jwv5ouwc2r1HKWSTwM1At (sample data, frozen at Sun 22
   rail and remembered: **main clubs** (Tier A by default), **secondary clubs** (UEL and
   UECL as full columns, then Tier B as mini cards: top 5, one scorer, one assister,
   stacked, as many columns as the "table columns" setting, 7 by default; main competitions
-  beyond it overflow here, first) and **national teams** (Tier N: active ones full, the rest one-line rows; `national.md`).
+  beyond it overflow here, first) and **national teams** (Tier N: senior then age-group (config `age_group`), each with active or in-progress ones as columns and the rest as two-line rows; friendlies, config `card: false`, only in the calendar).
   The starting view per competition is `view` in config.
 - DECIDED (2026-11-23): the view decides the shape, not the tier. In the main and national
   views every competition is a full table with top-3 leaders (a Tier B league moved to

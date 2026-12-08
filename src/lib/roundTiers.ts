@@ -230,6 +230,7 @@ export function offeredRounds(competition: Competition, phases: Phase[]): Round[
 export function offeredCompetitions(competitions: Competition[], phases: Phase[]): Competition[] {
   return competitions.filter(
     (competition) =>
+      competition.noCard !== true &&
       (competition.type === "cup" || competition.type === "tournament") &&
       offeredRounds(competition, phases).length > 0,
   );

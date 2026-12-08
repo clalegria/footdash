@@ -129,7 +129,9 @@ export function viewOf(competition: Competition, overrides: ViewOverrides): Tabl
 
 /** How many competitions show in the main view; a cup hosted by a league is no column. */
 export function mainCount(competitions: Competition[], overrides: ViewOverrides): number {
-  return competitions.filter((c) => !isHosted(c) && viewOf(c, overrides) === "main").length;
+  return competitions.filter(
+    (c) => !isHosted(c) && c.noCard !== true && viewOf(c, overrides) === "main",
+  ).length;
 }
 
 /** Reads the stored order; anything that is not a list gives [], and non-strings are dropped. */
@@ -275,7 +277,8 @@ export function splitForView(
   columns: number,
 ): ViewSplit {
   // A cup hosted by a league has no column or mini card of its own.
-  const own = competitions.filter((c) => !isHosted(c));
+  // A competition without a card (friendlies) has no column or line in any view.
+  const own = competitions.filter((c) => !isHosted(c) && c.noCard !== true);
   const inMain = own.filter((c) => viewOf(c, overrides) === "main");
   const shownMain = inMain.slice(0, columns);
   const overflow = inMain.slice(columns);
