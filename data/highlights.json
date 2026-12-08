@@ -2,81 +2,123 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-08T22:18:13.751Z",
+      "lastSuccessUtc": "2026-12-08T23:17:46.945Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-08T22:18:13.751Z",
+      "lastSuccessUtc": "2026-12-08T23:17:46.945Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-08T22:18:13.751Z",
+      "lastSuccessUtc": "2026-12-08T23:17:46.945Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-08T22:18:13.751Z",
+      "lastSuccessUtc": "2026-12-08T23:17:46.945Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-08T22:18:13.751Z",
+      "lastSuccessUtc": "2026-12-08T23:17:46.945Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-08T22:18:13.751Z",
+      "lastSuccessUtc": "2026-12-08T23:17:46.945Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-08T22:18:13.751Z",
+      "lastSuccessUtc": "2026-12-08T23:17:46.945Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-08T22:18:13.751Z",
+      "lastSuccessUtc": "2026-12-08T23:17:46.945Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-08T22:18:13.751Z",
+      "lastSuccessUtc": "2026-12-08T23:17:46.945Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-08T22:18:13.751Z",
+      "lastSuccessUtc": "2026-12-08T23:17:46.945Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-08T22:18:13.751Z",
+      "lastSuccessUtc": "2026-12-08T23:17:46.945Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-08T22:18:13.751Z",
+      "lastSuccessUtc": "2026-12-08T23:17:46.945Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-08T22:18:13.751Z",
+      "lastSuccessUtc": "2026-12-08T23:17:46.945Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-08T22:18:13.751Z",
+      "lastSuccessUtc": "2026-12-08T23:17:46.945Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-08T22:18:13.751Z",
+      "lastSuccessUtc": "2026-12-08T23:17:46.945Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "KVFKkuiFewQ",
+      "title": "Defeat at the Allianz Arena | FC Bayern vs. Slavia Praha 3-5 | Champions League Match Recap",
+      "publishedUtc": "2026-12-08T23:00:18Z",
+      "channel": "FC Bayern München"
+    },
+    {
+      "id": "1zOsDTtcdcM",
+      "title": "Golos da Noite | terça-feira, Matchday 6 | Champions League 26/27",
+      "publishedUtc": "2026-12-08T22:45:31Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "07Fvz2Tj-xY",
+      "title": "Resumo | Nápoles 2-1 Club Brugge | Champions League 26/27",
+      "publishedUtc": "2026-12-08T22:27:36Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "r7ezatlsJgc",
+      "title": "Resumo | Man United 1-1 Leipzig | Champions League 26/27",
+      "publishedUtc": "2026-12-08T22:24:30Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "g-UZicWT6Mg",
+      "title": "Resumo | AEK 3-3 Galatasaray | Champions League 26/27",
+      "publishedUtc": "2026-12-08T22:22:51Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "_XXfKZsdvGs",
+      "title": "Resumo | Bayern 3-5 Slavia | Champions League 26/27",
+      "publishedUtc": "2026-12-08T22:19:57Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "tzUYzphneWg",
+      "title": "Resumo | AS Roma 0-0 Sporting CP | Champions League 26/27",
+      "publishedUtc": "2026-12-08T22:19:08Z",
+      "channel": "DAZN Portugal"
+    },
     {
       "id": "1RztpHT1QY8",
       "title": "Resumo | Barcelona 2-1 Man City | Champions League 26/27",
@@ -5680,18 +5722,6 @@
       "title": "Rangers 3-2 Aberdeen | HIGHLIGHTS | William Hill Premiership",
       "publishedUtc": "2026-11-25T00:22:11Z",
       "channel": "SPFL"
-    },
-    {
-      "id": "6evkX9pQ03o",
-      "title": "Golos da Noite | terça-feira, Matchday 5 | Champions League 26/27",
-      "publishedUtc": "2026-11-24T22:37:41Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "0zv_fYR5304",
-      "title": "Resumo | Como 1-0 AEK | Champions League 26/27",
-      "publishedUtc": "2026-11-24T22:18:14Z",
-      "channel": "DAZN Portugal"
     }
   ]
 }
