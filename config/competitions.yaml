@@ -16,6 +16,8 @@
 active_window_days: { past: 14, future: 14 }
 # An inactive Tier N competition is refetched at most this often (days), to spare ESPN.
 national_refetch_days: 7
+# League tables mark a team ▲/▼ when its position differs from this many days ago.
+movement_days: 3
 
 #   name_pt:   the name shown in Portuguese, when it differs from name
 #   code:      short label on calendar lines

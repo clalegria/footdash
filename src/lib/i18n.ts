@@ -48,6 +48,9 @@ export type Dictionary = {
   /** The unabbreviated heading, shown when the leaders column is wide enough. */
   assistsLong: string;
   form: Record<ResultLetter, string>;
+  /** The table arrow's label: the position the team held `movement_days` ago. */
+  movedUp: (from: number) => string;
+  movedDown: (from: number) => string;
   calendar: (before: number, after: number) => string;
   today: string;
   now: string;
@@ -266,6 +269,8 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     assists: "Assist.",
     assistsLong: "Assistências",
     form: { W: "V", D: "E", L: "D" },
+    movedUp: (from) => `Subiu da posição ${from}`,
+    movedDown: (from) => `Desceu da posição ${from}`,
     calendar: (before, after) => `Calendário, últimos ${before} e próximos ${after} dias`,
     today: "hoje",
     now: "agora",
@@ -675,6 +680,8 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     assists: "Assists",
     assistsLong: "Assists",
     form: { W: "W", D: "D", L: "L" },
+    movedUp: (from) => `Up from position ${from}`,
+    movedDown: (from) => `Down from position ${from}`,
     calendar: (before, after) => `Calendar, last ${before} and next ${after} days`,
     today: "today",
     now: "now",

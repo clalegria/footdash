@@ -16,7 +16,11 @@ import type { TvConfig } from "./tv.js";
 
 const competitionsFile = loadCompetitions();
 const teamsFile = loadTeams();
-const windows = { week: teamsFile.week_window_days, active: competitionsFile.active_window_days };
+const windows = {
+  week: teamsFile.week_window_days,
+  active: competitionsFile.active_window_days,
+  movementDays: competitionsFile.movement_days,
+};
 const now = new Date("2026-11-22T12:00:00Z");
 
 function configOf(id: string): CompetitionConfig {

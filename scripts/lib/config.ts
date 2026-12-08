@@ -119,6 +119,8 @@ const competitionsFileSchema = z
     active_window_days: z.object({ past: z.number().int(), future: z.number().int() }),
     /** An inactive Tier N competition is refetched at most this often (days). */
     national_refetch_days: z.number().int().positive().default(7),
+    /** League tables mark a team up or down when its position differs from this many days ago. */
+    movement_days: z.number().int().positive().default(3),
     competitions: z.array(competitionSchema),
   })
   .superRefine((file, context) => {

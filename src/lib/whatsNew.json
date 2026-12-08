@@ -3,6 +3,10 @@
     "date": "2026-12-08",
     "items": [
       {
+        "en": "Added arrows to the league tables: a green ▲ for a team that has climbed in the last 3 days, a red ▼ for one that has dropped.",
+        "pt": "Adicionadas setas às classificações: um ▲ verde para uma equipa que subiu nos últimos 3 dias, um ▼ vermelho para uma que desceu."
+      },
+      {
         "en": "Added the ability to see friendlies of national teams. Only the national teams which are set as main or secondary in the settings appear on the calendar by default.",
         "pt": "Adicionada a possibilidade de ver os amigáveis das seleções. Por defeito, só aparecem no calendário os das seleções definidas como principais ou secundárias nas definições."
       }

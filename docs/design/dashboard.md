@@ -8,7 +8,9 @@ https://claude.ai/artifact/5Jwv5ouwc2r1HKWSTwM1At (sample data, frozen at Sun 22
 - **Top half**: 7 equal columns: Liga Portugal, PL, La Liga, Serie A, Bundesliga,
   Ligue 1, Champions League. Each is the full table with only `#`, team (short name),
   games played, points and **last-5 form** (up tick W, dot D, down tick L; shape carries
-  the meaning, colour backs it). No position sparkline: the owner removed it.
+  the meaning, colour backs it). A green ▲ or red ▼ between the position and the name says the team
+  moved up or down since `movement_days` ago (config, 3); nothing when it did not. No
+  position sparkline: the owner removed it.
 - Cut lines under the European places and above relegation come from config. Every table
   shows all its rows; a table is at most header + 20 rows tall and scrolls inside that
   (sticky header), so the 36-team UCL scrolls and 20-team leagues do not.

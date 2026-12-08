@@ -6,7 +6,7 @@
 # stamps `checkedUtc` with a local re-apply.
 # Once a day, a full ingest. A push to main that touches config/ runs a local re-apply
 # (no ESPN call), so a config change reaches R2 without waiting for the next hour.
-# Only data/highlights.json, data/history/ and data/goals/ are committed; `data:` commits skip the
+# Only data/highlights.json and data/goals/ are committed; `data:` commits skip the
 # site build (Build watch paths) and CI.
 # GitHub's `schedule` has not fired for private repos since about 2026-11-10 (community
 # discussion #212710), so the Worker in workers/ingest-trigger/ dispatches this workflow

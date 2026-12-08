@@ -698,6 +698,29 @@ button {
 .c-form {
   width: 32px;
 }
+/* The arrow sits between the position and the name, in a fixed slot so the names line up. */
+.team-cell {
+  display: flex;
+  align-items: center;
+}
+.mv {
+  width: 10px;
+  margin-right: 3px;
+  flex: none;
+  font-size: 8px;
+  line-height: 1;
+  text-align: center;
+}
+.mv-up {
+  color: var(--color-win);
+}
+.mv-down {
+  color: var(--color-loss);
+}
+/* A picked row's colour can be green or red: the arrow takes the row's text colour there. */
+.tbl tbody tr.sel-colour .mv {
+  color: inherit;
+}
 .tbl tbody tr:nth-child(even) td {
   background: var(--color-row-alt);
 }
@@ -725,6 +748,11 @@ button {
 .team-pick .flag {
   display: inline-block;
   margin-right: 4px;
+}
+.team-cell .team-pick {
+  flex: 1 1 auto;
+  width: auto;
+  min-width: 0;
 }
 .tbl tbody tr:hover td {
   background: var(--color-accent);

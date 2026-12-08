@@ -9,7 +9,7 @@ competitions, at `footdash.clalegria.dev`. One user: Cláudio (`clalegria`).
   architectural choice in 1–3 sentences when you make it.
 - **Static snapshot site**: a GitHub Actions cron ingests providers into one JSON snapshot in
   Cloudflare R2, which a tiny Worker serves at `/data/` beside the static app, publicly
-  (shared with friends; `noindex`). No server, no database; `data/` (history, highlights, goals) is in git. Design: `docs/design/product.md`.
+  (shared with friends; `noindex`). No server, no database; `data/` (highlights, goals) is in git. Design: `docs/design/product.md`.
 - **Out of scope**: player/squad/transfer data, match stats (beyond a match's scorers,
   assists and red cards), betting, accounts. Live scores are only a one-off check on page
   load (`src/live/`), never polling.
@@ -72,7 +72,7 @@ snapshot); not API-Football (free plan has no current season). Findings, quirks 
 - `docs/ROADMAP.md` is what to build next; `docs/DECISIONS.md` is what to ask the owner
   about, not assume. Read both when picking up a roadmap item.
 - `docs/design/` holds the product and dashboard specs, and the unbuilt parts of the cups
-  and trend arrows.
+  design.
 - `.claude/rules/*.md` hold subsystem rules, loaded by path. How to write any doc:
   `.claude/rules/docs.md`.
 - A change that makes a doc wrong fixes it in the same commit.

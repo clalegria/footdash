@@ -102,15 +102,7 @@ const standingRowSchema = z.object({
   gd: z.number(),
   points: z.number(),
   form: z.array(resultLetterSchema),
-  trend: z
-    .object({
-      direction: z.enum(["up", "down", "flat"]),
-      ppgRecent: z.number(),
-      ppgSeason: z.number(),
-      posDelta7: z.number().nullable(),
-      posDelta28: z.number().nullable(),
-    })
-    .optional(),
+  previousPosition: z.number().optional(),
 });
 
 const leaderSchema = z.object({ playerName: z.string(), teamId: z.string(), value: z.number() });

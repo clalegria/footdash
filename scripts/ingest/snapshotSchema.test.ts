@@ -17,7 +17,11 @@ describe("parseSnapshot", () => {
     config,
     providerCompetitionFromFixtures("liga-portugal", "por1", createTeamResolver(teamsFile.teams)),
     now,
-    { week: teamsFile.week_window_days, active: competitionsFile.active_window_days },
+    {
+      week: teamsFile.week_window_days,
+      active: competitionsFile.active_window_days,
+      movementDays: competitionsFile.movement_days,
+    },
   );
   const { snapshot } = mergeWithPrevious(
     null,

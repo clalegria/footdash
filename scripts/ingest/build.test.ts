@@ -28,6 +28,7 @@ const teamsFile = loadTeams();
 const windows: Windows = {
   week: teamsFile.week_window_days,
   active: competitionsFile.active_window_days,
+  movementDays: competitionsFile.movement_days,
 };
 
 function configOf(id: string) {

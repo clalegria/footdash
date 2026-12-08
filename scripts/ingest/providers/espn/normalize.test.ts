@@ -237,7 +237,7 @@ describe("normalizeStandings", () => {
       expect(row.gd).toBe(row.gf - row.ga);
       expect(row.form).toEqual([]); // computed later, from matches
       expect(row.group).toBeUndefined(); // a single table has no group
-      expect(row.trend).toBeUndefined();
+      expect(row.previousPosition).toBeUndefined();
     }
     // Porto leads, with the numbers ESPN gave (11 won of 11, 27 for, 5 against, 33 points).
     const porto = result.data.rows.find((r) => r.teamId === "fc-porto");

@@ -1,7 +1,7 @@
 # footdash
 
 A personal football dashboard that answers one question: **what's going on this week?**
-League tables with trends, results and fixtures, the Portuguese TV channel for each match,
+League tables with movement arrows, results and fixtures, the Portuguese TV channel for each match,
 and highlights, for the competitions I follow. Live at
 [footdash.clalegria.dev](https://footdash.clalegria.dev).
 
@@ -16,7 +16,7 @@ There is no server and no database:
 
 A provider that fails never loses data: the last good snapshot stays live and is marked
 stale. Settings and football facts (TV rights, competition tiers, favourite teams) live in
-hand-edited YAML under `config/`. Match history and highlights are kept in git under `data/`.
+hand-edited YAML under `config/`. Highlights and goals are kept in git under `data/`.
 
 ## Stack
 TypeScript (strict), React + Vite + Tailwind, TanStack Router, zod, date-fns, Vitest

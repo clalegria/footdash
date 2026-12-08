@@ -251,15 +251,6 @@ export type Phase = {
 
 export type ResultLetter = "W" | "D" | "L";
 
-export type Trend = {
-  direction: "up" | "down" | "flat";
-  ppgRecent: number;
-  ppgSeason: number;
-  /** Position 7 / 28 days ago minus position today; null until history has it. */
-  posDelta7: number | null;
-  posDelta28: number | null;
-};
-
 export type StandingRow = {
   competitionId: string;
   group?: string;
@@ -275,8 +266,8 @@ export type StandingRow = {
   points: number;
   /** Last 5 league results, computed from matches, most recent last. */
   form: ResultLetter[];
-  /** Needs data/history; absent until roadmap phase 2. */
-  trend?: Trend;
+  /** The row's position `movement_days` ago (scripts/ingest/movement.ts); absent when unknown. */
+  previousPosition?: number;
   /**
    * Set only in the browser, never by the ingest: the team is playing now and the numbers
    * above include the live score (src/live/table.ts).

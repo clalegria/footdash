@@ -37,6 +37,36 @@ export function FormMarks({ form }: { form: ResultLetter[] }) {
   );
 }
 
+/** True when the row's position differs from `movement_days` ago. */
+function hasMoved(row: StandingRow): boolean {
+  return row.previousPosition !== undefined && row.previousPosition !== row.position;
+}
+
+/**
+ * ▲ green or ▼ red when the team's position differs from `movement_days` ago; nothing when
+ * it is the same or unknown. The shape carries the meaning, colour only backs it up.
+ */
+function MovementArrow({ row, reserve }: { row: StandingRow; reserve: boolean }) {
+  const { t } = useLang();
+  const from = row.previousPosition;
+  if (from === undefined || from === row.position) {
+    // An empty slot of the same width keeps the names lined up, but only in a table that has
+    // an arrow somewhere; a table without any keeps its names next to the position.
+    return reserve ? <span className="mv" aria-hidden="true" /> : null;
+  }
+  const up = from > row.position;
+  return (
+    <span
+      className={up ? "mv mv-up" : "mv mv-down"}
+      role="img"
+      aria-label={up ? t.movedUp(from) : t.movedDown(from)}
+      title={up ? t.movedUp(from) : t.movedDown(from)}
+    >
+      {up ? "▲" : "▼"}
+    </span>
+  );
+}
+
 /** Rows shown per table in matches mode. */
 const COMPACT_ROWS = 5;
 
@@ -82,6 +112,7 @@ export function PhaseBrowser({
   const grouped = rows.some((r) => r.group !== undefined);
   const allLines = grouped ? groupedLines(rows) : pickTableLines(rows, competition.cutLines);
   const lines = compact && !grouped ? allLines.slice(0, COMPACT_ROWS) : allLines;
+  const anyMoved = lines.some((line) => hasMoved(line.row));
   // Cups and tournaments with a knockout browse their phases, starting at the current one.
   const withPhases = hasPhases(phases);
   const [chosenPhase, setChosenPhase] = useState<number | null>(null);
@@ -216,19 +247,24 @@ export function PhaseBrowser({
                     >
                       <td className="num pos">{row.position}</td>
                       <td title={teamName}>
-                        {onSelectTeam === undefined ? (
-                          <span className="team-pick plain">{teamLabel}</span>
-                        ) : (
-                          <button
-                            type="button"
-                            className="team-pick"
-                            aria-pressed={selected}
-                            aria-label={selected ? t.clearTeamFilter : t.showTeamMatches(teamName)}
-                            onClick={() => onSelectTeam(row.teamId)}
-                          >
-                            {teamLabel}
-                          </button>
-                        )}
+                        <span className="team-cell">
+                          <MovementArrow row={row} reserve={anyMoved} />
+                          {onSelectTeam === undefined ? (
+                            <span className="team-pick plain">{teamLabel}</span>
+                          ) : (
+                            <button
+                              type="button"
+                              className="team-pick"
+                              aria-pressed={selected}
+                              aria-label={
+                                selected ? t.clearTeamFilter : t.showTeamMatches(teamName)
+                              }
+                              onClick={() => onSelectTeam(row.teamId)}
+                            >
+                              {teamLabel}
+                            </button>
+                          )}
+                        </span>
                       </td>
                       <td className="num live-n">{row.played}</td>
                       {full ? (

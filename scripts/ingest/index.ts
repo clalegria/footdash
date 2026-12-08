@@ -446,6 +446,7 @@ async function main(): Promise<void> {
   const windows = {
     week: teamsFile.week_window_days,
     active: competitionsFile.active_window_days,
+    movementDays: competitionsFile.movement_days,
   };
   // Fetch far enough ahead for both windows.
   const futureDays = Math.max(windows.week.future, windows.active.future);

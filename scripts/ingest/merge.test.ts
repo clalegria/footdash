@@ -8,7 +8,11 @@ import type { CompetitionData, CompetitionResult } from "./types.js";
 
 const competitionsFile = loadCompetitions();
 const teamsFile = loadTeams();
-const windows = { week: teamsFile.week_window_days, active: competitionsFile.active_window_days };
+const windows = {
+  week: teamsFile.week_window_days,
+  active: competitionsFile.active_window_days,
+  movementDays: competitionsFile.movement_days,
+};
 
 const T1 = new Date("2026-11-21T12:00:00Z"); // an earlier run
 const T2 = new Date("2026-11-22T12:00:00Z"); // this run
