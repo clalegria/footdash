@@ -2870,11 +2870,13 @@
     },
     "espn-401880225": {
       "kickoffUtc": "2026-10-13T18:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-189605",
           "scorerName": "Kieffer Moore",
+          "assistId": "espn-238486",
+          "assistName": "Oliver Rathbone",
           "teamId": "wrexham",
           "ownGoal": false
         },
@@ -2887,6 +2889,8 @@
         {
           "scorerId": "espn-272749",
           "scorerName": "Aune Heggebo",
+          "assistId": "espn-317857",
+          "assistName": "Isaac Price",
           "teamId": "west-bromwich-albion",
           "ownGoal": false
         }
@@ -2894,7 +2898,7 @@
     },
     "espn-401880226": {
       "kickoffUtc": "2026-10-13T18:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-304028",
@@ -2905,12 +2909,16 @@
         {
           "scorerId": "espn-240369",
           "scorerName": "Jean-Ricner Bellegarde",
+          "assistId": "espn-151714",
+          "assistName": "Ladislav Krejcí",
           "teamId": "wolverhampton-wanderers",
           "ownGoal": false
         },
         {
           "scorerId": "espn-243385",
           "scorerName": "Sam Dalby",
+          "assistId": "espn-248860",
+          "assistName": "Gaizka Larrazabal",
           "teamId": "bolton-wanderers",
           "ownGoal": false
         },
@@ -2924,11 +2932,13 @@
     },
     "espn-401880228": {
       "kickoffUtc": "2026-10-13T18:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-319788",
           "scorerName": "Ronald",
+          "assistId": "espn-406203",
+          "assistName": "Joseph Opoku",
           "teamId": "swansea-city",
           "ownGoal": false
         }
@@ -3038,11 +3048,13 @@
     },
     "espn-401880227": {
       "kickoffUtc": "2026-10-13T19:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-232311",
           "scorerName": "Callum Brittain",
+          "assistId": "espn-327170",
+          "assistName": "Amario Cozier-Duberry",
           "teamId": "middlesbrough",
           "ownGoal": false
         },
@@ -3061,6 +3073,8 @@
         {
           "scorerId": "espn-277100",
           "scorerName": "Róbert Bozeník",
+          "assistId": "espn-241325",
+          "assistName": "George Hirst",
           "teamId": "stoke-city",
           "ownGoal": false
         },
@@ -3074,29 +3088,37 @@
     },
     "espn-401880232": {
       "kickoffUtc": "2026-10-13T19:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-271879",
           "scorerName": "Liam Millar",
+          "assistId": "espn-194118",
+          "assistName": "Patrick Roberts",
           "teamId": "birmingham-city",
           "ownGoal": false
         },
         {
           "scorerId": "espn-330460",
           "scorerName": "August Priske",
+          "assistId": "espn-251627",
+          "assistName": "Alex Cochrane",
           "teamId": "birmingham-city",
           "ownGoal": false
         },
         {
           "scorerId": "espn-330460",
           "scorerName": "August Priske",
+          "assistId": "espn-301248",
+          "assistName": "Jay Stansfield",
           "teamId": "birmingham-city",
           "ownGoal": false
         },
         {
           "scorerId": "espn-194403",
           "scorerName": "Demarai Gray",
+          "assistId": "espn-251853",
+          "assistName": "Max Bird",
           "teamId": "birmingham-city",
           "ownGoal": false
         }
@@ -3104,11 +3126,13 @@
     },
     "espn-401880221": {
       "kickoffUtc": "2026-10-14T18:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-310698",
           "scorerName": "Alfie Lloyd",
+          "assistId": "espn-258967",
+          "assistName": "Boy Kemper",
           "teamId": "queens-park-rangers",
           "ownGoal": false
         },
@@ -3127,6 +3151,8 @@
         {
           "scorerId": "espn-231890",
           "scorerName": "Paul Smyth",
+          "assistId": "espn-272629",
+          "assistName": "Nicolas Madsen",
           "teamId": "queens-park-rangers",
           "ownGoal": false
         },
@@ -3140,7 +3166,7 @@
     },
     "espn-401880222": {
       "kickoffUtc": "2026-10-14T18:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-293335",
@@ -3151,18 +3177,24 @@
         {
           "scorerId": "espn-320459",
           "scorerName": "Adrian Segecic",
+          "assistId": "espn-399895",
+          "assistName": "Ryan Kavuma-Mcqueen",
           "teamId": "portsmouth",
           "ownGoal": false
         },
         {
           "scorerId": "espn-256912",
           "scorerName": "Japhet Tanganga",
+          "assistId": "espn-276218",
+          "assistName": "Tahith Chong",
           "teamId": "sheffield-united",
           "ownGoal": false
         },
         {
           "scorerId": "espn-328023",
           "scorerName": "Thomas Cannon",
+          "assistId": "espn-223453",
+          "assistName": "Kalvin Phillips",
           "teamId": "sheffield-united",
           "ownGoal": false
         },
@@ -3176,7 +3208,7 @@
     },
     "espn-401880223": {
       "kickoffUtc": "2026-10-14T18:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-333631",
@@ -3188,35 +3220,45 @@
     },
     "espn-401880224": {
       "kickoffUtc": "2026-10-14T19:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-242705",
           "scorerName": "Konstantinos Mavropanos",
+          "assistId": "espn-201089",
+          "assistName": "Jarrod Bowen",
           "teamId": "west-ham-united",
           "ownGoal": false
         },
         {
           "scorerId": "espn-341309",
           "scorerName": "Edvin Austbø",
+          "assistId": "espn-245562",
+          "assistName": "Joël Piroe",
           "teamId": "west-ham-united",
           "ownGoal": false
         },
         {
           "scorerId": "espn-201089",
           "scorerName": "Jarrod Bowen",
+          "assistId": "espn-314177",
+          "assistName": "Arne Engels",
           "teamId": "west-ham-united",
           "ownGoal": false
         },
         {
           "scorerId": "espn-313229",
           "scorerName": "Pablo",
+          "assistId": "espn-341309",
+          "assistName": "Edvin Austbø",
           "teamId": "west-ham-united",
           "ownGoal": false
         },
         {
           "scorerId": "espn-230666",
           "scorerName": "Tomás Soucek",
+          "assistId": "espn-201089",
+          "assistName": "Jarrod Bowen",
           "teamId": "west-ham-united",
           "ownGoal": false
         },
@@ -3230,23 +3272,29 @@
     },
     "espn-401880218": {
       "kickoffUtc": "2026-10-16T19:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-165648",
           "scorerName": "Jamie Vardy",
+          "assistId": "espn-233073",
+          "assistName": "Jacob Bruun Larsen",
           "teamId": "burnley",
           "ownGoal": false
         },
         {
           "scorerId": "espn-395625",
           "scorerName": "Fernando López",
+          "assistId": "espn-358245",
+          "assistName": "Sean Neave",
           "teamId": "wolverhampton-wanderers",
           "ownGoal": false
         },
         {
           "scorerId": "espn-298938",
           "scorerName": "Tawanda Chirewa",
+          "assistId": "espn-380196",
+          "assistName": "Mateus Mané",
           "teamId": "wolverhampton-wanderers",
           "ownGoal": false
         }
@@ -3254,7 +3302,7 @@
     },
     "espn-401880211": {
       "kickoffUtc": "2026-10-17T11:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-345364",
@@ -3265,6 +3313,8 @@
         {
           "scorerId": "espn-283171",
           "scorerName": "Jordan Zemura",
+          "assistId": "espn-324213",
+          "assistName": "Rocco Vata",
           "teamId": "watford",
           "ownGoal": false
         }
@@ -3272,7 +3322,7 @@
     },
     "espn-401880215": {
       "kickoffUtc": "2026-10-17T11:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-342108",
@@ -3283,6 +3333,8 @@
         {
           "scorerId": "espn-312940",
           "scorerName": "Robert Street",
+          "assistId": "espn-154794",
+          "assistName": "Sonny Bradley",
           "teamId": "lincoln-city",
           "ownGoal": false
         },
@@ -3302,29 +3354,37 @@
     },
     "espn-401880216": {
       "kickoffUtc": "2026-10-17T11:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-378638",
           "scorerName": "Jack Moylan",
+          "assistId": "espn-293212",
+          "assistName": "Ollie Tanner",
           "teamId": "cardiff-city",
           "ownGoal": false
         },
         {
           "scorerId": "espn-293212",
           "scorerName": "Ollie Tanner",
+          "assistId": "espn-378638",
+          "assistName": "Jack Moylan",
           "teamId": "cardiff-city",
           "ownGoal": false
         },
         {
           "scorerId": "espn-314791",
           "scorerName": "Tommy Conway",
+          "assistId": "espn-232311",
+          "assistName": "Callum Brittain",
           "teamId": "middlesbrough",
           "ownGoal": false
         },
         {
           "scorerId": "espn-349181",
           "scorerName": "Will Lankshear",
+          "assistId": "espn-327170",
+          "assistName": "Amario Cozier-Duberry",
           "teamId": "middlesbrough",
           "ownGoal": false
         }
@@ -3332,11 +3392,13 @@
     },
     "espn-401880209": {
       "kickoffUtc": "2026-10-17T14:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-232291",
           "scorerName": "Joe Worrall",
+          "assistId": "espn-326250",
+          "assistName": "Danny Imray",
           "teamId": "wrexham",
           "ownGoal": false
         },
@@ -3355,12 +3417,16 @@
         {
           "scorerId": "espn-243757",
           "scorerName": "Sam Smith",
+          "assistId": "espn-223590",
+          "assistName": "Benjamin Whiteman",
           "teamId": "wrexham",
           "ownGoal": false
         },
         {
           "scorerId": "espn-189605",
           "scorerName": "Kieffer Moore",
+          "assistId": "espn-232291",
+          "assistName": "Joe Worrall",
           "teamId": "wrexham",
           "ownGoal": false
         }
@@ -3368,11 +3434,13 @@
     },
     "espn-401880210": {
       "kickoffUtc": "2026-10-17T14:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-326075",
           "scorerName": "Andri Gudjohnsen",
+          "assistId": "espn-355361",
+          "assistName": "Kristi Montgomery",
           "teamId": "blackburn-rovers",
           "ownGoal": false
         },
@@ -3397,6 +3465,8 @@
         {
           "scorerId": "espn-251618",
           "scorerName": "Felix Horn Myhre",
+          "assistId": "espn-272749",
+          "assistName": "Aune Heggebo",
           "teamId": "west-bromwich-albion",
           "ownGoal": false
         }
@@ -3404,11 +3474,13 @@
     },
     "espn-401880212": {
       "kickoffUtc": "2026-10-17T14:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-358577",
           "scorerName": "Divine Mukasa",
+          "assistId": "espn-368333",
+          "assistName": "Mohamadou Kanté",
           "teamId": "west-ham-united",
           "ownGoal": false
         }
@@ -3421,7 +3493,7 @@
     },
     "espn-401880214": {
       "kickoffUtc": "2026-10-17T14:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-97026",
@@ -3433,11 +3505,13 @@
     },
     "espn-401880217": {
       "kickoffUtc": "2026-10-17T14:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-40299",
           "scorerName": "Luke Graham",
+          "assistId": "espn-163274",
+          "assistName": "Ethan Galbraith",
           "teamId": "stoke-city",
           "ownGoal": false
         }
@@ -3445,7 +3519,7 @@
     },
     "espn-401880219": {
       "kickoffUtc": "2026-10-17T14:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-337083",
@@ -3457,23 +3531,29 @@
     },
     "espn-401880220": {
       "kickoffUtc": "2026-10-17T14:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-271879",
           "scorerName": "Liam Millar",
+          "assistId": "espn-286056",
+          "assistName": "Tomoki Iwata",
           "teamId": "birmingham-city",
           "ownGoal": false
         },
         {
           "scorerId": "espn-271879",
           "scorerName": "Liam Millar",
+          "assistId": "espn-286056",
+          "assistName": "Tomoki Iwata",
           "teamId": "birmingham-city",
           "ownGoal": false
         },
         {
           "scorerId": "espn-194403",
           "scorerName": "Demarai Gray",
+          "assistId": "espn-285032",
+          "assistName": "Luis Vázquez",
           "teamId": "birmingham-city",
           "ownGoal": false
         }
@@ -3481,11 +3561,13 @@
     },
     "espn-401880277": {
       "kickoffUtc": "2026-10-20T18:45:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-97867",
           "scorerName": "Jordan James",
+          "assistId": "espn-395625",
+          "assistName": "Fernando López",
           "teamId": "wolverhampton-wanderers",
           "ownGoal": false
         },
@@ -3499,17 +3581,21 @@
     },
     "espn-401880207": {
       "kickoffUtc": "2026-10-23T19:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-293826",
           "scorerName": "Aidan Morris",
+          "assistId": "espn-327170",
+          "assistName": "Amario Cozier-Duberry",
           "teamId": "middlesbrough",
           "ownGoal": false
         },
         {
           "scorerId": "espn-349181",
           "scorerName": "Will Lankshear",
+          "assistId": "espn-314791",
+          "assistName": "Tommy Conway",
           "teamId": "middlesbrough",
           "ownGoal": false
         },
@@ -3522,18 +3608,24 @@
         {
           "scorerId": "espn-255625",
           "scorerName": "Thelonius Bair",
+          "assistId": "espn-248860",
+          "assistName": "Gaizka Larrazabal",
           "teamId": "bolton-wanderers",
           "ownGoal": false
         },
         {
           "scorerId": "espn-327170",
           "scorerName": "Amario Cozier-Duberry",
+          "assistId": "espn-235096",
+          "assistName": "Riley McGree",
           "teamId": "middlesbrough",
           "ownGoal": false
         },
         {
           "scorerId": "espn-349181",
           "scorerName": "Will Lankshear",
+          "assistId": "espn-235096",
+          "assistName": "Riley McGree",
           "teamId": "middlesbrough",
           "ownGoal": false
         }
@@ -3541,7 +3633,7 @@
     },
     "espn-401880200": {
       "kickoffUtc": "2026-10-24T11:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-330607",
@@ -3552,6 +3644,8 @@
         {
           "scorerId": "espn-167114",
           "scorerName": "Patrick Bamford",
+          "assistId": "espn-357477",
+          "assistName": "Romelle Donovan",
           "teamId": "sheffield-united",
           "ownGoal": false
         }
@@ -3559,7 +3653,7 @@
     },
     "espn-401880203": {
       "kickoffUtc": "2026-10-24T11:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-328018",
@@ -3583,23 +3677,29 @@
     },
     "espn-401880205": {
       "kickoffUtc": "2026-10-24T11:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-283196",
           "scorerName": "Charlie Kelman",
+          "assistId": "espn-243354",
+          "assistName": "Joe Rankin-Costello",
           "teamId": "charlton-athletic",
           "ownGoal": false
         },
         {
           "scorerId": "espn-267458",
           "scorerName": "Paris Maghoma",
+          "assistId": "espn-304073",
+          "assistName": "Mathias Kvistgaarden",
           "teamId": "norwich-city",
           "ownGoal": false
         },
         {
           "scorerId": "espn-304073",
           "scorerName": "Mathias Kvistgaarden",
+          "assistId": "espn-328008",
+          "assistName": "Ruairi McConville",
           "teamId": "norwich-city",
           "ownGoal": false
         },
@@ -3613,7 +3713,7 @@
     },
     "espn-401880197": {
       "kickoffUtc": "2026-10-24T14:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-194116",
@@ -3625,7 +3725,7 @@
     },
     "espn-401880198": {
       "kickoffUtc": "2026-10-24T14:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-333631",
@@ -3642,6 +3742,8 @@
         {
           "scorerId": "espn-235129",
           "scorerName": "Kyle Walker-Peters",
+          "assistId": "espn-358577",
+          "assistName": "Divine Mukasa",
           "teamId": "west-ham-united",
           "ownGoal": false
         },
@@ -3654,6 +3756,8 @@
         {
           "scorerId": "espn-230666",
           "scorerName": "Tomás Soucek",
+          "assistId": "espn-252933",
+          "assistName": "Valentín Castellanos",
           "teamId": "west-ham-united",
           "ownGoal": false
         }
@@ -3666,17 +3770,21 @@
     },
     "espn-401880201": {
       "kickoffUtc": "2026-10-24T14:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-378784",
           "scorerName": "Richard Kone",
+          "assistId": "espn-231890",
+          "assistName": "Paul Smyth",
           "teamId": "queens-park-rangers",
           "ownGoal": false
         },
         {
           "scorerId": "espn-378784",
           "scorerName": "Richard Kone",
+          "assistId": "espn-292221",
+          "assistName": "Kwame Poku",
           "teamId": "queens-park-rangers",
           "ownGoal": false
         },
@@ -3689,12 +3797,16 @@
         {
           "scorerId": "espn-259089",
           "scorerName": "Jimmy Dunne",
+          "assistId": "espn-306532",
+          "assistName": "Harvey Vale",
           "teamId": "queens-park-rangers",
           "ownGoal": false
         },
         {
           "scorerId": "espn-259089",
           "scorerName": "Jimmy Dunne",
+          "assistId": "espn-378784",
+          "assistName": "Richard Kone",
           "teamId": "queens-park-rangers",
           "ownGoal": false
         }
@@ -3702,11 +3814,13 @@
     },
     "espn-401880202": {
       "kickoffUtc": "2026-10-24T14:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-10176",
           "scorerName": "Andrew Hughes",
+          "assistId": "espn-286120",
+          "assistName": "Leo Leroy",
           "teamId": "preston-north-end",
           "ownGoal": false
         },
@@ -3720,17 +3834,21 @@
     },
     "espn-401880204": {
       "kickoffUtc": "2026-10-24T14:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-317322",
           "scorerName": "Andreas Hountondji",
+          "assistId": "espn-285790",
+          "assistName": "Lucas Pires",
           "teamId": "burnley",
           "ownGoal": false
         },
         {
           "scorerId": "espn-263120",
           "scorerName": "Ben House",
+          "assistId": "espn-342108",
+          "assistName": "Andrei Coubis",
           "teamId": "lincoln-city",
           "ownGoal": false
         },
@@ -3749,6 +3867,8 @@
         {
           "scorerId": "espn-386347",
           "scorerName": "Mikkel Ladefoged",
+          "assistId": "espn-263120",
+          "assistName": "Ben House",
           "teamId": "lincoln-city",
           "ownGoal": false
         }
@@ -3756,11 +3876,13 @@
     },
     "espn-401880206": {
       "kickoffUtc": "2026-10-24T14:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-320915",
           "scorerName": "Yousef Salech",
+          "assistId": "espn-293212",
+          "assistName": "Ollie Tanner",
           "teamId": "cardiff-city",
           "ownGoal": false
         }
@@ -3768,7 +3890,7 @@
     },
     "espn-401880208": {
       "kickoffUtc": "2026-10-24T14:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-326075",
@@ -3779,6 +3901,8 @@
         {
           "scorerId": "espn-326075",
           "scorerName": "Andri Gudjohnsen",
+          "assistId": "espn-243380",
+          "assistName": "Todd Cantwell",
           "teamId": "blackburn-rovers",
           "ownGoal": false
         }
@@ -3786,7 +3910,7 @@
     },
     "espn-401880190": {
       "kickoffUtc": "2026-10-30T20:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-251701",
@@ -3798,17 +3922,21 @@
     },
     "espn-401880188": {
       "kickoffUtc": "2026-10-31T12:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-246945",
           "scorerName": "Ben Wilmot",
+          "assistId": "espn-303512",
+          "assistName": "Jack McGlynn",
           "teamId": "stoke-city",
           "ownGoal": false
         },
         {
           "scorerId": "espn-303512",
           "scorerName": "Jack McGlynn",
+          "assistId": "espn-163274",
+          "assistName": "Ethan Galbraith",
           "teamId": "stoke-city",
           "ownGoal": false
         }
@@ -3816,17 +3944,21 @@
     },
     "espn-401880191": {
       "kickoffUtc": "2026-10-31T12:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-259143",
           "scorerName": "Myron Boadu",
+          "assistId": "espn-330242",
+          "assistName": "Iker Bravo",
           "teamId": "watford",
           "ownGoal": false
         },
         {
           "scorerId": "espn-259143",
           "scorerName": "Myron Boadu",
+          "assistId": "espn-281721",
+          "assistName": "Matthew Pollock",
           "teamId": "watford",
           "ownGoal": false
         },
@@ -3839,12 +3971,16 @@
         {
           "scorerId": "espn-286947",
           "scorerName": "Anthony Musaba",
+          "assistId": "espn-304073",
+          "assistName": "Mathias Kvistgaarden",
           "teamId": "norwich-city",
           "ownGoal": false
         },
         {
           "scorerId": "espn-267458",
           "scorerName": "Paris Maghoma",
+          "assistId": "espn-304073",
+          "assistName": "Mathias Kvistgaarden",
           "teamId": "norwich-city",
           "ownGoal": false
         }
@@ -3852,7 +3988,7 @@
     },
     "espn-401880194": {
       "kickoffUtc": "2026-10-31T12:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-330460",
@@ -3863,18 +3999,24 @@
         {
           "scorerId": "espn-330460",
           "scorerName": "August Priske",
+          "assistId": "espn-263133",
+          "assistName": "Christoph Klarer",
           "teamId": "birmingham-city",
           "ownGoal": false
         },
         {
           "scorerId": "espn-260816",
           "scorerName": "Tom Bayliss",
+          "assistId": "espn-386347",
+          "assistName": "Mikkel Ladefoged",
           "teamId": "lincoln-city",
           "ownGoal": false
         },
         {
           "scorerId": "espn-251627",
           "scorerName": "Alex Cochrane",
+          "assistId": "espn-134929",
+          "assistName": "Ryan Allsop",
           "teamId": "birmingham-city",
           "ownGoal": false
         }
@@ -3966,7 +4108,7 @@
     },
     "espn-401880189": {
       "kickoffUtc": "2026-10-31T15:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-333631",
@@ -3977,18 +4119,24 @@
         {
           "scorerId": "espn-328052",
           "scorerName": "Cameron Bragg",
+          "assistId": "espn-251399",
+          "assistName": "Ryan Manning",
           "teamId": "southampton",
           "ownGoal": false
         },
         {
           "scorerId": "espn-274893",
           "scorerName": "Keven Schlotterbeck",
+          "assistId": "espn-251399",
+          "assistName": "Ryan Manning",
           "teamId": "southampton",
           "ownGoal": false
         },
         {
           "scorerId": "espn-378784",
           "scorerName": "Richard Kone",
+          "assistId": "espn-288616",
+          "assistName": "Karamoko Dembele",
           "teamId": "queens-park-rangers",
           "ownGoal": false
         },
@@ -4002,29 +4150,37 @@
     },
     "espn-401880192": {
       "kickoffUtc": "2026-10-31T15:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-374682",
           "scorerName": "Kyrell Lisbie",
+          "assistId": "espn-207538",
+          "assistName": "Lyndon Dykes",
           "teamId": "millwall",
           "ownGoal": false
         },
         {
           "scorerId": "espn-374682",
           "scorerName": "Kyrell Lisbie",
+          "assistId": "espn-308572",
+          "assistName": "Caleb Taylor",
           "teamId": "millwall",
           "ownGoal": false
         },
         {
           "scorerId": "espn-281730",
           "scorerName": "Luke Cundle",
+          "assistId": "espn-310173",
+          "assistName": "Camiel Neghli",
           "teamId": "millwall",
           "ownGoal": false
         },
         {
           "scorerId": "espn-190963",
           "scorerName": "Jake Cooper",
+          "assistId": "espn-359214",
+          "assistName": "Mihailo Ivanovic",
           "teamId": "millwall",
           "ownGoal": false
         },
@@ -4038,17 +4194,21 @@
     },
     "espn-401880193": {
       "kickoffUtc": "2026-10-31T15:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-295771",
           "scorerName": "Sebastian Berhalter",
+          "assistId": "espn-327170",
+          "assistName": "Amario Cozier-Duberry",
           "teamId": "middlesbrough",
           "ownGoal": false
         },
         {
           "scorerId": "espn-349181",
           "scorerName": "Will Lankshear",
+          "assistId": "espn-295771",
+          "assistName": "Sebastian Berhalter",
           "teamId": "middlesbrough",
           "ownGoal": false
         },
@@ -4067,35 +4227,45 @@
     },
     "espn-401880196": {
       "kickoffUtc": "2026-10-31T15:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-328040",
           "scorerName": "Dominic Ballard",
+          "assistId": "espn-41011",
+          "assistName": "Jason Knight",
           "teamId": "bristol-city",
           "ownGoal": false
         },
         {
           "scorerId": "espn-187177",
           "scorerName": "Josh Sheehan",
+          "assistId": "espn-272245",
+          "assistName": "Thierry Gale",
           "teamId": "bolton-wanderers",
           "ownGoal": false
         },
         {
           "scorerId": "espn-243385",
           "scorerName": "Sam Dalby",
+          "assistId": "espn-304028",
+          "assistName": "Atsuki Ito",
           "teamId": "bolton-wanderers",
           "ownGoal": false
         },
         {
           "scorerId": "espn-311108",
           "scorerName": "Sam Bell",
+          "assistId": "espn-267325",
+          "assistName": "Cameron Pring",
           "teamId": "bristol-city",
           "ownGoal": false
         },
         {
           "scorerId": "espn-236014",
           "scorerName": "Scott Twine",
+          "assistId": "espn-169337",
+          "assistName": "Jed Wallace",
           "teamId": "bristol-city",
           "ownGoal": false
         }
