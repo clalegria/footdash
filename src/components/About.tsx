@@ -131,8 +131,7 @@ function AboutTextEn({ age }: { age: number }) {
       </Section>
       <Section heading="What it isn’t">
         <p>
-          No live-score polling (scores are checked once, when the page opens), no player, squad or
-          transfer data, no match stats, and no betting. For that, try{" "}
+          No player, squad or transfer data, no match stats, and no betting. For that, try{" "}
           <Out href="https://www.zerozero.pt">Zerozero</Out> or{" "}
           <Out href="https://www.transfermarkt.pt">Transfermarkt</Out>.
         </p>
@@ -157,7 +156,9 @@ function AboutTextEn({ age }: { age: number }) {
         <p>
           See my <Out href={REPOSITORY}>GitHub</Out>. &copy; 2026 Cláudio Alegria, all rights
           reserved. An unofficial fan project, not connected to any league, club, broadcaster or
-          data provider. Match data is from ESPN; highlight videos belong to their YouTube channels.
+          data provider. Match data is from ESPN, with some occasional exceptions coming from
+          TheSportsDB; highlight videos belong to their YouTube channels, and the headlines,
+          podcasts and videos in the news view belong to their publishers.
         </p>
       </Section>
     </>
@@ -191,9 +192,8 @@ function AboutTextPt({ age }: { age: number }) {
       </Section>
       <Section heading="O que não é">
         <p>
-          Não tem resultados em direto, dados de jogadores, plantéis ou transferências, estatísticas
-          de jogo, nem apostas. Para isso, experimente o{" "}
-          <Out href="https://www.zerozero.pt">Zerozero</Out> ou o{" "}
+          Não tem dados de jogadores, plantéis ou transferências, estatísticas de jogo, nem apostas.
+          Para isso, experimente o <Out href="https://www.zerozero.pt">Zerozero</Out> ou o{" "}
           <Out href="https://www.transfermarkt.pt">Transfermarkt</Out>.
         </p>
       </Section>
@@ -218,8 +218,10 @@ function AboutTextPt({ age }: { age: number }) {
         <p>
           Veja o meu <Out href={REPOSITORY}>GitHub</Out>. &copy; 2026 Cláudio Alegria, todos os
           direitos reservados. Um projeto de fã não oficial, sem ligação a qualquer liga, clube,
-          canal de televisão ou fornecedor de dados. Os dados dos jogos são da ESPN; os vídeos dos
-          resumos pertencem aos respetivos canais do YouTube.
+          canal de televisão ou fornecedor de dados. Os dados dos jogos são da ESPN, com algumas
+          exceções pontuais vindas do TheSportsDB; os vídeos dos resumos pertencem aos respetivos
+          canais do YouTube, e as notícias, podcasts e vídeos da vista de notícias pertencem aos
+          respetivos autores.
         </p>
       </Section>
     </>
@@ -295,10 +297,6 @@ const KNOWN_ISSUES: readonly { en: string; pt: string }[] = [
   {
     en: "The cut-off lines in league tables (European places, relegation) might not be fully correct.",
     pt: "As linhas de corte nas classificações (lugares europeus, descida) podem não estar totalmente certas.",
-  },
-  {
-    en: "National-team competitions (World Cup qualifiers, Nations League, tournaments) aren’t shown yet.",
-    pt: "As competições de seleções (qualificação para o Mundial, Liga das Nações, torneios) ainda não aparecem.",
   },
   {
     en: "Some domestic cups aren’t shown yet.",
