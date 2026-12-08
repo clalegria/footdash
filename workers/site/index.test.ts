@@ -44,6 +44,16 @@ describe("site Worker", () => {
     expect(await res.text()).toBe("");
   });
 
+  it("answers 304 for the weak ETag Cloudflare hands out after compressing", async () => {
+    const res = await call("/data/dashboard.json", { headers: { "If-None-Match": 'W/"abc"' } });
+    expect(res.status).toBe(304);
+  });
+
+  it("answers 200 when If-None-Match is an older version", async () => {
+    const res = await call("/data/dashboard.json", { headers: { "If-None-Match": 'W/"old"' } });
+    expect(res.status).toBe(200);
+  });
+
   it("answers 404 for any other /data path", async () => {
     expect((await call("/data/other.json")).status).toBe(404);
     expect((await call("/data/snapshots/x.json")).status).toBe(404);

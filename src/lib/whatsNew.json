@@ -3,6 +3,10 @@
     "date": "2026-12-08",
     "items": [
       {
+        "en": "Fixed the site downloading all its data again on every visit, even when nothing had changed.",
+        "pt": "Corrigido o site, que voltava a descarregar todos os dados em cada visita, mesmo sem nada ter mudado."
+      },
+      {
         "en": "Added a news view: Portuguese and English headlines, podcasts and YouTube videos.",
         "pt": "Adicionada uma vista de notícias: manchetes portuguesas e inglesas, podcasts e vídeos do YouTube."
       },

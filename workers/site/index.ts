@@ -50,8 +50,11 @@ export default {
       ETag: object.httpEtag,
     });
 
-    // The browser already has this version: an empty 304 saves the download.
-    if (request.headers.get("If-None-Match") === object.httpEtag) {
+    // The browser already has this version: an empty 304 saves the download. Cloudflare
+    // marks the ETag weak (W/"abc") when it compresses the file, and the browser sends that
+    // back, so the W/ is dropped before comparing.
+    const sent = request.headers.get("If-None-Match")?.replace(/^W\//, "");
+    if (sent === object.httpEtag) {
       return new Response(null, { status: 304, headers });
     }
 
