@@ -2,81 +2,105 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-08T17:10:17.003Z",
+      "lastSuccessUtc": "2026-12-08T20:18:02.550Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-08T17:10:17.003Z",
+      "lastSuccessUtc": "2026-12-08T20:18:02.550Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-08T17:10:17.003Z",
+      "lastSuccessUtc": "2026-12-08T20:18:02.550Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-08T17:10:17.003Z",
+      "lastSuccessUtc": "2026-12-08T20:18:02.550Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-08T17:10:17.003Z",
+      "lastSuccessUtc": "2026-12-08T20:18:02.550Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-08T17:10:17.003Z",
+      "lastSuccessUtc": "2026-12-08T20:18:02.550Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-08T17:10:17.003Z",
+      "lastSuccessUtc": "2026-12-08T20:18:02.550Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-08T17:10:17.003Z",
+      "lastSuccessUtc": "2026-12-08T20:18:02.550Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-08T17:10:17.003Z",
+      "lastSuccessUtc": "2026-12-08T20:18:02.550Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-08T17:10:17.003Z",
+      "lastSuccessUtc": "2026-12-08T20:18:02.550Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-08T17:10:17.003Z",
+      "lastSuccessUtc": "2026-12-08T20:18:02.550Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-08T17:10:17.003Z",
+      "lastSuccessUtc": "2026-12-08T20:18:02.550Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-08T17:10:17.003Z",
+      "lastSuccessUtc": "2026-12-08T20:18:02.550Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-08T17:10:17.003Z",
+      "lastSuccessUtc": "2026-12-08T20:18:02.550Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-08T17:10:17.003Z",
+      "lastSuccessUtc": "2026-12-08T20:18:02.550Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "HLMqo9ui4cA",
+      "title": "Resumo | Viking 3-2 Feyenoord | Champions League 26/27",
+      "publishedUtc": "2026-12-08T20:10:20Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "Qk-TF8jm7cs",
+      "title": "Resumo | Villarreal 4-2 Sabah | Champions League 26/27",
+      "publishedUtc": "2026-12-08T20:06:30Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "6G3rkB_kUQE",
+      "title": "Fernando Morientes: Anécdotas de Los Galácticos, Mourinho y mucho más | Con Los Tacos x Delante",
+      "publishedUtc": "2026-12-08T19:00:35Z",
+      "channel": "LaLiga"
+    },
+    {
+      "id": "n0RFRfhJKSw",
+      "title": "Sol Campbell Reacts To His BEST Premier League Moments! | Hall of Fame 2026",
+      "publishedUtc": "2026-12-08T17:30:14Z",
+      "channel": "Premier League"
+    },
     {
       "id": "x7qFSBC9ZNY",
       "title": "Başakşehir - Fenerbahçe | 14. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
@@ -5746,24 +5770,6 @@
       "title": "Golo O. Targhalline (a.g.): Feyenoord 0-(1) FC Porto - UEFA Champions League 2026/27 | sport tv",
       "publishedUtc": "2026-11-24T20:19:59Z",
       "channel": "Sport TV"
-    },
-    {
-      "id": "N1OjBK9wPCA",
-      "title": "Resumo | Galatasray 1-0 Aston Villa | Champions League 26/27",
-      "publishedUtc": "2026-11-24T20:15:31Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "13eAcl8LrfU",
-      "title": "Resumo | Bodo/Glimt 1-0 LASK | Champions League 26/27",
-      "publishedUtc": "2026-11-24T20:11:08Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "mvtqyrVa2c0",
-      "title": "TOP GOALS ⚽️ From Serie A Round 12 | 2026/27",
-      "publishedUtc": "2026-11-24T17:30:01Z",
-      "channel": "Serie A"
     }
   ]
 }

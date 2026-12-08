@@ -3039,6 +3039,98 @@
           "ownGoal": true
         }
       ]
+    },
+    "espn-401915290": {
+      "kickoffUtc": "2026-12-08T17:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-280963",
+          "scorerName": "Kristoffer Askildsen",
+          "teamId": "viking-fk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-9167",
+          "scorerName": "Peter Christiansen",
+          "assistId": "espn-186172",
+          "assistName": "Henrik Bjørdal",
+          "teamId": "viking-fk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-337084",
+          "scorerName": "Givairo Read",
+          "assistId": "espn-415969",
+          "assistName": "Jerayno Schaken",
+          "teamId": "feyenoord-rotterdam",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-286826",
+          "scorerName": "Gianni Stensness",
+          "assistId": "espn-164279",
+          "assistName": "Zlatko Tripic",
+          "teamId": "viking-fk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-319296",
+          "scorerName": "Luciano Valente",
+          "teamId": "feyenoord-rotterdam",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401915372": {
+      "kickoffUtc": "2026-12-08T17:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-192133",
+          "scorerName": "Ayoze Pérez",
+          "assistId": "espn-210397",
+          "assistName": "Nicolas Pépé",
+          "teamId": "villarreal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-192133",
+          "scorerName": "Ayoze Pérez",
+          "assistId": "espn-156172",
+          "assistName": "Gerard Moreno",
+          "teamId": "villarreal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-193291",
+          "scorerName": "Veljko Simic",
+          "assistId": "espn-260848",
+          "assistName": "Ivan Lepinjica",
+          "teamId": "sabah-fk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-240479",
+          "scorerName": "Steve Solvet",
+          "teamId": "sabah-fk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-255889",
+          "scorerName": "Pape Gueye",
+          "assistId": "espn-300002",
+          "assistName": "Georges Mikautadze",
+          "teamId": "villarreal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-300002",
+          "scorerName": "Georges Mikautadze",
+          "teamId": "villarreal",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
