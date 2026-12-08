@@ -3131,6 +3131,229 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401915284": {
+      "kickoffUtc": "2026-12-08T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-97111",
+          "scorerName": "Hiroki Ito",
+          "assistId": "espn-359370",
+          "assistName": "Aleksandar Pavlovic",
+          "teamId": "bayern-munich",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-335996",
+          "scorerName": "David Jurásek",
+          "assistId": "espn-410093",
+          "assistName": "Wiktor Nowak",
+          "teamId": "slavia-prague",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3099524",
+          "scorerName": "Oskar Kubiak",
+          "assistId": "espn-335996",
+          "assistName": "David Jurásek",
+          "teamId": "slavia-prague",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-335996",
+          "scorerName": "David Jurásek",
+          "assistId": "espn-249525",
+          "assistName": "Michal Sadílek",
+          "teamId": "slavia-prague",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-402841",
+          "scorerName": "Lennart Karl",
+          "assistId": "espn-359370",
+          "assistName": "Aleksandar Pavlovic",
+          "teamId": "bayern-munich",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3099524",
+          "scorerName": "Oskar Kubiak",
+          "assistId": "espn-335996",
+          "assistName": "David Jurásek",
+          "teamId": "slavia-prague",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-286831",
+          "scorerName": "Michael Olise",
+          "assistId": "espn-190161",
+          "assistName": "Joshua Kimmich",
+          "teamId": "bayern-munich",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-418535",
+          "scorerName": "Mubarak Suleiman",
+          "assistId": "espn-3098601",
+          "assistName": "Emmanuel Dennis Ayaosi",
+          "teamId": "slavia-prague",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401915285": {
+      "kickoffUtc": "2026-12-08T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-354334",
+          "scorerName": "Fermín López",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-253989",
+          "scorerName": "Erling Haaland",
+          "teamId": "manchester-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231050",
+          "scorerName": "Raphinha",
+          "assistId": "espn-227765",
+          "assistName": "Dani Olmo",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401915286": {
+      "kickoffUtc": "2026-12-08T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-174550",
+          "scorerName": "Leon Goretzka",
+          "assistId": "espn-386992",
+          "assistName": "Johan Manzambi",
+          "teamId": "aston-villa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-287005",
+          "scorerName": "Willian Pacho",
+          "assistId": "espn-288897",
+          "assistName": "Vitinha",
+          "teamId": "paris-saint-germain",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401915287": {
+      "kickoffUtc": "2026-12-08T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-309273",
+          "scorerName": "Rasmus Højlund",
+          "assistId": "espn-255344",
+          "assistName": "Noa Lang",
+          "teamId": "napoli",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-335201",
+          "scorerName": "Nicolo Tresoldi",
+          "assistId": "espn-78836",
+          "assistName": "Carlos Forbs",
+          "teamId": "club-brugge",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-134947",
+          "scorerName": "Kevin De Bruyne",
+          "teamId": "napoli",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401915288": {
+      "kickoffUtc": "2026-12-08T20:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401915289": {
+      "kickoffUtc": "2026-12-08T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-221332",
+          "scorerName": "Luka Jovic",
+          "teamId": "aek-athens",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-212973",
+          "scorerName": "Lucas Torreira",
+          "assistId": "espn-355113",
+          "assistName": "Alexey Batrakov",
+          "teamId": "galatasaray",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-322538",
+          "scorerName": "Baris Alper Yilmaz",
+          "assistId": "espn-197105",
+          "assistName": "Davinson Sánchez",
+          "teamId": "galatasaray",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297754",
+          "scorerName": "Zini",
+          "assistId": "espn-302487",
+          "assistName": "Lazaros Rota",
+          "teamId": "aek-athens",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-322538",
+          "scorerName": "Baris Alper Yilmaz",
+          "assistId": "espn-355113",
+          "assistName": "Alexey Batrakov",
+          "teamId": "galatasaray",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297754",
+          "scorerName": "Zini",
+          "teamId": "aek-athens",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401915371": {
+      "kickoffUtc": "2026-12-08T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-231167",
+          "scorerName": "Mason Mount",
+          "assistId": "espn-276327",
+          "assistName": "Joshua Zirkzee",
+          "teamId": "manchester-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-258963",
+          "scorerName": "Ridle Baku",
+          "assistId": "espn-357683",
+          "assistName": "Brajan Gruda",
+          "teamId": "rb-leipzig",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

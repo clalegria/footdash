@@ -6109,6 +6109,228 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401880105": {
+      "kickoffUtc": "2026-12-08T19:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-301285",
+          "scorerName": "George Thomason",
+          "assistId": "espn-234449",
+          "assistName": "George Dobson",
+          "teamId": "wrexham",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-333218",
+          "scorerName": "Jacques Ekomie",
+          "assistId": "espn-229106",
+          "assistName": "Ben Sheaf",
+          "teamId": "wrexham",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401880107": {
+      "kickoffUtc": "2026-12-08T19:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-272749",
+          "scorerName": "Aune Heggebo",
+          "teamId": "west-bromwich-albion",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-378638",
+          "scorerName": "Jack Moylan",
+          "assistId": "espn-320915",
+          "assistName": "Yousef Salech",
+          "teamId": "cardiff-city",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401880108": {
+      "kickoffUtc": "2026-12-08T19:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-248860",
+          "scorerName": "Gaizka Larrazabal",
+          "assistId": "espn-255625",
+          "assistName": "Thelonius Bair",
+          "teamId": "bolton-wanderers",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-190576",
+          "scorerName": "Ryan Hardie",
+          "assistId": "espn-296411",
+          "assistName": "Xavier Simons",
+          "teamId": "bolton-wanderers",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-251936",
+          "scorerName": "Ross Stewart",
+          "teamId": "swansea-city",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401880109": {
+      "kickoffUtc": "2026-12-08T19:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-151714",
+          "scorerName": "Ladislav Krejcí",
+          "assistId": "espn-143637",
+          "assistName": "Kieran Trippier",
+          "teamId": "wolverhampton-wanderers",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401880110": {
+      "kickoffUtc": "2026-12-08T19:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-281730",
+          "scorerName": "Luke Cundle",
+          "assistId": "espn-356208",
+          "assistName": "Romain Esse",
+          "teamId": "millwall",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-314178",
+          "scorerName": "Mathis Servais",
+          "assistId": "espn-205701",
+          "assistName": "Mark Sykes",
+          "teamId": "millwall",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-337083",
+          "scorerName": "Oliver Arblaster",
+          "assistId": "espn-263132",
+          "assistName": "Harrison Burrows",
+          "teamId": "sheffield-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-256912",
+          "scorerName": "Japhet Tanganga",
+          "assistId": "espn-223453",
+          "assistName": "Kalvin Phillips",
+          "teamId": "sheffield-united",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401880111": {
+      "kickoffUtc": "2026-12-08T19:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-246922",
+          "scorerName": "Harry Darling",
+          "assistId": "espn-141870",
+          "assistName": "Kenny McLean",
+          "teamId": "norwich-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-141870",
+          "scorerName": "Kenny McLean",
+          "assistId": "espn-292004",
+          "assistName": "Benjamin Chrisene",
+          "teamId": "norwich-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-283613",
+          "scorerName": "Yuki Ohashi",
+          "teamId": "blackburn-rovers",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-387548",
+          "scorerName": "Moussa Baradji",
+          "teamId": "blackburn-rovers",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401880106": {
+      "kickoffUtc": "2026-12-08T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-349181",
+          "scorerName": "Will Lankshear",
+          "teamId": "middlesbrough",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-306812",
+          "scorerName": "Kyle Joseph",
+          "teamId": "middlesbrough",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401880112": {
+      "kickoffUtc": "2026-12-08T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-330460",
+          "scorerName": "August Priske",
+          "assistId": "espn-251853",
+          "assistName": "Max Bird",
+          "teamId": "birmingham-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-251853",
+          "scorerName": "Max Bird",
+          "assistId": "espn-194118",
+          "assistName": "Patrick Roberts",
+          "teamId": "birmingham-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-330242",
+          "scorerName": "Iker Bravo",
+          "assistId": "espn-296530",
+          "assistName": "Kwadwo Baah",
+          "teamId": "watford",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-268986",
+          "scorerName": "Edo Kayembe",
+          "teamId": "watford",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-271879",
+          "scorerName": "Liam Millar",
+          "teamId": "birmingham-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-345364",
+          "scorerName": "Luca Kjerrumgaard",
+          "teamId": "watford",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
