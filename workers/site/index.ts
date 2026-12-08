@@ -1,5 +1,5 @@
 // The site Worker. Cloudflare runs it first only for /data/* (see run_worker_first in
-// wrangler.jsonc): it serves the live snapshot from the R2 bucket. Every other address
+// wrangler.jsonc): it serves the public data files from the R2 bucket. Every other address
 // goes straight to the built web app (the ASSETS binding).
 
 // Just the pieces of Cloudflare's R2 and assets API this file uses, declared by hand so we
@@ -19,7 +19,8 @@ export interface Env {
   ASSETS: Assets;
 }
 
-const LIVE_KEY = "dashboard.json";
+// The public files: the dashboard snapshot and the feeds view (news, podcasts, videos).
+const PUBLIC_KEYS = ["dashboard.json", "feeds.json"];
 
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
@@ -30,13 +31,14 @@ export default {
       return env.ASSETS.fetch(request);
     }
 
-    // Only the live snapshot is public; rollback copies under snapshots/ are never served.
+    // Only the public files are served; rollback copies under snapshots/ never are.
     const readOnly = request.method === "GET" || request.method === "HEAD";
-    if (!readOnly || url.pathname !== `/data/${LIVE_KEY}`) {
+    const key = url.pathname.slice("/data/".length);
+    if (!readOnly || !PUBLIC_KEYS.includes(key)) {
       return new Response("Not found", { status: 404 });
     }
 
-    const object = await env.DATA.get(LIVE_KEY);
+    const object = await env.DATA.get(key);
     if (!object) {
       return new Response("Not found", { status: 404 });
     }

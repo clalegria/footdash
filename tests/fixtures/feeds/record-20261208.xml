@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom"
+  version="2.0">
+  <channel>
+    <title>Record</title>
+    <link>https://www.record.pt/</link>
+    <description>RSS de Record</description>
+    <language>pt-pt</language>
+    <copyright>MediaLivre/ Jornal Record</copyright>
+    <lastBuildDate>Tue, 08 Dec 2026 01:33:27 Z</lastBuildDate>
+    <atom:id>https://www.record.pt/</atom:id>
+    <atom:link
+      rel="self"
+      type="application/rss+xml"
+      href="https://www.record.pt/rss" />
+    <item>
+      <guid
+        isPermaLink="false">https://www.record.pt/multimedia/videos/detalhe/ultras-de-sporting-e-roma-envolvidos-em-confrontos-em-italia</guid>
+      <author>leitores@record.pt (Record)</author>
+      <category>Vídeos</category>
+      <title>&lt;![CDATA[ Ultras de Sporting e Roma envolvidos em confrontos em Itália ]]&gt;</title>
+      <description>Alguns dos detidos já foram entretanto libertados</description>
+      <pubDate>Tue, 08 Dec 2026 01:10:00 Z</pubDate>
+      <atom:link
+        href="https://www.record.pt/multimedia/videos/detalhe/ultras-de-sporting-e-roma-envolvidos-em-confrontos-em-italia" />
+      <link>https://www.record.pt/multimedia/videos/detalhe/ultras-de-sporting-e-roma-envolvidos-em-confrontos-em-italia</link>
+      <enclosure
+        url="https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-08-01-13-31-2480123.png"
+        length="0"
+        type="image/jpeg"></enclosure>
+    </item>
+<item>
+      <guid
+        isPermaLink="false">https://www.record.pt/modalidades/basquetebol/nba/detalhe/chicago-bulls-brooklyn-nets-em-direto</guid>
+      <author>leitores@record.pt (Record)</author>
+      <category>NBA</category>
+      <title>&lt;![CDATA[ Chicago Bulls-Brooklyn Nets, em direto ]]&gt;</title>
+      <description>Acompanhe mais um jogo da fase regular da NBA através desta plataforma interativa</description>
+      <pubDate>Tue, 08 Dec 2026 00:41:00 Z</pubDate>
+      <atom:link
+        href="https://www.record.pt/modalidades/basquetebol/nba/detalhe/chicago-bulls-brooklyn-nets-em-direto" />
+      <link>https://www.record.pt/modalidades/basquetebol/nba/detalhe/chicago-bulls-brooklyn-nets-em-direto</link>
+    </item>
+<item>
+      <guid
+        isPermaLink="false">https://www.record.pt/futebol/futebol-nacional/liga-betclic/nacional/detalhe/nacional-vai-comemorar-116-anos</guid>
+      <author>leitores@record.pt (Record)</author>
+      <category>Nacional</category>
+      <title>&lt;![CDATA[ Nacional vai comemorar 116 anos ]]&gt;</title>
+      <description>Vasto programa de atividades durante todo o dia de terça-feira</description>
+      <pubDate>Tue, 08 Dec 2026 00:36:00 Z</pubDate>
+      <atom:link
+        href="https://www.record.pt/futebol/futebol-nacional/liga-betclic/nacional/detalhe/nacional-vai-comemorar-116-anos" />
+      <link>https://www.record.pt/futebol/futebol-nacional/liga-betclic/nacional/detalhe/nacional-vai-comemorar-116-anos</link>
+      <enclosure
+        url="https://cdn.record.pt/images/2026-12/img_220x220uu2026-12-07-18-34-00-2480032.jpg"
+        length="0"
+        type="image/jpeg"></enclosure>
+    </item>
+  </channel>
+</rss>

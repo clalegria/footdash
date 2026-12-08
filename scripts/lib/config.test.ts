@@ -5,6 +5,7 @@ import {
   loadBroadcastersAbroad,
   loadBroadcastersPt,
   loadCompetitions,
+  loadFeeds,
   loadHighlightChannels,
   loadHighlightOverrides,
   loadNationalTeams,
@@ -16,6 +17,17 @@ import {
 // These read the real files in config/, so a bad edit there fails `pnpm test`
 // (and CI) before it can break an ingest run.
 describe("config files", () => {
+  it("feeds.yaml is valid, ids are unique and each source has a url or a channel", () => {
+    const { sources } = loadFeeds();
+    const ids = sources.map((s) => s.id);
+    expect(new Set(ids).size).toBe(ids.length);
+    for (const source of sources) {
+      expect(source.url === undefined, source.id).not.toBe(source.channel_id === undefined);
+      expect(source.column === "youtube", source.id).toBe(source.channel_id !== undefined);
+      if (source.spotify_show !== undefined) expect(source.column, source.id).toBe("podcasts");
+    }
+  });
+
   it("competitions.yaml is valid and ids are unique", () => {
     const { competitions } = loadCompetitions();
     const ids = competitions.map((c) => c.id);

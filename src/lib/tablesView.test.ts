@@ -43,6 +43,7 @@ describe("parseView", () => {
     expect(parseView("main")).toBe("main");
     expect(parseView("secondary")).toBe("secondary");
     expect(parseView("national")).toBe("national");
+    expect(parseView("feeds")).toBe("feeds");
   });
 
   it("falls back to main", () => {

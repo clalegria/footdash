@@ -1,7 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { type CSSProperties, useEffect, useState } from "react";
+import { type CSSProperties, Fragment, useEffect, useState } from "react";
 import { buildLookups, Calendar, PhoneCalendar } from "../components/dashboard/Calendar.js";
 import type { ExpandExtra } from "../components/dashboard/ExpandDialog.js";
+import { FeedsMessage, feedCards, useFeeds } from "../components/dashboard/FeedsView.js";
 import { Leaders } from "../components/dashboard/Leaders.js";
 import { LeaguePager } from "../components/dashboard/LeaguePager.js";
 import { LeagueTable } from "../components/dashboard/LeagueTable.js";
@@ -31,6 +32,7 @@ import { loadSnapshot } from "../lib/snapshot.js";
 import { readCompact, saveCompact } from "../lib/tableMode.js";
 import {
   calendarMatches,
+  type DashView,
   LINES_PER_COLUMN,
   LINES_PER_COLUMN_COMPACT,
   lineColumnCount,
@@ -95,7 +97,9 @@ function Dashboard() {
     return () => clearInterval(timer);
   }, []);
   // Which tables the top half shows, and which club competitions the owner moved. Remembered.
-  const [view, setView] = useState<TablesView>(readView);
+  const [view, setView] = useState<DashView>(readView);
+  // The feeds are fetched the first time their view is shown.
+  const feedsState = useFeeds(view === "feeds");
   const [overrides, setOverrides] = useState(readOverrides);
   // The owner's left-to-right order of competitions (ids). Remembered.
   const [order, setOrder] = useState<string[]>(readOrder);
@@ -154,7 +158,7 @@ function Dashboard() {
     saveCompact(next);
   }
 
-  function chooseView(next: TablesView) {
+  function chooseView(next: DashView) {
     setView(next);
     saveView(next);
   }
@@ -277,10 +281,12 @@ function Dashboard() {
   // Config order, with the saved order of the owner applied on top.
   const orderedCompetitions = orderCompetitions(snapshot.competitions, order);
   // The national view ignores the saved order: its groups follow the snapshot's (config) order.
+  // The feeds view shows no competition columns; its split is never drawn.
+  const tablesView: TablesView = view === "feeds" ? "main" : view;
   const split = splitForView(
-    view === "national" ? snapshot.competitions : orderedCompetitions,
+    tablesView === "national" ? snapshot.competitions : orderedCompetitions,
     overrides,
-    view,
+    tablesView,
     topColumns,
   );
   const inMain = mainCount(snapshot.competitions, overrides);
@@ -532,7 +538,7 @@ function Dashboard() {
 
   // The phone's top half: a page per full competition, then the stacked minis, then the lines;
   // in the national view the age-group full cards and lines follow the senior ones.
-  const phonePages = [
+  const competitionPages = [
     ...fullColumns.map((competition) => ({ key: competition.id, node: fullCard(competition) })),
     ...phoneMiniPages.map((stack) => ({
       key: stack.map((c) => c.id).join("+"),
@@ -547,6 +553,13 @@ function Dashboard() {
       ? []
       : [{ key: "age-group-lines", node: lineStack(split.ageGroupLines) }]),
   ];
+
+  const phonePages =
+    view === "feeds"
+      ? feedsState.status === "ready"
+        ? feedCards(feedsState.feeds, now)
+        : []
+      : competitionPages;
 
   const calendarProps = {
     matches: shownMatches,
@@ -596,8 +609,21 @@ function Dashboard() {
       <ViewRail value={view} onChange={chooseView} />
       {isPhone ? (
         <main className="phone-leagues">
-          {phonePages.length === 0 ? <p className="empty-view">{t.nationalSoon}</p> : null}
+          {view === "feeds" ? (
+            <FeedsMessage state={feedsState} />
+          ) : phonePages.length === 0 ? (
+            <p className="empty-view">{t.nationalSoon}</p>
+          ) : null}
           <LeaguePager pages={phonePages} resetKey={view} />
+        </main>
+      ) : view === "feeds" ? (
+        <main className={compact ? "leagues feeds compact" : "leagues feeds"}>
+          <FeedsMessage state={feedsState} />
+          {feedsState.status === "ready"
+            ? feedCards(feedsState.feeds, now).map((page) => (
+                <Fragment key={page.key}>{page.node}</Fragment>
+              ))
+            : null}
         </main>
       ) : (
         <main className={leaguesClass.join(" ")} style={leaguesStyle}>

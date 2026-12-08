@@ -3,7 +3,7 @@
  * hold a literal label: they read `DICTIONARY[lang]`. Dates and times follow the
  * language through src/lib/time.ts.
  */
-import type { MatchStatus, ResultLetter, TvCountry } from "../model.js";
+import type { FeedColumnId, MatchStatus, ResultLetter, TvCountry } from "../model.js";
 
 export type Lang = "pt" | "en";
 
@@ -113,6 +113,13 @@ export type Dictionary = {
   viewSecondary: string;
   viewNational: string;
   nationalSoon: string;
+  /** The feeds view (news, podcasts, videos): rail label, column titles, states. */
+  viewFeeds: string;
+  feedColumnTitle: (column: FeedColumnId) => string;
+  feedsLoading: string;
+  feedsUnavailable: string;
+  feedsEmptyColumn: string;
+  feedsStale: (names: string[]) => string;
   /** A national competition's one-line row: its next match's month, its last winner. */
   nationalNext: (monthYear: string) => string;
   nationalWinner: (teams: string[], year: string) => string;
@@ -372,6 +379,19 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     viewSecondary: "Clubes (secundária)",
     viewNational: "Seleções",
     nationalSoon: "Seleções: em breve",
+    viewFeeds: "Notícias, podcasts e vídeos",
+    feedColumnTitle: (column) =>
+      column === "pt-news"
+        ? "Imprensa portuguesa"
+        : column === "en-news"
+          ? "Imprensa inglesa"
+          : column === "podcasts"
+            ? "Podcasts"
+            : "YouTube",
+    feedsLoading: "A carregar notícias…",
+    feedsUnavailable: "Notícias indisponíveis.",
+    feedsEmptyColumn: "Nada para mostrar.",
+    feedsStale: (names) => `Sem atualização: ${names.join(", ")}`,
     nationalNext: (monthYear) => `Próximo jogo: ${monthYear}`,
     nationalWinner: (teams, year) =>
       `${teams.length > 1 ? "Vencedores" : "Vencedor"}: ${teams.join(", ")} (${year})`,
@@ -782,6 +802,19 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     viewSecondary: "Clubs (secondary)",
     viewNational: "National teams",
     nationalSoon: "National teams: coming soon",
+    viewFeeds: "News, podcasts and videos",
+    feedColumnTitle: (column) =>
+      column === "pt-news"
+        ? "Portuguese press"
+        : column === "en-news"
+          ? "English press"
+          : column === "podcasts"
+            ? "Podcasts"
+            : "YouTube",
+    feedsLoading: "Loading news…",
+    feedsUnavailable: "News not available.",
+    feedsEmptyColumn: "Nothing to show.",
+    feedsStale: (names) => `Not updating: ${names.join(", ")}`,
     nationalNext: (monthYear) => `Next match: ${monthYear}`,
     nationalWinner: (teams, year) =>
       `${teams.length > 1 ? "Winners" : "Winner"}: ${teams.join(", ")} (${year})`,

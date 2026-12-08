@@ -1,7 +1,9 @@
 import { describe, expect, it } from "vitest";
 import {
   calendarDays,
+  formatAge,
   formatDayKey,
+  formatDuration,
   formatKickoffTime,
   formatLongDay,
   formatMatchDay,
@@ -193,5 +195,39 @@ describe("daylight saving boundaries", () => {
   it("repeats the hour when Madeira falls back", () => {
     expect(formatKickoffTime("2026-10-25T00:59:00Z")).toBe("01:59");
     expect(formatKickoffTime("2026-10-25T01:00:00Z")).toBe("01:00");
+  });
+});
+
+describe("formatAge", () => {
+  const now = new Date("2026-12-08T12:00:00Z");
+
+  it("counts minutes under an hour", () => {
+    expect(formatAge("2026-12-08T11:48:00Z", now)).toBe("há 12 min");
+    expect(formatAge("2026-12-08T11:48:00Z", now, "en")).toBe("12 min ago");
+  });
+
+  it("counts hours under a day", () => {
+    expect(formatAge("2026-12-08T09:00:00Z", now)).toBe("há 3 h");
+    expect(formatAge("2026-12-08T09:00:00Z", now, "en")).toBe("3 h ago");
+  });
+
+  it("shows the short date from a day on", () => {
+    expect(formatAge("2026-11-21T14:05:00Z", now)).toBe("Sáb 21 Nov");
+    expect(formatAge("2026-11-21T14:05:00Z", now, "en")).toBe("Sat 21 Nov");
+  });
+
+  it("treats a time ahead of now as just now", () => {
+    expect(formatAge("2026-12-08T12:05:00Z", now, "en")).toBe("0 min ago");
+  });
+});
+
+describe("formatDuration", () => {
+  it("prints minutes and seconds under an hour", () => {
+    expect(formatDuration(724)).toBe("12:04");
+    expect(formatDuration(59)).toBe("0:59");
+  });
+
+  it("adds hours from an hour on", () => {
+    expect(formatDuration(3723)).toBe("1:02:03");
   });
 });

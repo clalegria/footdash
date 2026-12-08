@@ -233,6 +233,51 @@ const highlightOverridesFileSchema = z.object({
   overrides: z.record(z.string(), z.string()),
 });
 
+const feedSourceSchema = z
+  .object({
+    id: z.string().min(1),
+    name: z.string().min(1),
+    column: z.enum(["pt-news", "en-news", "podcasts", "youtube"]),
+    /** RSS or Atom feed; exactly one of url and channel_id. */
+    url: z.url().optional(),
+    /** YouTube channel id (UC...); its long-form uploads feed is read. */
+    channel_id: z
+      .string()
+      .regex(/^UC[\w-]{22}$/)
+      .optional(),
+    /** YouTube only: videos longer than this are dropped (needs YOUTUBE_API_KEY). */
+    max_minutes: z.number().positive().optional(),
+    /** Podcasts only: the show id in open.spotify.com/show/<id>; its items open the Spotify app. */
+    spotify_show: z
+      .string()
+      .regex(/^[A-Za-z0-9]{22}$/)
+      .optional(),
+    /** Case-insensitive substrings: an item whose category, title or link contains one is dropped. */
+    exclude_categories: z.array(z.string()).default([]),
+    exclude_title: z.array(z.string()).default([]),
+    exclude_url: z.array(z.string()).default([]),
+  })
+  .superRefine((source, context) => {
+    if ((source.url === undefined) === (source.channel_id === undefined)) {
+      context.addIssue({ code: "custom", message: "give exactly one of url and channel_id" });
+    }
+    if (source.max_minutes !== undefined && source.channel_id === undefined) {
+      context.addIssue({ code: "custom", message: "max_minutes only works with channel_id" });
+    }
+    if (source.spotify_show !== undefined && source.column !== "podcasts") {
+      context.addIssue({
+        code: "custom",
+        message: "spotify_show only works in the podcasts column",
+      });
+    }
+  });
+
+const feedsFileSchema = z.object({
+  /** Case-insensitive words: a news item (pt-news, en-news) whose title has one is dropped. */
+  not_football: z.array(z.string()).default([]),
+  sources: z.array(feedSourceSchema),
+});
+
 export type CompetitionConfig = z.infer<typeof competitionSchema>;
 export type CompetitionsFile = z.infer<typeof competitionsFileSchema>;
 export type HighlightChannelsFile = z.infer<typeof highlightChannelsFileSchema>;
@@ -244,6 +289,8 @@ export type BroadcastersPtFile = z.infer<typeof broadcastersPtFileSchema>;
 export type BroadcastersAbroadFile = z.infer<typeof broadcastersAbroadFileSchema>;
 export type TvOverridesFile = z.infer<typeof tvOverridesFileSchema>;
 export type HighlightOverridesFile = z.infer<typeof highlightOverridesFileSchema>;
+export type FeedSourceConfig = z.infer<typeof feedSourceSchema>;
+export type FeedsFile = z.infer<typeof feedsFileSchema>;
 
 function loadYaml<T>(fileName: string, schema: z.ZodType<T>): T {
   const text = readFileSync(join(CONFIG_DIR, fileName), "utf8");
@@ -284,4 +331,8 @@ export function loadTvOverrides(): TvOverridesFile {
 
 export function loadHighlightOverrides(): HighlightOverridesFile {
   return loadYaml("highlight-overrides.yaml", highlightOverridesFileSchema);
+}
+
+export function loadFeeds(): FeedsFile {
+  return loadYaml("feeds.yaml", feedsFileSchema);
 }

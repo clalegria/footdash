@@ -1,6 +1,9 @@
 import type { Competition, Match, TablesView } from "../model.js";
 import { isHosted } from "./cups.js";
 
+/** What the top half shows: a tables view, or the feeds (news, podcasts, videos). */
+export type DashView = TablesView | "feeds";
+
 /** The view the owner chose, remembered between visits. */
 const VIEW_KEY = "footdash.tablesView";
 /** Club competitions the owner moved between main and secondary. */
@@ -21,8 +24,8 @@ export const MIN_MAIN = 1;
 const ORDER_KEY = "footdash.competitionOrder";
 
 /** Reads the chosen view; anything unknown gives "main". */
-export function parseView(raw: string | null): TablesView {
-  return raw === "secondary" || raw === "national" ? raw : "main";
+export function parseView(raw: string | null): DashView {
+  return raw === "secondary" || raw === "national" || raw === "feeds" ? raw : "main";
 }
 
 /** Reads the stored overrides; anything that is not an object of "main"/"secondary" gives {}. */
@@ -68,7 +71,7 @@ export function parseLegacyHidden(raw: string | null): ViewOverrides {
 }
 
 /** The view to start with; storage can throw (private mode), so it is wrapped. */
-export function readView(): TablesView {
+export function readView(): DashView {
   if (typeof localStorage === "undefined") {
     return "main";
   }
@@ -80,7 +83,7 @@ export function readView(): TablesView {
 }
 
 /** Remembers the view. Failing to is not worth surfacing. */
-export function saveView(view: TablesView): void {
+export function saveView(view: DashView): void {
   if (typeof localStorage === "undefined") {
     return;
   }

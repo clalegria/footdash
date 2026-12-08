@@ -6,7 +6,7 @@ function makeEnv(hasObject = true): Env {
   return {
     DATA: {
       get: async (key) =>
-        hasObject && key === "dashboard.json"
+        hasObject && (key === "dashboard.json" || key === "feeds.json")
           ? { body: new Response('{"ok":true}').body as ReadableStream, httpEtag: '"abc"' }
           : null,
     },
@@ -24,6 +24,12 @@ describe("site Worker", () => {
     expect(res.headers.get("Content-Type")).toBe("application/json; charset=utf-8");
     expect(res.headers.get("Cache-Control")).toBe("no-cache");
     expect(res.headers.get("ETag")).toBe('"abc"');
+    expect(await res.text()).toBe('{"ok":true}');
+  });
+
+  it("serves the feeds file", async () => {
+    const res = await call("/data/feeds.json");
+    expect(res.status).toBe(200);
     expect(await res.text()).toBe('{"ok":true}');
   });
 

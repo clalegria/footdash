@@ -6,6 +6,7 @@
 # stamps `checkedUtc` with a local re-apply.
 # Once a day, a full ingest. A push to main that touches config/ runs a local re-apply
 # (no ESPN call), so a config change reaches R2 without waiting for the next hour.
+# The feeds view (news, podcasts, YouTube) is read and uploaded after the snapshot, and may fail.
 # Only data/highlights.json and data/goals/ are committed; `data:` commits skip the
 # site build (Build watch paths) and CI.
 # GitHub's `schedule` has not fired for private repos since about 2026-11-10 (community
@@ -101,6 +102,11 @@ jobs:
       # Runs only if every step above succeeded: upload only after a good write.
       - name: Upload the snapshot
         run: pnpm push-data
+
+      # News, podcast and YouTube feeds: a failure here never stops the snapshot or the commit.
+      - name: Refresh and upload the feeds
+        continue-on-error: true
+        run: pnpm feeds && pnpm push-feeds
 
       # A run that only moved timestamps is not worth a commit. data/ is highlights, history and goals.
       - name: Commit the data

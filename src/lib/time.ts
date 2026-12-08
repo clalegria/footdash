@@ -88,6 +88,34 @@ export function formatUpdated(utc: string, lang: TimeLang = "pt"): string {
   );
 }
 
+/**
+ * How long ago something was published: "há 12 min" / "12 min ago" under an hour, "há 3 h"
+ * under a day, else the short date ("Sáb 21 Nov"). A time ahead of `now` counts as 0 min.
+ */
+export function formatAge(utc: string, now: Date, lang: TimeLang = "pt"): string {
+  const minutes = Math.max(0, Math.floor((now.getTime() - new Date(utc).getTime()) / 60000));
+  if (minutes < 60) {
+    return lang === "pt" ? `há ${minutes} min` : `${minutes} min ago`;
+  }
+  if (minutes < 24 * 60) {
+    const hours = Math.floor(minutes / 60);
+    return lang === "pt" ? `há ${hours} h` : `${hours} h ago`;
+  }
+  return formatMatchDay(utc, now, lang);
+}
+
+/** "12:04" under an hour, "1:02:03" from an hour on; a podcast's or video's length. */
+export function formatDuration(totalSeconds: number): string {
+  const seconds = Math.max(0, Math.floor(totalSeconds));
+  const hours = Math.floor(seconds / 3600);
+  const minutes = Math.floor((seconds % 3600) / 60);
+  const rest = String(seconds % 60).padStart(2, "0");
+  if (hours > 0) {
+    return `${hours}:${String(minutes).padStart(2, "0")}:${rest}`;
+  }
+  return `${minutes}:${rest}`;
+}
+
 /** "15:17": 24-hour time in Madeira time, for when the data was last checked. */
 export function formatCheckTime(utc: string): string {
   return format(madeiraWallClock(utc), "HH:mm");

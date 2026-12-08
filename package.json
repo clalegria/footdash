@@ -22,6 +22,8 @@
     "ingest": "tsx scripts/ingest/index.ts",
     "pull-data": "tsx scripts/data/pull.ts",
     "push-data": "tsx scripts/data/push.ts",
+    "feeds": "tsx scripts/feeds/index.ts",
+    "push-feeds": "tsx scripts/data/push-feeds.ts",
     "plan": "tsx scripts/schedule/index.ts",
     "tunnel": "tsx scripts/tunnel/index.ts",
     "tunnel:stop": "tsx scripts/tunnel/index.ts --stop",

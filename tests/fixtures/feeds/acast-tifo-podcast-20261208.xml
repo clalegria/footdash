@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/xsl" href="/global/feed/rss.xslt" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:media="http://search.yahoo.com/mrss/" xmlns:podaccess="https://access.acast.com/schema/1.0/" xmlns:acast="https://schema.acast.com/1.0/">
+   <script src="https://feeds.acast.com/global/feed/xslt-polyfill.min.js" xmlns="http://www.w3.org/1999/xhtml"></script>
+    <channel>
+		<ttl>60</ttl>
+		<generator>acast.com</generator>
+		<title>Tifo Football Podcast</title>
+		<link>https://www.nytimes.com/athletic/podcasts/</link>
+		<atom:link href="https://feeds.acast.com/public/shows/681cccd63e6644d7a3b3065c" rel="self" type="application/rss+xml"/>
+		<language>en</language>
+		<copyright>2020 - The Athletic</copyright>
+		<itunes:keywords>Premier League,Champions League,Football transfers</itunes:keywords>
+		<itunes:author>The Athletic</itunes:author>
+		<itunes:subtitle/>
+		<itunes:summary><![CDATA[In-depth tactical, historical &amp; geopolitical breakdowns of the beautiful game. From Joe Devine and the team behind the Tifo Football YouTube channel.<hr><p style='color:grey; font-size:0.75em;'> Hosted on Acast. See <a style='color:grey;' target='_blank' rel='noopener noreferrer' href='https://acast.com/privacy'>acast.com/privacy</a> for more information.</p>]]></itunes:summary>
+		<description><![CDATA[In-depth tactical, historical &amp; geopolitical breakdowns of the beautiful game. From Joe Devine and the team behind the Tifo Football YouTube channel.<hr><p style='color:grey; font-size:0.75em;'> Hosted on Acast. See <a style='color:grey;' target='_blank' rel='noopener noreferrer' href='https://acast.com/privacy'>acast.com/privacy</a> for more information.</p>]]></description>
+		<itunes:explicit>true</itunes:explicit>
+		<itunes:owner>
+			<itunes:name>The Athletic</itunes:name>
+			<itunes:email>podcasts@theathletic.com</itunes:email>
+		</itunes:owner>
+		<acast:showId>681cccd63e6644d7a3b3065c</acast:showId>
+		<acast:showUrl>tifo-football-podcast</acast:showUrl>
+		<acast:signature key="EXAMPLE" algorithm="aes-256-cbc"><![CDATA[wbG1Z7+6h9QOi+CR1Dv0uQ==]]></acast:signature>
+		<acast:settings><![CDATA[FYjHyZbXWHZ7gmX8Pp1rmU13c0otUap75NIyVufnZVBoBcFwz3Y0zGA/pFjpP70+3oZt3+5O3uX8mfQZWzV35Kby8OfdHfDJlQAYxij1gc0J63rxgoMm4loq58gBzd9i]]></acast:settings>
+        <acast:network id="67f9268d2308a71dab8db95a" slug="the-athletic-network"><![CDATA[The Athletic]]></acast:network>
+		<acast:importedFeed>https://feeds.megaphone.fm/TAMC8417338599</acast:importedFeed>
+		<itunes:type>episodic</itunes:type>
+			<itunes:image href="https://assets.pippa.io/shows/681cccd63e6644d7a3b3065c/1796663916127-71a6296f-3841-41db-895f-1783e7e27e86.jpeg"/>
+			<image>
+				<url>https://assets.pippa.io/shows/681cccd63e6644d7a3b3065c/1796663916127-71a6296f-3841-41db-895f-1783e7e27e86.jpeg</url>
+				<link>https://www.nytimes.com/athletic/podcasts/</link>
+				<title>Tifo Football Podcast</title>
+			</image>
+			<itunes:new-feed-url>https://feeds.acast.com/public/shows/681cccd63e6644d7a3b3065c</itunes:new-feed-url>
+		<item>
+			<title>Were Spurs unlucky in Arsenal draw?</title>
+			<itunes:title>Were Spurs unlucky in Arsenal draw?</itunes:title>
+			<pubDate>Sun, 06 Dec 2026 20:36:31 GMT</pubDate>
+			<itunes:duration>1:01:03</itunes:duration>
+			<enclosure url="https://sphinx.acast.com/p/open/s/681cccd63e6644d7a3b3065c/e/6b15c5bdee20058438419e45/media.mp3" length="29309805" type="audio/mpeg"/>
+			<guid isPermaLink="false">6b15c5bdee20058438419e45</guid>
+			<itunes:explicit>false</itunes:explicit>
+			<link>https://shows.acast.com/tifo-football-podcast/episodes/were-spurs-unlucky-in-arsenal-draw</link>
+			<acast:episodeId>6b15c5bdee20058438419e45</acast:episodeId>
+			<acast:showId>681cccd63e6644d7a3b3065c</acast:showId>
+			<acast:episodeUrl>were-spurs-unlucky-in-arsenal-draw</acast:episodeUrl>
+			<acast:settings><![CDATA[FYjHyZbXWHZ7gmX8Pp1rmRbkUlg2iR8fDtnl1O71B2N8B7jZZH+7YdsHlGFxMJ/JB5ewwSWwnDfITsERRlXnRPdjbJm7d4qQ2rUK1Oh2E65gYDhVAjVZ14DHwOhC8Pz95T1sso8RoAYadPptc7DeOpNi8gwS2wo71sTtcxBSVyhdjghs3EsJLRZ88awnR2vct4hyjlz5EmW83jkIhf940UdvJzA4Qim38ef1JYn9kfbXO2iRCcgfGNdFjKFlrS9vtZFSeVkAgtrroOcz/griSszwEBKvcnO6YR8SeNb2sBuu30D3SYOHMmDp6EKmNVPpI36QwDnA8kLF4CxhiGuVEMUih6cLiLMtLactRUHod30L+aTjuW2Fi7YhnwgyKta2yevdTR8Xn3KLplokgHPYoY5wOSF/iziDfv/CjGkKCEunD/24zVnkj5nHUWdcc8FDe2WfImUa+BrFFq0u6sZoMia6SqIHcbHgey3dZEsdKsM=]]></acast:settings>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:image href="https://assets.pippa.io/shows/681cccd63e6644d7a3b3065c/1796663916127-71a6296f-3841-41db-895f-1783e7e27e86.jpeg"/>
+			<description><![CDATA[<p>A North London derby where Tottenham Hotspur and Arsenal drew 1-1 was discussed in this episode of the Tifo Football podcast.</p><br><p>This episode of the Tifo football podcast is hosted by Jack Collins, features Jon Mackenzie &amp; Kaya Kaynak and is produced by James Shaw &amp; Steve Hankey.</p><br><p>Join the Tifo Discord Server - <u><a href="https://discord.gg/6nMGtSyyNM" rel="noopener noreferrer" target="_blank">https://discord.gg/6nMGtSyyNM</a></u> </p><br><p>00:00 - Intro</p><br><p>02:04 - The North London derby</p><br><p>25:09 - The Rondo</p><br><p>34:36 - Praise for Tottenham Hotspur</p><br><p>49:36 - Concerns for draw heavy Arsenal</p><hr><p style='color:grey; font-size:0.75em;'> Hosted on Acast. See <a style='color:grey;' target='_blank' rel='noopener noreferrer' href='https://acast.com/privacy'>acast.com/privacy</a> for more information.</p>]]></description>
+			<itunes:summary><![CDATA[<p>A North London derby where Tottenham Hotspur and Arsenal drew 1-1 was discussed in this episode of the Tifo Football podcast.</p><br><p>This episode of the Tifo football podcast is hosted by Jack Collins, features Jon Mackenzie &amp; Kaya Kaynak and is produced by James Shaw &amp; Steve Hankey.</p><br><p>Join the Tifo Discord Server - <u><a href="https://discord.gg/6nMGtSyyNM" rel="noopener noreferrer" target="_blank">https://discord.gg/6nMGtSyyNM</a></u> </p><br><p>00:00 - Intro</p><br><p>02:04 - The North London derby</p><br><p>25:09 - The Rondo</p><br><p>34:36 - Praise for Tottenham Hotspur</p><br><p>49:36 - Concerns for draw heavy Arsenal</p><hr><p style='color:grey; font-size:0.75em;'> Hosted on Acast. See <a style='color:grey;' target='_blank' rel='noopener noreferrer' href='https://acast.com/privacy'>acast.com/privacy</a> for more information.</p>]]></itunes:summary>
+		</item>
+<item>
+			<title>Ring for Analysis: A Cold, Windy Night in Stoke: Does Weather Really Impact the Premier League?</title>
+			<itunes:title>Ring for Analysis: A Cold, Windy Night in Stoke: Does Weather Really Impact the Premier League?</itunes:title>
+			<pubDate>Sat, 05 Dec 2026 07:00:00 GMT</pubDate>
+			<itunes:duration>45:44</itunes:duration>
+			<enclosure url="https://sphinx.acast.com/p/open/s/681cccd63e6644d7a3b3065c/e/6b12aeb20586291345e0e619/media.mp3" length="65921010" type="audio/mpeg"/>
+			<guid isPermaLink="false">6b12aeb20586291345e0e619</guid>
+			<itunes:explicit>false</itunes:explicit>
+			<link>https://shows.acast.com/tifo-football-podcast/episodes/ring-for-analysis-a-cold-windy-night-in-stoke-does-weather-r</link>
+			<acast:episodeId>6b12aeb20586291345e0e619</acast:episodeId>
+			<acast:showId>681cccd63e6644d7a3b3065c</acast:showId>
+			<acast:episodeUrl>ring-for-analysis-a-cold-windy-night-in-stoke-does-weather-r</acast:episodeUrl>
+			<acast:settings><![CDATA[FYjHyZbXWHZ7gmX8Pp1rmRbkUlg2iR8fDtnl1O71B2N8B7jZZH+7YdsHlGFxMJ/JB5ewwSWwnDfITsERRlXnRPdjbJm7d4qQ2rUK1Oh2E65gYDhVAjVZ14DHwOhC8Pz9ckrP0uiY+OLQ1IA9a+t15x7Ue4eycwrD2SJX6u5r3+X3Y1hya2TyDUv1AK6z1tmakO6hlbepWt75Mud9R33bDv4oL9mOEOdYoMvs/7yMVoZZnQ209GOCm50q2Am9/fglkqp3dDLohOGOE9A9lNmkgBtXOPlQT/sRZFr3T+FhO6UK5hAvkK1eFgBaUJ+WOz94aYHKG4Z3NJxL0SKlSCMlpWspaNzBLCmVcWBNgHs8lUsGkjvHNyv9C0imvebOzYgkQnmnw91WuFrb4BzIjTUE5P3rEMYetoqZUYHDD21IDlI14wY91ivJyiZ3qOh9aDJPgfCVQhFs99kiojipkwC6Ag==]]></acast:settings>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:image href="https://assets.pippa.io/shows/681cccd63e6644d7a3b3065c/1796663916127-71a6296f-3841-41db-895f-1783e7e27e86.jpeg"/>
+			<description><![CDATA[December seems like the perfect time to dig into the numbers on how much weather conditions really affect your team’s performance. Joe and Jon perform Ring for Analysis on an article by Conor O’Neill, that asks if it really is harder to get three points on a cold night in Stoke. <a href="https://www.nytimes.com/athletic/6220896/2025/03/26/premier-league-weather-analysis-cold-stoke/" rel="noopener noreferrer" target="_blank">https://www.nytimes.com/athletic/6220896/2025/03/26/premier-league-weather-analysis-cold-stoke/</a> <hr><p style='color:grey; font-size:0.75em;'> Hosted on Acast. See <a style='color:grey;' target='_blank' rel='noopener noreferrer' href='https://acast.com/privacy'>acast.com/privacy</a> for more information.</p>]]></description>
+			<itunes:summary><![CDATA[December seems like the perfect time to dig into the numbers on how much weather conditions really affect your team’s performance. Joe and Jon perform Ring for Analysis on an article by Conor O’Neill, that asks if it really is harder to get three points on a cold night in Stoke. <a href="https://www.nytimes.com/athletic/6220896/2025/03/26/premier-league-weather-analysis-cold-stoke/" rel="noopener noreferrer" target="_blank">https://www.nytimes.com/athletic/6220896/2025/03/26/premier-league-weather-analysis-cold-stoke/</a> <hr><p style='color:grey; font-size:0.75em;'> Hosted on Acast. See <a style='color:grey;' target='_blank' rel='noopener noreferrer' href='https://acast.com/privacy'>acast.com/privacy</a> for more information.</p>]]></itunes:summary>
+		</item>
+<item>
+			<title>Man Utd lose again, Wilcox leaves, Chelsea win late</title>
+			<itunes:title>Man Utd lose again, Wilcox leaves, Chelsea win late</itunes:title>
+			<pubDate>Thu, 03 Dec 2026 17:52:47 GMT</pubDate>
+			<itunes:duration>1:09:10</itunes:duration>
+			<enclosure url="https://sphinx.acast.com/p/open/s/681cccd63e6644d7a3b3065c/e/6b11a771b78dda6ec018dadc/media.mp3" length="66407026" type="audio/mpeg"/>
+			<guid isPermaLink="false">6b11a771b78dda6ec018dadc</guid>
+			<itunes:explicit>false</itunes:explicit>
+			<link>https://shows.acast.com/tifo-football-podcast/episodes/man-utd-lose-again-wilcox-leaves-chelsea-win-late</link>
+			<acast:episodeId>6b11a771b78dda6ec018dadc</acast:episodeId>
+			<acast:showId>681cccd63e6644d7a3b3065c</acast:showId>
+			<acast:episodeUrl>man-utd-lose-again-wilcox-leaves-chelsea-win-late</acast:episodeUrl>
+			<acast:settings><![CDATA[FYjHyZbXWHZ7gmX8Pp1rmRbkUlg2iR8fDtnl1O71B2NsMHX9+Ab7j3CFlkomeWC41QjxbCs3ntJJPM9H4xjw0YJUNnyVm4nDM5Jh9l3N5826y94zSIG6/NP9YoWZc1eLAzrOPJPDuQG7cnzKFoXUoNkT3dScyBnhkiV0Dh1XagldnqZgA7+PHNyywXhdu3ok14Ijm0fdfcIgr/5Th9XrPAs59uJ9g7V6s3bW7EeW/zXC6vnPz6JP4MKuHgDRtIGmpMZ0QidBeqkpdfNG3r3F2wNH7YjsP34zA03IM6Vcv02KhKOybOgz3ec+zSOmJpiHq/f1rHO6+NSH4+d7REj8IxH+QmgLOsWPkNTrBB4hUQDp11o2UqtGZP5eJQ60i3UuecwEuS9CSG3ZZpDP+2ZqPmUgQRvcb+1HoE5d6S1suISKG+d/NfQMqs8VQHEKtyBneuv8mkbS3Egfhw/fBH/6Cg==]]></acast:settings>
+			<itunes:episodeType>full</itunes:episodeType>
+			<itunes:image href="https://assets.pippa.io/shows/681cccd63e6644d7a3b3065c/1796319432723-5dfa0598-aaed-42da-8570-282fd9f85faa.jpeg"/>
+			<description><![CDATA[<p>Yet another defeat for Manchester United, praise for Newcastle United’s Harvey Barnes, the departure of their Sporting Director Jason Wilcox, if Mauricio Pochettino can put his stamp on this side in the current circumstances and a late win that averts a crisis erupting at Chelsea were all discussed in this episode of the Tifo Football podcast.</p><br><p>This episode of the Tifo football podcast is hosted by Musa Okwonga, features Kaya Kaynak, Jon Mackenzie &amp; Jack Pitt-Brooke and is produced by Steve Hankey.</p><br><p><a href="https://www.gettyimages.co.uk/search/2/image?artistexact=Eurasia%20Sport%20Images" rel="noopener noreferrer" target="_blank">Eurasia Sport Images</a> / Stringer / Getty Images AsiaPac via Getty Images, </p><br><p><a href="https://www.gettyimages.co.uk/search/2/image?artistexact=Stu%20Forster" rel="noopener noreferrer" target="_blank">Stu Forster</a> / Staff / Getty Images Europe via Getty Images </p><br><p>Join the Tifo Discord Server - <u><a href="https://discord.gg/6nMGtSyyNM" rel="noopener noreferrer" target="_blank">https://discord.gg/6nMGtSyyNM</a></u> </p><br><p>00:00 - An intro to tuck into</p><br><p>01:25 - Manchester United lose again, how to fix their defensive issues?</p><br><p>14:37 - In praise of Harvey Barnes</p><br><p>17:46 - Jason Wilcox leaves role at Man Utd</p><br><p>26:48 - Can Man Utd still ride with the financial big boys?</p><br><p>32:00 - Where does this leave United running up to January?</p><br><p>36:54 - The Rondo</p><br><p>42:30 - Can Pochettino mould this squad in his own image?</p><br><p>52:50 - A break</p><br><p>52:53 - A much needed late win for Chelsea</p><hr><p style='color:grey; font-size:0.75em;'> Hosted on Acast. See <a style='color:grey;' target='_blank' rel='noopener noreferrer' href='https://acast.com/privacy'>acast.com/privacy</a> for more information.</p>]]></description>
+			<itunes:summary><![CDATA[<p>Yet another defeat for Manchester United, praise for Newcastle United’s Harvey Barnes, the departure of their Sporting Director Jason Wilcox, if Mauricio Pochettino can put his stamp on this side in the current circumstances and a late win that averts a crisis erupting at Chelsea were all discussed in this episode of the Tifo Football podcast.</p><br><p>This episode of the Tifo football podcast is hosted by Musa Okwonga, features Kaya Kaynak, Jon Mackenzie &amp; Jack Pitt-Brooke and is produced by Steve Hankey.</p><br><p><a href="https://www.gettyimages.co.uk/search/2/image?artistexact=Eurasia%20Sport%20Images" rel="noopener noreferrer" target="_blank">Eurasia Sport Images</a> / Stringer / Getty Images AsiaPac via Getty Images, </p><br><p><a href="https://www.gettyimages.co.uk/search/2/image?artistexact=Stu%20Forster" rel="noopener noreferrer" target="_blank">Stu Forster</a> / Staff / Getty Images Europe via Getty Images </p><br><p>Join the Tifo Discord Server - <u><a href="https://discord.gg/6nMGtSyyNM" rel="noopener noreferrer" target="_blank">https://discord.gg/6nMGtSyyNM</a></u> </p><br><p>00:00 - An intro to tuck into</p><br><p>01:25 - Manchester United lose again, how to fix their defensive issues?</p><br><p>14:37 - In praise of Harvey Barnes</p><br><p>17:46 - Jason Wilcox leaves role at Man Utd</p><br><p>26:48 - Can Man Utd still ride with the financial big boys?</p><br><p>32:00 - Where does this leave United running up to January?</p><br><p>36:54 - The Rondo</p><br><p>42:30 - Can Pochettino mould this squad in his own image?</p><br><p>52:50 - A break</p><br><p>52:53 - A much needed late win for Chelsea</p><hr><p style='color:grey; font-size:0.75em;'> Hosted on Acast. See <a style='color:grey;' target='_blank' rel='noopener noreferrer' href='https://acast.com/privacy'>acast.com/privacy</a> for more information.</p>]]></itunes:summary>
+		</item>
+		<itunes:category text="Sports">
+			<itunes:category text="Soccer"/>
+		</itunes:category>
+    	<itunes:category text="Sports"/>
+		<itunes:category text="Sports">
+			<itunes:category text="Football"/>
+		</itunes:category>
+    </channel>
+</rss>

@@ -1,0 +1,143 @@
+# Sources of the feeds view: news RSS, podcast RSS and YouTube channels.
+# Newest first, at most 10 a source. A source that fails keeps its last items (stale).
+# column: pt-news, en-news, podcasts or youtube.
+# Each source has exactly one of: url (RSS or Atom) or channel_id (YouTube, UC...).
+# max_minutes (YouTube only): drop longer videos; needs YOUTUBE_API_KEY, else the channel is stale.
+# exclude_categories, exclude_title, exclude_url: drop an item when its category, title or
+# link contains one of these words (any case).
+# spotify_show (podcasts): the show id in open.spotify.com/show/<id>; its items open the Spotify app.
+
+# Other sports: a news item whose title contains one of these words (any case) is dropped,
+# in every news source.
+not_football:
+  - NBA
+  - Knicks
+  - Lakers
+  - basquetebol
+  - andebol
+  - voleibol
+  - hóquei
+  - polo aquático
+  - ténis
+  - Fórmula 1
+  - "F1:"
+  - MotoGP
+  - Superbikes
+  - motociclismo
+  - Miguel Oliveira
+  - ciclismo
+  - atletismo
+  - natação
+  - râguebi
+  - rugby
+  - golfe
+  - boxe
+  - UFC
+  - snooker
+  - padel
+  - judo
+
+sources:
+  # Portuguese news
+  - id: abola
+    name: A Bola
+    column: pt-news
+    url: https://www.abola.pt/rss-articles.xml # verify
+    exclude_title: ["Barba e Cabelo"]
+  - id: record
+    name: Record
+    column: pt-news
+    url: https://www.record.pt/rss # verify
+    exclude_categories: ["NBA"]
+    # Other sports and celebrity news.
+    exclude_url: ["/modalidades/", "/fora-de-campo/", "/motores/"]
+  - id: zerozero
+    name: Zerozero
+    column: pt-news
+    url: https://www.zerozero.pt/rss/noticias.php # verify
+  - id: maisfutebol
+    name: Maisfutebol
+    column: pt-news
+    url: https://maisfutebol.iol.pt/rss.xml # verify
+    # Its pinned promos (WhatsApp, Google) carry a fresh date.
+    # Other sports.
+    exclude_url:
+      ["/maisfutebol/whatsapp/", "/google/google-search/", "/motociclismo/", "/modalidades/"]
+
+  # English news
+  - id: bbc
+    name: BBC Sport
+    column: en-news
+    url: https://feeds.bbci.co.uk/sport/football/rss.xml # verify
+  - id: guardian
+    name: Guardian
+    column: en-news
+    url: https://www.theguardian.com/football/rss # verify
+  - id: sky-sports
+    name: Sky Sports
+    column: en-news
+    url: https://www.skysports.com/rss/11095 # verify
+  - id: independent
+    name: The Independent
+    column: en-news
+    url: https://www.independent.co.uk/sport/football/rss # verify
+  - id: fourfourtwo
+    name: FourFourTwo
+    column: en-news
+    url: https://www.fourfourtwo.com/feeds/all # verify
+  - id: football365
+    name: Football365
+    column: en-news
+    url: https://www.football365.com/feed # verify
+    # Betting previews (out of scope).
+    exclude_title: ["prediction", "betting tips", "odds"]
+
+  # Podcasts
+  - id: tifo-podcast
+    name: Tifo Football Podcast
+    column: podcasts
+    url: https://feeds.acast.com/public/shows/681cccd63e6644d7a3b3065c # verify
+    spotify_show: 06QIGhqK31Qw1UvfHzRIDA # verify
+  - id: totally-football
+    name: The Totally Football Show
+    column: podcasts
+    url: https://feeds.acast.com/public/shows/6818cd43eb146d8e35d312c7 # verify
+    spotify_show: 30pUHuXuSQBSf7EfZQuEvS # verify
+  - id: athletic-tactics
+    name: The Athletic FC Tactics Podcast
+    column: podcasts
+    url: https://feeds.acast.com/public/shows/681ccc7c8b1f3232bc1e797e # verify
+    spotify_show: 1o2ZogNQQmPKCntcdKnXPT # verify
+  - id: on-the-continent
+    name: On The Continent
+    column: podcasts
+    url: https://feeds.acast.com/public/shows/64be9eec0ea5360011fa0255 # verify
+    spotify_show: 2SMJwsAMj3RJ6kUYwiOOwa # verify
+
+  # YouTube
+  - id: football-meta
+    name: Football Meta
+    column: youtube
+    channel_id: UCOdR79CQSet6tQrKVbfIaQg # verify
+  - id: alfie-potts-harmer
+    name: Alfie Potts Harmer
+    column: youtube
+    channel_id: UC2HaP70SXBXtpMjxqV_fFgQ # verify
+  - id: tifo
+    name: Tifo Football
+    column: youtube
+    channel_id: UCGYYNGmyhZ_kwBF_lqqXdAQ # verify
+    # Its long videos repeat the podcast.
+    max_minutes: 20
+  - id: acfc
+    name: Adam Clery
+    column: youtube
+    channel_id: UCRXVJv9f3oob6l3-ktUbXUA # verify
+  - id: athletic-fc
+    name: The Athletic FC
+    column: youtube
+    channel_id: UC6ZMmQaL9wZYo4iLw8n8xiA # verify
+  - id: the-purist
+    name: The Purist
+    column: youtube
+    channel_id: UCm_CgAOLSrRBR51XVHQ-Qqw # verify

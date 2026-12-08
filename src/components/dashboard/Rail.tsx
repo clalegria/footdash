@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import type { InterestFilter } from "../../lib/dashboard.js";
-import type { TablesView } from "../../model.js";
+import type { DashView } from "../../lib/tablesView.js";
 import { useLang } from "../LangProvider.js";
 
 /** A 2x2 grid of squares: every match. */
@@ -113,18 +113,36 @@ function NationalIcon() {
   );
 }
 
+/** A folded newspaper with text lines: news, podcasts and videos. */
+function FeedsIcon() {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.8"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <path d="M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2h-1M8 9h5M8 13h5M8 16h3" />
+    </svg>
+  );
+}
+
 type ViewRailProps = {
-  value: TablesView;
-  onChange: (value: TablesView) => void;
+  value: DashView;
+  onChange: (value: DashView) => void;
 };
 
-/** The top of the left rail: three icon buttons choosing what the tables area shows. */
+/** The top of the left rail: four icon buttons choosing what the tables area shows. */
 export function ViewRail({ value, onChange }: ViewRailProps) {
   const { t } = useLang();
-  const options: Array<{ value: TablesView; label: string; icon: ReactNode }> = [
+  const options: Array<{ value: DashView; label: string; icon: ReactNode }> = [
     { value: "main", label: t.viewMain, icon: <ClubsMainIcon /> },
     { value: "secondary", label: t.viewSecondary, icon: <ClubsSecondaryIcon /> },
     { value: "national", label: t.viewNational, icon: <NationalIcon /> },
+    { value: "feeds", label: t.viewFeeds, icon: <FeedsIcon /> },
   ];
   return (
     <fieldset className="rail rail-top" aria-label={t.viewGroup}>

@@ -330,3 +330,38 @@ export type Snapshot = {
   favourites: string[];
   follow: string[];
 };
+
+/** The four columns of the feeds view, in display order. */
+export type FeedColumnId = "pt-news" | "en-news" | "podcasts" | "youtube";
+
+/** One headline, episode or video: a link out, never read or played inside footdash. */
+export type FeedItem = {
+  title: string;
+  url: string;
+  publishedUtc: string;
+  /** An image the feed gives (article picture, video thumbnail); absent when none. */
+  imageUrl?: string;
+  /** Podcasts and videos, when the feed or the Data API gives it. */
+  durationSeconds?: number;
+};
+
+/** One configured source (an outlet, a podcast, a channel) and its latest items, newest first. */
+export type FeedSource = {
+  /** From config/feeds.yaml, e.g. "record". */
+  id: string;
+  name: string;
+  column: FeedColumnId;
+  /** A podcast's show on Spotify (config `spotify_show`): its items open the Spotify app. */
+  spotifyShowId?: string;
+  items: FeedItem[];
+  /** The last run that read this source successfully. */
+  lastSuccessUtc: string;
+  /** True when the latest run failed and `items` are carried over from lastSuccessUtc. */
+  stale: boolean;
+};
+
+/** public/data/feeds.json: written by `pnpm feeds`, apart from the dashboard snapshot. */
+export type FeedsSnapshot = {
+  generatedUtc: string;
+  sources: FeedSource[];
+};
