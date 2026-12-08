@@ -24,6 +24,7 @@
     "push-data": "tsx scripts/data/push.ts",
     "plan": "tsx scripts/schedule/index.ts",
     "tunnel": "tsx scripts/tunnel/index.ts",
+    "tunnel:stop": "tsx scripts/tunnel/index.ts --stop",
     "screenshots": "playwright install --only-shell chromium && tsx scripts/screenshots/main.ts"
   },
   "dependencies": {

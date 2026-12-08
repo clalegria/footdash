@@ -8,11 +8,17 @@
  * quick tunnel answers such a burst with 429, leaving a blank page. `cloudflared` connects outward to Cloudflare and
  * prints a random `*.trycloudflare.com` address that forwards to it. That link bypasses
  * Cloudflare Access: anyone holding it sees the dashboard until this stops.
+ *
+ * `--stop` (`pnpm tunnel:stop`) stops a running tunnel, and every start stops the previous one
+ * first. Killing the process that launched `pnpm tunnel` is not enough on Windows: the
+ * processes it started keep running, tunnel included. So the running tunnel writes its process
+ * ids to PID_FILE, and a stop kills those.
  */
 
 import { type ChildProcess, spawn, spawnSync } from "node:child_process";
 import { once } from "node:events";
-import { existsSync } from "node:fs";
+import { existsSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 import { build, preview } from "vite";
 
@@ -39,6 +45,42 @@ setInterval(() => {
 
 const TUNNEL_URL = /https:\/\/[a-z0-9]+(?:-[a-z0-9]+)+\.trycloudflare\.com/;
 
+/** The running tunnel's process ids: this script's and cloudflared's. */
+const PID_FILE = join(tmpdir(), "footdash-tunnel.json");
+
+type RunningTunnel = { script: number; cloudflared: number };
+
+function isAlive(pid: number): boolean {
+  try {
+    process.kill(pid, 0);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+/** Stops the tunnel PID_FILE names, if it is still running. True when one was stopped. */
+function stopRunningTunnel(): boolean {
+  if (!existsSync(PID_FILE)) return false;
+  let running: RunningTunnel | undefined;
+  try {
+    running = JSON.parse(readFileSync(PID_FILE, "utf8")) as RunningTunnel;
+  } catch {
+    running = undefined;
+  }
+  rmSync(PID_FILE, { force: true });
+  if (running === undefined) return false;
+  let stopped = false;
+  // cloudflared first: once it is gone the link is dead, whatever happens to the script.
+  for (const pid of [running.cloudflared, running.script]) {
+    if (pid !== process.pid && isAlive(pid)) {
+      process.kill(pid);
+      stopped = true;
+    }
+  }
+  return stopped;
+}
+
 /** Where `cloudflared` lands when it isn't on PATH: the no-admin install, then winget's. */
 const INSTALL_LOCATIONS = [
   join(process.env.LOCALAPPDATA ?? "", "Programs", "cloudflared", "cloudflared.exe"),
@@ -54,6 +96,14 @@ function findCloudflared(): string | undefined {
 }
 
 async function main(): Promise<void> {
+  if (process.argv.includes("--stop")) {
+    console.log(stopRunningTunnel() ? "Tunnel stopped." : "No tunnel was running.");
+    return;
+  }
+  if (stopRunningTunnel()) {
+    console.log("Stopped the tunnel that was already running.");
+  }
+
   const cloudflared = findCloudflared();
   if (cloudflared === undefined) {
     console.error(
@@ -94,6 +144,8 @@ async function main(): Promise<void> {
       },
     );
     watchdog.unref();
+    const running: RunningTunnel = { script: process.pid, cloudflared: tunnel.pid };
+    writeFileSync(PID_FILE, JSON.stringify(running));
   }
 
   let log = "";
@@ -131,6 +183,13 @@ async function main(): Promise<void> {
     process.exitCode = 1;
   }
   await server.close();
+  // Only this tunnel's file: a newer tunnel may have written its own since.
+  try {
+    const running = JSON.parse(readFileSync(PID_FILE, "utf8")) as RunningTunnel;
+    if (running.script === process.pid) rmSync(PID_FILE, { force: true });
+  } catch {
+    // No file, or not ours to read: nothing to clean up.
+  }
 }
 
 await main();
