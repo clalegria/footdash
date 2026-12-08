@@ -501,6 +501,15 @@ button {
   background: var(--color-primary);
   border-color: var(--color-primary);
 }
+/* The goals ball (BallIcon): a real ball's colours in every theme and state, like ⚽. */
+.ball .ball-body {
+  fill: oklch(98.5% 0.003 250);
+  stroke: oklch(22% 0.015 250);
+}
+.ball .ball-patches {
+  fill: oklch(22% 0.015 250);
+  stroke: oklch(22% 0.015 250);
+}
 .lg-btn svg {
   width: 12px;
   height: 12px;

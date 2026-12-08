@@ -3,6 +3,10 @@
     "date": "2026-12-08",
     "items": [
       {
+        "en": "Improved the hide goals button icon again, and changed the website icon to a football too.",
+        "pt": "Melhorado outra vez o ícone do botão de esconder golos, e o ícone do site passou também a ser uma bola de futebol."
+      },
+      {
         "en": "Fixed the site downloading all its data again on every visit, even when nothing had changed.",
         "pt": "Corrigido o site, que voltava a descarregar todos os dados em cada visita, mesmo sem nada ter mudado."
       },

@@ -166,20 +166,21 @@ export function ViewRail({ value, onChange }: ViewRailProps) {
 /**
  * A football, like ⚽: the black patches of a real ball (a truncated icosahedron) seen face on,
  * one in the middle and five cut by the edge. Seams are left out: at 15px they only add clutter.
+ * Always a white ball with black patches, whatever the theme or button state (index.css colours
+ * `.ball`): only the button's own colour shows whether it is on.
  */
 export function BallIcon() {
   return (
     <svg
+      className="ball"
       viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
       strokeWidth="1.6"
       strokeLinejoin="round"
       aria-hidden="true"
     >
-      <circle cx="12" cy="12" r="9.2" />
+      <circle className="ball-body" cx="12" cy="12" r="9.2" />
       <path
-        fill="currentColor"
+        className="ball-patches"
         strokeWidth="0.4"
         d="M15 13l-1.1-3.6h-3.8L9 13l3 2.2ZM15 19.3l-3-1-3 1 1.1 1.6h3.8ZM13.9 4.3l1.8 2.6 3 1v-2l-3-2.2ZM5.3 7.9l3-1 1.8-2.6-1.8-.6-3 2.2ZM19.9 11.4L18 14v3.1l1.9-.6L21 13ZM6 17.1V14l-1.9-2.6L3 13l1.1 3.5Z"
       />
