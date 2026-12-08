@@ -329,14 +329,22 @@ button {
  * 15px a row, 3px for cut-line borders.
  */
 @media (min-width: 1200px) {
-  .leagues.compact {
-    --compact-h: calc(2px + 27px + 14px + 5 * 15px + 3px);
-    height: var(--compact-h);
+  /*
+   * Full tables (desktop): the tables area is one fixed height in every view (clubs,
+   * national, feeds), so switching views never moves the calendar. It is a full league
+   * card's: 2px border, 27px header, the 20-row table box (14px + 20 * 15px + 5px), and the
+   * scorers strip below it (.sc, 67px as drawn). Matches mode is fixed the same way, below.
+   * border-box keeps a sideways scroll bar inside the height in both.
+   */
+  .leagues:not(.compact) {
+    height: calc(2px + 27px + 14px + 20 * 15px + 5px + 67px);
+    box-sizing: border-box;
     grid-template-rows: minmax(0, 1fr);
   }
-  /* The fixed height holds here; the scroll bar sits in the padding below it. */
-  .leagues.compact.scroll {
-    height: calc(var(--compact-h) + 21px);
+  .leagues.compact {
+    height: calc(2px + 27px + 14px + 5 * 15px + 3px);
+    box-sizing: border-box;
+    grid-template-rows: minmax(0, 1fr);
   }
   /*
    * Beside full tables, a column of mini cards never sets the row's height (contain: size):
@@ -2614,16 +2622,17 @@ button {
   font-size: 10px;
   color: var(--color-subtle);
 }
+/*
+ * Between the phone and the desktop the cards have no fixed height: each list is as tall as
+ * its links (up to the max-height), or flex-basis 0 would squeeze it to nothing.
+ */
+@media (min-width: 560px) and (max-width: 1199px) {
+  .feed-list {
+    flex: none;
+  }
+}
+/* The desktop fixes the tables area's height (.leagues), and the lists fill it. */
 @media (min-width: 1200px) {
-  /* Like the tables' height (a 20-row table), and a short one in matches mode. */
-  .leagues.feeds {
-    height: 380px;
-    grid-template-rows: minmax(0, 1fr);
-  }
-  .leagues.feeds.compact {
-    --compact-h: 170px;
-    height: var(--compact-h);
-  }
   .feed-list {
     max-height: none;
   }

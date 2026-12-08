@@ -19,6 +19,9 @@ Update this list whenever a launch trips on something new, and drop a mishap onc
 - **Never kill processes by a command-line pattern**: the pattern also matches the shell
   running the kill, which dies halfway and leaves tunnels up (it happened). Use
   `pnpm tunnel:stop`, or exact process ids.
+- **Chrome says DNS_PROBE_FINISHED_NXDOMAIN while curl gets 200**: Chrome cached the
+  "no such name" from opening the link before Cloudflare published it. Tell the owner to
+  clear `chrome://net-internals/#dns` (and flush sockets) and reload; don't restart it.
 - **The local port isn't printed**: it is one above the last "Port N is in use" line, or 4173
   when there is none.
 - **Stale data shows nothing new**: the page reads `public/data/dashboard.json`. If the change
