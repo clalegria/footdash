@@ -6331,6 +6331,90 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401880102": {
+      "kickoffUtc": "2026-12-09T19:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-399895",
+          "scorerName": "Ryan Kavuma-Mcqueen",
+          "assistId": "espn-272343",
+          "assistName": "Odin Bailey",
+          "teamId": "portsmouth",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401880103": {
+      "kickoffUtc": "2026-12-09T19:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-245522",
+          "scorerName": "Recco Hackett-Fairchild",
+          "teamId": "lincoln-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-312600",
+          "scorerName": "Freddie Draper",
+          "assistId": "espn-324580",
+          "assistName": "Ayodeji Elerewe",
+          "teamId": "lincoln-city",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401880104": {
+      "kickoffUtc": "2026-12-09T19:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-320881",
+          "scorerName": "Oscar Fraulo",
+          "assistId": "espn-243581",
+          "assistName": "Dion Sanderson",
+          "teamId": "derby-county",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-330607",
+          "scorerName": "Bobby Clark",
+          "assistId": "espn-308509",
+          "assistName": "Joe Ward",
+          "teamId": "derby-county",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-223547",
+          "scorerName": "Sammie Szmodics",
+          "assistId": "espn-320881",
+          "assistName": "Oscar Fraulo",
+          "teamId": "derby-county",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401880101": {
+      "kickoffUtc": "2026-12-09T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-296615",
+          "scorerName": "Lewis Dobbin",
+          "teamId": "southampton",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-320757",
+          "scorerName": "Zeki Amdouni",
+          "assistId": "espn-190936",
+          "assistName": "Josh Laurent",
+          "teamId": "burnley",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

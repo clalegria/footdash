@@ -3387,6 +3387,218 @@
       "kickoffUtc": "2026-12-09T17:45:00Z",
       "detail": "full",
       "goals": []
+    },
+    "espn-401915281": {
+      "kickoffUtc": "2026-12-09T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-248676",
+          "scorerName": "Matteo Guendouzi",
+          "teamId": "fenerbahce",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-318956",
+          "scorerName": "Samuel Adeniran",
+          "assistId": "espn-273480",
+          "assistName": "Robert Ljubicic",
+          "teamId": "lask-linz",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-276221",
+          "scorerName": "Mason Greenwood",
+          "assistId": "espn-320982",
+          "assistName": "Archie Brown",
+          "teamId": "fenerbahce",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-37442",
+          "scorerName": "Christoph Lang",
+          "teamId": "lask-linz",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401915365": {
+      "kickoffUtc": "2026-12-09T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-274277",
+          "scorerName": "Ayase Ueda",
+          "assistId": "espn-400352",
+          "assistName": "Soriba Diaoune",
+          "teamId": "lille",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401915366": {
+      "kickoffUtc": "2026-12-09T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-166396",
+          "scorerName": "Alejandro Grimaldo",
+          "teamId": "atletico-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-289120",
+          "scorerName": "Ricardo Pepi",
+          "teamId": "psv-eindhoven",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401915367": {
+      "kickoffUtc": "2026-12-09T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-231388",
+          "scorerName": "Kylian Mbappé",
+          "assistId": "espn-402479",
+          "assistName": "Yan Diomande",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-402479",
+          "scorerName": "Yan Diomande",
+          "assistId": "espn-285150",
+          "assistName": "Eduardo Camavinga",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-203669",
+          "scorerName": "Martin Ødegaard",
+          "assistId": "espn-352758",
+          "assistName": "Myles Lewis-Skelly",
+          "teamId": "arsenal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231388",
+          "scorerName": "Kylian Mbappé",
+          "assistId": "espn-235818",
+          "assistName": "Federico Valverde",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-258906",
+          "scorerName": "Viktor Gyökeres",
+          "assistId": "espn-238262",
+          "assistName": "Declan Rice",
+          "teamId": "arsenal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291281",
+          "scorerName": "Jude Bellingham",
+          "assistId": "espn-356000",
+          "assistName": "Dean Huijsen",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401915368": {
+      "kickoffUtc": "2026-12-09T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-194748",
+          "scorerName": "Federico Dimarco",
+          "assistId": "espn-219713",
+          "assistName": "Lautaro Martínez",
+          "teamId": "internazionale",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-186381",
+          "scorerName": "Serhou Guirassy",
+          "teamId": "borussia-dortmund",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-290639",
+          "scorerName": "Maximilian Beier",
+          "assistId": "espn-291629",
+          "assistName": "Fábio Silva",
+          "teamId": "borussia-dortmund",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401915369": {
+      "kickoffUtc": "2026-12-09T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-303748",
+          "scorerName": "Florian Wirtz",
+          "assistId": "espn-328238",
+          "assistName": "Bradley Barcola",
+          "teamId": "liverpool",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-256909",
+          "scorerName": "Pepê",
+          "teamId": "fc-porto",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-292268",
+          "scorerName": "Borja Sainz",
+          "teamId": "fc-porto",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401915370": {
+      "kickoffUtc": "2026-12-09T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-156898",
+          "scorerName": "Florian Thauvin",
+          "assistId": "espn-215687",
+          "assistName": "Florian Sotoca",
+          "teamId": "lens",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-364180",
+          "scorerName": "Franjo Ivanovic",
+          "assistId": "espn-156898",
+          "assistName": "Florian Thauvin",
+          "teamId": "lens",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-387061",
+          "scorerName": "Andrija Bulatovic",
+          "assistId": "espn-156898",
+          "assistName": "Florian Thauvin",
+          "teamId": "lens",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-156898",
+          "scorerName": "Florian Thauvin",
+          "assistId": "espn-233199",
+          "assistName": "Matthieu Udol",
+          "teamId": "lens",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
