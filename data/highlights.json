@@ -2,81 +2,105 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-09T15:17:44.360Z",
+      "lastSuccessUtc": "2026-12-09T16:17:47.110Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-09T15:17:44.360Z",
+      "lastSuccessUtc": "2026-12-09T16:17:47.110Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-09T15:17:44.360Z",
+      "lastSuccessUtc": "2026-12-09T16:17:47.110Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-09T15:17:44.360Z",
+      "lastSuccessUtc": "2026-12-09T16:17:47.110Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-09T15:17:44.360Z",
+      "lastSuccessUtc": "2026-12-09T16:17:47.110Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-09T15:17:44.360Z",
+      "lastSuccessUtc": "2026-12-09T16:17:47.110Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-09T15:17:44.360Z",
+      "lastSuccessUtc": "2026-12-09T16:17:47.110Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-09T15:17:44.360Z",
+      "lastSuccessUtc": "2026-12-09T16:17:47.110Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-09T15:17:44.360Z",
+      "lastSuccessUtc": "2026-12-09T16:17:47.110Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-09T15:17:44.360Z",
+      "lastSuccessUtc": "2026-12-09T16:17:47.110Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-09T15:17:44.360Z",
+      "lastSuccessUtc": "2026-12-09T16:17:47.110Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-09T15:17:44.360Z",
+      "lastSuccessUtc": "2026-12-09T16:17:47.110Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-09T15:17:44.360Z",
+      "lastSuccessUtc": "2026-12-09T16:17:47.110Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-09T15:17:44.360Z",
+      "lastSuccessUtc": "2026-12-09T16:17:47.110Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-09T15:17:44.360Z",
+      "lastSuccessUtc": "2026-12-09T16:17:47.110Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "CLE2kI6RK9Y",
+      "title": "CRISTIAN CÁSSERES JR : L'HISTOIRE D'UN PÈRE ET DE SON FILS",
+      "publishedUtc": "2026-12-09T16:00:26Z",
+      "channel": "Ligue 1"
+    },
+    {
+      "id": "6JUdksINMSk",
+      "title": "REFCAM Athletic Club vs Real Madrid",
+      "publishedUtc": "2026-12-09T16:00:16Z",
+      "channel": "LaLiga"
+    },
+    {
+      "id": "GOqaBrRbMpA",
+      "title": "Top Defesas da Jornada (Liga 26/27 #13)",
+      "publishedUtc": "2026-12-09T15:29:42Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "QtG-5MNI1Xs",
+      "title": "Todos os Golos da jornada (Liga 26/27 #13)",
+      "publishedUtc": "2026-12-09T15:20:06Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
     {
       "id": "z6GIOJL7Jo8",
       "title": "Beşiktaş - Samsunspor | 14. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
@@ -5710,12 +5734,6 @@
       "title": "¿Cómo juega el nuevo VALENCIA CF de Javier AGUIRRE?",
       "publishedUtc": "2026-11-25T17:00:15Z",
       "channel": "LaLiga"
-    },
-    {
-      "id": "_35mgkCzAXo",
-      "title": "120 ANS DU RC STRASBOURG : UNE JOURNÉE AVEC LES LÉGENDES DU RACING",
-      "publishedUtc": "2026-11-25T16:00:06Z",
-      "channel": "Ligue 1"
     }
   ]
 }
