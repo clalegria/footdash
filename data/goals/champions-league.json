@@ -3354,6 +3354,39 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401915282": {
+      "kickoffUtc": "2026-12-09T17:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-359420",
+          "scorerName": "Alisson Santana",
+          "teamId": "shakhtar-donetsk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-314851",
+          "scorerName": "Marlon Gomes",
+          "assistId": "espn-235680",
+          "assistName": "Yehor Nazaryna",
+          "teamId": "shakhtar-donetsk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-396504",
+          "scorerName": "Luca Meirelles",
+          "assistId": "espn-314851",
+          "assistName": "Marlon Gomes",
+          "teamId": "shakhtar-donetsk",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401915283": {
+      "kickoffUtc": "2026-12-09T17:45:00Z",
+      "detail": "full",
+      "goals": []
     }
   }
 }
