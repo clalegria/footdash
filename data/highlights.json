@@ -2,81 +2,99 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-09T11:17:49.445Z",
+      "lastSuccessUtc": "2026-12-09T12:17:47.874Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-09T11:17:49.445Z",
+      "lastSuccessUtc": "2026-12-09T12:17:47.874Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-09T11:17:49.445Z",
+      "lastSuccessUtc": "2026-12-09T12:17:47.874Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-09T11:17:49.445Z",
+      "lastSuccessUtc": "2026-12-09T12:17:47.874Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-09T11:17:49.445Z",
+      "lastSuccessUtc": "2026-12-09T12:17:47.874Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-09T11:17:49.445Z",
+      "lastSuccessUtc": "2026-12-09T12:17:47.874Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-09T11:17:49.445Z",
+      "lastSuccessUtc": "2026-12-09T12:17:47.874Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-09T11:17:49.445Z",
+      "lastSuccessUtc": "2026-12-09T12:17:47.874Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-09T11:17:49.445Z",
+      "lastSuccessUtc": "2026-12-09T12:17:47.874Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-09T11:17:49.445Z",
+      "lastSuccessUtc": "2026-12-09T12:17:47.874Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-09T11:17:49.445Z",
+      "lastSuccessUtc": "2026-12-09T12:17:47.874Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-09T11:17:49.445Z",
+      "lastSuccessUtc": "2026-12-09T12:17:47.874Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-09T11:17:49.445Z",
+      "lastSuccessUtc": "2026-12-09T12:17:47.874Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-09T11:17:49.445Z",
+      "lastSuccessUtc": "2026-12-09T12:17:47.874Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-09T11:17:49.445Z",
+      "lastSuccessUtc": "2026-12-09T12:17:47.874Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "Q75Ze_am7a8",
+      "title": "MAXI SINTESI FROSINONE-INTER 4-4 | EXTENDED HIGHLIGHTS | SERIE A ENILIVE 2026/27",
+      "publishedUtc": "2026-12-09T12:00:27Z",
+      "channel": "Serie A"
+    },
+    {
+      "id": "1sccKc3msKo",
+      "title": "FROSINONE-INTER 4-4 | EXTENDED HIGHLIGHTS | SERIE A 2026/27",
+      "publishedUtc": "2026-12-09T12:00:18Z",
+      "channel": "Serie A"
+    },
+    {
+      "id": "2rn8jsrr0qI",
+      "title": "Erzurumspor FK - Kocaelispor | 14. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "publishedUtc": "2026-12-09T12:00:10Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
     {
       "id": "NhBerJYqD1c",
       "title": "La MAGIA de ISCO en LALIGA EA SPORTS",
@@ -5686,18 +5704,6 @@
       "title": "Was This The BEST Bundesliga GAME of ALL TIME ⁉️😳 Borussia Dortmund 4-4 FC Schalke 04",
       "publishedUtc": "2026-11-25T13:00:36Z",
       "channel": "Bundesliga"
-    },
-    {
-      "id": "h4j-GovevYU",
-      "title": "Erzurumspor - Göztepe | 12. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
-      "publishedUtc": "2026-11-25T12:00:14Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "vwG4oIQJxcM",
-      "title": "\"How Can I Defend Like This?\" | The Best REFCAM Clips From Round 12 | Serie A 2026/27",
-      "publishedUtc": "2026-11-25T12:00:12Z",
-      "channel": "Serie A"
     }
   ]
 }
