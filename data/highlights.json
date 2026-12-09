@@ -2,81 +2,111 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-09T20:18:00.717Z",
+      "lastSuccessUtc": "2026-12-09T21:17:53.521Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-09T20:18:00.717Z",
+      "lastSuccessUtc": "2026-12-09T21:17:53.521Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-09T20:18:00.717Z",
+      "lastSuccessUtc": "2026-12-09T21:17:53.521Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-09T20:18:00.717Z",
+      "lastSuccessUtc": "2026-12-09T21:17:53.521Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-09T20:18:00.717Z",
+      "lastSuccessUtc": "2026-12-09T21:17:53.521Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-09T20:18:00.717Z",
+      "lastSuccessUtc": "2026-12-09T21:17:53.521Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-09T20:18:00.717Z",
+      "lastSuccessUtc": "2026-12-09T21:17:53.521Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-09T20:18:00.717Z",
+      "lastSuccessUtc": "2026-12-09T21:17:53.521Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-09T20:18:00.717Z",
+      "lastSuccessUtc": "2026-12-09T21:17:53.521Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-09T20:18:00.717Z",
+      "lastSuccessUtc": "2026-12-09T21:17:53.521Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-09T20:18:00.717Z",
+      "lastSuccessUtc": "2026-12-09T21:17:53.521Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-09T20:18:00.717Z",
+      "lastSuccessUtc": "2026-12-09T21:17:53.521Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-09T20:18:00.717Z",
+      "lastSuccessUtc": "2026-12-09T21:17:53.521Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-09T20:18:00.717Z",
+      "lastSuccessUtc": "2026-12-09T21:17:53.521Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-09T20:18:00.717Z",
+      "lastSuccessUtc": "2026-12-09T21:17:53.521Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "xccKroBZt-I",
+      "title": "Golo de Bellingham | Arsenal 2-4 Real Madrid | Champions League 26/27",
+      "publishedUtc": "2026-12-09T20:58:26Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "3rGZt89PRtk",
+      "title": "Golo de Dimarco | Dortmund 0-1 Inter | Champions League 26/27",
+      "publishedUtc": "2026-12-09T20:57:03Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "SqLsWvdJ_RA",
+      "title": "Golo de Grimaldo | PSV 0-1 Atl Madrid | Champions League 26/27",
+      "publishedUtc": "2026-12-09T20:35:28Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "7vKf5Z4TBmU",
+      "title": "Golo de Mbappé | Arsenal 1-3 Real Madrid | Champions League 26/27",
+      "publishedUtc": "2026-12-09T20:31:38Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "oE64BOG91ro",
+      "title": "Golo de Odegaard | Arsenal 1-2 Real Madrid | Champions League 26/27",
+      "publishedUtc": "2026-12-09T20:22:04Z",
+      "channel": "DAZN Portugal"
+    },
     {
       "id": "g9d1T_qaTqA",
       "title": "Golo de Diomande | Arsenal 0-2 Real Madrid | Champions League 26/27",
@@ -5704,18 +5734,6 @@
       "title": "Golo Bruno Fernandes: Sporting 1-(1) Manchester United - UEFA Champions League 2026/27 | sport tv",
       "publishedUtc": "2026-11-25T21:22:27Z",
       "channel": "Sport TV"
-    },
-    {
-      "id": "W3dvtf6xDtg",
-      "title": "Golo L. Suárez: Sporting (1)-0 Manchester United - UEFA Champions League 2026/27 | sport tv",
-      "publishedUtc": "2026-11-25T20:46:53Z",
-      "channel": "Sport TV"
-    },
-    {
-      "id": "kPbvvC12LSI",
-      "title": "Golo de Zabarnyi | PSG 1-1 Roma | Champions League 26/27",
-      "publishedUtc": "2026-11-25T20:40:54Z",
-      "channel": "DAZN Portugal"
     }
   ]
 }

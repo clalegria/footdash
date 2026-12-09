@@ -4267,6 +4267,52 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401882849": {
+      "kickoffUtc": "2026-12-09T19:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-388803",
+          "scorerName": "Beñat Gerenabarrena",
+          "assistId": "espn-291616",
+          "assistName": "Oihan Sancet",
+          "teamId": "athletic-club",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291616",
+          "scorerName": "Oihan Sancet",
+          "assistId": "espn-214412",
+          "assistName": "Iñaki Williams",
+          "teamId": "athletic-club",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-157708",
+          "scorerName": "Iñigo Ruiz de Galarreta",
+          "assistId": "espn-403371",
+          "assistName": "Alejandro Rego",
+          "teamId": "athletic-club",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-159317",
+          "scorerName": "Aymeric Laporte",
+          "assistId": "espn-209579",
+          "assistName": "Álex Berenguer",
+          "teamId": "athletic-club",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-209579",
+          "scorerName": "Álex Berenguer",
+          "assistId": "espn-323971",
+          "assistName": "Nico Serrano",
+          "teamId": "athletic-club",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
