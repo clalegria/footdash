@@ -2688,6 +2688,30 @@
       "kickoffUtc": "2026-12-10T13:00:00Z",
       "detail": "full",
       "goals": []
+    },
+    "espn-401937034": {
+      "kickoffUtc": "2026-12-10T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-422953",
+          "scorerName": "Federico Croci",
+          "teamId": "italy-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422956",
+          "scorerName": "Jacopo Landi",
+          "teamId": "italy-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422956",
+          "scorerName": "Jacopo Landi",
+          "teamId": "italy-u17",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

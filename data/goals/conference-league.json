@@ -1919,6 +1919,34 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401915737": {
+      "kickoffUtc": "2026-12-10T15:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-289724",
+          "scorerName": "Stefan Baiaram",
+          "assistId": "espn-310002",
+          "assistName": "Carlos Mora",
+          "teamId": "universitatea-craiova",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-275362",
+          "scorerName": "Nikola Stevanovic",
+          "assistId": "espn-239724",
+          "assistName": "Alexandru Cicaldau",
+          "teamId": "universitatea-craiova",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-310002",
+          "scorerName": "Carlos Mora",
+          "teamId": "universitatea-craiova",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
