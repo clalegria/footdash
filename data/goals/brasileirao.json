@@ -8669,17 +8669,21 @@
     },
     "espn-401841175": {
       "kickoffUtc": "2026-11-14T23:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-292259",
           "scorerName": "Bruno Duarte",
+          "assistId": "espn-330924",
+          "assistName": "Andrés Gómez",
           "teamId": "vasco-da-gama",
           "ownGoal": false
         },
         {
           "scorerId": "espn-292259",
           "scorerName": "Bruno Duarte",
+          "assistId": "espn-318606",
+          "assistName": "Loide",
           "teamId": "vasco-da-gama",
           "ownGoal": false
         }
@@ -8687,7 +8691,7 @@
     },
     "espn-401841315": {
       "kickoffUtc": "2026-11-18T22:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-182522",
@@ -8699,11 +8703,13 @@
     },
     "espn-401841310": {
       "kickoffUtc": "2026-11-18T23:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-301185",
           "scorerName": "Jajá",
+          "assistId": "espn-198362",
+          "assistName": "Patrick",
           "teamId": "remo",
           "ownGoal": false
         },
@@ -8717,17 +8723,21 @@
     },
     "espn-401841313": {
       "kickoffUtc": "2026-11-18T23:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-340596",
           "scorerName": "Kerwin Vargas",
+          "assistId": "espn-296574",
+          "assistName": "Bruno Zapelli",
           "teamId": "athletico-pr",
           "ownGoal": false
         },
         {
           "scorerId": "espn-208700",
           "scorerName": "Jorge Carrascal",
+          "assistId": "espn-188368",
+          "assistName": "Guillermo Varela",
           "teamId": "flamengo",
           "ownGoal": false
         },
@@ -8741,11 +8751,13 @@
     },
     "espn-401841314": {
       "kickoffUtc": "2026-11-18T23:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-301653",
           "scorerName": "Ramón Sosa",
+          "assistId": "espn-186776",
+          "assistName": "Lucas Evangelista",
           "teamId": "palmeiras",
           "ownGoal": false
         },
@@ -8770,29 +8782,37 @@
     },
     "espn-401841316": {
       "kickoffUtc": "2026-11-19T00:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-347456",
           "scorerName": "Kaio",
+          "assistId": "espn-171652",
+          "assistName": "Vitinho",
           "teamId": "corinthians",
           "ownGoal": false
         },
         {
           "scorerId": "espn-159255",
           "scorerName": "Memphis Depay",
+          "assistId": "espn-347456",
+          "assistName": "Kaio",
           "teamId": "corinthians",
           "ownGoal": false
         },
         {
           "scorerId": "espn-347456",
           "scorerName": "Kaio",
+          "assistId": "espn-159255",
+          "assistName": "Memphis Depay",
           "teamId": "corinthians",
           "ownGoal": false
         },
         {
           "scorerId": "espn-347456",
           "scorerName": "Kaio",
+          "assistId": "espn-171652",
+          "assistName": "Vitinho",
           "teamId": "corinthians",
           "ownGoal": false
         }
@@ -8800,23 +8820,29 @@
     },
     "espn-401841308": {
       "kickoffUtc": "2026-11-19T22:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-201717",
           "scorerName": "Thiago Mendes",
+          "assistId": "espn-275941",
+          "assistName": "Facundo Colidio",
           "teamId": "vasco-da-gama",
           "ownGoal": false
         },
         {
           "scorerId": "espn-222664",
           "scorerName": "Juninho",
+          "assistId": "espn-295006",
+          "assistName": "Bruno Gomes",
           "teamId": "internacional",
           "ownGoal": false
         },
         {
           "scorerId": "espn-275941",
           "scorerName": "Facundo Colidio",
+          "assistId": "espn-330924",
+          "assistName": "Andrés Gómez",
           "teamId": "vasco-da-gama",
           "ownGoal": false
         }
@@ -8824,17 +8850,21 @@
     },
     "espn-401841317": {
       "kickoffUtc": "2026-11-19T22:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-200206",
           "scorerName": "Emanuel Britez",
+          "assistId": "espn-256044",
+          "assistName": "Erick",
           "teamId": "vitoria",
           "ownGoal": false
         },
         {
           "scorerId": "espn-379359",
           "scorerName": "Renê",
+          "assistId": "espn-315766",
+          "assistName": "Matheusinho",
           "teamId": "vitoria",
           "ownGoal": false
         },
@@ -8848,11 +8878,13 @@
     },
     "espn-401841309": {
       "kickoffUtc": "2026-11-20T00:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-336622",
           "scorerName": "Hércules",
+          "assistId": "espn-124068",
+          "assistName": "Hulk",
           "teamId": "fluminense",
           "ownGoal": false
         }
@@ -8860,17 +8892,21 @@
     },
     "espn-401841322": {
       "kickoffUtc": "2026-11-21T19:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-239566",
           "scorerName": "Jhon Arias",
+          "assistId": "espn-315619",
+          "assistName": "Agustín Giay",
           "teamId": "palmeiras",
           "ownGoal": false
         },
         {
           "scorerId": "espn-253937",
           "scorerName": "Samuel Lino",
+          "assistId": "espn-201683",
+          "assistName": "Bruno Henrique",
           "teamId": "flamengo",
           "ownGoal": false
         }
@@ -8878,11 +8914,13 @@
     },
     "espn-401841327": {
       "kickoffUtc": "2026-11-21T20:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-236324",
           "scorerName": "Breno",
+          "assistId": "espn-200826",
+          "assistName": "Tinga",
           "teamId": "coritiba",
           "ownGoal": false
         }
@@ -8890,7 +8928,7 @@
     },
     "espn-401841325": {
       "kickoffUtc": "2026-11-22T00:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-216098",
@@ -8901,12 +8939,16 @@
         {
           "scorerId": "espn-338663",
           "scorerName": "Kauan",
+          "assistId": "espn-287768",
+          "assistName": "Max",
           "teamId": "chapecoense",
           "ownGoal": false
         },
         {
           "scorerId": "espn-304533",
           "scorerName": "Wesley Ribeiro",
+          "assistId": "espn-108103",
+          "assistName": "Lucas Silva",
           "teamId": "cruzeiro",
           "ownGoal": false
         }
@@ -8914,7 +8956,7 @@
     },
     "espn-401841318": {
       "kickoffUtc": "2026-11-22T19:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-197049",
@@ -8931,18 +8973,24 @@
         {
           "scorerId": "espn-359364",
           "scorerName": "David Francisco",
+          "assistId": "espn-254464",
+          "assistName": "Antonio Galeano",
           "teamId": "remo",
           "ownGoal": false
         },
         {
           "scorerId": "espn-380327",
           "scorerName": "Leozinho",
+          "assistId": "espn-361359",
+          "assistName": "João Cruz",
           "teamId": "athletico-pr",
           "ownGoal": false
         },
         {
           "scorerId": "espn-378910",
           "scorerName": "Jorge Rivaldo",
+          "assistId": "espn-361359",
+          "assistName": "João Cruz",
           "teamId": "athletico-pr",
           "ownGoal": false
         },
@@ -8956,7 +9004,7 @@
     },
     "espn-401841324": {
       "kickoffUtc": "2026-11-22T21:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-397260",
@@ -8968,7 +9016,7 @@
     },
     "espn-401841321": {
       "kickoffUtc": "2026-11-22T22:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-199680",
@@ -8980,17 +9028,21 @@
     },
     "espn-401841323": {
       "kickoffUtc": "2026-11-23T22:30:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-379359",
           "scorerName": "Renê",
+          "assistId": "espn-379661",
+          "assistName": "Diego Tarzia",
           "teamId": "vitoria",
           "ownGoal": false
         },
         {
           "scorerId": "espn-379661",
           "scorerName": "Diego Tarzia",
+          "assistId": "espn-379359",
+          "assistName": "Renê",
           "teamId": "vitoria",
           "ownGoal": false
         },
@@ -9009,18 +9061,24 @@
         {
           "scorerId": "espn-270260",
           "scorerName": "Alerrando",
+          "assistId": "espn-287903",
+          "assistName": "Vitinho",
           "teamId": "internacional",
           "ownGoal": false
         },
         {
           "scorerId": "espn-269852",
           "scorerName": "Gabriel Baralhas",
+          "assistId": "espn-227314",
+          "assistName": "Renato Kayzer",
           "teamId": "vitoria",
           "ownGoal": false
         },
         {
           "scorerId": "espn-227314",
           "scorerName": "Renato Kayzer",
+          "assistId": "espn-198392",
+          "assistName": "Marinho",
           "teamId": "vitoria",
           "ownGoal": false
         }
@@ -9028,11 +9086,13 @@
     },
     "espn-401841326": {
       "kickoffUtc": "2026-11-23T23:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-376489",
           "scorerName": "Pedro Lima",
+          "assistId": "espn-190483",
+          "assistName": "Luciano",
           "teamId": "sao-paulo",
           "ownGoal": false
         },
@@ -9046,11 +9106,13 @@
     },
     "espn-401841320": {
       "kickoffUtc": "2026-11-24T00:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-269079",
           "scorerName": "Francis Amuzu",
+          "assistId": "espn-252576",
+          "assistName": "Carlos Vinícius",
           "teamId": "gremio",
           "ownGoal": false
         },
@@ -9064,11 +9126,13 @@
     },
     "espn-401841335": {
       "kickoffUtc": "2026-11-24T21:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-285089",
           "scorerName": "Camilo",
+          "assistId": "espn-140012",
+          "assistName": "Giovanni Augusto",
           "teamId": "chapecoense",
           "ownGoal": false
         },
@@ -9081,6 +9145,8 @@
         {
           "scorerId": "espn-306516",
           "scorerName": "Miguel Carvalho",
+          "assistId": "espn-359385",
+          "assistName": "Rubens Tadeu Hartmann Ricoldi",
           "teamId": "chapecoense",
           "ownGoal": false
         }
@@ -9088,17 +9154,21 @@
     },
     "espn-401841319": {
       "kickoffUtc": "2026-11-25T23:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-347456",
           "scorerName": "Kaio",
+          "assistId": "espn-195756",
+          "assistName": "Fabrizio Angileri",
           "teamId": "corinthians",
           "ownGoal": false
         },
         {
           "scorerId": "espn-252197",
           "scorerName": "Tomás Cuello",
+          "assistId": "espn-336386",
+          "assistName": "Alexsander",
           "teamId": "atletico-mg",
           "ownGoal": false
         }
@@ -9106,7 +9176,7 @@
     },
     "espn-401841329": {
       "kickoffUtc": "2026-11-26T23:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-162558",
@@ -9117,6 +9187,8 @@
         {
           "scorerId": "espn-274517",
           "scorerName": "Gabriel Poveda",
+          "assistId": "espn-186832",
+          "assistName": "Yago Pikachu",
           "teamId": "remo",
           "ownGoal": false
         },
@@ -9129,6 +9201,8 @@
         {
           "scorerId": "espn-162558",
           "scorerName": "Jonathan Calleri",
+          "assistId": "espn-301516",
+          "assistName": "Damián Bobadilla",
           "teamId": "sao-paulo",
           "ownGoal": false
         }
@@ -9136,11 +9210,13 @@
     },
     "espn-401841337": {
       "kickoffUtc": "2026-11-27T23:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-280978",
           "scorerName": "Kaio Jorge",
+          "assistId": "espn-227737",
+          "assistName": "Bruno Rodrigues",
           "teamId": "cruzeiro",
           "ownGoal": false
         }
@@ -9148,11 +9224,13 @@
     },
     "espn-401841336": {
       "kickoffUtc": "2026-11-29T00:00:00Z",
-      "detail": "scorers",
+      "detail": "full",
       "goals": [
         {
           "scorerId": "espn-266664",
           "scorerName": "Rodrigo Nestor",
+          "assistId": "espn-318291",
+          "assistName": "Alejo Veliz",
           "teamId": "bahia",
           "ownGoal": false
         },
