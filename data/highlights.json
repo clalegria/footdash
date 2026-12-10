@@ -2,81 +2,87 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-10T10:17:45.950Z",
+      "lastSuccessUtc": "2026-12-10T11:17:48.727Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-10T10:17:45.950Z",
+      "lastSuccessUtc": "2026-12-10T11:17:48.727Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-10T10:17:45.950Z",
+      "lastSuccessUtc": "2026-12-10T11:17:48.727Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-10T10:17:45.950Z",
+      "lastSuccessUtc": "2026-12-10T11:17:48.727Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-10T10:17:45.950Z",
+      "lastSuccessUtc": "2026-12-10T11:17:48.727Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-10T10:17:45.950Z",
+      "lastSuccessUtc": "2026-12-10T11:17:48.727Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-10T10:17:45.950Z",
+      "lastSuccessUtc": "2026-12-10T11:17:48.727Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-10T10:17:45.950Z",
+      "lastSuccessUtc": "2026-12-10T11:17:48.727Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-10T10:17:45.950Z",
+      "lastSuccessUtc": "2026-12-10T11:17:48.727Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-10T10:17:45.950Z",
+      "lastSuccessUtc": "2026-12-10T11:17:48.727Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-10T10:17:45.950Z",
+      "lastSuccessUtc": "2026-12-10T11:17:48.727Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-10T10:17:45.950Z",
+      "lastSuccessUtc": "2026-12-10T11:17:48.727Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-10T10:17:45.950Z",
+      "lastSuccessUtc": "2026-12-10T11:17:48.727Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-10T10:17:45.950Z",
+      "lastSuccessUtc": "2026-12-10T11:17:48.727Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-10T10:17:45.950Z",
+      "lastSuccessUtc": "2026-12-10T11:17:48.727Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "Y8wRCYq4aXk",
+      "title": "10 MINUTOS de LOCURA del ATLETI 🤯 | LALIGA EA SPORTS",
+      "publishedUtc": "2026-12-10T11:00:03Z",
+      "channel": "LaLiga"
+    },
     {
       "id": "GDBtPlthk7s",
       "title": "TOP GOALS ⚽️ From Serie A Round 14 | 2026/27",
@@ -157,7 +163,7 @@
     },
     {
       "id": "aaXXz-dFn9Y",
-      "title": "Resumo | LASK 2-2 Feyenoord | Champions League 26/27",
+      "title": "Resumo | LASK 2-2 Fenerbahçe | Champions League 26/27",
       "publishedUtc": "2026-12-09T22:15:10Z",
       "channel": "DAZN Portugal"
     },
@@ -5728,18 +5734,6 @@
       "title": "Verstappen-Russell Kapışması, Ferrari’de İç Savaş, McLaren’in Stratejisi | Grid Talk #21",
       "publishedUtc": "2026-11-26T12:07:04Z",
       "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "QBGHJoQCZvQ",
-      "title": "How A Winless Team Won FIVE In A Row!",
-      "publishedUtc": "2026-11-26T11:01:02Z",
-      "channel": "Premier League"
-    },
-    {
-      "id": "JQAppl6vtGE",
-      "title": "Los 18 MINUTOS FINALES del REAL MADRID con UNO MENOS | LALIGA EA SPORTS",
-      "publishedUtc": "2026-11-26T11:00:13Z",
-      "channel": "LaLiga"
     }
   ]
 }
