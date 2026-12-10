@@ -371,6 +371,13 @@ describe("normalizeSeasonEvents: status and score", () => {
     expect(postponed.ok && postponed.data.competition.matches[0]?.score).toBeUndefined();
   });
 
+  it("marks extra time only for AET, not for PEN", () => {
+    const aet = run({ strStatus: "AET" });
+    expect(aet.ok && aet.data.competition.matches[0]?.score?.extraTime).toBe(true);
+    const pen = run({ strStatus: "PEN" });
+    expect(pen.ok && pen.data.competition.matches[0]?.score?.extraTime).toBeUndefined();
+  });
+
   it("fails on a status it does not know, naming it", () => {
     const result = run({ strStatus: "WAT" });
     expect(result.ok).toBe(false);

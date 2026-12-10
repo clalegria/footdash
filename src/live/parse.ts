@@ -9,6 +9,7 @@ import {
   mapStatus,
   parseGoals,
   redCardsFromDetails,
+  wentToExtraTime,
 } from "../../scripts/ingest/providers/espn/normalize.js";
 import { type EspnEvent, scoreboardSchema } from "../../scripts/ingest/providers/espn/schemas.js";
 import type { LiveClock, Score } from "../model.js";
@@ -142,6 +143,9 @@ export function updateFromEntry(entry: ScoreboardEntry, checkedUtc: string): Liv
       const homePens = parseGoals(home.shootoutScore);
       const awayPens = parseGoals(away.shootoutScore);
       if (homePens !== null && awayPens !== null) score.pens = { home: homePens, away: awayPens };
+      if (status === "FINISHED" && wentToExtraTime(name, entry.displayClock)) {
+        score.extraTime = true;
+      }
       update.score = score;
 
       const details = competition.details ?? [];

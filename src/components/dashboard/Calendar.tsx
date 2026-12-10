@@ -171,6 +171,12 @@ export function MatchLine({
     match.score !== undefined && (match.status === "FINISHED" || match.status === "LIVE")
       ? `${match.score.home}–${match.score.away}`
       : undefined;
+  // After the score of a finished match: the shoot-out, else "a.p." / "aet". The tooltip has both.
+  const pens = match.status === "FINISHED" ? match.score?.pens : undefined;
+  const extraTime = match.status === "FINISHED" && match.score?.extraTime === true;
+  const pensText = pens === undefined ? "" : `${pens.home}–${pens.away} ${t.pensShort}`;
+  const scoreSuffix = pensText !== "" ? `(${pensText})` : extraTime ? t.aetShort : "";
+  const scoreNote = [extraTime ? t.aetShort : "", pensText].filter((p) => p !== "").join(", ");
 
   // A postponed or cancelled match keeps its status in that column even on a past day.
   const showLeft = !pastDay || isOff;
@@ -189,7 +195,7 @@ export function MatchLine({
   const title = [
     score === undefined
       ? `${match.home.name} – ${match.away.name}`
-      : `${match.home.name} ${score} ${match.away.name}`,
+      : `${match.home.name} ${score} ${match.away.name}${scoreNote === "" ? "" : ` (${scoreNote})`}`,
     competition === undefined ? undefined : competitionName(competition, lang),
     match.round === undefined ? undefined : (t.phaseName[match.round] ?? match.round),
     match.status === "SCHEDULED" || match.status === "FINISHED"
@@ -258,6 +264,11 @@ export function MatchLine({
             picked={lookups.selectedTeamId === match.home.id}
           />{" "}
           <b className="score">{score}</b>{" "}
+          {scoreSuffix === "" ? null : (
+            <>
+              <span className="score-x">{scoreSuffix}</span>{" "}
+            </>
+          )}
           <ClubName
             name={awayShort}
             team={awayTeam}

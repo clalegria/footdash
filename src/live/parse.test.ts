@@ -62,6 +62,32 @@ describe("parseScoreboard", () => {
   });
 });
 
+describe("updateFromEntry: extra time", () => {
+  const base = entryOf(finished, finished.events[0]?.id ?? "");
+  const finishedWith = (name: string, displayClock: string): ScoreboardEntry => ({
+    ...base,
+    event: {
+      ...base.event,
+      status: { ...base.event.status, type: { name, state: "post", completed: true } },
+    },
+    displayClock,
+  });
+
+  it("marks a finished match that ended after extra time", () => {
+    const update = updateFromEntry(finishedWith("STATUS_FINAL_AET", "120'+2'"), CHECKED);
+    expect(update?.score?.extraTime).toBe(true);
+  });
+
+  it("does not mark a shoot-out straight after 90 minutes, or a plain full time", () => {
+    expect(
+      updateFromEntry(finishedWith("STATUS_FINAL_PEN", "96'"), CHECKED)?.score?.extraTime,
+    ).toBeUndefined();
+    expect(
+      updateFromEntry(finishedWith("STATUS_FULL_TIME", "90'"), CHECKED)?.score?.extraTime,
+    ).toBeUndefined();
+  });
+});
+
 describe("liveClockOf", () => {
   const base = entryOf(halftime, "401885378");
 

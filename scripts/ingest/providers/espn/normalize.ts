@@ -84,6 +84,18 @@ export function mapStatus(name: string, state: string, completed: boolean): Matc
   return null;
 }
 
+/**
+ * Whether a finished match went to extra time. STATUS_FINAL_AET always did; STATUS_FINAL_PEN
+ * (a shoot-out) did only if the clock stopped at 105' or later, since a shoot-out can follow
+ * the 90 minutes directly (clock "96'"). Checked 2026-12-10, see docs/sources.md.
+ */
+export function wentToExtraTime(statusName: string, displayClock: string | undefined): boolean {
+  if (statusName === "STATUS_FINAL_AET") return true;
+  if (statusName !== "STATUS_FINAL_PEN" || displayClock === undefined) return false;
+  const found = /^(\d+)/.exec(displayClock.trim());
+  return found !== null && Number(found[1]) >= 105;
+}
+
 function toTeam(espnTeam: EspnTeam, resolver: TeamResolver): Team {
   const name = espnTeam.displayName;
   const team: Team = {
@@ -297,6 +309,9 @@ function normalizeEvent(
     const homePens = parseGoals(home.shootoutScore);
     const awayPens = parseGoals(away.shootoutScore);
     if (homePens !== null && awayPens !== null) score.pens = { home: homePens, away: awayPens };
+    if (status === "FINISHED" && wentToExtraTime(name, event.status.displayClock)) {
+      score.extraTime = true;
+    }
     match.score = score;
 
     // A finished match's goals from the scoreboard; the summary adds assists later.

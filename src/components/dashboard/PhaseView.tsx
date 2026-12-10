@@ -75,7 +75,9 @@ export function PhaseView({ phase, teams, showClubFlags, selectedTeamId, onSelec
     if (match.score === undefined) {
       return formatKickoffTime(match.kickoffUtc);
     }
-    return `${match.score.home}–${match.score.away}`;
+    // Extra time only: a shoot-out is already in the tie's summary line.
+    const aet = match.score.extraTime === true && match.score.pens === undefined;
+    return `${match.score.home}–${match.score.away}${aet ? ` ${t.aetShort}` : ""}`;
   }
 
   return (

@@ -96,6 +96,7 @@ export type Dictionary = {
   phaseStarts: (day: string) => string;
   aggregate: string;
   pensShort: string;
+  aetShort: string;
   /** A standings group as the provider names it ("Group A"), shown as "Grupo A" in PT. */
   groupLabel: (name: string) => string;
   moreOptions: string;
@@ -366,6 +367,7 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     nextPhase: "Fase seguinte",
     aggregate: "Agregado",
     pensShort: "g.p.",
+    aetShort: "a.p.",
     groupLabel: (name) => name.replace(/^Group\s+/, "Grupo "),
     moreOptions: "Mais opções",
     filterLeague: (name) => `Mostrar só os jogos de ${name}`,
@@ -790,6 +792,7 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     nextPhase: "Next phase",
     aggregate: "Aggregate",
     pensShort: "pens",
+    aetShort: "aet",
     groupLabel: (name) => name,
     moreOptions: "More options",
     filterLeague: (name) => `Show only ${name} matches`,

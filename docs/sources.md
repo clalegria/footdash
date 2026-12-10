@@ -39,6 +39,10 @@ for the Taça da Liga and Supertaça only; API-Football is not used.
   One summary request per finished match, made once and reused from the previous snapshot
   (`goalDetail: "full"`). Both carry ESPN's athlete ids (scoreboard `athletesInvolved[].id`,
   summary `participants[].athlete.id`), kept as `scorerId` / `assistId` (`espn-<id>`).
+- **Extra time and shoot-outs** (`status`, checked 2026-12-10): `STATUS_FINAL_AET` (period 4,
+  clock "120'+2'") is extra time, no shoot-out; `STATUS_FINAL_PEN` is a shoot-out with period 5
+  and clock "120'" after extra time, but "96'" when it followed the 90 minutes directly. So a
+  shoot-out implies extra time only if the clock is 105' or later (`wentToExtraTime`).
 - **`/statistics` lags**: on 2026-12-06 02:40 UTC por.1 still gave Pavlidis 13 after his
   hat-trick made it 16, while our own match goals were right. So the leaderboards are counted
   from the matches, in `data/goals/<competition>.json`: goals from the scoreboard for the whole

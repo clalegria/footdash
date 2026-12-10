@@ -215,6 +215,10 @@ export function normalizeSeasonEvents(
         return { ok: false, error: `event ${event.idEvent}: ${status} match without a score` };
       }
       score = { home: homeGoals, away: awayGoals };
+      // "AET" is the only status that says extra time was played ("PEN" / "AP" do not).
+      if (status === "FINISHED" && event.strStatus?.trim().toUpperCase() === "AET") {
+        score.extraTime = true;
+      }
     }
     built.push({ match, score, roundIndex });
   }

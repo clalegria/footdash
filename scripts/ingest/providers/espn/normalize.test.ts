@@ -20,6 +20,7 @@ import {
   seasonLabel,
   shortGroupName,
   toUtcIso,
+  wentToExtraTime,
 } from "./normalize.js";
 import type { EspnDetail } from "./schemas.js";
 
@@ -75,6 +76,59 @@ describe("mapStatus", () => {
   });
   it("is null for a state it does not know", () => {
     expect(mapStatus("STATUS_WEIRD", "limbo", false)).toBeNull();
+  });
+});
+
+describe("wentToExtraTime", () => {
+  it("is true for a match that ended after extra time", () => {
+    expect(wentToExtraTime("STATUS_FINAL_AET", "120'+2'")).toBe(true);
+  });
+
+  it("is true for a shoot-out that followed extra time", () => {
+    expect(wentToExtraTime("STATUS_FINAL_PEN", "120'")).toBe(true);
+  });
+
+  it("is false for a shoot-out straight after 90 minutes, or with no clock", () => {
+    expect(wentToExtraTime("STATUS_FINAL_PEN", "96'")).toBe(false);
+    expect(wentToExtraTime("STATUS_FINAL_PEN", undefined)).toBe(false);
+  });
+
+  it("is false for a normal full time", () => {
+    expect(wentToExtraTime("STATUS_FULL_TIME", "90'+4'")).toBe(false);
+  });
+});
+
+describe("extra time on a normalized match", () => {
+  /** The first event of the Primeira Liga fixture, finished, with the given status shape. */
+  function firstMatch(statusName: string, displayClock: string | undefined): Match {
+    const json = structuredClone(loadEspnFixture("por1-scoreboard-202611")) as {
+      events: {
+        status: Record<string, unknown> & {
+          type: { name: string; state: string; completed: boolean };
+        };
+      }[];
+    };
+    const status = json.events[0]?.status;
+    if (status === undefined) throw new Error("fixture has no event");
+    status.type.name = statusName;
+    status.type.state = "post";
+    status.type.completed = true;
+    if (displayClock !== undefined) status.displayClock = displayClock;
+    const result = normalizeScoreboard(json, "liga-portugal", newResolver());
+    if (!result.ok) throw new Error(result.error);
+    const match = result.data.matches[0];
+    if (match === undefined) throw new Error("no match");
+    return match;
+  }
+
+  it("sets extraTime on a finished match that ended after extra time", () => {
+    const match = firstMatch("STATUS_FINAL_AET", "120'+2'");
+    expect(match.status).toBe("FINISHED");
+    expect(match.score?.extraTime).toBe(true);
+  });
+
+  it("leaves it out for a plain full time", () => {
+    expect(firstMatch("STATUS_FULL_TIME", "90'").score?.extraTime).toBeUndefined();
   });
 });
 

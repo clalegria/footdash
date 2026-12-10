@@ -1173,6 +1173,13 @@ button {
   font-variant-numeric: tabular-nums;
   font-weight: 700;
 }
+/* After the score: "(4–2 g.p.)" or "a.p."; smaller and muted. The name cell ellipsises if tight. */
+.m .score-x {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  font-weight: 400;
+  color: var(--color-subtle);
+}
 /* A day before today: no kick-off column. */
 .m.notime {
   grid-template-columns: 18px minmax(0, 1fr) fit-content(30px);

@@ -66,6 +66,10 @@ const eventSchema = z.object({
   season: z.object({ slug: z.string().optional() }).optional(),
   status: z.object({
     type: z.object({ name: z.string(), state: z.string(), completed: z.boolean() }),
+    /** Absent in trimmed fixtures. */
+    period: z.number().optional(),
+    /** "120'+2'", "96'": the minute the match ended on. */
+    displayClock: z.string().optional(),
   }),
   competitions: z
     .array(

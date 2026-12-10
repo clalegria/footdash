@@ -165,6 +165,8 @@ export type Score = {
   home: number;
   away: number;
   pens?: { home: number; away: number };
+  /** True when the match went to extra time (the score is after 120 minutes); absent otherwise. */
+  extraTime?: true;
 };
 
 export type Match = {
