@@ -680,6 +680,19 @@ function Dashboard() {
           <span aria-hidden="true">{" ✕"}</span>
         </button>
       )}
+      {/* The interest filter's chip; a team or competition chip overrides it, so only one shows. */}
+      {interestOverridden || interestFilter === "all" ? null : (
+        <button
+          type="button"
+          className="team-chip"
+          aria-label={t.clearInterestFilter}
+          title={t.clearInterestFilter}
+          onClick={() => chooseInterest("all")}
+        >
+          {interestFilter === "main" ? t.interestChipMain : t.interestChipMainSecondary}
+          <span aria-hidden="true">{" ✕"}</span>
+        </button>
+      )}
       <InterestRail
         value={interestFilter}
         overridden={interestOverridden}

@@ -136,6 +136,10 @@ export type Dictionary = {
   interestMainSecondary: string;
   /** Added to the interest buttons tooltip while a competition or team filter overrides them. */
   interestOverridden: string;
+  /** The chip naming the interest filter while it hides matches. */
+  interestChipMain: string;
+  interestChipMainSecondary: string;
+  clearInterestFilter: string;
   /** Rail toggle: open the goals of every finished match, and its pressed state. */
   goalsShowAll: string;
   goalsHideAll: string;
@@ -405,6 +409,9 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     interestMain: "Principais",
     interestMainSecondary: "Principais + secundárias",
     interestOverridden: "em pausa: filtro de competição ou equipa ativo",
+    interestChipMain: "Jogos principais",
+    interestChipMainSecondary: "Jogos principais e secundários",
+    clearInterestFilter: "Mostrar todos os jogos",
     goalsShowAll: "Mostrar golos de todos os jogos",
     goalsHideAll: "Esconder golos",
     ownGoalTag: "(a.g.)",
@@ -829,6 +836,9 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     interestMain: "Main",
     interestMainSecondary: "Main + secondary",
     interestOverridden: "paused: a competition or team filter is on",
+    interestChipMain: "Main matches",
+    interestChipMainSecondary: "Main and secondary matches",
+    clearInterestFilter: "Show all matches",
     goalsShowAll: "Show goals for all matches",
     goalsHideAll: "Hide goals",
     ownGoalTag: "(o.g.)",

@@ -7,6 +7,10 @@
         "pt": "Adicionados os resultados das grandes penalidades e o prolongamento aos jogos terminados no calendário."
       },
       {
+        "en": "Added a label on the right of the calendar showing when it is filtered to main or to main and secondary matches.",
+        "pt": "Adicionada uma etiqueta à direita do calendário que mostra quando está filtrado por jogos principais ou por jogos principais e secundários."
+      },
+      {
         "en": "Fixed the method for deciding the arrows next to team names in league tables, to prevent teams showing arrows incorrectly when they've not moved up or down the table - now it stores league tables from past days instead of trying to subtract the league results from the last 3 days. League tables may still show this information incorrectly during live matches.",
         "pt": "Corrigido o método que decide as setas junto aos nomes das equipas nas classificações, para evitar que apareçam setas em equipas que não subiram nem desceram na tabela - agora guarda as classificações dos dias anteriores em vez de tentar subtrair os resultados dos últimos 3 dias. Durante os jogos ao vivo, as classificações ainda podem mostrar esta informação incorretamente."
       }
