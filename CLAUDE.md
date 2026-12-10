@@ -17,7 +17,7 @@ competitions, at `footdash.clalegria.dev`. One user: Cláudio (`clalegria`).
 
 ## Commands
 ```
-pnpm pull-data     # the live snapshot into public/data/dashboard.json (gitignored)
+pnpm pull-data     # the live snapshot into public/data/dashboard.json, the table history into state/ (both gitignored)
 pnpm dev           # Vite dev server on whatever is in public/data
 pnpm probe         # provider coverage check → docs/probe/latest.md
 pnpm tunnel        # a production build on a public trycloudflare.com address (needs cloudflared; restart after a change; pnpm tunnel:stop)

@@ -70,12 +70,21 @@ import { fetchTheSportsDbCompetition } from "./providers/thesportsdb/index.js";
 import { fetchChannelFeeds } from "./providers/youtube/index.js";
 import { parseSnapshot } from "./snapshotSchema.js";
 import { stampSnapshot } from "./stamp.js";
+import {
+  emptyHistory,
+  parseStandingsHistory,
+  recordStandings,
+  type StandingsHistory,
+  withHistoryPositions,
+} from "./standingsHistory.js";
 import { createTeamResolver, type TeamResolver, uniqueTeams } from "./teamIdentity.js";
 import type { TvConfig } from "./tv.js";
 import type { CompetitionResult, ProviderCompetition } from "./types.js";
 
 const ROOT = join(import.meta.dirname, "..", "..");
 const SNAPSHOT_PATH = join(ROOT, "public", "data", "dashboard.json");
+const HISTORY_PATH = join(ROOT, "state", "standings-history.json");
+const DAY_MS = 24 * 60 * 60 * 1000;
 const HIGHLIGHTS_PATH = join(ROOT, "data", "highlights.json");
 const GOALS_DIR = join(ROOT, "data", "goals");
 /** Older matches whose summary is read per competition per run, at most. */
@@ -100,6 +109,20 @@ const UNMATCHED_HEADER =
 // Keys (YOUTUBE_API_KEY) come from .env locally; CI has no file and uses Actions secrets.
 const ENV_PATH = join(ROOT, ".env");
 if (existsSync(ENV_PATH)) process.loadEnvFile(ENV_PATH);
+
+/** The stored table positions; empty when the file is missing or unreadable. */
+function readStandingsHistory(): StandingsHistory {
+  if (!existsSync(HISTORY_PATH)) {
+    console.log("state/standings-history.json: missing, history starts fresh");
+    return emptyHistory();
+  }
+  const history = parseStandingsHistory(readFileSync(HISTORY_PATH, "utf8"));
+  if (history === null) {
+    console.warn("state/standings-history.json is unreadable: starting it again");
+    return emptyHistory();
+  }
+  return history;
+}
 
 function readPreviousSnapshot(): Snapshot | null {
   if (!existsSync(SNAPSHOT_PATH)) return null;
@@ -578,6 +601,22 @@ async function main(): Promise<void> {
   if (snapshot.competitions.length === 0) {
     return fail("every competition failed and there is no previous data: nothing written");
   }
+
+  // Arrows come from ESPN's own stored positions where the history reaches back movement_days
+  // (the re-sort in build.ts stays for the rest). Every mode records, so no run leaves a gap.
+  const history = readStandingsHistory();
+  snapshot = {
+    ...snapshot,
+    standings: withHistoryPositions(
+      snapshot.standings,
+      history,
+      new Date(now.getTime() - windows.movementDays * DAY_MS),
+    ),
+  };
+  const recorded = recordStandings(history, snapshot.standings, now);
+  mkdirSync(dirname(HISTORY_PATH), { recursive: true });
+  writeFileSync(HISTORY_PATH, `${JSON.stringify(recorded, null, 2)}\n`);
+  console.log(`wrote state/standings-history.json: ${Object.keys(recorded.tables).length} tables`);
 
   // Every run, even --local with nothing due, stamps checkedUtc; generatedUtc moves only on a data change.
   snapshot = stampSnapshot(snapshot, previous, now);

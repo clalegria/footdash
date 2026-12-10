@@ -1,6 +1,7 @@
 # Keeps the site's data fresh. The live snapshot (dashboard.json) lives in Cloudflare R2,
 # not in git: every run first downloads it (`pnpm pull-data`), updates it, and uploads it
-# again (`pnpm push-data`) only after a good write. Every hour `pnpm plan` says what is
+# again (`pnpm push-data`) only after a good write, with the private standings history
+# (R2 `history/standings.json`, for the table arrows) beside it. Every hour `pnpm plan` says what is
 # due (a competition whose match should have ended, a configured competition missing from
 # the snapshot, or a favourite/follow match still without highlights); nothing due still
 # stamps `checkedUtc` with a local re-apply.

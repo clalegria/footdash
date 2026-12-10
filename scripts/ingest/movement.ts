@@ -11,7 +11,7 @@ import { sortTable } from "../../src/lib/tableOrder.js";
 import type { LeagueResult, Match, StandingRow } from "../../src/model.js";
 
 /** One table of the standings: a competition, and its group when it has groups. */
-function tableKey(row: { competitionId: string; group?: string | undefined }): string {
+export function tableKey(row: { competitionId: string; group?: string | undefined }): string {
   return `${row.competitionId}|${row.group ?? ""}`;
 }
 
@@ -51,7 +51,8 @@ function withoutResult(row: StandingRow, goalsFor: number, goalsAgainst: number)
  * table rows). A finished match with a score that kicked off from `since` up to `now` is
  * taken back out of both teams' rows, when both sit in the same table. The rows are then
  * sorted by points and the league's `tiebreak`; head-to-head uses the table's finished
- * results from before `since`. A table with no such match keeps every position it has.
+ * results from before `since`. Today's rows are sorted the same way, and a row whose rank is
+ * the same in both sorts keeps its position. A table with no such match keeps every position it has.
  */
 export function positionsBefore(
   standings: StandingRow[],
@@ -67,21 +68,22 @@ export function positionsBefore(
 
   const inWindow: Match[] = [];
   const earlier: LeagueResult[] = [];
+  // Every finished result up to now, for sorting today's table the same way.
+  const all: LeagueResult[] = [];
   for (const match of matches) {
     if (match.status !== "FINISHED" || match.score === undefined) continue;
     const kickoffMs = Date.parse(match.kickoffUtc);
     if (kickoffMs >= nowMs) continue;
-    if (kickoffMs >= sinceMs) {
-      inWindow.push(match);
-    } else {
-      earlier.push({
-        competitionId: match.competitionId,
-        homeId: match.home.id,
-        awayId: match.away.id,
-        homeGoals: match.score.home,
-        awayGoals: match.score.away,
-      });
-    }
+    const result: LeagueResult = {
+      competitionId: match.competitionId,
+      homeId: match.home.id,
+      awayId: match.away.id,
+      homeGoals: match.score.home,
+      awayGoals: match.score.away,
+    };
+    all.push(result);
+    if (kickoffMs >= sinceMs) inWindow.push(match);
+    else earlier.push(result);
   }
 
   const changed = new Set<string>();
@@ -115,14 +117,22 @@ export function positionsBefore(
       continue;
     }
     const teamIds = new Set(members.map((row) => row.teamId));
-    const results = earlier.filter(
-      (r) =>
-        r.competitionId === first.competitionId && teamIds.has(r.homeId) && teamIds.has(r.awayId),
-    );
+    const inTable = (r: LeagueResult) =>
+      r.competitionId === first.competitionId && teamIds.has(r.homeId) && teamIds.has(r.awayId);
+    // Today's table is sorted by the same rules, and a team only moved when its rank in the
+    // two sorts differs. Comparing with ESPN's order instead would show arrows wherever the
+    // approximate tie-break disagrees with ESPN's full rules, even when nobody played.
     // Their `position` is still today's, which settles rows nothing separates.
-    const table = sortTable(members, tiebreak, results);
-    table.forEach((row, i) => {
-      positions.set(positionKey(row), i + 1);
+    const todayMembers = standings
+      .filter((row) => tableKey(row) === key)
+      .map((row) => ({ ...row }));
+    const rankToday = new Map<string, number>();
+    sortTable(todayMembers, tiebreak, all.filter(inTable)).forEach((row, i) => {
+      rankToday.set(row.teamId, i + 1);
+    });
+    sortTable(members, tiebreak, earlier.filter(inTable)).forEach((row, i) => {
+      const before = i + 1;
+      positions.set(positionKey(row), before === rankToday.get(row.teamId) ? row.position : before);
     });
   }
   return positions;

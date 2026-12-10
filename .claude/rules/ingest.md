@@ -36,7 +36,7 @@ Node scripts (run with `tsx`) that fetch providers and write the snapshot the UI
   leaders; once it has phases only the window's months are fetched (`cupMonths`), earlier
   rounds carry over within the same season label (`carryOverPhases`), and its season is
   refetched once while a finished ESPN match lacks `redCards` (`needsFullHistory`).
-- **Movement arrows** (`movement.ts`): today's table minus the last `movement_days` of results, re-sorted.
+- **Movement arrows**: stored ESPN positions (`state/standings-history.json`, R2 `history/standings.json`); `movement.ts` (results taken out, re-sorted) when history is shorter than `movement_days`.
 - **Rounds**: a match's round is its event's `season.slug`, not its date (`roundIdOf`); a
   round id (`quarter-final`, `4th-round`, or `group-stage` for every table phase, UI only) keys config `rounds:` and settings.
 - **TV** (`tv.ts`, run on every match of the snapshot, carried-over ones too): PT is

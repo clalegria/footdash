@@ -143,7 +143,7 @@ describe("positionsBefore", () => {
     expect(positions.size).toBe(rows.length);
   });
 
-  it("orders teams level on points by their head-to-head result from before the window", () => {
+  it("does not move level teams nobody passed, whatever the tie-break", () => {
     const rows = [
       rowOf("y", 1, 6, { gd: 3, gf: 5, ga: 2 }),
       rowOf("x", 2, 6, { gd: 3, gf: 5, ga: 2 }),
@@ -160,9 +160,22 @@ describe("positionsBefore", () => {
     expect(positionOf(withoutH2h, "y")).toBe(1);
     expect(positionOf(withoutH2h, "x")).toBe(2);
 
+    // Head-to-head puts x above y both before and today, so neither moved: they keep ESPN's
+    // order rather than showing arrows where the approximate tie-break disagrees with ESPN.
     const withH2h = positionsBefore(rows, [earlier, window], SINCE, NOW, "head-to-head");
-    expect(positionOf(withH2h, "x")).toBe(1);
-    expect(positionOf(withH2h, "y")).toBe(2);
+    expect(positionOf(withH2h, "y")).toBe(1);
+    expect(positionOf(withH2h, "x")).toBe(2);
+  });
+
+  it("uses head-to-head from before the window when a team really moved", () => {
+    const rows = [rowOf("y", 1, 6), rowOf("x", 2, 3), rowOf("z", 3, 0)];
+    // y beat z yesterday, leaving x and y level on 3 before it; x had beaten y long before.
+    const window = matchOf("m1", "y", "z", { home: 1, away: 0 }, INSIDE);
+    const earlier = matchOf("m0", "x", "y", { home: 1, away: 0 }, BEFORE);
+    const positions = positionsBefore(rows, [earlier, window], SINCE, NOW, "head-to-head");
+    expect(positionOf(positions, "x")).toBe(1);
+    expect(positionOf(positions, "y")).toBe(2);
+    expect(positionOf(positions, "z")).toBe(3);
   });
 
   it("does not change the standings it is given", () => {
