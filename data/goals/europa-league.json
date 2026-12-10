@@ -2819,6 +2819,346 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401915485": {
+      "kickoffUtc": "2026-12-10T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-330077",
+          "scorerName": "Guilherme Smith",
+          "assistId": "espn-361211",
+          "assistName": "Relebohile Mofokeng",
+          "teamId": "union-st-gilloise",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-379066",
+          "scorerName": "Kail Boudache",
+          "assistId": "espn-285088",
+          "assistName": "Abner",
+          "teamId": "lyon",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-192060",
+          "scorerName": "Corentin Tolisso",
+          "assistId": "espn-379066",
+          "assistName": "Kail Boudache",
+          "teamId": "lyon",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-389282",
+          "scorerName": "Massiré Sylla",
+          "assistId": "espn-363067",
+          "assistName": "Denzel De Roeve",
+          "teamId": "union-st-gilloise",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401915486": {
+      "kickoffUtc": "2026-12-10T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-329971",
+          "scorerName": "Yannick Agnero",
+          "assistId": "espn-301364",
+          "assistName": "Patrick Walemark",
+          "teamId": "lech-poznan",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-301093",
+          "scorerName": "Lenny Joseph",
+          "assistId": "espn-345270",
+          "assistName": "Cadu",
+          "teamId": "ferencvaros",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-304752",
+          "scorerName": "Toon Raemaekers",
+          "teamId": "lech-poznan",
+          "ownGoal": true
+        }
+      ]
+    },
+    "espn-401915488": {
+      "kickoffUtc": "2026-12-10T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-361809",
+          "scorerName": "Junior Kroupi",
+          "assistId": "espn-72487",
+          "assistName": "David Brooks",
+          "teamId": "afc-bournemouth",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-370742",
+          "scorerName": "Christophe Kabongo",
+          "teamId": "viktoria-plzen",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291613",
+          "scorerName": "Amine Adli",
+          "teamId": "afc-bournemouth",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-360381",
+          "scorerName": "Filip Prebsl",
+          "teamId": "viktoria-plzen",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-405942",
+          "scorerName": "Tobiás Paliscák",
+          "assistId": "espn-148624",
+          "assistName": "Matej Vydra",
+          "teamId": "viktoria-plzen",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401915489": {
+      "kickoffUtc": "2026-12-10T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-334198",
+          "scorerName": "Nikolas Veratschnig",
+          "assistId": "espn-357736",
+          "assistName": "Soumaïla Diabaté",
+          "teamId": "rb-salzburg",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401915490": {
+      "kickoffUtc": "2026-12-10T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-77266",
+          "scorerName": "Jorge Aguirre",
+          "assistId": "espn-297183",
+          "assistName": "Dany Jean",
+          "teamId": "torreense",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-289506",
+          "scorerName": "Malik Abubakari",
+          "assistId": "espn-347520",
+          "assistName": "Alejandro Alfaro",
+          "teamId": "torreense",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-256587",
+          "scorerName": "Takefusa Kubo",
+          "assistId": "espn-387496",
+          "assistName": "Daniel Díaz",
+          "teamId": "real-sociedad",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-256587",
+          "scorerName": "Takefusa Kubo",
+          "assistId": "espn-229018",
+          "assistName": "Mikel Oyarzabal",
+          "teamId": "real-sociedad",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-341367",
+          "scorerName": "Orri Óskarsson",
+          "assistId": "espn-256587",
+          "assistName": "Takefusa Kubo",
+          "teamId": "real-sociedad",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401915491": {
+      "kickoffUtc": "2026-12-10T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-220819",
+          "scorerName": "Vangelis Pavlidis",
+          "teamId": "sl-benfica",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-361355",
+          "scorerName": "Claudio Echeverri",
+          "assistId": "espn-313415",
+          "assistName": "Andreas Schjelderup",
+          "teamId": "sl-benfica",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-265944",
+          "scorerName": "Alexander Bah",
+          "assistId": "espn-339191",
+          "assistName": "Gianluca Prestianni",
+          "teamId": "sl-benfica",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-212900",
+          "scorerName": "Fredrik Aursnes",
+          "teamId": "sl-benfica",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-313415",
+          "scorerName": "Andreas Schjelderup",
+          "assistId": "espn-224144",
+          "assistName": "João Palhinha",
+          "teamId": "sl-benfica",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-183154",
+          "scorerName": "Taxiarchis Fountas",
+          "assistId": "espn-312967",
+          "assistName": "Nicolaos Athanasiou",
+          "teamId": "ofi-crete",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-229443",
+          "scorerName": "Dodi Lukébakio",
+          "assistId": "espn-403873",
+          "assistName": "Anísio Cabral",
+          "teamId": "sl-benfica",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401915492": {
+      "kickoffUtc": "2026-12-10T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-361258",
+          "scorerName": "Afonso Moreira",
+          "assistId": "espn-212330",
+          "assistName": "Patrik Schick",
+          "teamId": "bayer-leverkusen",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-398709",
+          "scorerName": "Christian Kofane",
+          "assistId": "espn-263134",
+          "assistName": "Nathan Tella",
+          "teamId": "bayer-leverkusen",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-298524",
+          "scorerName": "Jarell Quansah",
+          "teamId": "bayer-leverkusen",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-298524",
+          "scorerName": "Jarell Quansah",
+          "assistId": "espn-219294",
+          "assistName": "Aleix García",
+          "teamId": "bayer-leverkusen",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401915493": {
+      "kickoffUtc": "2026-12-10T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-288896",
+          "scorerName": "Gonçalo Ramos",
+          "assistId": "espn-303973",
+          "assistName": "Ardon Jashari",
+          "teamId": "ac-milan",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-303973",
+          "scorerName": "Ardon Jashari",
+          "teamId": "ac-milan",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-377563",
+          "scorerName": "Francesco Camarda",
+          "assistId": "espn-322771",
+          "assistName": "Omari Hutchinson",
+          "teamId": "ac-milan",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401915510": {
+      "kickoffUtc": "2026-12-10T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-351573",
+          "scorerName": "Serginho",
+          "teamId": "levski-sofia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-221124",
+          "scorerName": "Thomas Lehne Olsen",
+          "assistId": "espn-133099",
+          "assistName": "Ruben Gabrielsen",
+          "teamId": "lillestrom",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-368957",
+          "scorerName": "El Mehdi El Moubarik",
+          "assistId": "espn-219536",
+          "assistName": "Marko Grujic",
+          "teamId": "levski-sofia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-284210",
+          "scorerName": "Ylldren Ibrahimaj",
+          "assistId": "espn-3108858",
+          "assistName": "Seun Akanji",
+          "teamId": "lillestrom",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-363001",
+          "scorerName": "Gustav Nyheim",
+          "assistId": "espn-284210",
+          "assistName": "Ylldren Ibrahimaj",
+          "teamId": "lillestrom",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-257925",
+          "scorerName": "Kristian Dimitrov",
+          "assistId": "espn-276348",
+          "assistName": "Álex Centelles",
+          "teamId": "levski-sofia",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

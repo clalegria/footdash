@@ -2191,6 +2191,222 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401915628": {
+      "kickoffUtc": "2026-12-10T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-36807",
+          "scorerName": "Anderson Silva",
+          "assistId": "espn-333936",
+          "assistName": "Lelê",
+          "teamId": "pafos",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401915629": {
+      "kickoffUtc": "2026-12-10T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-3099337",
+          "scorerName": "Daniel Claude Junior Adjessa",
+          "assistId": "espn-283819",
+          "assistName": "Guillem Jaime",
+          "teamId": "egnatia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-306197",
+          "scorerName": "Motiejus Burba",
+          "teamId": "egnatia",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-261131",
+          "scorerName": "Gabriel Debeljuh",
+          "assistId": "espn-305581",
+          "assistName": "Nosa Iyobosa Edokpolor",
+          "teamId": "kauno-zalgiris",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-322513",
+          "scorerName": "Geralb Smajli",
+          "assistId": "espn-239360",
+          "assistName": "Karim Loukili",
+          "teamId": "egnatia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401915630": {
+      "kickoffUtc": "2026-12-10T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-322244",
+          "scorerName": "Samed Bazdar",
+          "assistId": "espn-330042",
+          "assistName": "Ilias Sebaoui",
+          "teamId": "sint-truidense",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-322244",
+          "scorerName": "Samed Bazdar",
+          "assistId": "espn-406998",
+          "assistName": "Kaito Matsuzawa",
+          "teamId": "sint-truidense",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401915732": {
+      "kickoffUtc": "2026-12-10T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-359400",
+          "scorerName": "Ibrahim Osman",
+          "assistId": "espn-278061",
+          "assistName": "Georginio Rutter",
+          "teamId": "brighton-hove-albion",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-304242",
+          "scorerName": "Yasin Ayari",
+          "assistId": "espn-132659",
+          "assistName": "Pascal Gross",
+          "teamId": "brighton-hove-albion",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-345645",
+          "scorerName": "Edan Diop",
+          "assistId": "espn-310640",
+          "assistName": "Vanderson",
+          "teamId": "as-monaco",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-345645",
+          "scorerName": "Edan Diop",
+          "assistId": "espn-222628",
+          "assistName": "Denis Zakaria",
+          "teamId": "as-monaco",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401915792": {
+      "kickoffUtc": "2026-12-10T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-238401",
+          "scorerName": "Mark Brink Christensen",
+          "teamId": "fc-nordsj-lland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-299619",
+          "scorerName": "Ibrahim Adel",
+          "teamId": "fc-nordsj-lland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-402527",
+          "scorerName": "Hjalte Boe Rasmussen",
+          "assistId": "espn-299619",
+          "assistName": "Ibrahim Adel",
+          "teamId": "fc-nordsj-lland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-312960",
+          "scorerName": "Runar Norheim",
+          "assistId": "espn-299619",
+          "assistName": "Ibrahim Adel",
+          "teamId": "fc-nordsj-lland",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401915793": {
+      "kickoffUtc": "2026-12-10T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-271194",
+          "scorerName": "Joshua McPake",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401915794": {
+      "kickoffUtc": "2026-12-10T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-304225",
+          "scorerName": "Nils Reichmuth",
+          "assistId": "espn-259023",
+          "assistName": "Brighton Labeau",
+          "teamId": "fc-thun",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-304225",
+          "scorerName": "Nils Reichmuth",
+          "assistId": "espn-298020",
+          "assistName": "Tom Strannegard",
+          "teamId": "fc-thun",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-418988",
+          "scorerName": "Ibrahima Cisse",
+          "assistId": "espn-308143",
+          "assistName": "Matisse Samoise",
+          "teamId": "kaa-gent",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-310801",
+          "scorerName": "Tiago Araújo",
+          "assistId": "espn-399631",
+          "assistName": "Hyllarion Goore",
+          "teamId": "kaa-gent",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-240517",
+          "scorerName": "Siebe van der Heyden",
+          "assistId": "espn-313240",
+          "assistName": "Mathias Delorge-Knieper",
+          "teamId": "kaa-gent",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401915795": {
+      "kickoffUtc": "2026-12-10T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-384470",
+          "scorerName": "Frederik Emmery",
+          "assistId": "espn-287274",
+          "assistName": "Magnus Knudsen",
+          "teamId": "agf",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
