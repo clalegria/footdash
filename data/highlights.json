@@ -2,81 +2,129 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-10T20:18:03.016Z",
+      "lastSuccessUtc": "2026-12-10T21:17:46.563Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-10T20:18:03.016Z",
+      "lastSuccessUtc": "2026-12-10T21:17:46.563Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-10T20:18:03.016Z",
+      "lastSuccessUtc": "2026-12-10T21:17:46.563Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-10T20:18:03.016Z",
+      "lastSuccessUtc": "2026-12-10T21:17:46.563Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-10T20:18:03.016Z",
+      "lastSuccessUtc": "2026-12-10T21:17:46.563Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-10T20:18:03.016Z",
+      "lastSuccessUtc": "2026-12-10T21:17:46.563Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-10T20:18:03.016Z",
+      "lastSuccessUtc": "2026-12-10T21:17:46.563Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-10T20:18:03.016Z",
+      "lastSuccessUtc": "2026-12-10T21:17:46.563Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-10T20:18:03.016Z",
+      "lastSuccessUtc": "2026-12-10T21:17:46.563Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-10T20:18:03.016Z",
+      "lastSuccessUtc": "2026-12-10T21:17:46.563Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-10T20:18:03.016Z",
+      "lastSuccessUtc": "2026-12-10T21:17:46.563Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-10T20:18:03.016Z",
+      "lastSuccessUtc": "2026-12-10T21:17:46.563Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-10T20:18:03.016Z",
+      "lastSuccessUtc": "2026-12-10T21:17:46.563Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-10T20:18:03.016Z",
+      "lastSuccessUtc": "2026-12-10T21:17:46.563Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-10T20:18:03.016Z",
+      "lastSuccessUtc": "2026-12-10T21:17:46.563Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "906Mfmi4tXw",
+      "title": "Golo de Aguirre | Real Sociedad 0-1 Torreense",
+      "publishedUtc": "2026-12-10T21:01:37Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "NShAlXCGX8M",
+      "title": "Golo Alexander Bah: Benfica (3)-0 OFI FC - UEFA Europa League 2026/27 | sport tv",
+      "publishedUtc": "2026-12-10T20:42:26Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "2fWa71kwJqQ",
+      "title": "Golo C. Echeverri: Benfica (2)-0 OFI FC - UEFA Europa League 2026/27 | sport tv",
+      "publishedUtc": "2026-12-10T20:29:36Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "QXVT9Uq9J2Y",
+      "title": "Golo Pavlidis: Benfica (1)-0 OFI FC - UEFA Europa League 2026/27 | sport tv",
+      "publishedUtc": "2026-12-10T20:27:57Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "MIbTB-dKq74",
+      "title": "Resumo | Marselha 1-1 Celta Vigo | Europa League 26/27",
+      "publishedUtc": "2026-12-10T20:25:15Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "GPRZCNX_7NA",
+      "title": "Resumo | Ararat 2-3 Nijmegen | Europa League 26/27",
+      "publishedUtc": "2026-12-10T20:23:15Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "hIrLlms539A",
+      "title": "Resumo | Beer Sheva 1-5 Juventus | Europa League 26/27",
+      "publishedUtc": "2026-12-10T20:21:13Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "P0tXoaP4nYk",
+      "title": "Resumo | Alkmaar 1-0 Sturm Graz | Europa League 26/27",
+      "publishedUtc": "2026-12-10T20:20:40Z",
+      "channel": "DAZN Portugal"
+    },
     {
       "id": "HhDwnqBLc9I",
       "title": "Resumo | Rennes 2-1 Din Zagreb | Europa League 26/27",
@@ -5715,60 +5763,6 @@
       "id": "Go2v4lYs3mg",
       "title": "Resumo | Marselha 1-0 Levski Sofia | Europa League 26/27",
       "publishedUtc": "2026-11-26T21:33:36Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "Ct_k82zyNlI",
-      "title": "Resumo | Union SG 2-2 Lech Poznan | Europa League 26/27",
-      "publishedUtc": "2026-11-26T21:14:01Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "ngKwLzVc7KM",
-      "title": "Resumo | Celta de Vigo 1-2 Bournemouth | Europa League 26/27",
-      "publishedUtc": "2026-11-26T21:10:00Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "JlKgWEpBS_U",
-      "title": "Resumo | Olympiacos 2-4 AC Milan | Europa League 26/27",
-      "publishedUtc": "2026-11-26T21:08:08Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "b6rZAsnj4DA",
-      "title": "Resumo | Dinamo Zagreb 0-2 Leverkusen | Europa League 26/27",
-      "publishedUtc": "2026-11-26T21:04:30Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "_2siCNnV3ZE",
-      "title": "Resumo | Besiktas 2-1 Hapoel Beer Sheva | Europa League 26/27",
-      "publishedUtc": "2026-11-26T21:02:22Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "6BCBG0qOPw0",
-      "title": "Golo de Dany Jean | Torreense 1-1 Celtic | Europa League 26/27",
-      "publishedUtc": "2026-11-26T21:00:47Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "RFS7Z4V5xG8",
-      "title": "Autogolo de Javi Vasquez | Torreense 0-1 Celtic | Europa League 26/27",
-      "publishedUtc": "2026-11-26T20:58:13Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "jZPHeo3UPN0",
-      "title": "Golo de Fran Navarro | SC Braga 2-0 KuPS | Conference League 26/27",
-      "publishedUtc": "2026-11-26T20:54:18Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "OUjtiVZS6Ww",
-      "title": "Golo de Pau Victor | SC Braga 1-0 KuPS | Conference League 26/27",
-      "publishedUtc": "2026-11-26T20:52:47Z",
       "channel": "DAZN Portugal"
     }
   ]
