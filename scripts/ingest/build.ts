@@ -17,7 +17,6 @@ import type {
 import type { CompetitionConfig } from "../lib/config.js";
 import { isInWindow, windowAround } from "../probe/window.js";
 import { computeForm } from "./form.js";
-import { positionKey, positionsBefore } from "./movement.js";
 import { uniqueTeams } from "./teamIdentity.js";
 import type { CompetitionData, ProviderCompetition } from "./types.js";
 
@@ -278,29 +277,11 @@ export function buildCompetitionData(
   const active = matchesInWindow(provider.matches, now, windows.active).length > 0;
 
   // Form looks at every match fetched (back to the season's start), not the week window.
-  // Movement compares each row's position with `movement_days` ago (movement.ts); a knockout
-  // tie's teams also have league rows, so only the league's own matches go in.
-  const knockoutIds = new Set(
-    provider.phases
-      .filter((phase) => phase.kind === "ties")
-      .flatMap((phase) => phase.matches.map((match) => match.id)),
-  );
-  const since = new Date(now.getTime() - windows.movementDays * 24 * 60 * 60 * 1000);
-  const before = positionsBefore(
-    provider.standings,
-    provider.matches.filter((match) => !knockoutIds.has(match.id)),
-    since,
-    now,
-    tiebreakField(config).tiebreak,
-  );
-  const standings: StandingRow[] = provider.standings.map((row) => {
-    const previousPosition = before.get(positionKey(row));
-    return {
-      ...row,
-      form: computeForm(provider.matches, row.teamId, now),
-      ...(previousPosition === undefined ? {} : { previousPosition }),
-    };
-  });
+  // The movement arrows are not set here: index.ts recomputes them on every run (movement.ts).
+  const standings: StandingRow[] = provider.standings.map((row) => ({
+    ...row,
+    form: computeForm(provider.matches, row.teamId, now),
+  }));
 
   // A Tier C cup's earlier rounds come from the previous snapshot (same edition only).
   const fetchedPhases =

@@ -60,6 +60,7 @@ import { type HighlightStore, mergeHighlights, parseHighlightStore } from "./hig
 import type { HighlightReport } from "./highlights.js";
 import { applyConfig } from "./local.js";
 import { mergeWithPrevious, type Outcome } from "./merge.js";
+import { withMovement } from "./movement.js";
 import { isNationalFresh } from "./national.js";
 import {
   fetchEspnBackfill,
@@ -602,8 +603,11 @@ async function main(): Promise<void> {
     return fail("every competition failed and there is no previous data: nothing written");
   }
 
-  // Arrows come from ESPN's own stored positions where the history reaches back movement_days
-  // (the re-sort in build.ts stays for the rest). Every mode records, so no run leaves a gap.
+  // Arrows, in two steps on every run (even --local, even carried-over competitions): first the
+  // fallback, results taken out and re-sorted, from the final snapshot; then ESPN's own stored
+  // positions override it wherever the history reaches back movement_days.
+  // Every mode records, so no run leaves a gap.
+  snapshot = withMovement(snapshot, now, windows.movementDays);
   const history = readStandingsHistory();
   snapshot = {
     ...snapshot,

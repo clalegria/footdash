@@ -1,6 +1,13 @@
 import { describe, expect, it } from "vitest";
-import type { Match, StandingRow } from "../../src/model.js";
-import { positionKey, positionsBefore } from "./movement.js";
+import type {
+  Competition,
+  LeagueResult,
+  Match,
+  Phase,
+  Snapshot,
+  StandingRow,
+} from "../../src/model.js";
+import { positionKey, positionsBefore, withMovement } from "./movement.js";
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 const NOW = new Date("2026-12-08T12:00:00Z");
@@ -167,6 +174,22 @@ describe("positionsBefore", () => {
     expect(positionOf(withH2h, "x")).toBe(2);
   });
 
+  it("moves teams from ESPN's position when its order of level teams differs from ours", () => {
+    // ESPN puts s above u (level on points); head-to-head (u beat s) would put u above s.
+    const rows = [
+      rowOf("v", 1, 10),
+      rowOf("s", 2, 9, { gd: -16, gf: 17 }),
+      rowOf("u", 3, 9, { gd: -16, gf: 14 }),
+    ];
+    // v beat s yesterday and passed both; before it v was last.
+    const window = matchOf("m1", "v", "s", { home: 2, away: 1 }, INSIDE);
+    const earlier = matchOf("m0", "u", "s", { home: 1, away: 0 }, BEFORE);
+    const positions = positionsBefore(rows, [earlier, window], SINCE, NOW, "head-to-head");
+    expect(positionOf(positions, "v")).toBe(3);
+    expect(positionOf(positions, "s")).toBe(1);
+    expect(positionOf(positions, "u")).toBe(2);
+  });
+
   it("uses head-to-head from before the window when a team really moved", () => {
     const rows = [rowOf("y", 1, 6), rowOf("x", 2, 3), rowOf("z", 3, 0)];
     // y beat z yesterday, leaving x and y level on 3 before it; x had beaten y long before.
@@ -183,5 +206,122 @@ describe("positionsBefore", () => {
     const matches = [matchOf("m1", "c", "a", { home: 2, away: 0 }, INSIDE)];
     positionsBefore(rows, matches, SINCE, NOW, undefined);
     expect(rows).toEqual(today());
+  });
+});
+
+describe("positionsBefore with olderResults", () => {
+  it("uses older results for head-to-head, like a match from before the window", () => {
+    const rows = [rowOf("y", 1, 6), rowOf("x", 2, 3), rowOf("z", 3, 0)];
+    const window = matchOf("m1", "y", "z", { home: 1, away: 0 }, INSIDE);
+    const older: LeagueResult[] = [
+      { competitionId: "liga", homeId: "x", awayId: "y", homeGoals: 1, awayGoals: 0 },
+    ];
+    const positions = positionsBefore(rows, [window], SINCE, NOW, "head-to-head", older);
+    expect(positionOf(positions, "x")).toBe(1);
+    expect(positionOf(positions, "y")).toBe(2);
+    expect(positionOf(positions, "z")).toBe(3);
+  });
+});
+
+const liga = {
+  id: "liga",
+  name: "Liga",
+  tier: "A",
+  type: "league",
+  season: "2026-27",
+  active: true,
+  code: "LP",
+  cutLines: [],
+  defaultView: "main",
+  tiebreak: "head-to-head",
+} as Competition;
+
+function snapshotOf(overrides: Partial<Snapshot> = {}): Snapshot {
+  return {
+    generatedUtc: NOW.toISOString(),
+    competitions: [liga],
+    teams: [],
+    standings: [rowOf("y", 1, 6), rowOf("x", 2, 3), rowOf("z", 3, 0)],
+    matches: [matchOf("m1", "y", "z", { home: 1, away: 0 }, INSIDE)],
+    phases: [],
+    leaders: [],
+    results: [{ competitionId: "liga", homeId: "x", awayId: "y", homeGoals: 1, awayGoals: 0 }],
+    sources: [],
+    favourites: [],
+    follow: [],
+    ...overrides,
+  };
+}
+
+function previousOf(snapshot: Snapshot, teamId: string): number | undefined {
+  return snapshot.standings.find((row) => row.teamId === teamId)?.previousPosition;
+}
+
+describe("withMovement", () => {
+  it("sets previousPosition from the window's matches and the stored results", () => {
+    // y beat z yesterday, leaving x and y level on 3; x had beaten y before the window.
+    const out = withMovement(snapshotOf(), NOW, 3);
+    expect(previousOf(out, "x")).toBe(1);
+    expect(previousOf(out, "y")).toBe(2);
+    expect(previousOf(out, "z")).toBe(3);
+  });
+
+  it("replaces a stale previousPosition carried over from the previous snapshot", () => {
+    const standings = [
+      rowOf("y", 1, 6, { previousPosition: 1 }),
+      rowOf("x", 2, 3, { previousPosition: 2 }),
+      rowOf("z", 3, 0, { previousPosition: 3 }),
+    ];
+    const out = withMovement(snapshotOf({ standings }), NOW, 3);
+    expect(previousOf(out, "x")).toBe(1);
+    expect(previousOf(out, "y")).toBe(2);
+  });
+
+  it("leaves knockout matches out", () => {
+    // The same match is also a tie of a knockout phase: it must not be taken out of the table.
+    const phase: Phase = {
+      competitionId: "liga",
+      order: 2,
+      name: "Final",
+      kind: "ties",
+      matches: [matchOf("m1", "y", "z", { home: 1, away: 0 }, INSIDE)],
+    };
+    const out = withMovement(snapshotOf({ phases: [phase] }), NOW, 3);
+    expect(previousOf(out, "y")).toBe(1);
+    expect(previousOf(out, "z")).toBe(3);
+  });
+
+  it("does not count a window match twice when its result is also stored", () => {
+    // z beat y before the window; y beat z yesterday. Before yesterday y and z were level on
+    // 3 points and z won their meeting. Counted twice (the stored copy of yesterday's result
+    // too), the meeting would be a draw and y would stay first.
+    const standings = [rowOf("y", 1, 6), rowOf("z", 2, 3)];
+    const results: LeagueResult[] = [
+      { competitionId: "liga", homeId: "z", awayId: "y", homeGoals: 1, awayGoals: 0 },
+      { competitionId: "liga", homeId: "y", awayId: "z", homeGoals: 1, awayGoals: 0 },
+    ];
+    const out = withMovement(snapshotOf({ standings, results }), NOW, 3);
+    expect(previousOf(out, "z")).toBe(1);
+    expect(previousOf(out, "y")).toBe(2);
+  });
+
+  it("leaves a competition without standings untouched", () => {
+    const cup = { ...liga, id: "cup", type: "cup" } as Competition;
+    const cupMatch = matchOf("c1", "y", "z", { home: 1, away: 0 }, INSIDE, {
+      competitionId: "cup",
+    });
+    const snapshot = snapshotOf({ competitions: [liga, cup], matches: [cupMatch] });
+    const out = withMovement(snapshot, NOW, 3);
+    expect(out.matches).toEqual([cupMatch]);
+    expect(out.standings.every((row) => row.competitionId === "liga")).toBe(true);
+    // The cup's match is not a league match: the league table had nothing taken out.
+    expect(previousOf(out, "y")).toBe(1);
+  });
+
+  it("does not change the snapshot it is given", () => {
+    const snapshot = snapshotOf();
+    const copy = structuredClone(snapshot);
+    withMovement(snapshot, NOW, 3);
+    expect(snapshot).toEqual(copy);
   });
 });

@@ -8,7 +8,7 @@
  */
 
 import { sortTable } from "../../src/lib/tableOrder.js";
-import type { LeagueResult, Match, StandingRow } from "../../src/model.js";
+import type { LeagueResult, Match, Snapshot, StandingRow } from "../../src/model.js";
 
 /** One table of the standings: a competition, and its group when it has groups. */
 export function tableKey(row: { competitionId: string; group?: string | undefined }): string {
@@ -53,6 +53,8 @@ function withoutResult(row: StandingRow, goalsFor: number, goalsAgainst: number)
  * sorted by points and the league's `tiebreak`; head-to-head uses the table's finished
  * results from before `since`. Today's rows are sorted the same way, and a row whose rank is
  * the same in both sorts keeps its position. A table with no such match keeps every position it has.
+ * `olderResults` are finished results from before `since` that `matches` does not hold (the
+ * snapshot keeps only a week of matches); they join the head-to-head set of both sorts.
  */
 export function positionsBefore(
   standings: StandingRow[],
@@ -60,6 +62,7 @@ export function positionsBefore(
   since: Date,
   now: Date,
   tiebreak: "head-to-head" | "wins" | undefined,
+  olderResults: LeagueResult[] = [],
 ): Map<string, number> {
   const sinceMs = since.getTime();
   const nowMs = now.getTime();
@@ -67,9 +70,9 @@ export function positionsBefore(
   const rows = standings.map((row) => ({ ...row }));
 
   const inWindow: Match[] = [];
-  const earlier: LeagueResult[] = [];
+  const earlier: LeagueResult[] = [...olderResults];
   // Every finished result up to now, for sorting today's table the same way.
-  const all: LeagueResult[] = [];
+  const all: LeagueResult[] = [...olderResults];
   for (const match of matches) {
     if (match.status !== "FINISHED" || match.score === undefined) continue;
     const kickoffMs = Date.parse(match.kickoffUtc);
@@ -119,10 +122,10 @@ export function positionsBefore(
     const teamIds = new Set(members.map((row) => row.teamId));
     const inTable = (r: LeagueResult) =>
       r.competitionId === first.competitionId && teamIds.has(r.homeId) && teamIds.has(r.awayId);
-    // Today's table is sorted by the same rules, and a team only moved when its rank in the
-    // two sorts differs. Comparing with ESPN's order instead would show arrows wherever the
-    // approximate tie-break disagrees with ESPN's full rules, even when nobody played.
-    // Their `position` is still today's, which settles rows nothing separates.
+    // Today's table is sorted by the same rules, and a team moved by the difference of its rank
+    // in the two sorts, applied to ESPN's position. Comparing with ESPN's order directly would
+    // show arrows wherever the approximate tie-break disagrees with ESPN's full rules, even
+    // when nobody played. Their `position` is still today's, which settles rows nothing separates.
     const todayMembers = standings
       .filter((row) => tableKey(row) === key)
       .map((row) => ({ ...row }));
@@ -131,9 +134,72 @@ export function positionsBefore(
       rankToday.set(row.teamId, i + 1);
     });
     sortTable(members, tiebreak, earlier.filter(inTable)).forEach((row, i) => {
-      const before = i + 1;
-      positions.set(positionKey(row), before === rankToday.get(row.teamId) ? row.position : before);
+      const moved = i + 1 - (rankToday.get(row.teamId) ?? i + 1);
+      const previous = Math.min(Math.max(row.position + moved, 1), members.length);
+      positions.set(positionKey(row), previous);
     });
   }
   return positions;
+}
+
+/** Removes one result equal to the given score from `results`, if there is one. */
+function removeOneResult(results: LeagueResult[], match: Match): void {
+  if (match.score === undefined) return;
+  const index = results.findIndex(
+    (r) =>
+      r.homeId === match.home.id &&
+      r.awayId === match.away.id &&
+      r.homeGoals === match.score?.home &&
+      r.awayGoals === match.score?.away,
+  );
+  if (index >= 0) results.splice(index, 1);
+}
+
+/**
+ * A copy of the snapshot whose standings rows all carry `previousPosition` from
+ * `positionsBefore`, for every competition that has standings. Run on every ingest, from the
+ * final snapshot, so a `--local` or carried-over competition never keeps a stale arrow.
+ *
+ * It relies on `movementDays` being no more than the week window's days into the past: then
+ * every result of the movement window is in `snapshot.matches`. Head-to-head needs the older
+ * results too, which come from `snapshot.results` (kept for head-to-head leagues only), less
+ * the ones `matches` already holds. Knockout ties are left out: their teams also have rows.
+ */
+export function withMovement(snapshot: Snapshot, now: Date, movementDays: number): Snapshot {
+  const since = new Date(now.getTime() - movementDays * 24 * 60 * 60 * 1000);
+  const competitionIds = new Set(snapshot.standings.map((row) => row.competitionId));
+  const before = new Map<string, number>();
+  for (const competitionId of competitionIds) {
+    const knockoutIds = new Set(
+      snapshot.phases
+        .filter((phase) => phase.competitionId === competitionId && phase.kind === "ties")
+        .flatMap((phase) => phase.matches.map((match) => match.id)),
+    );
+    const matches = snapshot.matches.filter(
+      (match) => match.competitionId === competitionId && !knockoutIds.has(match.id),
+    );
+    // Results the window's matches already count are taken out of the stored list, one each.
+    const olderResults = (snapshot.results ?? []).filter((r) => r.competitionId === competitionId);
+    for (const match of matches) {
+      if (match.status === "FINISHED") removeOneResult(olderResults, match);
+    }
+    const tiebreak = snapshot.competitions.find((c) => c.id === competitionId)?.tiebreak;
+    const positions = positionsBefore(
+      snapshot.standings.filter((row) => row.competitionId === competitionId),
+      matches,
+      since,
+      now,
+      tiebreak,
+      olderResults,
+    );
+    for (const [key, position] of positions) before.set(key, position);
+  }
+  return {
+    ...snapshot,
+    standings: snapshot.standings.map((row) => {
+      const previousPosition = before.get(positionKey(row));
+      if (previousPosition === undefined) return row;
+      return { ...row, previousPosition };
+    }),
+  };
 }
