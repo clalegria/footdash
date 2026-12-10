@@ -16,12 +16,19 @@ Update this list whenever a launch trips on something new, and drop a mishap onc
 - **TaskStop alone doesn't stop it** (Windows): it kills only the shell on top, and the
   tunnel keeps running, link still public. Always run `pnpm tunnel:stop` (it reads the ids
   the tunnel left in `footdash-tunnel.json` in the temp folder); TaskStop the task as well.
+- **One tunnel per machine, across sessions**: a `pnpm tunnel` or `pnpm tunnel:stop` in
+  another Claude session stops this one (they share the ids file). A tunnel that dies
+  right after printing its address (then 502/530, `ELIFECYCLE`) was likely stopped that
+  way: ask the owner before relaunching, or the sessions take turns killing each other.
 - **Never kill processes by a command-line pattern**: the pattern also matches the shell
   running the kill, which dies halfway and leaves tunnels up (it happened). Use
   `pnpm tunnel:stop`, or exact process ids.
 - **Chrome says DNS_PROBE_FINISHED_NXDOMAIN while curl gets 200**: Chrome cached the
   "no such name" from opening the link before Cloudflare published it. Tell the owner to
   clear `chrome://net-internals/#dns` (and flush sockets) and reload; don't restart it.
+- **"failed to request quick Tunnel ... EOF"**: a passing trycloudflare glitch; retry. The
+  failed launch leaves its `vite preview` running (seen 2026-12-10), so the retry moves to the
+  next port: stop the orphan by its exact pid (Get-NetTCPConnection on the port).
 - **The local port isn't printed**: it is one above the last "Port N is in use" line, or 4173
   when there is none.
 - **Stale data shows nothing new**: the page reads `public/data/dashboard.json`. If the change
