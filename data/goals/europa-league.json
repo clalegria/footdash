@@ -2519,6 +2519,306 @@
       "kickoffUtc": "2026-11-26T20:00:00Z",
       "detail": "full",
       "goals": []
+    },
+    "espn-401915487": {
+      "kickoffUtc": "2026-12-10T17:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-189386",
+          "scorerName": "Benjamin Verbic",
+          "assistId": "espn-306199",
+          "assistName": "Svit Seslar",
+          "teamId": "nk-celje",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-344692",
+          "scorerName": "Jota Silva",
+          "assistId": "espn-219543",
+          "assistName": "Roman Yaremchuk",
+          "teamId": "olympiacos",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401915494": {
+      "kickoffUtc": "2026-12-10T17:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-408528",
+          "scorerName": "Bendegúz Kovács",
+          "assistId": "espn-269610",
+          "assistName": "Peer Koopmeiners",
+          "teamId": "az-alkmaar",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401915495": {
+      "kickoffUtc": "2026-12-10T17:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-188391",
+          "scorerName": "Hugo Álvarez",
+          "assistId": "espn-138448",
+          "assistName": "Pablo Durán",
+          "teamId": "celta-vigo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-289114",
+          "scorerName": "Igor Paixão",
+          "teamId": "marseille",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401915496": {
+      "kickoffUtc": "2026-12-10T17:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-252747",
+          "scorerName": "Jørgen Strand Larsen",
+          "assistId": "espn-282230",
+          "assistName": "Quinten Timber",
+          "teamId": "crystal-palace",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-345447",
+          "scorerName": "Ousmane Sow",
+          "assistId": "espn-235672",
+          "assistName": "Kamil Jozwiak",
+          "teamId": "jagiellonia-bialystok",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-370144",
+          "scorerName": "Kajetan Szmyt",
+          "teamId": "jagiellonia-bialystok",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259486",
+          "scorerName": "Eddie Nketiah",
+          "assistId": "espn-241187",
+          "assistName": "Jean-Philippe Mateta",
+          "teamId": "crystal-palace",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401915497": {
+      "kickoffUtc": "2026-12-10T17:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-363041",
+          "scorerName": "Daniel Rodríguez",
+          "teamId": "dinamo-zagreb",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-243844",
+          "scorerName": "Sebastian Szymanski",
+          "assistId": "espn-372260",
+          "assistName": "Mahamadou Nagida",
+          "teamId": "stade-rennais",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-323850",
+          "scorerName": "Esteban Lepaul",
+          "teamId": "stade-rennais",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401915498": {
+      "kickoffUtc": "2026-12-10T17:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-162424",
+          "scorerName": "Muamer Tankovic",
+          "teamId": "omonia-nicosia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-367591",
+          "scorerName": "Camilo Durán",
+          "assistId": "espn-274522",
+          "assistName": "Benjamin Nygren",
+          "teamId": "celtic",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-199675",
+          "scorerName": "Ewandro",
+          "teamId": "omonia-nicosia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-350711",
+          "scorerName": "Yang Hyun-Jun",
+          "assistId": "espn-214794",
+          "assistName": "Kieran Tierney",
+          "teamId": "celtic",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-272624",
+          "scorerName": "Kasper Høgh",
+          "teamId": "celtic",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401915499": {
+      "kickoffUtc": "2026-12-10T17:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-388606",
+          "scorerName": "Jeff Ekhator",
+          "assistId": "espn-252971",
+          "assistName": "Randal Kolo Muani",
+          "teamId": "juventus",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-76017",
+          "scorerName": "Nico González",
+          "teamId": "juventus",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-252971",
+          "scorerName": "Randal Kolo Muani",
+          "assistId": "espn-388606",
+          "assistName": "Jeff Ekhator",
+          "teamId": "juventus",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-388606",
+          "scorerName": "Jeff Ekhator",
+          "assistId": "espn-271873",
+          "assistName": "Zeki Çelik",
+          "teamId": "juventus",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-252971",
+          "scorerName": "Randal Kolo Muani",
+          "assistId": "espn-388606",
+          "assistName": "Jeff Ekhator",
+          "teamId": "juventus",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-318256",
+          "scorerName": "João Victor",
+          "assistId": "espn-365734",
+          "assistName": "Zahi Ahmed",
+          "teamId": "hapoel-be-er",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401915500": {
+      "kickoffUtc": "2026-12-10T17:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-270589",
+          "scorerName": "Carlos França",
+          "assistId": "espn-192505",
+          "assistName": "Sandro Lima",
+          "teamId": "ararat-armenia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-340685",
+          "scorerName": "Noé Lebreton",
+          "assistId": "espn-116893",
+          "assistName": "Tjaronn Chery",
+          "teamId": "nec-nijmegen",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-270589",
+          "scorerName": "Carlos França",
+          "teamId": "ararat-armenia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-250529",
+          "scorerName": "Kaj Sierhuis",
+          "assistId": "espn-227441",
+          "assistName": "Jamiro Monteiro",
+          "teamId": "nec-nijmegen",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-122954",
+          "scorerName": "Bryan Linssen",
+          "assistId": "espn-363412",
+          "assistName": "Kevin Kers",
+          "teamId": "nec-nijmegen",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401915511": {
+      "kickoffUtc": "2026-12-10T17:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-292169",
+          "scorerName": "Adam Hlozek",
+          "assistId": "espn-331057",
+          "assistName": "Fisnik Asllani",
+          "teamId": "tsg-hoffenheim",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-331057",
+          "scorerName": "Fisnik Asllani",
+          "assistId": "espn-292169",
+          "assistName": "Adam Hlozek",
+          "teamId": "tsg-hoffenheim",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-331057",
+          "scorerName": "Fisnik Asllani",
+          "assistId": "espn-320939",
+          "assistName": "Alexander Prass",
+          "teamId": "tsg-hoffenheim",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-331057",
+          "scorerName": "Fisnik Asllani",
+          "assistId": "espn-320939",
+          "assistName": "Alexander Prass",
+          "teamId": "tsg-hoffenheim",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-395942",
+          "scorerName": "Ali Maamar",
+          "assistId": "espn-291360",
+          "assistName": "Marco Kana",
+          "teamId": "anderlecht",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

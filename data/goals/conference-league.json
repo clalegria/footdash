@@ -1947,6 +1947,250 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401915733": {
+      "kickoffUtc": "2026-12-10T17:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-320850",
+          "scorerName": "Elmin Rastoder",
+          "assistId": "espn-402292",
+          "assistName": "Adriano Jagusic",
+          "teamId": "panathinaikos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-170209",
+          "scorerName": "Matthias Ginter",
+          "teamId": "sc-freiburg",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-310883",
+          "scorerName": "Igor Matanovic",
+          "assistId": "espn-337079",
+          "assistName": "Yannick Engelhardt",
+          "teamId": "sc-freiburg",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401915734": {
+      "kickoffUtc": "2026-12-10T17:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-278210",
+          "scorerName": "Éderson",
+          "assistId": "espn-233140",
+          "assistName": "Gianluca Scamacca",
+          "teamId": "atalanta",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-118279",
+          "scorerName": "Jon Rowe",
+          "assistId": "espn-182627",
+          "assistName": "Davide Zappacosta",
+          "teamId": "atalanta",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-296319",
+          "scorerName": "Charles De Ketelaere",
+          "assistId": "espn-276692",
+          "assistName": "Gianluca Gaetano",
+          "teamId": "atalanta",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-118279",
+          "scorerName": "Jon Rowe",
+          "assistId": "espn-296319",
+          "assistName": "Charles De Ketelaere",
+          "teamId": "atalanta",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-303296",
+          "scorerName": "Lazar Samardzic",
+          "assistId": "espn-296319",
+          "assistName": "Charles De Ketelaere",
+          "teamId": "atalanta",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-258259",
+          "scorerName": "Raivis Andris Jurkovskis",
+          "assistId": "espn-320258",
+          "assistName": "Reginaldo Ramires",
+          "teamId": "riga-fc",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-278210",
+          "scorerName": "Éderson",
+          "teamId": "atalanta",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401915735": {
+      "kickoffUtc": "2026-12-10T17:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-147012",
+          "scorerName": "Santiago Godoy",
+          "teamId": "cska-sofia",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401915736": {
+      "kickoffUtc": "2026-12-10T17:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-344576",
+          "scorerName": "Faysal Choaib",
+          "assistId": "espn-385442",
+          "assistName": "Pablo Molina",
+          "teamId": "inter-d-escaldes",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-309838",
+          "scorerName": "Ramón Terrats",
+          "assistId": "espn-356080",
+          "assistName": "Andrés García",
+          "teamId": "getafe",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-309838",
+          "scorerName": "Ramón Terrats",
+          "teamId": "getafe",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-218122",
+          "scorerName": "Enes Ünal",
+          "assistId": "espn-310259",
+          "assistName": "Ivan Azón",
+          "teamId": "getafe",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-300111",
+          "scorerName": "Zaid Romero",
+          "assistId": "espn-309838",
+          "assistName": "Ramón Terrats",
+          "teamId": "getafe",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401915796": {
+      "kickoffUtc": "2026-12-10T17:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-221738",
+          "scorerName": "Paul Onuachu",
+          "assistId": "espn-173896",
+          "assistName": "Mohamed Salah",
+          "teamId": "trabzonspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-176287",
+          "scorerName": "Fabinho",
+          "teamId": "trabzonspor",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401915797": {
+      "kickoffUtc": "2026-12-10T17:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-274042",
+          "scorerName": "Ulrick Mathisen",
+          "teamId": "sk-brann",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401915798": {
+      "kickoffUtc": "2026-12-10T17:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-333739",
+          "scorerName": "Friday Etim",
+          "assistId": "espn-368628",
+          "assistName": "Mikel Gogorza",
+          "teamId": "fc-midtjylland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-357141",
+          "scorerName": "Mileta Rajovic",
+          "assistId": "espn-392978",
+          "assistName": "Sofus Johannesen",
+          "teamId": "fc-midtjylland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-234787",
+          "scorerName": "Rasmus Kristensen",
+          "teamId": "fc-midtjylland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-370490",
+          "scorerName": "Stanley Iheanacho",
+          "assistId": "espn-357141",
+          "assistName": "Mileta Rajovic",
+          "teamId": "fc-midtjylland",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401915799": {
+      "kickoffUtc": "2026-12-10T17:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-289786",
+          "scorerName": "Mohammad Abu Fani",
+          "assistId": "espn-345737",
+          "assistName": "Vladimir Lucic",
+          "teamId": "red-star-belgrade",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401915800": {
+      "kickoffUtc": "2026-12-10T17:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-406463",
+          "scorerName": "Dereck Moncada",
+          "teamId": "fc-lugano",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-176668",
+          "scorerName": "Andreas Cornelius",
+          "teamId": "f-c-k-benhavn",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
