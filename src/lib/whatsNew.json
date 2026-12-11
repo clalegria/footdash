@@ -29,6 +29,10 @@
       {
         "en": "Improved the algorithm of trying to match YouTube videos to matches - now it’ll search better for abbreviated team names in the names of videos.",
         "pt": "Melhorado o algoritmo que tenta associar os vídeos do YouTube aos jogos - agora procura melhor os nomes abreviados das equipas nos títulos dos vídeos."
+      },
+      {
+        "en": "Clicking the active main or main and secondary filter again turns it off and shows all matches.",
+        "pt": "Clicar outra vez no filtro ativo de principais ou principais + secundárias desliga-o e mostra todos os jogos."
       }
     ]
   },

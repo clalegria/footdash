@@ -222,7 +222,8 @@ export function InterestRail({
           aria-pressed={value === option.value}
           aria-label={option.label}
           title={overridden ? `${option.label} (${t.interestOverridden})` : option.label}
-          onClick={() => onChange(option.value)}
+          // Clicking the active filter again removes it.
+          onClick={() => onChange(value === option.value ? "all" : option.value)}
         >
           {option.icon}
         </button>
