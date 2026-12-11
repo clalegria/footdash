@@ -99,6 +99,8 @@ export type GoalLine = {
   scorer: string;
   /** Assist surname, when the provider gave one. */
   assist?: string;
+  /** A goal's score just after it, home first, e.g. "2-1"; none on a red card. */
+  score?: string;
   /** Hover text with full names, e.g. "Goal for Benfica (1-0), minute 7, scored by ...". */
   tip: string;
 };
@@ -152,7 +154,14 @@ export function goalLines(
       ownGoal: goal.ownGoal,
       penalty: goal.penalty,
     });
-    const line: GoalLine = { kind: "goal", minute: goal.minute, side: goal.side, scorer, tip };
+    const line: GoalLine = {
+      kind: "goal",
+      minute: goal.minute,
+      side: goal.side,
+      scorer,
+      score: `${homeGoals}-${awayGoals}`,
+      tip,
+    };
     if (hasAssist && goal.assist !== undefined) {
       line.assist = initialAndSurname(goal.assist);
     }

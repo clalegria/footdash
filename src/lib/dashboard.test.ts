@@ -367,6 +367,7 @@ describe("goal detail", () => {
         kind: "goal",
         scorer: "M. Salah",
         assist: "T. Alexander-Arnold",
+        score: "1-0",
         tip: "Goal for Liverpool (1-0), minute 13, scored by Mohamed Salah, assisted by Trent Alexander-Arnold",
       },
       {
@@ -374,6 +375,7 @@ describe("goal detail", () => {
         side: "away",
         kind: "goal",
         scorer: "B. Fernandes (pen.)",
+        score: "1-1",
         tip: "Goal for Man Utd (1-1), minute 45+1, penalty scored by Bruno Fernandes",
       },
       {
@@ -381,6 +383,7 @@ describe("goal detail", () => {
         side: "home",
         kind: "goal",
         scorer: "H. Maguire (o.g.)",
+        score: "2-1",
         tip: "Goal for Liverpool (2-1), minute 80, own goal by Harry Maguire",
       },
     ]);

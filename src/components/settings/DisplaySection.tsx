@@ -1,5 +1,6 @@
 import { type ReactNode, useState } from "react";
 import { readClubColours, writeClubColours } from "../../lib/clubColourSetting.js";
+import { readGoalScores, writeGoalScores } from "../../lib/goalScoreSetting.js";
 import {
   CALENDAR_DAYS_MAX,
   CALENDAR_DAYS_MIN,
@@ -166,6 +167,7 @@ export function DisplaySection() {
   const [topColumns, setTopColumns] = useState(readTopColumns);
   const [calendarDays, setCalendarDays] = useState(readCalendarDays);
   const [clubColours, setClubColours] = useState(readClubColours);
+  const [goalScores, setGoalScores] = useState(readGoalScores);
   const [liveScores, setLiveScores] = useState(readLiveScores);
   const [liveTables, setLiveTables] = useState(readLiveTables);
   const [theme, setTheme] = useState<Theme>(readTheme);
@@ -195,6 +197,16 @@ export function DisplaySection() {
             onChange={(on) => {
               setClubColours(on);
               writeClubColours(on);
+            }}
+          />
+        </SettingRow>
+        <SettingRow label={t.goalScores} hint={t.goalScoresHint}>
+          <Switch
+            label={t.goalScores}
+            checked={goalScores}
+            onChange={(on) => {
+              setGoalScores(on);
+              writeGoalScores(on);
             }}
           />
         </SettingRow>

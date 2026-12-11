@@ -1475,6 +1475,11 @@ button {
 .goals .ga {
   color: var(--color-subtle);
 }
+.goals .gsc {
+  flex: none;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-subtle);
+}
 /* The TV panel of a match still to be played: one row per country. */
 .tv {
   list-style: none;

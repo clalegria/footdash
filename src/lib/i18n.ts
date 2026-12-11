@@ -194,6 +194,8 @@ export type Dictionary = {
   calendarDays: string;
   clubColours: string;
   clubColoursHint: string;
+  goalScores: string;
+  goalScoresHint: string;
   theme: string;
   themeLight: string;
   themeDark: string;
@@ -686,6 +688,8 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     calendarDays: "Dias no calendário",
     clubColours: "Cores dos clubes",
     clubColoursHint: "Mostrar as cores dos clubes nas tabelas, golos e assistências e calendário",
+    goalScores: "Resultado a cada golo",
+    goalScoresHint: "Mostrar o resultado depois de cada golo nos jogos do calendário, ex. (2-1)",
     theme: "Tema",
     themeLight: "Claro",
     themeDark: "Escuro",
@@ -1136,6 +1140,8 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     calendarDays: "Calendar days",
     clubColours: "Club colours",
     clubColoursHint: "Show clubs' colours in the tables, goals and assists and calendar",
+    goalScores: "Score after each goal",
+    goalScoresHint: "Show the score after each goal in the calendar's matches, e.g. (2-1)",
     theme: "Theme",
     themeLight: "Light",
     themeDark: "Dark",

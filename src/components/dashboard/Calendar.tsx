@@ -30,6 +30,7 @@ import {
   tvTitle,
   withClockStatus,
 } from "../../lib/dashboard.js";
+import { readGoalScores } from "../../lib/goalScoreSetting.js";
 import { daysAround } from "../../lib/layout.js";
 import { dayWindow, slotAt, startIndexFor } from "../../lib/phonePager.js";
 import type { RoundMatches } from "../../lib/roundTiers.js";
@@ -50,7 +51,7 @@ export type Lookups = {
   selectedTeamId: string | null;
 };
 
-/** The goals under a finished match: minute, scorer and assist; away goals are indented. */
+/** The goals under a finished match: minute, scorer, assist and, if chosen in the settings, the score after it; away goals are indented. */
 function GoalDetail({
   match,
   notime,
@@ -61,6 +62,7 @@ function GoalDetail({
   teams: { home: string; away: string };
 }) {
   const { lang, t } = useLang();
+  const [showScores] = useState(readGoalScores);
   return (
     <div className={notime ? "goals notime" : "goals"}>
       {goalLines(match, lang, teams).map((line) => (
@@ -75,6 +77,9 @@ function GoalDetail({
           ) : null}
           <span className="gs">{line.scorer}</span>
           {line.assist === undefined ? null : <span className="ga">{` · ${line.assist}`}</span>}
+          {showScores && line.score !== undefined ? (
+            <span className="gsc">{`(${line.score})`}</span>
+          ) : null}
         </div>
       ))}
     </div>
