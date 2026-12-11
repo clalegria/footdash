@@ -28,7 +28,7 @@ The Vite React app that reads `public/data/*.json`. Page design: `docs/design/pr
 - A "likely" channel (rights map) renders differently from a confirmed one. UK/ES/US
   channels show on hovering the PT channel and in an opened fixture; the all-goals toggle
   never opens a fixture's TV panel.
-- Show staleness: a `stale` source, or a check over 2 h old, puts one warning in the header (never names a provider).
+- Show staleness: a `stale` source, or a check over 2 h old, puts one warning in the footer and an amber icon in the header, never header text that could wrap the bar (never names a provider).
 - **Club colours** (`Team.colour`, ESPN's main `color` only): only the picked club (row, chip,
   calendar pill), a table leader's edge bar and the goals/assists lines; never on every name
   (too busy). A colour that vanishes into the card keeps it with a text-coloured outline,
@@ -37,7 +37,6 @@ The Vite React app that reads `public/data/*.json`. Page design: `docs/design/pr
 - A user-visible change adds a plain line to `src/lib/whatsNew.json` (newest day first, one entry per day; each item has `en` and `pt`); the About page shows it.
 - Routes are TanStack Router file routes in `src/routes/`; `routeTree.gen.ts` is generated,
   never edited.
-- **The owner's LG TV runs Chrome 87.** `vite.config.ts` adds a legacy bundle, lowers the
-  CSS and unwraps Tailwind's `@layer`s; never rely on `:has()`, `@container`, `dvh`,
-  `:where()`/`:is()` or newer `Intl` options for the desktop layout without a fallback.
-  `index.html` shows script errors on screen, for the TV.
+- **Target current browsers only.** The LG TV (Chrome 87) is no longer a target (owner,
+  2026-12-11); modern CSS and `Intl` are fine. The legacy bundle in `vite.config.ts` and the
+  error overlay in `index.html` are leftovers from it.

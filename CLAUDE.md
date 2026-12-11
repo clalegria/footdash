@@ -61,8 +61,7 @@ snapshot); not API-Football (free plan has no current season). Findings, quirks 
 - Conventional commits (`feat:`, `fix:`, `chore:`, `test:`, `refactor:`, `docs:`), small;
   CI's snapshot commits use `data:`.
 - TypeScript strict, no `any`; zod for every piece of external JSON, `yaml` for config.
-- Dates through `date-fns` in `src/lib/time.ts`; the Madeira zone through plain `Intl` there
-  (not `@date-fns/tz`, whose `longOffset` needs Chrome 95 and the TV runs Chrome 87).
+- Dates through `date-fns` in `src/lib/time.ts`; the Madeira zone through plain `Intl` there.
 - **Ask before adding a dependency** not in `package.json`; pre-approved: Radix primitives
   for shadcn/ui components. If pnpm's release-age policy rejects a version, take the
   previous stable one.
