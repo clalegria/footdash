@@ -3380,6 +3380,44 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401884704": {
+      "kickoffUtc": "2026-12-11T19:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-188057",
+          "scorerName": "Kenan Karaman",
+          "assistId": "espn-220538",
+          "assistName": "Nikola Katic",
+          "teamId": "schalke-04",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-40791",
+          "scorerName": "Moussa Sylla",
+          "assistId": "espn-198087",
+          "assistName": "Robin Gosens",
+          "teamId": "schalke-04",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-237224",
+          "scorerName": "Hwang Hee-Chan",
+          "assistId": "espn-318343",
+          "assistName": "Soufian El-Faouzi",
+          "teamId": "schalke-04",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-271130",
+          "scorerName": "Sebastiaan Bornauw",
+          "assistId": "espn-88865",
+          "assistName": "Fabio Vieira",
+          "teamId": "hamburg-sv",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

@@ -2991,6 +2991,24 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401885375": {
+      "kickoffUtc": "2026-12-11T20:15:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-5334947",
+          "scorerName": "Barbero",
+          "teamId": "arouca",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-384207",
+          "scorerName": "João Guilherme",
+          "teamId": "academico-de-viseu",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

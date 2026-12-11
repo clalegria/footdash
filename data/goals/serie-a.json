@@ -4034,6 +4034,50 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401874775": {
+      "kickoffUtc": "2026-12-11T19:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-356536",
+          "scorerName": "Farès Ghedjemis",
+          "assistId": "espn-252447",
+          "assistName": "Alessio Zerbin",
+          "teamId": "frosinone",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-238296",
+          "scorerName": "Romano Schmid",
+          "assistId": "espn-356536",
+          "assistName": "Farès Ghedjemis",
+          "teamId": "frosinone",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-342837",
+          "scorerName": "James Abankwah",
+          "teamId": "udinese",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-251388",
+          "scorerName": "Nicolò Zaniolo",
+          "assistId": "espn-221436",
+          "assistName": "Mërgim Vojvoda",
+          "teamId": "udinese",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-300001",
+          "scorerName": "Ilario Monterisi",
+          "assistId": "espn-236038",
+          "assistName": "Giacomo Calo",
+          "teamId": "frosinone",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

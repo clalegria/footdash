@@ -2894,6 +2894,24 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401878924": {
+      "kickoffUtc": "2026-12-11T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-343979",
+          "scorerName": "Kyan Vaesen",
+          "teamId": "oh-leuven",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-364234",
+          "scorerName": "Abdoul Traoré",
+          "teamId": "oh-leuven",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

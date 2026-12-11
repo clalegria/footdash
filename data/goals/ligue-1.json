@@ -3249,6 +3249,24 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401876375": {
+      "kickoffUtc": "2026-12-11T19:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-397384",
+          "scorerName": "Ismail Diallo",
+          "teamId": "toulouse",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-385000",
+          "scorerName": "Christ Tapé",
+          "teamId": "aj-auxerre",
+          "ownGoal": true
+        }
+      ]
     }
   }
 }

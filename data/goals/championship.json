@@ -6415,6 +6415,20 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401880099": {
+      "kickoffUtc": "2026-12-11T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-341273",
+          "scorerName": "Samuel Iling-Junior",
+          "assistId": "espn-255625",
+          "assistName": "Thelonius Bair",
+          "teamId": "bolton-wanderers",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
