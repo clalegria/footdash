@@ -2,81 +2,93 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-11T20:17:45.947Z",
+      "lastSuccessUtc": "2026-12-11T21:17:52.819Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-11T20:17:45.947Z",
+      "lastSuccessUtc": "2026-12-11T21:17:52.819Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-11T20:17:45.947Z",
+      "lastSuccessUtc": "2026-12-11T21:17:52.819Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-11T20:17:45.947Z",
+      "lastSuccessUtc": "2026-12-11T21:17:52.819Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-11T20:17:45.947Z",
+      "lastSuccessUtc": "2026-12-11T21:17:52.819Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-11T20:17:45.947Z",
+      "lastSuccessUtc": "2026-12-11T21:17:52.819Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-11T20:17:45.947Z",
+      "lastSuccessUtc": "2026-12-11T21:17:52.819Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-11T20:17:45.947Z",
+      "lastSuccessUtc": "2026-12-11T21:17:52.819Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-11T20:17:45.947Z",
+      "lastSuccessUtc": "2026-12-11T21:17:52.819Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-11T20:17:45.947Z",
+      "lastSuccessUtc": "2026-12-11T21:17:52.819Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-11T20:17:45.947Z",
+      "lastSuccessUtc": "2026-12-11T21:17:52.819Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-11T20:17:45.947Z",
+      "lastSuccessUtc": "2026-12-11T21:17:52.819Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-11T20:17:45.947Z",
+      "lastSuccessUtc": "2026-12-11T21:17:52.819Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-11T20:17:45.947Z",
+      "lastSuccessUtc": "2026-12-11T21:17:52.819Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-11T20:17:45.947Z",
+      "lastSuccessUtc": "2026-12-11T21:17:52.819Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "Xcg5rIoItTQ",
+      "title": "Académico, Penálti, Luís Silva, 17m | Académico - Arouca (Liga 26/27 #14)",
+      "publishedUtc": "2026-12-11T21:15:46Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "Di2V6pgTtEE",
+      "title": "O apito está demasiado fácil 🗣️  - NBA na sport tv - T5 | EP10",
+      "publishedUtc": "2026-12-11T20:35:02Z",
+      "channel": "Sport TV"
+    },
     {
       "id": "bYRPmHV1RCw",
       "title": "Çorum FK - Amed SF - Highlights/Özet | Trendyol Süper Lig - 2026/27",
@@ -5793,24 +5805,6 @@
       "id": "biWZ2xbqMf4",
       "title": "Golo de Gibbs-White | Nottingham Forest 2-0 Chelsea | Premier League 26/27",
       "publishedUtc": "2026-11-27T21:23:55Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "6_xABwBLDH8",
-      "title": "Resumo: Feirense 1-2 Portimonense - Liga Portugal Meu Super | sport tv",
-      "publishedUtc": "2026-11-27T20:41:53Z",
-      "channel": "Sport TV"
-    },
-    {
-      "id": "ukm0K3KRcdI",
-      "title": "McLaren'in Şampiyon Pilotu Lando Norris, beIN SPORTS'a Konuştu!",
-      "publishedUtc": "2026-11-27T20:33:39Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "quHjeLbw_5Q",
-      "title": "Golo de Igor Jesus | Nottingham Forest 1-0 Chelsea | Premier League 26/27",
-      "publishedUtc": "2026-11-27T20:24:54Z",
       "channel": "DAZN Portugal"
     }
   ]

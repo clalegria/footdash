@@ -2295,6 +2295,42 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401881726": {
+      "kickoffUtc": "2026-12-11T18:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-388097",
+          "scorerName": "Marco Hoffman",
+          "teamId": "tsv-hartberg",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-388097",
+          "scorerName": "Marco Hoffman",
+          "teamId": "tsv-hartberg",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-364943",
+          "scorerName": "Oliver Lukic",
+          "teamId": "tsv-hartberg",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-388097",
+          "scorerName": "Marco Hoffman",
+          "teamId": "tsv-hartberg",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-319397",
+          "scorerName": "Angelo Gattermayer",
+          "teamId": "tsv-hartberg",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
