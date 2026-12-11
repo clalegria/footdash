@@ -50,9 +50,10 @@ import {
   type Tier,
   tierOf,
 } from "../lib/teamTiers.js";
+import { applyTheme, readTheme, THEMES, type Theme } from "../lib/theme.js";
 import type { Competition, RoundId, RoundTier, Snapshot, Team } from "../model.js";
 
-/** `/settings?tab=teams`: tabs for display (zoom, columns, days), which teams and which cup rounds are main and secondary. */
+/** `/settings?tab=teams`: tabs for display (zoom, columns, days, theme), which teams and which cup rounds are main and secondary. */
 export const Route = createFileRoute("/settings")({
   validateSearch: settingsSearch,
   component: Settings,
@@ -164,6 +165,14 @@ function DisplaySection() {
   const [clubColours, setClubColours] = useState(readClubColours);
   const [liveScores, setLiveScores] = useState(readLiveScores);
   const [liveTables, setLiveTables] = useState(readLiveTables);
+  const [theme, setTheme] = useState<Theme>(readTheme);
+  const themeLabels: Record<Theme, string> = {
+    light: t.themeLight,
+    dark: t.themeDark,
+    dim: t.themeDim,
+    blue: t.themeBlue,
+    sand: t.themeSand,
+  };
 
   return (
     <section className="settings-section" aria-labelledby="display-heading">
@@ -286,6 +295,25 @@ function DisplaySection() {
         </fieldset>
       </div>
       <p className="hint">{t.liveTablesHint}</p>
+      <div className="setting-row">
+        <span>{t.theme}</span>
+        <fieldset className="interest" aria-label={t.theme}>
+          {THEMES.map((id) => (
+            <button
+              key={id}
+              type="button"
+              className="interest-btn"
+              aria-pressed={theme === id}
+              onClick={() => {
+                setTheme(id);
+                applyTheme(id);
+              }}
+            >
+              {themeLabels[id]}
+            </button>
+          ))}
+        </fieldset>
+      </div>
     </section>
   );
 }

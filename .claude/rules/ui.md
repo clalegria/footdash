@@ -11,9 +11,11 @@ The Vite React app that reads `public/data/*.json`. Page design: `docs/design/pr
 - **Times**: convert UTC to `Atlantic/Madeira` only through `src/lib/time.ts`; 24h clock.
 - **Every label comes from the PT/EN dictionary**, never a literal in a component; dates
   follow the language too. PT is the default.
-- **Theme**: dark is plain `:root`, light overrides on `:root[data-theme="light"]` (never a
-  nested `@theme`). Light is the default: a blocking script in `index.html` sets it
-  before first paint unless the stored choice is dark.
+- **Theme**: palettes on `data-theme`, their family on `data-tone` (light or dark). Dark is
+  plain `:root`, light-family tokens sit on `:root[data-tone="light"]`, every other palette
+  overrides on its own `[data-theme]` (never a nested `@theme`). Rules that differ by family
+  test `data-tone`, never a palette id. A blocking script in `index.html` sets both before
+  first paint (default light). Chosen on /settings (Display), not in the header.
 - Remembered choices go in `localStorage`, every access in try/catch.
 - **Mobile-first.** Check a layout at phone width before desktop.
 - **Never fetch a provider from the browser**, except `src/live/`: one keyless ESPN check per

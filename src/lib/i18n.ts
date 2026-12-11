@@ -21,8 +21,6 @@ export type Dictionary = {
   loading: string;
   loadFailed: string;
   loadFailedHint: string;
-  themeToLight: string;
-  themeToDark: string;
   zoom: string;
   zoomReset: string;
   langGroup: string;
@@ -188,6 +186,12 @@ export type Dictionary = {
   calendarDays: string;
   clubColours: string;
   clubColoursHint: string;
+  theme: string;
+  themeLight: string;
+  themeDark: string;
+  themeDim: string;
+  themeBlue: string;
+  themeSand: string;
   liveScores: string;
   liveScoresHint: string;
   liveTables: string;
@@ -257,8 +261,6 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     loading: "A carregar…",
     loadFailed: "Não foi possível carregar os dados.",
     loadFailedHint: "Corre pnpm pull-data (ou pnpm ingest) para gerar public/data/dashboard.json.",
-    themeToLight: "Mudar para tema claro",
-    themeToDark: "Mudar para tema escuro",
     zoom: "Tamanho do texto",
     zoomReset: "Repor tamanho",
     langGroup: "Idioma",
@@ -654,6 +656,12 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     calendarDays: "Dias no calendário",
     clubColours: "Cores dos clubes",
     clubColoursHint: "Mostrar as cores dos clubes nas tabelas, golos e assistências e calendário",
+    theme: "Tema",
+    themeLight: "Claro",
+    themeDark: "Escuro",
+    themeDim: "Escuro suave",
+    themeBlue: "Azul claro",
+    themeSand: "Areia",
     liveScores: "Resultados ao vivo",
     liveScoresHint:
       "Consultar a ESPN para os resultados dos jogos a decorrer quando abres a página",
@@ -685,8 +693,6 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     loading: "Loading…",
     loadFailed: "Could not load the data.",
     loadFailedHint: "Run pnpm pull-data (or pnpm ingest) to generate public/data/dashboard.json.",
-    themeToLight: "Switch to light theme",
-    themeToDark: "Switch to dark theme",
     zoom: "Text size",
     zoomReset: "Reset size",
     langGroup: "Language",
@@ -1080,6 +1086,12 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     calendarDays: "Calendar days",
     clubColours: "Club colours",
     clubColoursHint: "Show clubs' colours in the tables, goals and assists and calendar",
+    theme: "Theme",
+    themeLight: "Light",
+    themeDark: "Dark",
+    themeDim: "Dim",
+    themeBlue: "Light blue",
+    themeSand: "Sand",
     liveScores: "Live scores",
     liveScoresHint: "Check ESPN for scores of matches in play when the page opens",
     liveTables: "Live tables",

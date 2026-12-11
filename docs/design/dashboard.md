@@ -3,7 +3,7 @@ The home page, as built. Baseline: mockup v2, `docs/design/mockups/v2.html`, liv
 https://claude.ai/artifact/5Jwv5ouwc2r1HKWSTwM1At (sample data, frozen at Sun 22 Nov 09:00).
 
 ## Desktop (DECIDED, owner approved v2 as the baseline, 2026-11-22)
-- **One screen, no page scroll** at ~1440×900. Theme and PT/EN toggles top right; a
+- **One screen, no page scroll** at ~1440×900. PT/EN toggle and settings gear top right; a
   footer line with the last check time.
 - **Top half**: 7 equal columns: Liga Portugal, PL, La Liga, Serie A, Bundesliga,
   Ligue 1, Champions League. Each is the full table with only `#`, team (short name),

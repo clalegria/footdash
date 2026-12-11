@@ -2,9 +2,10 @@
 
 /*
  * Design tokens in the shadcn/ui shape, as in alt-hist-race-sim: every colour is
- * a CSS variable. Dark is plain `:root`; light (the default) overrides the same
- * variables on `:root[data-theme="light"]`, set by the blocking script in
- * index.html unless the reader chose dark, and by ThemeToggle. `static` keeps tokens that no Tailwind utility
+ * a CSS variable. Dark is plain `:root`; the light family (light, the default, blue,
+ * sand) overrides them on `:root[data-tone="light"]`, and each palette (`data-theme`:
+ * dim, blue, sand) then overrides its own tokens. Both attributes are set by the
+ * blocking script in index.html and by the theme setting on /settings. `static` keeps tokens that no Tailwind utility
  * uses (the dashboard below styles itself with plain classes) in the output.
  * Graphite neutrals (hue 250) with a pitch-green primary; the dashboard classes
  * are ported from docs/design/mockups/v2.html.
@@ -51,7 +52,7 @@
   }
 }
 
-:root[data-theme="light"] {
+:root[data-tone="light"] {
   --color-background: oklch(95.5% 0.005 250);
   --color-foreground: oklch(18% 0.015 250);
   --color-card: oklch(99.5% 0.002 250);
@@ -73,6 +74,77 @@
   --color-card-header-eu: oklch(88% 0.05 255);
   --color-card-header-sa: oklch(90% 0.06 88);
   color-scheme: light;
+}
+
+/* Palettes: each overrides every token of its family (dim is dark, blue and sand are light). */
+:root[data-theme="dim"] {
+  --color-background: oklch(31% 0.02 250);
+  --color-foreground: oklch(93% 0.006 250);
+  --color-card-foreground: oklch(93% 0.006 250);
+  --color-card: oklch(35.5% 0.022 250);
+  --color-card-header: oklch(40% 0.024 250);
+  --color-muted: oklch(38% 0.022 250);
+  --color-muted-foreground: oklch(80% 0.015 250);
+  --color-subtle: oklch(72% 0.015 250);
+  --color-row-alt: oklch(37.5% 0.022 250);
+  --color-border: oklch(43% 0.022 250);
+  --color-accent: oklch(42% 0.024 250);
+  --color-primary: oklch(80% 0.13 155);
+  --color-primary-foreground: oklch(24% 0.03 155);
+  --color-primary-soft: oklch(80% 0.13 155 / 0.15);
+  --color-win: oklch(80% 0.13 155);
+  --color-draw: oklch(78% 0.02 250);
+  --color-loss: oklch(74% 0.14 25);
+  --color-warn: oklch(85% 0.13 85);
+  --color-card-header-eu: oklch(41% 0.06 260);
+  --color-card-header-sa: oklch(42% 0.05 85);
+  color-scheme: dark;
+}
+
+:root[data-theme="blue"] {
+  --color-background: oklch(96% 0.01 255);
+  --color-foreground: oklch(20% 0.04 260);
+  --color-card-foreground: oklch(20% 0.04 260);
+  --color-card: oklch(100% 0 0);
+  --color-card-header: oklch(91% 0.03 258);
+  --color-muted: oklch(95% 0.012 255);
+  --color-muted-foreground: oklch(43% 0.04 260);
+  --color-subtle: oklch(50% 0.035 260);
+  --color-row-alt: oklch(97.5% 0.008 255);
+  --color-border: oklch(87% 0.025 258);
+  --color-accent: oklch(89% 0.03 258);
+  --color-primary: oklch(45% 0.17 262);
+  --color-primary-foreground: oklch(98% 0.01 260);
+  --color-primary-soft: oklch(45% 0.17 262 / 0.1);
+  --color-win: oklch(53% 0.15 150);
+  --color-draw: oklch(58% 0.02 260);
+  --color-loss: oklch(52% 0.19 25);
+  --color-warn: oklch(58% 0.14 70);
+  --color-card-header-eu: oklch(86% 0.06 262);
+  --color-card-header-sa: oklch(90% 0.06 88);
+}
+
+:root[data-theme="sand"] {
+  --color-background: oklch(94% 0.008 70);
+  --color-foreground: oklch(22% 0.015 60);
+  --color-card-foreground: oklch(22% 0.015 60);
+  --color-card: oklch(98.5% 0.004 70);
+  --color-card-header: oklch(90% 0.012 70);
+  --color-muted: oklch(93% 0.009 70);
+  --color-muted-foreground: oklch(45% 0.02 60);
+  --color-subtle: oklch(52% 0.018 60);
+  --color-row-alt: oklch(96.5% 0.006 70);
+  --color-border: oklch(86% 0.012 70);
+  --color-accent: oklch(88% 0.012 70);
+  --color-primary: oklch(52% 0.13 55);
+  --color-primary-foreground: oklch(98% 0.01 70);
+  --color-primary-soft: oklch(52% 0.13 55 / 0.1);
+  --color-win: oklch(52% 0.14 150);
+  --color-draw: oklch(57% 0.015 60);
+  --color-loss: oklch(52% 0.19 25);
+  --color-warn: oklch(56% 0.15 40);
+  --color-card-header-eu: oklch(88% 0.045 255);
+  --color-card-header-sa: oklch(90% 0.06 95);
 }
 
 html,
@@ -833,8 +905,8 @@ button {
   background: var(--c);
   color: var(--on-c);
 }
-:root[data-theme="light"] .club-wash.faint-light,
-:root:not([data-theme="light"]) .club-wash.faint-dark {
+:root[data-tone="light"] .club-wash.faint-light,
+:root:not([data-tone="light"]) .club-wash.faint-dark {
   box-shadow: inset 0 0 0 1px var(--color-foreground);
 }
 /* The picked club's row fills with its colour (--c) and the text colour on it (--on-c), bold,
@@ -879,8 +951,8 @@ button {
   font-weight: 700;
   box-shadow: inset 3px 0 0 var(--on-c);
 }
-:root[data-theme="light"] .team-chip.sel-colour.faint-light,
-:root:not([data-theme="light"]) .team-chip.sel-colour.faint-dark {
+:root[data-tone="light"] .team-chip.sel-colour.faint-light,
+:root:not([data-tone="light"]) .team-chip.sel-colour.faint-dark {
   border-color: var(--color-foreground);
 }
 .fw {
@@ -912,8 +984,8 @@ button {
 .tbl tbody tr.club-row td:first-child {
   box-shadow: inset 4px 0 0 var(--c);
 }
-:root[data-theme="light"] .tbl tbody tr.club-row.faint-light td:first-child,
-:root:not([data-theme="light"]) .tbl tbody tr.club-row.faint-dark td:first-child {
+:root[data-tone="light"] .tbl tbody tr.club-row.faint-light td:first-child,
+:root:not([data-tone="light"]) .tbl tbody tr.club-row.faint-dark td:first-child {
   /* Too thin to outline: the colour is lifted towards the text colour so it shows. */
   box-shadow: inset 4px 0 0 color-mix(in srgb, var(--c) 60%, var(--color-foreground));
 }
@@ -995,8 +1067,8 @@ button {
 .sc .row.club-row .tla {
   color: inherit;
 }
-:root[data-theme="light"] .sc .row.club-row.faint-light,
-:root:not([data-theme="light"]) .sc .row.club-row.faint-dark {
+:root[data-tone="light"] .sc .row.club-row.faint-light,
+:root:not([data-tone="light"]) .sc .row.club-row.faint-dark {
   box-shadow: inset 0 0 0 1px var(--color-foreground);
 }
 
@@ -2142,21 +2214,21 @@ button {
 }
 /* Kept here so it follows the .grp rule above it in specificity. A faint picked colour: a text-coloured outline round the row (top and bottom on every cell,
    the ends on the first and last), with the bar. */
-:root[data-theme="light"] .tbl tbody tr.sel-colour.faint-light td,
-:root:not([data-theme="light"]) .tbl tbody tr.sel-colour.faint-dark td {
+:root[data-tone="light"] .tbl tbody tr.sel-colour.faint-light td,
+:root:not([data-tone="light"]) .tbl tbody tr.sel-colour.faint-dark td {
   box-shadow:
     inset 0 1px 0 var(--color-foreground),
     inset 0 -1px 0 var(--color-foreground);
 }
-:root[data-theme="light"] .tbl tbody tr.sel-colour.faint-light td:first-child,
-:root:not([data-theme="light"]) .tbl tbody tr.sel-colour.faint-dark td:first-child {
+:root[data-tone="light"] .tbl tbody tr.sel-colour.faint-light td:first-child,
+:root:not([data-tone="light"]) .tbl tbody tr.sel-colour.faint-dark td:first-child {
   box-shadow:
     inset 4px 0 0 var(--on-c),
     inset 0 1px 0 var(--color-foreground),
     inset 0 -1px 0 var(--color-foreground);
 }
-:root[data-theme="light"] .tbl tbody tr.sel-colour.faint-light td:last-child,
-:root:not([data-theme="light"]) .tbl tbody tr.sel-colour.faint-dark td:last-child {
+:root[data-tone="light"] .tbl tbody tr.sel-colour.faint-light td:last-child,
+:root:not([data-tone="light"]) .tbl tbody tr.sel-colour.faint-dark td:last-child {
   box-shadow:
     inset -1px 0 0 var(--color-foreground),
     inset 0 1px 0 var(--color-foreground),
@@ -2221,8 +2293,8 @@ button {
   background: var(--c);
   color: var(--on-c);
 }
-:root[data-theme="light"] .ties .team-pick.sel.sel-colour.faint-light,
-:root:not([data-theme="light"]) .ties .team-pick.sel.sel-colour.faint-dark {
+:root[data-tone="light"] .ties .team-pick.sel.sel-colour.faint-light,
+:root:not([data-tone="light"]) .ties .team-pick.sel.sel-colour.faint-dark {
   box-shadow: inset 0 0 0 1px var(--color-foreground);
 }
 .ties .team-pick:hover:not(.sel) {

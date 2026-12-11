@@ -1,7 +1,6 @@
 import { Link, useLocation } from "@tanstack/react-router";
 import { useLang } from "./LangProvider.js";
 import { LangToggle } from "./LangToggle.js";
-import { ThemeToggle } from "./ThemeToggle.js";
 
 type HeaderProps = {
   /** Already translated; shown in amber only when the data is stale or the check is overdue. */
@@ -43,7 +42,7 @@ function BackIcon() {
   );
 }
 
-/** The top bar of every page: brand (a link home), then the page's extras, then the toggles. */
+/** The top bar of every page: brand (a link home), then the page's extras, then the language toggle and the gear. */
 export function Header({ warning }: HeaderProps) {
   const { t } = useLang();
   // On every page but the dashboard the gear's place holds the way back to the dashboard.
@@ -68,7 +67,6 @@ export function Header({ warning }: HeaderProps) {
       {warning === undefined ? null : <span className="warning">{warning}</span>}
       <div className="toggles">
         <LangToggle />
-        <ThemeToggle />
         {notDashboard ? (
           <Link to="/" className="icon-btn" aria-label={t.back} title={t.back}>
             <BackIcon />

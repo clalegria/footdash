@@ -37,8 +37,8 @@ domestic cup belongs to its league (the league's `cups:`) and follows that leagu
 - DECIDED (2026-11-29): `/about` has four tabs (About, What's new, Known issues, Submit bug: `?tab=`), its prose in PT and EN following the language toggle (the PT marked as AI-translated); every page ends in one footer row with the credit line and links to `/about` and `/about?tab=submit-bug` (the dashboard's also says when the data was checked). Bug reports go to a Google Form (`src/lib/bugReport.ts`).
 
 ## UI
-Mobile-first. Top-right toggles, both remembered per browser:
-- DECIDED: **theme**, light by default, dark on request.
+Mobile-first. Top right: the language toggle and the settings gear, remembered per browser:
+- DECIDED (2026-12-11): **theme** is a setting on /settings' Display tab, not in the header; five themes (light, dark, dim, blue, sand), light by default.
 - DECIDED: **language**, Portuguese (default) or English; dates follow it (`Sáb 21 Nov` /
   `Sat 21 Nov`). Team and competition names are the provider's (English), except national teams
   (`Polónia` / `Poland`); Portuguese club names are on the roadmap.

@@ -97,17 +97,22 @@
     </script>
     <script>
       // Runs before first paint so nobody sees a flash of the wrong theme. Light is
-      // the default: every reader gets it unless they chose dark (key shared with
-      // src/lib/theme.ts). Dark stays the plain CSS, so this script sets light.
+      // the default: every reader gets it unless they chose another palette (key and
+      // ids shared with src/lib/theme.ts). data-theme is the palette, data-tone its
+      // family; dark is the plain CSS, so dark and dim are tone "dark".
       let storedTheme = null;
       try {
         storedTheme = localStorage.getItem("footdash-theme");
       } catch {
         // Storage can throw outright; the default theme is a fine answer.
       }
-      if (storedTheme !== "dark") {
-        document.documentElement.setAttribute("data-theme", "light");
-      }
+      const themeIds = ["light", "dark", "dim", "blue", "sand"];
+      const theme = themeIds.indexOf(storedTheme) >= 0 ? storedTheme : "light";
+      document.documentElement.setAttribute("data-theme", theme);
+      document.documentElement.setAttribute(
+        "data-tone",
+        theme === "dark" || theme === "dim" ? "dark" : "light",
+      );
       // The same for the interface size. The key and the 0.8 to 1.4 limits are
       // shared with src/lib/zoom.ts; anything else leaves the CSS default.
       try {

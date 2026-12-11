@@ -1,26 +1,37 @@
 /**
- * Light and dark, chosen explicitly rather than inherited from the system.
+ * Five themes, chosen explicitly rather than inherited from the system.
  *
- * Light is the default. Dark is what plain `:root` carries in `index.css` and light
- * an override hung off `data-theme="light"` on the document element, which the
- * script in index.html sets before first paint unless the reader chose dark. A page
- * with JavaScript disabled renders dark, which is still a styled page.
+ * Light is the default. The document element carries `data-theme` (the palette) and
+ * `data-tone` (its family, light or dark). Dark is what plain `:root` carries in
+ * `index.css`; the light family overrides it on `data-tone="light"`, and dim, blue and
+ * sand override their own tokens on `data-theme`. The script in index.html sets both
+ * before first paint. A page with JavaScript disabled renders dark, which is still a
+ * styled page.
  */
 
-export type Theme = "dark" | "light";
+export type Theme = "light" | "dark" | "dim" | "blue" | "sand";
+
+/** Every theme, in the order the settings buttons show them. */
+export const THEMES: Theme[] = ["light", "dark", "dim", "blue", "sand"];
+
+/** The family a palette belongs to: rules that differ by family test this, not the id. */
+export function toneOf(theme: Theme): "light" | "dark" {
+  return theme === "dark" || theme === "dim" ? "dark" : "light";
+}
 
 export const DEFAULT_THEME: Theme = "light";
 
 /** Where the choice is remembered between visits. Also read by the script in index.html. */
 const STORAGE_KEY = "footdash-theme";
 
-export function otherTheme(theme: Theme): Theme {
-  return theme === "dark" ? "light" : "dark";
-}
-
 /** Reads a stored value, falling back for anything that is not a known theme. */
 export function parseTheme(raw: string | null): Theme {
-  return raw === "light" || raw === "dark" ? raw : DEFAULT_THEME;
+  for (const theme of THEMES) {
+    if (raw === theme) {
+      return theme;
+    }
+  }
+  return DEFAULT_THEME;
 }
 
 /**
@@ -42,6 +53,7 @@ export function readTheme(): Theme {
 export function applyTheme(theme: Theme): void {
   if (typeof document !== "undefined") {
     document.documentElement.setAttribute("data-theme", theme);
+    document.documentElement.setAttribute("data-tone", toneOf(theme));
   }
   if (typeof localStorage === "undefined") {
     return;
