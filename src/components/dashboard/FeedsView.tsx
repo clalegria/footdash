@@ -10,6 +10,7 @@ import {
 import { formatAge, formatDuration } from "../../lib/time.js";
 import { useIsPhone } from "../../lib/useIsPhone.js";
 import type { FeedColumnId, FeedsSnapshot } from "../../model.js";
+import { Flag } from "../Flag.js";
 import { useLang } from "../LangProvider.js";
 
 export type FeedsState =
@@ -79,6 +80,39 @@ function FeedRow({
 }
 
 /** One column of the feeds view: a card styled like a league's, scrolling when its links do not fit. */
+/** The mark before a column title: a flag for the press, a small glyph for the rest. */
+function FeedIcon({ column }: { column: FeedColumnId }) {
+  const { t } = useLang();
+  if (column === "pt-news") {
+    return <Flag code="pt" title={t.tvCountry.pt} />;
+  }
+  if (column === "en-news") {
+    return <Flag code="gb" title={t.tvCountry.gb} />;
+  }
+  if (column === "podcasts") {
+    // A microphone
+    return (
+      <svg className="feed-icon" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true">
+        <rect x="9" y="2" width="6" height="12" rx="3" fill="currentColor" />
+        <path
+          d="M5 11a7 7 0 0 0 14 0M12 18v4M8 22h8"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="2"
+          strokeLinecap="round"
+        />
+      </svg>
+    );
+  }
+  // The YouTube play button
+  return (
+    <svg className="feed-icon" width="16" height="12" viewBox="0 0 24 17" aria-hidden="true">
+      <rect width="24" height="17" rx="4" fill="#ff0000" />
+      <path d="M9.5 4.5v8l7-4z" fill="#ffffff" />
+    </svg>
+  );
+}
+
 function FeedCard({
   feeds,
   column,
@@ -95,7 +129,10 @@ function FeedCard({
   return (
     <section className="lg feed-card" aria-label={t.feedColumnTitle(column)}>
       <div className="lg-head">
-        <h2>{t.feedColumnTitle(column)}</h2>
+        <h2>
+          <FeedIcon column={column} />
+          {t.feedColumnTitle(column)}
+        </h2>
       </div>
       <div className="feed-list">
         {items.length === 0 ? (

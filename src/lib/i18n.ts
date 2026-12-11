@@ -407,7 +407,7 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
       column === "pt-news"
         ? "Imprensa portuguesa"
         : column === "en-news"
-          ? "Imprensa inglesa"
+          ? "Imprensa britânica"
           : column === "podcasts"
             ? "Podcasts"
             : "YouTube",
@@ -854,7 +854,7 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
       column === "pt-news"
         ? "Portuguese press"
         : column === "en-news"
-          ? "English press"
+          ? "British press"
           : column === "podcasts"
             ? "Podcasts"
             : "YouTube",

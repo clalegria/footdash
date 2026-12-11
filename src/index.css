@@ -3019,3 +3019,6 @@ button {
     font-size: 11px;
   }
 }
+.feed-icon {
+  flex: none;
+}
