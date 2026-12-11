@@ -391,6 +391,41 @@ describe("resolveCountries", () => {
     expect(result[0]?.country).toBe("pt");
   });
 
+  function cupMatch(competitionId: string, homeId: string, awayId: string): Match {
+    return {
+      id: `${competitionId}-${homeId}`,
+      competitionId,
+      kickoffUtc: "2026-11-01T15:00:00Z",
+      status: "FINISHED",
+      home: { id: homeId, name: homeId },
+      away: { id: awayId, name: awayId },
+      importance: 0,
+      source: "espn",
+    };
+  }
+
+  it("falls back to a domestic cup the club plays in", () => {
+    const cups = [...competitions, competitionOf("fa", "gb-eng")];
+    const result = resolveCountries([teamOf("minnow")], cups, [], {}, [
+      cupMatch("fa", "minnow", "b"),
+    ]);
+    expect(result[0]?.country).toBe("gb-eng");
+  });
+
+  it("prefers a league table over a cup", () => {
+    const cups = [competitionOf("fa", "gb-eng"), ...competitions];
+    const result = resolveCountries([teamOf("a")], cups, [rowOf("por", "a")], {}, [
+      cupMatch("fa", "a", "b"),
+    ]);
+    expect(result[0]?.country).toBe("pt");
+  });
+
+  it("never takes a country from a national competition's match", () => {
+    const worldCup = { ...competitionOf("wc", "world"), tier: "N" as const };
+    const result = resolveCountries([teamOf("a")], [worldCup], [], {}, [cupMatch("wc", "a", "b")]);
+    expect(result[0]?.country).toBeUndefined();
+  });
+
   it("drops a stale country when nothing resolves one", () => {
     const result = resolveCountries([teamOf("a", "xx")], competitions, [], {});
     expect(result[0] !== undefined && "country" in result[0]).toBe(false);

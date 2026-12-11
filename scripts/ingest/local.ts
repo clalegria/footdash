@@ -93,14 +93,28 @@ function withConfig(
 /**
  * Each team with its country: the override if there is one, else the flag of the first
  * competition (in `competitions` order) where it has a standing row and that has a flag
- * other than a continental one ("eu", "eu-*", "conmebol"), else none. Teams are rebuilt, so a stale value goes.
+ * other than a continental one ("eu", "eu-*", "conmebol"), else the flag of the first such
+ * club competition where it plays a match (a lower-league side in a domestic cup), else none.
+ * Teams are rebuilt, so a stale value goes.
  */
 export function resolveCountries(
   teams: Team[],
   competitions: Competition[],
   standings: StandingRow[],
   overrides: Record<string, string>,
+  matches: Match[] = [],
 ): Team[] {
+  // Who plays in each competition, built once: teams × matches would be slow.
+  const playersByCompetition = new Map<string, Set<string>>();
+  for (const match of matches) {
+    let players = playersByCompetition.get(match.competitionId);
+    if (players === undefined) {
+      players = new Set<string>();
+      playersByCompetition.set(match.competitionId, players);
+    }
+    players.add(match.home.id);
+    players.add(match.away.id);
+  }
   return teams.map((team) => {
     const { country: _stale, ...rest } = team;
     const override = overrides[team.id];
@@ -112,6 +126,14 @@ export function resolveCountries(
         (row) => row.competitionId === competition.id && row.teamId === team.id,
       );
       if (inTable) return { ...rest, country: flag };
+    }
+    // National competitions' flags are regions (world, caf), never a club's country.
+    for (const competition of competitions) {
+      const flag = competition.flag;
+      if (flag === undefined || isContinentalFlag(flag) || competition.tier === "N") continue;
+      if (playersByCompetition.get(competition.id)?.has(team.id) === true) {
+        return { ...rest, country: flag };
+      }
     }
     return rest;
   });
@@ -234,7 +256,8 @@ export function applyConfig(snapshot: Snapshot, options: ConfigOptions): ConfigR
     teams = teams.filter((team) => referenced.has(team.id));
   }
 
-  teams = resolveCountries(teams, kept, standings, options.countries);
+  const allMatches = [...matches, ...phases.flatMap((phase) => phase.matches)];
+  teams = resolveCountries(teams, kept, standings, options.countries, allMatches);
   teams = applyColourOverrides(teams, options.colours);
   // A national team's flag comes from national-teams.yaml, not from a table.
   const nationalCompetitionIds = new Set(kept.filter((c) => c.tier === "N").map((c) => c.id));
