@@ -3048,6 +3048,36 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401888364": {
+      "kickoffUtc": "2026-12-11T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-230757",
+          "scorerName": "Çaglar Söyüncü",
+          "teamId": "amed-sfk",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-356402",
+          "scorerName": "Gift Orban",
+          "teamId": "amed-sfk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-356402",
+          "scorerName": "Gift Orban",
+          "teamId": "amed-sfk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-296553",
+          "scorerName": "Samuel Ballet",
+          "teamId": "amed-sfk",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
