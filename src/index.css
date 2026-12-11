@@ -12,7 +12,6 @@
  */
 @theme static {
   --font-sans: "Fira Sans", ui-sans-serif, system-ui, sans-serif;
-  --font-mono: "Fira Mono", ui-monospace, monospace;
 
   --color-background: oklch(24% 0.012 250);
   --color-foreground: oklch(88% 0.004 250);
@@ -43,8 +42,18 @@
 
 :root {
   color-scheme: dark;
-  /* The slider's 100%: everything a touch bigger, more on a phone. */
-  --base-zoom: 1.1;
+  /* The slider's 100%: the raw sizes on desktop (their text is set in whole px, see the end of
+     this file), a bit bigger on a phone. */
+  --base-zoom: 1;
+  /* Table geometry: the column header row and a body row. The desktop's are taller (end of file). */
+  --tbl-head-h: 14px;
+  --tbl-row-h: 15px;
+  /* The scorers strip under a full table, as drawn, and its line height and heading size. */
+  --sc-box-h: 67px;
+  --sc-row-h: 14px;
+  --sc-title-fs: 9px;
+  /* A mini card's body under its header, as drawn: the table's 5 rows and its leaders. */
+  --mini-body-h: 141px;
 }
 @media (max-width: 559px) {
   :root {
@@ -163,8 +172,8 @@ body,
 }
 
 /*
- * The whole page at 100% by default (a touch bigger than the raw sizes below: the
- * --base-zoom factor, 1.1, or 1.2 on a phone), scaled like the browser's zoom: every px size
+ * The whole page at 100% by default (the raw sizes below on desktop, --base-zoom 1; a touch
+ * bigger on a phone, 1.2), scaled like the browser's zoom: every px size
  * below scales together, so fixed row heights still fit their text. Percentage
  * heights still resolve against the viewport, so the page fills the screen as
  * before. The value comes from the --zoom custom property on the document element,
@@ -321,7 +330,6 @@ button {
   cursor: pointer;
   height: 28px;
   padding: 0 6px;
-  font-family: var(--font-mono);
   font-size: 11px;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
@@ -344,7 +352,6 @@ button {
   background: transparent;
   cursor: pointer;
   padding: 0 9px;
-  font-family: var(--font-mono);
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.06em;
@@ -397,24 +404,25 @@ button {
 /*
  * Matches mode (desktop): the tables area is never taller than one league header plus the
  * 5-row table, in every view. Stacked mini cards share that height and each table scrolls
- * inside its own box. The 2px is the card border, 27px the header, 14px the column header,
- * 15px a row, 3px for cut-line borders.
+ * inside its own box. The 2px is the card border, 27px the header, --tbl-head-h the column
+ * header, --tbl-row-h a row, 3px for cut-line borders.
  */
 @media (min-width: 1200px) {
   /*
    * Full tables (desktop): the tables area is one fixed height in every view (clubs,
    * national, feeds), so switching views never moves the calendar. It is a full league
-   * card's: 2px border, 27px header, the 20-row table box (14px + 20 * 15px + 5px), and the
-   * scorers strip below it (.sc, 67px as drawn). Matches mode is fixed the same way, below.
+   * card's: 2px border, 27px header, the 20-row table box (--tbl-head-h + 20 * --tbl-row-h +
+   * 5px), and the scorers strip below it (.sc, --sc-box-h as drawn). Matches mode is fixed the
+   * same way, below.
    * border-box keeps a sideways scroll bar inside the height in both.
    */
   .leagues:not(.compact) {
-    height: calc(2px + 27px + 14px + 20 * 15px + 5px + 67px);
+    height: calc(2px + 27px + var(--tbl-head-h) + 20 * var(--tbl-row-h) + 5px + var(--sc-box-h));
     box-sizing: border-box;
     grid-template-rows: minmax(0, 1fr);
   }
   .leagues.compact {
-    height: calc(2px + 27px + 14px + 5 * 15px + 3px);
+    height: calc(2px + 27px + var(--tbl-head-h) + 5 * var(--tbl-row-h) + 3px);
     box-sizing: border-box;
     grid-template-rows: minmax(0, 1fr);
   }
@@ -647,11 +655,13 @@ button {
   margin-left: 0;
 }
 /*
- * A table scrolls past 20 rows: the header row (14px) plus 20 body rows (15px), plus
- * a few px for the cut-line borders. A 20-team league fits; the 36-team UCL scrolls.
+ * A table scrolls past 20 rows: the header row (--tbl-head-h) plus 20 body rows
+ * (--tbl-row-h), plus a few px for the cut-line borders (14px + 20 * 15px + 5px with the
+ * narrow screens' sizes; the desktop's are taller, end of file). A 20-team league fits; the
+ * 36-team UCL scrolls.
  */
 .tbl-scroll {
-  max-height: calc(14px + 20 * 15px + 5px);
+  max-height: calc(var(--tbl-head-h) + 20 * var(--tbl-row-h) + 5px);
   overflow-y: auto;
   scrollbar-width: thin;
   scrollbar-color: var(--color-border) transparent;
@@ -662,7 +672,7 @@ button {
  * league table, which would grow the whole band and scroll the page.
  */
 .phase-bar + .tbl-scroll {
-  max-height: calc(14px + 20 * 15px + 5px - var(--phase-bar-h));
+  max-height: calc(var(--tbl-head-h) + 20 * var(--tbl-row-h) + 5px - var(--phase-bar-h));
 }
 /*
  * The cup bar takes room too: the box below the two bars is shorter by both. --cup-max is
@@ -670,7 +680,10 @@ button {
  */
 .cup-bar + .tbl-scroll,
 .cup-bar ~ .phase-bar + .tbl-scroll {
-  max-height: var(--cup-max, calc(14px + 20 * 15px + 5px - 2 * var(--phase-bar-h)));
+  max-height: var(
+    --cup-max,
+    calc(var(--tbl-head-h) + 20 * var(--tbl-row-h) + 5px - 2 * var(--phase-bar-h))
+  );
 }
 /*
  * The bar and its padding (about 21px with a Windows scroll bar) must not make the band
@@ -678,27 +691,37 @@ button {
  * tables show 2 rows fewer (30px) before they scroll inside.
  */
 .leagues.scroll:not(.compact) .tbl-scroll {
-  max-height: calc(14px + 18 * 15px + 5px);
+  max-height: calc(var(--tbl-head-h) + 18 * var(--tbl-row-h) + 5px);
 }
 .leagues.scroll:not(.compact) .phase-bar + .tbl-scroll {
-  max-height: calc(14px + 18 * 15px + 5px - var(--phase-bar-h));
+  max-height: calc(var(--tbl-head-h) + 18 * var(--tbl-row-h) + 5px - var(--phase-bar-h));
 }
 .leagues.scroll:not(.compact) .cup-bar + .tbl-scroll,
 .leagues.scroll:not(.compact) .cup-bar ~ .phase-bar + .tbl-scroll {
-  max-height: var(--cup-max, calc(14px + 18 * 15px + 5px - 2 * var(--phase-bar-h)));
+  max-height: var(
+    --cup-max,
+    calc(var(--tbl-head-h) + 18 * var(--tbl-row-h) + 5px - 2 * var(--phase-bar-h))
+  );
 }
 /*
  * A full league card showing a cup hides the league's scorers and assists (.sc), and the
  * cup's box fills the card: as tall as the league's own table plus .sc, or as the row
  * when a taller card beside it stretches it. contain: size keeps a long cup from making
- * the card taller. 2px border, 27px header, then the table (14px header, 15px rows) for
- * --league-rows teams (set on the card). --sc-h is .sc's height: border 1px, padding
- * 3px + 4px, heading 9px * 1.3 + 1px margin, three 14px rows.
+ * the card taller. 2px border, 27px header, then the table (--tbl-head-h header, --tbl-row-h
+ * rows) for --league-rows teams (set on the card). --sc-h is .sc's height: border 1px, padding
+ * 3px + 4px, heading (--sc-title-fs) * 1.3 + 1px margin, three --sc-row-h rows.
  */
 .leagues:not(.compact) .lg:has(> .cup-bar) {
   --cup-max: none;
-  --sc-h: calc(1px + 7px + 9px * 1.3 + 1px + 3 * 14px);
-  min-height: calc(2px + 27px + 14px + min(var(--league-rows, 20), 20) * 15px + var(--sc-h));
+  --sc-h: calc(1px + 7px + var(--sc-title-fs) * 1.3 + 1px + 3 * var(--sc-row-h));
+  min-height: calc(
+    2px +
+    27px +
+    var(--tbl-head-h) +
+    min(var(--league-rows, 20), 20) *
+    var(--tbl-row-h) +
+    var(--sc-h)
+  );
 }
 .leagues:not(.compact) .lg:has(> .cup-bar) > .cup-bar ~ .tbl-scroll {
   flex: 1 1 0;
@@ -706,7 +729,14 @@ button {
   contain: size;
 }
 .leagues.scroll:not(.compact) .lg:has(> .cup-bar) {
-  min-height: calc(2px + 27px + 14px + min(var(--league-rows, 18), 18) * 15px + var(--sc-h));
+  min-height: calc(
+    2px +
+    27px +
+    var(--tbl-head-h) +
+    min(var(--league-rows, 18), 18) *
+    var(--tbl-row-h) +
+    var(--sc-h)
+  );
 }
 /*
  * A mini card showing a cup keeps about its own size: its cup box scrolls inside (the
@@ -722,8 +752,8 @@ button {
 .app .leagues:not(.compact) .lg-stack > .lg:has(> .cup-bar) > .cup-bar ~ .tbl-scroll {
   flex: none;
   contain: none;
-  /* A mini's body under its header (table rows and scorers, ~141px) less the cup and stage bars. */
-  max-height: calc(141px - 2 * var(--phase-bar-h));
+  /* A mini's body under its header (table rows and scorers, --mini-body-h) less the cup and stage bars. */
+  max-height: calc(var(--mini-body-h) - 2 * var(--phase-bar-h));
   overflow-y: auto;
 }
 
@@ -740,7 +770,7 @@ button {
   background: var(--color-card);
   /* border-bottom does not stay with a sticky cell in a collapsed table; a shadow does. */
   box-shadow: inset 0 -1px 0 var(--color-border);
-  height: 14px;
+  height: var(--tbl-head-h);
   padding: 0 2px;
   text-align: left;
   white-space: nowrap;
@@ -752,7 +782,7 @@ button {
   color: var(--color-subtle);
 }
 .tbl td {
-  height: 15px;
+  height: var(--tbl-row-h);
   padding: 0 2px;
   line-height: 14px;
   white-space: nowrap;
@@ -761,7 +791,6 @@ button {
 }
 .tbl .num {
   text-align: right;
-  font-family: var(--font-mono);
   font-variant-numeric: tabular-nums;
   font-size: 10.5px;
 }
@@ -771,9 +800,6 @@ button {
 .tbl .pts {
   font-weight: 600;
   color: var(--color-foreground);
-}
-.tbl th.num {
-  font-family: var(--font-sans);
 }
 .c-pos {
   width: 18px;
@@ -814,7 +840,7 @@ button {
   background: var(--color-row-alt);
 }
 .tbl tbody tr.cut td {
-  border-bottom: 1px solid var(--color-muted-foreground);
+  border-bottom: 1px solid color-mix(in srgb, var(--color-subtle) 45%, transparent);
 }
 .tbl svg {
   display: block;
@@ -1006,7 +1032,7 @@ button {
 }
 .sc h3 {
   margin: 0 0 1px;
-  font-size: 9px;
+  font-size: var(--sc-title-fs);
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -1031,7 +1057,7 @@ button {
   gap: 4px;
   align-items: baseline;
   font-size: 11px;
-  line-height: 14px;
+  line-height: var(--sc-row-h);
 }
 .sc .who {
   overflow: hidden;
@@ -1039,37 +1065,40 @@ button {
   white-space: nowrap;
 }
 .sc .tla {
-  font-family: var(--font-mono);
   font-size: 9px;
   color: var(--color-subtle);
 }
 .sc .n {
-  font-family: var(--font-mono);
   font-variant-numeric: tabular-nums;
   font-weight: 600;
   min-width: 1.4ch;
   text-align: right;
 }
-/* A leader of a club with a colour: the whole line (name, club, count) is one band of it,
-   fading very slightly to the right. Every line has the band's padding, so all stay aligned;
-   a colour close to the card keeps it, outlined in the text colour (faint-*), as everywhere. */
+/* A leader of a club with a colour: the whole line (name, club, count) is a light wash of it
+   with a solid 3px edge, the text in its normal colours. Every line has the edge's padding, so
+   all stay aligned; a colour close to the card gets its edge lifted towards the text colour
+   (faint-*), as the table leader's bar. */
 .sc .row {
-  padding: 0 4px;
-  border-radius: 3px;
+  padding: 0 4px 0 7px;
 }
 .sc .row + .row {
   margin-top: 1px;
 }
 .sc .row.club-row {
-  background: linear-gradient(90deg, var(--c), color-mix(in srgb, var(--c) 85%, var(--color-card)));
-  color: var(--on-c);
+  background: color-mix(in srgb, var(--c) 18%, var(--color-card));
+  box-shadow: inset 3px 0 0 var(--c);
 }
-.sc .row.club-row .tla {
-  color: inherit;
+/* Chrome before 111 (the TV) has no color-mix: the build's fallback is a solid band of the
+   colour, so there the text takes the on-colour. */
+@supports not (color: color-mix(in lab, red, red)) {
+  .sc .row.club-row,
+  .sc .row.club-row .tla {
+    color: var(--on-c);
+  }
 }
 :root[data-tone="light"] .sc .row.club-row.faint-light,
 :root:not([data-tone="light"]) .sc .row.club-row.faint-dark {
-  box-shadow: inset 0 0 0 1px var(--color-foreground);
+  box-shadow: inset 3px 0 0 color-mix(in srgb, var(--c) 60%, var(--color-foreground));
 }
 
 /* ── Divider between the bands: toggles short tables ── */
@@ -1200,7 +1229,7 @@ button {
   font-weight: 700;
 }
 .day-head .cnt {
-  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 10px;
   font-weight: 500;
   color: var(--color-subtle);
@@ -1230,7 +1259,6 @@ button {
   white-space: nowrap;
 }
 .m .t {
-  font-family: var(--font-mono);
   font-variant-numeric: tabular-nums;
   font-size: 10px;
   font-weight: 600;
@@ -1241,13 +1269,12 @@ button {
   color: var(--color-subtle);
 }
 .m .score {
-  font-family: var(--font-mono);
   font-variant-numeric: tabular-nums;
   font-weight: 700;
 }
 /* After the score: "(4–2 g.p.)" or "a.p."; smaller and muted. The name cell ellipsises if tight. */
 .m .score-x {
-  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 0.85em;
   font-weight: 400;
   color: var(--color-subtle);
@@ -1258,7 +1285,6 @@ button {
 }
 .m .c {
   position: relative;
-  font-family: var(--font-mono);
   font-size: 8.5px;
   color: var(--color-subtle);
 }
@@ -1314,9 +1340,9 @@ button {
   text-align: right;
   /* Room for the slant of an italic (likely) channel, which overflow would clip. */
   padding-right: 2px;
-  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 9.5px;
-  color: var(--color-muted-foreground);
+  color: var(--color-subtle);
 }
 .m .r.likely {
   font-style: italic;
@@ -1324,11 +1350,12 @@ button {
 }
 .m .r a {
   display: inline-flex;
-  color: var(--color-primary);
+  color: var(--color-subtle);
   text-decoration: none;
 }
-.m .r a:hover {
-  color: var(--color-foreground);
+.m .r a:hover,
+.m:hover .r a {
+  color: var(--color-primary);
 }
 .m .r svg {
   width: 10px;
@@ -1342,26 +1369,19 @@ button {
 .m.b .r {
   color: var(--color-subtle);
 }
-/* Interest, 0-4: two main teams strongest, secondary quieter, neither near-grey. */
+/* Interest, 0-4: two main teams strongest, secondary quieter, neither near-grey. A tint and the
+   name's weight say it (no side bar: the lines stay calm). */
 .m.i4 {
   background: var(--color-primary-soft);
-  box-shadow: inset 3px 0 0 var(--color-primary);
 }
 .m.i4 .n {
   font-weight: 700;
 }
 .m.i3 {
   background: var(--color-primary-soft);
-  box-shadow: inset 2px 0 0 var(--color-primary);
 }
 .m.i3 .n {
   font-weight: 600;
-}
-.m.i2 {
-  box-shadow: inset 2px 0 0 var(--color-primary);
-}
-.m.i1 {
-  box-shadow: inset 2px 0 0 var(--color-muted-foreground);
 }
 .m.i0 .n {
   color: var(--color-subtle);
@@ -1401,7 +1421,7 @@ button {
   flex: none;
   width: 26px;
   text-align: right;
-  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
   color: var(--color-subtle);
 }
 /* A red card, drawn in CSS so it needs no asset and works in light and dark. */
@@ -1459,7 +1479,7 @@ button {
   border: 1px solid var(--color-border);
   background: transparent;
   color: var(--color-subtle);
-  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 10px;
   cursor: pointer;
 }
@@ -1928,7 +1948,6 @@ button {
 }
 .message .hint {
   color: var(--color-subtle);
-  font-family: var(--font-mono);
   font-size: 12px;
 }
 
@@ -1968,7 +1987,6 @@ button {
 }
 .settings .hint {
   color: var(--color-subtle);
-  font-family: var(--font-mono);
   font-size: 12px;
 }
 .settings-section {
@@ -1992,7 +2010,7 @@ button {
 }
 .counts {
   color: var(--color-subtle);
-  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
   font-size: 11px;
 }
 .reset-btn {
@@ -2205,7 +2223,7 @@ button {
   text-align: center;
 }
 .tbl tbody tr.grp td {
-  height: 15px;
+  height: var(--tbl-row-h);
   background: var(--color-card-header);
   color: var(--color-subtle);
   font-size: 9px;
@@ -2264,7 +2282,6 @@ button {
 }
 .tie-score {
   text-align: center;
-  font-family: var(--font-mono);
   font-variant-numeric: tabular-nums;
   font-size: 10.5px;
 }
@@ -2719,5 +2736,125 @@ button {
 @media (max-width: 559px) {
   .feed-list {
     max-height: none;
+  }
+}
+
+/*
+ * Desktop (not a phone): --base-zoom is 1, so the text is set here in whole pixels, which render
+ * crisper than the fractions the old 1.1 zoom produced: about the old size x 1.1, rounded.
+ * The dashboard's sizes first, then the other pages' small text, kept at its old on-screen size.
+ * The phone keeps the raw sizes above, which its 1.2 zoom scales. Same selectors as above, so
+ * the specificity is unchanged.
+ */
+@media (min-width: 560px) {
+  :root {
+    --tbl-head-h: 15px;
+    --tbl-row-h: 17px;
+    --sc-box-h: 72px;
+    --sc-row-h: 15px;
+    --sc-title-fs: 10px;
+    --mini-body-h: 138px;
+  }
+  body {
+    font-size: 13px;
+  }
+  .lg-head h2 {
+    font-size: 13px;
+  }
+  .tbl {
+    font-size: 12px;
+  }
+  .tbl th {
+    font-size: 9px;
+  }
+  .tbl td {
+    line-height: 16px;
+  }
+  .tbl .num {
+    font-size: 11px;
+  }
+  .mv {
+    font-size: 9px;
+  }
+  .sc .row {
+    font-size: 12px;
+  }
+  .sc .tla {
+    font-size: 10px;
+  }
+  .day-head {
+    font-size: 12px;
+  }
+  .day-head .cnt {
+    font-size: 11px;
+  }
+  .m {
+    grid-template-columns: 34px 20px minmax(0, 1fr) fit-content(33px);
+    height: 18px;
+    font-size: 12px;
+  }
+  .m.notime {
+    grid-template-columns: 20px minmax(0, 1fr) fit-content(33px);
+  }
+  .m .t {
+    font-size: 11px;
+  }
+  .m.minute .t {
+    font-size: 10px;
+  }
+  .m .r {
+    font-size: 10px;
+  }
+  .m .c {
+    font-size: 9px;
+  }
+  /* The name column starts 5px later than the old 59px (and 25px with no time column). */
+  .goals,
+  .tv {
+    padding-left: 58px;
+    font-size: 10px;
+    line-height: 13px;
+  }
+  .goals.notime,
+  .tv.notime {
+    padding-left: 21px;
+  }
+  .now {
+    font-size: 9px;
+  }
+  .split-label {
+    font-size: 11px;
+  }
+  .team-chip {
+    font-size: 11px;
+  }
+  .nat-status {
+    font-size: 11px;
+  }
+  .foot {
+    font-size: 11px;
+  }
+  .phase-starts {
+    font-size: 11px;
+  }
+  .tie-day {
+    font-size: 11px;
+  }
+  .tie-agg {
+    font-size: 11px;
+  }
+  .tie-score {
+    font-size: 11px;
+  }
+  .menu-item-reason {
+    font-size: 11px;
+  }
+  .feed-meta,
+  .feed-note {
+    font-size: 11px;
+  }
+  .dlg-body .tbl th,
+  .dlg-body .tbl tbody tr.grp td {
+    font-size: 11px;
   }
 }

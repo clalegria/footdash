@@ -26,6 +26,8 @@ Update this list whenever a launch trips on something new, and drop a mishap onc
 - **Chrome says DNS_PROBE_FINISHED_NXDOMAIN while curl gets 200**: Chrome cached the
   "no such name" from opening the link before Cloudflare published it. Tell the owner to
   clear `chrome://net-internals/#dns` (and flush sockets) and reload; don't restart it.
+  A curl right after launch caches the same in Windows' own DNS (seen 2026-12-11), so wait
+  ~30 s before the first check; `ipconfig /flushdns` needs admin, the cache expires in a minute.
 - **"failed to request quick Tunnel ... EOF"**: a passing trycloudflare glitch; retry. The
   failed launch leaves its `vite preview` running (seen 2026-12-10), so the retry moves to the
   next port: stop the orphan by its exact pid (Get-NetTCPConnection on the port).

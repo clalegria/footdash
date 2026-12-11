@@ -70,8 +70,8 @@ the wrapping desktop layout.
   os jogos" bar, the bottom half (one day), the footer. The top half is a bit taller; a full
   table scrolls inside its page with its leaders pinned under it, always visible. The bar
   shrinks the top half as on desktop.
-- DECIDED (2026-12-02): the old 110% is the new 100% everywhere, a bit more on phones; on a
-  touch screen the ▶ links and card header buttons get finger-sized hit areas.
+- DECIDED (2026-12-02, desktop revised 2026-12-11): 100% is the raw sizes, set in whole px,
+  on desktop, and 120% on phones; on a touch screen the ▶ links and card header buttons get finger-sized hit areas.
 - DECIDED (2026-12-04): a card's expand button opens a popup of a fixed size, anchored to the
   top, so tabs, goals and phases never resize or move it. A league has tabs Table (every
   column, phases for cups and tournaments), Players (full goals and assists lists, each line
