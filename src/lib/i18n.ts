@@ -180,7 +180,15 @@ export type Dictionary = {
   roundSecondaryFrom: string;
   roundMainFrom: string;
   roundOff: string;
-  displaySection: string;
+  /** The Display tab: its three cards, and the stepper buttons ("Fewer"/"More" + the setting). */
+  groupAppearance: string;
+  groupLayout: string;
+  groupLive: string;
+  zoomHint: string;
+  calendarDaysHint: string;
+  needsLiveScores: string;
+  stepFewer: string;
+  stepMore: string;
   topColumns: string;
   topColumnsHint: string;
   calendarDays: string;
@@ -198,8 +206,6 @@ export type Dictionary = {
   liveTablesHint: string;
   /** A table row's dot while that team is playing. */
   liveNow: string;
-  on: string;
-  off: string;
   tierMain: string;
   tierSecondary: string;
   tierNone: string;
@@ -667,7 +673,14 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     roundSecondaryFrom: "Secundário a partir de",
     roundMainFrom: "Principal a partir de",
     roundOff: "desligado",
-    displaySection: "Ecrã",
+    groupAppearance: "Aspeto",
+    groupLayout: "Disposição",
+    groupLive: "Ao vivo",
+    zoomHint: "Clica na percentagem para voltar a 100%",
+    calendarDaysHint: "Quantos dias o calendário mostra de uma vez",
+    needsLiveScores: "Precisa dos resultados ao vivo",
+    stepFewer: "Menos",
+    stepMore: "Mais",
     topColumns: "Colunas de tabelas",
     topColumnsHint: "O que não couber na principal passa para a secundária.",
     calendarDays: "Dias no calendário",
@@ -685,8 +698,6 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     liveTables: "Tabelas ao vivo",
     liveTablesHint: "Somar os resultados dos jogos a decorrer às tabelas",
     liveNow: "A jogar agora",
-    on: "Sim",
-    off: "Não",
     tierMain: "Principal",
     tierSecondary: "Secundária",
     tierNone: "Nenhuma",
@@ -1112,7 +1123,14 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     roundSecondaryFrom: "Secondary from",
     roundMainFrom: "Main from",
     roundOff: "off",
-    displaySection: "Display",
+    groupAppearance: "Appearance",
+    groupLayout: "Layout",
+    groupLive: "Live",
+    zoomHint: "Click the percentage to go back to 100%",
+    calendarDaysHint: "How many days the calendar shows at once",
+    needsLiveScores: "Needs live scores",
+    stepFewer: "Fewer",
+    stepMore: "More",
     topColumns: "Table columns",
     topColumnsHint: "Whatever doesn't fit in main moves to secondary.",
     calendarDays: "Calendar days",
@@ -1129,8 +1147,6 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     liveTables: "Live tables",
     liveTablesHint: "Add the scores of matches in play to the league tables",
     liveNow: "Playing now",
-    on: "On",
-    off: "Off",
     tierMain: "Main",
     tierSecondary: "Secondary",
     tierNone: "None",

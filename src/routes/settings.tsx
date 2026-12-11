@@ -1,29 +1,12 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { useEffect, useState } from "react";
+import { type ReactNode, useEffect, useState } from "react";
 import { Flag, hasFlag } from "../components/Flag.js";
 import { Footer } from "../components/Footer.js";
 import { Header } from "../components/Header.js";
 import { useLang } from "../components/LangProvider.js";
+import { DisplaySection } from "../components/settings/DisplaySection.js";
 import { ResetButton, TeamsSection } from "../components/settings/TeamsSection.js";
-import { ZoomControl } from "../components/ZoomControl.js";
-import { readClubColours, writeClubColours } from "../lib/clubColourSetting.js";
 import { competitionName } from "../lib/competitionName.js";
-import {
-  CALENDAR_DAYS_MAX,
-  CALENDAR_DAYS_MIN,
-  readCalendarDays,
-  readTopColumns,
-  saveCalendarDays,
-  saveTopColumns,
-  TOP_COLUMNS_MAX,
-  TOP_COLUMNS_MIN,
-} from "../lib/layout.js";
-import {
-  readLiveScores,
-  readLiveTables,
-  writeLiveScores,
-  writeLiveTables,
-} from "../lib/liveSetting.js";
 import {
   clearRoundTiers,
   effectiveRoundTiers,
@@ -37,16 +20,29 @@ import {
   setOnlyRoundTier,
   setRoundThreshold,
 } from "../lib/roundTiers.js";
-import { SETTINGS_TABS, settingsSearch } from "../lib/settingsTabs.js";
+import { SETTINGS_TABS, type SettingsTab, settingsSearch } from "../lib/settingsTabs.js";
 import { loadSnapshot } from "../lib/snapshot.js";
-import { applyTheme, readTheme, THEMES, type Theme } from "../lib/theme.js";
 import type { Competition, Round, RoundId, RoundTier, Snapshot } from "../model.js";
 
-/** `/settings?tab=teams`: tabs for display (zoom, columns, days, theme), which teams and which cup rounds are main and secondary. */
+/** `/settings?tab=teams`: the display (theme, zoom, columns, days, live), which teams and which cup rounds are main and secondary; Display when no tab is named. */
 export const Route = createFileRoute("/settings")({
   validateSearch: settingsSearch,
   component: Settings,
 });
+
+/** The sidebar's icons: the SVG shapes of each tab (shield, monitor, trophy). */
+const TAB_ICONS: Record<SettingsTab, ReactNode> = {
+  teams: <path d="M12 3l7 3v5c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6z" />,
+  display: (
+    <>
+      <rect x="3" y="4" width="18" height="12" rx="2" />
+      <path d="M8 20h8M12 16v4" />
+    </>
+  ),
+  rounds: (
+    <path d="M7 4h10v4a5 5 0 01-10 0zM7 6H4a3 3 0 003 4M17 6h3a3 3 0 01-3 4M12 13v4M8 20h8" />
+  ),
+};
 
 type LoadState =
   | { status: "loading" }
@@ -77,11 +73,11 @@ function Settings() {
   return (
     <div className="app settings-page">
       <Header />
-      <main className="settings">
+      <main className="settings settings-wide">
         <div className="settings-top">
           <h1>{t.settings}</h1>
         </div>
-        <nav className="about-tabs" aria-label={t.settingsTabsLabel}>
+        <nav className="about-tabs settings-tabs" aria-label={t.settingsTabsLabel}>
           {SETTINGS_TABS.map((one) => (
             <Link
               key={one}
@@ -94,216 +90,52 @@ function Settings() {
             </Link>
           ))}
         </nav>
-        {current === "display" ? <DisplaySection /> : null}
-        {current !== "display" && state.status === "loading" ? <p>{t.loading}</p> : null}
-        {current !== "display" && state.status === "failed" ? (
-          <>
-            <p>{t.loadFailed}</p>
-            <p className="hint">{t.loadFailedHint}</p>
-          </>
-        ) : null}
-        {current === "teams" && state.status === "ready" ? (
-          <TeamsSection snapshot={state.snapshot} />
-        ) : null}
-        {current === "rounds" && state.status === "ready" ? (
-          <RoundsSection snapshot={state.snapshot} />
-        ) : null}
+        <div className="settings-shape">
+          <nav className="settings-side" aria-label={t.settingsTabsLabel}>
+            {SETTINGS_TABS.map((one) => (
+              <Link
+                key={one}
+                to="/settings"
+                search={{ tab: one }}
+                className="side-link"
+                aria-current={one === current ? "page" : undefined}
+              >
+                <svg
+                  className="side-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  aria-hidden="true"
+                >
+                  {TAB_ICONS[one]}
+                </svg>
+                {t.settingsTabs[one]}
+              </Link>
+            ))}
+          </nav>
+          <div className="settings-content">
+            {current === "display" ? <DisplaySection /> : null}
+            {current !== "display" && state.status === "loading" ? <p>{t.loading}</p> : null}
+            {current !== "display" && state.status === "failed" ? (
+              <>
+                <p>{t.loadFailed}</p>
+                <p className="hint">{t.loadFailedHint}</p>
+              </>
+            ) : null}
+            {current === "teams" && state.status === "ready" ? (
+              <TeamsSection snapshot={state.snapshot} />
+            ) : null}
+            {current === "rounds" && state.status === "ready" ? (
+              <RoundsSection snapshot={state.snapshot} />
+            ) : null}
+          </div>
+        </div>
       </main>
       <Footer />
     </div>
-  );
-}
-
-/** A row of buttons for choosing a whole number from min to max; the current one is pressed. */
-function NumberChoice({
-  label,
-  min,
-  max,
-  value,
-  onChoose,
-}: {
-  label: string;
-  min: number;
-  max: number;
-  value: number;
-  onChoose: (value: number) => void;
-}) {
-  const options = Array.from({ length: max - min + 1 }, (_, i) => min + i);
-  return (
-    <fieldset className="interest" aria-label={label}>
-      {options.map((option) => (
-        <button
-          key={option}
-          type="button"
-          className="interest-btn"
-          aria-pressed={value === option}
-          onClick={() => onChoose(option)}
-        >
-          {option}
-        </button>
-      ))}
-    </fieldset>
-  );
-}
-
-/** Zoom, table columns and calendar days; per computer, needs no data. */
-function DisplaySection() {
-  const { t } = useLang();
-  const [topColumns, setTopColumns] = useState(readTopColumns);
-  const [calendarDays, setCalendarDays] = useState(readCalendarDays);
-  const [clubColours, setClubColours] = useState(readClubColours);
-  const [liveScores, setLiveScores] = useState(readLiveScores);
-  const [liveTables, setLiveTables] = useState(readLiveTables);
-  const [theme, setTheme] = useState<Theme>(readTheme);
-  const themeLabels: Record<Theme, string> = {
-    light: t.themeLight,
-    dark: t.themeDark,
-    dim: t.themeDim,
-    blue: t.themeBlue,
-    sand: t.themeSand,
-  };
-
-  return (
-    <section className="settings-section" aria-labelledby="display-heading">
-      <div className="section-head">
-        <h2 id="display-heading">{t.displaySection}</h2>
-      </div>
-      <div className="setting-row">
-        <span>{t.zoom}</span>
-        <ZoomControl />
-      </div>
-      <div className="setting-row">
-        <span>{t.topColumns}</span>
-        <NumberChoice
-          label={t.topColumns}
-          min={TOP_COLUMNS_MIN}
-          max={TOP_COLUMNS_MAX}
-          value={topColumns}
-          onChoose={(value) => {
-            setTopColumns(value);
-            saveTopColumns(value);
-          }}
-        />
-      </div>
-      <p className="hint">{t.topColumnsHint}</p>
-      <div className="setting-row">
-        <span>{t.calendarDays}</span>
-        <NumberChoice
-          label={t.calendarDays}
-          min={CALENDAR_DAYS_MIN}
-          max={CALENDAR_DAYS_MAX}
-          value={calendarDays}
-          onChoose={(value) => {
-            setCalendarDays(value);
-            saveCalendarDays(value);
-          }}
-        />
-      </div>
-      <div className="setting-row">
-        <span>{t.clubColours}</span>
-        <fieldset className="interest" aria-label={t.clubColours}>
-          <button
-            type="button"
-            className="interest-btn"
-            aria-pressed={clubColours}
-            onClick={() => {
-              setClubColours(true);
-              writeClubColours(true);
-            }}
-          >
-            {t.on}
-          </button>
-          <button
-            type="button"
-            className="interest-btn"
-            aria-pressed={!clubColours}
-            onClick={() => {
-              setClubColours(false);
-              writeClubColours(false);
-            }}
-          >
-            {t.off}
-          </button>
-        </fieldset>
-      </div>
-      <p className="hint">{t.clubColoursHint}</p>
-      <div className="setting-row">
-        <span>{t.liveScores}</span>
-        <fieldset className="interest" aria-label={t.liveScores}>
-          <button
-            type="button"
-            className="interest-btn"
-            aria-pressed={liveScores}
-            onClick={() => {
-              setLiveScores(true);
-              writeLiveScores(true);
-            }}
-          >
-            {t.on}
-          </button>
-          <button
-            type="button"
-            className="interest-btn"
-            aria-pressed={!liveScores}
-            onClick={() => {
-              setLiveScores(false);
-              writeLiveScores(false);
-            }}
-          >
-            {t.off}
-          </button>
-        </fieldset>
-      </div>
-      <p className="hint">{t.liveScoresHint}</p>
-      <div className="setting-row">
-        <span>{t.liveTables}</span>
-        {/* Live tables need the live scores; with those off the buttons are locked, the choice kept. */}
-        <fieldset className="interest" aria-label={t.liveTables} disabled={!liveScores}>
-          <button
-            type="button"
-            className="interest-btn"
-            aria-pressed={liveTables}
-            onClick={() => {
-              setLiveTables(true);
-              writeLiveTables(true);
-            }}
-          >
-            {t.on}
-          </button>
-          <button
-            type="button"
-            className="interest-btn"
-            aria-pressed={!liveTables}
-            onClick={() => {
-              setLiveTables(false);
-              writeLiveTables(false);
-            }}
-          >
-            {t.off}
-          </button>
-        </fieldset>
-      </div>
-      <p className="hint">{t.liveTablesHint}</p>
-      <div className="setting-row">
-        <span>{t.theme}</span>
-        <fieldset className="interest" aria-label={t.theme}>
-          {THEMES.map((id) => (
-            <button
-              key={id}
-              type="button"
-              className="interest-btn"
-              aria-pressed={theme === id}
-              onClick={() => {
-                setTheme(id);
-                applyTheme(id);
-              }}
-            >
-              {themeLabels[id]}
-            </button>
-          ))}
-        </fieldset>
-      </div>
-    </section>
   );
 }
 

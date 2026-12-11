@@ -211,7 +211,7 @@ export const STEPS: readonly Step[] = [
   {
     name: "settings",
     reach: async (page) => {
-      await page.goto("/settings");
+      await page.goto("/settings?tab=display");
       await need(
         "settings",
         `the "${SETTINGS_HEADING}" heading`,

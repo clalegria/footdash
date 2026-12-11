@@ -2058,29 +2058,343 @@ button {
   font-variant-numeric: tabular-nums;
   font-size: 11px;
 }
-/* A display setting: label on the left, its control on the right. */
-.setting-row {
+/* The page shape: a sidebar of sections on desktop, the tabs on a phone. */
+.settings.settings-wide {
+  max-width: 980px;
+}
+.settings-shape {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+.settings-content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+}
+.settings-side {
+  position: sticky;
+  top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.side-link {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 4px 12px;
-  padding: 3px 6px;
+  gap: 8px;
+  padding: 7px 10px;
+  border-left: 3px solid transparent;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-muted-foreground);
+  text-decoration: none;
 }
-.setting-row:nth-of-type(even) {
-  background: var(--color-row-alt);
+.side-icon {
+  width: 15px;
+  height: 15px;
+  flex: none;
 }
-.setting-row .interest {
+.side-link:hover {
+  background: var(--color-accent);
+  color: var(--color-foreground);
+}
+.side-link[aria-current="page"] {
+  background: var(--color-primary-soft);
+  border-left-color: var(--color-primary);
+  color: var(--color-foreground);
+}
+.side-link[aria-current="page"] .side-icon {
+  color: var(--color-primary);
+}
+@media (max-width: 559px) {
+  .settings-shape {
+    display: block;
+  }
+  .settings-side {
+    display: none;
+  }
+}
+/* Two classes, to beat the later .about-tabs display. */
+@media (min-width: 560px) {
+  .about-tabs.settings-tabs {
+    display: none;
+  }
+}
+
+/* The Display tab: three cards, each a small uppercase heading band over its rows. */
+.display-group {
+  gap: 0;
+  padding: 0;
+}
+.display-group h2 {
   margin: 0;
-}
-.setting-row .interest-btn {
-  height: 24px;
-  min-width: 26px;
-  padding: 0 8px;
+  padding: 7px 12px;
   font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-muted-foreground);
+  background: var(--color-card-header);
 }
-.setting-row .zoom input {
+.display-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 16px;
+  padding: 10px 12px;
+}
+.display-row + .display-row {
+  border-top: 1px solid var(--color-card-line);
+}
+/* nowrap: a wrapping column flexbox sizes the swatch grid as one column, leaving tall gaps. */
+.display-row.stack {
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-items: stretch;
+}
+.display-label {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1 1 160px;
+  min-width: 0;
+}
+/* In the column row the 160px basis would be a height. */
+.display-row.stack > .display-label {
+  flex: none;
+}
+.display-label b {
+  font-weight: 600;
+}
+.display-label small {
+  font-size: 12px;
+  line-height: 1.35;
+  color: var(--color-subtle);
+}
+/* Live tables hang under live scores: indented with a guide line, faded while that is off. */
+.display-row.child {
+  position: relative;
+  padding-top: 2px;
+  padding-left: 32px;
+  border-top: 0;
+}
+.display-row.child::before {
+  content: "";
+  position: absolute;
+  left: 18px;
+  top: 0;
+  bottom: 16px;
+  width: 10px;
+  border-left: 2px solid var(--color-card-line);
+  border-bottom: 2px solid var(--color-card-line);
+  border-bottom-left-radius: 6px;
+}
+.display-row.child.off .display-label {
+  opacity: 0.45;
+}
+.display-row .zoom {
+  flex: none;
+  gap: 6px;
+}
+.display-row .zoom input {
   width: 140px;
+}
+.display-row .zoom button {
+  border-radius: var(--radius-sm);
+}
+/* On/off switch: a track and a knob; on is the primary colour. */
+.switch {
+  flex: none;
+  position: relative;
+  width: 36px;
+  height: 20px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: var(--color-border);
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.switch-knob {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--color-card);
+  box-shadow: 0 1px 2px oklch(0% 0 0 / 0.3);
+  transition: transform 0.15s;
+}
+.switch[aria-checked="true"] {
+  background: var(--color-primary);
+}
+.switch[aria-checked="true"] .switch-knob {
+  transform: translateX(16px);
+}
+/* Live tables' switch while live scores is off. */
+.switch:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+/* Stepper: − n +, the number big enough to read at a glance. */
+.stepper {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  overflow: clip;
+}
+.stepper-btn {
+  width: 30px;
+  height: 28px;
+  border: 0;
+  background: transparent;
+  color: var(--color-muted-foreground);
+  font-size: 16px;
+  cursor: pointer;
+}
+.stepper-btn:hover:not(:disabled) {
+  background: var(--color-accent);
+  color: var(--color-foreground);
+}
+.stepper-btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+.stepper output {
+  min-width: 30px;
+  border-inline: 1px solid var(--color-border);
+  text-align: center;
+  font-size: 14px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 28px;
+}
+/* Theme swatches: each a tiny page. The real tokens sit on :root, so a preview cannot inherit
+   another theme's; its colours are set per theme below (keep them in step with the tokens at
+   the top of this file). */
+.swatches {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
+  gap: 8px;
+}
+.swatch {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 0;
+  border: 0;
+  background: none;
+  text-align: left;
+  cursor: pointer;
+}
+.swatch-pv {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  height: 62px;
+  padding: 7px;
+  overflow: clip;
+  background: var(--sw-bg);
+  border: 1px solid var(--sw-border);
+  border-radius: var(--radius);
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+  transition: outline-color 0.1s;
+}
+.swatch-card {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: clip;
+  background: var(--sw-card);
+  border-radius: var(--radius-sm);
+}
+.swatch-head {
+  height: 8px;
+  background: var(--sw-head);
+}
+.swatch-line {
+  height: 3px;
+  margin: 4px 5px 0;
+  border-radius: 2px;
+  background: var(--sw-fg);
+  opacity: 0.55;
+}
+.swatch-line.short {
+  width: 55%;
+  opacity: 0.3;
+}
+.swatch-pill {
+  position: absolute;
+  right: 9px;
+  bottom: 9px;
+  width: 18px;
+  height: 8px;
+  border-radius: 4px;
+  background: var(--sw-primary);
+}
+.swatch-name {
+  font-size: 12px;
+  color: var(--color-muted-foreground);
+}
+.swatch:hover .swatch-pv {
+  border-color: var(--color-subtle);
+}
+.swatch[aria-checked="true"] .swatch-pv {
+  outline-color: var(--color-primary);
+}
+.swatch[aria-checked="true"] .swatch-name {
+  color: var(--color-foreground);
+  font-weight: 600;
+}
+.swatch-pv[data-swatch="dark"] {
+  --sw-bg: oklch(24% 0.012 250);
+  --sw-card: oklch(28% 0.013 250);
+  --sw-head: oklch(30.5% 0.012 250);
+  --sw-fg: oklch(88% 0.004 250);
+  --sw-primary: oklch(70% 0.11 150);
+  --sw-border: oklch(34% 0.014 250);
+}
+.swatch-pv[data-swatch="light"] {
+  --sw-bg: oklch(95.5% 0.005 250);
+  --sw-card: oklch(99.5% 0.002 250);
+  --sw-head: oklch(91.5% 0.007 250);
+  --sw-fg: oklch(18% 0.015 250);
+  --sw-primary: oklch(50% 0.14 150);
+  --sw-border: oklch(87% 0.008 250);
+}
+.swatch-pv[data-swatch="dim"] {
+  --sw-bg: oklch(31% 0.02 250);
+  --sw-card: oklch(35.5% 0.022 250);
+  --sw-head: oklch(40% 0.024 250);
+  --sw-fg: oklch(93% 0.006 250);
+  --sw-primary: oklch(80% 0.13 155);
+  --sw-border: oklch(43% 0.022 250);
+}
+.swatch-pv[data-swatch="blue"] {
+  --sw-bg: oklch(96% 0.01 255);
+  --sw-card: oklch(100% 0 0);
+  --sw-head: oklch(91% 0.03 258);
+  --sw-fg: oklch(20% 0.04 260);
+  --sw-primary: oklch(45% 0.17 262);
+  --sw-border: oklch(87% 0.025 258);
+}
+.swatch-pv[data-swatch="sand"] {
+  --sw-bg: oklch(94% 0.008 70);
+  --sw-card: oklch(98.5% 0.004 70);
+  --sw-head: oklch(90% 0.012 70);
+  --sw-fg: oklch(22% 0.015 60);
+  --sw-primary: oklch(52% 0.13 55);
+  --sw-border: oklch(86% 0.012 70);
 }
 .team-search {
   border-radius: var(--radius-sm);

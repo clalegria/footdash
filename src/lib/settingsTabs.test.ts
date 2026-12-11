@@ -1,6 +1,10 @@
 import { describe, expect, it } from "vitest";
 import { SETTINGS_TABS, settingsSearch } from "./settingsTabs.js";
 
+it("lists Display first, where /settings lands", () => {
+  expect(SETTINGS_TABS[0]).toBe("display");
+});
+
 describe("settingsSearch", () => {
   it("keeps each known tab", () => {
     for (const tab of SETTINGS_TABS) {
