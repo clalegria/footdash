@@ -18,10 +18,17 @@ export type TeamGroup = {
   key: string;
   /** Absent for the "other" and national groups. */
   competition?: Competition;
-  /** True for the national teams group, which comes last. */
+  /** True for the senior national teams group. */
   national?: true;
+  /** True for the youth national teams group, which comes last. */
+  youth?: true;
   teams: Team[];
 };
+
+/** A youth national side: its id ends in -u and two digits (france-u23). Names change per language, ids do not. */
+export function isYouthNational(team: Team): boolean {
+  return team.national === true && /-u\d{2}$/.test(team.id);
+}
 
 function onlyStrings(value: unknown): string[] {
   if (!Array.isArray(value)) {
@@ -133,22 +140,24 @@ function byName(a: Team, b: Team): number {
 }
 
 /**
- * Teams grouped by competition: each tier-A, non-European competition in config order with
- * the teams in its standings, then the other clubs, then the national teams in a group of
- * their own. A team appears once, in the first group it fits. Empty groups are left out.
+ * Teams grouped by competition: each non-European league (any tier) in config order with
+ * the teams in its standings, then the other clubs, then the senior national teams, then
+ * the youth national teams. A team appears once, in the first group it fits. Empty groups
+ * are left out.
  */
 export function groupTeams(
   teams: Team[],
   competitions: Competition[],
   standings: StandingRow[],
 ): TeamGroup[] {
-  const nationals = teams.filter((team) => team.national === true);
+  const youth = teams.filter((team) => isYouthNational(team));
+  const nationals = teams.filter((team) => team.national === true && !isYouthNational(team));
   const clubs = teams.filter((team) => team.national !== true);
   const byId = new Map(clubs.map((team) => [team.id, team]));
   const placed = new Set<string>();
   const groups: TeamGroup[] = [];
   for (const competition of competitions) {
-    if (competition.tier !== "A" || isContinentalFlag(competition.flag)) {
+    if (competition.type !== "league" || isContinentalFlag(competition.flag)) {
       continue;
     }
     const members: Team[] = [];
@@ -170,6 +179,9 @@ export function groupTeams(
   if (nationals.length > 0) {
     groups.push({ key: "national", national: true, teams: nationals.sort(byName) });
   }
+  if (youth.length > 0) {
+    groups.push({ key: "youth", youth: true, teams: youth.sort(byName) });
+  }
   return groups;
 }
 
@@ -178,8 +190,50 @@ export function normalizeText(text: string): string {
   return text.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 }
 
-/** Whether a team's name contains the search text; an empty search matches everyone. */
-export function matchesSearch(team: Team, search: string): boolean {
+/** One search result: the team and the competition of its group (absent for "other" and national). */
+export type TeamMatch = { team: Team; competition?: Competition };
+
+/**
+ * Up to `limit` teams matching the search: names starting with it first, then names only
+ * containing it; ties keep the groupTeams order. An empty search gives nothing.
+ */
+export function searchTeams(groups: TeamGroup[], search: string, limit: number): TeamMatch[] {
   const needle = normalizeText(search.trim());
-  return needle === "" || normalizeText(team.name).includes(needle);
+  if (needle === "") {
+    return [];
+  }
+  const starting: TeamMatch[] = [];
+  const containing: TeamMatch[] = [];
+  for (const group of groups) {
+    for (const team of group.teams) {
+      const name = normalizeText(team.name);
+      const match: TeamMatch =
+        group.competition === undefined ? { team } : { team, competition: group.competition };
+      if (name.startsWith(needle)) {
+        starting.push(match);
+      } else if (name.includes(needle)) {
+        containing.push(match);
+      }
+    }
+  }
+  return [...starting, ...containing].slice(0, limit);
+}
+
+/** The teams with these ids, sorted A-Z by name; ids with no team are skipped. */
+export function pickedTeams(teams: Team[], ids: string[]): Team[] {
+  const wanted = new Set(ids);
+  return teams.filter((team) => wanted.has(team.id)).sort(byName);
+}
+
+function sameSet(a: string[], b: string[]): boolean {
+  return a.length === b.length && a.every((id) => b.includes(id));
+}
+
+/** Whether the picks differ from the snapshot's defaults; order does not matter. */
+export function isCustomised(
+  tiers: TeamTiers,
+  snapshot: Pick<Snapshot, "favourites" | "follow">,
+): boolean {
+  const defaults = effectiveTiers(null, snapshot);
+  return !sameSet(tiers.main, defaults.main) || !sameSet(tiers.secondary, defaults.secondary);
 }

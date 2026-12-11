@@ -4,6 +4,7 @@ import { Flag, hasFlag } from "../components/Flag.js";
 import { Footer } from "../components/Footer.js";
 import { Header } from "../components/Header.js";
 import { useLang } from "../components/LangProvider.js";
+import { TeamsSection } from "../components/settings/TeamsSection.js";
 import { ZoomControl } from "../components/ZoomControl.js";
 import { readClubColours, writeClubColours } from "../lib/clubColourSetting.js";
 import { competitionName } from "../lib/competitionName.js";
@@ -37,21 +38,8 @@ import {
 } from "../lib/roundTiers.js";
 import { SETTINGS_TABS, settingsSearch } from "../lib/settingsTabs.js";
 import { loadSnapshot } from "../lib/snapshot.js";
-import { settingsTeams } from "../lib/teamNames.js";
-import {
-  clearTeamTiers,
-  effectiveTiers,
-  groupTeams,
-  matchesSearch,
-  readTeamTiers,
-  saveTeamTiers,
-  setTier,
-  type TeamTiers,
-  type Tier,
-  tierOf,
-} from "../lib/teamTiers.js";
 import { applyTheme, readTheme, THEMES, type Theme } from "../lib/theme.js";
-import type { Competition, RoundId, RoundTier, Snapshot, Team } from "../model.js";
+import type { Competition, RoundId, RoundTier, Snapshot } from "../model.js";
 
 /** `/settings?tab=teams`: tabs for display (zoom, columns, days, theme), which teams and which cup rounds are main and secondary. */
 export const Route = createFileRoute("/settings")({
@@ -315,146 +303,6 @@ function DisplaySection() {
         </fieldset>
       </div>
     </section>
-  );
-}
-
-function TeamsSection({ snapshot }: { snapshot: Snapshot }) {
-  const { lang, t } = useLang();
-  const [tiers, setTiers] = useState<TeamTiers>(() => effectiveTiers(readTeamTiers(), snapshot));
-  const [search, setSearch] = useState("");
-
-  function choose(teamId: string, tier: Tier) {
-    const next = setTier(tiers, teamId, tier);
-    setTiers(next);
-    saveTeamTiers(next);
-  }
-
-  function reset() {
-    clearTeamTiers();
-    setTiers(effectiveTiers(null, snapshot));
-  }
-
-  // National teams are named for the language (Espanha, Espanha Sub-21), so search and sorting use that name.
-  const teams = settingsTeams(snapshot.teams, lang);
-  const groups = groupTeams(teams, snapshot.competitions, snapshot.standings)
-    .map((group) => ({
-      ...group,
-      teams: group.teams.filter((team) => matchesSearch(team, search)),
-    }))
-    .filter((group) => group.teams.length > 0);
-
-  return (
-    <section className="settings-section" aria-labelledby="teams-heading">
-      <div className="section-head">
-        <h2 id="teams-heading">{t.teamsSection}</h2>
-        <span className="counts">
-          {t.mainCount(tiers.main.length)} · {t.secondaryCount(tiers.secondary.length)}
-        </span>
-        <button type="button" className="interest-btn reset-btn" onClick={reset}>
-          {t.resetDefaults}
-        </button>
-      </div>
-      <input
-        type="search"
-        className="team-search"
-        placeholder={t.searchTeam}
-        aria-label={t.searchTeam}
-        value={search}
-        onChange={(event) => setSearch(event.target.value)}
-      />
-      {groups.length === 0 ? <p className="hint">{t.noTeamsFound}</p> : null}
-      {groups.map((group) => (
-        <div className="team-group" key={group.key}>
-          <h3>
-            {group.national === true ? (
-              t.nationalTeams
-            ) : group.competition === undefined ? (
-              t.otherTeams
-            ) : (
-              <>
-                {hasFlag(group.competition.flag) ? (
-                  <Flag
-                    code={group.competition.flag}
-                    title={competitionName(group.competition, lang)}
-                  />
-                ) : null}
-                {competitionName(group.competition, lang)}
-              </>
-            )}
-          </h3>
-          <ul>
-            {group.teams.map((team) => (
-              <TeamRow
-                key={team.id}
-                team={team}
-                tier={tierOf(tiers, team.id)}
-                onChoose={(tier) => choose(team.id, tier)}
-              />
-            ))}
-          </ul>
-        </div>
-      ))}
-    </section>
-  );
-}
-
-/** The main / secondary / none buttons, for a team or a round; `label` names what it picks for. */
-function TierPicker({
-  label,
-  tier,
-  onChoose,
-}: {
-  label: string;
-  tier: Tier;
-  onChoose: (tier: Tier) => void;
-}) {
-  const { t } = useLang();
-  const options: Array<{ value: Tier; label: string; text: string }> = [
-    { value: "main", label: t.tierMain, text: t.tierMain },
-    { value: "secondary", label: t.tierSecondary, text: t.tierSecondary },
-    { value: "none", label: t.tierNone, text: "—" },
-  ];
-  return (
-    <fieldset className="interest" aria-label={label}>
-      {options.map((option) => (
-        <button
-          key={option.value}
-          type="button"
-          className={option.value === "none" ? "interest-btn tier-none" : "interest-btn"}
-          aria-label={option.label}
-          title={option.label}
-          aria-pressed={tier === option.value}
-          onClick={() => onChoose(option.value)}
-        >
-          {option.text}
-        </button>
-      ))}
-    </fieldset>
-  );
-}
-
-function TeamRow({
-  team,
-  tier,
-  onChoose,
-}: {
-  team: Team;
-  tier: Tier;
-  onChoose: (tier: Tier) => void;
-}) {
-  const { t } = useLang();
-  return (
-    <li className="team-row">
-      <span className="team-name">
-        {team.crestUrl === undefined ? (
-          <span className="crest-gap" />
-        ) : (
-          <img className="crest" src={team.crestUrl} alt="" width="18" height="18" />
-        )}
-        {team.name}
-      </span>
-      <TierPicker label={t.tierGroup(team.name)} tier={tier} onChoose={onChoose} />
-    </li>
   );
 }
 

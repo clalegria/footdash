@@ -204,11 +204,26 @@ export type Dictionary = {
   tierSecondary: string;
   tierNone: string;
   tierGroup: (team: string) => string;
-  searchTeam: string;
+  clubsHeading: string;
+  pickedMainRow: string;
+  pickedSecondaryRow: string;
+  noneYet: string;
+  addTeam: string;
+  browseByLeague: string;
+  teamMoveToMain: string;
+  teamMoveToSecondary: string;
+  teamRemove: string;
+  customised: string;
+  confirmReset: string;
+  confirmResetYes: string;
+  cancel: string;
+  /** A picked team's chip: its name and tier, for screen readers. */
+  teamChip: (team: string, tier: string) => string;
   back: string;
   resetDefaults: string;
   otherTeams: string;
   nationalTeams: string;
+  youthNationalTeams: string;
   noTeamsFound: string;
   mainCount: (n: number) => string;
   secondaryCount: (n: number) => string;
@@ -674,11 +689,25 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     tierSecondary: "Secundária",
     tierNone: "Nenhuma",
     tierGroup: (team) => `Interesse em ${team}`,
-    searchTeam: "Procurar equipa",
+    clubsHeading: "Clubes",
+    pickedMainRow: "Principais",
+    pickedSecondaryRow: "Secundárias",
+    noneYet: "Nenhuma ainda",
+    addTeam: "Adicionar equipa",
+    browseByLeague: "Ver por liga",
+    teamMoveToMain: "Passar a principal",
+    teamMoveToSecondary: "Passar a secundária",
+    teamRemove: "Remover",
+    customised: "Personalizado",
+    confirmReset: "Repor predefinições?",
+    confirmResetYes: "Repor",
+    cancel: "Cancelar",
+    teamChip: (team, tier) => `${team}, ${tier}`,
     back: "Voltar",
     resetDefaults: "Repor predefinições",
     otherTeams: "Outras",
     nationalTeams: "Seleções",
+    youthNationalTeams: "Seleções jovens",
     noTeamsFound: "Nenhuma equipa encontrada.",
     mainCount: (n) => (n === 1 ? "1 principal" : `${n} principais`),
     secondaryCount: (n) => (n === 1 ? "1 secundária" : `${n} secundárias`),
@@ -1103,11 +1132,25 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     tierSecondary: "Secondary",
     tierNone: "None",
     tierGroup: (team) => `Interest in ${team}`,
-    searchTeam: "Search team",
+    clubsHeading: "Clubs",
+    pickedMainRow: "Main",
+    pickedSecondaryRow: "Secondary",
+    noneYet: "None yet",
+    addTeam: "Add a team",
+    browseByLeague: "Browse by league",
+    teamMoveToMain: "Move to main",
+    teamMoveToSecondary: "Move to secondary",
+    teamRemove: "Remove",
+    customised: "Customised",
+    confirmReset: "Reset to defaults?",
+    confirmResetYes: "Reset",
+    cancel: "Cancel",
+    teamChip: (team, tier) => `${team}, ${tier}`,
     back: "Back",
     resetDefaults: "Reset to defaults",
     otherTeams: "Other",
     nationalTeams: "National teams",
+    youthNationalTeams: "Youth national teams",
     noTeamsFound: "No teams found.",
     mainCount: (n) => `${n} main`,
     secondaryCount: (n) => `${n} secondary`,

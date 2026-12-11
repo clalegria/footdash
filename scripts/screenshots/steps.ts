@@ -49,6 +49,7 @@ const TAB_PLAYERS = "Jogadores";
 const TAB_MATCHES = "Jogos";
 const SHOW_GOALS = "Mostrar golos de todos os jogos";
 const SETTINGS_HEADING = "Definições";
+const TEAMS_CLUBS_HEADING = "Clubes";
 const ABOUT_HEADING = "Sobre este projeto";
 const WHATS_NEW_HEADING = "Novidades";
 
@@ -215,6 +216,18 @@ export const STEPS: readonly Step[] = [
         "settings",
         `the "${SETTINGS_HEADING}" heading`,
         page.getByRole("heading", { name: SETTINGS_HEADING, level: 1 }),
+      );
+      return undefined;
+    },
+  },
+  {
+    name: "settings-teams",
+    reach: async (page) => {
+      await page.goto("/settings?tab=teams");
+      await need(
+        "settings-teams",
+        `the "${TEAMS_CLUBS_HEADING}" heading`,
+        page.getByRole("heading", { name: TEAMS_CLUBS_HEADING, level: 3 }),
       );
       return undefined;
     },
