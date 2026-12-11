@@ -67,7 +67,7 @@ channels:
   - name: AFC Ajax
     handle: AFCAjax # verify: channel_id is from the Data API
     channel_id: UCGpf7WX7R1one-NwOvg_PbQ
-    competitions: [eredivisie]
+    competitions: [eredivisie, conference-league]
   # The DFB's English channel: "Catchy line! | A vs B | Highlights | DFB-Pokal", every
   # Pokal match, ~4 h after full time; plays in PT. The Bundesliga channel has no Pokal.
   - name: German Football
