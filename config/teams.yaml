@@ -560,3 +560,7 @@ teams:
     name: FC Famalicão
     aliases: [FC Famalicão, Famalicão, Famalicao]
     providers: { espn: 12698 } # verify: from ESPN's crest URL
+  sint-truidense:
+    name: Sint-Truidense
+    aliases: [Sint-Truidense, STVV, Sint-Truidense VV]
+    providers: { espn: 936 } # verify: from ESPN's crest URL
