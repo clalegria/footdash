@@ -2,8 +2,10 @@
  * Matches stored YouTube videos to finished matches (.claude/rules/ingest.md). Pure: the
  * store, the channel config and the team aliases are passed in. A video belongs to a match
  * when it is on a channel covering the competition, is published soon after kickoff, and
- * its title names both teams; a video that fits two matches is used for neither. A match
- * with no clear video gets no `highlight` at all: never a guess.
+ * its title names both teams; a video that fits two matches is used for neither. A second,
+ * looser pass then retries the still-bare matches over the videos pass 1 never fitted, with
+ * folded spellings and any distinctive single word of a name ("Salzburg", "Beer Sheva").
+ * A match with no clear video gets no `highlight` at all: never a guess.
  */
 import type { Match, Team } from "../../src/model.js";
 import type { HighlightChannelsFile } from "../lib/config.js";
@@ -142,6 +144,97 @@ function teamNames(
   return [...new Set(names)];
 }
 
+/**
+ * Words too common to name a club on their own ("Real", "United", "Dinamo"), so pass 2 never
+ * takes one as a team's short name. Stored as written; compared after loose folding.
+ */
+const GENERIC_NAME_WORDS = [
+  "afc",
+  "kaa",
+  "tsg",
+  "vfb",
+  "vfl",
+  "ssc",
+  "rcd",
+  "club",
+  "clube",
+  "real",
+  "sporting",
+  "united",
+  "utd",
+  "city",
+  "town",
+  "athletic",
+  "atletico",
+  "olympique",
+  "olympic",
+  "inter",
+  "racing",
+  "deportivo",
+  "union",
+  "royal",
+  "saint",
+  "sint",
+  "young",
+  "boys",
+  "rapid",
+  "dinamo",
+  "dynamo",
+  "hapoel",
+  "maccabi",
+  "red",
+  "star",
+  "sport",
+  "sports",
+  "borussia",
+  "eintracht",
+  "stade",
+  "the",
+  "and",
+  "del",
+];
+
+/**
+ * Pass 2 spelling: apostrophes removed first ("Be'er" → "beer"), then normalised, then
+ * "ph"→"f", "k"→"c", "y"→"i" and a doubled letter made single: "Olympiakos" and "Olympiacos"
+ * both become "olimpiacos".
+ */
+export function looseText(text: string): string {
+  return normalizeText(text.replace(/['’‘`]/g, ""))
+    .replace(/ph/g, "f")
+    .replace(/k/g, "c")
+    .replace(/y/g, "i")
+    .replace(/([a-z])\1/g, "$1");
+}
+
+const LOOSE_GENERIC_WORDS = new Set(GENERIC_NAME_WORDS.map(looseText));
+
+/**
+ * Pass 2 names for a team: each loose full name, plus each of its words that is at least 3
+ * characters, not a number and not generic ("Salzburg" for "RB Salzburg").
+ */
+function looseTeamNames(
+  teamId: string,
+  refName: string,
+  teamsById: Map<string, Team>,
+  aliases: Record<string, string[]>,
+): string[] {
+  const team = teamsById.get(teamId);
+  const raw = [refName, team?.name ?? "", team?.shortName ?? "", ...(aliases[teamId] ?? [])];
+  const names: string[] = [];
+  for (const text of raw) {
+    const full = looseText(text);
+    if (full.length >= 3) names.push(full);
+    for (const word of full.split(" ")) {
+      if (word.length < 3) continue;
+      if (/^[0-9]+$/.test(word)) continue;
+      if (LOOSE_GENERIC_WORDS.has(word)) continue;
+      names.push(word);
+    }
+  }
+  return [...new Set(names)];
+}
+
 type Candidate = { video: StoredVideo; titleClass: TitleClass; channelIndex: number };
 
 /** Channel covers the competition, published within the window, title names both teams. */
@@ -172,6 +265,64 @@ function compareCandidates(a: Candidate, b: Candidate): number {
     return a.video.publishedUtc < b.video.publishedUtc ? -1 : 1;
   }
   return a.video.id < b.video.id ? -1 : 1;
+}
+
+/** A usable video with its title already normalised the way the pass wants it. */
+type PoolItem = Candidate & { normalizedTitle: string };
+
+type PassResult = {
+  /** Match id → every video that fits it. */
+  candidatesByMatch: Map<string, Candidate[]>;
+  /** Video id → how many of the pass's matches it fits; a video that fits none is absent. */
+  matchCountByVideo: Map<string, number>;
+};
+
+/** One pass: which of these matches could each video belong to, with the given team names? */
+function findCandidates(
+  matches: Match[],
+  pool: PoolItem[],
+  namesFor: (teamId: string, refName: string) => string[],
+  input: HighlightsInput,
+): PassResult {
+  const candidatesByMatch = new Map<string, Candidate[]>();
+  const matchCountByVideo = new Map<string, number>();
+  for (const match of matches) {
+    const homeNames = namesFor(match.home.id, match.home.name);
+    const awayNames = namesFor(match.away.id, match.away.name);
+    const list: Candidate[] = [];
+    for (const item of pool) {
+      const competitions = input.channels[item.channelIndex]?.competitions ?? [];
+      if (
+        isCandidateFor(
+          match,
+          homeNames,
+          awayNames,
+          item.video,
+          item.normalizedTitle,
+          competitions,
+          input.maxHours,
+        )
+      ) {
+        list.push(item);
+        matchCountByVideo.set(item.video.id, (matchCountByVideo.get(item.video.id) ?? 0) + 1);
+      }
+    }
+    candidatesByMatch.set(match.id, list);
+  }
+  return { candidatesByMatch, matchCountByVideo };
+}
+
+/** Per match, the best video that fits no other match of the pass (ambiguous ones are dropped). */
+function pickBestByMatch(matches: Match[], pass: PassResult): Map<string, Candidate> {
+  const best = new Map<string, Candidate>();
+  for (const match of matches) {
+    const list = (pass.candidatesByMatch.get(match.id) ?? []).filter(
+      (candidate) => pass.matchCountByVideo.get(candidate.video.id) === 1,
+    );
+    const first = [...list].sort(compareCandidates)[0];
+    if (first !== undefined) best.set(match.id, first);
+  }
+  return best;
 }
 
 /**
@@ -207,37 +358,32 @@ export function applyHighlights(
     ];
   });
 
-  // First pass: which finished matches could each video belong to?
-  const candidatesByMatch = new Map<string, Candidate[]>();
-  const matchCountByVideo = new Map<string, number>();
   const finished = matches.filter(
     (match) => match.status === "FINISHED" && coveredCompetitions.has(match.competitionId),
   );
-  for (const match of finished) {
-    const homeNames = teamNames(match.home.id, match.home.name, teamsById, input.aliases);
-    const awayNames = teamNames(match.away.id, match.away.name, teamsById, input.aliases);
-    const list: Candidate[] = [];
-    for (const item of usable) {
-      const competitions = input.channels[item.channelIndex]?.competitions ?? [];
-      if (
-        isCandidateFor(
-          match,
-          homeNames,
-          awayNames,
-          item.video,
-          item.normalizedTitle,
-          competitions,
-          input.maxHours,
-        )
-      ) {
-        list.push(item);
-        matchCountByVideo.set(item.video.id, (matchCountByVideo.get(item.video.id) ?? 0) + 1);
-      }
-    }
-    candidatesByMatch.set(match.id, list);
-  }
 
-  // Second pass: drop ambiguous videos, pick the best of the rest.
+  // Pass 1: exact names. Which finished matches could each video belong to?
+  const strictNames = (teamId: string, refName: string): string[] =>
+    teamNames(teamId, refName, teamsById, input.aliases);
+  const pass1 = findCandidates(finished, usable, strictNames, input);
+  const bestPass1 = pickBestByMatch(finished, pass1);
+
+  // Pass 2: loose names, only for finished matches pass 1 left bare (and not pinned), and only
+  // over videos that fit no match in pass 1: a video pass 1 placed or found ambiguous is not reused.
+  const looseNames = (teamId: string, refName: string): string[] =>
+    looseTeamNames(teamId, refName, teamsById, input.aliases);
+  const bareMatches = finished.filter(
+    (match) => bestPass1.get(match.id) === undefined && input.overrides[match.id] === undefined,
+  );
+  const freeVideos = usable
+    .filter((item) => !pass1.matchCountByVideo.has(item.video.id))
+    .map((item) => ({ ...item, normalizedTitle: looseText(item.video.title) }));
+  // Ambiguity counts every finished match, so a loose title that also fits a match pass 1
+  // already placed (another channel's copy of it) is never given to a bare one.
+  const pass2 = findCandidates(finished, freeVideos, looseNames, input);
+  const bestPass2 = pickBestByMatch(bareMatches, pass2);
+
+  // Build the result: a pinned video wins, then the pass 1 pick, then the pass 2 pick.
   let matched = 0;
   const result = matches.map((match): Match => {
     const { highlight: _old, ...rest } = match;
@@ -254,10 +400,7 @@ export function applyHighlights(
         },
       };
     }
-    const list = (candidatesByMatch.get(match.id) ?? []).filter(
-      (candidate) => matchCountByVideo.get(candidate.video.id) === 1,
-    );
-    const best = [...list].sort(compareCandidates)[0];
+    const best = bestPass1.get(match.id) ?? bestPass2.get(match.id);
     if (best === undefined) return { ...rest };
     matched += 1;
     return {
@@ -275,7 +418,8 @@ export function applyHighlights(
   const unmatchedTitles = usable
     .filter((item) => item.titleClass === "highlight")
     .filter((item) => Date.parse(item.video.publishedUtc) >= oldestKickoff)
-    .filter((item) => matchCountByVideo.get(item.video.id) !== 1)
+    .filter((item) => pass1.matchCountByVideo.get(item.video.id) !== 1)
+    .filter((item) => pass2.matchCountByVideo.get(item.video.id) !== 1)
     .map((item) => `${item.video.channel}: ${item.video.title}`);
 
   return { matches: result, report: { matched, finished: finished.length, unmatchedTitles } };

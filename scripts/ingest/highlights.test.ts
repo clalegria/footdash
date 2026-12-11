@@ -9,6 +9,7 @@ import {
   classifyTitle,
   type HighlightsInput,
   isHighlightTitle,
+  looseText,
   normalizeText,
 } from "./highlights.js";
 import { type ChannelFetch, parseFeed } from "./providers/youtube/parse.js";
@@ -616,5 +617,132 @@ describe("applyHighlights, scenarios", () => {
       expect(run("Resumo: Ab 1-0 Benfica", { ab: ["Ab"] })).toBeUndefined();
       expect(run("Resumo: Abc 1-0 Benfica", { ab: ["Abc"] })?.channel).toBe(sportTv);
     });
+  });
+});
+
+describe("looseText", () => {
+  it("removes apostrophes first, folds ph/k/y and collapses doubled letters", () => {
+    expect(looseText("Hapoel Be'er Sheva")).toBe("hapoel ber sheva");
+    expect(looseText("Olympiakos")).toBe("olimpiacos");
+    expect(looseText("Olympiacos")).toBe("olimpiacos");
+    expect(looseText("Philadelphia")).toBe("filadelfia");
+  });
+});
+
+describe("applyHighlights, second (loose) pass", () => {
+  const dazn = "DAZN Portugal";
+  const europa = "europa-league";
+  const kickoffUtc = "2026-11-26T20:00:00Z";
+  const published = iso(Date.parse(kickoffUtc) + 3 * HOUR_MS);
+
+  // Real DAZN Portugal titles, with the ESPN names of the two clubs.
+  const cases: { title: string; home: Team; away: Team }[] = [
+    {
+      title: "Resumo | Salzburg 1-0 Sparta | Europa League 26/27",
+      home: team("rb-salzburg", "RB Salzburg"),
+      away: team("sparta-praha", "Sparta Praha", "Sparta"),
+    },
+    {
+      title: "Resumo | Levski 3-3 Lillestrom",
+      home: team("levski-sofia", "Levski Sofia"),
+      away: team("lillestrom", "Lillestrom"),
+    },
+    {
+      title: "Resumo | Lech 2-1 Ferencvaros",
+      home: team("lech-poznan", "Lech Poznan"),
+      away: team("ferencvaros", "Ferencvaros"),
+    },
+    {
+      title: "Resumo | Rennes 2-1 Din Zagreb",
+      home: team("stade-rennais", "Stade Rennais", "Rennes"),
+      away: team("dinamo-zagreb", "Dinamo Zagreb"),
+    },
+    {
+      title: "Resumo | Celje 1-1 Olympiakos",
+      home: team("nk-celje", "NK Celje"),
+      away: team("olympiacos", "Olympiacos"),
+    },
+    {
+      title: "Resumo | Beer Sheva 1-5 Juventus",
+      home: team("hapoel-beer-sheva", "Hapoel Be'er Sheva", "Hapoel Be'er"),
+      away: team("juventus", "Juventus"),
+    },
+    {
+      title: "Resumo | Ararat 2-3 Nijmegen",
+      home: team("ararat-armenia", "Ararat-Armenia"),
+      away: team("nec-nijmegen", "NEC Nijmegen", "NEC"),
+    },
+    {
+      title: "Resumo | SL Benfica 6-1 OFI",
+      home: team("benfica", "Benfica"),
+      away: team("ofi-crete", "OFI Crete"),
+    },
+  ];
+
+  for (const c of cases) {
+    it(`matches "${c.title}" in pass 2`, () => {
+      const game = match("m-loose", europa, c.home, c.away, kickoffUtc);
+      const video = vid("looselooseA", c.title, published, dazn);
+      const out = applyHighlights([game], [c.home, c.away], input([video]));
+      expect(out.matches[0]?.highlight?.title).toBe(c.title);
+      expect(out.report.matched).toBe(1);
+      expect(out.report.unmatchedTitles).toEqual([]);
+    });
+  }
+
+  it("does not match with only an alias-less generic word or a number", () => {
+    const real = team("real-madrid", "Real Madrid");
+    const iberia = team("iberia-1999", "Iberia 1999");
+    const game = match("m-gen", europa, real, iberia, kickoffUtc);
+    const out = applyHighlights(
+      [game],
+      [real, iberia],
+      input([
+        vid("genericgen1", "Resumo | Real 2-0 Iberia", published, dazn),
+        vid("genericgen2", "Resumo | Madrid 2-0 1999", published, dazn),
+      ]),
+    );
+    expect(out.matches[0]?.highlight).toBeUndefined();
+  });
+
+  it("does not reuse a video that fit a match in pass 1", () => {
+    const salzburg = team("rb-salzburg", "RB Salzburg");
+    const sparta = team("sparta-praha", "Sparta Praha", "Sparta");
+    const exact = match("m-exact", europa, salzburg, sparta, kickoffUtc);
+    // A second finished match whose loose names ("Salzburg", "Sparta") the same title would also fit.
+    const other = team("other-salzburg", "Salzburg Juniors");
+    const rematch = match(
+      "m-rematch",
+      europa,
+      other,
+      sparta,
+      iso(Date.parse(kickoffUtc) - HOUR_MS),
+    );
+    const strict = vid("strictstrict", "Resumo | RB Salzburg 1-0 Sparta Praha", published, dazn);
+    const out = applyHighlights([exact, rematch], [salzburg, sparta, other], input([strict]));
+    expect(byId(out.matches, "m-exact").highlight?.title).toBe(strict.title);
+    expect(byId(out.matches, "m-rematch").highlight).toBeUndefined();
+  });
+
+  it("uses a pass-2 video that fits two matches for neither, and reports it", () => {
+    const salzburg = team("rb-salzburg", "RB Salzburg");
+    const sparta = team("sparta-praha", "Sparta Praha", "Sparta");
+    const first = match("m-one", europa, salzburg, sparta, kickoffUtc);
+    const second = match(
+      "m-two",
+      europa,
+      sparta,
+      salzburg,
+      iso(Date.parse(kickoffUtc) - 24 * HOUR_MS),
+    );
+    const title = "Resumo | Salzburg 1-0 Sparta";
+    const out = applyHighlights(
+      [first, second],
+      [salzburg, sparta],
+      input([vid("ambiguousss", title, published, dazn)]),
+    );
+    expect(out.matches.every((m) => m.highlight === undefined)).toBe(true);
+    expect(out.report.matched).toBe(0);
+    expect(out.report.unmatchedTitles).toEqual([`${dazn}: ${title}`]);
   });
 });

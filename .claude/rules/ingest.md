@@ -42,12 +42,12 @@ Node scripts (run with `tsx`) that fetch providers and write the snapshot the UI
 - **TV** (`tv.ts`, run on every match of the snapshot, carried-over ones too): PT is
   `tv-overrides.yaml` (confirmed) → `broadcasters-pt.yaml` (likely) → none; UK/ES/US is the
   provider's own listing (confirmed; ESPN's are US-only) → `broadcasters-abroad.yaml` (likely).
-- **Highlights**: each channel's long-form uploads feed (`UULF…`, no Shorts) is merged into
-  `data/highlights.json` (`keep_days`); matching runs in `applyConfig`, so a new alias in
-  `teams.yaml` applies with `--local`; `highlight-overrides.yaml` (match id → video id) wins
-  over matching. Both teams named, posted within `max_hours_after_kickoff`; a video fitting
-  two matches goes to neither. Never `search.list`. Data API (`playlistItems.list`) when
-  `YOUTUBE_API_KEY` is set, paged to `keep_days`; RSS (15 entries) otherwise or on a failure.
+- **Highlights**: each channel's long-form uploads feed (`UULF…`, no Shorts) merges into
+  `data/highlights.json` (`keep_days`); matching runs in `applyConfig` (a new `teams.yaml`
+  alias applies with `--local`); `highlight-overrides.yaml` (match id → video id) wins. Both
+  teams named, posted within `max_hours_after_kickoff`; a video fitting two matches goes to
+  neither; then a looser pass (folded spellings, one distinctive name word) for bare matches.
+  Never `search.list`; Data API if `YOUTUBE_API_KEY` (paged to `keep_days`), else RSS (15).
 - **Leaders are counted by us** (`/statistics` lags a day+) from `data/goals/<id>.json`
   (`goalStore.ts`); older summaries are backfilled (`BACKFILL_RUN_BUDGET` a run in all, inside the 30-min job; stops at a failed
   request); `espn_assists: false` skips them; `qualifying_rounds` never count; a new season starts at 0.
