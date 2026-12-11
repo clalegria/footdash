@@ -3,8 +3,8 @@
     "date": "2026-12-11",
     "items": [
       {
-        "en": "Minor redesign of the dashboard to try to make it look less busy and less boxy: toned down the club colours in the scorer lists, tweaked text to make it sharper and more consistent throughout the dashboard, and gave the cards rounded corners and fainter outlines.",
-        "pt": "Pequeno redesenho do painel para tentar que pareça menos carregado e menos quadrado: cores dos clubes mais suaves nas listas de marcadores, texto ajustado para ficar mais nítido e mais coerente em todo o painel, e cartões com cantos arredondados e contornos mais leves."
+        "en": "Minor redesign of the dashboard to try to make it look less busy and less boxy: toned down the club colours in the scorer lists, tweaked text to make it sharper and more consistent throughout the dashboard, and gave the cards rounded corners and fainter outlines. Increased the text size, which was too small on screens big enough to show the whole dashboard properly (for example at 2560x1440); a future fix will try to suit the dashboard better to smaller screens by showing fewer columns.",
+        "pt": "Pequeno redesenho do painel para tentar que pareça menos carregado e menos quadrado: cores dos clubes mais suaves nas listas de marcadores, texto ajustado para ficar mais nítido e mais coerente em todo o painel, e cartões com cantos arredondados e contornos mais leves. Texto maior, que estava pequeno demais em ecrãs grandes o suficiente para mostrar bem o painel inteiro (por exemplo a 2560x1440); está prevista uma correção para adaptar melhor o painel a ecrãs mais pequenos, mostrando menos colunas."
       },
       {
         "en": "Moved the dark theme switch from the top bar to Settings, and added three new themes: Dim, Light blue and Sand.",
@@ -13,6 +13,10 @@
       {
         "en": "Reworked the Settings page completely: the 3 sections are now to the side instead of tabs (though they remain tabs on a phone interface); the \"Display\" section now shows a little preview of all the color themes; the Teams section now shows all the main and secondary teams at the top, so you no longer have to scroll past a huge list of team names; the Cup rounds section was simplified, so you no longer have to set every single round one by one to make it main or secondary within a cup.",
         "pt": "Remodelada por completo a página das Definições: as 3 secções estão agora ao lado em vez de separadores (no telemóvel continuam a ser separadores); a secção \"Ecrã\" mostra agora uma pequena pré-visualização de todos os temas de cores; a secção Equipas mostra agora no topo todas as equipas principais e secundárias, para já não ser preciso percorrer uma lista enorme de nomes de equipas; a secção Fases das taças foi simplificada, para já não ser preciso marcar cada fase uma a uma como principal ou secundária dentro de uma taça."
+      },
+      {
+        "en": "Changed the proportions of the phone version, so that you see more of the league table by default. You can still tap \"More room for matches\" to see more of the matches.",
+        "pt": "Mudadas as proporções da versão para telemóvel, para se ver mais da tabela classificativa por defeito. Continua a ser possível tocar em \"Mais espaço para os jogos\" para ver mais jogos."
       },
       {
         "en": "In the event that there is a problem fetching data, the warning it shows no longer takes up a large space in the header.",

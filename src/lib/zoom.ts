@@ -3,7 +3,7 @@
  *
  * The value is a CSS `zoom` factor, kept in the `--zoom` custom property on the
  * document element (read by `#root` and `.menu` in `index.css`, which multiply it by the
- * `--base-zoom` factor: 1.1, or 1.2 on a phone). The slider's 100% is that base size.
+ * `--base-zoom` factor: 1, or 1.3 on a phone). The slider's 100% is that base size.
  */
 
 export const ZOOM_MIN = 0.8;

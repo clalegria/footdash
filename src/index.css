@@ -64,7 +64,7 @@
 }
 @media (max-width: 559px) {
   :root {
-    --base-zoom: 1.2;
+    --base-zoom: 1.3;
   }
 }
 
@@ -181,7 +181,7 @@ body,
 
 /*
  * The whole page at 100% by default (the raw sizes below on desktop, --base-zoom 1; a touch
- * bigger on a phone, 1.2), scaled like the browser's zoom: every px size
+ * bigger on a phone, 1.3), scaled like the browser's zoom: every px size
  * below scales together, so fixed row heights still fit their text. Percentage
  * heights still resolve against the viewport, so the page fills the screen as
  * before. The value comes from the --zoom custom property on the document element,
@@ -996,6 +996,7 @@ button {
   height: 16px;
   padding: 0 6px;
   border: 1px solid var(--color-primary);
+  border-radius: var(--radius);
   background: var(--color-primary);
   color: var(--color-primary-foreground);
   font-size: 10px;
@@ -1623,8 +1624,8 @@ button {
     height: calc(100dvh / (var(--zoom, 1) * var(--base-zoom)));
     min-height: 0;
     overflow: hidden;
-    /* The tables get a bit more than the days: about 55/45. */
-    grid-template-rows: auto minmax(0, 11fr) auto minmax(0, 9fr) auto;
+    /* The tables get most of the screen, about 65/35; matches mode (below) gives the days more. */
+    grid-template-rows: auto minmax(0, 13fr) auto minmax(0, 7fr) auto;
   }
   /* Matches mode: the top is one league header plus the 5-row table (as on desktop), and the dots. */
   .app.dash.phone-compact {
@@ -1831,7 +1832,7 @@ button {
 }
 
 /*
- * Touch: hit areas of about 40 screen px (34 CSS px at the phone's 1.2 base zoom) without
+ * Touch: hit areas of about 44 screen px (34 CSS px at the phone's 1.3 base zoom) without
  * moving anything, by padding with a matching negative margin or a transparent ::after.
  * Neighbours only extend into each other's gap, so no tap is stolen: the buttons in a
  * row extend up and down (and left and right by half their gap), the highlight links
@@ -2478,7 +2479,7 @@ button {
   gap: 6px;
   min-width: 0;
 }
-.team-chip {
+.picked-chip {
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -2492,15 +2493,15 @@ button {
   font-size: 12px;
   cursor: pointer;
 }
-.team-chip:hover {
+.picked-chip:hover {
   background: var(--color-accent);
 }
 /* The same looks as the round chips: secondary outlined and tinted, main solid. */
-.team-chip.secondary {
+.picked-chip.secondary {
   border-color: var(--color-primary);
   background: var(--color-primary-soft);
 }
-.team-chip.main {
+.picked-chip.main {
   font-weight: 700;
   color: var(--color-primary-foreground);
   border-color: var(--color-primary);
@@ -3215,124 +3216,337 @@ button {
 }
 
 /*
- * Desktop (not a phone): --base-zoom is 1, so the text is set here in whole pixels, which render
- * crisper than the fractions the old 1.1 zoom produced: about the old size x 1.1, rounded.
- * The dashboard's sizes first, then the other pages' small text, kept at its old on-screen size.
- * The phone keeps the raw sizes above, which its 1.2 zoom scales. Same selectors as above, so
- * the specificity is unchanged.
+ * Desktop (not a phone): --base-zoom is 1, so text is set in whole pixels, which render crisper
+ * than fractions. This block holds the heights and widths that grow with that text; the sizes
+ * are in the last block of the file. The phone keeps the raw sizes above, which its 1.3 zoom
+ * scales. Same selectors as above, so the specificity is unchanged.
  */
 @media (min-width: 560px) {
   :root {
-    --tbl-head-h: 15px;
-    --tbl-row-h: 17px;
-    --sc-box-h: 72px;
-    --sc-row-h: 15px;
-    --sc-title-fs: 10px;
-    --mini-body-h: 138px;
+    --tbl-head-h: 17px;
+    --tbl-row-h: 19px;
+    --sc-box-h: 80px;
+    --sc-row-h: 17px;
+    --sc-title-fs: 11px;
+    --mini-body-h: 154px;
   }
-  body {
-    font-size: 13px;
+  /* The fixed columns grow with the text (x 14/12, and FORMA in Portuguese fits). */
+  .c-pos {
+    width: 21px;
   }
-  .lg-head h2 {
-    font-size: 13px;
+  .c-j {
+    width: 23px;
   }
-  .tbl {
-    font-size: 12px;
+  .c-pts {
+    width: 28px;
   }
-  .tbl th {
-    font-size: 9px;
+  .c-form {
+    width: 40px;
   }
   .tbl td {
-    line-height: 16px;
-  }
-  .tbl .num {
-    font-size: 11px;
-  }
-  .mv {
-    font-size: 9px;
-  }
-  .sc .row {
-    font-size: 12px;
-  }
-  .sc .tla {
-    font-size: 10px;
-  }
-  .day-head {
-    font-size: 12px;
-  }
-  .day-head .cnt {
-    font-size: 11px;
+    line-height: 18px;
   }
   .m {
-    grid-template-columns: 34px 20px minmax(0, 1fr) fit-content(33px);
-    height: 18px;
-    font-size: 12px;
+    grid-template-columns: 38px 20px minmax(0, 1fr) fit-content(37px);
+    height: 21px;
   }
   .m.notime {
-    grid-template-columns: 20px minmax(0, 1fr) fit-content(33px);
+    grid-template-columns: 20px minmax(0, 1fr) fit-content(37px);
   }
-  .m .t {
-    font-size: 11px;
-  }
-  .m.minute .t {
-    font-size: 10px;
-  }
-  .m .r {
-    font-size: 10px;
-  }
-  .m .c {
-    font-size: 9px;
-  }
-  /* The name column starts 5px later than the old 59px (and 25px with no time column). */
+  /* The goals and TV lines start under the name column (62px, and 21px with no time column). */
   .goals,
   .tv {
-    padding-left: 58px;
-    font-size: 10px;
-    line-height: 13px;
+    padding-left: 62px;
+    line-height: 15px;
   }
   .goals.notime,
   .tv.notime {
     padding-left: 21px;
   }
-  .now {
-    font-size: 9px;
-  }
-  .split-label {
-    font-size: 11px;
-  }
   .team-chip {
-    font-size: 11px;
-  }
-  .nat-status {
-    font-size: 11px;
-  }
-  .foot {
-    font-size: 11px;
-  }
-  .phase-starts {
-    font-size: 11px;
-  }
-  .tie-day {
-    font-size: 11px;
-  }
-  .tie-agg {
-    font-size: 11px;
-  }
-  .tie-score {
-    font-size: 11px;
-  }
-  .menu-item-reason {
-    font-size: 11px;
-  }
-  .feed-meta,
-  .feed-note {
-    font-size: 11px;
-  }
-  .dlg-body .tbl th,
-  .dlg-body .tbl tbody tr.grp td {
-    font-size: 11px;
+    height: 20px;
   }
 }
 .feed-icon {
   flex: none;
+}
+/*
+ * Desktop text sizes, one rule for all (2026-12-11): every size is its old desktop size x 14/12,
+ * the step that took the tables from 12 to 14px, rounded to a whole pixel. Text that never had
+ * a desktop size (cups, minis, dialogs, feeds) also gets back the 1.1 the old --base-zoom gave it.
+ * Generated from the sizes above; keep it last so it wins at the same specificity.
+ */
+@media (min-width: 560px) {
+  body {
+    font-size: 15px;
+  }
+  .brand {
+    font-size: 21px;
+  }
+  .zoom button {
+    font-size: 14px;
+  }
+  .lang button {
+    font-size: 14px;
+  }
+  .nat-line {
+    font-size: 14px;
+  }
+  .nat-flag {
+    font-size: 12px;
+  }
+  .nat-status {
+    font-size: 13px;
+  }
+  .empty-view {
+    font-size: 18px;
+  }
+  .lg-head h2 {
+    font-size: 15px;
+  }
+  .menu {
+    font-size: 15px;
+  }
+  .menu-item-reason {
+    font-size: 13px;
+  }
+  .warning {
+    font-size: 14px;
+  }
+  .tbl {
+    font-size: 14px;
+  }
+  .tbl th {
+    font-size: 11px;
+  }
+  .tbl .num {
+    font-size: 13px;
+  }
+  .mv {
+    font-size: 11px;
+  }
+  .team-chip {
+    font-size: 13px;
+  }
+  .sc .row {
+    font-size: 14px;
+  }
+  .sc .tla {
+    font-size: 12px;
+  }
+  .split-label {
+    font-size: 13px;
+  }
+  .day-head {
+    font-size: 14px;
+  }
+  .day-head .cnt {
+    font-size: 13px;
+  }
+  .day-empty {
+    font-size: 14px;
+  }
+  .m {
+    font-size: 14px;
+  }
+  .m .t {
+    font-size: 13px;
+  }
+  .m .c {
+    font-size: 11px;
+  }
+  .flag-mark {
+    font-size: 9px;
+  }
+  .m .r {
+    font-size: 12px;
+  }
+  .goals {
+    font-size: 12px;
+  }
+  .tv {
+    font-size: 12px;
+  }
+  .interest-btn {
+    font-size: 13px;
+  }
+  .now {
+    font-size: 11px;
+  }
+  .foot {
+    font-size: 13px;
+  }
+  .m.minute .t {
+    font-size: 12px;
+  }
+  .message {
+    font-size: 16px;
+  }
+  .message .hint {
+    font-size: 14px;
+  }
+  .settings {
+    font-size: 15px;
+  }
+  .settings-top h1 {
+    font-size: 23px;
+  }
+  .settings .hint {
+    font-size: 14px;
+  }
+  .section-head h2 {
+    font-size: 18px;
+  }
+  .counts {
+    font-size: 13px;
+  }
+  .side-link {
+    font-size: 15px;
+  }
+  .display-group h2 {
+    font-size: 13px;
+  }
+  .display-label small {
+    font-size: 14px;
+  }
+  .stepper-btn {
+    font-size: 19px;
+  }
+  .stepper output {
+    font-size: 16px;
+  }
+  .swatch-name {
+    font-size: 14px;
+  }
+  .team-group h3 {
+    font-size: 14px;
+  }
+  .team-group summary {
+    font-size: 14px;
+  }
+  .group-counts {
+    font-size: 13px;
+  }
+  .team-country {
+    font-size: 13px;
+  }
+  .browse-heading,
+  .add-team h3,
+  .picked-block h3 {
+    font-size: 14px;
+  }
+  .picked-title {
+    font-size: 13px;
+  }
+  .picked-empty {
+    font-size: 13px;
+  }
+  .picked-chip {
+    font-size: 14px;
+  }
+  .customised {
+    font-size: 13px;
+  }
+  .link-btn {
+    font-size: 13px;
+  }
+  .reset-confirm {
+    font-size: 13px;
+  }
+  .team-row .interest-btn {
+    font-size: 13px;
+  }
+  .round-comp {
+    font-size: 14px;
+  }
+  .round-pick {
+    font-size: 13px;
+  }
+  .round-select {
+    font-size: 13px;
+  }
+  .round-line .interest-btn {
+    font-size: 13px;
+  }
+  .phase-bar {
+    font-size: 14px;
+  }
+  .cup-select {
+    font-size: 14px;
+  }
+  .cup-empty {
+    font-size: 14px;
+  }
+  .phase-starts {
+    font-size: 13px;
+  }
+  .tbl tbody tr.grp td {
+    font-size: 12px;
+  }
+  .ties {
+    font-size: 14px;
+  }
+  .tie-day {
+    font-size: 13px;
+  }
+  .tie-score {
+    font-size: 13px;
+  }
+  .tie-agg {
+    font-size: 13px;
+  }
+  .about-tab {
+    font-size: 14px;
+  }
+  .about {
+    font-size: 15px;
+  }
+  .about h2 {
+    font-size: 18px;
+  }
+  .about .release summary::before {
+    font-size: 14px;
+  }
+  .about .release-count {
+    font-size: 14px;
+  }
+  .about .ai-note {
+    font-size: 14px;
+  }
+  .dlg-title {
+    font-size: 18px;
+  }
+  .dlg-tab {
+    font-size: 15px;
+  }
+  .dlg-body .tbl {
+    font-size: 17px;
+  }
+  .dlg-body .tbl th {
+    font-size: 13px;
+  }
+  .dlg-body .tbl .num {
+    font-size: 15px;
+  }
+  .dlg-body .tbl tbody tr.grp td {
+    font-size: 13px;
+  }
+  .plist h3 {
+    font-size: 14px;
+  }
+  .dlg-body .plist .tbl {
+    font-size: 15px;
+  }
+  .plist .who-team {
+    font-size: 14px;
+  }
+  .feed-title {
+    font-size: 15px;
+  }
+  .feed-meta {
+    font-size: 13px;
+  }
+  .feed-note {
+    font-size: 13px;
+  }
 }

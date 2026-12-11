@@ -268,7 +268,7 @@ export const STEPS: readonly Step[] = [
     },
   },
   {
-    // Last, so no other picture is zoomed: the popup at the largest zoom, goals shown.
+    // The popup at the largest zoom, goals shown; the next step resets the zoom.
     name: "expand-zoomed",
     reach: async (page) => {
       await page.evaluate(() => localStorage.setItem("footdash-zoom", "1.4"));
@@ -298,7 +298,9 @@ export const STEPS: readonly Step[] = [
     // The national teams view: full cards for those under way, two-line rows for the rest.
     name: "national",
     reach: async (page) => {
-      await page.keyboard.press("Escape");
+      // Undo the zoom the step before it sets.
+      await page.evaluate(() => localStorage.removeItem("footdash-zoom"));
+      await page.goto("/");
       const button = await need(
         "national",
         `the "${VIEW_NATIONAL}" button`,

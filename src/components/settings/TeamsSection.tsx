@@ -135,7 +135,7 @@ function PickedChip({
       <DropdownMenu.Trigger asChild>
         <button
           type="button"
-          className={`team-chip ${tier}`}
+          className={`picked-chip ${tier}`}
           aria-label={t.teamChip(team.name, tierText)}
         >
           <Crest team={team} />
