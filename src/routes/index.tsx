@@ -709,6 +709,7 @@ function Dashboard() {
       </div>
       <Footer
         utc={snapshot.checkedUtc ?? snapshot.generatedUtc}
+        warning={warningText}
         live={
           live.status === "idle"
             ? undefined

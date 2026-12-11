@@ -3,7 +3,10 @@ import { useLang } from "./LangProvider.js";
 import { LangToggle } from "./LangToggle.js";
 
 type HeaderProps = {
-  /** Already translated; shown in amber only when the data is stale or the check is overdue. */
+  /**
+   * Already translated; set only when the data is stale or the check is overdue. The bar shows
+   * it as an amber icon (the text is its tooltip) so it never wraps; the footer shows the text.
+   */
   warning?: string | undefined;
 };
 
@@ -21,6 +24,24 @@ function GearIcon() {
     >
       <circle cx="12" cy="12" r="3" />
       <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h0a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h0a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v0a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z" />
+    </svg>
+  );
+}
+
+/** A warning triangle, for the stale-data warning. */
+function WarningIcon() {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z" />
+      <path d="M12 9v4M12 17h.01" />
     </svg>
   );
 }
@@ -64,7 +85,11 @@ export function Header({ warning }: HeaderProps) {
         </svg>
         footdash
       </Link>
-      {warning === undefined ? null : <span className="warning">{warning}</span>}
+      {warning === undefined ? null : (
+        <span className="warning warning-icon" role="img" aria-label={warning} title={warning}>
+          <WarningIcon />
+        </span>
+      )}
       <div className="toggles">
         <LangToggle />
         {notDashboard ? (

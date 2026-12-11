@@ -9,6 +9,14 @@
       {
         "en": "Minor redesign of the dashboard to try to make it look less busy and calmer: toned down the club colours in the scorer lists, tweaked text to make it sharper and more consistent through the dashboard.",
         "pt": "Pequeno redesenho do painel para o tornar menos carregado e mais calmo: cores dos clubes mais suaves nas listas de marcadores e texto ajustado para ficar mais nítido e mais coerente em todo o painel."
+      },
+      {
+        "en": "Gave the cards and buttons rounded corners and fainter outlines, so the dashboard looks less boxy.",
+        "pt": "Os cartões e botões passaram a ter cantos arredondados e contornos mais leves, para o painel parecer menos quadrado."
+      },
+      {
+        "en": "Moved the late-data warning to the footer, with a small warning sign in the top bar, so the top bar stays on one line.",
+        "pt": "O aviso de dados em atraso passou para o rodapé, com um pequeno sinal de aviso na barra de topo, para a barra ficar numa só linha."
       }
     ]
   },

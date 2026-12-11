@@ -304,8 +304,8 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     liveUnavailable: "Resultados ao vivo indisponíveis",
     livePause: { "half-time": "Int.", "extra-time-break": "Prol.", "shoot-out": "Pen." },
     liveAt: (minute) => `Ao vivo · ${minute}`,
-    staleWarning: (when) => `Dados de ${when} · atualização falhou`,
-    lateWarning: (when) => `Dados de ${when} · verificação em atraso`,
+    staleWarning: (when) => `Dados de ${when} · sem atualizar`,
+    lateWarning: (when) => `Dados de ${when} · em atraso`,
     dayEarlier: "Dia anterior",
     dayLater: "Dia seguinte",
     centerToday: "Centrar no dia de hoje",
@@ -624,8 +624,8 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     settings: "Definições",
     creditLine:
       "Desenvolvido por Cláudio Alegria, 2026, em colaboração com o Anthropic Claude Code.",
-    aboutLink: "Sobre este projeto",
-    bugLink: "Reportar um erro",
+    aboutLink: "Sobre",
+    bugLink: "Reportar erro",
     aboutTabs: {
       about: "Sobre",
       "whats-new": "Novidades",

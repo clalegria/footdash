@@ -54,6 +54,13 @@
   --sc-title-fs: 9px;
   /* A mini card's body under its header, as drawn: the table's 5 rows and its leaders. */
   --mini-body-h: 141px;
+  /* Cards (top bar, league cards, calendar days, settings sections) and the small buttons on them. */
+  --radius: 6px;
+  --radius-sm: 3px;
+  /* A card's outline and the line under its header band: faint, the fill does the separating. */
+  --color-card-line: color-mix(in oklab, var(--color-border) 40%, transparent);
+  /* None in the dark family; the light one lifts its cards with a soft shadow. */
+  --card-shadow: none;
 }
 @media (max-width: 559px) {
   :root {
@@ -82,6 +89,7 @@
   --color-warn: oklch(58% 0.14 70);
   --color-card-header-eu: oklch(88% 0.05 255);
   --color-card-header-sa: oklch(90% 0.06 88);
+  --card-shadow: 0 1px 2px oklch(0% 0 0 / 0.07), 0 1px 5px oklch(0% 0 0 / 0.05);
   color-scheme: light;
 }
 
@@ -251,6 +259,9 @@ button {
 .rail-gap {
   margin-top: 6px;
 }
+.rail-btn {
+  border-radius: var(--radius-sm);
+}
 .rail-btn[aria-pressed="true"] {
   color: var(--color-primary-foreground);
   background: var(--color-primary);
@@ -272,7 +283,10 @@ button {
   min-height: 36px;
   padding: 4px 10px;
   background: var(--color-card-header);
-  border: 1px solid var(--color-border);
+  border: 1px solid var(--color-card-line);
+  border-radius: var(--radius);
+  overflow: clip;
+  box-shadow: var(--card-shadow);
 }
 .brand {
   display: flex;
@@ -294,6 +308,7 @@ button {
   align-items: center;
 }
 .icon-btn {
+  border-radius: var(--radius-sm);
   width: 28px;
   height: 28px;
   display: inline-flex;
@@ -340,6 +355,8 @@ button {
   background: var(--color-accent);
 }
 .lang {
+  border-radius: var(--radius-sm);
+  overflow: clip;
   margin: 0;
   padding: 0;
   min-width: 0;
@@ -525,7 +542,10 @@ button {
   /* The phase bar's height, border included: the box below it is that much shorter. */
   --phase-bar-h: 23px;
   background: var(--color-card);
-  border: 1px solid var(--color-border);
+  border: 1px solid var(--color-card-line);
+  border-radius: var(--radius);
+  overflow: clip;
+  box-shadow: var(--card-shadow);
   display: flex;
   flex-direction: column;
 }
@@ -535,7 +555,7 @@ button {
   gap: 3px;
   padding: 4px 6px;
   background: var(--color-card-header);
-  border-bottom: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-card-line);
 }
 .lg.eu .lg-head {
   background: var(--color-card-header-eu);
@@ -564,6 +584,7 @@ button {
   outline: 1px solid color-mix(in oklab, var(--color-foreground) 25%, transparent);
 }
 .lg-btn {
+  border-radius: var(--radius-sm);
   flex: none;
   width: 18px;
   height: 18px;
@@ -653,6 +674,18 @@ button {
 }
 .warning + .toggles {
   margin-left: 0;
+}
+/* The top bar stays one line: the warning is an icon there, its text in the footer. */
+.app.phone > .bar {
+  flex-wrap: nowrap;
+}
+.warning-icon {
+  flex: none;
+  display: inline-flex;
+}
+.warning-icon svg {
+  width: 18px;
+  height: 18px;
 }
 /*
  * A table scrolls past 20 rows: the header row (--tbl-head-h) plus 20 body rows
@@ -1171,7 +1204,10 @@ button {
   min-width: 0;
   min-height: 0;
   background: var(--color-card);
-  border: 1px solid var(--color-border);
+  border: 1px solid var(--color-card-line);
+  border-radius: var(--radius);
+  overflow: clip;
+  box-shadow: var(--card-shadow);
 }
 .day.today {
   border-color: var(--color-primary);
@@ -1184,7 +1220,7 @@ button {
   gap: 4px;
   padding: 3px 5px;
   background: var(--color-card-header);
-  border-bottom: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-card-line);
   font-size: 11px;
   font-weight: 700;
   white-space: nowrap;
@@ -1199,6 +1235,7 @@ button {
   text-overflow: ellipsis;
 }
 .day-shift {
+  border-radius: var(--radius-sm);
   flex: none;
   width: 16px;
   height: 16px;
@@ -1474,6 +1511,7 @@ button {
   align-items: center;
 }
 .interest-btn {
+  border-radius: var(--radius-sm);
   height: 20px;
   padding: 0 6px;
   border: 1px solid var(--color-border);
@@ -1523,6 +1561,10 @@ button {
 }
 .foot .note {
   margin-left: auto;
+}
+.foot-warning {
+  font-weight: 600;
+  color: var(--color-warn);
 }
 
 /* Dash grid areas; after the base rules so their specificity order stays ascending. */
@@ -1995,7 +2037,10 @@ button {
   gap: 8px;
   padding: 10px;
   background: var(--color-card);
-  border: 1px solid var(--color-border);
+  border: 1px solid var(--color-card-line);
+  border-radius: var(--radius);
+  overflow: clip;
+  box-shadow: var(--card-shadow);
 }
 .section-head {
   display: flex;
@@ -2014,6 +2059,7 @@ button {
   font-size: 11px;
 }
 .reset-btn {
+  border-radius: var(--radius-sm);
   margin-left: auto;
   height: 24px;
   padding: 0 8px;
@@ -2044,6 +2090,7 @@ button {
   width: 140px;
 }
 .team-search {
+  border-radius: var(--radius-sm);
   width: 100%;
   height: 30px;
   padding: 0 8px;
@@ -2130,6 +2177,7 @@ button {
   min-width: 0;
 }
 .round-chip {
+  border-radius: var(--radius-sm);
   height: 22px;
   padding: 0 8px;
   border: 1px solid var(--color-border);
@@ -2176,7 +2224,7 @@ button {
   justify-content: space-between;
   gap: 3px;
   padding: 2px 6px;
-  border-bottom: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-card-line);
   font-size: 11px;
   font-weight: 600;
 }
@@ -2337,6 +2385,8 @@ button {
   padding-top: 16px;
 }
 .about-tabs {
+  border-radius: var(--radius-sm);
+  overflow: clip;
   display: flex;
   flex-wrap: wrap;
   align-self: flex-start;

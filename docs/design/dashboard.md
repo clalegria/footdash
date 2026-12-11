@@ -48,8 +48,8 @@ https://claude.ai/artifact/5Jwv5ouwc2r1HKWSTwM1At (sample data, frozen at Sun 22
 - DECIDED (2026-11-23): "Mais espaço para os jogos" never makes the tables area taller than
   one league header plus 5 rows, in any view. Mini cards hide their leaders; a stack of
   minis shares that height equally and each table shows only the rows that fit (the leader), with no scroll.
-- The top bar shows no time unless something is wrong: "Dados de Sáb 21 Nov, 14:05 · atualização falhou"
-  (a source is stale) or "· verificação em atraso" (no check for 2 h). No refresh button for now. A leader row's tooltip reads
+- The page shows no data time unless something is wrong: the footer then reads "Dados de Sáb 21 Nov, 14:05 · sem atualizar"
+  (a source is stale) or "· em atraso" (no check for 2 h), and the top bar shows an amber warning sign. No refresh button for now. A leader row's tooltip reads
   "Kylian Mbappé (Real Madrid), 13 golos".
 - Under each table, **top-3 scorers and top-3 assists** side by side.
 - **Bottom half**: a calendar of **−3 … +3 days** (today in the middle, with a "now"
