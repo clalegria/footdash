@@ -30,13 +30,13 @@ movement_days: 3
 #              the code is shown
 #   view:      main | secondary | national, the tables view it starts in;
 #              omitted = main for Tier A, secondary for Tier B, national for Tier N
-#   rounds:    knockout rounds that count as main or secondary matches whoever
-#              plays, by round id: playoff, round-of-16, quarter-final,
-#              semi-final, final, or ESPN's own slug for the others
-#              (first-round, 4th-round, round-of-32...); a supercup's single
-#              match is its final; group-stage is every table phase of the
-#              competition (group stage, league phase); the owner can change
-#              them in settings
+#   rounds:    from which round a cup's matches count as secondary
+#              (secondary_from) and as main (main_from), whoever plays; either
+#              key can be left out; main wins where they overlap; a round id:
+#              group-stage (every table phase), playoff, round-of-16,
+#              quarter-final, semi-final, final, or ESPN's own slug for the
+#              others (first-round, 4th-round, round-of-32...); a supercup's
+#              single match is its final; the owner can change them in settings
 #   calendar:  secondary = the calendar treats it like a secondary-view
 #              competition (its matches show only when a chosen team plays,
 #              its round is main or secondary, or the calendar is filtered to
@@ -125,7 +125,7 @@ competitions:
     tier: A
     type: tournament
     cut_lines: [8, 24] # top 8 to the last 16, 9-24 to the play-offs
-    rounds: { playoff: main, round-of-16: main, quarter-final: main, semi-final: main, final: main }
+    rounds: { main_from: playoff }
     providers: { footballData: CL, espn: uefa.champions, espn_qualifying: uefa.champions_qual }
   - id: europa-league
     name: UEFA Europa League
@@ -136,14 +136,7 @@ competitions:
     view: secondary
     type: tournament
     cut_lines: [8, 24]
-    rounds:
-      {
-        playoff: secondary,
-        round-of-16: secondary,
-        quarter-final: main,
-        semi-final: main,
-        final: main,
-      }
+    rounds: { secondary_from: playoff, main_from: quarter-final }
     providers: { apiFootball: null, espn: uefa.europa, espn_qualifying: uefa.europa_qual }
     apiFootballSearch: { name: "UEFA Europa League", country: World } # verify
   - id: conference-league
@@ -155,7 +148,7 @@ competitions:
     view: secondary
     type: tournament
     cut_lines: [8, 24]
-    rounds: { quarter-final: secondary, semi-final: main, final: main }
+    rounds: { secondary_from: quarter-final, main_from: semi-final }
     providers: { apiFootball: null, espn: uefa.europa.conf, espn_qualifying: uefa.europa.conf_qual }
     apiFootballSearch: { name: "Conference League", country: World } # verify
 
@@ -243,7 +236,7 @@ competitions:
     flag: gb-eng
     tier: C
     type: cup
-    rounds: { quarter-final: secondary, semi-final: secondary, final: main }
+    rounds: { secondary_from: quarter-final, main_from: final }
     providers: { apiFootball: null, espn: eng.fa }
     apiFootballSearch: { name: "FA Cup", country: England } # verify
   - id: copa-del-rey
@@ -252,7 +245,7 @@ competitions:
     flag: es
     tier: C
     type: cup
-    rounds: { quarter-final: secondary, semi-final: secondary, final: main }
+    rounds: { secondary_from: quarter-final, main_from: final }
     providers: { apiFootball: null, espn: esp.copa_del_rey }
     apiFootballSearch: { name: "Copa del Rey", country: Spain } # verify
   - id: coppa-italia
@@ -261,7 +254,7 @@ competitions:
     flag: it
     tier: C
     type: cup
-    rounds: { quarter-final: secondary, semi-final: secondary, final: main }
+    rounds: { secondary_from: quarter-final, main_from: final }
     providers: { apiFootball: null, espn: ita.coppa_italia }
     apiFootballSearch: { name: "Coppa Italia", country: Italy } # verify
   - id: dfb-pokal
@@ -270,7 +263,7 @@ competitions:
     flag: de
     tier: C
     type: cup
-    rounds: { quarter-final: secondary, semi-final: secondary, final: main }
+    rounds: { secondary_from: quarter-final, main_from: final }
     providers: { apiFootball: null, espn: ger.dfb_pokal }
     apiFootballSearch: { name: "DFB Pokal", country: Germany } # verify
   - id: coupe-de-france
@@ -279,7 +272,7 @@ competitions:
     flag: fr
     tier: C
     type: cup
-    rounds: { quarter-final: secondary, semi-final: secondary, final: main }
+    rounds: { secondary_from: quarter-final, main_from: final }
     providers: { apiFootball: null, espn: fra.coupe_de_france }
     apiFootballSearch: { name: "Coupe de France", country: France } # verify
   - id: taca-de-portugal
@@ -288,7 +281,7 @@ competitions:
     flag: pt
     tier: C
     type: cup
-    rounds: { quarter-final: secondary, semi-final: secondary, final: main }
+    rounds: { secondary_from: quarter-final, main_from: final }
     providers: { apiFootball: null, espn: por.taca.portugal }
     apiFootballSearch: { name: "Taça de Portugal", country: Portugal } # verify
   - id: libertadores
@@ -297,7 +290,7 @@ competitions:
     flag: conmebol
     tier: B
     type: tournament
-    rounds: { round-of-16: secondary, quarter-final: secondary, semi-final: main, final: main }
+    rounds: { secondary_from: round-of-16, main_from: semi-final }
     qualifying_rounds: [first-stage, second-stage, third-stage] # verify: CONMEBOL's own top-scorer list leaves out the qualifying stages
     providers: { apiFootball: null, espn: conmebol.libertadores }
     apiFootballSearch: { name: "Libertadores", country: World } # verify
@@ -308,7 +301,7 @@ competitions:
     flag: gb-eng
     tier: C
     type: cup
-    rounds: { quarter-final: secondary, semi-final: secondary, final: main }
+    rounds: { secondary_from: quarter-final, main_from: final }
     providers: { espn: eng.league_cup }
   - id: community-shield
     name: Community Shield
@@ -317,7 +310,7 @@ competitions:
     flag: gb-eng
     tier: C
     type: cup
-    rounds: { final: main }
+    rounds: { main_from: final }
     providers: { espn: eng.charity }
   - id: supercopa
     name: Supercopa de España
@@ -325,7 +318,7 @@ competitions:
     flag: es
     tier: C
     type: cup
-    rounds: { semi-final: secondary, final: main }
+    rounds: { secondary_from: semi-final, main_from: final }
     providers: { espn: esp.super_cup }
   - id: supercoppa
     name: Supercoppa Italiana
@@ -333,7 +326,7 @@ competitions:
     flag: it
     tier: C
     type: cup
-    rounds: { semi-final: secondary, final: main }
+    rounds: { secondary_from: semi-final, main_from: final }
     providers: { espn: ita.super_cup }
   - id: dfl-supercup
     name: DFL-Supercup
@@ -341,7 +334,7 @@ competitions:
     flag: de
     tier: C
     type: cup
-    rounds: { final: main }
+    rounds: { main_from: final }
     providers: { espn: ger.super_cup }
   - id: trophee-des-champions
     name: Trophée des Champions
@@ -349,7 +342,7 @@ competitions:
     flag: fr
     tier: C
     type: cup
-    rounds: { final: main }
+    rounds: { main_from: final }
     providers: { espn: fra.super_cup }
   # Cups of the Tier B leagues, added 2026-12-06. No assists in any summary sampled.
   - id: knvb-beker
@@ -358,7 +351,7 @@ competitions:
     flag: nl
     tier: C
     type: cup
-    rounds: { quarter-final: secondary, semi-final: secondary, final: main }
+    rounds: { secondary_from: quarter-final, main_from: final }
     providers: { espn: ned.cup }
     espn_assists: false # verify
   - id: johan-cruijff-schaal
@@ -367,7 +360,7 @@ competitions:
     flag: nl
     tier: C
     type: cup
-    rounds: { final: main }
+    rounds: { main_from: final }
     providers: { espn: ned.supercup }
     espn_assists: false # verify
   - id: scottish-cup
@@ -377,7 +370,7 @@ competitions:
     flag: gb-sct
     tier: C
     type: cup
-    rounds: { quarter-final: secondary, semi-final: secondary, final: main }
+    rounds: { secondary_from: quarter-final, main_from: final }
     providers: { espn: sco.tennents }
     espn_assists: false # verify
   - id: scottish-league-cup
@@ -387,7 +380,7 @@ competitions:
     flag: gb-sct
     tier: C
     type: cup
-    rounds: { quarter-final: secondary, semi-final: secondary, final: main }
+    rounds: { secondary_from: quarter-final, main_from: final }
     providers: { espn: sco.cis }
     espn_assists: false # verify
   - id: copa-do-brasil
@@ -396,7 +389,7 @@ competitions:
     flag: br
     tier: C
     type: cup
-    rounds: { quarter-final: secondary, semi-final: secondary, final: main }
+    rounds: { secondary_from: quarter-final, main_from: final }
     providers: { espn: bra.copa_do_brazil }
     espn_assists: false # verify
   - id: supercopa-do-brasil
@@ -405,7 +398,7 @@ competitions:
     flag: br
     tier: C
     type: cup
-    rounds: { final: main }
+    rounds: { main_from: final }
     providers: { espn: bra.supercopa_do_brazil }
     espn_assists: false # verify
   # Not on ESPN, so from TheSportsDB. It gives no round: the season's matches fill
@@ -417,7 +410,7 @@ competitions:
     flag: pt
     tier: C
     type: cup
-    rounds: { quarter-final: secondary, semi-final: secondary, final: main }
+    rounds: { secondary_from: quarter-final, main_from: final }
     round_sizes: { quarter-final: 4, semi-final: 2, final: 1 } # verify each season
     providers: { thesportsdb: 4509 } # verify
   - id: supertaca
@@ -426,7 +419,7 @@ competitions:
     flag: pt
     tier: C
     type: cup
-    rounds: { final: main }
+    rounds: { main_from: final }
     round_sizes: { final: 1 } # verify each season
     providers: { thesportsdb: 5924 } # verify
 
@@ -438,16 +431,7 @@ competitions:
     flag: world
     tier: N
     type: tournament
-    rounds: # verify
-      {
-        group-stage: main,
-        round-of-32: main,
-        round-of-16: main,
-        quarter-final: main,
-        semi-final: main,
-        3rd-place-match: main,
-        final: main,
-      }
+    rounds: { main_from: group-stage } # verify
     providers: { footballData: WC, espn: fifa.world } # espn slug: verify
   - id: wc-qualifiers-uefa
     name: WC qualifiers UEFA
@@ -511,8 +495,7 @@ competitions:
     tier: N
     type: tournament
     calendar: secondary
-    rounds: # verify
-      { semi-final: secondary, final: main }
+    rounds: { secondary_from: semi-final, main_from: final } # verify
     providers: { espn: fifa.wcq.ply } # checked 2026-12-07: 2026 edition, two paths
   - id: euros
     name: Euro
@@ -520,8 +503,7 @@ competitions:
     flag: eu
     tier: N
     type: tournament
-    rounds: # verify
-      { group-stage: main, round-of-16: main, quarter-final: main, semi-final: main, final: main }
+    rounds: { main_from: group-stage } # verify
     providers: { footballData: EC, espn: uefa.euro } # espn slug: verify
   - id: euro-qualifiers
     name: Euro qualifiers
@@ -539,8 +521,7 @@ competitions:
     flag: eu
     tier: N
     type: tournament
-    rounds: # verify
-      { quarter-final: main, semi-final: main, 3rd-place-match: main, final: main }
+    rounds: { main_from: quarter-final } # verify
     providers: { apiFootball: null, espn: uefa.nations }
     apiFootballSearch: { name: "UEFA Nations League", country: World } # verify
   - id: copa-america
@@ -549,14 +530,7 @@ competitions:
     flag: conmebol
     tier: N
     type: tournament
-    rounds: # verify
-      {
-        group-stage: main,
-        quarter-final: main,
-        semi-final: main,
-        3rd-place-match: main,
-        final: main,
-      }
+    rounds: { main_from: group-stage } # verify
     providers: { apiFootball: null, espn: conmebol.america }
     apiFootballSearch: { name: "Copa America", country: World } # verify
   - id: afcon
@@ -567,15 +541,7 @@ competitions:
     tier: N
     type: tournament
     calendar: secondary
-    rounds: # verify
-      {
-        group-stage: secondary,
-        round-of-16: main,
-        quarter-final: main,
-        semi-final: main,
-        3rd-place-match: main,
-        final: main,
-      }
+    rounds: { secondary_from: group-stage, main_from: round-of-16 } # verify
     providers: { apiFootball: null, espn: caf.nations }
     apiFootballSearch: { name: "Africa Cup of Nations", country: World } # verify
   - id: asian-cup
@@ -586,8 +552,7 @@ competitions:
     tier: N
     type: tournament
     calendar: secondary
-    rounds: # verify
-      { quarter-final: secondary, semi-final: main, final: main }
+    rounds: { secondary_from: quarter-final, main_from: semi-final } # verify
     providers: { espn: afc.asian.cup }
   - id: gold-cup
     name: Gold Cup
@@ -596,8 +561,7 @@ competitions:
     tier: N
     type: tournament
     calendar: secondary
-    rounds: # verify
-      { quarter-final: secondary, semi-final: main, final: main }
+    rounds: { secondary_from: quarter-final, main_from: semi-final } # verify
     providers: { espn: concacaf.gold }
 
   # Age-group competitions: after the senior ones in the national view.
@@ -610,13 +574,7 @@ competitions:
     age_group: true
     type: tournament
     calendar: secondary
-    rounds: # verify
-      {
-        quarter-final: secondary,
-        semi-final: main,
-        bronze-medal-match: main,
-        gold-medal-match: main,
-      }
+    rounds: { secondary_from: quarter-final, main_from: semi-final } # verify
     providers: { espn: fifa.olympics }
   - id: u20-world-cup
     name: U20 World Cup
@@ -628,8 +586,7 @@ competitions:
     age_group: true
     type: tournament
     calendar: secondary
-    rounds: # verify
-      { semi-final: secondary, final: main }
+    rounds: { secondary_from: semi-final, main_from: final } # verify
     providers: { espn: fifa.world.u20 }
   - id: u17-world-cup
     name: U17 World Cup
@@ -641,8 +598,7 @@ competitions:
     age_group: true
     type: tournament
     calendar: secondary
-    rounds: # verify
-      { semi-final: secondary, final: main }
+    rounds: { secondary_from: semi-final, main_from: final } # verify
     providers: { espn: fifa.world.u17 }
   - id: u21-euros
     name: Euro U21
@@ -654,8 +610,7 @@ competitions:
     age_group: true
     type: tournament
     calendar: secondary
-    rounds: # verify
-      { semi-final: secondary, final: main }
+    rounds: { secondary_from: semi-final, main_from: final } # verify
     providers: { espn: uefa.euro_u21 }
   - id: u19-euros
     name: Euro U19
@@ -667,8 +622,7 @@ competitions:
     age_group: true
     type: tournament
     calendar: secondary
-    rounds: # verify
-      { semi-final: secondary, final: main }
+    rounds: { secondary_from: semi-final, main_from: final } # verify
     providers: { espn: uefa.euro.u19 }
   - id: friendlies
     name: Friendlies

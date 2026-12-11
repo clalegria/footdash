@@ -4,7 +4,7 @@ import { Flag, hasFlag } from "../components/Flag.js";
 import { Footer } from "../components/Footer.js";
 import { Header } from "../components/Header.js";
 import { useLang } from "../components/LangProvider.js";
-import { TeamsSection } from "../components/settings/TeamsSection.js";
+import { ResetButton, TeamsSection } from "../components/settings/TeamsSection.js";
 import { ZoomControl } from "../components/ZoomControl.js";
 import { readClubColours, writeClubColours } from "../lib/clubColourSetting.js";
 import { competitionName } from "../lib/competitionName.js";
@@ -34,12 +34,13 @@ import {
   readRoundTiers,
   roundTierOf,
   saveRoundTiers,
-  setRoundTier,
+  setOnlyRoundTier,
+  setRoundThreshold,
 } from "../lib/roundTiers.js";
 import { SETTINGS_TABS, settingsSearch } from "../lib/settingsTabs.js";
 import { loadSnapshot } from "../lib/snapshot.js";
 import { applyTheme, readTheme, THEMES, type Theme } from "../lib/theme.js";
-import type { Competition, RoundId, RoundTier, Snapshot } from "../model.js";
+import type { Competition, Round, RoundId, RoundTier, Snapshot } from "../model.js";
 
 /** `/settings?tab=teams`: tabs for display (zoom, columns, days, theme), which teams and which cup rounds are main and secondary. */
 export const Route = createFileRoute("/settings")({
@@ -306,26 +307,65 @@ function DisplaySection() {
   );
 }
 
-/** none, then secondary, then main, then none again. */
-function nextRoundTier(tier: RoundTier | "none"): RoundTier | "none" {
-  if (tier === "none") return "secondary";
-  if (tier === "secondary") return "main";
-  return "none";
+/** One select of a competition line: "off", then the offered rounds; the choice is a round id or null. */
+function ThresholdSelect({
+  label,
+  competition,
+  rounds,
+  value,
+  onChoose,
+}: {
+  label: string;
+  competition: Competition;
+  rounds: Round[];
+  value: RoundId | undefined;
+  onChoose: (roundId: RoundId | null) => void;
+}) {
+  const { lang, t } = useLang();
+  // A threshold the competition does not offer reads as off.
+  const shown = rounds.some((round) => round.id === value) ? value : undefined;
+  return (
+    <label className="round-pick">
+      <span>{label}</span>
+      <select
+        className="round-select"
+        aria-label={`${competitionName(competition, lang)}: ${label}`}
+        value={shown ?? ""}
+        onChange={(event) => onChoose(event.target.value === "" ? null : event.target.value)}
+      >
+        <option value="">{t.roundOff}</option>
+        {rounds.map((round) => (
+          <option key={round.id} value={round.id}>
+            {t.phaseName[round.name] ?? round.name}
+          </option>
+        ))}
+      </select>
+    </label>
+  );
 }
 
-/** One competition's line: its name, then a chip per round that cycles none, secondary, main. */
+/** One competition's line: its name, then two selects (secondary from, main from); one control when it has a single round. */
 function CompetitionRounds({
   competition,
   snapshot,
   tiers,
-  onChoose,
+  onThreshold,
+  onOnly,
 }: {
   competition: Competition;
   snapshot: Snapshot;
   tiers: RoundTiers;
-  onChoose: (competitionId: string, roundId: RoundId, tier: RoundTier | "none") => void;
+  onThreshold: (
+    competitionId: string,
+    which: "secondaryFrom" | "mainFrom",
+    roundId: RoundId | null,
+  ) => void;
+  onOnly: (competitionId: string, roundId: RoundId, tier: RoundTier | "none") => void;
 }) {
   const { lang, t } = useLang();
+  const rounds = offeredRounds(competition, snapshot.phases);
+  const only = rounds.length === 1 ? rounds[0] : undefined;
+  const thresholds = tiers[competition.id];
   const tierText: Record<RoundTier | "none", string> = {
     main: t.tierMain,
     secondary: t.tierSecondary,
@@ -334,24 +374,38 @@ function CompetitionRounds({
   return (
     <li className="round-line">
       <span className="round-comp">{competitionName(competition, lang)}</span>
-      <span className="round-chips">
-        {offeredRounds(competition, snapshot.phases).map((round) => {
-          const tier = roundTierOf(tiers, competition.id, round.id);
-          const name = t.phaseName[round.name] ?? round.name;
-          return (
+      {only !== undefined ? (
+        <fieldset className="interest" aria-label={competitionName(competition, lang)}>
+          {(["none", "secondary", "main"] as const).map((tier) => (
             <button
-              key={round.id}
+              key={tier}
               type="button"
-              className={`round-chip ${tier}`}
-              aria-label={t.roundChip(competitionName(competition, lang), name, tierText[tier])}
-              aria-pressed={tier !== "none"}
-              onClick={() => onChoose(competition.id, round.id, nextRoundTier(tier))}
+              className="interest-btn"
+              aria-pressed={roundTierOf(tiers, competition, snapshot.phases, only.id) === tier}
+              onClick={() => onOnly(competition.id, only.id, tier)}
             >
-              {name}
+              {tierText[tier]}
             </button>
-          );
-        })}
-      </span>
+          ))}
+        </fieldset>
+      ) : (
+        <span className="round-picks">
+          <ThresholdSelect
+            label={t.roundSecondaryFrom}
+            competition={competition}
+            rounds={rounds}
+            value={thresholds?.secondaryFrom}
+            onChoose={(roundId) => onThreshold(competition.id, "secondaryFrom", roundId)}
+          />
+          <ThresholdSelect
+            label={t.roundMainFrom}
+            competition={competition}
+            rounds={rounds}
+            value={thresholds?.mainFrom}
+            onChoose={(roundId) => onThreshold(competition.id, "mainFrom", roundId)}
+          />
+        </span>
+      )}
     </li>
   );
 }
@@ -360,11 +414,24 @@ function CompetitionRounds({
 function RoundsSection({ snapshot }: { snapshot: Snapshot }) {
   const { t } = useLang();
   const [tiers, setTiers] = useState<RoundTiers>(() =>
-    effectiveRoundTiers(readRoundTiers(), snapshot.competitions),
+    effectiveRoundTiers(
+      readRoundTiers(snapshot.competitions, snapshot.phases),
+      snapshot.competitions,
+    ),
   );
 
-  function choose(competitionId: string, roundId: RoundId, tier: RoundTier | "none") {
-    const next = setRoundTier(tiers, competitionId, roundId, tier);
+  function changeThreshold(
+    competitionId: string,
+    which: "secondaryFrom" | "mainFrom",
+    roundId: RoundId | null,
+  ) {
+    const next = setRoundThreshold(tiers, competitionId, which, roundId);
+    setTiers(next);
+    saveRoundTiers(next);
+  }
+
+  function changeOnly(competitionId: string, roundId: RoundId, tier: RoundTier | "none") {
+    const next = setOnlyRoundTier(tiers, competitionId, roundId, tier);
     setTiers(next);
     saveRoundTiers(next);
   }
@@ -384,22 +451,17 @@ function RoundsSection({ snapshot }: { snapshot: Snapshot }) {
     <section className="settings-section" aria-labelledby="rounds-heading">
       <div className="section-head">
         <h2 id="rounds-heading">{t.roundsSection}</h2>
-        <button type="button" className="interest-btn reset-btn" onClick={reset}>
-          {t.resetDefaults}
-        </button>
+        <span className="head-reset">
+          <ResetButton onReset={reset} />
+        </span>
       </div>
       <p className="hint">{t.roundsHint}</p>
-      <p className="hint round-legend">
-        {t.roundsLegend} <span className="round-chip none">{t.tierNone}</span>
-        <span className="round-chip secondary">{t.tierSecondary}</span>
-        <span className="round-chip main">{t.tierMain}</span>
-      </p>
       {groups.map((group) => {
         const flag = group.flag;
         const country = flag === undefined ? undefined : t.countryName[flag];
         return (
-          <div className="team-group" key={group.key}>
-            <h3>
+          <details className="team-group" key={group.key}>
+            <summary>
               {group.kind === "uefa" ? t.groupUefa : null}
               {group.kind === "conmebol" ? t.groupConmebol : null}
               {group.kind === "other" ? t.groupOther : null}
@@ -412,7 +474,7 @@ function RoundsSection({ snapshot }: { snapshot: Snapshot }) {
                   {country ?? flag}
                 </>
               ) : null}
-            </h3>
+            </summary>
             <ul>
               {group.competitions.map((competition) => (
                 <CompetitionRounds
@@ -420,11 +482,12 @@ function RoundsSection({ snapshot }: { snapshot: Snapshot }) {
                   competition={competition}
                   snapshot={snapshot}
                   tiers={tiers}
-                  onChoose={choose}
+                  onThreshold={changeThreshold}
+                  onOnly={changeOnly}
                 />
               ))}
             </ul>
-          </div>
+          </details>
         );
       })}
     </section>

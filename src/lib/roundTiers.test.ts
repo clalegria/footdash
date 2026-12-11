@@ -1,21 +1,24 @@
 import { describe, expect, it } from "vitest";
 import type { Competition, Match, Phase } from "../model.js";
 import {
+  convertOldRoundTiers,
   effectiveRoundTiers,
   groupOfferedCompetitions,
   offeredCompetitions,
   offeredRounds,
+  parseOldRoundTiers,
   parseRoundTiers,
   roundMatches,
   roundTierOf,
-  setRoundTier,
+  setOnlyRoundTier,
+  setRoundThreshold,
 } from "./roundTiers.js";
 
 function competition(
   id: string,
   type: Competition["type"],
   tier: Competition["tier"],
-  roundInterest?: Competition["roundInterest"],
+  roundThresholds?: Competition["roundThresholds"],
 ): Competition {
   const base: Competition = {
     id,
@@ -29,7 +32,17 @@ function competition(
     cutLines: [],
     defaultView: "main",
   };
-  return roundInterest === undefined ? base : { ...base, roundInterest };
+  return roundThresholds === undefined ? base : { ...base, roundThresholds };
+}
+
+/** A cup that offers exactly these rounds, in this order. */
+function cupWith(
+  id: string,
+  roundIds: string[],
+  thresholds?: Competition["roundThresholds"],
+): Competition {
+  const base = competition(id, "cup", "A", thresholds);
+  return { ...base, rounds: roundIds.map((roundId) => ({ id: roundId, name: roundId })) };
 }
 
 function match(id: string): Match {
@@ -52,23 +65,25 @@ function phase(competitionId: string, round: Phase["round"], matches: Match[]): 
 
 describe("parseRoundTiers", () => {
   it("reads a valid choice", () => {
-    const raw = JSON.stringify({ libertadores: { final: "main", "semi-final": "secondary" } });
+    const raw = JSON.stringify({
+      libertadores: { secondaryFrom: "round-of-16", mainFrom: "final" },
+    });
     expect(parseRoundTiers(raw)).toEqual({
-      libertadores: { final: "main", "semi-final": "secondary" },
+      libertadores: { secondaryFrom: "round-of-16", mainFrom: "final" },
     });
   });
 
-  it("keeps an empty competition: all its rounds were turned off", () => {
+  it("keeps an empty competition: both thresholds are off", () => {
     expect(parseRoundTiers('{"libertadores":{}}')).toEqual({ libertadores: {} });
   });
 
-  it("keeps any round id with a valid tier, drops bad tiers and non-object entries", () => {
+  it("drops thresholds that are not strings, unknown keys and non-object entries", () => {
     const raw = JSON.stringify({
-      a: { final: "main", "third-place": "main", playoff: "none", "round-of-16": 3 },
+      a: { mainFrom: "final", secondaryFrom: 3, other: "x" },
       b: "x",
       c: ["final"],
     });
-    expect(parseRoundTiers(raw)).toEqual({ a: { final: "main", "third-place": "main" } });
+    expect(parseRoundTiers(raw)).toEqual({ a: { mainFrom: "final" } });
   });
 
   it("gives null for nothing, broken JSON and non-objects", () => {
@@ -79,18 +94,64 @@ describe("parseRoundTiers", () => {
   });
 });
 
+describe("the move from per-round tiers", () => {
+  const cups = [
+    cupWith("lib", ["round-of-16", "quarter-final", "semi-final", "final"]),
+    cupWith("taca", ["quarter-final", "semi-final", "final"]),
+  ];
+
+  it("parses the old shape: a tier per round, bad tiers dropped", () => {
+    const raw = JSON.stringify({ lib: { final: "main", "semi-final": "none" }, x: "y" });
+    expect(parseOldRoundTiers(raw)).toEqual({ lib: { final: "main" } });
+    expect(parseOldRoundTiers(null)).toBeNull();
+    expect(parseOldRoundTiers("[1]")).toBeNull();
+  });
+
+  it("takes the earliest round at each tier, in the competition's order", () => {
+    const old = {
+      lib: { final: "main", "semi-final": "main", "quarter-final": "secondary" },
+      taca: { final: "main" },
+    } as const;
+    expect(convertOldRoundTiers(old, cups, [])).toEqual({
+      lib: { secondaryFrom: "quarter-final", mainFrom: "semi-final" },
+      taca: { mainFrom: "final" },
+    });
+  });
+
+  it("turns an empty map into {}: everything was off", () => {
+    expect(convertOldRoundTiers({ lib: {} }, cups, [])).toEqual({ lib: {} });
+  });
+
+  it("keeps a main round that comes before a secondary one; main still wins", () => {
+    const old = { lib: { "semi-final": "main", final: "secondary" } } as const;
+    const converted = convertOldRoundTiers(old, cups, []);
+    expect(converted).toEqual({ lib: { secondaryFrom: "final", mainFrom: "semi-final" } });
+    expect(roundTierOf(converted, cups[0] as Competition, [], "final")).toBe("main");
+  });
+
+  it("drops a competition the snapshot lacks and a round it does not offer", () => {
+    const old = {
+      gone: { final: "main" },
+      taca: { "round-of-16": "main", final: "secondary" },
+    } as const;
+    expect(convertOldRoundTiers(old, cups, [])).toEqual({ taca: { secondaryFrom: "final" } });
+  });
+});
+
 describe("effectiveRoundTiers", () => {
   const competitions = [
-    competition("libertadores", "cup", "A", { final: "main" }),
+    competition("libertadores", "cup", "A", { mainFrom: "final" }),
     competition("premier-league", "league", "A"),
   ];
 
   it("uses each competition's defaults when nothing is stored", () => {
-    expect(effectiveRoundTiers(null, competitions)).toEqual({ libertadores: { final: "main" } });
+    expect(effectiveRoundTiers(null, competitions)).toEqual({
+      libertadores: { mainFrom: "final" },
+    });
   });
 
   it("keeps the defaults of a competition the owner has not set", () => {
-    expect(effectiveRoundTiers({}, competitions)).toEqual({ libertadores: { final: "main" } });
+    expect(effectiveRoundTiers({}, competitions)).toEqual({ libertadores: { mainFrom: "final" } });
   });
 
   it("replaces a competition's defaults with the stored choice, even an empty one", () => {
@@ -98,31 +159,70 @@ describe("effectiveRoundTiers", () => {
   });
 });
 
-describe("roundTierOf and setRoundTier", () => {
-  const tiers = { libertadores: { final: "main" as const } };
+describe("roundTierOf and the setters", () => {
+  const cup = cupWith("lib", ["round-of-16", "quarter-final", "semi-final", "final"]);
+  const tierOf = (tiers: Parameters<typeof roundTierOf>[0], roundId: string) =>
+    roundTierOf(tiers, cup, [], roundId);
 
-  it("reads a round, and none for one not listed", () => {
-    expect(roundTierOf(tiers, "libertadores", "final")).toBe("main");
-    expect(roundTierOf(tiers, "libertadores", "semi-final")).toBe("none");
-    expect(roundTierOf(tiers, "other", "final")).toBe("none");
+  it("a round counts from its threshold on, main over secondary", () => {
+    const tiers = { lib: { secondaryFrom: "quarter-final", mainFrom: "final" } };
+    expect(tierOf(tiers, "round-of-16")).toBe("none");
+    expect(tierOf(tiers, "quarter-final")).toBe("secondary");
+    expect(tierOf(tiers, "semi-final")).toBe("secondary");
+    expect(tierOf(tiers, "final")).toBe("main");
   });
 
-  it("returns a changed copy and leaves the original alone", () => {
-    const next = setRoundTier(tiers, "libertadores", "semi-final", "secondary");
-    expect(next).toEqual({ libertadores: { final: "main", "semi-final": "secondary" } });
-    expect(tiers).toEqual({ libertadores: { final: "main" } });
+  it("main wins where the thresholds overlap", () => {
+    const tiers = { lib: { secondaryFrom: "round-of-16", mainFrom: "quarter-final" } };
+    expect(tierOf(tiers, "round-of-16")).toBe("secondary");
+    expect(tierOf(tiers, "semi-final")).toBe("main");
   });
 
-  it("none removes the round, and a new competition is added", () => {
-    expect(setRoundTier(tiers, "libertadores", "final", "none")).toEqual({ libertadores: {} });
-    expect(setRoundTier(tiers, "europa-league", "final", "main")).toEqual({
-      libertadores: { final: "main" },
-      "europa-league": { final: "main" },
+  it("an off threshold counts nothing; a threshold the competition does not offer is off", () => {
+    expect(tierOf({ lib: { mainFrom: "semi-final" } }, "quarter-final")).toBe("none");
+    expect(tierOf({ lib: { secondaryFrom: "semi-final" } }, "final")).toBe("secondary");
+    expect(tierOf({ lib: { secondaryFrom: "playoff", mainFrom: "final" } }, "semi-final")).toBe(
+      "none",
+    );
+    expect(tierOf({ lib: {} }, "final")).toBe("none");
+    expect(tierOf({}, "final")).toBe("none");
+  });
+
+  it("a round the competition does not offer is none", () => {
+    expect(tierOf({ lib: { mainFrom: "round-of-16" } }, "playoff")).toBe("none");
+  });
+
+  it("setRoundThreshold returns a changed copy and leaves the original alone", () => {
+    const tiers = { lib: { mainFrom: "final" } };
+    const next = setRoundThreshold(tiers, "lib", "secondaryFrom", "semi-final");
+    expect(next).toEqual({ lib: { mainFrom: "final", secondaryFrom: "semi-final" } });
+    expect(tiers).toEqual({ lib: { mainFrom: "final" } });
+  });
+
+  it("null turns a threshold off, and a new competition is added", () => {
+    const tiers = { lib: { mainFrom: "final" } };
+    expect(setRoundThreshold(tiers, "lib", "mainFrom", null)).toEqual({ lib: {} });
+    expect(setRoundThreshold(tiers, "uel", "mainFrom", "final")).toEqual({
+      lib: { mainFrom: "final" },
+      uel: { mainFrom: "final" },
     });
+  });
+
+  it("setOnlyRoundTier sets a single round to none, secondary or main", () => {
+    const tiers = { lib: { mainFrom: "final" } };
+    expect(setOnlyRoundTier(tiers, "lib", "final", "none")).toEqual({ lib: {} });
+    expect(setOnlyRoundTier(tiers, "lib", "final", "secondary")).toEqual({
+      lib: { secondaryFrom: "final" },
+    });
+    expect(setOnlyRoundTier({}, "lib", "final", "main")).toEqual({ lib: { mainFrom: "final" } });
   });
 });
 
 describe("roundMatches", () => {
+  const competitions = [
+    cupWith("libertadores", ["quarter-final", "semi-final", "final"]),
+    cupWith("europa-league", ["final"]),
+  ];
   const phases = [
     phase("libertadores", "final", [match("final")]),
     phase("libertadores", "semi-final", [match("semi1"), match("semi2")]),
@@ -130,16 +230,16 @@ describe("roundMatches", () => {
     phase("libertadores", undefined, [match("group")]),
     phase("europa-league", "final", [match("uel-final")]),
   ];
-  const tiers = { libertadores: { final: "main" as const, "semi-final": "secondary" as const } };
+  const tiers = { libertadores: { secondaryFrom: "semi-final", mainFrom: "final" } };
 
   it("collects match ids by the tier of their phase's round, per competition", () => {
-    const result = roundMatches(phases, [], tiers);
+    const result = roundMatches(competitions, phases, [], tiers);
     expect([...result.main]).toEqual(["final"]);
     expect([...result.secondary]).toEqual(["semi1", "semi2"]);
   });
 
   it("is empty with no choice", () => {
-    const result = roundMatches(phases, [], {});
+    const result = roundMatches(competitions, phases, [], {});
     expect(result.main.size).toBe(0);
     expect(result.secondary.size).toBe(0);
   });
@@ -150,6 +250,11 @@ describe("roundMatches, the group stage", () => {
     const base = { ...match(id), competitionId };
     return round === undefined ? base : { ...base, round };
   }
+  const competitions = [
+    cupWith("ucl", ["playoff", "final"]),
+    cupWith("uel", ["playoff", "final"]),
+    cupWith("libertadores", ["final"]),
+  ];
   const phases: Phase[] = [
     { competitionId: "ucl", order: 1, name: "League Phase", kind: "table", matches: [] },
     { competitionId: "ucl", order: 2, name: "Final", kind: "ties", round: "final", matches: [] },
@@ -164,15 +269,17 @@ describe("roundMatches, the group stage", () => {
   ];
 
   it("picks a competition's matches whose round is the name of its table phase", () => {
-    const result = roundMatches(phases, matches, { ucl: { "group-stage": "secondary" } });
+    const result = roundMatches(competitions, phases, matches, {
+      ucl: { secondaryFrom: "group-stage", mainFrom: "final" },
+    });
     expect([...result.secondary]).toEqual(["ucl-lp"]);
     expect(result.main.size).toBe(0);
   });
 
-  it("uses the tier set for group-stage, per competition", () => {
-    const result = roundMatches(phases, matches, {
-      ucl: { "group-stage": "main" },
-      uel: { "group-stage": "secondary" },
+  it("uses the threshold set from group-stage, per competition", () => {
+    const result = roundMatches(competitions, phases, matches, {
+      ucl: { mainFrom: "group-stage" },
+      uel: { secondaryFrom: "group-stage" },
     });
     expect([...result.main]).toEqual(["ucl-lp"]);
     expect([...result.secondary]).toEqual(["uel-lp"]);
@@ -187,11 +294,35 @@ describe("offeredRounds and offeredCompetitions", () => {
   ];
 
   it("lists the competition's rounds in their order, then extras, shared ones in playing order", () => {
-    const lib = competition("libertadores", "cup", "A", { final: "main", "semi-final": "main" });
+    const lib = competition("libertadores", "cup", "A", {
+      secondaryFrom: "semi-final",
+      mainFrom: "final",
+    });
     expect(offeredRounds(lib, phases).map((r) => r.id)).toEqual([
       "round-of-16",
       "semi-final",
       "final",
+    ]);
+  });
+
+  it("sorts round-of-32 before round-of-16, and the 3rd-place and bronze matches before the final", () => {
+    const cup = competition("world-cup", "tournament", "N", {
+      secondaryFrom: "round-of-16",
+      mainFrom: "gold-medal-match",
+    });
+    const extra = [
+      phase("world-cup", "final", []),
+      phase("world-cup", "bronze-medal-match", []),
+      phase("world-cup", "3rd-place-match", []),
+      phase("world-cup", "round-of-32", []),
+    ];
+    expect(offeredRounds(cup, extra).map((r) => r.id)).toEqual([
+      "round-of-32",
+      "round-of-16",
+      "3rd-place-match",
+      "bronze-medal-match",
+      "final",
+      "gold-medal-match",
     ]);
   });
 
@@ -208,7 +339,7 @@ describe("offeredRounds and offeredCompetitions", () => {
   });
 
   it("names an extra round from its phase, or the shared name, once", () => {
-    const lib = competition("lib", "cup", "A", { final: "main" });
+    const lib = competition("lib", "cup", "A", { mainFrom: "final" });
     const named = { ...phase("lib", "final", []), name: "The Final" };
     expect(offeredRounds(lib, [named])).toEqual([{ id: "final", name: "Final" }]);
     expect(offeredRounds(competition("lib", "cup", "A"), [named])).toEqual([
@@ -217,7 +348,7 @@ describe("offeredRounds and offeredCompetitions", () => {
   });
 
   it("offers the group stage first when the competition has a table phase, named after it", () => {
-    const lib = competition("lib", "cup", "A", { final: "main" });
+    const lib = competition("lib", "cup", "A", { mainFrom: "final" });
     const table: Phase = {
       competitionId: "lib",
       order: 1,
@@ -233,17 +364,20 @@ describe("offeredRounds and offeredCompetitions", () => {
   });
 
   it("offers the group stage, named Group, when only the defaults set it", () => {
-    const cup = competition("euros", "tournament", "N", { "group-stage": "main", final: "main" });
+    const cup = competition("euros", "tournament", "N", {
+      secondaryFrom: "group-stage",
+      mainFrom: "final",
+    });
     expect(offeredRounds(cup, []).map((r) => r.id)).toEqual(["group-stage", "final"]);
     expect(offeredRounds(cup, [])[0]?.name).toBe("Group");
   });
 
   it("offers cups and tournaments of every tier with a round, in snapshot order", () => {
     const competitions = [
-      competition("premier-league", "league", "A", { final: "main" }),
+      competition("premier-league", "league", "A", { mainFrom: "final" }),
       competition("libertadores", "cup", "A"),
-      competition("world-cup", "tournament", "A", { final: "main" }),
-      competition("fa-cup", "cup", "N", { final: "main" }),
+      competition("world-cup", "tournament", "A", { mainFrom: "final" }),
+      competition("fa-cup", "cup", "N", { mainFrom: "final" }),
       competition("europa-league", "cup", "B"),
     ];
     expect(offeredCompetitions(competitions, phases).map((c) => c.id)).toEqual([
@@ -255,7 +389,7 @@ describe("offeredRounds and offeredCompetitions", () => {
 
   it("leaves out a noCard competition", () => {
     const friendlies: Competition = {
-      ...competition("libertadores", "cup", "A", { final: "main" }),
+      ...competition("libertadores", "cup", "A", { mainFrom: "final" }),
       noCard: true,
     };
     expect(offeredCompetitions([friendlies], phases)).toEqual([]);

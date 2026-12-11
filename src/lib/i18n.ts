@@ -176,10 +176,10 @@ export type Dictionary = {
   groupConmebol: string;
   groupOther: string;
   groupNational: string;
-  /** The legend under the cup rounds hint: what a chip's three states look like. */
-  roundsLegend: string;
-  /** Aria label of one round chip: competition, round, and its state (main, secondary or none). */
-  roundChip: (competition: string, round: string, tier: string) => string;
+  /** Cup rounds: the labels of the two selects and their "off" option. */
+  roundSecondaryFrom: string;
+  roundMainFrom: string;
+  roundOff: string;
   displaySection: string;
   topColumns: string;
   topColumnsHint: string;
@@ -656,15 +656,17 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     aboutTabsLabel: "Sobre",
     teamsSection: "Equipas",
     roundsSection: "Fases das taças",
-    roundsHint: "Rondas que contam como jogos principais ou secundários, joguem quem jogarem",
+    roundsHint:
+      "A partir de que fase os jogos de uma taça contam como principais ou secundários, joguem quem jogarem",
     settingsTabs: { display: "Ecrã", teams: "Equipas", rounds: "Fases das taças" },
     settingsTabsLabel: "Secções das definições",
     groupUefa: "UEFA",
     groupConmebol: "CONMEBOL",
     groupOther: "Outras",
     groupNational: "Seleções",
-    roundsLegend: "Clique numa fase para mudar:",
-    roundChip: (competition, round, tier) => `${competition}, ${round}: ${tier}`,
+    roundSecondaryFrom: "Secundário a partir de",
+    roundMainFrom: "Principal a partir de",
+    roundOff: "desligado",
     displaySection: "Ecrã",
     topColumns: "Colunas de tabelas",
     topColumnsHint: "O que não couber na principal passa para a secundária.",
@@ -1100,15 +1102,16 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     aboutTabsLabel: "About",
     teamsSection: "Teams",
     roundsSection: "Cup rounds",
-    roundsHint: "Rounds that count as main or secondary matches, whoever plays",
+    roundsHint: "From which round a cup's matches count as main or secondary, whoever plays",
     settingsTabs: { display: "Display", teams: "Teams", rounds: "Cup rounds" },
     settingsTabsLabel: "Settings sections",
     groupUefa: "UEFA",
     groupConmebol: "CONMEBOL",
     groupOther: "Other",
     groupNational: "National teams",
-    roundsLegend: "Click a round to change it:",
-    roundChip: (competition, round, tier) => `${competition}, ${round}: ${tier}`,
+    roundSecondaryFrom: "Secondary from",
+    roundMainFrom: "Main from",
+    roundOff: "off",
     displaySection: "Display",
     topColumns: "Table columns",
     topColumnsHint: "Whatever doesn't fit in main moves to secondary.",

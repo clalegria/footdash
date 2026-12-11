@@ -11,7 +11,10 @@ const CONFIG_DIR = join(import.meta.dirname, "..", "..", "config");
 
 const tierSchema = z.enum(["A", "B", "C", "N"]);
 
-const roundTierSchema = z.enum(["main", "secondary"]);
+/** From which round a cup counts as secondary and as main; either can be left out. */
+const roundThresholdsSchema = z
+  .object({ secondary_from: z.string().optional(), main_from: z.string().optional() })
+  .strict();
 
 const competitionObjectSchema = z.object({
   id: z.string(),
@@ -30,8 +33,8 @@ const competitionObjectSchema = z.object({
   type: z.enum(["league", "cup", "tournament"]),
   /** The tables view it starts in; omitted = main for Tier A, secondary for B, national for N. */
   view: z.enum(["main", "secondary", "national"]).optional(),
-  /** Knockout rounds that count as main or secondary matches whoever plays, by round id ("final", "4th-round"); a value other than main or secondary fails. */
-  rounds: z.record(z.string(), roundTierSchema).optional(),
+  /** From which round (by round id: "final", "4th-round", "group-stage") the matches count as secondary and as main, whoever plays; main wins where they overlap. */
+  rounds: roundThresholdsSchema.optional(),
   /** "secondary": the calendar treats it like a secondary-view competition (for national ones, which cannot change view); absent = follows its view. */
   calendar: z.enum(["secondary"]).optional(),
   /** false = no column or line in any view: its matches show only in the calendar (friendlies). */
@@ -64,10 +67,10 @@ const competitionObjectSchema = z.object({
   apiFootballSearch: z.object({ name: z.string(), country: z.string() }).optional(),
 });
 
-/** A TheSportsDB competition needs `round_sizes`, and every `rounds` key must be one of them. */
+/** A TheSportsDB competition needs `round_sizes`, and each `rounds` threshold must be one of them. */
 export function roundSizeProblems(competition: {
   id: string;
-  rounds?: Record<string, string> | undefined;
+  rounds?: { secondary_from?: string | undefined; main_from?: string | undefined } | undefined;
   round_sizes?: Record<string, number> | undefined;
   providers: { thesportsdb?: number | undefined };
 }): string[] {
@@ -77,9 +80,9 @@ export function roundSizeProblems(competition: {
     problems.push(`${competition.id}: providers.thesportsdb needs round_sizes`);
   }
   if (sizes !== undefined && competition.rounds !== undefined) {
-    for (const roundId of Object.keys(competition.rounds)) {
-      if (!(roundId in sizes)) {
-        problems.push(`${competition.id}: rounds lists "${roundId}", which is not in round_sizes`);
+    for (const roundId of [competition.rounds.secondary_from, competition.rounds.main_from]) {
+      if (roundId !== undefined && !(roundId in sizes)) {
+        problems.push(`${competition.id}: rounds names "${roundId}", which is not in round_sizes`);
       }
     }
   }

@@ -48,32 +48,40 @@ describe("config files", () => {
     }
   });
 
-  it("rounds parse for the four cups and nowhere else is required", () => {
+  it("rounds parse as thresholds for the cups and nowhere else are required", () => {
     const { competitions } = loadCompetitions();
     const rounds = (id: string) => competitions.find((c) => c.id === id)?.rounds;
-    expect(rounds("champions-league")?.playoff).toBe("main");
-    expect(rounds("europa-league")?.["round-of-16"]).toBe("secondary");
-    expect(rounds("conference-league")?.final).toBe("main");
-    expect(rounds("libertadores")?.["quarter-final"]).toBe("secondary");
+    expect(rounds("champions-league")).toEqual({ main_from: "playoff" });
+    expect(rounds("europa-league")).toEqual({
+      secondary_from: "playoff",
+      main_from: "quarter-final",
+    });
+    expect(rounds("conference-league")?.main_from).toBe("semi-final");
+    expect(rounds("libertadores")?.secondary_from).toBe("round-of-16");
     expect(rounds("liga-portugal")).toBeUndefined();
   });
 
-  it("rounds take any round id, but a value other than main or secondary fails", () => {
+  it("rounds take any round id, either key alone, but nothing else", () => {
     const base = { id: "x", name: "X", code: "X", tier: "A", type: "cup", providers: {} };
-    expect(competitionSchema.safeParse({ ...base, rounds: { final: "main" } }).success).toBe(true);
-    expect(competitionSchema.safeParse({ ...base, rounds: { "4th-round": "main" } }).success).toBe(
-      true,
-    );
-    expect(competitionSchema.safeParse({ ...base, rounds: { final: "primary" } }).success).toBe(
-      false,
-    );
+    const ok = (rounds: unknown) => competitionSchema.safeParse({ ...base, rounds }).success;
+    expect(ok({ main_from: "final" })).toBe(true);
+    expect(ok({ secondary_from: "4th-round" })).toBe(true);
+    expect(ok({ secondary_from: "quarter-final", main_from: "final" })).toBe(true);
+    expect(ok({})).toBe(true);
+    expect(ok({ final: "main" })).toBe(false);
+    expect(ok({ main_from: 3 })).toBe(false);
   });
 
   it("round_sizes and providers.thesportsdb parse, keeping the round order", () => {
     const { competitions } = loadCompetitions();
     const cup = competitions.find((c) => c.providers.thesportsdb !== undefined);
     expect(cup?.providers.thesportsdb).toEqual(expect.any(Number));
-    expect(Object.keys(cup?.round_sizes ?? {})).toEqual(Object.keys(cup?.rounds ?? {}));
+    const sizes = Object.keys(cup?.round_sizes ?? {});
+    for (const roundId of [cup?.rounds?.secondary_from, cup?.rounds?.main_from]) {
+      if (roundId !== undefined) {
+        expect(sizes).toContain(roundId);
+      }
+    }
   });
 
   it("espn_assists defaults to true and is off for the leagues and cups ESPN gives none for", () => {
@@ -126,12 +134,19 @@ describe("config files", () => {
       expect(ok.success).toBe(true);
     });
 
-    it("every rounds key must be a round_sizes key, and sizes are positive whole numbers", () => {
+    it("each rounds threshold must be a round_sizes key, and sizes are positive whole numbers", () => {
       const sizes = { "semi-final": 2, final: 1 };
-      expect(parse({ rounds: { final: "main" }, round_sizes: sizes }).success).toBe(true);
-      expect(parse({ rounds: { "quarter-final": "main" }, round_sizes: sizes }).success).toBe(
+      expect(parse({ rounds: { main_from: "final" }, round_sizes: sizes }).success).toBe(true);
+      expect(
+        parse({ rounds: { secondary_from: "semi-final", main_from: "final" }, round_sizes: sizes })
+          .success,
+      ).toBe(true);
+      expect(parse({ rounds: { main_from: "quarter-final" }, round_sizes: sizes }).success).toBe(
         false,
       );
+      expect(
+        parse({ rounds: { secondary_from: "quarter-final" }, round_sizes: sizes }).success,
+      ).toBe(false);
       expect(parse({ round_sizes: { final: 0 } }).success).toBe(false);
       expect(parse({ round_sizes: { final: 1.5 } }).success).toBe(false);
     });

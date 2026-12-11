@@ -43,8 +43,8 @@ export type Competition = {
   cutLines: number[];
   /** Which tables view shows it by default: main clubs, secondary clubs or national teams; from config. The owner can move a club competition between main and secondary. */
   defaultView: TablesView;
-  /** Knockout rounds that count as main or secondary matches whoever plays; from config, the owner can change them in settings. Absent = none. */
-  roundInterest?: RoundInterest;
+  /** From which round the matches count as secondary and as main whoever plays; from config, the owner can change them in settings. Absent = none. */
+  roundThresholds?: RoundThresholds;
   /** The calendar treats it like a secondary-view competition: its matches show only when a chosen team plays, its round is main or secondary, or the calendar is filtered to it. From config `calendar: secondary`; absent = follows its view. */
   calendarSecondary?: boolean;
   /** From config `card: false` (friendlies): no column or line in the national view and nothing in settings; its matches show only in the calendar. */
@@ -100,8 +100,8 @@ export type Round = {
 /** How much a round matters whoever plays: like a main or a secondary team. */
 export type RoundTier = "main" | "secondary";
 
-/** The rounds of one competition that count as main or secondary; a round left out counts as neither. */
-export type RoundInterest = Record<RoundId, RoundTier>;
+/** A competition's rounds count as secondary from `secondaryFrom` on and as main from `mainFrom` on (playing order); main wins where they overlap, a missing one is off. */
+export type RoundThresholds = { secondaryFrom?: RoundId; mainFrom?: RoundId };
 
 export type TeamLinks = {
   zerozero?: string;

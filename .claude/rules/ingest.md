@@ -38,7 +38,7 @@ Node scripts (run with `tsx`) that fetch providers and write the snapshot the UI
   refetched once while a finished ESPN match lacks `redCards` (`needsFullHistory`).
 - **Movement arrows**, every run (`--local` too): `withMovement` re-sort (points, goal difference, goals scored), then stored ESPN tables (R2 `history/standings.json`) where they reach back. Needs `movement_days` ≤ week window past.
 - **Rounds**: a match's round is its event's `season.slug`, not its date (`roundIdOf`); a
-  round id (`quarter-final`, `4th-round`, or `group-stage` for every table phase, UI only) keys config `rounds:` and settings.
+  round id (`quarter-final`, `4th-round`, or `group-stage` for every table phase, UI only) names config `rounds:` thresholds (`secondary_from`, `main_from`) and settings.
 - **TV** (`tv.ts`, run on every match of the snapshot, carried-over ones too): PT is
   `tv-overrides.yaml` (confirmed) → `broadcasters-pt.yaml` (likely) → none; UK/ES/US is the
   provider's own listing (confirmed; ESPN's are US-only) → `broadcasters-abroad.yaml` (likely).

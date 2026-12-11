@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { type CSSProperties, Fragment, useEffect, useState } from "react";
+import { type CSSProperties, Fragment, useEffect, useRef, useState } from "react";
 import { buildLookups, Calendar, PhoneCalendar } from "../components/dashboard/Calendar.js";
 import type { ExpandExtra } from "../components/dashboard/ExpandDialog.js";
 import { FeedsMessage, feedCards, useFeeds } from "../components/dashboard/FeedsView.js";
@@ -27,7 +27,12 @@ import { readInterestFilter, saveInterestFilter } from "../lib/interestFilter.js
 import { readCalendarDays, readTopColumns } from "../lib/layout.js";
 import { readLiveScores, readLiveTables } from "../lib/liveSetting.js";
 import { phasesOf } from "../lib/phases.js";
-import { effectiveRoundTiers, readRoundTiers, roundMatches } from "../lib/roundTiers.js";
+import {
+  effectiveRoundTiers,
+  type RoundTiers,
+  readRoundTiers,
+  roundMatches,
+} from "../lib/roundTiers.js";
 import { loadSnapshot } from "../lib/snapshot.js";
 import { readCompact, saveCompact } from "../lib/tableMode.js";
 import {
@@ -110,7 +115,8 @@ function Dashboard() {
   // Matches mode: short tables, no Leaders, more room for the calendar. Remembered.
   // Main/secondary teams chosen on /settings, if any; read once, on mount.
   const [storedTiers] = useState(readTeamTiers);
-  const [storedRoundTiers] = useState(readRoundTiers);
+  // The stored round thresholds need the snapshot (to convert an older choice), so they are read once, on first use below.
+  const storedRoundTiers = useRef<RoundTiers | null | undefined>(undefined);
   const [compact, setCompact] = useState<boolean>(readCompact);
   // Table columns and calendar days chosen on /settings; read once, on mount (settings is
   // another route, so the dashboard remounts when the owner comes back).
@@ -242,10 +248,14 @@ function Dashboard() {
   const tiers = effectiveTiers(storedTiers, snapshot);
   const chosenTeamIds = [...tiers.main, ...tiers.secondary];
   // Rounds the owner counts as main or secondary; their matches skip the secondary-view rule.
+  if (storedRoundTiers.current === undefined) {
+    storedRoundTiers.current = readRoundTiers(snapshot.competitions, snapshot.phases);
+  }
   const rounds = roundMatches(
+    snapshot.competitions,
     snapshot.phases,
     snapshot.matches,
-    effectiveRoundTiers(storedRoundTiers, snapshot.competitions),
+    effectiveRoundTiers(storedRoundTiers.current, snapshot.competitions),
   );
   const roundMatchIds = new Set([...rounds.main, ...rounds.secondary]);
   // A chosen team shows all its matches, ignoring the secondary-view rule.

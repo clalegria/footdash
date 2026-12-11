@@ -17,7 +17,7 @@ import {
   hostIdField,
   hostOf,
   namePtField,
-  roundInterestField,
+  roundThresholdsField,
   tiebreakField,
 } from "./build.js";
 import { applyHighlights, type HighlightReport, type HighlightsInput } from "./highlights.js";
@@ -81,7 +81,7 @@ function withConfig(
     cutLines: config.cut_lines,
     ...tiebreakField(config),
     defaultView: defaultViewOf(config, host),
-    ...roundInterestField(config),
+    ...roundThresholdsField(config),
     ...calendarField(config),
     ...cardField(config),
     ...(old.rounds === undefined ? {} : { rounds: old.rounds }),

@@ -3,16 +3,6 @@
 sets. Built in parts. A part that ships moves into `docs/design/product.md` or a rule and
 is deleted here.
 
-## Cup rounds tab
-- DECIDED (2026-12-11): per competition, "Secondary from [round ▾] · Main from [round ▾]",
-  each with an "off" option. A round counts as secondary or main from the chosen round on,
-  and main wins where the two overlap. A competition with one round (a supercup) gets one
-  none / secondary / main control. Groups (UEFA, countries, national) are folded.
-- DECIDED: per-round exceptions go (e.g. a main semi-final with a final that isn't main).
-  Every default in `config/competitions.yaml` already has this shape, so `rounds:` there
-  can become the two thresholds. A browser's stored chips convert once: each threshold
-  becomes the earliest round at that tier.
-
 ## Display tab
 - PROPOSED (mockup first): three groups. Appearance holds theme swatch cards, zoom and
   club colours. Layout holds table columns and calendar days as − n + steppers, plus

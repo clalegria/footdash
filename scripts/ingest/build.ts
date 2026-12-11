@@ -9,7 +9,7 @@ import type {
   Match,
   Phase,
   Round,
-  RoundInterest,
+  RoundThresholds,
   StandingRow,
   TablesView,
   Team,
@@ -36,10 +36,19 @@ function matchesInWindow(matches: Match[], now: Date, days: DayWindow): Match[] 
   return matches.filter((match) => isInWindow(match.kickoffUtc, window));
 }
 
-/** Config's `rounds` as a field for Competition: `{ roundInterest }` with the rounds it sets, or nothing. */
-export function roundInterestField(config: CompetitionConfig): { roundInterest?: RoundInterest } {
+/** Config's `rounds` as a field for Competition: `{ roundThresholds }` with the thresholds it sets, or nothing. */
+export function roundThresholdsField(config: CompetitionConfig): {
+  roundThresholds?: RoundThresholds;
+} {
   if (config.rounds === undefined) return {};
-  return { roundInterest: { ...config.rounds } };
+  const thresholds: RoundThresholds = {};
+  if (config.rounds.secondary_from !== undefined) {
+    thresholds.secondaryFrom = config.rounds.secondary_from;
+  }
+  if (config.rounds.main_from !== undefined) {
+    thresholds.mainFrom = config.rounds.main_from;
+  }
+  return { roundThresholds: thresholds };
 }
 
 /** Config's `calendar: secondary` as a field for Competition: `{ calendarSecondary: true }` when set, or nothing. */
@@ -331,7 +340,7 @@ export function buildCompetitionData(
       cutLines: config.cut_lines,
       ...tiebreakField(config),
       defaultView: defaultViewOf(config, host),
-      ...roundInterestField(config),
+      ...roundThresholdsField(config),
       ...calendarField(config),
       ...cardField(config),
       ...(rounds.length > 0 ? { rounds } : {}),

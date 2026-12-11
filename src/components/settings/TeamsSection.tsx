@@ -349,8 +349,8 @@ function BrowseGroup({
   );
 }
 
-/** The reset button, which first asks "Reset to defaults?" inline. */
-function ResetButton({ onReset }: { onReset: () => void }) {
+/** The reset button, which first asks "Reset to defaults?" inline; the cup rounds tab uses it too. */
+export function ResetButton({ onReset }: { onReset: () => void }) {
   const { t } = useLang();
   const [asking, setAsking] = useState(false);
   if (!asking) {

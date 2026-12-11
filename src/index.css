@@ -2058,13 +2058,6 @@ button {
   font-variant-numeric: tabular-nums;
   font-size: 11px;
 }
-.reset-btn {
-  border-radius: var(--radius-sm);
-  margin-left: auto;
-  height: 24px;
-  padding: 0 8px;
-  font-size: 11px;
-}
 /* A display setting: label on the left, its control on the right. */
 .setting-row {
   display: flex;
@@ -2284,7 +2277,7 @@ button {
   border-color: var(--color-subtle);
 }
 
-/* Cup rounds: one line per competition, its rounds as chips that look like the calendar. */
+/* Cup rounds: one line per competition, its name and two selects (secondary from, main from). */
 .round-line {
   display: flex;
   flex-wrap: wrap;
@@ -2301,49 +2294,36 @@ button {
   font-size: 12px;
   font-weight: 600;
 }
-.round-chips {
+.round-picks {
   display: flex;
   flex-wrap: wrap;
-  gap: 4px;
+  gap: 4px 10px;
   min-width: 0;
 }
-.round-chip {
-  border-radius: var(--radius-sm);
-  height: 22px;
-  padding: 0 8px;
-  border: 1px solid var(--color-border);
-  background: transparent;
-  color: var(--color-subtle);
-  font-size: 11px;
-  cursor: pointer;
-}
-.round-chip:hover {
-  color: var(--color-foreground);
-  background: var(--color-accent);
-}
-/* The same looks as the Teams tab: secondary outlined and tinted, main solid. */
-.round-chip.secondary {
-  color: var(--color-foreground);
-  border-color: var(--color-primary);
-  background: var(--color-primary-soft);
-}
-.round-chip.main {
-  color: var(--color-primary-foreground);
-  font-weight: 700;
-  border-color: var(--color-primary);
-  background: var(--color-primary);
-}
-/* The legend at the top of the list: sample chips, not buttons. */
-.round-legend {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 4px;
-}
-.round-legend .round-chip {
+.round-pick {
   display: inline-flex;
   align-items: center;
-  cursor: default;
+  gap: 4px;
+  color: var(--color-subtle);
+  font-size: 11px;
+}
+.round-select {
+  height: 28px;
+  max-width: 100%;
+  padding: 0 4px;
+  border: 1px solid var(--color-border);
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font: inherit;
+  font-size: 11px;
+}
+.round-line .interest {
+  margin: 0;
+}
+.round-line .interest-btn {
+  height: 28px;
+  padding: 0 10px;
+  font-size: 11px;
 }
 
 /* Phase browser of a cup card: ‹ name › under the header. */

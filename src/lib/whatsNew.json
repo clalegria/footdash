@@ -3,24 +3,20 @@
     "date": "2026-12-11",
     "items": [
       {
-        "en": "Settings now show your main and secondary teams at the top, with a search to add more, and the list of teams is split by league, country and youth national teams.",
-        "pt": "As Definições passaram a mostrar no topo as equipas principais e secundárias, com uma pesquisa para adicionar mais, e a lista de equipas está dividida por liga, país e seleções jovens."
+        "en": "Minor redesign of the dashboard to try to make it look less busy and less boxy: toned down the club colours in the scorer lists, tweaked text to make it sharper and more consistent throughout the dashboard, and gave the cards rounded corners and fainter outlines.",
+        "pt": "Pequeno redesenho do painel para tentar que pareça menos carregado e menos quadrado: cores dos clubes mais suaves nas listas de marcadores, texto ajustado para ficar mais nítido e mais coerente em todo o painel, e cartões com cantos arredondados e contornos mais leves."
       },
       {
         "en": "Moved the dark theme switch from the top bar to Settings, and added three new themes: Dim, Light blue and Sand.",
         "pt": "O tema escuro passou da barra de topo para as Definições, e há três temas novos: Escuro suave, Azul claro e Areia."
       },
       {
-        "en": "Minor redesign of the dashboard to try to make it look less busy and calmer: toned down the club colours in the scorer lists, tweaked text to make it sharper and more consistent through the dashboard.",
-        "pt": "Pequeno redesenho do painel para o tornar menos carregado e mais calmo: cores dos clubes mais suaves nas listas de marcadores e texto ajustado para ficar mais nítido e mais coerente em todo o painel."
+        "en": "Reworked the Settings section: the Teams tab now shows all the main and secondary teams at the top, so you no longer have to scroll past a huge list of team names; the Cup rounds tab was simplified, so you no longer have to set every single round one by one to make it main or secondary within a cup.",
+        "pt": "Remodeladas as Definições: o separador Equipas mostra agora no topo todas as equipas principais e secundárias, para já não ser preciso percorrer uma lista enorme de nomes de equipas; o separador Fases das taças foi simplificado, para já não ser preciso marcar cada fase uma a uma como principal ou secundária dentro de uma taça."
       },
       {
-        "en": "Gave the cards and buttons rounded corners and fainter outlines, so the dashboard looks less boxy.",
-        "pt": "Os cartões e botões passaram a ter cantos arredondados e contornos mais leves, para o painel parecer menos quadrado."
-      },
-      {
-        "en": "Moved the late-data warning to the footer, with a small warning sign in the top bar, so the top bar stays on one line.",
-        "pt": "O aviso de dados em atraso passou para o rodapé, com um pequeno sinal de aviso na barra de topo, para a barra ficar numa só linha."
+        "en": "In the event that there is a problem fetching data, the warning it shows no longer takes up a large space in the header.",
+        "pt": "Quando há um problema a obter os dados, o aviso que aparece já não ocupa um grande espaço no cabeçalho."
       }
     ]
   },

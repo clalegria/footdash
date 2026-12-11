@@ -233,6 +233,17 @@ export const STEPS: readonly Step[] = [
     },
   },
   {
+    name: "settings-rounds",
+    reach: async (page) => {
+      await page.goto("/settings?tab=rounds");
+      const uefa = page.getByText("UEFA", { exact: true });
+      await need("settings-rounds", "the UEFA group", uefa);
+      // Unfold the UEFA group so its selects show.
+      await uefa.click();
+      return undefined;
+    },
+  },
+  {
     name: "about",
     reach: async (page) => {
       await page.goto("/about");

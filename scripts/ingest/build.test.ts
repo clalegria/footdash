@@ -126,17 +126,19 @@ describe("buildCompetitionData", () => {
     expect(data.matches).toEqual([]);
   });
 
-  it("carries the configured rounds into roundInterest, and omits the key without them", () => {
+  it("carries the configured rounds into roundThresholds, and omits the key without them", () => {
     const provider = providerCompetitionFromFixtures(
       "champions-league",
       "ucl",
       createTeamResolver(teamsFile.teams),
     );
     const withRounds = buildCompetitionData(configOf("champions-league"), provider, NOW, windows);
-    expect(withRounds.competition.roundInterest).toEqual(configOf("champions-league").rounds);
+    expect(withRounds.competition.roundThresholds).toEqual({
+      mainFrom: configOf("champions-league").rounds?.main_from,
+    });
     const config = { ...configOf("champions-league"), rounds: undefined };
     const without = buildCompetitionData(config, provider, NOW, windows);
-    expect("roundInterest" in without.competition).toBe(false);
+    expect("roundThresholds" in without.competition).toBe(false);
   });
 
   it("builds the Champions League from its own fixtures", () => {
