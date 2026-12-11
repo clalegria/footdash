@@ -2,81 +2,93 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-10T23:17:48.698Z",
+      "lastSuccessUtc": "2026-12-11T00:03:11.136Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-10T23:17:48.698Z",
+      "lastSuccessUtc": "2026-12-11T00:03:11.136Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-10T23:17:48.698Z",
+      "lastSuccessUtc": "2026-12-11T00:03:11.136Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-10T23:17:48.698Z",
+      "lastSuccessUtc": "2026-12-11T00:03:11.136Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-10T23:17:48.698Z",
+      "lastSuccessUtc": "2026-12-11T00:03:11.136Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-10T23:17:48.698Z",
+      "lastSuccessUtc": "2026-12-11T00:03:11.136Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-10T23:17:48.698Z",
+      "lastSuccessUtc": "2026-12-11T00:03:11.136Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-10T23:17:48.698Z",
+      "lastSuccessUtc": "2026-12-11T00:03:11.136Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-10T23:17:48.698Z",
+      "lastSuccessUtc": "2026-12-11T00:03:11.136Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-10T23:17:48.698Z",
+      "lastSuccessUtc": "2026-12-11T00:03:11.136Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-10T23:17:48.698Z",
+      "lastSuccessUtc": "2026-12-11T00:03:11.136Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-10T23:17:48.698Z",
+      "lastSuccessUtc": "2026-12-11T00:03:11.136Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-10T23:17:48.698Z",
+      "lastSuccessUtc": "2026-12-11T00:03:11.136Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-10T23:17:48.698Z",
+      "lastSuccessUtc": "2026-12-11T00:03:11.136Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-10T23:17:48.698Z",
+      "lastSuccessUtc": "2026-12-11T00:03:11.136Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "ow88DZ91szg",
+      "title": "Golos da noite | quinta-feira, Jornada 5 | Conference League 26/27",
+      "publishedUtc": "2026-12-10T23:47:05Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "L-OtvR8insM",
+      "title": "Golos da noite | quinta-feira, Matchday 6 | Europa League 26/27",
+      "publishedUtc": "2026-12-10T23:40:33Z",
+      "channel": "DAZN Portugal"
+    },
     {
       "id": "EIgHRuwM-7Q",
       "title": "Highlights STVV - Ajax | UEFA Conference League",
@@ -139,7 +151,7 @@
     },
     {
       "id": "tAkFLWGeSxA",
-      "title": "Resumo | SL Benfica 6-1 Real Sociedad | Europa League 26/27",
+      "title": "Resumo | SL Benfica 6-1 OFI | Europa League 26/27",
       "publishedUtc": "2026-12-10T22:04:54Z",
       "channel": "DAZN Portugal"
     },
@@ -5758,18 +5770,6 @@
       "title": "COMO-JUVENTUS 2-0 | CLASSIC HIGHLIGHTS SERIE A 2025/26",
       "publishedUtc": "2026-11-27T10:00:32Z",
       "channel": "Serie A"
-    },
-    {
-      "id": "s7t-CRG1Y78",
-      "title": "Golos da noite | quinta-feira, Matchday 5 | Europa League 26/27",
-      "publishedUtc": "2026-11-26T23:57:28Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "ffOx29m592g",
-      "title": "Resumo | Hoffenheim 3-1 Sturm Graz | Europa League 26/27",
-      "publishedUtc": "2026-11-26T23:55:42Z",
-      "channel": "DAZN Portugal"
     }
   ]
 }
