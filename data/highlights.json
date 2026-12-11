@@ -2,81 +2,99 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-11T14:57:55.218Z",
+      "lastSuccessUtc": "2026-12-11T15:17:50.026Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-11T14:57:55.218Z",
+      "lastSuccessUtc": "2026-12-11T15:17:50.026Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-11T14:57:55.218Z",
+      "lastSuccessUtc": "2026-12-11T15:17:50.026Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-11T14:57:55.218Z",
+      "lastSuccessUtc": "2026-12-11T15:17:50.026Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-11T14:57:55.218Z",
+      "lastSuccessUtc": "2026-12-11T15:17:50.026Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-11T14:57:55.218Z",
+      "lastSuccessUtc": "2026-12-11T15:17:50.026Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-11T14:57:55.218Z",
+      "lastSuccessUtc": "2026-12-11T15:17:50.026Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-11T14:57:55.218Z",
+      "lastSuccessUtc": "2026-12-11T15:17:50.026Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-11T14:57:55.218Z",
+      "lastSuccessUtc": "2026-12-11T15:17:50.026Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-11T14:57:55.218Z",
+      "lastSuccessUtc": "2026-12-11T15:17:50.026Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-11T14:57:55.218Z",
+      "lastSuccessUtc": "2026-12-11T15:17:50.026Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-11T14:57:55.218Z",
+      "lastSuccessUtc": "2026-12-11T15:17:50.026Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-11T14:57:55.218Z",
+      "lastSuccessUtc": "2026-12-11T15:17:50.026Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-11T14:57:55.218Z",
+      "lastSuccessUtc": "2026-12-11T15:17:50.026Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-11T14:57:55.218Z",
+      "lastSuccessUtc": "2026-12-11T15:17:50.026Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "zLjtgXPXlFY",
+      "title": "Kayserispor'un Başarılı Savunma Oyuncusu, Semih Güler Özel Röportajı",
+      "publishedUtc": "2026-12-11T15:12:29Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "HTSSp876-NY",
+      "title": "Kayserispor'un Kolombiyalı Futbolcusu, Daniel Moreno Özel Röportajı",
+      "publishedUtc": "2026-12-11T15:10:40Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "i0B7ICtQ8Nc",
+      "title": "The BEST Goals From Matchday 6 | Champions League, Europa League & Conference League",
+      "publishedUtc": "2026-12-11T15:05:11Z",
+      "channel": "UEFA"
+    },
     {
       "id": "TgrlGJcqpt8",
       "title": "LAZIO-ROMA 0-1 | CLASSIC HIGHLIGHTS SERIE A 2025/26",
@@ -5794,12 +5812,6 @@
       "title": "Beşiktaş - Galatasaray Derbisinde Akılda Kalan Performanslar | Trendyol Süper Lig",
       "publishedUtc": "2026-11-27T16:00:36Z",
       "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "wLsKZ3esrP4",
-      "title": "Real Madrid 4 - 0 Deportivo Alavés 2017/18 PARTIDO COMPLETO",
-      "publishedUtc": "2026-11-27T15:12:49Z",
-      "channel": "LaLiga"
     }
   ]
 }
