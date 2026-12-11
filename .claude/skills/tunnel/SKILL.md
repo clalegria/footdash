@@ -13,6 +13,12 @@ the running one itself. Once the changes it showed are committed and pushed, sto
 Update this list whenever a launch trips on something new, and drop a mishap once it's fixed.
 - **It never exits**: launch it with Bash `run_in_background`, then wait for the address
   (`until grep -qE "trycloudflare.com|error|failed" <output file>`).
+- **The background task times out after 30 minutes** by default, which kills only the shell
+  (the tunnel stays up and public). Launch with `timeout: 7200000`, and still stop it with
+  `pnpm tunnel:stop` when done.
+- **On a restart, watch the new task's own output file**, never "the newest file" in the
+  tasks folder: the replaced tunnel writes its exit there at the same moment, and a watcher
+  picked up the old, dead address (2026-12-11).
 - **TaskStop alone doesn't stop it** (Windows): it kills only the shell on top, and the
   tunnel keeps running, link still public. Always run `pnpm tunnel:stop` (it reads the ids
   the tunnel left in `footdash-tunnel.json` in the temp folder); TaskStop the task as well.
