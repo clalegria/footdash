@@ -2,81 +2,93 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-11T16:17:56.340Z",
+      "lastSuccessUtc": "2026-12-11T17:17:45.625Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-11T16:17:56.340Z",
+      "lastSuccessUtc": "2026-12-11T17:17:45.625Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-11T16:17:56.340Z",
+      "lastSuccessUtc": "2026-12-11T17:17:45.625Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-11T16:17:56.340Z",
+      "lastSuccessUtc": "2026-12-11T17:17:45.625Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-11T16:17:56.340Z",
+      "lastSuccessUtc": "2026-12-11T17:17:45.625Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-11T16:17:56.340Z",
+      "lastSuccessUtc": "2026-12-11T17:17:45.625Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-11T16:17:56.340Z",
+      "lastSuccessUtc": "2026-12-11T17:17:45.625Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-11T16:17:56.340Z",
+      "lastSuccessUtc": "2026-12-11T17:17:45.625Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-11T16:17:56.340Z",
+      "lastSuccessUtc": "2026-12-11T17:17:45.625Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-11T16:17:56.340Z",
+      "lastSuccessUtc": "2026-12-11T17:17:45.625Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-11T16:17:56.340Z",
+      "lastSuccessUtc": "2026-12-11T17:17:45.625Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-11T16:17:56.340Z",
+      "lastSuccessUtc": "2026-12-11T17:17:45.625Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-11T16:17:56.340Z",
+      "lastSuccessUtc": "2026-12-11T17:17:45.625Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-11T16:17:56.340Z",
+      "lastSuccessUtc": "2026-12-11T17:17:45.625Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-11T16:17:56.340Z",
+      "lastSuccessUtc": "2026-12-11T17:17:45.625Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "cmr0ILWHQ5c",
+      "title": "DAZN F1 - Campeões mundiais",
+      "publishedUtc": "2026-12-11T16:54:15Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "iXr7F5Ub6Ps",
+      "title": "Fenerbahçe - Trabzonspor Derbisinin Öne Çıkan Detayları! Greenwood Faktörü ve Salah Belirsizliği",
+      "publishedUtc": "2026-12-11T16:30:24Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
     {
       "id": "O-xGhKbenbo",
       "title": "Best of Pio Esposito | Rising Star: November 2026 | Serie A 2026/27",
@@ -5812,18 +5824,6 @@
       "title": "REFCAM FC Barcelona vs Villarreal CF",
       "publishedUtc": "2026-11-27T17:30:12Z",
       "channel": "LaLiga"
-    },
-    {
-      "id": "ISJW4vxiF_I",
-      "title": "🤨 Why Teams Have STOPPED Pressing COMO | Serie A Enilive 2026/27",
-      "publishedUtc": "2026-11-27T16:30:32Z",
-      "channel": "Serie A"
-    },
-    {
-      "id": "h8LY4UvAi6g",
-      "title": "Beşiktaş - Galatasaray Derbisi Öncesi Görüntülü Analiz | Abdullah Avcı & İsmail Şenol | beIN Teknik",
-      "publishedUtc": "2026-11-27T16:23:50Z",
-      "channel": "beIN SPORTS Türkiye"
     }
   ]
 }
