@@ -274,9 +274,10 @@ export type StandingRow = {
   previousPosition?: number;
   /**
    * Set only in the browser, never by the ingest: the team is playing now and the numbers
-   * above include the live score (src/live/table.ts).
+   * above include the live score (src/live/table.ts); the letter is how it stands now, which
+   * colours the live dot.
    */
-  live?: true;
+  live?: ResultLetter;
 };
 
 /** One line of a goals or assists leaderboard. */

@@ -1962,6 +1962,16 @@ button {
   border-radius: 50%;
   background: var(--color-primary);
 }
+/* A table row's dot says how the team stands now: winning, drawing or losing. */
+.tbl .live-dot.live-W {
+  background: var(--color-win);
+}
+.tbl .live-dot.live-D {
+  background: var(--color-draw);
+}
+.tbl .live-dot.live-L {
+  background: var(--color-loss);
+}
 /* On a picked row the dot takes the row's text colour, so it does not vanish into the fill. */
 .tbl tbody tr.sel .live-dot {
   background: currentColor;

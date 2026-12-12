@@ -9,7 +9,7 @@
  */
 
 import { sortTable } from "../lib/tableOrder.js";
-import type { LeagueResult, Match, Snapshot, StandingRow } from "../model.js";
+import type { LeagueResult, Match, ResultLetter, Snapshot, StandingRow } from "../model.js";
 import { allMatches } from "./index.js";
 import type { LiveCheck } from "./types.js";
 
@@ -18,7 +18,7 @@ function tableKey(row: { competitionId: string; group?: string | undefined }): s
   return `${row.competitionId}|${row.group ?? ""}`;
 }
 
-/** Adds one match's result to a copy of a row; `live` only while the match is in play. */
+/** Adds one match's result to a copy of a row; `live` (W, D or L as it stands) only while the match is in play. */
 function withResult(
   row: StandingRow,
   goalsFor: number,
@@ -32,16 +32,19 @@ function withResult(
     ga: row.ga + goalsAgainst,
     gd: row.gd + goalsFor - goalsAgainst,
   };
+  let result: ResultLetter = "L";
   if (goalsFor > goalsAgainst) {
+    result = "W";
     next.won = row.won + 1;
     next.points = row.points + 3;
   } else if (goalsFor === goalsAgainst) {
+    result = "D";
     next.drawn = row.drawn + 1;
     next.points = row.points + 1;
   } else {
     next.lost = row.lost + 1;
   }
-  if (live) next.live = true;
+  if (live) next.live = result;
   return next;
 }
 

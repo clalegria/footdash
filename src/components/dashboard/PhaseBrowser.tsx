@@ -213,11 +213,15 @@ export function PhaseBrowser({
                 // A live row puts the dot after the name in a flex line, so a long name truncates
                 // on its own and the dot stays visible; the other rows are plain inline text.
                 const teamLabel =
-                  row.live === true ? (
+                  row.live !== undefined ? (
                     <span className="team-line">
                       {flag}
                       <span className="team-text">{shortName}</span>
-                      <span className="live-dot" title={t.liveNow} aria-hidden="true" />
+                      <span
+                        className={`live-dot live-${row.live}`}
+                        title={t.liveNow}
+                        aria-hidden="true"
+                      />
                     </span>
                   ) : (
                     <>
@@ -227,7 +231,7 @@ export function PhaseBrowser({
                   );
                 const rowClasses = [
                   line.cutAfter ? "cut" : "",
-                  row.live === true ? "live" : "",
+                  row.live !== undefined ? "live" : "",
                   selected ? "sel" : "",
                   picked?.className ?? "",
                   leader?.className ?? "",

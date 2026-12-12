@@ -124,9 +124,9 @@ describe("liveStandings", () => {
       gf: 12,
       ga: 10,
       gd: 2,
-      live: true,
+      live: "W",
     });
-    expect(a).toMatchObject({ position: 2, played: 11, lost: 1, points: 20, gd: -2, live: true });
+    expect(a).toMatchObject({ position: 2, played: 11, lost: 1, points: 20, gd: -2, live: "L" });
     expect(byTeam(rows, "c").position).toBe(3);
     expect(byTeam(rows, "c").live).toBeUndefined();
   });
@@ -137,8 +137,8 @@ describe("liveStandings", () => {
       base,
       checkOf({ m1: { status: "LIVE", score: { home: 1, away: 1 } } }),
     );
-    expect(byTeam(rows, "a")).toMatchObject({ drawn: 1, points: 21, position: 1, live: true });
-    expect(byTeam(rows, "b")).toMatchObject({ drawn: 1, points: 20, position: 2, live: true });
+    expect(byTeam(rows, "a")).toMatchObject({ drawn: 1, points: 21, position: 1, live: "D" });
+    expect(byTeam(rows, "b")).toMatchObject({ drawn: 1, points: 20, position: 2, live: "D" });
   });
 
   it("adds a result the check says is finished, without the live flag", () => {
