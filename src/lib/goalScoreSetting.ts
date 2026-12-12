@@ -1,20 +1,20 @@
-/** Whether each goal under a match shows the score after it, e.g. "(2-1)" (off by default), remembered between visits. */
+/** Whether each goal under a match shows the score after it, e.g. "(2-1)" (on by default), remembered between visits. */
 const STORAGE_KEY = "footdash.goalScores";
 
-/** Reads the stored flag; only the exact text "true" turns the scores on. */
+/** Reads the stored flag; only the exact text "false" turns the scores off. */
 export function parseGoalScores(raw: string | null): boolean {
-  return raw === "true";
+  return raw !== "false";
 }
 
 /** The setting to start with; storage can throw (private mode), so it is wrapped. */
 export function readGoalScores(): boolean {
   if (typeof localStorage === "undefined") {
-    return false;
+    return true;
   }
   try {
     return parseGoalScores(localStorage.getItem(STORAGE_KEY));
   } catch {
-    return false;
+    return true;
   }
 }
 

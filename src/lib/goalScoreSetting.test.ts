@@ -7,8 +7,8 @@ describe("parseGoalScores", () => {
     expect(parseGoalScores("false")).toBe(false);
   });
 
-  it("is off for nothing stored or broken values", () => {
-    expect(parseGoalScores(null)).toBe(false);
-    expect(parseGoalScores("yes")).toBe(false);
+  it("is on for nothing stored or broken values", () => {
+    expect(parseGoalScores(null)).toBe(true);
+    expect(parseGoalScores("yes")).toBe(true);
   });
 });
