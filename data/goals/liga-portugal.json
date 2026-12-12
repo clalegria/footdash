@@ -3061,6 +3061,42 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401885372": {
+      "kickoffUtc": "2026-12-12T20:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-287494",
+          "scorerName": "Rodrigo Zalazar",
+          "teamId": "sporting-cp",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-304106",
+          "scorerName": "Gonçalo Inácio",
+          "assistId": "espn-398054",
+          "assistName": "Eduardo Felicíssimo",
+          "teamId": "sporting-cp",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-287494",
+          "scorerName": "Rodrigo Zalazar",
+          "assistId": "espn-355408",
+          "assistName": "Silas Andersen",
+          "teamId": "sporting-cp",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-287494",
+          "scorerName": "Rodrigo Zalazar",
+          "assistId": "espn-287025",
+          "assistName": "Maxi Araújo",
+          "teamId": "sporting-cp",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
