@@ -105,8 +105,6 @@ function toTeam(espnTeam: EspnTeam, resolver: TeamResolver): Team {
     abbreviation: espnTeam.abbreviation ?? name.slice(0, 3).toUpperCase(),
     links: {},
   };
-  const crestUrl = espnTeam.logo ?? espnTeam.logos?.[0]?.href;
-  if (crestUrl !== undefined) team.crestUrl = crestUrl;
   if (espnTeam.color !== undefined && /^[0-9a-fA-F]{6}$/.test(espnTeam.color)) {
     team.colour = `#${espnTeam.color.toLowerCase()}`;
   }

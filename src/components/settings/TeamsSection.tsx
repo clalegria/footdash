@@ -24,13 +24,16 @@ import { useLang } from "../LangProvider.js";
 /** How many matches the "Add a team" search shows. */
 const SEARCH_LIMIT = 8;
 
-/** The team's crest, or an empty box of the same size when it has none. */
-function Crest({ team }: { team: Team }) {
-  return team.crestUrl === undefined ? (
-    <span className="crest-gap" />
-  ) : (
-    <img className="crest" src={team.crestUrl} alt="" width="18" height="18" />
-  );
+/**
+ * The team's country flag before its name, or an empty box of the same size when it has
+ * none, so the names line up. The flags are bundled SVGs: no request leaves the site.
+ */
+function TeamFlag({ team }: { team: Team }) {
+  const { t } = useLang();
+  if (!hasFlag(team.country)) {
+    return <span className="flag-gap" />;
+  }
+  return <Flag code={team.country} title={t.countryName[team.country] ?? team.country} />;
 }
 
 /** A league's flag, or nothing when it has none. */
@@ -42,19 +45,11 @@ function LeagueFlag({ competition }: { competition: Competition | undefined }) {
   return <Flag code={competition.flag} title={competitionName(competition, lang)} />;
 }
 
-/** A club's country after its name: the flag and a muted country name; nothing without a country. */
+/** A club's country name after its name, muted (its flag is already before the name). */
 function TeamCountry({ team }: { team: Team }) {
   const { t } = useLang();
-  if (team.country === undefined) {
-    return null;
-  }
-  const name = t.countryName[team.country];
-  return (
-    <>
-      {hasFlag(team.country) ? <Flag code={team.country} title={name ?? team.country} /> : null}
-      {name === undefined ? null : <span className="team-country">{name}</span>}
-    </>
-  );
+  const name = team.country === undefined ? undefined : t.countryName[team.country];
+  return name === undefined ? null : <span className="team-country">{name}</span>;
 }
 
 /** The main / secondary / none buttons for a team; `label` names what it picks for. */
@@ -92,7 +87,7 @@ function TierPicker({
   );
 }
 
-/** One team in the browse list: crest, name and the three-button picker. */
+/** One team in the browse list: flag, name and the three-button picker. */
 function TeamRow({
   team,
   tier,
@@ -109,7 +104,7 @@ function TeamRow({
   return (
     <li className="team-row">
       <span className="team-name">
-        <Crest team={team} />
+        <TeamFlag team={team} />
         {team.name}
         {showCountry ? <TeamCountry team={team} /> : null}
       </span>
@@ -138,7 +133,7 @@ function PickedChip({
           className={`picked-chip ${tier}`}
           aria-label={t.teamChip(team.name, tierText)}
         >
-          <Crest team={team} />
+          <TeamFlag team={team} />
           {team.name}
         </button>
       </DropdownMenu.Trigger>
@@ -260,9 +255,8 @@ function AddTeam({
             return (
               <li className="team-row" key={team.id}>
                 <span className="team-name">
-                  <Crest team={team} />
+                  <TeamFlag team={team} />
                   {team.name}
-                  <LeagueFlag competition={competition} />
                   {competition === undefined && team.national !== true ? (
                     <TeamCountry team={team} />
                   ) : null}

@@ -75,8 +75,8 @@ export function resolveTeamId(resolver: TeamResolver, espnId: string, displayNam
 /** What `resolveTeamByName` found: the team, and a line for docs/unmatched-teams.md when the name was not matched. */
 export type NamedTeam = { team: Team; note: string | null };
 
-/** A Team made from a provider's name and badge only, as ESPN's normalize builds one. */
-function teamFromName(id: string, name: string, badge: string | undefined): Team {
+/** A Team made from a provider's name only, as ESPN's normalize builds one. */
+function teamFromName(id: string, name: string): Team {
   const team: Team = {
     id,
     name,
@@ -87,7 +87,6 @@ function teamFromName(id: string, name: string, badge: string | undefined): Team
       .toUpperCase(),
     links: {},
   };
-  if (badge !== undefined && badge !== "") team.crestUrl = badge;
   return team;
 }
 
@@ -98,11 +97,10 @@ function teamFromName(id: string, name: string, badge: string | undefined): Team
  * 2. else a known team (the previous snapshot's) whose id, name or short name matches, if
  *    exactly one distinct id does;
  * 3. else (no match, or more than one) the slug of the name, with a note for the owner.
- * A known team is returned as it is, so its crest and country carry over.
+ * A known team is returned as it is, so its country and colour carry over.
  */
 export function resolveTeamByName(
   name: string,
-  badge: string | undefined,
   competitionId: string,
   teams: TeamsFile["teams"],
   known: Team[],
@@ -120,7 +118,7 @@ export function resolveTeamByName(
   if (configSlugs.length === 1) {
     const slug = configSlugs[0] ?? key;
     return {
-      team: known.find((team) => team.id === slug) ?? teamFromName(slug, name, badge),
+      team: known.find((team) => team.id === slug) ?? teamFromName(slug, name),
       note: null,
     };
   }
@@ -141,7 +139,7 @@ export function resolveTeamByName(
     candidates.length === 0
       ? `${prefix} no team in teams.yaml or the snapshot has that name; add it as an alias in config/teams.yaml`
       : `${prefix} the name matches more than one team (${candidates.join(", ")}); make the aliases in config/teams.yaml distinct`;
-  return { team: teamFromName(key, name, badge), note };
+  return { team: teamFromName(key, name), note };
 }
 
 /**

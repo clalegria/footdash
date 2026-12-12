@@ -33,8 +33,6 @@ const eventSchema = z.object({
   strStatus: z.string().nullable().optional(),
   /** "yes" or "no". */
   strPostponed: z.string().nullable().optional(),
-  strHomeTeamBadge: z.string().nullable().optional(),
-  strAwayTeamBadge: z.string().nullable().optional(),
 });
 
 export type TsdbEvent = z.infer<typeof eventSchema>;

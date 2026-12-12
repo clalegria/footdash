@@ -167,16 +167,10 @@ export function normalizeSeasonEvents(
   // One team per name, so a name is matched (and noted) once.
   const notes: string[] = [];
   const named = new Map<string, NamedTeam>();
-  function teamOf(name: string, badge: string | null | undefined): Team {
+  function teamOf(name: string): Team {
     let found = named.get(name);
     if (found === undefined) {
-      found = resolveTeamByName(
-        name,
-        badge ?? undefined,
-        input.competitionId,
-        input.teams,
-        input.known,
-      );
+      found = resolveTeamByName(name, input.competitionId, input.teams, input.known);
       named.set(name, found);
       if (found.note !== null) notes.push(found.note);
     }
@@ -193,8 +187,8 @@ export function normalizeSeasonEvents(
   for (const [index, draft] of drafts.entries()) {
     const { event, kickoffUtc, status } = draft;
     const roundIndex = roundOfMatch[index] ?? 0;
-    const home = teamOf(event.strHomeTeam, event.strHomeTeamBadge);
-    const away = teamOf(event.strAwayTeam, event.strAwayTeamBadge);
+    const home = teamOf(event.strHomeTeam);
+    const away = teamOf(event.strAwayTeam);
     const match: Match = {
       id: `thesportsdb-${event.idEvent}`,
       competitionId: input.competitionId,

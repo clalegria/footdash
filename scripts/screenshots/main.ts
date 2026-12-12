@@ -82,7 +82,7 @@ async function openContext(
     if (LOCAL_HOSTS.has(hostname)) {
       return route.continue();
     }
-    // One warning per host: the crests alone are hundreds of requests.
+    // One warning per host, however many requests it gets.
     if (!blockedHosts.has(hostname)) {
       blockedHosts.add(hostname);
       console.warn(`  blocking requests off localhost, e.g. ${route.request().url()}`);

@@ -105,36 +105,30 @@ describe("resolveTeamByName", () => {
     name,
     shortName,
     abbreviation: "KNW",
-    crestUrl: `https://example.test/${id}.png`,
     country: "pt",
     links: {},
   });
 
   it("a config alias gives the config slug, comparing without accents or case", () => {
-    expect(resolveTeamByName("Porto", undefined, "taca-da-liga", configTeams, []).team.id).toBe(
-      "fc-porto",
-    );
-    const famalicao = resolveTeamByName("Famalicao", undefined, "taca-da-liga", configTeams, []);
+    expect(resolveTeamByName("Porto", "taca-da-liga", configTeams, []).team.id).toBe("fc-porto");
+    const famalicao = resolveTeamByName("Famalicao", "taca-da-liga", configTeams, []);
     expect(famalicao.team.id).toBe("fc-famalicao");
     expect(famalicao.note).toBeNull();
   });
 
-  it("a config match returns the known team with that slug, crest and country included", () => {
+  it("a config match returns the known team with that slug and country included", () => {
     const porto = known("fc-porto", "FC Porto");
-    const result = resolveTeamByName("Porto", "https://badge.test/p.png", "x", configTeams, [
-      porto,
-    ]);
+    const result = resolveTeamByName("Porto", "x", configTeams, [porto]);
     expect(result.team).toBe(porto);
   });
 
   it("a config match with no known team builds one from the provider under the config slug", () => {
-    const { team } = resolveTeamByName("Porto", "https://badge.test/p.png", "x", configTeams, []);
+    const { team } = resolveTeamByName("Porto", "x", configTeams, []);
     expect(team).toEqual({
       id: "fc-porto",
       name: "Porto",
       shortName: "Porto",
       abbreviation: "FCP",
-      crestUrl: "https://badge.test/p.png",
       links: {},
     });
   });
@@ -143,14 +137,14 @@ describe("resolveTeamByName", () => {
     const maritimo = known("cs-maritimo-1", "CS Marítimo", "Marítimo");
     const other = known("gil-vicente", "Gil Vicente");
     for (const name of ["CS Marítimo", "Maritimo", "cs-maritimo-1"]) {
-      const result = resolveTeamByName(name, undefined, "x", configTeams, [other, maritimo]);
+      const result = resolveTeamByName(name, "x", configTeams, [other, maritimo]);
       expect(result.team, name).toBe(maritimo);
       expect(result.note, name).toBeNull();
     }
   });
 
   it("an unknown name gets its slug, a team built from the provider and a note naming it", () => {
-    const result = resolveTeamByName("Estrela da Amadora", "", "taca-da-liga", configTeams, []);
+    const result = resolveTeamByName("Estrela da Amadora", "taca-da-liga", configTeams, []);
     expect(result.team).toEqual({
       id: "estrela-da-amadora",
       name: "Estrela da Amadora",
@@ -164,7 +158,7 @@ describe("resolveTeamByName", () => {
   });
 
   it("a name matching two config teams is ambiguous: slug of the name, note listing both", () => {
-    const result = resolveTeamByName("Sporting", undefined, "x", configTeams, []);
+    const result = resolveTeamByName("Sporting", "x", configTeams, []);
     expect(result.team.id).toBe("sporting");
     expect(result.note).toContain("sporting-cp");
     expect(result.note).toContain("sporting-gijon");
@@ -173,7 +167,7 @@ describe("resolveTeamByName", () => {
   it("a name matching two known teams is ambiguous too", () => {
     const first = known("a-1", "Academica");
     const second = known("a-2", "Académica");
-    const result = resolveTeamByName("Academica", undefined, "x", {}, [first, second]);
+    const result = resolveTeamByName("Academica", "x", {}, [first, second]);
     expect(result.team.id).toBe("academica");
     expect(result.note).toContain("a-1, a-2");
   });
@@ -181,15 +175,13 @@ describe("resolveTeamByName", () => {
   it("two known entries with the same id are one team, not ambiguous", () => {
     const first = known("gil-vicente", "Gil Vicente");
     const second = known("gil-vicente", "Gil Vicente FC", "Gil Vicente");
-    const result = resolveTeamByName("Gil Vicente", undefined, "x", {}, [first, second]);
+    const result = resolveTeamByName("Gil Vicente", "x", {}, [first, second]);
     expect(result.team).toBe(first);
     expect(result.note).toBeNull();
   });
 
   it("never matches fuzzily", () => {
-    const result = resolveTeamByName("Porto B", undefined, "x", configTeams, [
-      known("fc-porto", "FC Porto"),
-    ]);
+    const result = resolveTeamByName("Porto B", "x", configTeams, [known("fc-porto", "FC Porto")]);
     expect(result.team.id).toBe("porto-b");
     expect(result.note).not.toBeNull();
   });
@@ -197,7 +189,7 @@ describe("resolveTeamByName", () => {
   it("matches every real config alias to its own slug", () => {
     for (const [slug, team] of Object.entries(teams)) {
       for (const alias of [team.name, ...team.aliases]) {
-        const result = resolveTeamByName(alias, undefined, "x", { [slug]: team }, []);
+        const result = resolveTeamByName(alias, "x", { [slug]: team }, []);
         expect(result.team.id, alias).toBe(slug);
       }
     }

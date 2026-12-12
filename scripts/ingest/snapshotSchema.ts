@@ -142,7 +142,6 @@ export const snapshotSchema = z.object({
       shortName: z.string(),
       abbreviation: z.string(),
       links: z.object({ zerozero: z.string().optional(), transfermarkt: z.string().optional() }),
-      crestUrl: z.string().optional(),
       country: z.string().optional(),
       national: z.boolean().optional(),
       colour: z
