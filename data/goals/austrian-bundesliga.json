@@ -2355,6 +2355,36 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401881729": {
+      "kickoffUtc": "2026-12-12T18:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-361823",
+          "scorerName": "Petter Dahl",
+          "teamId": "rapid-vienna",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-302234",
+          "scorerName": "Ercan Kara",
+          "teamId": "rapid-vienna",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-302234",
+          "scorerName": "Ercan Kara",
+          "teamId": "rapid-vienna",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-361823",
+          "scorerName": "Petter Dahl",
+          "teamId": "rapid-vienna",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
