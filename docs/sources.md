@@ -189,5 +189,4 @@ then `eventsseason.php?id=&s=` the season's matches.
 - **FotMob**: signed API behind Cloudflare, scraping is against its terms; `soccerdata`
   dropped its scraper.
 - **Sportmonks free**: only Danish Superliga and Scottish Premiership.
-- **TheSportsDB free**: capped results; acceptable for crests only.
 - **FBref**: no API, lost its advanced stats in Jan 2026.
