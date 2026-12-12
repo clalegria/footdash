@@ -3576,6 +3576,38 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401884705": {
+      "kickoffUtc": "2026-12-12T17:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-238527",
+          "scorerName": "Florian Neuhaus",
+          "teamId": "borussia-monchengladbach",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-359793",
+          "scorerName": "Younes Ebnoutalib",
+          "teamId": "eintracht-frankfurt",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-408539",
+          "scorerName": "Wael Mohya",
+          "teamId": "borussia-monchengladbach",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-406374",
+          "scorerName": "Jeremiaha Maluze",
+          "assistId": "espn-355369",
+          "assistName": "Can Uzun",
+          "teamId": "eintracht-frankfurt",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

@@ -3031,6 +3031,36 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401885371": {
+      "kickoffUtc": "2026-12-12T18:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-353127",
+          "scorerName": "Tamble",
+          "assistId": "espn-400882",
+          "assistName": "Gustavo Mancha",
+          "teamId": "rio-ave",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-355101",
+          "scorerName": "Samuel Bamba",
+          "assistId": "espn-305116",
+          "assistName": "Vladan Danilovic",
+          "teamId": "cs-maritimo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-380563",
+          "scorerName": "Jalen Blesa",
+          "assistId": "espn-358393",
+          "assistName": "Francisco Petrasso",
+          "teamId": "rio-ave",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

@@ -4388,6 +4388,58 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401882770": {
+      "kickoffUtc": "2026-12-12T17:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-354334",
+          "scorerName": "Fermín López",
+          "assistId": "espn-231050",
+          "assistName": "Raphinha",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-354334",
+          "scorerName": "Fermín López",
+          "assistId": "espn-312015",
+          "assistName": "Gerard Martín",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231050",
+          "scorerName": "Raphinha",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-217289",
+          "scorerName": "Gabriel Jesus",
+          "assistId": "espn-176399",
+          "assistName": "João Cancelo",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-217289",
+          "scorerName": "Gabriel Jesus",
+          "assistId": "espn-274913",
+          "assistName": "Karim Adeyemi",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-274913",
+          "scorerName": "Karim Adeyemi",
+          "assistId": "espn-323703",
+          "assistName": "Alejandro Balde",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

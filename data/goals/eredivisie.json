@@ -4540,6 +4540,34 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401875513": {
+      "kickoffUtc": "2026-12-12T17:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-253396",
+          "scorerName": "Dylan Vente",
+          "assistId": "espn-324739",
+          "assistName": "Levi Smans",
+          "teamId": "heerenveen",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-301323",
+          "scorerName": "Maxence Rivera",
+          "assistId": "espn-303548",
+          "assistName": "Luca Oyen",
+          "teamId": "heerenveen",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-308051",
+          "scorerName": "Jacob Trenskow",
+          "teamId": "heerenveen",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

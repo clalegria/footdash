@@ -3706,6 +3706,56 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401878742": {
+      "kickoffUtc": "2026-12-12T17:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-296410",
+          "scorerName": "Levi Colwill",
+          "assistId": "espn-256115",
+          "assistName": "Pedro Neto",
+          "teamId": "chelsea",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-253989",
+          "scorerName": "Erling Haaland",
+          "assistId": "espn-283672",
+          "assistName": "Jérémy Doku",
+          "teamId": "manchester-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-268641",
+          "scorerName": "Iliman Ndiaye",
+          "assistId": "espn-238472",
+          "assistName": "Elliot Anderson",
+          "teamId": "manchester-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-265653",
+          "scorerName": "Morgan Rogers",
+          "assistId": "espn-256115",
+          "assistName": "Pedro Neto",
+          "teamId": "chelsea",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-296395",
+          "scorerName": "Cole Palmer",
+          "teamId": "chelsea",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-296410",
+          "scorerName": "Levi Colwill",
+          "teamId": "manchester-city",
+          "ownGoal": true
+        }
+      ]
     }
   }
 }
