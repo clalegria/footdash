@@ -11,6 +11,7 @@ import {
   hasGoalDetail,
   hasTvDetail,
   highlightOf,
+  initialAndSurname,
   isGoalDetailOpen,
   isMatchDetailOpen,
   liveMinuteLabel,
@@ -311,6 +312,19 @@ describe("surname", () => {
 
   it("treats the first word as a given name", () => {
     expect(surname("De Jong")).toBe("Jong");
+  });
+});
+
+describe("initialAndSurname", () => {
+  it("puts the first initial before the surname", () => {
+    expect(initialAndSurname("Kylian Mbappé")).toBe("K. Mbappé");
+    expect(initialAndSurname("Cristian Cásseres Jr.")).toBe("C. Cásseres Jr.");
+  });
+
+  it("adds no initial when the surname is the whole name", () => {
+    expect(initialAndSurname("Pedro Neto")).toBe("Pedro Neto");
+    expect(initialAndSurname("Vinícius Júnior")).toBe("Vinícius Júnior");
+    expect(initialAndSurname("Pepê")).toBe("Pepê");
   });
 });
 

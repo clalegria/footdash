@@ -76,12 +76,13 @@ export function surname(playerName: string): string {
 
 /**
  * A player as "K. Mbappé": first initial and surname, so a common surname stays clear.
- * A one-word name ("Pepê") stays whole.
+ * A one-word name ("Pepê") stays whole, and so does one the surname already covers
+ * ("Pedro Neto", not "P. Pedro Neto").
  */
 export function initialAndSurname(playerName: string): string {
   const words = playerName.trim().split(/\s+/);
   const last = surname(playerName);
-  if (words.length <= 1 || last === "") {
+  if (words.length <= 1 || last === "" || last === words.join(" ")) {
     return last;
   }
   return `${words[0]?.charAt(0) ?? ""}. ${last}`;
