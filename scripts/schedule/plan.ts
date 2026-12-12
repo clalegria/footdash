@@ -15,15 +15,13 @@ const HOUR_MS = 60 * 60 * 1000;
  * fetched hourly until it leaves the snapshot's window (one competition, a cheap call).
  */
 export const RESULT_MIN_AGE_HOURS = 2;
-/** A priority match is checked for a missing highlight from this long after kickoff. */
+/** A match is checked for a missing highlight from this long after kickoff... */
 export const HIGHLIGHT_MIN_AGE_HOURS = 2;
 /** ...and until this long after kickoff, when it is given up on. */
-export const HIGHLIGHT_MAX_AGE_HOURS = 26;
+export const HIGHLIGHT_MAX_AGE_HOURS = 48;
 
 export type PlanInput = {
   matches: Match[];
-  /** Favourite and follow team slugs. */
-  priorityTeams: string[];
   /** Competitions covered by at least one highlight channel. */
   highlightCompetitions: string[];
   /** Ids `pnpm ingest --competitions` accepts (every competition in competitions.yaml). */
@@ -74,12 +72,9 @@ export function planRun(input: PlanInput): RunPlan {
       );
     }
 
-    // Highlights: a priority team's match, in a covered competition, still without one.
-    const isPriority =
-      input.priorityTeams.includes(match.home.id) || input.priorityTeams.includes(match.away.id);
+    // Highlights: any match in a covered competition still without one.
     const isCovered = input.highlightCompetitions.includes(match.competitionId);
     if (
-      isPriority &&
       isCovered &&
       match.highlight === undefined &&
       age >= HIGHLIGHT_MIN_AGE_HOURS &&

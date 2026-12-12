@@ -22,7 +22,6 @@ const fixture: Match[] = JSON.parse(readFileSync(FIXTURE_PATH, "utf8"));
 
 const NOW = new Date("2026-11-22T12:00:00Z");
 const HOUR_MS = 60 * 60 * 1000;
-const PRIORITY = ["arsenal", "fc-porto"];
 const COVERED = ["premier-league", "primeira-liga"];
 // Every configured competition is in the snapshot, unless a test says otherwise.
 const CONFIGURED = ["premier-league", "primeira-liga", "serie-a", "fa-cup"];
@@ -40,7 +39,6 @@ function match(index: number, hoursAgo: number, changes: Partial<Match> = {}): M
 function plan(matches: Match[], snapshotCompetitions: string[] = CONFIGURED) {
   return planRun({
     matches,
-    priorityTeams: PRIORITY,
     highlightCompetitions: COVERED,
     configuredCompetitions: CONFIGURED,
     snapshotCompetitions,
@@ -89,13 +87,8 @@ describe("planRun results", () => {
 });
 
 describe("planRun highlights", () => {
-  it("is not due for a non-priority match without a highlight", () => {
+  it("is due for any match without a highlight inside the window", () => {
     const result = plan([match(1, 10, { status: "FINISHED" })]);
-    expect(result.highlights).toBe(false);
-  });
-
-  it("is due for a priority match without a highlight inside the window", () => {
-    const result = plan([match(0, 10, { status: "FINISHED" })]);
     expect(result.highlights).toBe(true);
     expect(result.competitions).toEqual([]);
   });
@@ -124,9 +117,9 @@ describe("planRun highlights", () => {
   });
 
   it("is due whenever results are due", () => {
-    // Non-priority match, so only the results rule can switch highlights on.
-    const result = plan([match(1, 3)]);
-    expect(result.competitions).toEqual(["premier-league"]);
+    // No highlight channel covers serie-a, so only the results rule can switch highlights on.
+    const result = plan([match(3, 3)]);
+    expect(result.competitions).toEqual(["serie-a"]);
     expect(result.highlights).toBe(true);
   });
 

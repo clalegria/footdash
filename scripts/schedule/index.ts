@@ -6,7 +6,7 @@
 import { appendFileSync, existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { parseSnapshot } from "../ingest/snapshotSchema.js";
-import { loadCompetitions, loadHighlightChannels, loadTeams } from "../lib/config.js";
+import { loadCompetitions, loadHighlightChannels } from "../lib/config.js";
 import { planRun, type RunPlan } from "./plan.js";
 
 const ROOT = join(import.meta.dirname, "..", "..");
@@ -22,11 +22,9 @@ function readPlan(): RunPlan {
     return { competitions: [], highlights: false, reasons: [] };
   }
 
-  const teams = loadTeams();
   const channels = loadHighlightChannels().channels;
   return planRun({
     matches: snapshot.matches,
-    priorityTeams: [...new Set([...teams.favourites, ...teams.follow])],
     highlightCompetitions: [...new Set(channels.flatMap((channel) => channel.competitions))],
     configuredCompetitions: loadCompetitions().competitions.map((c) => c.id),
     snapshotCompetitions: snapshot.competitions.map((c) => c.id),
