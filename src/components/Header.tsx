@@ -71,19 +71,25 @@ export function Header({ warning }: HeaderProps) {
   return (
     <header className="bar">
       <Link to="/" className="brand">
-        <svg
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="1.8"
-          aria-hidden="true"
-        >
-          <rect x="2.5" y="5" width="19" height="14" />
-          <path d="M12 5v14" />
-          <circle cx="12" cy="12" r="2.8" />
-          <path d="M2.5 9.5h2.5v5H2.5M21.5 9.5H19v5h2.5" />
-        </svg>
-        footdash
+        <span className="brand-tile">
+          <svg
+            className="brand-ball"
+            viewBox="1.9 1.9 20.2 20.2"
+            strokeWidth="1.6"
+            strokeLinejoin="round"
+            aria-hidden="true"
+          >
+            <circle className="brand-ball-body" cx="12" cy="12" r="9.2" />
+            <path
+              className="brand-ball-patches"
+              strokeWidth="0.4"
+              d="M15 13l-1.1-3.6h-3.8L9 13l3 2.2ZM15 19.3l-3-1-3 1 1.1 1.6h3.8ZM13.9 4.3l1.8 2.6 3 1v-2l-3-2.2ZM5.3 7.9l3-1 1.8-2.6-1.8-.6-3 2.2ZM19.9 11.4L18 14v3.1l1.9-.6L21 13ZM6 17.1V14l-1.9-2.6L3 13l1.1 3.5Z"
+            />
+          </svg>
+        </span>
+        <span>
+          <span className="brand-foot">foot</span>dash
+        </span>
       </Link>
       {warning === undefined ? null : (
         <span className="warning warning-icon" role="img" aria-label={warning} title={warning}>

@@ -275,31 +275,52 @@ button {
 }
 
 /* ── Header ── */
+/* No band: the bar is bare on the page, closed by one hairline below it. */
 .bar {
   display: flex;
   align-items: center;
   gap: 12px;
   flex-wrap: wrap;
   min-height: 36px;
-  padding: 4px 10px;
-  background: var(--color-card-header);
-  border: 1px solid var(--color-card-line);
-  border-radius: var(--radius);
+  padding: 0 0 6px 2px;
+  border-bottom: 1px solid var(--color-border);
   overflow: clip;
-  box-shadow: var(--card-shadow);
 }
+/* The brand is a condensed italic wordmark beside the ball on a tile in the theme colour. */
 .brand {
   display: flex;
   align-items: center;
   gap: 7px;
+  font-family: "Fira Sans Condensed", "Fira Sans", sans-serif;
+  font-style: italic;
   font-weight: 800;
-  letter-spacing: -0.02em;
-  font-size: 16px;
+  letter-spacing: 0;
+  font-size: 19px;
 }
-.brand svg {
-  width: 19px;
-  height: 19px;
-  color: var(--color-primary);
+/* "foot" light, "dash" bold: the two words of the name told apart by weight alone. */
+.brand-foot {
+  font-weight: 500;
+}
+.brand-tile {
+  flex: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  background: var(--color-primary);
+  display: grid;
+  place-items: center;
+}
+/* Its own ball colours (not the rail's .ball): white, outlined in a dark shade of the theme colour. */
+.brand-ball {
+  width: 17px;
+  height: 17px;
+  stroke: color-mix(in oklab, var(--color-primary) 40%, black);
+}
+.brand-ball-body {
+  fill: oklch(98.5% 0.003 250);
+}
+.brand-ball-patches {
+  fill: color-mix(in oklab, var(--color-primary) 40%, black);
 }
 .toggles {
   margin-left: auto;
@@ -1116,6 +1137,8 @@ button {
    (faint-*), as the table leader's bar. */
 .sc .row {
   padding: 0 4px 0 7px;
+  /* The small corner of the app's buttons, so a coloured line reads as one of its shapes. */
+  border-radius: var(--radius-sm);
 }
 .sc .row + .row {
   margin-top: 1px;
@@ -3288,7 +3311,16 @@ button {
     font-size: 15px;
   }
   .brand {
-    font-size: 21px;
+    font-size: 25px;
+  }
+  .brand-tile {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+  }
+  .brand-ball {
+    width: 22px;
+    height: 22px;
   }
   .zoom button {
     font-size: 14px;
