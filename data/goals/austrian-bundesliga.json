@@ -2331,6 +2331,30 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401881727": {
+      "kickoffUtc": "2026-12-12T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-360958",
+          "scorerName": "Srdjan Hrstic",
+          "teamId": "sc-rheindorf-altach",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-360958",
+          "scorerName": "Srdjan Hrstic",
+          "teamId": "sc-rheindorf-altach",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-299787",
+          "scorerName": "Ousmane Diawara",
+          "teamId": "sc-rheindorf-altach",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

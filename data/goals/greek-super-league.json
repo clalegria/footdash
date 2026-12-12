@@ -2016,6 +2016,30 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401896803": {
+      "kickoffUtc": "2026-12-12T15:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-3118700",
+          "scorerName": "Adam Žulevič",
+          "teamId": "iraklis",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-131983",
+          "scorerName": "Fabiano",
+          "teamId": "aris",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-232781",
+          "scorerName": "Tino Kadewere",
+          "teamId": "aris",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

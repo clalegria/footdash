@@ -3267,6 +3267,26 @@
           "ownGoal": true
         }
       ]
+    },
+    "espn-401876370": {
+      "kickoffUtc": "2026-12-12T16:15:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-288897",
+          "scorerName": "Vitinha",
+          "teamId": "paris-saint-germain",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-403419",
+          "scorerName": "Quentin Ndjantou",
+          "assistId": "espn-265869",
+          "assistName": "Ferran Torres",
+          "teamId": "paris-saint-germain",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

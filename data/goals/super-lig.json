@@ -3114,6 +3114,36 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401888227": {
+      "kickoffUtc": "2026-12-12T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-355113",
+          "scorerName": "Alexey Batrakov",
+          "teamId": "galatasaray",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-287678",
+          "scorerName": "Eren Elmali",
+          "teamId": "galatasaray",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-268478",
+          "scorerName": "Gabriel Sara",
+          "teamId": "galatasaray",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-402986",
+          "scorerName": "Renato Nhaga",
+          "teamId": "galatasaray",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

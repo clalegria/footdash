@@ -3009,6 +3009,28 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401885373": {
+      "kickoffUtc": "2026-12-12T15:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-361726",
+          "scorerName": "Tiago Brito",
+          "assistId": "espn-243734",
+          "assistName": "Jordan Holsgrove",
+          "teamId": "estoril",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-243734",
+          "scorerName": "Jordan Holsgrove",
+          "assistId": "espn-272488",
+          "assistName": "Yanis Begraoui",
+          "teamId": "estoril",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

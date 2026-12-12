@@ -4526,6 +4526,20 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401875516": {
+      "kickoffUtc": "2026-12-12T15:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-305670",
+          "scorerName": "Yoann Cathline",
+          "assistId": "espn-124891",
+          "assistName": "Nordin Amrabat",
+          "teamId": "fc-utrecht",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
