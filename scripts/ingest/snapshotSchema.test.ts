@@ -93,6 +93,14 @@ describe("parseSnapshot", () => {
     expect(parsed?.competitions[0]).toMatchObject({ flagMark: "2" });
   });
 
+  it("reads a competition's qualifier flag back", () => {
+    const [first, ...rest] = snapshot.competitions;
+    if (first === undefined) throw new Error("no competition");
+    const marked = { ...snapshot, competitions: [{ ...first, qualifier: true }, ...rest] };
+    const parsed = parseSnapshot(JSON.stringify(marked));
+    expect(parsed?.competitions[0]).toMatchObject({ qualifier: true });
+  });
+
   it("reads goals and goal detail back, and a snapshot without them", () => {
     const first = snapshot.matches[0];
     if (first === undefined) throw new Error("no match in the fixture snapshot");

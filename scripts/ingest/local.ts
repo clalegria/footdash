@@ -17,6 +17,7 @@ import {
   hostIdField,
   hostOf,
   namePtField,
+  qualifierField,
   roundThresholdsField,
   tiebreakField,
 } from "./build.js";
@@ -78,6 +79,7 @@ function withConfig(
     ...(config.flag !== undefined ? { flag: config.flag } : {}),
     ...flagMarkField(config),
     ...ageGroupField(config),
+    ...qualifierField(config),
     cutLines: config.cut_lines,
     ...tiebreakField(config),
     defaultView: defaultViewOf(config, host),

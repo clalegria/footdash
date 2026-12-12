@@ -71,6 +71,11 @@ export function ageGroupField(config: CompetitionConfig): { ageGroup?: boolean }
   return config.age_group === true ? { ageGroup: true } : {};
 }
 
+/** Config's `qualifier` as a field for Competition: `{ qualifier: true }` when set, or nothing. */
+export function qualifierField(config: CompetitionConfig): { qualifier?: boolean } {
+  return config.qualifier === true ? { qualifier: true } : {};
+}
+
 /** Config's `name_pt` as a field for Competition: `{ namePt }` when set, or nothing. */
 export function namePtField(config: CompetitionConfig): { namePt?: string } {
   return config.name_pt === undefined ? {} : { namePt: config.name_pt };
@@ -337,6 +342,7 @@ export function buildCompetitionData(
       ...(config.flag !== undefined ? { flag: config.flag } : {}),
       ...flagMarkField(config),
       ...ageGroupField(config),
+      ...qualifierField(config),
       cutLines: config.cut_lines,
       ...tiebreakField(config),
       defaultView: defaultViewOf(config, host),

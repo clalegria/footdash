@@ -1,16 +1,24 @@
 /**
  * National team names: ESPN gives English ones ("Spain"); in Portuguese they take the
- * country name the flags already use ("Espanha"). Clubs keep their own names.
+ * country name the flags already use ("Espanha"). A youth side's age is dropped in both
+ * languages (the competition says it); only the settings page keeps it. Clubs keep their own names.
  */
 import type { Team } from "../model.js";
 import { DICTIONARY, type Lang } from "./i18n.js";
 
-/** The team's name for the language: a national team's country name in Portuguese, else `team.name`. */
+/**
+ * The team's name for the language. A national team never carries its age ("France U21" is
+ * "France"): English is ESPN's name without the age, Portuguese the country name. Clubs keep `team.name`.
+ */
 export function teamNameFor(team: Team, lang: Lang): string {
-  if (lang === "en" || team.national !== true || team.country === undefined) {
+  if (team.national !== true) {
     return team.name;
   }
-  return DICTIONARY[lang].countryName[team.country] ?? team.name;
+  const base = team.name.replace(/\s*\bU-?\d{2}$/, "");
+  if (lang === "en" || team.country === undefined) {
+    return base;
+  }
+  return DICTIONARY[lang].countryName[team.country] ?? base;
 }
 
 /**
@@ -26,7 +34,7 @@ export function localiseTeams(teams: Team[], lang: Lang): Team[] {
 
 /**
  * The teams named for the settings page, where a youth side sits beside the senior one: a
- * national youth team keeps its age ("Portugal Sub-21" in PT; EN keeps ESPN's "Portugal U21").
+ * national youth team keeps its age, read from ESPN's name ("Portugal Sub-21" in PT, "Portugal U21" in EN).
  * Everywhere else the competition already says the age, so the plain country name is enough.
  */
 export function settingsTeams(teams: Team[], lang: Lang): Team[] {

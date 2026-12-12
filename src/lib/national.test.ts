@@ -108,6 +108,29 @@ describe("nationalStatus", () => {
     });
   });
 
+  it("finds the winner of the Olympics' gold-medal match", () => {
+    const gold = match("g", { score: { home: 1, away: 0 } });
+    expect(nationalStatus(euro, [phase("gold-medal-match", [gold])], [], now)).toEqual({
+      kind: "winner",
+      teamIds: ["spain"],
+      year: "2024",
+    });
+  });
+
+  it("gives a qualifier's season even with a finished final, but still its next match", () => {
+    const qualifier: Competition = { ...euro, qualifier: true };
+    const final = match("f", { score: { home: 2, away: 1 } });
+    expect(nationalStatus(qualifier, [phase("final", [final])], [], now)).toEqual({
+      kind: "season",
+      year: "2024",
+    });
+    const upcoming = match("n", { status: "SCHEDULED", kickoffUtc: "2027-03-20T19:00:00Z" });
+    expect(nationalStatus(qualifier, [phase("final", [final, upcoming])], [], now)).toEqual({
+      kind: "next",
+      kickoffUtc: "2027-03-20T19:00:00Z",
+    });
+  });
+
   it("falls back to the season without a decided final", () => {
     const semi = match("s", { score: { home: 2, away: 1 } });
     expect(nationalStatus(euro, [phase("semi-final", [semi])], [], now)).toEqual({

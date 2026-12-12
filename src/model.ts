@@ -39,6 +39,8 @@ export type Competition = {
   flagMark?: string;
   /** An age-group national competition (U21, Olympics...); from config, absent = senior. */
   ageGroup?: boolean;
+  /** A competition that only qualifies for another (WC or Euro qualifiers): the national view never names a winner; from config, absent = no. */
+  qualifier?: boolean;
   /** A hairline is drawn under each of these table positions; from config (# verify). */
   cutLines: number[];
   /** Which tables view shows it by default: main clubs, secondary clubs or national teams; from config. The owner can move a club competition between main and secondary. */

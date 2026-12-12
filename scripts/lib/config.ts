@@ -29,6 +29,8 @@ const competitionObjectSchema = z.object({
   flag_mark: z.string().min(1).max(2).optional(),
   /** An age-group national competition (U21, Olympics...): the national view groups these after the senior ones. */
   age_group: z.boolean().optional(),
+  /** A competition that only qualifies for another (WC or Euro qualifiers): the national view never names a winner. */
+  qualifier: z.boolean().optional(),
   tier: tierSchema,
   type: z.enum(["league", "cup", "tournament"]),
   /** The tables view it starts in; omitted = main for Tier A, secondary for B, national for N. */

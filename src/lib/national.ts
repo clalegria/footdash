@@ -36,7 +36,8 @@ function matchWinnerId(match: Match): string | undefined {
 /**
  * What to say about a national competition that is not under way. The earliest scheduled
  * match after `now` (in its phases or the snapshot's matches) wins; then the winner of its
- * final, once played; else the season.
+ * final (the Olympics' gold-medal match too), once played, except for a qualifier, which has
+ * none; else the season.
  */
 export function nationalStatus(
   competition: Competition,
@@ -62,8 +63,13 @@ export function nationalStatus(
   }
 
   const year = seasonYear(competition.season);
+  // A qualifier only decides who goes through, so it never names a winner.
+  if (competition.qualifier === true) {
+    return { kind: "season", year };
+  }
+  // ESPN calls the Olympic final's round "gold-medal-match".
   const finals = own
-    .filter((p) => p.round === "final")
+    .filter((p) => p.round === "final" || p.round === "gold-medal-match")
     .flatMap((p) => p.matches)
     .filter((m) => m.status === "FINISHED")
     .sort((a, b) => a.kickoffUtc.localeCompare(b.kickoffUtc));

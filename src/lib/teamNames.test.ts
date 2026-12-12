@@ -31,6 +31,21 @@ describe("teamNameFor", () => {
   it("never renames a club, even with a country", () => {
     expect(teamNameFor(team("fc-porto", "FC Porto", { country: "pt" }), "pt")).toBe("FC Porto");
   });
+
+  it("drops a national youth team's age in EN, and falls back to the name without it in PT", () => {
+    const franceU21 = team("france-u21", "France U21", { national: true, country: "fr" });
+    expect(teamNameFor(franceU21, "en")).toBe("France");
+    expect(teamNameFor(franceU21, "pt")).toBe("França");
+    const unknown = team("atlantis-u20", "Atlantis U-20", { national: true, country: "zz" });
+    expect(teamNameFor(unknown, "pt")).toBe("Atlantis");
+    expect(teamNameFor(unknown, "en")).toBe("Atlantis");
+  });
+
+  it("keeps a club's U20 in its name", () => {
+    const castanhal = team("castanhal-u20", "Castanhal U20");
+    expect(teamNameFor(castanhal, "en")).toBe("Castanhal U20");
+    expect(teamNameFor(castanhal, "pt")).toBe("Castanhal U20");
+  });
 });
 
 describe("localiseTeams", () => {
@@ -62,6 +77,19 @@ describe("settingsTeams", () => {
     const [senior, same] = settingsTeams([spain, club], "pt");
     expect(senior).toMatchObject({ name: "Espanha" });
     expect(same).toBe(club);
-    expect(settingsTeams([portugalU21], "en")[0]).toBe(portugalU21);
+    expect(settingsTeams([spain], "en")[0]).toBe(spain);
+  });
+
+  it("keeps a youth side's age in EN too", () => {
+    const franceU21 = team("france-u21", "France U21", {
+      shortName: "France",
+      national: true,
+      country: "fr",
+    });
+    expect(settingsTeams([franceU21], "en")[0]).toMatchObject({
+      name: "France U21",
+      shortName: "France U21",
+    });
+    expect(settingsTeams([franceU21], "pt")[0]).toMatchObject({ name: "França Sub-21" });
   });
 });

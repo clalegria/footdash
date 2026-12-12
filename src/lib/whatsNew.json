@@ -13,6 +13,10 @@
       {
         "en": "Fixed long stoppage-time minutes overlapping the scorer's name.",
         "pt": "Corrigidos os minutos longos de descontos que se sobrepunham ao nome do marcador."
+      },
+      {
+        "en": "Minor fixes to the national teams view: stopped the World Cup qualifiers showing a \"winner\", made the Olympics show its winner, fixed some teams being named \"U21\" or \"U23\" when it is already clear the competition is for that age group, and fixed the goals and assists looking weird in the Under-21 Euro, where there are no goals or assists yet.",
+        "pt": "Pequenas correções na vista das seleções: as qualificações para o Mundial deixaram de mostrar um \"vencedor\", os Jogos Olímpicos passaram a mostrar o vencedor, algumas seleções deixaram de aparecer como \"Sub-21\" ou \"Sub-23\" quando já é claro que a competição é desse escalão, e corrigidos os golos e assistências com aspeto estranho no Euro Sub-21, onde ainda não há golos nem assistências."
       }
     ]
   },

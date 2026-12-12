@@ -1064,8 +1064,11 @@ button {
   box-shadow: inset 4px 0 0 color-mix(in srgb, var(--c) 60%, var(--color-foreground));
 }
 
+/* Always the full three-row height, so a competition with no (or few) scorers yet keeps its
+   headings right under the table instead of a gap above them. */
 .sc {
   margin-top: auto;
+  min-height: var(--sc-box-h);
   display: grid;
   grid-template-columns: 1fr 1fr;
   border-top: 1px solid var(--color-border);

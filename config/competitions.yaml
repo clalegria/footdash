@@ -56,6 +56,8 @@ movement_days: 3
 #              default), head-to-head (results between them) or wins
 #   age_group: true on a youth or Olympic competition (Tier N): the national
 #              view shows it after the senior ones
+#   qualifier: true on a competition that only qualifies for another (WC or
+#              Euro qualifiers): the national view never names a winner
 # The dashboard shows Tier A left to right in the order listed here, and the
 # national view Tier N in this order (senior, then age group).
 competitions:
@@ -439,6 +441,7 @@ competitions:
     code: WCQ
     flag: eu
     tier: N
+    qualifier: true
     type: tournament
     providers: { apiFootball: null, espn: fifa.worldq.uefa }
     apiFootballSearch: { name: "World Cup - Qualification Europe", country: World } # verify
@@ -448,6 +451,7 @@ competitions:
     code: WQSA
     flag: conmebol
     tier: N
+    qualifier: true
     type: tournament
     calendar: secondary
     providers: { espn: fifa.worldq.conmebol }
@@ -457,6 +461,7 @@ competitions:
     code: WQAF
     flag: caf
     tier: N
+    qualifier: true
     type: tournament
     calendar: secondary
     providers: { espn: fifa.worldq.caf }
@@ -466,6 +471,7 @@ competitions:
     code: WQAS
     flag: afc
     tier: N
+    qualifier: true
     type: tournament
     calendar: secondary
     providers: { espn: fifa.worldq.afc }
@@ -475,6 +481,7 @@ competitions:
     code: WQNA
     flag: concacaf
     tier: N
+    qualifier: true
     type: tournament
     calendar: secondary
     providers: { espn: fifa.worldq.concacaf }
@@ -484,6 +491,7 @@ competitions:
     code: WQOC
     flag: ofc
     tier: N
+    qualifier: true
     type: tournament
     calendar: secondary
     providers: { espn: fifa.worldq.ofc }
@@ -493,6 +501,7 @@ competitions:
     code: WQPO
     flag: world
     tier: N
+    qualifier: true
     type: tournament
     calendar: secondary
     rounds: { secondary_from: semi-final, main_from: final } # verify
@@ -511,6 +520,7 @@ competitions:
     code: ECQ
     flag: eu
     tier: N
+    qualifier: true
     type: tournament
     providers: { apiFootball: null, espn: uefa.euroq } # espn slug: verify
     apiFootballSearch: { name: "Euro Championship - Qualification", country: World } # verify
