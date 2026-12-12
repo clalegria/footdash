@@ -2930,6 +2930,36 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401878922": {
+      "kickoffUtc": "2026-12-12T17:15:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-3108863",
+          "scorerName": "Léandro Rousseau",
+          "teamId": "raal-la-louviere",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-332396",
+          "scorerName": "Yllan Okou",
+          "teamId": "raal-la-louviere",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-333257",
+          "scorerName": "Ibrahim Salah",
+          "teamId": "antwerp",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-138048",
+          "scorerName": "Michael Frey",
+          "teamId": "antwerp",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
