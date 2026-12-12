@@ -163,7 +163,7 @@ then `eventsseason.php?id=&s=` the season's matches.
 | German Football | The DFB's English channel, **clean**: `Catchy line! | Bayer 04 Leverkusen vs RB Leipzig | Highlights | DFB-Pokal`, every Pokal match, ~4 h after full time, plays in PT (checked 2026-12-03). Also Germany national-team highlights. |
 | FC Bayern München | Club channel, fallback for DFB-Pokal: `… FC Bayern vs. Hertha BSC 6-1 \| DFB-Pokal Highlights`. Bayern's matches only. |
 | CONMEBOL Libertadores | **Clean**, PT-BR: `PALMEIRAS X ESTUDIANTES | MELHORES MOMENTOS | CONMEBOL LIBERTADORES 2026`, 1–3 h after full time (checked 2026-11-29, 100 uploads back to August). Same-pattern noise is filtered out: `GOL`/`GOLS` and `DISPUTA DE PÊNALTIS` clips naming both teams, and the women's `LIBERTADORES FEMININA`/`FEMENINA` with the same club names. Also round-up magazines, full old matches, and features. No region restriction listed; check playback in PT. |
-| FIFA | **Clean** for the U17 World Cup: `France v Italy | Semi-Final | HIGHLIGHTS | FIFA U-17 World Cup 2026`, ~3 h after full time (checked 2026-12-12). Busy: senior World Cup highlights with catchy titles, 60-second cuts, draws. |
+| FIFA | **Clean** for the U17 World Cup: `France v Italy \| Semi-Final \| HIGHLIGHTS \| FIFA U-17 World Cup 2026`, ~3 h after full time (checked 2026-12-12). Busy: senior World Cup highlights with catchy titles, 60-second cuts, draws. |
 | Liga Portugal official | Magazines only; dropped from config. |
 
 - **A feed holds only the latest 15 uploads**, which on a matchday can span ~7 h (DAZN
