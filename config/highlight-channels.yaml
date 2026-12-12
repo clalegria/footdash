@@ -86,3 +86,9 @@ channels:
     handle: libertadoresbr # verify: channel_id is from the Data API; plays in PT?
     channel_id: UCyuLjFPzlkMSYJpIpY8M6qA
     competitions: [libertadores]
+  # FIFA's own channel: "France v Italy | Semi-Final | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+  # ~3 h after full time. Busy (senior World Cup, other tournaments), so RSS's 15 reach ~2 days.
+  - name: FIFA
+    handle: FIFA # verify: channel_id is from the video page
+    channel_id: UCpcTrCXblq78GZrTUTLWeBw
+    competitions: [u17-world-cup]
