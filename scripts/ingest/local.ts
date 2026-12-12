@@ -40,6 +40,10 @@ export type ConfigOptions = {
   countries: Record<string, string>;
   /** teams.yaml `colours`: canonical slug → "#rrggbb"; wins over ESPN's colour. */
   colours: Record<string, string>;
+  /** teams.yaml `name_fixes`: canonical slug → fixed short and/or full name. */
+  nameFixes: Record<string, { short?: string | undefined; name?: string | undefined }>;
+  /** teams.yaml `names_pt`: canonical slug → Portuguese name. */
+  namesPt: Record<string, string>;
   /** The highlight store and its config; null (no readable store) leaves each match's highlight as it is. */
   highlights: HighlightsInput | null;
   /** `--local`: list the configured competitions the snapshot does not have. */
@@ -147,6 +151,45 @@ export function applyColourOverrides(teams: Team[], overrides: Record<string, st
     const override = overrides[team.id];
     return override === undefined ? team : { ...team, colour: override };
   });
+}
+
+/** Each team with its short and/or full name fixed where the map lists it; the rest are untouched. */
+export function applyNameFixes(
+  teams: Team[],
+  fixes: Record<string, { short?: string | undefined; name?: string | undefined }>,
+): Team[] {
+  return teams.map((team) => {
+    const fix = fixes[team.id];
+    if (fix === undefined) return team;
+    return {
+      ...team,
+      name: fix.name ?? team.name,
+      shortName: fix.short ?? team.shortName,
+    };
+  });
+}
+
+/**
+ * Each team with its Portuguese name from config. A stored `namePt` is dropped first, so a
+ * line removed from config is gone on the next `--local` run.
+ */
+export function applyNamesPt(teams: Team[], namesPt: Record<string, string>): Team[] {
+  return teams.map((team) => {
+    const { namePt: _stale, ...rest } = team;
+    const namePt = namesPt[team.id];
+    return namePt === undefined ? rest : { ...rest, namePt };
+  });
+}
+
+/** A match with its sides' full names taken from the teams (fixed names), looked up by id. */
+function withTeamNames(match: Match, teams: Team[]): Match {
+  const home = teams.find((team) => team.id === match.home.id);
+  const away = teams.find((team) => team.id === match.away.id);
+  return {
+    ...match,
+    home: home === undefined ? match.home : { ...match.home, name: home.name },
+    away: away === undefined ? match.away : { ...match.away, name: away.name },
+  };
 }
 
 /** Ids of the teams in a Tier N competition's standings, phases or matches. */
@@ -290,6 +333,14 @@ export function applyConfig(snapshot: Snapshot, options: ConfigOptions): ConfigR
     highlightReport = applied.report;
   }
 
+  // Fixed names go on last: highlights match on the names ESPN gave (folded, so accents agree).
+  teams = applyNamesPt(applyNameFixes(teams, options.nameFixes), options.namesPt);
+  finalMatches = finalMatches.map((match) => withTeamNames(match, teams));
+  const namedPhases = phases.map((phase) => ({
+    ...phase,
+    matches: phase.matches.map((match) => withTeamNames(match, teams)),
+  }));
+
   return {
     snapshot: {
       ...snapshot,
@@ -297,7 +348,7 @@ export function applyConfig(snapshot: Snapshot, options: ConfigOptions): ConfigR
       teams,
       standings,
       matches: finalMatches,
-      phases,
+      phases: namedPhases,
       leaders,
       results,
       sources,

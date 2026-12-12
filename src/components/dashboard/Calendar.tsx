@@ -149,6 +149,8 @@ export function MatchLine({
   const awayTeam = lookups.teams.get(match.away.id);
   const homeShort = homeTeam?.shortName ?? match.home.name;
   const awayShort = awayTeam?.shortName ?? match.away.name;
+  const homeName = homeTeam?.name ?? match.home.name;
+  const awayName = awayTeam?.name ?? match.away.name;
 
   const isOff = match.status === "POSTPONED" || match.status === "CANCELLED";
   // The minute of a live match that has live data; "agora" when only the clock says it is live.
@@ -199,8 +201,8 @@ export function MatchLine({
 
   const title = [
     score === undefined
-      ? `${match.home.name} – ${match.away.name}`
-      : `${match.home.name} ${score} ${match.away.name}${scoreNote === "" ? "" : ` (${scoreNote})`}`,
+      ? `${homeName} – ${awayName}`
+      : `${homeName} ${score} ${awayName}${scoreNote === "" ? "" : ` (${scoreNote})`}`,
     competition === undefined ? undefined : competitionName(competition, lang),
     match.round === undefined ? undefined : (t.phaseName[match.round] ?? match.round),
     match.status === "SCHEDULED" || match.status === "FINISHED"
@@ -295,7 +297,7 @@ export function MatchLine({
             target="_blank"
             rel="noopener noreferrer"
             title={`${t.watchHighlights}: ${highlight.title} · ${highlight.channel}`}
-            aria-label={`${t.watchHighlights}: ${match.home.name} – ${match.away.name}`}
+            aria-label={`${t.watchHighlights}: ${homeName} – ${awayName}`}
             onClick={(event) => event.stopPropagation()}
             onKeyDown={(event) => event.stopPropagation()}
           >

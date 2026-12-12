@@ -280,6 +280,18 @@ describe("config files", () => {
     expect(countries["viking-fk"]).toBe("no");
   });
 
+  it("teams.yaml name_fixes give a short or a name, and names_pt are plain strings", () => {
+    const { name_fixes: fixes, names_pt: namesPt } = loadTeams();
+    for (const [slug, fix] of Object.entries(fixes)) {
+      expect(fix.short !== undefined || fix.name !== undefined, slug).toBe(true);
+    }
+    for (const [slug, name] of Object.entries(namesPt)) {
+      expect(name.length, slug).toBeGreaterThan(0);
+    }
+    expect(fixes.leixoes?.short).toBe("Leixões");
+    expect(namesPt.napoli).toBe("Nápoles");
+  });
+
   it("the TV files are valid and name only known competitions and teams", () => {
     const competitions = new Set(loadCompetitions().competitions.map((c) => c.id));
     const teams = new Set(Object.keys(loadTeams().teams));

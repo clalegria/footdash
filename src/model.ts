@@ -115,6 +115,8 @@ export type Team = {
   id: string;
   name: string;
   shortName: string;
+  /** The Portuguese name, from teams.yaml `names_pt`; absent = `name` in PT too. */
+  namePt?: string;
   /** Three-ish letters, e.g. "FCP", as the provider gives it. */
   abbreviation: string;
   /**

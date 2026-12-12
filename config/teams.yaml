@@ -294,6 +294,92 @@ countries:
 # Clubs not listed use the colour ESPN gives.
 colours: {}
 
+# Names ESPN gets wrong, fixed in both languages (canonical slug: { short, name }).
+# short: the name in tables and the calendar; name: the full name. Give either or both.
+name_fixes:
+  # Portuguese clubs: accents ESPN drops, and short names nobody uses
+  fc-famalicao: { short: Famalicão, name: FC Famalicão }
+  vitoria-de-guimaraes: { short: V. Guimarães, name: Vitória de Guimarães }
+  vitoria-setubal: { short: V. Setúbal, name: Vitória de Setúbal }
+  cs-maritimo: { short: Marítimo, name: Marítimo }
+  maritimo: { short: Marítimo, name: Marítimo }
+  leixoes: { short: Leixões, name: Leixões }
+  uniao-leiria: { short: U. Leiria, name: União de Leiria }
+  ac-fundao: { short: Fundão, name: AC Fundão }
+  fatima: { short: Fátima, name: Fátima }
+  leca: { short: Leça, name: Leça }
+  lusitania: { short: Lusitânia, name: Lusitânia }
+  cd-de-pacos-de-brandao: { short: Brandão, name: CD de Paços de Brandão }
+  ad-macao: { short: Mação, name: AD Mação }
+  santo-antonio: { short: Santo António, name: Santo António }
+  sao-roque: { short: São Roque, name: São Roque }
+  beira-mar: { short: Beira-Mar, name: Beira-Mar }
+  pacos-de-ferreira: { short: P. Ferreira }
+  os-belenenses: { short: Belenenses }
+  sc-farense: { short: Farense }
+  gd-chaves: { short: Chaves }
+  fc-penafiel: { short: Penafiel }
+  # Turkish and Nordic letters ESPN drops
+  fenerbahce: { short: Fenerbahçe, name: Fenerbahçe }
+  besiktas: { short: Beşiktaş, name: Beşiktaş }
+  goztepe: { short: Göztepe, name: Göztepe }
+  caykur-rizespor: { short: Çaykur Rizespor, name: Çaykur Rizespor }
+  eyupspor: { short: Eyüpspor, name: Eyüpspor }
+  kasimpasa: { short: Kasımpaşa, name: Kasımpaşa }
+  genclerbirligi: { short: Gençlerbirliği, name: Gençlerbirliği }
+  istanbul-basaksehir: { short: Başakşehir, name: İstanbul Başakşehir }
+  bodo-glimt: { short: Bodø/Glimt, name: Bodø/Glimt }
+  lillestrom: { short: Lillestrøm, name: Lillestrøm }
+  tromso: { short: Tromsø, name: Tromsø }
+  vikingur-reykjavik: { short: Víkingur, name: Víkingur Reykjavík }
+  ki-klaksvik: { short: KÍ Klaksvík, name: KÍ Klaksvík }
+  nsi-runavik: { short: NSÍ Runavík, name: NSÍ Runavík }
+  hb-torshavn: { short: HB Tórshavn, name: HB Tórshavn }
+
+# Portuguese names (canonical slug: name), shown as both the short and the full name in PT.
+names_pt:
+  internazionale: Inter
+  napoli: Nápoles
+  genoa: Génova
+  bologna: Bolonha
+  venezia: Veneza
+  as-roma: Roma
+  marseille: Marselha
+  as-monaco: Mónaco
+  strasbourg: Estrasburgo
+  sevilla: Sevilha
+  valencia: Valência
+  mallorca: Maiorca
+  real-zaragoza: Saragoça
+  celta-vigo: Celta
+  fc-cologne: Colónia
+  hamburg-sv: Hamburgo
+  1-fc-nurnberg: Nuremberga
+  tsv-1860-munich: 1860 Munique
+  sc-freiburg: Friburgo
+  fc-augsburg: Augsburgo
+  vfb-stuttgart: Estugarda
+  1-fc-union-berlin: Union Berlim
+  rb-salzburg: RB Salzburgo
+  rapid-vienna: Rapid Viena
+  austria-vienna: Áustria Viena
+  antwerp: Antuérpia
+  standard-liege: Standard Liège
+  aek-athens: AEK Atenas
+  ofi-crete: OFI Creta
+  slavia-prague: Slavia Praga
+  f-c-k-benhavn: Copenhaga
+  ifk-goteborg: Gotemburgo
+  dynamo-kyiv: Dínamo Kiev
+  dinamo-zagreb: Dínamo Zagreb
+  dinamo-tbilisi: Dínamo Tbilisi
+  dinamo-minsk: Dínamo Minsk
+  cska-sofia: CSKA Sófia
+  levski-sofia: Levski Sófia
+  red-star-belgrade: Estrela Vermelha
+  tottenham-hotspur: Tottenham
+  middlesbrough: Middlesbrough
+
 # Canonical slug → provider ids, aliases (names the providers and highlight
 # titles use) and outbound link ids. Teams not listed get a slug generated from
 # their normalized name; unresolved names are logged to docs/unmatched-teams.md.

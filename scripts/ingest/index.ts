@@ -575,6 +575,8 @@ async function main(): Promise<void> {
     tv,
     countries: teamsFile.countries,
     colours: teamsFile.colours,
+    nameFixes: teamsFile.name_fixes,
+    namesPt: teamsFile.names_pt,
     highlights:
       store === null
         ? null

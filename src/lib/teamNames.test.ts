@@ -41,6 +41,13 @@ describe("teamNameFor", () => {
     expect(teamNameFor(unknown, "en")).toBe("Atlantis");
   });
 
+  it("gives a club its Portuguese name in PT only, and a club without one keeps its name", () => {
+    const napoli = team("napoli", "Napoli", { namePt: "Nápoles" });
+    expect(teamNameFor(napoli, "pt")).toBe("Nápoles");
+    expect(teamNameFor(napoli, "en")).toBe("Napoli");
+    expect(teamNameFor(team("roma", "Roma"), "pt")).toBe("Roma");
+  });
+
   it("keeps a club's U20 in its name", () => {
     const castanhal = team("castanhal-u20", "Castanhal U20");
     expect(teamNameFor(castanhal, "en")).toBe("Castanhal U20");
@@ -55,6 +62,32 @@ describe("localiseTeams", () => {
     expect(renamed).toMatchObject({ name: "Espanha", shortName: "Espanha" });
     expect(same).toBe(club);
     expect(localiseTeams([spain], "en")[0]).toBe(spain);
+  });
+});
+
+describe("localiseTeams clubs", () => {
+  it("renames a club with a Portuguese name in PT (name and shortName), not in EN", () => {
+    const napoli = team("napoli", "Napoli", { shortName: "Napoli", namePt: "Nápoles" });
+    expect(localiseTeams([napoli], "pt")[0]).toMatchObject({
+      name: "Nápoles",
+      shortName: "Nápoles",
+    });
+    expect(localiseTeams([napoli], "en")[0]).toBe(napoli);
+    expect(settingsTeams([napoli], "pt")[0]).toMatchObject({ name: "Nápoles" });
+  });
+
+  it("replaces the short name in PT when the Portuguese name equals the full name", () => {
+    const boro = team("middlesbrough", "Middlesbrough", {
+      shortName: "Boro",
+      namePt: "Middlesbrough",
+    });
+    expect(localiseTeams([boro], "pt")[0]).toMatchObject({ shortName: "Middlesbrough" });
+  });
+
+  it("leaves a club without a Portuguese name untouched, short name included", () => {
+    const city = team("manchester-city", "Manchester City", { shortName: "Man City" });
+    expect(localiseTeams([city], "pt")[0]).toBe(city);
+    expect(localiseTeams([city], "en")[0]).toBe(city);
   });
 });
 

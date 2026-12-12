@@ -5,6 +5,8 @@ import { buildCompetitionData } from "./build.js";
 import {
   applyColourOverrides,
   applyConfig,
+  applyNameFixes,
+  applyNamesPt,
   type ConfigOptions,
   markNationalTeams,
   resolveCountries,
@@ -69,6 +71,8 @@ function options(extra: Partial<ConfigOptions> = {}): ConfigOptions {
     tv: noTv,
     countries: {},
     colours: {},
+    nameFixes: {},
+    namesPt: {},
     highlights: null,
     reportMissing: true,
     ...extra,
@@ -496,6 +500,73 @@ describe("resolveCountries", () => {
     };
     const result = applyConfig(snapshot, options());
     expect(result.teamsWithoutCountry).toEqual(["minnow"]);
+  });
+});
+
+describe("applyNameFixes", () => {
+  it("fixes the short name, the full name or both, and leaves the others alone", () => {
+    const teams = [teamOf("a"), teamOf("b"), teamOf("c"), teamOf("d")];
+    const result = applyNameFixes(teams, {
+      a: { short: "A short" },
+      b: { name: "B full" },
+      c: { short: "C short", name: "C full" },
+      unknown: { short: "Nobody" },
+    });
+    expect(result.map((t) => [t.name, t.shortName])).toEqual([
+      ["a", "A short"],
+      ["B full", "b"],
+      ["C full", "C short"],
+      ["d", "d"],
+    ]);
+    expect(result).toHaveLength(teams.length);
+  });
+});
+
+describe("applyNamesPt", () => {
+  it("sets the Portuguese name, and drops a stale one no longer in config", () => {
+    const teams = [teamOf("a"), { ...teamOf("b"), namePt: "Old" }, teamOf("c")];
+    const result = applyNamesPt(teams, { a: "Á", unknown: "Ninguém" });
+    expect(result[0]?.namePt).toBe("Á");
+    expect(result[1]).not.toHaveProperty("namePt");
+    expect(result[2]).not.toHaveProperty("namePt");
+  });
+});
+
+describe("applyConfig names", () => {
+  it("puts a fixed full name on the teams' refs in matches and phase matches", () => {
+    const side = (id: string) => ({ id, name: id });
+    const match: Match = {
+      id: "m1",
+      competitionId: "liga-portugal",
+      kickoffUtc: "2026-11-01T15:00:00Z",
+      status: "FINISHED",
+      home: side("a"),
+      away: side("b"),
+      importance: 0,
+      source: "espn",
+    };
+    const phase: Phase = {
+      competitionId: "champions-league",
+      order: 1,
+      name: "Qualifying First Round",
+      kind: "ties",
+      round: "qualifying-first-round",
+      matches: [{ ...match, id: "m2", competitionId: "champions-league" }],
+    };
+    const snapshot: Snapshot = {
+      ...snapshotOf(),
+      teams: [teamOf("a"), teamOf("b")],
+      matches: [match],
+      phases: [phase],
+    };
+    const result = applyConfig(
+      snapshot,
+      options({ nameFixes: { a: { short: "A short", name: "A full" } }, namesPt: { b: "Bê" } }),
+    );
+    expect(result.snapshot.matches[0]?.home.name).toBe("A full");
+    expect(result.snapshot.matches[0]?.away.name).toBe("b");
+    expect(result.snapshot.phases[0]?.matches[0]?.home.name).toBe("A full");
+    expect(result.snapshot.teams.find((t) => t.id === "b")?.namePt).toBe("Bê");
   });
 });
 

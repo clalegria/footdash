@@ -173,6 +173,19 @@ const teamsFileSchema = z.object({
         .transform((value) => value.toLowerCase()),
     )
     .default({}),
+  /** Canonical slug → fixed short and/or full name, replacing ESPN's in both languages. */
+  name_fixes: z
+    .record(
+      z.string(),
+      z
+        .object({ short: z.string().optional(), name: z.string().optional() })
+        .refine((fix) => fix.short !== undefined || fix.name !== undefined, {
+          message: "give short, name or both",
+        }),
+    )
+    .default({}),
+  /** Canonical slug → the club's Portuguese name, used as name and shortName in PT. */
+  names_pt: z.record(z.string(), z.string()).default({}),
   /** Canonical slug → what we know about the team. */
   teams: z.record(
     z.string(),

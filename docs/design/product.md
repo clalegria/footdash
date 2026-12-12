@@ -41,7 +41,7 @@ Mobile-first. Top right: the language toggle and the settings gear, remembered p
 - DECIDED (2026-12-11): **theme** is a setting on /settings' Display tab, not in the header; five themes (light, dark, dim, blue, sand), light by default.
 - DECIDED: **language**, Portuguese (default) or English; dates follow it (`Sáb 21 Nov` /
   `Sat 21 Nov`). Team and competition names are the provider's (English), except national teams
-  (`Polónia` / `Poland`); Portuguese club names are on the roadmap.
+  (`Polónia` / `Poland`); Portuguese club names come from `names_pt` in `teams.yaml`, ESPN's wrong ones from `name_fixes`.
 - **Home**: the one-screen dashboard, desktop and phone: `dashboard.md`. Competition detail
   lives in its card's popup; there are no separate competition, calendar or tournament pages.
 - **Footer**: the credit line; stale or overdue data shows its warning here, with an amber warning icon in the header (its tooltip the same text), so the header never wraps.

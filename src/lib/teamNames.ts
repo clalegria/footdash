@@ -1,18 +1,20 @@
 /**
  * National team names: ESPN gives English ones ("Spain"); in Portuguese they take the
  * country name the flags already use ("Espanha"). A youth side's age is dropped in both
- * languages (the competition says it); only the settings page keeps it. Clubs keep their own names.
+ * languages (the competition says it); only the settings page keeps it. A club has the name
+ * ESPN gave (as fixed in config), and in Portuguese its `namePt` when config has one.
  */
 import type { Team } from "../model.js";
 import { DICTIONARY, type Lang } from "./i18n.js";
 
 /**
  * The team's name for the language. A national team never carries its age ("France U21" is
- * "France"): English is ESPN's name without the age, Portuguese the country name. Clubs keep `team.name`.
+ * "France"): English is ESPN's name without the age, Portuguese the country name. A club is
+ * `team.name`, or its `namePt` in Portuguese.
  */
 export function teamNameFor(team: Team, lang: Lang): string {
   if (team.national !== true) {
-    return team.name;
+    return lang === "pt" && team.namePt !== undefined ? team.namePt : team.name;
   }
   const base = team.name.replace(/\s*\bU-?\d{2}$/, "");
   if (lang === "en" || team.country === undefined) {
@@ -22,13 +24,17 @@ export function teamNameFor(team: Team, lang: Lang): string {
 }
 
 /**
- * The teams with national ones renamed for the language (name and shortName both), so every
- * table, calendar line and popup built from them shows the same name. Others are untouched.
+ * The teams with national ones, and clubs with a Portuguese name, renamed for the language
+ * (name and shortName both), so every table, calendar line and popup built from them shows
+ * the same name. Others are untouched.
  */
 export function localiseTeams(teams: Team[], lang: Lang): Team[] {
   return teams.map((team) => {
     const name = teamNameFor(team, lang);
-    return name === team.name ? team : { ...team, name, shortName: name };
+    // A club with a PT name is renamed even when it equals the full name (Boro → Middlesbrough).
+    const renamed =
+      team.national === true ? name !== team.name : lang === "pt" && team.namePt !== undefined;
+    return renamed ? { ...team, name, shortName: name } : team;
   });
 }
 
@@ -42,6 +48,9 @@ export function settingsTeams(teams: Team[], lang: Lang): Team[] {
     const country = teamNameFor(team, lang);
     if (country === team.name) {
       return team;
+    }
+    if (team.national !== true) {
+      return { ...team, name: country, shortName: country };
     }
     const age = /\bU-?(\d{2})$/.exec(team.name);
     const ageNumber = age?.[1];
