@@ -3078,6 +3078,18 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401888221": {
+      "kickoffUtc": "2026-12-12T10:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-191946",
+          "scorerName": "Haris Hajradinovic",
+          "teamId": "kasimpasa",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
