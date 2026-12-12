@@ -4318,6 +4318,54 @@
       "kickoffUtc": "2026-12-11T20:00:00Z",
       "detail": "full",
       "goals": []
+    },
+    "espn-401882771": {
+      "kickoffUtc": "2026-12-12T13:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-342136",
+          "scorerName": "Petar Ratkov",
+          "assistId": "espn-276841",
+          "assistName": "Adrián de la Fuente",
+          "teamId": "levante",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-342136",
+          "scorerName": "Petar Ratkov",
+          "teamId": "levante",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-342136",
+          "scorerName": "Petar Ratkov",
+          "assistId": "espn-409383",
+          "assistName": "Nacho Pérez",
+          "teamId": "levante",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-181757",
+          "scorerName": "Toni Martínez",
+          "assistId": "espn-374621",
+          "assistName": "Ángel Pérez",
+          "teamId": "alaves",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-181757",
+          "scorerName": "Toni Martínez",
+          "teamId": "alaves",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-181757",
+          "scorerName": "Toni Martínez",
+          "teamId": "alaves",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

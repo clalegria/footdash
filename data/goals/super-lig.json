@@ -3090,6 +3090,30 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401888226": {
+      "kickoffUtc": "2026-12-12T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-387789",
+          "scorerName": "Antoine Sekongo",
+          "teamId": "samsunspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-267519",
+          "scorerName": "Mohamed Bayo",
+          "teamId": "samsunspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297014",
+          "scorerName": "Gaïus Makouta",
+          "teamId": "alanyaspor",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

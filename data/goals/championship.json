@@ -6429,6 +6429,100 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401880091": {
+      "kickoffUtc": "2026-12-12T12:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-163274",
+          "scorerName": "Ethan Galbraith",
+          "assistId": "espn-381072",
+          "assistName": "Luca Bombino",
+          "teamId": "stoke-city",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401880093": {
+      "kickoffUtc": "2026-12-12T12:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-261089",
+          "scorerName": "Ilias Chair",
+          "assistId": "espn-288616",
+          "assistName": "Karamoko Dembele",
+          "teamId": "queens-park-rangers",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-261089",
+          "scorerName": "Ilias Chair",
+          "assistId": "espn-354937",
+          "assistName": "Kealey Adamson",
+          "teamId": "queens-park-rangers",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-345364",
+          "scorerName": "Luca Kjerrumgaard",
+          "teamId": "watford",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-308737",
+          "scorerName": "Edoardo Bove",
+          "teamId": "watford",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-306532",
+          "scorerName": "Harvey Vale",
+          "assistId": "espn-261089",
+          "assistName": "Ilias Chair",
+          "teamId": "queens-park-rangers",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401880094": {
+      "kickoffUtc": "2026-12-12T12:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-347314",
+          "scorerName": "Leo Castledine",
+          "assistId": "espn-232311",
+          "assistName": "Callum Brittain",
+          "teamId": "middlesbrough",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-327170",
+          "scorerName": "Amario Cozier-Duberry",
+          "assistId": "espn-314791",
+          "assistName": "Tommy Conway",
+          "teamId": "middlesbrough",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-313009",
+          "scorerName": "Thierry Small",
+          "assistId": "espn-306013",
+          "assistName": "Alfie Devine",
+          "teamId": "preston-north-end",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-273628",
+          "scorerName": "Ashley Phillips",
+          "assistId": "espn-327170",
+          "assistName": "Amario Cozier-Duberry",
+          "teamId": "middlesbrough",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
