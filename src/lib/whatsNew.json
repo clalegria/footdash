@@ -9,6 +9,10 @@
       {
         "en": "Fixed the phone version being too big by mistake.",
         "pt": "Corrigida a versão para telemóvel, que por engano estava grande demais."
+      },
+      {
+        "en": "Fixed long stoppage-time minutes overlapping the scorer's name.",
+        "pt": "Corrigidos os minutos longos de descontos que se sobrepunham ao nome do marcador."
       }
     ]
   },

@@ -1473,7 +1473,8 @@ button {
 }
 .goals .gm {
   flex: none;
-  width: 26px;
+  /* A minimum, so a long stoppage-time minute ("90+12'") pushes its name over instead of under. */
+  min-width: 26px;
   text-align: right;
   font-variant-numeric: tabular-nums;
   color: var(--color-subtle);
