@@ -4568,6 +4568,28 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401875515": {
+      "kickoffUtc": "2026-12-12T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-388327",
+          "scorerName": "Aymen Sliti",
+          "assistId": "espn-343207",
+          "assistName": "Irakli Yegoian",
+          "teamId": "excelsior",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-340197",
+          "scorerName": "Mario Dominguez",
+          "assistId": "espn-343207",
+          "assistName": "Irakli Yegoian",
+          "teamId": "excelsior",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

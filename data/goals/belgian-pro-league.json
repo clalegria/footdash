@@ -2960,6 +2960,72 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401878920": {
+      "kickoffUtc": "2026-12-12T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-256687",
+          "scorerName": "Ousseynou Niang",
+          "teamId": "zulte-waregem",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-379959",
+          "scorerName": "Thomas Claes",
+          "teamId": "zulte-waregem",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-416555",
+          "scorerName": "Salieu Drammeh",
+          "teamId": "standard-liege",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-386239",
+          "scorerName": "Tobias Hedl",
+          "teamId": "zulte-waregem",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-353362",
+          "scorerName": "Adnane Abid",
+          "teamId": "standard-liege",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-320948",
+          "scorerName": "Anosike Ementa",
+          "teamId": "zulte-waregem",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878921": {
+      "kickoffUtc": "2026-12-12T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-356111",
+          "scorerName": "Chris Lokesa",
+          "teamId": "waasland-beveren",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-359099",
+          "scorerName": "Elohim Kaboré",
+          "teamId": "waasland-beveren",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-312560",
+          "scorerName": "Stephane Paul Keller",
+          "teamId": "waasland-beveren",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

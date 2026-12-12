@@ -3287,6 +3287,78 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401876371": {
+      "kickoffUtc": "2026-12-12T19:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-215687",
+          "scorerName": "Florian Sotoca",
+          "assistId": "espn-156898",
+          "assistName": "Florian Thauvin",
+          "teamId": "lens",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-329484",
+          "scorerName": "Samson Baidoo",
+          "teamId": "lens",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-232089",
+          "scorerName": "Jonathan Clauss",
+          "teamId": "nice",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401876373": {
+      "kickoffUtc": "2026-12-12T19:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-243514",
+          "scorerName": "Josh Maja",
+          "assistId": "espn-325043",
+          "assistName": "Kaito Mizuta",
+          "teamId": "le-havre-ac",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-371557",
+          "scorerName": "Ismail Bouneb",
+          "teamId": "le-havre-ac",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401876374": {
+      "kickoffUtc": "2026-12-12T19:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-298511",
+          "scorerName": "Kandet Diawara",
+          "teamId": "troyes",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401876376": {
+      "kickoffUtc": "2026-12-12T19:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-301262",
+          "scorerName": "Amine El Ouazzani",
+          "assistId": "espn-314388",
+          "assistName": "Amine Sbaï",
+          "teamId": "angers",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

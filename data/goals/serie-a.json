@@ -4097,6 +4097,36 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401874821": {
+      "kickoffUtc": "2026-12-12T19:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-202429",
+          "scorerName": "Lewis Ferguson",
+          "assistId": "espn-261616",
+          "assistName": "Juan Miranda",
+          "teamId": "bologna",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-380318",
+          "scorerName": "Jacobo Ramón",
+          "assistId": "espn-337970",
+          "assistName": "Nico Paz",
+          "teamId": "como",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-192146",
+          "scorerName": "Álex Valle",
+          "assistId": "espn-262071",
+          "assistName": "Tasos Douvikas",
+          "teamId": "como",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

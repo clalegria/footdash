@@ -4440,6 +4440,28 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401882775": {
+      "kickoffUtc": "2026-12-12T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-390389",
+          "scorerName": "Yassir Zabiri",
+          "assistId": "espn-284699",
+          "assistName": "Iñigo Vicente",
+          "teamId": "racing-santander",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-143564",
+          "scorerName": "Isco",
+          "assistId": "espn-268601",
+          "assistName": "Aitor Ruibal",
+          "teamId": "real-betis",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
