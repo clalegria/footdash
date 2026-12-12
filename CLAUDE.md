@@ -31,7 +31,8 @@ pnpm screenshots [steps] [--phone --desktop --laptop --wide --light]  # the dash
 ```
 `pnpm ingest` fetches ESPN into `public/data/dashboard.json` (the `Snapshot` in `src/model.ts`);
 `--competitions a,b` fetches only those, `--only goals` only one kind of data, and `--local`
-fetches nothing and re-applies `config/` (TV, favourites, follow, competition settings).
+fetches nothing and re-applies `config/` (TV, favourites, follow, competition settings);
+`--full-history` refetches every cup's whole season once (e.g. after an ESPN id is added to `teams.yaml`).
 
 **Never run an ingest that calls ESPN unless the owner asks for one.** After a change to
 `config/`, run `pnpm ingest --local`. `.claude/hooks/ingest-guard.mjs` asks the owner before

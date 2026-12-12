@@ -35,7 +35,7 @@ Node scripts (run with `tsx`) that fetch providers and write the snapshot the UI
   season start; never read a provider's `form` field. A Tier C cup has no table, form or
   leaders; once it has phases only the window's months are fetched (`cupMonths`), earlier
   rounds carry over within the same season label (`carryOverPhases`), and its season is
-  refetched once while a finished ESPN match lacks `redCards` (`needsFullHistory`).
+  refetched once while a finished ESPN match lacks `redCards` (`needsFullHistory`; `--full-history` forces it for a run).
 - **Movement arrows**, every run (`--local` too): `withMovement` re-sort (points, goal difference, goals scored), then stored ESPN tables (R2 `history/standings.json`) where they reach back. Needs `movement_days` ≤ week window past.
 - **Rounds**: a match's round is its event's `season.slug`, not its date (`roundIdOf`); a
   round id (`quarter-final`, `4th-round`, or `group-stage` for every table phase, UI only) names config `rounds:` thresholds (`secondary_from`, `main_from`) and settings.

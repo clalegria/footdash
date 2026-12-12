@@ -333,6 +333,7 @@ async function fetchOne(
   resolver: TeamResolver,
   allConfigs: CompetitionConfig[],
   teamConfigs: TeamsFile["teams"],
+  forceFullHistory: boolean,
 ): Promise<CompetitionResult> {
   const useTheSportsDb = config.providers.thesportsdb !== undefined;
   const provider = useTheSportsDb ? "thesportsdb" : "espn";
@@ -347,7 +348,8 @@ async function fetchOne(
     // A cup with no phases yet, or a finished match whose red cards were never read, needs
     // its whole season once; after that the window is enough.
     const previousMatches = previous?.matches.filter((m) => m.competitionId === config.id) ?? [];
-    const fullHistory = needsFullHistory(previousPhases, previousMatches);
+    // --full-history forces it for every cup of this run.
+    const fullHistory = forceFullHistory || needsFullHistory(previousPhases, previousMatches);
     const fetched = useTheSportsDb
       ? await fetchTheSportsDbCompetition(
           config,
@@ -539,6 +541,7 @@ async function main(): Promise<void> {
             resolver,
             competitionsFile.competitions,
             teamsFile.teams,
+            args.fullHistory,
           ),
         );
       } else if (previous?.competitions.some((c) => c.id === config.id)) {

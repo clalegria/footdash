@@ -15,7 +15,12 @@ function error(argv: string[]): string {
 
 describe("parseArgs", () => {
   it("is a full fetch with no arguments", () => {
-    expect(data([])).toEqual({ local: false, competitions: null, only: null });
+    expect(data([])).toEqual({
+      local: false,
+      competitions: null,
+      only: null,
+      fullHistory: false,
+    });
   });
 
   it("reads --local", () => {
@@ -34,7 +39,24 @@ describe("parseArgs", () => {
       local: false,
       competitions: ["a"],
       only: "goals",
+      fullHistory: false,
     });
+  });
+
+  it("reads --full-history, alone or with --competitions", () => {
+    expect(data(["--full-history"]).fullHistory).toBe(true);
+    expect(data(["--full-history", "--competitions", "a"])).toEqual({
+      local: false,
+      competitions: ["a"],
+      only: null,
+      fullHistory: true,
+    });
+  });
+
+  it("rejects --full-history with a value, --local or --only", () => {
+    expect(error(["--full-history=x"])).toContain("takes no value");
+    expect(error(["--full-history", "--local"])).toContain("--full-history");
+    expect(error(["--full-history", "--only", "goals"])).toContain("--full-history");
   });
 
   it("ignores a lone --", () => {

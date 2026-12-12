@@ -26,9 +26,9 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "plan = only what is due; full = everything"
+        description: "plan = only what is due; full = everything; full-history = everything, cups from their season start (once, after an ESPN id is added to teams.yaml)"
         type: choice
-        options: [plan, full]
+        options: [plan, full, full-history]
         default: plan
 
 # Two runs never write the snapshot at once; a queued one waits.
@@ -63,7 +63,7 @@ jobs:
       - name: Decide what to fetch
         id: plan
         env:
-          FULL: ${{ github.event.schedule == '41 5 * * *' || inputs.mode == 'full' }}
+          FULL: ${{ github.event.schedule == '41 5 * * *' || inputs.mode == 'full' || inputs.mode == 'full-history' }}
           EVENT: ${{ github.event_name }}
         run: |
           if [ "$EVENT" = "push" ]; then
@@ -79,7 +79,14 @@ jobs:
 
       - name: Full ingest
         if: steps.plan.outputs.full == 'true'
-        run: pnpm ingest
+        env:
+          FULL_HISTORY: ${{ inputs.mode == 'full-history' }}
+        run: |
+          if [ "$FULL_HISTORY" = "true" ]; then
+            pnpm ingest --full-history
+          else
+            pnpm ingest
+          fi
 
       - name: Ingest the competitions that are due
         if: steps.plan.outputs.full != 'true' && steps.plan.outputs.competitions != ''

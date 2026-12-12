@@ -8,6 +8,8 @@
  *   pnpm ingest --only goals --competitions a,b
  *   pnpm ingest --only highlights        fetch only the YouTube channels, then match highlights
  *   pnpm ingest --only highlights --competitions a,b   only channels that cover one of these
+ *   pnpm ingest --full-history           every Tier C cup refetches its whole season, once
+ *   pnpm ingest --full-history --competitions a,b
  */
 import type { Parsed } from "./types.js";
 
@@ -27,6 +29,8 @@ export type IngestArgs = {
   competitions: string[] | null;
   /** --only: the one kind of data to fetch; null = everything. */
   only: OnlyKind | null;
+  /** --full-history: every Tier C cup fetched in this run refetches its whole season. */
+  fullHistory: boolean;
 };
 
 function isOnlyKind(value: string): value is OnlyKind {
@@ -39,6 +43,7 @@ function fail(error: string): Parsed<IngestArgs> {
 
 export function parseArgs(argv: string[]): Parsed<IngestArgs> {
   let local = false;
+  let fullHistory = false;
   let competitionsValue: string | null = null;
   let onlyValue: string | null = null;
 
@@ -53,6 +58,9 @@ export function parseArgs(argv: string[]): Parsed<IngestArgs> {
     if (name === "--local") {
       if (inline !== null) return fail("--local takes no value");
       local = true;
+    } else if (name === "--full-history") {
+      if (inline !== null) return fail("--full-history takes no value");
+      fullHistory = true;
     } else if (name === "--competitions" || name === "--only") {
       let value = inline;
       if (value === null) {
@@ -65,7 +73,9 @@ export function parseArgs(argv: string[]): Parsed<IngestArgs> {
       if (name === "--competitions") competitionsValue = value;
       else onlyValue = value;
     } else {
-      return fail(`unknown option: ${arg} (use --local, --competitions <ids>, --only <kind>)`);
+      return fail(
+        `unknown option: ${arg} (use --local, --competitions <ids>, --only <kind>, --full-history)`,
+      );
     }
   }
 
@@ -90,7 +100,14 @@ export function parseArgs(argv: string[]): Parsed<IngestArgs> {
     return fail("--local fetches nothing, so it cannot be combined with --only or --competitions");
   }
 
-  return { ok: true, data: { local, competitions, only } };
+  if (fullHistory && local) {
+    return fail("--full-history needs the network, so it cannot be combined with --local");
+  }
+  if (fullHistory && only !== null) {
+    return fail("--full-history refetches cups, so it cannot be combined with --only");
+  }
+
+  return { ok: true, data: { local, competitions, only, fullHistory } };
 }
 
 /** The ids that are not in `known`, for an "unknown competition" error. */
