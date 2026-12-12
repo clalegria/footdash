@@ -2,81 +2,121 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-11T22:18:10.394Z",
+      "lastSuccessUtc": "2026-12-12T03:04:10.123Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-11T22:18:10.394Z",
+      "lastSuccessUtc": "2026-12-12T03:04:10.123Z",
+      "stale": false
+    },
+    {
+      "name": "Brighton & Hove Albion",
+      "lastSuccessUtc": "2026-12-12T03:04:10.123Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-11T22:18:10.394Z",
+      "lastSuccessUtc": "2026-12-12T03:04:10.123Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-11T22:18:10.394Z",
+      "lastSuccessUtc": "2026-12-12T03:04:10.123Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-11T22:18:10.394Z",
+      "lastSuccessUtc": "2026-12-12T03:04:10.123Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-11T22:18:10.394Z",
+      "lastSuccessUtc": "2026-12-12T03:04:10.123Z",
+      "stale": false
+    },
+    {
+      "name": "FIFA",
+      "lastSuccessUtc": "2026-12-12T03:04:10.123Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-11T22:18:10.394Z",
+      "lastSuccessUtc": "2026-12-12T03:04:10.123Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-11T22:18:10.394Z",
+      "lastSuccessUtc": "2026-12-12T03:04:10.123Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-11T22:18:10.394Z",
+      "lastSuccessUtc": "2026-12-12T03:04:10.123Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-11T22:18:10.394Z",
+      "lastSuccessUtc": "2026-12-12T03:04:10.123Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-11T22:18:10.394Z",
+      "lastSuccessUtc": "2026-12-12T03:04:10.123Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-11T22:18:10.394Z",
+      "lastSuccessUtc": "2026-12-12T03:04:10.123Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-11T22:18:10.394Z",
+      "lastSuccessUtc": "2026-12-12T03:04:10.123Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-11T22:18:10.394Z",
+      "lastSuccessUtc": "2026-12-12T03:04:10.123Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-11T22:18:10.394Z",
+      "lastSuccessUtc": "2026-12-12T03:04:10.123Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "y2sEj7AUdVU",
+      "title": "Monterisi La Decide all’Ultimo | UDINESE-FROSINONE | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
+      "publishedUtc": "2026-12-12T01:44:10Z",
+      "channel": "Serie A"
+    },
+    {
+      "id": "Vc2urglX-tQ",
+      "title": "Magnificent Mexico Cruise Past Ecuador | Round of 32 | 2026 World Cup Highlights",
+      "publishedUtc": "2026-12-12T00:30:14Z",
+      "channel": "FIFA"
+    },
+    {
+      "id": "RmtviOW7GeM",
+      "title": "HIGHLIGHTS | Brighton v Monaco | UEFA Conference League",
+      "publishedUtc": "2026-12-11T23:59:35Z",
+      "channel": "Brighton & Hove Albion"
+    },
+    {
+      "id": "0IgDgjBSsr4",
+      "title": "Resumo: Académico 1-1 Arouca (Liga 26/27 #14)",
+      "publishedUtc": "2026-12-11T22:41:24Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "U6TPJ3bGJgE",
+      "title": "Monterisi Nets Stoppage Time Winner | UDINESE-FROSINONE | HIGHLIGHTS | Serie A 2026/27",
+      "publishedUtc": "2026-12-11T22:37:04Z",
+      "channel": "Serie A"
+    },
     {
       "id": "PkT52uTG4iw",
       "title": "Golo João Guilherme: Académico (1)-1 Arouca (Liga 26/27 #14)",
@@ -114,6 +154,12 @@
       "channel": "Sport TV"
     },
     {
+      "id": "uY3809eX6iA",
+      "title": "Balogun Scores And Sees Red As USA Progress Past Bosnia And Herzegovina | 2026 World Cup Highlights",
+      "publishedUtc": "2026-12-11T20:30:25Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "bYRPmHV1RCw",
       "title": "Çorum FK - Amed SF - Highlights/Özet | Trendyol Süper Lig - 2026/27",
       "publishedUtc": "2026-12-11T19:42:37Z",
@@ -144,6 +190,12 @@
       "channel": "beIN SPORTS Türkiye"
     },
     {
+      "id": "sT5YR-aa-_M",
+      "title": "Albion v Everton | Hurzeler pre-match press conference 🎙️",
+      "publishedUtc": "2026-12-11T18:47:12Z",
+      "channel": "Brighton & Hove Albion"
+    },
+    {
       "id": "DIfYrQaST-E",
       "title": "O apito está demasiado fácil 🗣️ NBA na sport tv - T5 | EP10",
       "publishedUtc": "2026-12-11T18:22:14Z",
@@ -160,6 +212,12 @@
       "title": "Fenerbahçe - Trabzonspor Derbisinin Öne Çıkan Detayları! Greenwood Faktörü ve Salah Belirsizliği",
       "publishedUtc": "2026-12-11T16:30:24Z",
       "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "PheMsztZNlM",
+      "title": "Yamal On The Scoresheet As Spain Fire Four Past Saudi Arabia | 2026 World Cup Highlights",
+      "publishedUtc": "2026-12-11T16:30:11Z",
+      "channel": "FIFA"
     },
     {
       "id": "O-xGhKbenbo",
@@ -216,6 +274,12 @@
       "channel": "Bundesliga"
     },
     {
+      "id": "ca-JeEr-Gx8",
+      "title": "All The Fantastic Goals From Group E | Germany, Cote D'Ivoire, Ecuador, Curacao | 2026 World Cup",
+      "publishedUtc": "2026-12-11T12:30:13Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "dRXoRC1l9-U",
       "title": "Golos da noite | quinta-feira, Matchday 6 | Europa League 26/27",
       "publishedUtc": "2026-12-11T12:08:37Z",
@@ -232,6 +296,12 @@
       "title": "MÁLAGA CF 2-0 FC BARCELONA 2016/17 | Resumen ampliado",
       "publishedUtc": "2026-12-11T11:00:37Z",
       "channel": "LaLiga"
+    },
+    {
+      "id": "fzwgLY37Eq0",
+      "title": "Rolling into Rio. It’s #FIFAWWC 2027 Final Draw day! 🙌✨",
+      "publishedUtc": "2026-12-11T11:00:36Z",
+      "channel": "FIFA"
     },
     {
       "id": "fx0oW5ynGh0",
@@ -252,10 +322,28 @@
       "channel": "Serie A"
     },
     {
+      "id": "d0_k-xhGwDU",
+      "title": "Senegal Smash Five Past Iraq | 2026 World Cup Highlights",
+      "publishedUtc": "2026-12-11T08:30:24Z",
+      "channel": "FIFA"
+    },
+    {
+      "id": "wH9n83KsFK0",
+      "title": "60 Second Highlights | Jordan v Algeria | 2026 World Cup",
+      "publishedUtc": "2026-12-11T04:30:20Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "8v6sdTnlK7Y",
       "title": "Atlético vs. Valencia, un duelo de históricos y todos los pronósticos |  JORNADA DIGITAL",
       "publishedUtc": "2026-12-11T02:00:40Z",
       "channel": "LaLiga"
+    },
+    {
+      "id": "yuYgTHvyCq8",
+      "title": "Arias And Colombia Advance To Round Of 16 v Ghana | 2026 Word Cup Highlights",
+      "publishedUtc": "2026-12-11T00:30:04Z",
+      "channel": "FIFA"
     },
     {
       "id": "ow88DZ91szg",
@@ -268,6 +356,12 @@
       "title": "Golos da noite | quinta-feira, Matchday 6 | Europa League 26/27",
       "publishedUtc": "2026-12-10T23:40:33Z",
       "channel": "DAZN Portugal"
+    },
+    {
+      "id": "LbTc6sg95cs",
+      "title": "POST-MATCH | Hurzeler & Ayari | Brighton v AS Monaco | UEFA Conference League",
+      "publishedUtc": "2026-12-10T23:09:05Z",
+      "channel": "Brighton & Hove Albion"
     },
     {
       "id": "EIgHRuwM-7Q",
@@ -492,6 +586,12 @@
       "channel": "beIN SPORTS Türkiye"
     },
     {
+      "id": "fOXq2RAmKK4",
+      "title": "France v Italy | Semi-Final | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "publishedUtc": "2026-12-10T17:50:51Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "sqpYAPKNFhE",
       "title": "\"Não gosto quando ouço que foi uma vitória histórica\" 🫨 - Semana Europeia - T2 | EP7",
       "publishedUtc": "2026-12-10T17:10:06Z",
@@ -538,6 +638,12 @@
       "title": "Fenerbahçe'nin Trabzonspor'a Attığı En Güzel 10 Gol | Trendyol Süper Lig",
       "publishedUtc": "2026-12-10T15:53:37Z",
       "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "4Q4eWpzt8Vo",
+      "title": "Spain v Senegal | Semi-Final | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "publishedUtc": "2026-12-10T15:38:46Z",
+      "channel": "FIFA"
     },
     {
       "id": "GjajxphwdKg",
@@ -630,6 +736,12 @@
       "channel": "LaLiga"
     },
     {
+      "id": "oKBu-k8gZaI",
+      "title": "Spain Cruise Past Austria Into The Round of 16 | 2026 World Cup Highlights",
+      "publishedUtc": "2026-12-10T10:30:06Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "GDBtPlthk7s",
       "title": "TOP GOALS ⚽️ From Serie A Round 14 | 2026/27",
       "publishedUtc": "2026-12-10T10:00:15Z",
@@ -654,6 +766,12 @@
       "channel": "Serie A"
     },
     {
+      "id": "YuHD8BrMYxI",
+      "title": "Mo Salah Lights The Spark For Egypt's Comeback v New Zealand | 2026 World Cup Highlights",
+      "publishedUtc": "2026-12-10T04:30:12Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "k2L9aIhrOLY",
       "title": "¡ATLÉTICO VS. BETIS, UN PARTIDO PARA LA HISTORIA! 🔥 | JORNADA DE TRES",
       "publishedUtc": "2026-12-10T02:00:26Z",
@@ -670,6 +788,18 @@
       "title": "Golos da Noite | quarta-feira, Matchday 6 | Champions League 26/27",
       "publishedUtc": "2026-12-09T23:02:51Z",
       "channel": "DAZN Portugal"
+    },
+    {
+      "id": "_vRuJsf49Zo",
+      "title": "Highlights | Palmeiras v Toluca FC | FIFA Derby of the Americas",
+      "publishedUtc": "2026-12-09T22:34:54Z",
+      "channel": "FIFA"
+    },
+    {
+      "id": "FGA532_WmbU",
+      "title": "Ghana Leave It Late vs Panama | 2026 World Cup Highlights",
+      "publishedUtc": "2026-12-09T22:30:05Z",
+      "channel": "FIFA"
     },
     {
       "id": "BK7OCgj0KQo",
@@ -810,6 +940,12 @@
       "channel": "DAZN Portugal"
     },
     {
+      "id": "aydoS6mYkn8",
+      "title": "Relive The Best Goals From Group D | USA, Australia, Paraguay, Turkiye | 2026 World Cup",
+      "publishedUtc": "2026-12-09T20:30:36Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "oE64BOG91ro",
       "title": "Golo de Odegaard | Arsenal 1-2 Real Madrid | Champions League 26/27",
       "publishedUtc": "2026-12-09T20:22:04Z",
@@ -864,6 +1000,12 @@
       "channel": "Serie A"
     },
     {
+      "id": "lpJlMVAIo_0",
+      "title": "Albion v AS Monaco | Hurzeler & Boscagli pre-match press conference 🎙️",
+      "publishedUtc": "2026-12-09T17:04:49Z",
+      "channel": "Brighton & Hove Albion"
+    },
+    {
       "id": "XtNIAxKObgI",
       "title": "Liverpool vs Porto ⚔️ | Classic Highlights",
       "publishedUtc": "2026-12-09T17:00:38Z",
@@ -886,6 +1028,12 @@
       "title": "REFCAM Athletic Club vs Real Madrid",
       "publishedUtc": "2026-12-09T16:00:16Z",
       "channel": "LaLiga"
+    },
+    {
+      "id": "5b911Z5DYJc",
+      "title": "Magic Messi With A Hattrick | Argentina v Algeria | 2026 World Cup Highlights",
+      "publishedUtc": "2026-12-09T15:30:29Z",
+      "channel": "FIFA"
     },
     {
       "id": "GOqaBrRbMpA",
@@ -972,10 +1120,28 @@
       "channel": "beIN SPORTS Türkiye"
     },
     {
+      "id": "YKPjmgoSxqk",
+      "title": "Norway Edge Out Senegal In Five Goal Thriller | 2026 World Cup Highlights",
+      "publishedUtc": "2026-12-09T11:30:24Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "NhBerJYqD1c",
       "title": "La MAGIA de ISCO en LALIGA EA SPORTS",
       "publishedUtc": "2026-12-09T11:00:10Z",
       "channel": "LaLiga"
+    },
+    {
+      "id": "HLETwusNFmA",
+      "title": "60 Second Highlights | Saudi Arabia v Cabo Verde | 2026 World Cup",
+      "publishedUtc": "2026-12-09T06:30:33Z",
+      "channel": "FIFA"
+    },
+    {
+      "id": "t1RMw5uqDAs",
+      "title": "Uzbekistan v Colombia In Just 60 Seconds! | 2026 FIFA World Cup Highlights",
+      "publishedUtc": "2026-12-09T01:00:18Z",
+      "channel": "FIFA"
     },
     {
       "id": "xAH1cI3Hj1k",
@@ -1086,6 +1252,12 @@
       "channel": "DAZN Portugal"
     },
     {
+      "id": "kMSw6cVkfZU",
+      "title": "Group C’s Greatest Goals | Morocco, Brazil, Haiti | 2026 World Cup",
+      "publishedUtc": "2026-12-08T20:30:16Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "HLMqo9ui4cA",
       "title": "Resumo | Viking 3-2 Feyenoord | Champions League 26/27",
       "publishedUtc": "2026-12-08T20:10:20Z",
@@ -1140,6 +1312,12 @@
       "channel": "Sport TV"
     },
     {
+      "id": "CP6aAfevyAU",
+      "title": "England v Ghana Stays Goalless | 2026 World Cup Highlights",
+      "publishedUtc": "2026-12-08T16:00:30Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "61Ezm7cVgk0",
       "title": "Amir Richardson se cache pour surprendre une famille de supporters du HAC ! 🫣 | MSL1 -S2, épisode 12",
       "publishedUtc": "2026-12-08T16:00:17Z",
@@ -1150,6 +1328,12 @@
       "title": "Estoril - V. Guimaraes | 13. Hafta Maç ÖZETİ | Portekiz Ligi - 2026/27",
       "publishedUtc": "2026-12-08T15:29:14Z",
       "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "Cks_1UJu5vE",
+      "title": "HIGHLIGHTS | Sheffield United U21 v Albion U21 | Premier League Cup",
+      "publishedUtc": "2026-12-08T15:28:20Z",
+      "channel": "Brighton & Hove Albion"
     },
     {
       "id": "_XezVR9NkdU",
@@ -1200,6 +1384,18 @@
       "channel": "beIN SPORTS Türkiye"
     },
     {
+      "id": "NqlgwtchUmc",
+      "title": "Spain's Knockout Statement | Spain v Austria | 2026 World Cup EXTENDED HIGHLIGHTS",
+      "publishedUtc": "2026-12-08T11:30:34Z",
+      "channel": "FIFA"
+    },
+    {
+      "id": "CvN8W7aAj-Q",
+      "title": "The Albion Way | Ep. 1: The Goalkeepers' Union",
+      "publishedUtc": "2026-12-08T11:11:38Z",
+      "channel": "Brighton & Hove Albion"
+    },
+    {
       "id": "_9EpnZfxrdw",
       "title": "Why Nobody Could Stop Cesc Fabregas",
       "publishedUtc": "2026-12-08T11:00:43Z",
@@ -1224,6 +1420,12 @@
       "channel": "Ligue 1"
     },
     {
+      "id": "m0bAkpY6KSU",
+      "title": "The 0 - 0 Draw That Had It All | Belgium v IR Iran | 2026 World Cup",
+      "publishedUtc": "2026-12-08T07:00:33Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "IZJb_4a_Ico",
       "title": "Kasımpaşa - Göztepe Maçının Tartışmalı Pozisyonları | Trio",
       "publishedUtc": "2026-12-08T06:00:01Z",
@@ -1240,6 +1442,12 @@
       "title": "REFCAM FC Barcelona vs Celta",
       "publishedUtc": "2026-12-08T01:00:14Z",
       "channel": "LaLiga"
+    },
+    {
+      "id": "0pXhPaGA6zM",
+      "title": "Top Goals From Group B | Canada, Qatar, Switzerland, Bosnia and Herzegovina | 2026 World Cup",
+      "publishedUtc": "2026-12-08T01:00:06Z",
+      "channel": "FIFA"
     },
     {
       "id": "EOXPKr3FDCQ",
@@ -1332,6 +1540,12 @@
       "channel": "VSPORTS - Liga Portugal"
     },
     {
+      "id": "abBhkNe0fy8",
+      "title": "Croatia Claim Their First Win Of The 2026 World Cup | Panama v Croatia | 2026 World Cup Highlights",
+      "publishedUtc": "2026-12-07T20:30:24Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "KmW5aDbMOzY",
       "title": "Ligue 1 McDonald's 13. Haftanın Bütün Golleri | 2026/27",
       "publishedUtc": "2026-12-07T20:24:52Z",
@@ -1380,6 +1594,12 @@
       "channel": "beIN SPORTS Türkiye"
     },
     {
+      "id": "Ul8D8NgLeX4",
+      "title": "Spain v Argentina | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "publishedUtc": "2026-12-07T19:19:31Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "MQWE53u6urI",
       "title": "Iğdır FK - Sivasspor | 17. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
       "publishedUtc": "2026-12-07T18:23:34Z",
@@ -1392,10 +1612,22 @@
       "channel": "beIN SPORTS Türkiye"
     },
     {
+      "id": "mv5f9Cgh7fE",
+      "title": "Mali v Senegal | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "publishedUtc": "2026-12-07T17:43:16Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "MB-uJexGQmE",
       "title": "Champions League Matchday -1 for FC Bayern ahead of Praha ✨⚽️ | Inside Training",
       "publishedUtc": "2026-12-07T17:14:08Z",
       "channel": "FC Bayern München"
+    },
+    {
+      "id": "JGb7XYor_DI",
+      "title": "Italy v Brazil | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "publishedUtc": "2026-12-07T17:09:00Z",
+      "channel": "FIFA"
     },
     {
       "id": "KhV0NBcX3jw",
@@ -1420,6 +1652,12 @@
       "title": "ELYE WAHI : CE QU'IL RESSENT VRAIMENT SUR UN TERRAIN DE FOOT",
       "publishedUtc": "2026-12-07T16:00:20Z",
       "channel": "Ligue 1"
+    },
+    {
+      "id": "Ve_il6XJfd4",
+      "title": "Japan v France | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "publishedUtc": "2026-12-07T15:31:02Z",
+      "channel": "FIFA"
     },
     {
       "id": "8LQIvYEM3As",
@@ -1458,6 +1696,12 @@
       "channel": "Serie A"
     },
     {
+      "id": "qCoJrobDrjk",
+      "title": "Portugal Fail To Capitalise As Colombia Clinch Top Spot In Group K | 2026 World Cup Highlights",
+      "publishedUtc": "2026-12-07T09:30:31Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "k-feZalv8CI",
       "title": "Katar GP VLOG, F1'e Dair Her Şey, Doha & Lusail, Padok Turu | Grid Talk #22",
       "publishedUtc": "2026-12-07T07:52:19Z",
@@ -1482,6 +1726,12 @@
       "channel": "beIN SPORTS Türkiye"
     },
     {
+      "id": "27VEGhLdpiI",
+      "title": "GOALS & HIGHLIGHTS | Egypt v IR Iran | 2026 World Cup",
+      "publishedUtc": "2026-12-07T02:30:32Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "oRQMYNbrwgI",
       "title": "Jashari Infiamma San Siro! | MILAN-PARMA | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
       "publishedUtc": "2026-12-07T01:44:07Z",
@@ -1504,6 +1754,12 @@
       "title": "STADE RENNAIS - STADE BRESTOIS 29 (4-3) | Week 13 - Ligue 1 McDonald's 26/27",
       "publishedUtc": "2026-12-07T00:20:28Z",
       "channel": "Ligue 1"
+    },
+    {
+      "id": "-46bD_-3Sk8",
+      "title": "EXTENDED HIGHLIGHTS | Nottingham Forest v Brighton | Premier League",
+      "publishedUtc": "2026-12-07T00:15:34Z",
+      "channel": "Brighton & Hove Albion"
     },
     {
       "id": "Bu_tdSyxNsM",
@@ -2046,6 +2302,12 @@
       "channel": "beIN SPORTS Türkiye"
     },
     {
+      "id": "GvD_OPllz8s",
+      "title": "Dembele First-Half Hattrick As France Fire Four Past Norway | 2026 World Cup Highlights",
+      "publishedUtc": "2026-12-06T16:00:30Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "PbOWJv8uIAg",
       "title": "Beşiktaş - Samsunspor Maç Sonu Teknik Direktör Nenad Bjelica'nın Açıklamaları",
       "publishedUtc": "2026-12-06T15:57:54Z",
@@ -2142,6 +2404,12 @@
       "channel": "Sport TV"
     },
     {
+      "id": "a29li7JL50Q",
+      "title": "Spain Seal Top Spot in Group H v Uruguay | 2026 World Cup",
+      "publishedUtc": "2026-12-06T11:00:36Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "IWar7imRC7c",
       "title": "Lucho dances past 4 defenders! 😳 | Best of Training November",
       "publishedUtc": "2026-12-06T10:05:19Z",
@@ -2178,10 +2446,22 @@
       "channel": "beIN SPORTS Türkiye"
     },
     {
+      "id": "wpDoza627eg",
+      "title": "Every Stunner From Group A | Mexico, Czechia, South Korea, South Africa | 2026 World Cup",
+      "publishedUtc": "2026-12-06T06:30:40Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "0iYuwH_iccY",
       "title": "Lecce Corsaro al Diego Maradona | NAPOLI-LECCE | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
       "publishedUtc": "2026-12-06T01:44:11Z",
       "channel": "Serie A"
+    },
+    {
+      "id": "CJFLKvi3Aqc",
+      "title": "Austria Complete Classy Win v Jordan | 2026 World Cup Highlights",
+      "publishedUtc": "2026-12-06T01:30:14Z",
+      "channel": "FIFA"
     },
     {
       "id": "CUPvbNJhqp8",
@@ -2376,6 +2656,18 @@
       "channel": "DAZN Portugal"
     },
     {
+      "id": "pHBbYX_jGIM",
+      "title": "HIGHLIGHTS | Nottingham Forest v Brighton | Premier League",
+      "publishedUtc": "2026-12-05T22:00:26Z",
+      "channel": "Brighton & Hove Albion"
+    },
+    {
+      "id": "4eizAH3J9Cc",
+      "title": "Papua New Guinea v Ghana Highlights | FIFA Women's World Cup Brazil 2027™ Play-Off Tournament",
+      "publishedUtc": "2026-12-05T21:57:06Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "c1qJY3WpKgU",
       "title": "Golo Gabri Martínez: Braga (2)-1 Arouca (Liga 26/27 #13)",
       "publishedUtc": "2026-12-05T21:52:27Z",
@@ -2388,16 +2680,34 @@
       "channel": "VSPORTS - Liga Portugal"
     },
     {
+      "id": "5Bky6APZqbw",
+      "title": "South Africa vs Uzbekistan Highlights | FIFA Women's World Cup Brazil 2027™ Play-Off Tournament",
+      "publishedUtc": "2026-12-05T21:43:58Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "EClcNDgMD4w",
       "title": "Golo Gabri Martínez: Braga (1)-0 Arouca (Liga 26/27 #13)",
       "publishedUtc": "2026-12-05T21:33:20Z",
       "channel": "VSPORTS - Liga Portugal"
     },
     {
+      "id": "ThSvbqWsnXg",
+      "title": "Chinese Taipei vs Ecuador Highlights | FIFA Women's World Cup Brazil 2027™ Play-Off Tournament",
+      "publishedUtc": "2026-12-05T21:31:26Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "CtkbukoqWis",
       "title": "Golo de Gavi | Barcelona 1-0 Celta de Vigo | LALIGA 26/27",
       "publishedUtc": "2026-12-05T21:13:43Z",
       "channel": "DAZN Portugal"
+    },
+    {
+      "id": "Vd0EvgE0yYA",
+      "title": "POST-MATCH | Hurzeler & Vuskovic | Nottingham Forest v Brighton | Premier League",
+      "publishedUtc": "2026-12-05T21:03:35Z",
+      "channel": "Brighton & Hove Albion"
     },
     {
       "id": "d8Tgj5u9j3E",
@@ -2470,6 +2780,12 @@
       "title": "Resumo: Santa Clara 2-2 FC Porto (Liga 26/27 #13)",
       "publishedUtc": "2026-12-05T20:35:29Z",
       "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "Q7oWWhs7uxM",
+      "title": "Magnificent Munoz Steals The Win For Colombia | Colombia v Congo DR | 2026 World Cup Highlights",
+      "publishedUtc": "2026-12-05T20:30:15Z",
+      "channel": "FIFA"
     },
     {
       "id": "70x-2SeYH5I",
@@ -2952,10 +3268,22 @@
       "channel": "beIN SPORTS Türkiye"
     },
     {
+      "id": "RvkQV2nofHQ",
+      "title": "Netherlands Clinch Top Spot Against Tunisia | 2026 World Cup",
+      "publishedUtc": "2026-12-05T06:30:12Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "znUn4DYtdWA",
       "title": "Pobega Gela La Roma | BOLOGNA-ROMA | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
       "publishedUtc": "2026-12-05T01:44:06Z",
       "channel": "Serie A"
+    },
+    {
+      "id": "2CkoPmD4Nfo",
+      "title": "1-Min Highlights | Cabo Verde Stun Uruguay | 2026 FIFA World Cup",
+      "publishedUtc": "2026-12-05T00:30:08Z",
+      "channel": "FIFA"
     },
     {
       "id": "ZdYZkRAYGZs",
@@ -3126,10 +3454,22 @@
       "channel": "LaLiga"
     },
     {
+      "id": "j1Tk8fZzDbA",
+      "title": "Japan v Colombia | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "publishedUtc": "2026-12-04T18:25:23Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "M18YzqmGxsY",
       "title": "GERAÇÃO NFL - A corrida para os Playoffs está ao rubro",
       "publishedUtc": "2026-12-04T17:32:18Z",
       "channel": "DAZN Portugal"
+    },
+    {
+      "id": "lRoEN2X6rzg",
+      "title": "Serbia v France | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "publishedUtc": "2026-12-04T17:20:00Z",
+      "channel": "FIFA"
     },
     {
       "id": "b8LKlvWPEr0",
@@ -3144,6 +3484,12 @@
       "channel": "LaLiga"
     },
     {
+      "id": "wacnKu8wiHM",
+      "title": "Greece v Senegal | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "publishedUtc": "2026-12-04T16:30:17Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "nro0-3h11KI",
       "title": "Premier League Legends Pick Their All-Time PL Squad 😮‍💨",
       "publishedUtc": "2026-12-04T15:45:16Z",
@@ -3154,6 +3500,12 @@
       "title": "Porsche Cayenne Turbo Electric İncelemesi | beIN GARAJ",
       "publishedUtc": "2026-12-04T15:40:48Z",
       "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "eKzjUqaJ3Vc",
+      "title": "Mali v Venezuela | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "publishedUtc": "2026-12-04T15:19:53Z",
+      "channel": "FIFA"
     },
     {
       "id": "8HmLz8b__tw",
@@ -3192,10 +3544,28 @@
       "channel": "LaLiga"
     },
     {
+      "id": "vY3uT3E5aZw",
+      "title": "Nottingham Forest v Albion | Hurzeler pre-match press conference 🎙️",
+      "publishedUtc": "2026-12-04T10:49:34Z",
+      "channel": "Brighton & Hove Albion"
+    },
+    {
+      "id": "HN6KwkqGD7g",
+      "title": "HIGHLIGHTS | Brighton U21 v PSV U21 | Premier League International Cup",
+      "publishedUtc": "2026-12-04T10:02:41Z",
+      "channel": "Brighton & Hove Albion"
+    },
+    {
       "id": "Tu3rj2xz2NY",
       "title": "BOLOGNA-ROMA 0-2 | CLASSIC HIGHLIGHTS SERIE A 2025/26",
       "publishedUtc": "2026-12-04T10:00:25Z",
       "channel": "Serie A"
+    },
+    {
+      "id": "QUWtA5r0fKU",
+      "title": "Vozinha Steals The Show | Spain v Cabo Verde | 2026 World Cup",
+      "publishedUtc": "2026-12-04T09:30:01Z",
+      "channel": "FIFA"
     },
     {
       "id": "W2dH1LuYGz8",
@@ -3216,6 +3586,12 @@
       "channel": "beIN SPORTS Türkiye"
     },
     {
+      "id": "UCdmQYCe9f4",
+      "title": "Japan v Sweden In Just 60 Seconds! | 2026 FIFA World Cup HIGHLIGHTS",
+      "publishedUtc": "2026-12-04T02:30:24Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "P_-uUCR5dt8",
       "title": "¡ATLÉTICO VS. BETIS, EL PARTIDAZO DE LA JORNADA! | JORNADA DIGITAL",
       "publishedUtc": "2026-12-04T02:00:12Z",
@@ -3226,6 +3602,12 @@
       "title": "Ci Pensa Kolo Muani! | JUVENTUS-SASSUOLO | HIGHLIGHTS | COPPA ITALIA FRECCIAROSSA 2026/27",
       "publishedUtc": "2026-12-04T01:44:08Z",
       "channel": "Serie A"
+    },
+    {
+      "id": "ff7si1leoUg",
+      "title": "EXTENDED HIGHLIGHTS | AFC Bournemouth v Brighton | Premier League",
+      "publishedUtc": "2026-12-04T00:15:03Z",
+      "channel": "Brighton & Hove Albion"
     },
     {
       "id": "IgdR84Bqsk4",
@@ -3264,6 +3646,12 @@
       "channel": "DAZN Portugal"
     },
     {
+      "id": "W9pqdYPwPX4",
+      "title": "Spain v Republic of Ireland | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "publishedUtc": "2026-12-03T18:20:03Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "Ql1__Gshc6c",
       "title": "Beşiktaş - Galatasaray | 13. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
       "publishedUtc": "2026-12-03T18:00:05Z",
@@ -3276,6 +3664,12 @@
       "channel": "Serie A"
     },
     {
+      "id": "cuDU-0nJzzU",
+      "title": "Brazil v Morocco | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "publishedUtc": "2026-12-03T17:18:58Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "IZZP9_dFpeU",
       "title": "Why you need to use your chips now! | FPL 2026/27",
       "publishedUtc": "2026-12-03T17:01:36Z",
@@ -3286,6 +3680,18 @@
       "title": "Los 15 MEJORES GOLAZOS DE FALTA del REAL MADRID en LALIGA desde la 2015/16 🎯",
       "publishedUtc": "2026-12-03T17:00:02Z",
       "channel": "LaLiga"
+    },
+    {
+      "id": "APlldxivg2M",
+      "title": "Croatia v Argentina | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "publishedUtc": "2026-12-03T16:39:51Z",
+      "channel": "FIFA"
+    },
+    {
+      "id": "yuAvJtm0KsY",
+      "title": "Italy v Belgium | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "publishedUtc": "2026-12-03T16:26:17Z",
+      "channel": "FIFA"
     },
     {
       "id": "d55xKzJt_hA",
@@ -3372,6 +3778,12 @@
       "channel": "Serie A"
     },
     {
+      "id": "2A3RsCK1D2k",
+      "title": "WORLD CUP CLASSIC! | Belgium v Senegal | 2026 World Cup EXTENEDED HIGHLIGHTS",
+      "publishedUtc": "2026-12-03T09:30:30Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "tAHtDKKurvo",
       "title": "JUVENTUS-UDINESE 3-1 | CLASSIC HIGHLIGHTS SERIE A 2025/26",
       "publishedUtc": "2026-12-03T09:00:29Z",
@@ -3382,6 +3794,12 @@
       "title": "ALL ROUND 12 HIGHLIGHTS ⚽ | PRIMAVERA 1 2026/27",
       "publishedUtc": "2026-12-03T09:00:05Z",
       "channel": "Serie A"
+    },
+    {
+      "id": "DwTpiZ4nnlY",
+      "title": "SIX-GOAL SENSATION | Algeria v Austria | 2026 World Cup Extended Highlights",
+      "publishedUtc": "2026-12-03T03:30:39Z",
+      "channel": "FIFA"
     },
     {
       "id": "oX-Uny91HwU",
@@ -3432,6 +3850,12 @@
       "channel": "SPFL"
     },
     {
+      "id": "9JkakJsZXe4",
+      "title": "HIGHLIGHTS | AFC Bournemouth v Brighton | Premier League",
+      "publishedUtc": "2026-12-03T00:15:02Z",
+      "channel": "Brighton & Hove Albion"
+    },
+    {
       "id": "G1rCcpjPF5w",
       "title": "Newcastle United - Manchester United | 13. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
       "publishedUtc": "2026-12-02T23:26:04Z",
@@ -3478,6 +3902,12 @@
       "title": "Aston Villa - Everton | 13. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
       "publishedUtc": "2026-12-02T22:57:40Z",
       "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "elUUHPDCQk8",
+      "title": "POST-MATCH | Hurzeler & Verbruggen | AFC Bournemouth v Brighton | Premier League",
+      "publishedUtc": "2026-12-02T22:55:03Z",
+      "channel": "Brighton & Hove Albion"
     },
     {
       "id": "ed15mTyXZkI",
@@ -3624,6 +4054,12 @@
       "channel": "DAZN Portugal"
     },
     {
+      "id": "rB3FBnEqYH4",
+      "title": "Paraguay v Germany | FULL PENALTY SHOOTOUT | Round Of 32 | 2026 World Cup",
+      "publishedUtc": "2026-12-02T21:30:05Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "gA6bGHhv2VM",
       "title": "Golo de Eze | Newcastle 1-0 Man United | Premier League 26/27",
       "publishedUtc": "2026-12-02T21:28:44Z",
@@ -3720,6 +4156,12 @@
       "channel": "UEFA"
     },
     {
+      "id": "2J0HBvTKPY0",
+      "title": "Portugal v Croatia| Round Of 32 | 2026 World Cup EXTENDED HIGHLIGHTS",
+      "publishedUtc": "2026-12-02T16:30:13Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "H26erG7g81o",
       "title": "LASSINE SINAYOKO : LES SECRETS DE SON DÉBUT DE SAISON CANON ! | INTERVIEW (ft Guillaume Hoarau)",
       "publishedUtc": "2026-12-02T16:00:23Z",
@@ -3798,6 +4240,12 @@
       "channel": "VSPORTS - Liga Portugal"
     },
     {
+      "id": "qhQbyvzwecw",
+      "title": "McGinn Opens Scotland's World Cup Campaign With A Win v Haiti | 2026 World Cup Highlights",
+      "publishedUtc": "2026-12-02T10:30:07Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "9elwaAW2jCA",
       "title": "TOP GOALS ⚽️ From Serie A Round 13 | 2026/27",
       "publishedUtc": "2026-12-02T09:00:08Z",
@@ -3840,6 +4288,18 @@
       "channel": "Ligue 1"
     },
     {
+      "id": "a6Nv7ySgS9M",
+      "title": "60 Seconds Of Dutch Dominance | Netherlands v Sweden | 2026 World Cup",
+      "publishedUtc": "2026-12-02T06:30:14Z",
+      "channel": "FIFA"
+    },
+    {
+      "id": "oqFMSL2vw_Y",
+      "title": "Wissa Completes Congo DR's Comeback | Congo DR v Uzbekistan | 2026 World Cup Highlights",
+      "publishedUtc": "2026-12-02T02:30:00Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "y501SLI7CMI",
       "title": "Provedel Manda Chivu ai Quarti | INTER-GENOA | HIGHLIGHTS | COPPA ITALIA FRECCIAROSSA 2026/27",
       "publishedUtc": "2026-12-02T01:59:07Z",
@@ -3876,6 +4336,12 @@
       "channel": "German Football"
     },
     {
+      "id": "XNBENygo258",
+      "title": "South Africa vs Ecuador Highlights | FIFA Women's World Cup Brazil 2027™ Play-Off Tournament",
+      "publishedUtc": "2026-12-01T22:54:44Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "-PD5geqXFzI",
       "title": "Provedel Hero in Stoppage Time | INTER-GENOA | HIGHLIGHTS | Coppa Italia Frecciarossa 2026/27",
       "publishedUtc": "2026-12-01T22:44:49Z",
@@ -3894,10 +4360,22 @@
       "channel": "Premier League"
     },
     {
+      "id": "ctQWNl9QlPw",
+      "title": "Uzbekistan vs Ghana Highlights | FIFA Women's World Cup Brazil 2027™ Play-Off Tournament",
+      "publishedUtc": "2026-12-01T19:40:53Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "yBd_dKCu2OU",
       "title": "NICO WILLIAMS llega a 25 GOLES y 25 ASISTENCIAS en LALIGA EA SPORTS",
       "publishedUtc": "2026-12-01T19:00:10Z",
       "channel": "LaLiga"
+    },
+    {
+      "id": "pIhm6HZ95Ps",
+      "title": "Venezuela v Algeria | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "publishedUtc": "2026-12-01T18:50:37Z",
+      "channel": "FIFA"
     },
     {
       "id": "WvWvWpWCm6U",
@@ -3906,10 +4384,52 @@
       "channel": "beIN SPORTS Türkiye"
     },
     {
+      "id": "exNDOfdsp-Q",
+      "title": "France v Uganda | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "publishedUtc": "2026-12-01T18:35:26Z",
+      "channel": "FIFA"
+    },
+    {
+      "id": "hBQsBwqxvS8",
+      "title": "Papua New Guinea v Chinese Taipei Highlights FIFA Women's World Cup Brazil 2027™ Play-Off Tournament",
+      "publishedUtc": "2026-12-01T18:20:25Z",
+      "channel": "FIFA"
+    },
+    {
+      "id": "Xz9XCLc1o8I",
+      "title": "Egypt v Colombia | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "publishedUtc": "2026-12-01T18:10:24Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "m4TldreT6YE",
       "title": "Gaziantep FK - Amed SF | 13. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
       "publishedUtc": "2026-12-01T18:00:31Z",
       "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "W8m20hyzfgg",
+      "title": "Greece v Ecuador | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "publishedUtc": "2026-12-01T17:50:11Z",
+      "channel": "FIFA"
+    },
+    {
+      "id": "G8akIJw27GY",
+      "title": "Serbia v China PR | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "publishedUtc": "2026-12-01T17:30:06Z",
+      "channel": "FIFA"
+    },
+    {
+      "id": "qxfw3md965M",
+      "title": "Bournemouth v Albion | Hurzeler pre-match press conference 🎙️",
+      "publishedUtc": "2026-12-01T17:19:08Z",
+      "channel": "Brighton & Hove Albion"
+    },
+    {
+      "id": "mXTLQaEUoVs",
+      "title": "Korea Republic v Japan | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "publishedUtc": "2026-12-01T17:15:07Z",
+      "channel": "FIFA"
     },
     {
       "id": "emS6T6QKqys",
@@ -3922,6 +4442,18 @@
       "title": "ROMA MEAN BUSINESS 💪 | ROMA-MONZA CINEMATIC HIGHLIGHTS | Serie A 2026/27",
       "publishedUtc": "2026-12-01T17:00:29Z",
       "channel": "Serie A"
+    },
+    {
+      "id": "KfW9w-lP7Hs",
+      "title": "Mali v Dominican Republic | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "publishedUtc": "2026-12-01T17:00:27Z",
+      "channel": "FIFA"
+    },
+    {
+      "id": "GSZemW4tfwk",
+      "title": "Australia v Senegal | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "publishedUtc": "2026-12-01T16:40:25Z",
+      "channel": "FIFA"
     },
     {
       "id": "ArL5c0DY1Ks",
@@ -3958,6 +4490,12 @@
       "title": "TODOS LOS GOLES de la JORNADA 14 | LALIGA EA SPORTS 2026/27",
       "publishedUtc": "2026-12-01T11:00:22Z",
       "channel": "LaLiga"
+    },
+    {
+      "id": "aJz-qcKyXMI",
+      "title": "Argentina’s Incredible Fightback Against Egypt | FIFA World Cup 2026 EXTENDED HIGHLIGHTS",
+      "publishedUtc": "2026-12-01T10:30:00Z",
+      "channel": "FIFA"
     },
     {
       "id": "zxD7quWQqkA",
@@ -4002,10 +4540,22 @@
       "channel": "Serie A"
     },
     {
+      "id": "iTLw9widZFw",
+      "title": "Tense Group D Decider | Paraguay v Australia | 2026 FIFA World Cup Highlights",
+      "publishedUtc": "2026-12-01T06:30:15Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "JzBsk8hl6WU",
       "title": "Beşiktaş-Galatasaray Derbisinin Taktik Şifreleri! Orkun Kökçü ve Batrakov'un Rolü | beIN Teknik",
       "publishedUtc": "2026-12-01T04:00:18Z",
       "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "R0_hSXBe4Mo",
+      "title": "Colombia Edge Past Ghana To Secure Last 16 Spot | 2026 World Cup EXTENDED HIGHLIGHTS",
+      "publishedUtc": "2026-12-01T02:30:00Z",
+      "channel": "FIFA"
     },
     {
       "id": "vBPSp5b1cdU",
@@ -4030,6 +4580,12 @@
       "title": "Todos os Golos da Jornada 14 | LALIGA 26/27",
       "publishedUtc": "2026-12-01T00:36:53Z",
       "channel": "DAZN Portugal"
+    },
+    {
+      "id": "Hql7EeiQMj4",
+      "title": "EXTENDED HIGHLIGHTS | Brighton v Newcastle | Premier League",
+      "publishedUtc": "2026-12-01T00:15:03Z",
+      "channel": "Brighton & Hove Albion"
     },
     {
       "id": "0F9eazDmiJM",
@@ -4248,6 +4804,12 @@
       "channel": "beIN SPORTS Türkiye"
     },
     {
+      "id": "hlSIg-5i5aI",
+      "title": "Spain v Uzbekistan | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "publishedUtc": "2026-11-30T19:20:36Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "hHLywBjndJo",
       "title": "Göztepe - Trabzonspor Maç Sonu Teknik Direktör Thomas Reis'in Açıklamaları",
       "publishedUtc": "2026-11-30T19:11:23Z",
@@ -4258,6 +4820,18 @@
       "title": "Göztepe - Trabzonspor Maç Sonu Teknik Direktör Stanimir Stoilov'un Açıklamaları",
       "publishedUtc": "2026-11-30T19:11:20Z",
       "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "B7WqglXu7uA",
+      "title": "Chile v Morocco | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "publishedUtc": "2026-11-30T19:00:09Z",
+      "channel": "FIFA"
+    },
+    {
+      "id": "aUKZhamj0u4",
+      "title": "Mexico v Argentina | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "publishedUtc": "2026-11-30T18:40:34Z",
+      "channel": "FIFA"
     },
     {
       "id": "sK6wKmGCRLE",
@@ -4282,6 +4856,12 @@
       "title": "Mohamed Salah'ın Asistinde Muçi'den Harika Gol! | Göztepe- Trabzonspor | Trendyol Süper Lig",
       "publishedUtc": "2026-11-30T17:57:18Z",
       "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "1fgYaNNS83s",
+      "title": "Republic of Ireland v Côte d'Ivoire | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "publishedUtc": "2026-11-30T17:20:30Z",
+      "channel": "FIFA"
     },
     {
       "id": "1Zcemc-6Puk",
@@ -4314,6 +4894,12 @@
       "channel": "beIN SPORTS Türkiye"
     },
     {
+      "id": "pW6TvgpSM6Y",
+      "title": "Belgium v Saudi Arabia | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "publishedUtc": "2026-11-30T16:15:23Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "vHIP92FDAoc",
       "title": "Çaykur Rizespor - Kasımpaşa | 13. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
       "publishedUtc": "2026-11-30T16:02:47Z",
@@ -4324,6 +4910,12 @@
       "title": "Alanyaspor - Konyaspor | 13. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
       "publishedUtc": "2026-11-30T16:02:40Z",
       "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "JldIa-pCM6k",
+      "title": "Brazil v Mozambique | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "publishedUtc": "2026-11-30T16:01:10Z",
+      "channel": "FIFA"
     },
     {
       "id": "qxTolNFuVq0",
@@ -4342,6 +4934,24 @@
       "title": "ETTA EYONG, guía por un día en VALENCIA",
       "publishedUtc": "2026-11-30T15:44:19Z",
       "channel": "LaLiga"
+    },
+    {
+      "id": "r-zLpkWMpFg",
+      "title": "Croatia v Uruguay | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "publishedUtc": "2026-11-30T15:35:27Z",
+      "channel": "FIFA"
+    },
+    {
+      "id": "VoKyXTu9qH4",
+      "title": "Italy v Tajikistan | HIGHLIGHTS | FIFA U-17 World Cup 2026",
+      "publishedUtc": "2026-11-30T15:10:27Z",
+      "channel": "FIFA"
+    },
+    {
+      "id": "CA9Y1XN8OAo",
+      "title": "HIGHLIGHTS | Brighton U21 v Southampton U21 | PL2",
+      "publishedUtc": "2026-11-30T15:06:57Z",
+      "channel": "Brighton & Hove Albion"
     },
     {
       "id": "tBXQAWppyJE",
@@ -4386,6 +4996,12 @@
       "channel": "Sport TV"
     },
     {
+      "id": "UJRSQ2WfKZE",
+      "title": "10-Minute Match | Mbappe Equals Messi | France Progress Past Paraguay | 2026 World Cup",
+      "publishedUtc": "2026-11-30T10:30:21Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "n8mfSbUeSMM",
       "title": "Fenerbahçe - Erzurumspor FK Maçının Tartışmalı Pozisyonları | Trio",
       "publishedUtc": "2026-11-30T09:13:13Z",
@@ -4408,6 +5024,18 @@
       "title": "Beşiktaş vs Galatasaray | 90 Dakika Full Maç | Trendyol Süper Lig",
       "publishedUtc": "2026-11-30T09:00:07Z",
       "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "Rdm_xCQZYIU",
+      "title": "Switzerland v Colombia | Round of 16 | 2026 World Cup EXTENDED HIGHLIGHTS",
+      "publishedUtc": "2026-11-30T06:30:24Z",
+      "channel": "FIFA"
+    },
+    {
+      "id": "gYgisl-JGXk",
+      "title": "GOALS & HIGHLIGHTS | IR Iran 2 - 2 New Zealand | 2026 World Cup",
+      "publishedUtc": "2026-11-30T02:30:09Z",
+      "channel": "FIFA"
     },
     {
       "id": "PF3DQTmXb4o",
@@ -4698,6 +5326,12 @@
       "channel": "DAZN Portugal"
     },
     {
+      "id": "wz8MXEXUQ8w",
+      "title": "Last Dance For Ronaldo | Portugal v Spain | 2026 World Cup EXTENDED HIGHLIGHTS",
+      "publishedUtc": "2026-11-29T22:30:36Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "xYcxQAEYObU",
       "title": "Resumo | Real Sociedad 2-4 Sevilla | LALIGA 26/27",
       "publishedUtc": "2026-11-29T22:27:56Z",
@@ -4738,6 +5372,12 @@
       "title": "EVERY Goal In Matchweek 12 | 2026/27 Premier League Highlights",
       "publishedUtc": "2026-11-29T22:01:16Z",
       "channel": "Premier League"
+    },
+    {
+      "id": "rtr_aDWDIzI",
+      "title": "HIGHLIGHTS | Brighton v Newcastle | Premier League",
+      "publishedUtc": "2026-11-29T22:00:27Z",
+      "channel": "Brighton & Hove Albion"
     },
     {
       "id": "_4qWPWM0ekE",
@@ -4908,6 +5548,12 @@
       "channel": "DAZN Portugal"
     },
     {
+      "id": "9idTiJFgIuk",
+      "title": "10-Minute Match | Messi Meets Vozinha | Argentina v Cabo Verde | 2026 World Cup",
+      "publishedUtc": "2026-11-29T18:30:28Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "Ws8Ae7ROk3I",
       "title": "Golo de Timber | Arsenal 2-2 Man City | Premier League 26/27",
       "publishedUtc": "2026-11-29T18:22:40Z",
@@ -4942,6 +5588,12 @@
       "title": "Golo de Enzo Fernandez | Arsenal 1-2 Man City | Premier League 26/27",
       "publishedUtc": "2026-11-29T17:45:28Z",
       "channel": "DAZN Portugal"
+    },
+    {
+      "id": "y5VxBO3N-Wg",
+      "title": "POST-MATCH | Hurzeler & De Cuyper | Brighton v Newcastle | Premier League",
+      "publishedUtc": "2026-11-29T17:42:59Z",
+      "channel": "Brighton & Hove Albion"
     },
     {
       "id": "v-mcSpNyC4o",
@@ -5112,6 +5764,12 @@
       "channel": "beIN SPORTS Türkiye"
     },
     {
+      "id": "YeCYqZicIqs",
+      "title": "10-Minute Match | Salah Survives Shootout | Australia v Egypt | 2026 World Cup",
+      "publishedUtc": "2026-11-29T14:30:19Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "AVTaRsRCtR8",
       "title": "Resumo | Everton 1-1 Liverpool | Premier League 26/27",
       "publishedUtc": "2026-11-29T14:25:38Z",
@@ -5166,6 +5824,12 @@
       "channel": "beIN SPORTS Türkiye"
     },
     {
+      "id": "xB1aVksbDL4",
+      "title": "Ecuador Secure Knockout Spot By Beating Germany | 2026 World Cup Match Highlights",
+      "publishedUtc": "2026-11-29T10:30:26Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "QrXBQ-d-GOQ",
       "title": "Formula 1 Audi Takım Patronu Mattia Binotto Özel Röportajı",
       "publishedUtc": "2026-11-29T10:13:01Z",
@@ -5176,6 +5840,18 @@
       "title": "Je voelt het of je voelt het niet.",
       "publishedUtc": "2026-11-29T06:45:16Z",
       "channel": "AFC Ajax"
+    },
+    {
+      "id": "NKsMbfxLF18",
+      "title": "4 Goals In 60 Seconds | Tunisia v Japan | World Cup 2026",
+      "publishedUtc": "2026-11-29T06:30:20Z",
+      "channel": "FIFA"
+    },
+    {
+      "id": "xWZ7EI1r0MU",
+      "title": "60 Seconds: Late Uruguay Equaliser Denies Saudi Arabia | 2026 World Cup",
+      "publishedUtc": "2026-11-29T02:30:34Z",
+      "channel": "FIFA"
     },
     {
       "id": "xWz2xe_UOeo",
@@ -5238,6 +5914,12 @@
       "channel": "SPFL"
     },
     {
+      "id": "echrCvkwM8s",
+      "title": "Uzbekistan vs Papua New Guinea Highlights | FIFA Women's World Cup Brazil 2027™ Play-Off Tournament",
+      "publishedUtc": "2026-11-28T23:24:35Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "FFZGBuX7id4",
       "title": "Resumo: Vitória SC 1-1 Estrela Amadora - Liga Portugal Betclic | sport tv",
       "publishedUtc": "2026-11-28T23:18:19Z",
@@ -5278,6 +5960,12 @@
       "title": "Thuram Scores Twice in Inter Haul! | INTER-GENOA | HIGHLIGHTS | Serie A 2026/27",
       "publishedUtc": "2026-11-28T22:36:55Z",
       "channel": "Serie A"
+    },
+    {
+      "id": "BsdJ1v1-OCg",
+      "title": "Hosts Keep Hopes Alive | USA v Bosnia and Herzegovina | 2026 World Cup EXTENDED HIGHLIGHTS",
+      "publishedUtc": "2026-11-28T22:30:09Z",
+      "channel": "FIFA"
     },
     {
       "id": "9onedlzOQ90",
@@ -5326,6 +6014,12 @@
       "title": "Estrela Amadora, Penálti, K. Höög Jansson, 33m | Vitória SC - Estrela Amadora (Liga 26/27 #12)",
       "publishedUtc": "2026-11-28T21:47:10Z",
       "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "sOcv_ytbv_A",
+      "title": "Ghana vs Ecuador Highlights | FIFA Women's World Cup Brazil 2027™ Play-Off Tournament",
+      "publishedUtc": "2026-11-28T21:42:44Z",
+      "channel": "FIFA"
     },
     {
       "id": "fQuQhodQeQ4",
@@ -5502,6 +6196,12 @@
       "channel": "DAZN Portugal"
     },
     {
+      "id": "t_Zb5-b4cOM",
+      "title": "Kane Keeps England Alive | Congo DR Bow Out | 2026 World Cup EXTENDED HIGHLIGHTS",
+      "publishedUtc": "2026-11-28T18:30:28Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "24hGOZQVAvw",
       "title": "Golo de Lee Kang-In | Elche 0-2 Atl Madrid | LALIGA 26/27",
       "publishedUtc": "2026-11-28T18:28:54Z",
@@ -5518,6 +6218,12 @@
       "title": "Resumo: Arouca 0-0 Rio Ave - Liga Portugal Betclic | sport tv",
       "publishedUtc": "2026-11-28T18:23:57Z",
       "channel": "Sport TV"
+    },
+    {
+      "id": "hJKkoZFxg_4",
+      "title": "Chinese Taipei vs South Africa Highlights | FIFA Women's World Cup Brazil 2027™ Play-Off Tournament",
+      "publishedUtc": "2026-11-28T18:18:49Z",
+      "channel": "FIFA"
     },
     {
       "id": "-7Pwur6Sd0c",
@@ -5682,6 +6388,12 @@
       "channel": "Sport TV"
     },
     {
+      "id": "fwxfkAmtAGk",
+      "title": "10-Minute Match | Round of 32 | France v Sweden | 2026 World Cup",
+      "publishedUtc": "2026-11-28T14:30:19Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "V6f-xI2HZcQ",
       "title": "Resumo: AFS 3-3 Leixões - Liga Portugal Meu Super | sport tv",
       "publishedUtc": "2026-11-28T13:56:13Z",
@@ -5718,6 +6430,12 @@
       "channel": "Ligue 1"
     },
     {
+      "id": "AotcXmY0OtQ",
+      "title": "10-Minute Match | Round of 32 | Paraguay v Germany | 2026 World Cup",
+      "publishedUtc": "2026-11-28T10:30:00Z",
+      "channel": "FIFA"
+    },
+    {
       "id": "T7b7XkTh2cw",
       "title": "Brest - Paris FC | 12. Hafta MAÇ ÖZETİ | Ligue 1 McDonald's - 2026/2027",
       "publishedUtc": "2026-11-28T09:19:34Z",
@@ -5736,46 +6454,10 @@
       "channel": "beIN SPORTS Türkiye"
     },
     {
-      "id": "ltgAnrT1A3c",
-      "title": "Portieri Decisivi al Penzo | VENEZIA-BOLOGNA | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
-      "publishedUtc": "2026-11-28T01:44:11Z",
-      "channel": "Serie A"
-    },
-    {
-      "id": "gxvls8Nxi0w",
-      "title": "Resumo: Marítimo 1-2 Nacional (Liga 26/27 #12)",
-      "publishedUtc": "2026-11-27T22:50:49Z",
-      "channel": "VSPORTS - Liga Portugal"
-    },
-    {
-      "id": "2EyNu576Bc0",
-      "title": "The Goalies Decide It All | VENEZIA-BOLOGNA | HIGHLIGHTS | Serie A 2026/27",
-      "publishedUtc": "2026-11-27T22:48:43Z",
-      "channel": "Serie A"
-    },
-    {
-      "id": "gBQccR8UF-A",
-      "title": "NA FINAL, O RESPEITO TAMBÉM É PROTAGONISTA | CONMEBOL LIBERTADORES",
-      "publishedUtc": "2026-11-27T22:45:26Z",
-      "channel": "CONMEBOL Libertadores"
-    },
-    {
-      "id": "_I2utlV5vUw",
-      "title": "Golo S. Bamba: Marítimo (1)-2 Nacional (Liga 26/27 #12)",
-      "publishedUtc": "2026-11-27T22:28:53Z",
-      "channel": "VSPORTS - Liga Portugal"
-    },
-    {
-      "id": "ivE_ReeHS_E",
-      "title": "Marítimo, Expulsão, Romain Correia, 89m | Marítimo - Nacional (Liga 26/27 #12)",
-      "publishedUtc": "2026-11-27T22:28:16Z",
-      "channel": "VSPORTS - Liga Portugal"
-    },
-    {
-      "id": "t3BiEKJuNhc",
-      "title": "Resumo | Nottm 3-2 Chelsea | Premier League 26/27",
-      "publishedUtc": "2026-11-27T22:26:13Z",
-      "channel": "DAZN Portugal"
+      "id": "h5HabIjyBBQ",
+      "title": "10-Minute Match | Round of 16 | USA v Belgium | 2026 World Cup EXTENDED HIGHLIGHTS",
+      "publishedUtc": "2026-11-28T06:30:19Z",
+      "channel": "FIFA"
     }
   ]
 }
