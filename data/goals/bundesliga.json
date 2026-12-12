@@ -3418,6 +3418,164 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401884701": {
+      "kickoffUtc": "2026-12-12T14:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-310692",
+          "scorerName": "Lukas Petkov",
+          "assistId": "espn-306991",
+          "assistName": "Noel Futkeu",
+          "teamId": "sv-elversberg",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-379180",
+          "scorerName": "Francis-Ikechukwu Onyeka",
+          "assistId": "espn-306991",
+          "assistName": "Noel Futkeu",
+          "teamId": "sv-elversberg",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-306991",
+          "scorerName": "Noel Futkeu",
+          "assistId": "espn-310692",
+          "assistName": "Lukas Petkov",
+          "teamId": "sv-elversberg",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-379180",
+          "scorerName": "Francis-Ikechukwu Onyeka",
+          "teamId": "sv-elversberg",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-386466",
+          "scorerName": "Deniz Zeitler",
+          "assistId": "espn-366370",
+          "assistName": "Jano Horst",
+          "teamId": "sc-paderborn-07",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401884703": {
+      "kickoffUtc": "2026-12-12T14:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-365332",
+          "scorerName": "Mikey Moore",
+          "assistId": "espn-228319",
+          "assistName": "Borna Sosa",
+          "teamId": "fc-cologne",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-365332",
+          "scorerName": "Mikey Moore",
+          "assistId": "espn-380795",
+          "assistName": "Said El Mala",
+          "teamId": "fc-cologne",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-380795",
+          "scorerName": "Said El Mala",
+          "teamId": "fc-cologne",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-274897",
+          "scorerName": "Christoph Baumgartner",
+          "teamId": "rb-leipzig",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-255355",
+          "scorerName": "Ragnar Ache",
+          "assistId": "espn-380795",
+          "assistName": "Said El Mala",
+          "teamId": "fc-cologne",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401884708": {
+      "kickoffUtc": "2026-12-12T14:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-268951",
+          "scorerName": "Chris Führich",
+          "teamId": "vfb-stuttgart",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-336595",
+          "scorerName": "Bilal El Khannouss",
+          "teamId": "vfb-stuttgart",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-324269",
+          "scorerName": "Tom Rothe",
+          "teamId": "1-fc-union-berlin",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401884709": {
+      "kickoffUtc": "2026-12-12T14:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-370703",
+          "scorerName": "Juma Bah",
+          "teamId": "borussia-dortmund",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-291629",
+          "scorerName": "Fábio Silva",
+          "teamId": "borussia-dortmund",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-281122",
+          "scorerName": "Felix Nmecha",
+          "assistId": "espn-240912",
+          "assistName": "Joey Veerman",
+          "teamId": "borussia-dortmund",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-186381",
+          "scorerName": "Serhou Guirassy",
+          "assistId": "espn-240912",
+          "assistName": "Joey Veerman",
+          "teamId": "borussia-dortmund",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-333837",
+          "scorerName": "Anton Kade",
+          "teamId": "fc-augsburg",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-308908",
+          "scorerName": "Fabian Rieder",
+          "assistId": "espn-306928",
+          "assistName": "Robin Fellhauer",
+          "teamId": "fc-augsburg",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

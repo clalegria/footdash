@@ -6523,6 +6523,168 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401880089": {
+      "kickoffUtc": "2026-12-12T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-395625",
+          "scorerName": "Fernando López",
+          "teamId": "wolverhampton-wanderers",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-205701",
+          "scorerName": "Mark Sykes",
+          "assistId": "espn-310173",
+          "assistName": "Camiel Neghli",
+          "teamId": "millwall",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401880090": {
+      "kickoffUtc": "2026-12-12T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-358577",
+          "scorerName": "Divine Mukasa",
+          "assistId": "espn-257256",
+          "assistName": "Manor Solomon",
+          "teamId": "west-ham-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-313229",
+          "scorerName": "Pablo",
+          "assistId": "espn-257256",
+          "assistName": "Manor Solomon",
+          "teamId": "west-ham-united",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401880092": {
+      "kickoffUtc": "2026-12-12T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-123518",
+          "scorerName": "Jordan Ayew",
+          "assistId": "espn-263132",
+          "assistName": "Harrison Burrows",
+          "teamId": "sheffield-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-251701",
+          "scorerName": "Ben Brereton Díaz",
+          "assistId": "espn-337083",
+          "assistName": "Oliver Arblaster",
+          "teamId": "sheffield-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-123518",
+          "scorerName": "Jordan Ayew",
+          "assistId": "espn-269276",
+          "assistName": "Rhys Norrington-Davies",
+          "teamId": "sheffield-united",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401880095": {
+      "kickoffUtc": "2026-12-12T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-293335",
+          "scorerName": "Zak Swanson",
+          "teamId": "birmingham-city",
+          "ownGoal": true
+        }
+      ]
+    },
+    "espn-401880097": {
+      "kickoffUtc": "2026-12-12T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-212520",
+          "scorerName": "Karlan Grant",
+          "assistId": "espn-237985",
+          "assistName": "Matthew Godden",
+          "teamId": "charlton-athletic",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297791",
+          "scorerName": "Eom Ji-Sung",
+          "assistId": "espn-297798",
+          "assistName": "Marko Stamenic",
+          "teamId": "swansea-city",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401880098": {
+      "kickoffUtc": "2026-12-12T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-378638",
+          "scorerName": "Jack Moylan",
+          "teamId": "cardiff-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-222154",
+          "scorerName": "Chris Willock",
+          "assistId": "espn-359218",
+          "assistName": "Calum Scanlon",
+          "teamId": "cardiff-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-378638",
+          "scorerName": "Jack Moylan",
+          "assistId": "espn-367502",
+          "assistName": "Cian Ashford",
+          "teamId": "cardiff-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-205024",
+          "scorerName": "Cyle Larin",
+          "teamId": "southampton",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-320915",
+          "scorerName": "Yousef Salech",
+          "assistId": "espn-293212",
+          "assistName": "Ollie Tanner",
+          "teamId": "cardiff-city",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401880100": {
+      "kickoffUtc": "2026-12-12T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-223547",
+          "scorerName": "Sammie Szmodics",
+          "assistId": "espn-330607",
+          "assistName": "Bobby Clark",
+          "teamId": "derby-county",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

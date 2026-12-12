@@ -1992,6 +1992,30 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401896804": {
+      "kickoffUtc": "2026-12-12T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-268225",
+          "scorerName": "Stefanos Strougis",
+          "teamId": "kalamata",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-284388",
+          "scorerName": "Djibril Diarra",
+          "teamId": "kalamata",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-287476",
+          "scorerName": "Youssouph Badji",
+          "teamId": "panetolikos",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

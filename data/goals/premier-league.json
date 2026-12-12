@@ -3655,6 +3655,57 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401878743": {
+      "kickoffUtc": "2026-12-12T15:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401878744": {
+      "kickoffUtc": "2026-12-12T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-359651",
+          "scorerName": "Matias Fernandez-Pardo",
+          "assistId": "espn-172836",
+          "assistName": "Jacob Murphy",
+          "teamId": "newcastle-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-359651",
+          "scorerName": "Matias Fernandez-Pardo",
+          "assistId": "espn-172836",
+          "assistName": "Jacob Murphy",
+          "teamId": "newcastle-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-243440",
+          "scorerName": "Dara O'Shea",
+          "teamId": "newcastle-united",
+          "ownGoal": true
+        }
+      ]
+    },
+    "espn-401879206": {
+      "kickoffUtc": "2026-12-12T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-307657",
+          "scorerName": "Jaidon Anthony",
+          "teamId": "brentford",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-284490",
+          "scorerName": "Keane Lewis-Potter",
+          "teamId": "brentford",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

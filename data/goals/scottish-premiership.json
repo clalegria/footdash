@@ -2512,6 +2512,59 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401878310": {
+      "kickoffUtc": "2026-12-12T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-280216",
+          "scorerName": "Charlie Reilly",
+          "teamId": "dundee",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-267784",
+          "scorerName": "George Stanger",
+          "teamId": "kilmarnock",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-198162",
+          "scorerName": "Greg Kiltie",
+          "teamId": "kilmarnock",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-198162",
+          "scorerName": "Greg Kiltie",
+          "teamId": "kilmarnock",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878312": {
+      "kickoffUtc": "2026-12-12T15:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401878313": {
+      "kickoffUtc": "2026-12-12T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-310321",
+          "scorerName": "Michael Forbes",
+          "teamId": "st-mirren",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-388604",
+          "scorerName": "Henry Fieldson",
+          "teamId": "st-mirren",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

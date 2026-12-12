@@ -2912,6 +2912,24 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401878923": {
+      "kickoffUtc": "2026-12-12T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-386841",
+          "scorerName": "Don-Angelo Konadu",
+          "teamId": "lommel-sk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3135529",
+          "scorerName": "Anthony Philips",
+          "teamId": "kv-kortrijk",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
