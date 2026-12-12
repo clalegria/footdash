@@ -994,6 +994,8 @@ button {
   align-self: center;
   z-index: 2;
   height: 16px;
+  /* Overhangs the 16px split row instead of growing it (it is 20px on wider screens), so the calendar never moves. */
+  margin-block: -4px;
   padding: 0 6px;
   border: 1px solid var(--color-primary);
   border-radius: var(--radius);

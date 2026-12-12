@@ -3,26 +3,6 @@ import type { InterestFilter } from "../../lib/dashboard.js";
 import type { DashView } from "../../lib/tablesView.js";
 import { useLang } from "../LangProvider.js";
 
-/** A 2x2 grid of squares: every match. */
-function AllIcon() {
-  return (
-    <svg
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="1.8"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      aria-hidden="true"
-    >
-      <rect x="4" y="4" width="6" height="6" />
-      <rect x="14" y="4" width="6" height="6" />
-      <rect x="4" y="14" width="6" height="6" />
-      <rect x="14" y="14" width="6" height="6" />
-    </svg>
-  );
-}
-
 const STAR = "M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z";
 
 /** One filled star: the main teams. */
@@ -198,7 +178,7 @@ type InterestRailProps = {
   onToggleGoals: () => void;
 };
 
-/** The left rail's bottom part: three icon buttons choosing which matches the calendar shows. */
+/** The left rail's bottom part: two filter buttons, each on or off; with both off the calendar shows every match. */
 export function InterestRail({
   value,
   overridden,
@@ -208,7 +188,6 @@ export function InterestRail({
 }: InterestRailProps) {
   const { t } = useLang();
   const options: Array<{ value: InterestFilter; label: string; icon: ReactNode }> = [
-    { value: "all", label: t.interestAll, icon: <AllIcon /> },
     { value: "main", label: t.interestMain, icon: <MainIcon /> },
     { value: "mainSecondary", label: t.interestMainSecondary, icon: <MainSecondaryIcon /> },
   ];

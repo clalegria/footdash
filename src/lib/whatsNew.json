@@ -31,8 +31,8 @@
         "pt": "Melhorado o algoritmo que tenta associar os vídeos do YouTube aos jogos - agora procura melhor os nomes abreviados das equipas nos títulos dos vídeos."
       },
       {
-        "en": "Clicking the active main or main and secondary filter again turns it off and shows all matches.",
-        "pt": "Clicar outra vez no filtro ativo de principais ou principais + secundárias desliga-o e mostra todos os jogos."
+        "en": "Removed the calendar's All button, as it was no longer needed: the main and main and secondary filters now turn on and off with a click.",
+        "pt": "Removido o botão Todos do calendário, que já não era necessário: os filtros de principais e de principais + secundárias ligam-se e desligam-se com um clique."
       },
       {
         "en": "Added an option in Settings, Display, to show the score after each goal in a match’s goals, e.g. (2-1).",

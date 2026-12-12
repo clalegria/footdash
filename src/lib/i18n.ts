@@ -129,7 +129,6 @@ export type Dictionary = {
   /** The divider's action while tables are short: restore them. */
   fullTables: string;
   interestGroup: string;
-  interestAll: string;
   interestMain: string;
   interestMainSecondary: string;
   /** Added to the interest buttons tooltip while a competition or team filter overrides them. */
@@ -430,7 +429,6 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     moreRoomForMatches: "Mais espaço para os jogos",
     fullTables: "Classificações completas",
     interestGroup: "Filtrar jogos por interesse",
-    interestAll: "Todos",
     interestMain: "Principais",
     interestMainSecondary: "Principais + secundárias",
     interestOverridden: "em pausa: filtro de competição ou equipa ativo",
@@ -884,7 +882,6 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     moreRoomForMatches: "More room for matches",
     fullTables: "Full tables",
     interestGroup: "Filter matches by interest",
-    interestAll: "All",
     interestMain: "Main",
     interestMainSecondary: "Main + secondary",
     interestOverridden: "paused: a competition or team filter is on",
