@@ -1,7 +1,8 @@
 /**
  * The order of one league table: points, then the league's first tie-break rule from config
  * (`tiebreak`: goal difference, wins, or head-to-head). Shared by the browser's live tables
- * (src/live/table.ts) and the ingest's movement arrows (scripts/ingest/movement.ts).
+ * (src/live/table.ts) and the ingest's movement arrows (scripts/ingest/movement.ts), which both
+ * use `placeMovers` to keep ESPN's order for teams that did not play and place only the others.
  *
  * This is an approximation: real rules have more steps, so rows still level after that keep
  * the snapshot's order (their `position`).
@@ -75,4 +76,43 @@ export function sortTable(
     });
   }
   return rows.sort((a, b) => b.points - a.points || byGoals(a, b));
+}
+
+/**
+ * One table's rows in their final order, where only the `movers` (teams of the table that played
+ * a match this order must account for) are placed by our sort; every other team keeps ESPN's
+ * relative order (its `position`). Each mover goes just before the first row our sort ranks below it.
+ * Returns a new array; `rows` and their positions are not changed or renumbered.
+ */
+export function placeMovers(
+  rows: StandingRow[],
+  movers: Set<string>,
+  tiebreak: "head-to-head" | "wins" | undefined,
+  results: LeagueResult[],
+): StandingRow[] {
+  // Our full order, on a copy so `rows` keeps its own. Each team's rank in it.
+  const ours = sortTable([...rows], tiebreak, results);
+  const ourRank = new Map<string, number>();
+  ours.forEach((row, i) => {
+    ourRank.set(row.teamId, i + 1);
+  });
+
+  // Start with the teams that did not play, in ESPN's order (the positions)...
+  const table = rows.filter((row) => !movers.has(row.teamId));
+  table.sort((a, b) => a.position - b.position);
+  // ...then place each mover, in our order, just before the first row we rank below it.
+  const placed = ours.filter((row) => movers.has(row.teamId));
+  for (const mover of placed) {
+    const moverRank = ourRank.get(mover.teamId) ?? 0;
+    let at = table.length;
+    for (let i = 0; i < table.length; i++) {
+      const other = table[i];
+      if (other !== undefined && (ourRank.get(other.teamId) ?? 0) > moverRank) {
+        at = i;
+        break;
+      }
+    }
+    table.splice(at, 0, mover);
+  }
+  return table;
 }

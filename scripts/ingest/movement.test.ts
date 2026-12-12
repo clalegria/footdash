@@ -170,6 +170,31 @@ describe("positionsBefore", () => {
     expect(positionOf(positions, "y")).toBe(10);
   });
 
+  it("keeps ESPN's order for teams that did not play, even where our sort disagrees", () => {
+    // Liga Portugal shape: ESPN orders the teams level on 21 by head-to-head, so it has Gil (gd 4),
+    // Académico (gd -1), Braga (gd 3) in that order. Académico drew 1-1 with Arouca in the window.
+    const rows = [
+      rowOf("t1", 1, 40, { gd: 20 }),
+      rowOf("t2", 2, 38, { gd: 18 }),
+      rowOf("t3", 3, 30, { gd: 12 }),
+      rowOf("t4", 4, 25, { gd: 9 }),
+      rowOf("arouca", 5, 22, { gd: 6, gf: 16, ga: 10 }),
+      rowOf("gil", 6, 21, { gd: 4 }),
+      rowOf("academico", 7, 21, { gd: -1 }),
+      rowOf("braga", 8, 21, { gd: 3 }),
+      rowOf("other", 9, 18, { gd: -3 }),
+    ];
+    const window = matchOf("m1", "academico", "arouca", { home: 1, away: 1 }, INSIDE);
+    const positions = positionsBefore(rows, [window], SINCE, NOW);
+    // Before the draw Académico had 20 points: below Braga, so 8th and Braga 7th.
+    expect(positionOf(positions, "academico")).toBe(8);
+    expect(positionOf(positions, "braga")).toBe(7);
+    // Gil did not play and did not move; Arouca had 21 and a better goal difference than Gil: still 5th.
+    expect(positionOf(positions, "gil")).toBe(6);
+    expect(positionOf(positions, "arouca")).toBe(5);
+    expect(positionOf(positions, "other")).toBe(9);
+  });
+
   it("does not change the standings it is given", () => {
     const rows = today();
     const matches = [matchOf("m1", "c", "a", { home: 2, away: 0 }, INSIDE)];

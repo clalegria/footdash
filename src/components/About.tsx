@@ -306,6 +306,10 @@ const KNOWN_ISSUES: readonly { en: string; pt: string }[] = [
     en: "Your settings are saved in this browser only: they don’t follow you to another device.",
     pt: "As definições ficam guardadas apenas neste browser: não passam para outro dispositivo.",
   },
+  {
+    en: "The order of teams within league tables isn’t always 100% correct when teams have the same number of points, and there might be occasional bugs with the ▲▼ arrows next to teams. Those are meant to show if a team has moved up or down in the last 3 days, but the logic to show them or not might not always be 100% correct.",
+    pt: "A ordem das equipas nas tabelas das ligas nem sempre está 100% correta quando há equipas com o mesmo número de pontos, e pode haver erros ocasionais nas setas ▲▼ junto às equipas. Servem para mostrar se uma equipa subiu ou desceu nos últimos 3 dias, mas a lógica que decide mostrá-las ou não pode nem sempre estar 100% correta.",
+  },
 ];
 
 function KnownIssues({ lang }: { lang: Lang }) {

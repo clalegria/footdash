@@ -286,7 +286,8 @@ describe("liveStandings", () => {
       base,
       checkOf({ m1: { status: "LIVE", score: { home: 0, away: 0 } } }),
     );
-    expect(orderOf(rows)).toEqual(["b", "a", "c", "d", "e"]);
+    // None of a, b, c plays, so they keep ESPN's order (a, c, b) instead of the mini-table's.
+    expect(orderOf(rows)).toEqual(["a", "c", "b", "d", "e"]);
   });
 
   it("counts a live match between two tied teams in the head-to-head", () => {
@@ -304,6 +305,66 @@ describe("liveStandings", () => {
     );
     expect(byTeam(rows, "a").points).toBe(byTeam(rows, "b").points);
     expect(orderOf(rows)).toEqual(["b", "a", "c"]);
+  });
+
+  it("keeps teams that are not playing in ESPN's order", () => {
+    // a, b, c level on 33 in ESPN's order; the head-to-head results alone would put c first.
+    const base = snapshotOf(
+      [
+        rowOf("a", 1, 33, { gd: 28 }),
+        rowOf("b", 2, 33, { gd: 19 }),
+        rowOf("c", 3, 33, { gd: 16 }),
+        rowOf("d", 4, 10),
+        rowOf("e", 5, 9),
+      ],
+      [matchOf("m1", "d", "e")],
+      [],
+      {
+        competitions: [leagueOf("head-to-head")],
+        results: [resultOf("c", "a", 3, 1), resultOf("c", "b", 2, 0), resultOf("a", "b", 1, 0)],
+      },
+    );
+    const rows = liveStandings(
+      base,
+      checkOf({ m1: { status: "LIVE", score: { home: 1, away: 0 } } }),
+    );
+    expect(orderOf(rows)).toEqual(["a", "b", "c", "d", "e"]);
+    expect(byTeam(rows, "a").position).toBe(1);
+    expect(byTeam(rows, "b").position).toBe(2);
+    expect(byTeam(rows, "c").position).toBe(3);
+  });
+
+  it("places a team that climbs among teams that are not playing", () => {
+    const base = snapshotOf(
+      [
+        rowOf("a", 1, 30),
+        rowOf("b", 2, 25),
+        rowOf("c", 3, 20),
+        rowOf("d", 4, 19),
+        rowOf("e", 5, 18),
+        rowOf("f", 6, 1),
+      ],
+      [matchOf("m1", "e", "f")],
+    );
+    // e wins and goes to 21 points: past c and d, still behind b.
+    const rows = liveStandings(
+      base,
+      checkOf({ m1: { status: "LIVE", score: { home: 1, away: 0 } } }),
+    );
+    expect(orderOf(rows)).toEqual(["a", "b", "e", "c", "d", "f"]);
+  });
+
+  it("orders two playing teams by our sort relative to each other", () => {
+    const base = snapshotOf(
+      [rowOf("a", 1, 30), rowOf("b", 2, 20), rowOf("c", 3, 19), rowOf("d", 4, 5)],
+      [matchOf("m1", "c", "b")],
+    );
+    // c wins 2-0: c on 22, b on 20, both placed relative to each other and to untouched a and d.
+    const rows = liveStandings(
+      base,
+      checkOf({ m1: { status: "LIVE", score: { home: 2, away: 0 } } }),
+    );
+    expect(orderOf(rows)).toEqual(["a", "c", "b", "d"]);
   });
 
   it("falls back to goal difference when the snapshot has no results", () => {

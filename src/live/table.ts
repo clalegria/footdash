@@ -5,10 +5,11 @@
  * This is an approximation. It follows each league's first tie-break rule from config
  * (`tiebreak`: goal difference, wins, or head-to-head), but real rules have more steps (some
  * leagues only use head-to-head once both games are played), so rows still level after that
- * keep the snapshot's order.
+ * keep the snapshot's order. Because it is an approximation, teams not in a live match keep
+ * ESPN's order; only the teams playing are placed by it.
  */
 
-import { sortTable } from "../lib/tableOrder.js";
+import { placeMovers } from "../lib/tableOrder.js";
 import type { LeagueResult, Match, ResultLetter, Snapshot, StandingRow } from "../model.js";
 import { allMatches } from "./index.js";
 import type { LiveCheck } from "./types.js";
@@ -66,8 +67,9 @@ function matchesToAdd(base: Snapshot, check: LiveCheck): Match[] {
 }
 
 /**
- * The standings with the live results added, re-sorted by points and then the competition's
- * tie-break (see the header). `base` is the raw snapshot, before `applyLiveCheck`.
+ * The standings with the live results added. Teams not in a live match keep ESPN's order; only
+ * the playing teams are placed by points and then the competition's tie-break (see the header).
+ * `base` is the raw snapshot, before `applyLiveCheck`.
  * A table nothing touched comes back as it was; no input is changed.
  */
 export function liveStandings(base: Snapshot, check: LiveCheck): StandingRow[] {
@@ -118,7 +120,15 @@ export function liveStandings(base: Snapshot, check: LiveCheck): StandingRow[] {
     );
     // No snapshot results for the competition (an old snapshot): head-to-head can't be judged.
     const hasResults = (base.results ?? []).some((r) => r.competitionId === first.competitionId);
-    const table = sortTable(members, competition?.tiebreak, hasResults ? results : []);
+    // Teams in a live match of this table; the rest keep ESPN's order.
+    const playing = new Set<string>();
+    for (const result of added) {
+      if (result.competitionId !== first.competitionId) continue;
+      if (teamIds.has(result.homeId)) playing.add(result.homeId);
+      if (teamIds.has(result.awayId)) playing.add(result.awayId);
+    }
+
+    const table = placeMovers(members, playing, competition?.tiebreak, hasResults ? results : []);
     table.forEach((row, i) => {
       row.position = i + 1;
     });

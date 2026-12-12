@@ -1,13 +1,14 @@
 /**
  * Where each team stood in its league table some days ago, for the ▲/▼ arrows. Nothing is
  * stored: the old table is today's table with the results of the last few days taken back
- * out, then sorted again. Pure: "now" and "since" are passed in.
+ * out. Pure: "now" and "since" are passed in.
  *
- * This is an approximation, like the live tables (src/live/table.ts): it sorts by points, goal
- * difference, goals scored, because ESPN's tables do so mid-season; rows still level keep ESPN's order.
+ * This is an approximation, like the live tables (src/live/table.ts): teams that did not play
+ * keep ESPN's relative order, and only the teams that did are placed, by points, goal
+ * difference, goals scored (`placeMovers`); rows still level keep ESPN's order.
  */
 
-import { sortTable } from "../../src/lib/tableOrder.js";
+import { placeMovers } from "../../src/lib/tableOrder.js";
 import type { Match, Snapshot, StandingRow } from "../../src/model.js";
 
 /** One table of the standings: a competition, and its group when it has groups. */
@@ -49,10 +50,9 @@ function withoutResult(row: StandingRow, goalsFor: number, goalsAgainst: number)
  * The position of every row of `standings` at `since`, keyed by `positionKey`.
  * `matches` are the competition's league matches (no knockout ties, whose teams also have
  * table rows). A finished match with a score that kicked off from `since` up to `now` is
- * taken back out of both teams' rows, when both sit in the same table. The rows are then
- * sorted by points, goal difference and goals scored. Today's rows are sorted the same way,
- * and a row whose rank is the same in both sorts keeps its position. A table with no such
- * match keeps every position it has.
+ * taken back out of both teams' rows, when both sit in the same table. Teams that did not play
+ * keep ESPN's relative order; the teams that did are placed among them by points, goal
+ * difference and goals scored. A table with no such match keeps every position it has.
  */
 export function positionsBefore(
   standings: StandingRow[],
@@ -73,7 +73,8 @@ export function positionsBefore(
     if (kickoffMs >= sinceMs) inWindow.push(match);
   }
 
-  const changed = new Set<string>();
+  // For each table something was taken out of: the teams that played those matches.
+  const moversByTable = new Map<string, Set<string>>();
   for (const match of inWindow) {
     if (match.score === undefined) continue;
     const homeIndex = rows.findIndex(
@@ -89,7 +90,11 @@ export function positionsBefore(
     if (home.group !== away.group) continue;
     rows[homeIndex] = withoutResult(home, match.score.home, match.score.away);
     rows[awayIndex] = withoutResult(away, match.score.away, match.score.home);
-    changed.add(tableKey(home));
+    const key = tableKey(home);
+    const movers = moversByTable.get(key) ?? new Set<string>();
+    movers.add(home.teamId);
+    movers.add(away.teamId);
+    moversByTable.set(key, movers);
   }
 
   const tableKeys = new Set(rows.map(tableKey));
@@ -97,25 +102,16 @@ export function positionsBefore(
   for (const key of tableKeys) {
     const members = rows.filter((row) => tableKey(row) === key);
     // A table nothing was taken out of keeps ESPN's order as it is.
-    if (!changed.has(key)) {
+    const movers = moversByTable.get(key);
+    if (movers === undefined) {
       for (const row of members) positions.set(positionKey(row), row.position);
       continue;
     }
-    // Today's table is sorted by the same rules, and a team moved by the difference of its rank
-    // in the two sorts, applied to ESPN's position. Comparing with ESPN's order directly would
-    // show arrows wherever our sort disagrees with ESPN's, even when nobody played.
-    // Their `position` is still today's, which settles level rows.
-    const todayMembers = standings
-      .filter((row) => tableKey(row) === key)
-      .map((row) => ({ ...row }));
-    const rankToday = new Map<string, number>();
-    sortTable(todayMembers, undefined, []).forEach((row, i) => {
-      rankToday.set(row.teamId, i + 1);
-    });
-    sortTable(members, undefined, []).forEach((row, i) => {
-      const moved = i + 1 - (rankToday.get(row.teamId) ?? i + 1);
-      const previous = Math.min(Math.max(row.position + moved, 1), members.length);
-      positions.set(positionKey(row), previous);
+    // Teams that did not play keep ESPN's relative order (their `position` is still today's);
+    // only the teams that played are placed by our sort, among them.
+    const before = placeMovers(members, movers, undefined, []);
+    before.forEach((row, i) => {
+      positions.set(positionKey(row), i + 1);
     });
   }
   return positions;
