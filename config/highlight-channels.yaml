@@ -92,3 +92,9 @@ channels:
     handle: FIFA # verify: channel_id is from the video page
     channel_id: UCpcTrCXblq78GZrTUTLWeBw
     competitions: [u17-world-cup]
+  # The club's own channel: "HIGHLIGHTS | Brighton v Monaco | UEFA Conference League", a day
+  # after full time. Also U21 matches and press conferences (no highlight word).
+  - name: Brighton & Hove Albion
+    handle: officialbhafc # verify: channel_id is from the video page
+    channel_id: UCf-cpC9WAdOsas19JHipukA
+    competitions: [conference-league]

@@ -164,6 +164,8 @@ then `eventsseason.php?id=&s=` the season's matches.
 | FC Bayern München | Club channel, fallback for DFB-Pokal: `… FC Bayern vs. Hertha BSC 6-1 \| DFB-Pokal Highlights`. Bayern's matches only. |
 | CONMEBOL Libertadores | **Clean**, PT-BR: `PALMEIRAS X ESTUDIANTES | MELHORES MOMENTOS | CONMEBOL LIBERTADORES 2026`, 1–3 h after full time (checked 2026-11-29, 100 uploads back to August). Same-pattern noise is filtered out: `GOL`/`GOLS` and `DISPUTA DE PÊNALTIS` clips naming both teams, and the women's `LIBERTADORES FEMININA`/`FEMENINA` with the same club names. Also round-up magazines, full old matches, and features. No region restriction listed; check playback in PT. |
 | FIFA | **Clean** for the U17 World Cup: `France v Italy \| Semi-Final \| HIGHLIGHTS \| FIFA U-17 World Cup 2026`, ~3 h after full time (checked 2026-12-12). Busy: senior World Cup highlights with catchy titles, 60-second cuts, draws. |
+| Brighton & Hove Albion | Club channel, **clean**: `HIGHLIGHTS \| Brighton v Monaco \| UEFA Conference League`, ~1 day after full time; also U21 matches and press conferences. |
+| Atalanta | Club channel, not used: its European highlights carry no highlight word (`Nevicata di Goal 🌨️ \| Riga-Atalanta 1-6 \| UECL League Phase MD5`), only a catchy line, like its interviews. |
 | Liga Portugal official | Magazines only; dropped from config. |
 
 - **A feed holds only the latest 15 uploads**, which on a matchday can span ~7 h (DAZN
