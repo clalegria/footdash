@@ -2712,6 +2712,18 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401937008": {
+      "kickoffUtc": "2026-12-13T12:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-422665",
+          "scorerName": "Sega Mbodji",
+          "teamId": "senegal-u17",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

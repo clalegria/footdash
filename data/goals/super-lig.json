@@ -3168,6 +3168,54 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401888224": {
+      "kickoffUtc": "2026-12-13T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-297074",
+          "scorerName": "Juan",
+          "teamId": "goztepe",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-222395",
+          "scorerName": "Marko Jevtovic",
+          "teamId": "konyaspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-361901",
+          "scorerName": "André Henrique",
+          "teamId": "goztepe",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297074",
+          "scorerName": "Juan",
+          "teamId": "goztepe",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401888225": {
+      "kickoffUtc": "2026-12-13T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-245506",
+          "scorerName": "Tayyib Talha Sanuc",
+          "teamId": "caykur-rizespor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-286948",
+          "scorerName": "Gennaro Borrelli",
+          "teamId": "caykur-rizespor",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

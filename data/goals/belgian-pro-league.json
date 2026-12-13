@@ -3026,6 +3026,30 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401878919": {
+      "kickoffUtc": "2026-12-13T12:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-277376",
+          "scorerName": "Adriano Bertaccini",
+          "teamId": "anderlecht",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-369978",
+          "scorerName": "Mihajlo Cvetkovic",
+          "teamId": "anderlecht",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-395942",
+          "scorerName": "Ali Maamar",
+          "teamId": "anderlecht",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

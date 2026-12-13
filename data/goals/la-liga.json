@@ -4462,6 +4462,38 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401882776": {
+      "kickoffUtc": "2026-12-13T13:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-300927",
+          "scorerName": "Copete",
+          "teamId": "atletico-madrid",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-211770",
+          "scorerName": "Umar Sadiq",
+          "assistId": "espn-264177",
+          "assistName": "Luis Rioja",
+          "teamId": "valencia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-166396",
+          "scorerName": "Alejandro Grimaldo",
+          "teamId": "atletico-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231618",
+          "scorerName": "Arnaut Danjuma",
+          "teamId": "valencia",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
