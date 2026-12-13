@@ -4721,6 +4721,20 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401875519": {
+      "kickoffUtc": "2026-12-13T15:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-122954",
+          "scorerName": "Bryan Linssen",
+          "assistId": "espn-306806",
+          "assistName": "Ahmetcan Kaplan",
+          "teamId": "nec-nijmegen",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

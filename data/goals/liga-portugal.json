@@ -3097,6 +3097,54 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401885370": {
+      "kickoffUtc": "2026-12-13T15:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-391113",
+          "scorerName": "Songa Chipyoka",
+          "teamId": "moreirense",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-304317",
+          "scorerName": "Georgios Koutsias",
+          "assistId": "espn-313915",
+          "assistName": "Pedro Bondo",
+          "teamId": "fc-famalicao",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-366820",
+          "scorerName": "Leonardo Vonic",
+          "teamId": "moreirense",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-362592",
+          "scorerName": "Víctor Rofino",
+          "assistId": "espn-229573",
+          "assistName": "Gil Dias",
+          "teamId": "fc-famalicao",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401885374": {
+      "kickoffUtc": "2026-12-13T15:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-362770",
+          "scorerName": "Markus Jensen",
+          "assistId": "espn-283177",
+          "assistName": "William Kokolo",
+          "teamId": "c-d-nacional",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

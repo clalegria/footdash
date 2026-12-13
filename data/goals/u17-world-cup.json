@@ -2724,6 +2724,36 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401937033": {
+      "kickoffUtc": "2026-12-13T16:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-422956",
+          "scorerName": "Jacopo Landi",
+          "teamId": "italy-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-416502",
+          "scorerName": "Ebrima Tunkara",
+          "teamId": "spain-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422972",
+          "scorerName": "Diego Perillo",
+          "teamId": "italy-u17",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-422978",
+          "scorerName": "Tommaso Casagrande",
+          "teamId": "italy-u17",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
