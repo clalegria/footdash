@@ -4735,6 +4735,32 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401875520": {
+      "kickoffUtc": "2026-12-13T19:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-197628",
+          "scorerName": "Julian Brandt",
+          "assistId": "espn-325609",
+          "assistName": "Oscar Gloukh",
+          "teamId": "ajax-amsterdam",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-394751",
+          "scorerName": "Morgan Costarelli",
+          "teamId": "sc-cambuur",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-295861",
+          "scorerName": "Oliver Edvardsen",
+          "teamId": "ajax-amsterdam",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

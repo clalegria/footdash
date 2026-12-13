@@ -3910,6 +3910,36 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401879207": {
+      "kickoffUtc": "2026-12-13T19:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-241187",
+          "scorerName": "Jean-Philippe Mateta",
+          "assistId": "espn-315668",
+          "assistName": "Darío Osorio",
+          "teamId": "crystal-palace",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-241187",
+          "scorerName": "Jean-Philippe Mateta",
+          "assistId": "espn-315668",
+          "assistName": "Darío Osorio",
+          "teamId": "crystal-palace",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-271170",
+          "scorerName": "Bryan Mbeumo",
+          "assistId": "espn-230945",
+          "assistName": "Marcus Rashford",
+          "teamId": "manchester-united",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

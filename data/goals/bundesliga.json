@@ -3688,6 +3688,36 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401884702": {
+      "kickoffUtc": "2026-12-13T18:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-398709",
+          "scorerName": "Christian Kofane",
+          "assistId": "espn-270670",
+          "assistName": "Moussa Diaby",
+          "teamId": "bayer-leverkusen",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-361258",
+          "scorerName": "Afonso Moreira",
+          "assistId": "espn-361212",
+          "assistName": "Ibrahim Maza",
+          "teamId": "bayer-leverkusen",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-301416",
+          "scorerName": "Malik Tillman",
+          "assistId": "espn-219294",
+          "assistName": "Aleix García",
+          "teamId": "bayer-leverkusen",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
