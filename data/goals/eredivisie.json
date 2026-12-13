@@ -4630,6 +4630,97 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401875512": {
+      "kickoffUtc": "2026-12-13T13:30:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401875518": {
+      "kickoffUtc": "2026-12-13T13:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-303648",
+          "scorerName": "Jacob Ondrejka",
+          "assistId": "espn-319297",
+          "assistName": "Tika De Jonge",
+          "teamId": "fc-groningen",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-289883",
+          "scorerName": "Brynjólfur Willumsson",
+          "assistId": "espn-351290",
+          "assistName": "Thom Van Bergen",
+          "teamId": "fc-groningen",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-303648",
+          "scorerName": "Jacob Ondrejka",
+          "teamId": "fc-groningen",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-365021",
+          "scorerName": "Gjivai Zechiël",
+          "teamId": "feyenoord-rotterdam",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-332573",
+          "scorerName": "Mika Mármol",
+          "teamId": "feyenoord-rotterdam",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-341711",
+          "scorerName": "Anis Hadj Moussa",
+          "assistId": "espn-365021",
+          "assistName": "Gjivai Zechiël",
+          "teamId": "feyenoord-rotterdam",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-351290",
+          "scorerName": "Thom Van Bergen",
+          "assistId": "espn-303648",
+          "assistName": "Jacob Ondrejka",
+          "teamId": "fc-groningen",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-351290",
+          "scorerName": "Thom Van Bergen",
+          "assistId": "espn-227420",
+          "assistName": "Etienne Vaessen",
+          "teamId": "fc-groningen",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-289883",
+          "scorerName": "Brynjólfur Willumsson",
+          "assistId": "espn-261212",
+          "assistName": "Marco Rente",
+          "teamId": "fc-groningen",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-287461",
+          "scorerName": "Jakub Moder",
+          "assistId": "espn-337084",
+          "assistName": "Givairo Read",
+          "teamId": "feyenoord-rotterdam",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-277106",
+          "scorerName": "Sem Steijn",
+          "teamId": "feyenoord-rotterdam",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

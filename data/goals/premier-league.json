@@ -3756,6 +3756,112 @@
           "ownGoal": true
         }
       ]
+    },
+    "espn-401878741": {
+      "kickoffUtc": "2026-12-13T14:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-265915",
+          "scorerName": "Wilson Isidor",
+          "assistId": "espn-290207",
+          "assistName": "Trai Hume",
+          "teamId": "sunderland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-275842",
+          "scorerName": "Dan Ndoye",
+          "teamId": "nottingham-forest",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-307114",
+          "scorerName": "Liam Delap",
+          "assistId": "espn-275842",
+          "assistName": "Dan Ndoye",
+          "teamId": "nottingham-forest",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-191574",
+          "scorerName": "Luke O'Nien",
+          "assistId": "espn-214188",
+          "assistName": "Nordi Mukiele",
+          "teamId": "sunderland",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878745": {
+      "kickoffUtc": "2026-12-13T14:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-132659",
+          "scorerName": "Pascal Gross",
+          "assistId": "espn-192278",
+          "assistName": "Diego Gómez",
+          "teamId": "brighton-hove-albion",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-387655",
+          "scorerName": "Charalambos Kostoulas",
+          "assistId": "espn-192278",
+          "assistName": "Diego Gómez",
+          "teamId": "brighton-hove-albion",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-340640",
+          "scorerName": "Tyler Dibling",
+          "assistId": "espn-311963",
+          "assistName": "Merlin Röhl",
+          "teamId": "everton",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878746": {
+      "kickoffUtc": "2026-12-13T14:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-231182",
+          "scorerName": "Kai Havertz",
+          "teamId": "arsenal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-279155",
+          "scorerName": "James Hill",
+          "assistId": "espn-245916",
+          "assistName": "Justin Kluivert",
+          "teamId": "afc-bournemouth",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-203669",
+          "scorerName": "Martin Ødegaard",
+          "teamId": "arsenal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-218522",
+          "scorerName": "Bruno Guimarães",
+          "teamId": "arsenal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-203669",
+          "scorerName": "Martin Ødegaard",
+          "assistId": "espn-303793",
+          "assistName": "Christos Tzolis",
+          "teamId": "arsenal",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

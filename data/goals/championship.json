@@ -6685,6 +6685,42 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401880096": {
+      "kickoffUtc": "2026-12-13T14:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-304073",
+          "scorerName": "Mathias Kvistgaarden",
+          "assistId": "espn-365340",
+          "assistName": "Jacob Wright",
+          "teamId": "norwich-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-312600",
+          "scorerName": "Freddie Draper",
+          "assistId": "espn-157747",
+          "assistName": "Adam Reach",
+          "teamId": "lincoln-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-245522",
+          "scorerName": "Recco Hackett-Fairchild",
+          "teamId": "lincoln-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-286947",
+          "scorerName": "Anthony Musaba",
+          "assistId": "espn-304073",
+          "assistName": "Mathias Kvistgaarden",
+          "teamId": "norwich-city",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

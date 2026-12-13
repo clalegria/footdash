@@ -2385,6 +2385,66 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401881728": {
+      "kickoffUtc": "2026-12-13T13:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-403407",
+          "scorerName": "Ismaël Guerti",
+          "teamId": "grazer-ak",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-329483",
+          "scorerName": "Oumar Diakité",
+          "teamId": "sk-sturm-graz",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-329483",
+          "scorerName": "Oumar Diakité",
+          "teamId": "sk-sturm-graz",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-221130",
+          "scorerName": "Otar Kiteishvili",
+          "teamId": "sk-sturm-graz",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401881731": {
+      "kickoffUtc": "2026-12-13T13:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-326475",
+          "scorerName": "Karim Konaté",
+          "teamId": "wolfsberger",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-336379",
+          "scorerName": "Marco Sulzner",
+          "teamId": "wolfsberger",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-362672",
+          "scorerName": "Anrie Chase",
+          "teamId": "rb-salzburg",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-388068",
+          "scorerName": "Valentin Zabransky",
+          "teamId": "rb-salzburg",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

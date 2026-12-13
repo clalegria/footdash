@@ -4155,6 +4155,58 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401874766": {
+      "kickoffUtc": "2026-12-13T14:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-213725",
+          "scorerName": "Ché Adams",
+          "assistId": "espn-210392",
+          "assistName": "Rolando Mandragora",
+          "teamId": "torino",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-204441",
+          "scorerName": "Nicolò Barella",
+          "assistId": "espn-219713",
+          "assistName": "Lautaro Martínez",
+          "teamId": "internazionale",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-210392",
+          "scorerName": "Rolando Mandragora",
+          "assistId": "espn-338266",
+          "assistName": "Gvidas Gineitis",
+          "teamId": "torino",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-219713",
+          "scorerName": "Lautaro Martínez",
+          "teamId": "internazionale",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-189974",
+          "scorerName": "Giovanni Simeone",
+          "assistId": "espn-338266",
+          "assistName": "Gvidas Gineitis",
+          "teamId": "torino",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-219713",
+          "scorerName": "Lautaro Martínez",
+          "assistId": "espn-204441",
+          "assistName": "Nicolò Barella",
+          "teamId": "internazionale",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

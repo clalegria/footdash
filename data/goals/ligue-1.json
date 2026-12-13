@@ -3359,6 +3359,26 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401876372": {
+      "kickoffUtc": "2026-12-13T14:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-315454",
+          "scorerName": "Noah Mbamba",
+          "assistId": "espn-258100",
+          "assistName": "Tosin Aiyegun",
+          "teamId": "lorient",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-397392",
+          "scorerName": "Gabin Bernardeau",
+          "teamId": "lorient",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
