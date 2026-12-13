@@ -2,91 +2,103 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-13T11:17:55.699Z",
+      "lastSuccessUtc": "2026-12-13T12:17:49.396Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-13T11:17:55.699Z",
+      "lastSuccessUtc": "2026-12-13T12:17:49.396Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-13T11:17:55.699Z",
+      "lastSuccessUtc": "2026-12-13T12:17:49.396Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-13T11:17:55.699Z",
+      "lastSuccessUtc": "2026-12-13T12:17:49.396Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-13T11:17:55.699Z",
+      "lastSuccessUtc": "2026-12-13T12:17:49.396Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-13T11:17:55.699Z",
+      "lastSuccessUtc": "2026-12-13T12:17:49.396Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-13T11:17:55.699Z",
+      "lastSuccessUtc": "2026-12-13T12:17:49.396Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-13T11:17:55.699Z",
+      "lastSuccessUtc": "2026-12-13T12:17:49.396Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-13T11:17:55.699Z",
+      "lastSuccessUtc": "2026-12-13T12:17:49.396Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-13T11:17:55.699Z",
+      "lastSuccessUtc": "2026-12-13T12:17:49.396Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-13T11:17:55.699Z",
+      "lastSuccessUtc": "2026-12-13T12:17:49.396Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-13T11:17:55.699Z",
+      "lastSuccessUtc": "2026-12-13T12:17:49.396Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-13T11:17:55.699Z",
+      "lastSuccessUtc": "2026-12-13T12:17:49.396Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-13T11:17:55.699Z",
+      "lastSuccessUtc": "2026-12-13T12:17:49.396Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-13T11:17:55.699Z",
+      "lastSuccessUtc": "2026-12-13T12:17:49.396Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-13T11:17:55.699Z",
+      "lastSuccessUtc": "2026-12-13T12:17:49.396Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-13T11:17:55.699Z",
+      "lastSuccessUtc": "2026-12-13T12:17:49.396Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "ss6KykWOs9k",
+      "title": "Palmeiras - Mamelodi Sundowns | MAÇ ÖZETİ | FIFA Intercontinental Cup",
+      "publishedUtc": "2026-12-13T12:08:44Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "_yw2g7ZKsEg",
+      "title": "Gil Vicente - Sporting Lizbon | 14. Hafta Maç ÖZETİ | Portekiz Ligi - 2026/27",
+      "publishedUtc": "2026-12-13T12:04:55Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
     {
       "id": "2pCSDgyRpaw",
       "title": "Highlights | ASFAR v Naegohyang Women’s FC | FIFA Women's Champions Cup 2027 Round Two",
@@ -6518,12 +6530,6 @@
       "title": "Golo de Szoboszlai | Everton 0-1 Liverpool | Premier League 26/27",
       "publishedUtc": "2026-11-29T12:37:52Z",
       "channel": "DAZN Portugal"
-    },
-    {
-      "id": "6ZMH7vx8u4A",
-      "title": "Champions League Priceless Moments From Matchday 5",
-      "publishedUtc": "2026-11-29T12:00:12Z",
-      "channel": "UEFA"
     }
   ]
 }
