@@ -2,91 +2,109 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-13T09:17:42.799Z",
+      "lastSuccessUtc": "2026-12-13T10:17:48.469Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-13T09:17:42.799Z",
+      "lastSuccessUtc": "2026-12-13T10:17:48.469Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-13T09:17:42.799Z",
+      "lastSuccessUtc": "2026-12-13T10:17:48.469Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-13T09:17:42.799Z",
+      "lastSuccessUtc": "2026-12-13T10:17:48.469Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-13T09:17:42.799Z",
+      "lastSuccessUtc": "2026-12-13T10:17:48.469Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-13T09:17:42.799Z",
+      "lastSuccessUtc": "2026-12-13T10:17:48.469Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-13T09:17:42.799Z",
+      "lastSuccessUtc": "2026-12-13T10:17:48.469Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-13T09:17:42.799Z",
+      "lastSuccessUtc": "2026-12-13T10:17:48.469Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-13T09:17:42.799Z",
+      "lastSuccessUtc": "2026-12-13T10:17:48.469Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-13T09:17:42.799Z",
+      "lastSuccessUtc": "2026-12-13T10:17:48.469Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-13T09:17:42.799Z",
+      "lastSuccessUtc": "2026-12-13T10:17:48.469Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-13T09:17:42.799Z",
+      "lastSuccessUtc": "2026-12-13T10:17:48.469Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-13T09:17:42.799Z",
+      "lastSuccessUtc": "2026-12-13T10:17:48.469Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-13T09:17:42.799Z",
+      "lastSuccessUtc": "2026-12-13T10:17:48.469Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-13T09:17:42.799Z",
+      "lastSuccessUtc": "2026-12-13T10:17:48.469Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-13T09:17:42.799Z",
+      "lastSuccessUtc": "2026-12-13T10:17:48.469Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-13T09:17:42.799Z",
+      "lastSuccessUtc": "2026-12-13T10:17:48.469Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "2pCSDgyRpaw",
+      "title": "Highlights | ASFAR v Naegohyang Women’s FC | FIFA Women's Champions Cup 2027 Round Two",
+      "publishedUtc": "2026-12-13T09:46:09Z",
+      "channel": "FIFA"
+    },
+    {
+      "id": "0rWBs-wWZk8",
+      "title": "Kane And Bellingham Secure Top Spot Of Group L For England v Panama | 2026 World Cup Highlights",
+      "publishedUtc": "2026-12-13T09:30:31Z",
+      "channel": "FIFA"
+    },
+    {
+      "id": "ScKKAp2FfPk",
+      "title": "Gil Vicente - Sporting Lizbon | 14. Hafta Maç ÖZETİ | Portekiz Ligi - 2026/27",
+      "publishedUtc": "2026-12-13T09:20:04Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
     {
       "id": "RwXTdP-9ZWs",
       "title": "Brest - Troyes | 14. Hafta MAÇ ÖZETİ | Ligue 1 McDonald's - 2026/2027",
@@ -6518,12 +6536,6 @@
       "title": "Ecuador Secure Knockout Spot By Beating Germany | 2026 World Cup Match Highlights",
       "publishedUtc": "2026-11-29T10:30:26Z",
       "channel": "FIFA"
-    },
-    {
-      "id": "QrXBQ-d-GOQ",
-      "title": "Formula 1 Audi Takım Patronu Mattia Binotto Özel Röportajı",
-      "publishedUtc": "2026-11-29T10:13:01Z",
-      "channel": "beIN SPORTS Türkiye"
     }
   ]
 }
