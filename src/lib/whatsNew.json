@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-13",
+    "items": [
+      {
+        "en": "Tried to improve compatibility with smaller resolution screens (the dashboard was originally designed for a 1440p screen): columns now try to adapt to the available space, horizontally and vertically. Also added a button to hide detail from the league tables (it hides form and assists), to make more space available if needed.",
+        "pt": "Tentei melhorar a compatibilidade com ecrãs de resolução mais baixa (o painel foi desenhado originalmente para um ecrã 1440p): as colunas tentam agora adaptar-se ao espaço disponível, na horizontal e na vertical. Adicionado também um botão para esconder detalhe das tabelas das ligas (esconde a forma e as assistências), para libertar espaço se for preciso."
+      },
+      {
+        "en": "The divider line between the league tables and the matches can now be dragged up and down freely - it now includes two small arrow buttons to the left that fully maximize either the league tables or the matches.",
+        "pt": "A linha divisória entre as tabelas das ligas e os jogos pode agora ser arrastada livremente para cima e para baixo - inclui agora dois pequenos botões com setas à esquerda que maximizam por completo as tabelas das ligas ou os jogos."
+      }
+    ]
+  },
+  {
     "date": "2026-12-12",
     "items": [
       {

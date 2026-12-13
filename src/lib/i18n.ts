@@ -74,8 +74,6 @@ export type Dictionary = {
   moveToMain: string;
   mainFull: (max: number) => string;
   mainLast: string;
-  /** Why an overflowed card cannot be moved to main: main shows only `n` columns. */
-  mainColumns: (n: number) => string;
   moveLeft: string;
   moveRight: string;
   /** The league card's trophy button: show the country's cups. */
@@ -108,6 +106,7 @@ export type Dictionary = {
   clearTeamFilter: string;
   showTeamMatches: (name: string) => string;
   viewGroup: string;
+  detailedColumns: string;
   viewMain: string;
   viewSecondary: string;
   viewNational: string;
@@ -126,6 +125,8 @@ export type Dictionary = {
   nationalLineOpen: (competition: string, status: string) => string;
   /** The divider's action while tables are full: shrink them. */
   moreRoomForMatches: string;
+  /** The divider's drag handle (label and tooltip). */
+  dragToResize: string;
   /** The divider's action while tables are short: restore them. */
   fullTables: string;
   interestGroup: string;
@@ -179,18 +180,11 @@ export type Dictionary = {
   roundSecondaryFrom: string;
   roundMainFrom: string;
   roundOff: string;
-  /** The Display tab: its three cards, and the stepper buttons ("Fewer"/"More" + the setting). */
+  /** The Display tab: its two cards. */
   groupAppearance: string;
-  groupLayout: string;
   groupLive: string;
   zoomHint: string;
-  calendarDaysHint: string;
   needsLiveScores: string;
-  stepFewer: string;
-  stepMore: string;
-  topColumns: string;
-  topColumnsHint: string;
-  calendarDays: string;
   clubColours: string;
   clubColoursHint: string;
   goalScores: string;
@@ -335,7 +329,6 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     moveToMain: "Passar para a principal",
     mainFull: (max) => `A principal já tem ${max} ligas`,
     mainLast: "A principal precisa de pelo menos 1 liga",
-    mainColumns: (n) => `A principal mostra ${n} colunas — muda em Definições`,
     moveLeft: "Mover para a esquerda",
     moveRight: "Mover para a direita",
     cups: "Taças",
@@ -405,6 +398,7 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     clearTeamFilter: "Limpar filtro da equipa",
     showTeamMatches: (name) => `Mostrar só os jogos de ${name}`,
     viewGroup: "Vista das classificações",
+    detailedColumns: "Colunas detalhadas",
     viewMain: "Clubes (principal)",
     viewSecondary: "Clubes (secundária)",
     viewNational: "Seleções",
@@ -428,6 +422,7 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     nationalLineOpen: (competition, status) => `${competition}, ${status}: abrir`,
     moreRoomForMatches: "Mais espaço para os jogos",
     fullTables: "Classificações completas",
+    dragToResize: "Arrastar para redimensionar",
     interestGroup: "Filtrar jogos por interesse",
     interestMain: "Principais",
     interestMainSecondary: "Principais + secundárias",
@@ -674,16 +669,9 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     roundMainFrom: "Principal a partir de",
     roundOff: "desligado",
     groupAppearance: "Aspeto",
-    groupLayout: "Disposição",
     groupLive: "Ao vivo",
     zoomHint: "Clica na percentagem para voltar a 100%",
-    calendarDaysHint: "Quantos dias o calendário mostra de uma vez",
     needsLiveScores: "Precisa dos resultados ao vivo",
-    stepFewer: "Menos",
-    stepMore: "Mais",
-    topColumns: "Colunas de tabelas",
-    topColumnsHint: "O que não couber na principal passa para a secundária.",
-    calendarDays: "Dias no calendário",
     clubColours: "Cores dos clubes",
     clubColoursHint: "Mostrar as cores dos clubes nas tabelas, golos e assistências e calendário",
     goalScores: "Resultado a cada golo",
@@ -789,7 +777,6 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     moveToMain: "Move to main",
     mainFull: (max) => `Main already has ${max} leagues`,
     mainLast: "Main needs at least 1 league",
-    mainColumns: (n) => `Main shows ${n} columns — change it in Settings`,
     moveLeft: "Move left",
     moveRight: "Move right",
     cups: "Cups",
@@ -858,6 +845,7 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     clearTeamFilter: "Clear team filter",
     showTeamMatches: (name) => `Show only ${name} matches`,
     viewGroup: "Tables view",
+    detailedColumns: "Detailed columns",
     viewMain: "Clubs (main)",
     viewSecondary: "Clubs (secondary)",
     viewNational: "National teams",
@@ -881,6 +869,7 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     nationalLineOpen: (competition, status) => `${competition}, ${status}: open`,
     moreRoomForMatches: "More room for matches",
     fullTables: "Full tables",
+    dragToResize: "Drag to resize",
     interestGroup: "Filter matches by interest",
     interestMain: "Main",
     interestMainSecondary: "Main + secondary",
@@ -1125,16 +1114,9 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     roundMainFrom: "Main from",
     roundOff: "off",
     groupAppearance: "Appearance",
-    groupLayout: "Layout",
     groupLive: "Live",
     zoomHint: "Click the percentage to go back to 100%",
-    calendarDaysHint: "How many days the calendar shows at once",
     needsLiveScores: "Needs live scores",
-    stepFewer: "Fewer",
-    stepMore: "More",
-    topColumns: "Table columns",
-    topColumnsHint: "Whatever doesn't fit in main moves to secondary.",
-    calendarDays: "Calendar days",
     clubColours: "Club colours",
     clubColoursHint: "Show clubs' colours in the tables, goals and assists and calendar",
     goalScores: "Score after each goal",

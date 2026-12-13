@@ -5,7 +5,7 @@ https://claude.ai/artifact/5Jwv5ouwc2r1HKWSTwM1At (sample data, frozen at Sun 22
 ## Desktop (DECIDED, owner approved v2 as the baseline, 2026-11-22)
 - **One screen, no page scroll** at ~1440×900. PT/EN toggle and settings gear top right; a
   footer line with the last check time.
-- **Top half**: 7 equal columns: Liga Portugal, PL, La Liga, Serie A, Bundesliga,
+- **Top half**: equal columns, as many as fit the width (7 at 1440p), scrolling sideways past that: Liga Portugal, PL, La Liga, Serie A, Bundesliga,
   Ligue 1, Champions League. Each is the full table with only `#`, team (short name),
   games played, points and **last-5 form** (up tick W, dot D, down tick L; shape carries
   the meaning, colour backs it). A green ▲ or red ▼ between the position and the name says the team
@@ -38,21 +38,29 @@ https://claude.ai/artifact/5Jwv5ouwc2r1HKWSTwM1At (sample data, frozen at Sun 22
 - DECIDED (2026-11-23): the tables area has three views, switched from the top of the left
   rail and remembered: **main clubs** (Tier A by default), **secondary clubs** (UEL and
   UECL as full columns, then Tier B as mini cards: top 5, one scorer, one assister,
-  stacked, as many columns as the "table columns" setting, 7 by default; main competitions
-  beyond it overflow here, first) and **national teams** (Tier N: senior then age-group (config `age_group`), each with active or in-progress ones as columns and the rest as two-line rows; friendlies, config `card: false`, only in the calendar).
+  stacked, as many columns as fit the width; main competitions never
+  move here for lack of room) and **national teams** (Tier N: senior then age-group (config `age_group`), each with active or in-progress ones as columns and the rest as two-line rows; friendlies, config `card: false`, only in the calendar).
   The starting view per competition is `view` in config.
 - DECIDED (2026-11-23): the view decides the shape, not the tier. In the main and national
   views every competition is a full table with top-3 leaders (a Tier B league moved to
   main becomes full). In the secondary view leagues are mini cards and cups (UEL, UECL)
   stay full; moving a league down turns it into a mini card.
-- DECIDED (2026-11-23): "Mais espaço para os jogos" never makes the tables area taller than
-  one league header plus 5 rows, in any view. Mini cards hide their leaders; a stack of
-  minis shares that height equally and each table shows only the rows that fit (the leader), with no scroll.
+- DECIDED (2026-12-13): the line between the tables and the calendar is a draggable divider
+  (mouse, touch, or arrow keys, Home, End). Until it is dragged the layout is the default (full
+  tables, the calendar takes the rest). Dragging sets the tables' fraction of the height the two
+  rows share, remembered, anywhere from 0 to 1; the rail buttons never shrink or overlap: the top rail stays put and the bottom one follows the calendar until it would meet it. The
+  cards then fill the row, a full card's whole table scrolling inside (never cut). Two small buttons at the line's left jump to either end
+  ("Mais espaço para os jogos", "Classificações completas");
+  a double-click brings the default back.
+- DECIDED (2026-11-23, revised 2026-12-13): matches mode is a sized tables row shorter than a
+  card needs for its scorers strip plus 8 table rows (`--compact-below`, measured in the
+  browser); never in the default layout. Cards hide their leaders, a stack of minis shares the height
+  equally and each table shows only the rows that fit (the leader), with no scroll.
 - The page shows no data time unless something is wrong: the footer then reads "Dados de Sáb 21 Nov, 14:05 · sem atualizar"
   (a source is stale) or "· em atraso" (no check for 2 h), and the top bar shows an amber warning sign. No refresh button for now. A leader row's tooltip reads
   "Kylian Mbappé (Real Madrid), 13 golos".
 - Under each table, **top-3 scorers and top-3 assists** side by side.
-- **Bottom half**: a calendar of **−3 … +3 days** (today in the middle, with a "now"
+- **Bottom half**: a calendar of as many days as fit the width (7 at 1440p; today in the middle, with a "now"
   marker), one line per match: kick-off (not on past days), competition flag (the code when it has none), teams (a finished match as "Liverpool 4–0 Man Utd"; its tooltip reads "Liverpool 4–0 Man Utd · competition · round"), PT channel or
   ▶ highlight. Busy days scroll inside their cell. Each line is shaded by the pair of teams: main-interest
   teams strongest, secondary quieter, the rest near-grey (five levels, main v main to
@@ -63,13 +71,20 @@ https://claude.ai/artifact/5Jwv5ouwc2r1HKWSTwM1At (sample data, frozen at Sun 22
   An arrow is disabled once the window's edge day reaches the snapshot's first or last
   match day (all matches, before any filter).
 
+- DECIDED (2026-12-13), every screen but the phone (560px and wider): columns and days follow the width, in
+  CSS px so zoom is the density knob: tables 280px each (200px with **Detailed columns** off,
+  the rail toggle under the views that drops the form column and the assists), days 280px
+  (3 to 7). 1440p at 100% is the reference: 7 and 7. Main competitions past what fits scroll
+  sideways, never move to secondary. A short window never scrolls the page: the calendar
+  keeps 200px, the tables band takes the rest and each table scrolls inside its card.
 ## Phone
 DECIDED (2026-12-02), below 560px wide; wider screens (tablets, a phone on its side) keep
 the wrapping desktop layout.
-- **One screen, no page scroll**: the header, the top half (tables), the "Mais espaço para
-  os jogos" bar, the bottom half (one day), the footer. The top half is a bit taller; a full
-  table scrolls inside its page with its leaders pinned under it, always visible. The bar
-  shrinks the top half as on desktop.
+- **One screen, no page scroll**: the header, the top half (tables), the draggable divider
+  with its two buttons, the bottom half (one day), the footer. The top half is about 65/35 with
+  the calendar until the divider is dragged; a full
+  table scrolls inside its page with its leaders pinned under it, always visible. The divider
+  works as on desktop (touch drag).
 - DECIDED (2026-12-02, desktop revised 2026-12-11): 100% is the raw sizes, set in whole px,
   on desktop, and 120% on phones; on a touch screen the ▶ links and card header buttons get finger-sized hit areas.
 - DECIDED (2026-12-04): a card's expand button opens a popup of a fixed size, anchored to the

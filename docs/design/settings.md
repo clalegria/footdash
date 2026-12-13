@@ -4,11 +4,9 @@ sets. Built in parts. A part that ships moves into `docs/design/product.md` or a
 is deleted here.
 
 ## Competitions, and the calendar
-- OPEN: a Competitions section lists each league as main or secondary, with its order. The
-  deeper problem: some screens can't fit 7–8 main columns, but moving a league to
-  secondary also takes its matches out of the unfiltered calendar. Which tables view a
-  competition sits in should be separate from whether its matches show in the calendar.
-  Design that before building the section.
+- OPEN: a Competitions section lists each league as main or secondary, with its order.
+  Main/secondary is interest only (the calendar and the top band); room never moves a
+  competition (the band scrolls sideways instead).
 
 ## Dashboard shortcut
 - OPEN: a "★ Main / Secondary" action on a picked club on the dashboard, only if it can

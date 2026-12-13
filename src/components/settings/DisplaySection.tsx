@@ -2,16 +2,6 @@ import { type ReactNode, useState } from "react";
 import { readClubColours, writeClubColours } from "../../lib/clubColourSetting.js";
 import { readGoalScores, writeGoalScores } from "../../lib/goalScoreSetting.js";
 import {
-  CALENDAR_DAYS_MAX,
-  CALENDAR_DAYS_MIN,
-  readCalendarDays,
-  readTopColumns,
-  saveCalendarDays,
-  saveTopColumns,
-  TOP_COLUMNS_MAX,
-  TOP_COLUMNS_MIN,
-} from "../../lib/layout.js";
-import {
   readLiveScores,
   readLiveTables,
   writeLiveScores,
@@ -45,46 +35,6 @@ function Switch({
     >
       <span className="switch-knob" />
     </button>
-  );
-}
-
-/** A whole number from min to max, changed one step at a time: − 7 +. */
-function Stepper({
-  label,
-  min,
-  max,
-  value,
-  onChange,
-}: {
-  label: string;
-  min: number;
-  max: number;
-  value: number;
-  onChange: (value: number) => void;
-}) {
-  const { t } = useLang();
-  return (
-    <span className="stepper">
-      <button
-        type="button"
-        className="stepper-btn"
-        aria-label={`${t.stepFewer}: ${label}`}
-        disabled={value <= min}
-        onClick={() => onChange(value - 1)}
-      >
-        −
-      </button>
-      <output aria-label={label}>{value}</output>
-      <button
-        type="button"
-        className="stepper-btn"
-        aria-label={`${t.stepMore}: ${label}`}
-        disabled={value >= max}
-        onClick={() => onChange(value + 1)}
-      >
-        +
-      </button>
-    </span>
   );
 }
 
@@ -161,11 +111,9 @@ function DisplayGroup({ id, title, children }: { id: string; title: string; chil
   );
 }
 
-/** Appearance, layout and live checks, in three cards; per computer, needs no data. */
+/** Appearance and live checks, in two cards; per computer, needs no data. */
 export function DisplaySection() {
   const { t } = useLang();
-  const [topColumns, setTopColumns] = useState(readTopColumns);
-  const [calendarDays, setCalendarDays] = useState(readCalendarDays);
   const [clubColours, setClubColours] = useState(readClubColours);
   const [goalScores, setGoalScores] = useState(readGoalScores);
   const [liveScores, setLiveScores] = useState(readLiveScores);
@@ -207,33 +155,6 @@ export function DisplaySection() {
             onChange={(on) => {
               setGoalScores(on);
               writeGoalScores(on);
-            }}
-          />
-        </SettingRow>
-      </DisplayGroup>
-
-      <DisplayGroup id="layout-heading" title={t.groupLayout}>
-        <SettingRow label={t.topColumns} hint={t.topColumnsHint}>
-          <Stepper
-            label={t.topColumns}
-            min={TOP_COLUMNS_MIN}
-            max={TOP_COLUMNS_MAX}
-            value={topColumns}
-            onChange={(value) => {
-              setTopColumns(value);
-              saveTopColumns(value);
-            }}
-          />
-        </SettingRow>
-        <SettingRow label={t.calendarDays} hint={t.calendarDaysHint}>
-          <Stepper
-            label={t.calendarDays}
-            min={CALENDAR_DAYS_MIN}
-            max={CALENDAR_DAYS_MAX}
-            value={calendarDays}
-            onChange={(value) => {
-              setCalendarDays(value);
-              saveCalendarDays(value);
             }}
           />
         </SettingRow>

@@ -434,26 +434,44 @@ button {
  * Matches mode (desktop): the tables area is never taller than one league header plus the
  * 5-row table, in every view. Stacked mini cards share that height and each table scrolls
  * inside its own box. The 2px is the card border, 27px the header, --tbl-head-h the column
- * header, --tbl-row-h a row, 3px for cut-line borders.
+ * header, --tbl-row-h a row, 3px for cut-line borders. Once the divider has been dragged, the
+ * height comes from the grid row instead (.sized, further down).
  */
-@media (min-width: 1200px) {
+@media (min-width: 560px) {
   /*
    * Full tables (desktop): the tables area is one fixed height in every view (clubs,
    * national, feeds), so switching views never moves the calendar. It is a full league
    * card's: 2px border, 27px header, the 20-row table box (--tbl-head-h + 20 * --tbl-row-h +
-   * 5px), and the scorers strip below it (.sc, --sc-box-h as drawn). Matches mode is fixed the
-   * same way, below.
-   * border-box keeps a sideways scroll bar inside the height in both.
+   * 5px), and the scorers strip below it (.sc, --sc-box-h as drawn).
+   * border-box keeps a sideways scroll bar inside the height.
    */
-  .leagues:not(.compact) {
+  .leagues {
     height: calc(2px + 27px + var(--tbl-head-h) + 20 * var(--tbl-row-h) + 5px + var(--sc-box-h));
     box-sizing: border-box;
     grid-template-rows: minmax(0, 1fr);
   }
-  .leagues.compact {
-    height: calc(2px + 27px + var(--tbl-head-h) + 5 * var(--tbl-row-h) + 3px);
-    box-sizing: border-box;
-    grid-template-rows: minmax(0, 1fr);
+  /*
+   * On a short window the page never scrolls: the tables area gives way to the calendar (whose
+   * floor is 200px, and the leagues row can shrink), so it is shorter than the heights above. It is still the
+   * same in every view, as it depends only on the window. A full card keeps its header and
+   * scorers strip whole and its table box scrolls inside; mini cards scroll inside already.
+   */
+  .app.dash {
+    grid-template-rows: auto minmax(0, max-content) auto minmax(200px, 1fr) auto;
+  }
+  .leagues {
+    max-height: 100%;
+  }
+  .leagues:not(.compact) .lg > .tbl-scroll {
+    flex: 0 1 auto;
+    min-height: 0;
+  }
+  .leagues:not(.compact) .lg > .sc {
+    flex: none;
+  }
+  /* A cup card's minimum height (below) gives way too: never taller than its grid area. */
+  .leagues:not(.compact) .lg:has(> .cup-bar) {
+    max-height: 100%;
   }
   /*
    * Beside full tables, a column of mini cards never sets the row's height (contain: size):
@@ -1102,6 +1120,16 @@ button {
     display: inline;
   }
 }
+/* Detailed columns off: the strip shows goals only, and the tables lose their form column. */
+.leagues.simple .sc {
+  grid-template-columns: 1fr;
+}
+.leagues.simple .sc > div + div,
+.leagues.simple .tbl th:last-child,
+.leagues.simple .tbl tr:not(.grp) td:last-child,
+.leagues.simple .tbl .c-form {
+  display: none;
+}
 .sc .row {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto auto;
@@ -1154,19 +1182,24 @@ button {
   box-shadow: inset 3px 0 0 color-mix(in srgb, var(--c) 60%, var(--color-foreground));
 }
 
-/* ── Divider between the bands: toggles short tables ── */
+/* ── Divider between the bands: drag it, or the two buttons at its left ── */
 .split {
   position: relative;
   height: 16px;
-  padding: 0;
-  border: 0;
-  background: transparent;
-  cursor: pointer;
+}
+.split-handle {
+  position: absolute;
+  inset: 0;
   display: flex;
   align-items: center;
   justify-content: center;
+  cursor: row-resize;
+  /* The phone's swipe strips and the page's scroll must not take the drag. */
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
 }
-.split::before {
+.split-handle::before {
   content: "";
   position: absolute;
   left: 0;
@@ -1174,26 +1207,61 @@ button {
   top: 50%;
   border-top: 1px solid var(--color-border);
 }
-.split-label {
+.split-grip {
   position: relative;
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  padding: 0 8px;
-  height: 16px;
+  width: 28px;
+  height: 6px;
+  border-radius: 3px;
   background: var(--color-background);
-  color: var(--color-subtle);
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 0.04em;
+  border: 1px solid var(--color-border);
+  box-sizing: border-box;
 }
-.split:hover .split-label {
+.split-handle:hover .split-grip,
+.split-handle:focus-visible .split-grip {
+  background: var(--color-accent);
+  border-color: var(--color-subtle);
+}
+.split-btns {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 16px;
+  display: flex;
+  gap: 2px;
+  padding-right: 4px;
+  background: var(--color-background);
+}
+.split-btn {
+  width: 16px;
+  height: 16px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--color-subtle);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.split-btn:hover:not(:disabled) {
   color: var(--color-foreground);
   background: var(--color-accent);
 }
-.split svg {
+.split-btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+.split-btn svg {
   width: 10px;
   height: 10px;
+}
+/*
+ * Matches mode starts when a sized tables row is shorter than this: a full card's border,
+ * header and column header, 8 rows and the scorers strip. Read by the page (useTablesSize).
+ */
+.app.dash {
+  --compact-below: calc(2px + 27px + var(--tbl-head-h) + 8 * var(--tbl-row-h) + var(--sc-box-h));
 }
 
 /* ── Bottom band: the calendar, full width ── */
@@ -1610,31 +1678,6 @@ button {
   grid-area: foot;
 }
 
-/* ── Narrower screens: wrap, let the page scroll. Not the phone design. ── */
-@media (max-width: 1199px) {
-  .app {
-    height: auto;
-    min-height: 100%;
-  }
-  .leagues {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
-  /* The columns wrap here, so there is nothing to scroll sideways. */
-  .leagues.scroll {
-    overflow-x: visible;
-  }
-  .days {
-    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
-  }
-  .day {
-    max-height: 260px;
-  }
-}
-@media (max-width: 899px) {
-  .leagues {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
 /*
  * Phones: one screen, no page scroll. The rails stay a 28px column; the top half (tables)
  * and the bottom half (days) share what is left 50/50, and each is a swipe strip. The
@@ -1649,15 +1692,19 @@ button {
     height: calc(100dvh / var(--zoom, 1));
     min-height: 0;
     overflow: hidden;
-    /* The tables get most of the screen, about 65/35; matches mode (below) gives the days more. */
+    /* The tables get most of the screen, about 65/35, until the divider is dragged (then inline rows). */
     grid-template-rows: auto minmax(0, 13fr) auto minmax(0, 7fr) auto;
-  }
-  /* Matches mode: the top is one league header plus the 5-row table (as on desktop), and the dots. */
-  .app.dash.phone-compact {
-    grid-template-rows: auto calc(2px + 27px + 14px + 5 * 15px + 3px + 12px + 8px) auto minmax(
-        0,
-        1fr
-      ) auto;
+    /* The phone's tables row also holds the dots (12px) and a gap (8px). */
+    --compact-below: calc(
+      2px +
+      27px +
+      var(--tbl-head-h) +
+      8 *
+      var(--tbl-row-h) +
+      var(--sc-box-h) +
+      12px +
+      8px
+    );
   }
   .rail {
     min-height: 0;
@@ -2277,41 +2324,6 @@ button {
 .switch:disabled {
   opacity: 0.45;
   cursor: not-allowed;
-}
-/* Stepper: − n +, the number big enough to read at a glance. */
-.stepper {
-  flex: none;
-  display: inline-flex;
-  align-items: center;
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-sm);
-  overflow: clip;
-}
-.stepper-btn {
-  width: 30px;
-  height: 28px;
-  border: 0;
-  background: transparent;
-  color: var(--color-muted-foreground);
-  font-size: 16px;
-  cursor: pointer;
-}
-.stepper-btn:hover:not(:disabled) {
-  background: var(--color-accent);
-  color: var(--color-foreground);
-}
-.stepper-btn:disabled {
-  opacity: 0.35;
-  cursor: default;
-}
-.stepper output {
-  min-width: 30px;
-  border-inline: 1px solid var(--color-border);
-  text-align: center;
-  font-size: 14px;
-  font-weight: 700;
-  font-variant-numeric: tabular-nums;
-  line-height: 28px;
 }
 /* Theme swatches: each a tiny page. The real tokens sit on :root, so a preview cannot inherit
    another theme's; its colours are set per theme below (keep them in step with the tokens at
@@ -3227,17 +3239,8 @@ button {
   font-size: 10px;
   color: var(--color-subtle);
 }
-/*
- * Between the phone and the desktop the cards have no fixed height: each list is as tall as
- * its links (up to the max-height), or flex-basis 0 would squeeze it to nothing.
- */
-@media (min-width: 560px) and (max-width: 1199px) {
-  .feed-list {
-    flex: none;
-  }
-}
 /* The desktop fixes the tables area's height (.leagues), and the lists fill it. */
-@media (min-width: 1200px) {
+@media (min-width: 560px) {
   .feed-list {
     max-height: none;
   }
@@ -3375,9 +3378,6 @@ button {
   .sc .tla {
     font-size: 12px;
   }
-  .split-label {
-    font-size: 13px;
-  }
   .day-head {
     font-size: 14px;
   }
@@ -3449,12 +3449,6 @@ button {
   }
   .display-label small {
     font-size: 14px;
-  }
-  .stepper-btn {
-    font-size: 19px;
-  }
-  .stepper output {
-    font-size: 16px;
   }
   .swatch-name {
     font-size: 14px;
@@ -3591,3 +3585,74 @@ button {
     font-size: 13px;
   }
 }
+
+/*
+ * The divider was dragged (.sized, rows set inline on .app.dash): the tables row is whatever
+ * height it was given, from nothing to the whole page, so the cards fill it instead of
+ * having a height of their own. A full card is a column, its table box takes what the header
+ * and the scorers strip leave (and all of it when the strip is hidden in matches mode); mini
+ * stacks share the height and each table scrolls inside. !important beats the many card
+ * rules above and below that fix a minimum or a maximum height (cups, short windows).
+ */
+.app.dash.sized .leagues,
+.app.dash.sized .phone-leagues {
+  height: auto;
+  max-height: none;
+  min-height: 0;
+  overflow-y: hidden;
+}
+/* Dragged to nothing, the calendar's days would spill over the footer and scroll the page. */
+.app.dash.sized > .lower {
+  min-height: 0;
+  overflow: hidden;
+}
+/*
+ * The rails leave their rows, so the line can go all the way and the buttons never shrink:
+ * both span the tables-to-calendar area. The top one stays at its top; the bottom one starts
+ * at --rail-bottom-at (set inline by the page: the calendar's top, held clear of the top rail
+ * and inside the area). Beats the phone's scrolling .rail.
+ */
+.app.dash.sized > .rail-top,
+.app.dash.sized > .rail-bottom {
+  grid-row: 2 / 5;
+  align-self: start;
+  min-height: auto;
+  overflow: visible;
+}
+.app.dash.sized > .rail-bottom {
+  margin-top: var(--rail-bottom-at, 0px);
+}
+/* biome-ignore-start lint/complexity/noImportantStyles: overrides card rules of higher specificity, see above */
+/* biome-ignore-start lint/style/noDescendingSpecificity: the !important wins whatever the order */
+.app.dash.sized .leagues > .lg,
+.app.dash.sized .leagues > .lg-stack {
+  min-height: 0 !important;
+  max-height: none !important;
+  align-self: stretch;
+}
+.app.dash.sized .leagues > .lg > .tbl-scroll {
+  flex: 1 1 0 !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  overflow-y: auto;
+}
+.app.dash.sized .leagues > .lg > .sc {
+  flex: none;
+}
+.app.dash.sized .leagues > .lg-stack {
+  contain: size;
+  overflow: hidden;
+}
+.app.dash.sized .leagues > .lg-stack > .lg {
+  flex: 1 1 0 !important;
+  min-height: 0 !important;
+  max-height: none !important;
+}
+.app.dash.sized .leagues > .lg-stack .tbl-scroll {
+  flex: 1 1 0 !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  overflow-y: auto;
+}
+/* biome-ignore-end lint/style/noDescendingSpecificity: the !important wins whatever the order */
+/* biome-ignore-end lint/complexity/noImportantStyles: overrides card rules of higher specificity, see above */

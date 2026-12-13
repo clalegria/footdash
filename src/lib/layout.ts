@@ -1,92 +1,63 @@
 /**
- * How many columns the dashboard draws, chosen per computer on the settings page: table
- * columns in the top half, day columns in the calendar below.
+ * How many columns the dashboard draws, worked out from the screen width: table columns in
+ * the top half, day columns in the calendar below. Nothing is stored; there are no settings.
  *
- * The defaults are what the dashboard always had (7 and 7), so nothing changes until the
- * owner picks something else. Table columns beyond the setting overflow from main into the
- * secondary view; see `splitForView` in `tablesView.ts`.
+ * The reference is a 1440p screen (2560px at zoom 1): 7 days, room for 8 tables. Zoom is the density
+ * knob: the width is measured in CSS pixels, so zooming out fits more columns.
  */
 
-export const TOP_COLUMNS_MIN = 3;
-export const TOP_COLUMNS_MAX = 8;
-export const DEFAULT_TOP_COLUMNS = 7;
+/** Below this is the phone layout (useIsPhone, index.css), which keeps 7 and 7. */
+export const DESKTOP_MIN_WIDTH = 560;
 
+/**
+ * Width of a table column and of a calendar day in CSS px: low enough for 5 on a 1080p
+ * laptop at 125% Windows scaling (1536px), which makes 2560px fit 8 (days stop at 7).
+ */
+export const MIN_COLUMN_WIDTH = 280;
+/** Without the form column (detailed columns off): low enough for 7 at 1536px, no sideways scroll. */
+export const MIN_COLUMN_WIDTH_SIMPLE = 200;
+export const MIN_DAY_WIDTH = 280;
+
+/** The gaps between them: `.leagues` has 8px, `.days` 4px. */
+export const COLUMN_GAP = 8;
+export const DAY_GAP = 4;
+
+/** What the band and the calendar do not get of the width: 2 x 16px padding, 28px rail, 8px gap. */
+export const PAGE_CHROME_WIDTH = 68;
+
+/** The calendar shows between these many days. */
 export const CALENDAR_DAYS_MIN = 3;
-export const CALENDAR_DAYS_MAX = 9;
+export const CALENDAR_DAYS_MAX = 7;
+
+/** What narrow screens and the phone get, as before. */
+export const DEFAULT_TOP_COLUMNS = 7;
 export const DEFAULT_CALENDAR_DAYS = 7;
 
-/** Where the choices are remembered between visits. */
-const TOP_COLUMNS_KEY = "footdash.topColumns";
-const CALENDAR_DAYS_KEY = "footdash.calendarDays";
+export type FitLayout = {
+  topColumns: number;
+  calendarDays: number;
+};
 
-/** An integer within [min, max], else the fallback. */
-function parseCount(raw: string | null, min: number, max: number, fallback: number): number {
-  if (raw === null || raw.trim() === "") {
-    return fallback;
-  }
-  const value = Number(raw);
-  if (!Number.isInteger(value) || value < min || value > max) {
-    return fallback;
-  }
-  return value;
+/** How many items of `minWidth` with `gap` between them fit in `available`; at least 1. */
+export function fitCount(available: number, minWidth: number, gap: number): number {
+  return Math.max(1, Math.floor((available + gap) / (minWidth + gap)));
 }
 
-/** Reads a stored column count: anything but an integer within range falls back to 7. */
-export function parseTopColumns(raw: string | null): number {
-  return parseCount(raw, TOP_COLUMNS_MIN, TOP_COLUMNS_MAX, DEFAULT_TOP_COLUMNS);
-}
-
-/** Reads a stored day count: anything but an integer within range falls back to 7. */
-export function parseCalendarDays(raw: string | null): number {
-  return parseCount(raw, CALENDAR_DAYS_MIN, CALENDAR_DAYS_MAX, DEFAULT_CALENDAR_DAYS);
-}
-
-/** The table columns to start with; storage can throw (private mode), so it is wrapped. */
-export function readTopColumns(): number {
-  if (typeof localStorage === "undefined") {
-    return DEFAULT_TOP_COLUMNS;
+/** The columns and days for a viewport width (px) at a zoom factor. */
+export function fitLayout(viewportWidth: number, zoom: number, detailed = true): FitLayout {
+  if (viewportWidth < DESKTOP_MIN_WIDTH) {
+    return { topColumns: DEFAULT_TOP_COLUMNS, calendarDays: DEFAULT_CALENDAR_DAYS };
   }
-  try {
-    return parseTopColumns(localStorage.getItem(TOP_COLUMNS_KEY));
-  } catch {
-    return DEFAULT_TOP_COLUMNS;
-  }
-}
-
-/** Remembers the table columns. Failing to is not worth surfacing. */
-export function saveTopColumns(columns: number): void {
-  if (typeof localStorage === "undefined") {
-    return;
-  }
-  try {
-    localStorage.setItem(TOP_COLUMNS_KEY, String(columns));
-  } catch {
-    // Remembering is a convenience.
-  }
-}
-
-/** The calendar days to start with; storage can throw (private mode), so it is wrapped. */
-export function readCalendarDays(): number {
-  if (typeof localStorage === "undefined") {
-    return DEFAULT_CALENDAR_DAYS;
-  }
-  try {
-    return parseCalendarDays(localStorage.getItem(CALENDAR_DAYS_KEY));
-  } catch {
-    return DEFAULT_CALENDAR_DAYS;
-  }
-}
-
-/** Remembers the calendar days. */
-export function saveCalendarDays(days: number): void {
-  if (typeof localStorage === "undefined") {
-    return;
-  }
-  try {
-    localStorage.setItem(CALENDAR_DAYS_KEY, String(days));
-  } catch {
-    // Remembering is a convenience.
-  }
+  const available = viewportWidth / zoom - PAGE_CHROME_WIDTH;
+  const days = fitCount(available, MIN_DAY_WIDTH, DAY_GAP);
+  return {
+    topColumns: fitCount(
+      available,
+      detailed ? MIN_COLUMN_WIDTH : MIN_COLUMN_WIDTH_SIMPLE,
+      COLUMN_GAP,
+    ),
+    calendarDays: Math.min(CALENDAR_DAYS_MAX, Math.max(CALENDAR_DAYS_MIN, days)),
+  };
 }
 
 /** Days before and after today for a window of `days` columns; the extra day goes to the future. */

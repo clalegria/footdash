@@ -1,18 +1,22 @@
 import { describe, expect, it } from "vitest";
-import { parseCompact } from "./tableMode.js";
+import { parseShare } from "./tableMode.js";
 
-describe("parseCompact", () => {
-  it("reads the stored flag", () => {
-    expect(parseCompact("true")).toBe(true);
-    expect(parseCompact("false")).toBe(false);
+describe("parseShare", () => {
+  it("reads a stored number", () => {
+    expect(parseShare("0")).toBe(0);
+    expect(parseShare("0.35")).toBe(0.35);
+    expect(parseShare("1")).toBe(1);
   });
 
-  it("is off for nothing stored", () => {
-    expect(parseCompact(null)).toBe(false);
+  it("clamps numbers outside 0 to 1", () => {
+    expect(parseShare("-2")).toBe(0);
+    expect(parseShare("3")).toBe(1);
   });
 
-  it("is off for broken or foreign values", () => {
-    expect(parseCompact("yes")).toBe(false);
-    expect(parseCompact("1")).toBe(false);
+  it("is null for nothing stored or broken values", () => {
+    expect(parseShare(null)).toBeNull();
+    expect(parseShare("")).toBeNull();
+    expect(parseShare("true")).toBeNull();
+    expect(parseShare("abc")).toBeNull();
   });
 });

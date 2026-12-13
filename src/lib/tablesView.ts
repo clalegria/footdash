@@ -251,8 +251,7 @@ export function calendarMatches(
 /**
  * What one view shows. The view decides, not the tier: main and national show every
  * competition as a full column; secondary shows leagues as mini cards and cups (UEL, UECL)
- * as full columns. `overflow` is the main competitions beyond the column setting; the
- * secondary view shows them first, leagues as minis and cups as full columns. In the national
+ * as full columns. In the national
  * view a competition that is neither active nor in progress is a one-line row (`lines`) instead of a full column,
  * and the age-group ones (config `age_group`) are split off into `ageGroupFull` and `ageGroupLines`.
  */
@@ -266,27 +265,23 @@ export type ViewSplit = {
   ageGroupFull: Competition[];
   /** The national view's age-group competitions neither active nor in progress, as lines; empty in the other views. */
   ageGroupLines: Competition[];
-  overflow: Competition[];
 };
 
 /**
  * The competitions of one view, in the given order, split into full columns and mini cards.
- * Main shows its first `columns` competitions; the rest overflow into the secondary view.
+ * Main shows every main competition: the ones past what fits the screen scroll sideways.
  */
 export function splitForView(
   competitions: Competition[],
   overrides: ViewOverrides,
   view: TablesView,
-  columns: number,
 ): ViewSplit {
   // A cup hosted by a league has no column or mini card of its own.
   // A competition without a card (friendlies) has no column or line in any view.
   const own = competitions.filter((c) => !isHosted(c) && c.noCard !== true);
   const inMain = own.filter((c) => viewOf(c, overrides) === "main");
-  const shownMain = inMain.slice(0, columns);
-  const overflow = inMain.slice(columns);
   if (view === "main") {
-    return { full: shownMain, minis: [], lines: [], ageGroupFull: [], ageGroupLines: [], overflow };
+    return { full: inMain, minis: [], lines: [], ageGroupFull: [], ageGroupLines: [] };
   }
   const inView = own.filter((c) => viewOf(c, overrides) === view);
   if (view === "national") {
@@ -301,21 +296,18 @@ export function splitForView(
       lines: senior.filter((c) => !underway(c)),
       ageGroupFull: young.filter(underway),
       ageGroupLines: young.filter((c) => !underway(c)),
-      overflow,
     };
   }
   if (view !== "secondary") {
-    return { full: inView, minis: [], lines: [], ageGroupFull: [], ageGroupLines: [], overflow };
+    return { full: inView, minis: [], lines: [], ageGroupFull: [], ageGroupLines: [] };
   }
-  // Overflowed competitions go first, and like the rest: leagues as minis, cups as full columns.
-  const shown = [...overflow, ...inView];
+  // Leagues as minis, cups as full columns.
   return {
-    full: shown.filter((c) => c.type !== "league"),
-    minis: shown.filter((c) => c.type === "league"),
+    full: inView.filter((c) => c.type !== "league"),
+    minis: inView.filter((c) => c.type === "league"),
     lines: [],
     ageGroupFull: [],
     ageGroupLines: [],
-    overflow,
   };
 }
 
@@ -357,31 +349,6 @@ export function lineColumnCount(lineCount: number, perColumn: number): number {
     return 0;
   }
   return Math.ceil(lineCount / perColumn);
-}
-
-/**
- * The saved order after moving `id` to main when main is already full: the competition is
- * put just before the `columns`-th main competition, so it becomes the last column shown
- * (and the one that was last drops into overflow). `overrides` are those before the move.
- * When main has room, the order is unchanged.
- */
-export function orderForMoveToMain(
-  ordered: Competition[],
-  overrides: ViewOverrides,
-  id: string,
-  columns: number,
-): string[] {
-  const ids = ordered.map((c) => c.id);
-  const mainIds = ordered
-    .filter((c) => c.id !== id && viewOf(c, overrides) === "main")
-    .map((c) => c.id);
-  const anchor = mainIds[columns - 1];
-  if (anchor === undefined || !ids.includes(id)) {
-    return ids;
-  }
-  const without = ids.filter((other) => other !== id);
-  without.splice(without.indexOf(anchor), 0, id);
-  return without;
 }
 
 /** Deals minis into columns in order, column by column: 9 over 5 gives 2,2,2,2,1. */

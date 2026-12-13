@@ -1,56 +1,86 @@
 import { describe, expect, it } from "vitest";
 import {
-  CALENDAR_DAYS_MAX,
-  CALENDAR_DAYS_MIN,
-  DEFAULT_CALENDAR_DAYS,
-  DEFAULT_TOP_COLUMNS,
+  COLUMN_GAP,
   daysAround,
-  parseCalendarDays,
-  parseTopColumns,
-  TOP_COLUMNS_MAX,
-  TOP_COLUMNS_MIN,
+  fitCount,
+  fitLayout,
+  MIN_COLUMN_WIDTH,
+  MIN_COLUMN_WIDTH_SIMPLE,
+  PAGE_CHROME_WIDTH,
 } from "./layout.js";
 
-describe("parseTopColumns", () => {
-  it("falls back for null, empty and junk", () => {
-    expect(parseTopColumns(null)).toBe(DEFAULT_TOP_COLUMNS);
-    expect(parseTopColumns("")).toBe(DEFAULT_TOP_COLUMNS);
-    expect(parseTopColumns("abc")).toBe(DEFAULT_TOP_COLUMNS);
+describe("fitCount", () => {
+  it("fits whole items with their gaps", () => {
+    // 3 x 100 + 2 x 10 = 320 exactly.
+    expect(fitCount(320, 100, 10)).toBe(3);
+    expect(fitCount(319, 100, 10)).toBe(2);
   });
 
-  it("falls back when out of range", () => {
-    expect(parseTopColumns("2")).toBe(DEFAULT_TOP_COLUMNS);
-    expect(parseTopColumns("9")).toBe(DEFAULT_TOP_COLUMNS);
-  });
-
-  it("falls back for a non-integer", () => {
-    expect(parseTopColumns("4.5")).toBe(DEFAULT_TOP_COLUMNS);
-  });
-
-  it("accepts the limits and values between", () => {
-    expect(parseTopColumns(String(TOP_COLUMNS_MIN))).toBe(TOP_COLUMNS_MIN);
-    expect(parseTopColumns(String(TOP_COLUMNS_MAX))).toBe(TOP_COLUMNS_MAX);
-    expect(parseTopColumns("5")).toBe(5);
+  it("is never less than 1", () => {
+    expect(fitCount(50, 340, 8)).toBe(1);
+    expect(fitCount(-20, 340, 8)).toBe(1);
   });
 });
 
-describe("parseCalendarDays", () => {
-  it("falls back for null, empty and junk", () => {
-    expect(parseCalendarDays(null)).toBe(DEFAULT_CALENDAR_DAYS);
-    expect(parseCalendarDays(" ")).toBe(DEFAULT_CALENDAR_DAYS);
-    expect(parseCalendarDays("x")).toBe(DEFAULT_CALENDAR_DAYS);
+describe("fitLayout", () => {
+  it("gives 7 days and room for 8 tables on 1440p at zoom 1", () => {
+    expect(fitLayout(2560, 1)).toEqual({ topColumns: 8, calendarDays: 7 });
   });
 
-  it("falls back when out of range or not an integer", () => {
-    expect(parseCalendarDays("2")).toBe(DEFAULT_CALENDAR_DAYS);
-    expect(parseCalendarDays("10")).toBe(DEFAULT_CALENDAR_DAYS);
-    expect(parseCalendarDays("6.5")).toBe(DEFAULT_CALENDAR_DAYS);
+  it("gives 5 and 5 on a 1080p laptop at 125% Windows scaling", () => {
+    expect(fitLayout(1536, 1)).toEqual({ topColumns: 5, calendarDays: 5 });
   });
 
-  it("accepts the limits and values between", () => {
-    expect(parseCalendarDays(String(CALENDAR_DAYS_MIN))).toBe(CALENDAR_DAYS_MIN);
-    expect(parseCalendarDays(String(CALENDAR_DAYS_MAX))).toBe(CALENDAR_DAYS_MAX);
-    expect(parseCalendarDays("5")).toBe(5);
+  it("gives 6 and 6 on 1080p at 100%", () => {
+    expect(fitLayout(1920, 1)).toEqual({ topColumns: 6, calendarDays: 6 });
+  });
+
+  it("fits more when zoomed out", () => {
+    // 1920 / 0.9 - 68 = 2065px: 7 tables and 7 days.
+    expect(fitLayout(1920, 0.9)).toEqual({ topColumns: 7, calendarDays: 7 });
+  });
+
+  it("keeps 7 and 7 below the desktop layout", () => {
+    expect(fitLayout(559, 1)).toEqual({ topColumns: 7, calendarDays: 7 });
+    expect(fitLayout(390, 1)).toEqual({ topColumns: 7, calendarDays: 7 });
+  });
+
+  it("fits from 560px up, with at least 1 table and 3 days", () => {
+    expect(fitLayout(560, 1)).toEqual({ topColumns: 1, calendarDays: 3 });
+    expect(fitLayout(768, 1)).toEqual({ topColumns: 2, calendarDays: 3 });
+    expect(fitLayout(1200, 1)).toEqual({ topColumns: 3, calendarDays: 4 });
+    expect(fitLayout(1200, 1.4)).toEqual({ topColumns: 2, calendarDays: 3 });
+  });
+
+  it("shows at most 7 days", () => {
+    const wide = fitLayout(5120, 1);
+    expect(wide.calendarDays).toBe(7);
+    expect(wide.topColumns).toBeGreaterThan(9);
+  });
+});
+
+describe("fitLayout without detailed columns", () => {
+  it("needs less width per table, so more fit than with them", () => {
+    expect(MIN_COLUMN_WIDTH_SIMPLE).toBeLessThan(MIN_COLUMN_WIDTH);
+    const available = 1920 - PAGE_CHROME_WIDTH;
+    const detailed = fitLayout(1920, 1, true).topColumns;
+    const simple = fitLayout(1920, 1, false).topColumns;
+    expect(detailed).toBe(fitCount(available, MIN_COLUMN_WIDTH, COLUMN_GAP));
+    expect(simple).toBe(fitCount(available, MIN_COLUMN_WIDTH_SIMPLE, COLUMN_GAP));
+    expect(simple).toBeGreaterThan(detailed);
+  });
+
+  it("never gives fewer tables than with the details, and leaves days alone", () => {
+    for (const width of [1200, 1536, 1920, 2560]) {
+      expect(fitLayout(width, 1, false).topColumns).toBeGreaterThanOrEqual(
+        fitLayout(width, 1, true).topColumns,
+      );
+      expect(fitLayout(width, 1, false).calendarDays).toBe(fitLayout(width, 1, true).calendarDays);
+    }
+  });
+
+  it("keeps 7 and 7 below the desktop layout", () => {
+    expect(fitLayout(559, 1, false)).toEqual({ topColumns: 7, calendarDays: 7 });
   });
 });
 

@@ -110,13 +110,37 @@ function FeedsIcon() {
   );
 }
 
+/** Table rows with a narrow detail column on the right: the form column and the assists. */
+function DetailedIcon() {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.8"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <path d="M4 7h10M4 12h10M4 17h10M18 7v10" />
+    </svg>
+  );
+}
+
 type ViewRailProps = {
   value: DashView;
   onChange: (value: DashView) => void;
+  /** Whether the tables show the form column and the assists. */
+  detailed: boolean;
+  /** Absent where the layout has no choice (not the desktop layout): no button. */
+  onToggleDetailed?: (() => void) | undefined;
 };
 
-/** The top of the left rail: four icon buttons choosing what the tables area shows. */
-export function ViewRail({ value, onChange }: ViewRailProps) {
+/**
+ * The top of the left rail: four icon buttons choosing what the tables area shows, and under
+ * them, on the desktop layout, a toggle for the detailed columns (a setting, not a view).
+ */
+export function ViewRail({ value, onChange, detailed, onToggleDetailed }: ViewRailProps) {
   const { t } = useLang();
   const options: Array<{ value: DashView; label: string; icon: ReactNode }> = [
     { value: "main", label: t.viewMain, icon: <ClubsMainIcon /> },
@@ -139,6 +163,18 @@ export function ViewRail({ value, onChange }: ViewRailProps) {
           {option.icon}
         </button>
       ))}
+      {onToggleDetailed === undefined ? null : (
+        <button
+          type="button"
+          className="icon-btn rail-btn rail-gap"
+          aria-pressed={detailed}
+          aria-label={t.detailedColumns}
+          title={t.detailedColumns}
+          onClick={onToggleDetailed}
+        >
+          <DetailedIcon />
+        </button>
+      )}
     </fieldset>
   );
 }

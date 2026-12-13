@@ -8,6 +8,7 @@ import { LeaguePager } from "../components/dashboard/LeaguePager.js";
 import { LeagueTable } from "../components/dashboard/LeagueTable.js";
 import { NationalLine } from "../components/dashboard/NationalLine.js";
 import { InterestRail, ViewRail } from "../components/dashboard/Rail.js";
+import { SplitHandle, useTablesSize } from "../components/dashboard/SplitHandle.js";
 import { Footer } from "../components/Footer.js";
 import { Header } from "../components/Header.js";
 import { useLang } from "../components/LangProvider.js";
@@ -21,10 +22,10 @@ import {
   matchDayRange,
   teamMatches,
 } from "../lib/dashboard.js";
+import { readDetailed, saveDetailed } from "../lib/detailedColumns.js";
 import { isEuropeanFlag } from "../lib/flags.js";
 import { readGoalsOpen, saveGoalsOpen } from "../lib/goalsToggle.js";
 import { readInterestFilter, saveInterestFilter } from "../lib/interestFilter.js";
-import { readCalendarDays, readTopColumns } from "../lib/layout.js";
 import { readLiveScores, readLiveTables } from "../lib/liveSetting.js";
 import { phasesOf } from "../lib/phases.js";
 import {
@@ -34,7 +35,8 @@ import {
   roundMatches,
 } from "../lib/roundTiers.js";
 import { loadSnapshot } from "../lib/snapshot.js";
-import { readCompact, saveCompact } from "../lib/tableMode.js";
+import { isCompact } from "../lib/splitShare.js";
+import { readShare, saveShare } from "../lib/tableMode.js";
 import {
   calendarMatches,
   type DashView,
@@ -46,7 +48,6 @@ import {
   mainCount,
   miniColumnCount,
   orderCompetitions,
-  orderForMoveToMain,
   readOrder,
   readOverrides,
   readView,
@@ -60,6 +61,7 @@ import {
 import { localiseTeams } from "../lib/teamNames.js";
 import { effectiveTiers, readTeamTiers } from "../lib/teamTiers.js";
 import { formatUpdated } from "../lib/time.js";
+import { useFitLayout, useIsDesktop } from "../lib/useFitLayout.js";
 import { useIsPhone } from "../lib/useIsPhone.js";
 import {
   applyLiveCheck,
@@ -112,16 +114,31 @@ function Dashboard() {
   const [filterId, setFilterId] = useState<string | null>(null);
   // Team id the calendar is filtered to (one at a time); exclusive with filterId; not remembered.
   const [teamId, setTeamId] = useState<string | null>(null);
-  // Matches mode: short tables, no Leaders, more room for the calendar. Remembered.
   // Main/secondary teams chosen on /settings, if any; read once, on mount.
   const [storedTiers] = useState(readTeamTiers);
   // The stored round thresholds need the snapshot (to convert an older choice), so they are read once, on first use below.
   const storedRoundTiers = useRef<RoundTiers | null | undefined>(undefined);
-  const [compact, setCompact] = useState<boolean>(readCompact);
-  // Table columns and calendar days chosen on /settings; read once, on mount (settings is
-  // another route, so the dashboard remounts when the owner comes back).
-  const [topColumns] = useState(readTopColumns);
-  const [calendarDays] = useState(readCalendarDays);
+  // The tables' share of the tables and calendar rows once the divider was dragged (0 to 1),
+  // null until then: the default layout. Remembered.
+  const [tablesShare, setTablesShare] = useState<number | null>(readShare);
+  // The tables row's real height and the share it has, kept up to date (for matches mode below).
+  const tablesSize = useTablesSize(state.status === "ready", view, isPhone);
+  // Matches mode: the tables were sized shorter than a card needs for its scorers strip and a
+  // few rows. No Leaders, fewer lines, one mini per phone page.
+  const compact = isCompact(tablesShare, tablesSize.heightPx, tablesSize.compactBelowPx);
+  // The rail's "detailed columns" choice (form column, assists). Remembered. Only the desktop
+  // layout can turn it off; the phone always shows the details.
+  const [detailedChoice, setDetailedChoice] = useState<boolean>(readDetailed);
+  const isDesktop = useIsDesktop();
+  const detailed = detailedChoice || !isDesktop;
+  // Table columns and calendar days that fit the screen width, kept up to date on resize.
+  const { topColumns, calendarDays } = useFitLayout(detailed);
+
+  function toggleDetailed() {
+    const next = !detailedChoice;
+    setDetailedChoice(next);
+    saveDetailed(next);
+  }
   // Club colours on or off, chosen on /settings; read once, on mount.
   const [clubColours] = useState(readClubColours);
   // Live scores and live tables on or off, chosen on /settings; read once, on mount.
@@ -158,10 +175,10 @@ function Dashboard() {
     setFlippedGoals(next);
   }
 
-  function toggleCompact() {
-    const next = !compact;
-    setCompact(next);
-    saveCompact(next);
+  // A drag only shows the share; the end of the drag (or a button, a key) remembers it.
+  function commitShare(next: number | null) {
+    setTablesShare(next);
+    saveShare(next);
   }
 
   function chooseView(next: DashView) {
@@ -297,7 +314,6 @@ function Dashboard() {
     tablesView === "national" ? snapshot.competitions : orderedCompetitions,
     overrides,
     tablesView,
-    topColumns,
   );
   const inMain = mainCount(snapshot.competitions, overrides);
   const fullColumns = split.full;
@@ -327,11 +343,9 @@ function Dashboard() {
     lineColumns.length +
     ageGroupColumns.length +
     ageGroupLineColumns.length;
-  // Main competitions that did not fit in the main view and show first in secondary.
-  const overflowIds = new Set(view === "secondary" ? split.overflow.map((c) => c.id) : []);
   // The calendar's arrows stop at the snapshot's own first and last day, before any filter.
   const dayRange = matchDayRange(snapshot.matches);
-  // CSS variables rather than gridTemplateColumns itself, so the narrow-screen media
+  // CSS variables rather than gridTemplateColumns itself, so the phone media
   // queries in index.css can still override the column count. --cols is the columns drawn;
   // --fit is how many of them share the width, the rest run off to the right (scroll).
   const leaguesStyle = {
@@ -341,6 +355,7 @@ function Dashboard() {
   } as CSSProperties;
   const leaguesClass = ["leagues"];
   if (compact) leaguesClass.push("compact");
+  if (!detailed) leaguesClass.push("simple");
   if (columnCount > topColumns) leaguesClass.push("scroll");
   if (fullColumns.length + ageGroupColumns.length > 0 && miniColumns.length + allLineColumns > 0) {
     leaguesClass.push("has-full");
@@ -352,13 +367,6 @@ function Dashboard() {
     // Main holds between MIN_MAIN and MAX_MAIN competitions.
     if (to === "main" && inMain >= MAX_MAIN) return;
     if (to === "secondary" && inMain <= MIN_MAIN) return;
-    // Main already fills its columns: the moved one becomes the last column shown, and the
-    // one that was last drops into overflow.
-    if (to === "main" && inMain >= topColumns) {
-      const nextOrder = orderForMoveToMain(orderedCompetitions, overrides, id, topColumns);
-      setOrder(nextOrder);
-      saveOrder(nextOrder);
-    }
     const next = { ...overrides, [id]: to };
     setOverrides(next);
     saveOverrides(next);
@@ -374,13 +382,10 @@ function Dashboard() {
   }
 
   // The left and right handlers for the competition at index of group; none at an end.
-  // Overflow always shows first, so its cards only swap among themselves, and the rest likewise.
   function reorderWithin(shown: Competition[], competition: Competition) {
     // The national view's order is fixed by config: no arrows.
     if (view === "national") return {};
-    const overflowed = overflowIds.has(competition.id);
-    const group = shown.filter((c) => overflowIds.has(c.id) === overflowed);
-    return reorderHandlers(group, group.indexOf(competition));
+    return reorderHandlers(shown, shown.indexOf(competition));
   }
 
   function reorderHandlers(group: Competition[], index: number) {
@@ -458,13 +463,14 @@ function Dashboard() {
           expand={expandOf(competition)}
           teams={teams}
           filterId={filterId}
-          compact={compact}
+          // A full card never cuts its table: in matches mode only the scorers go, and the table
+          // scrolls in whatever height the divider gave it.
+          compact={false}
           onToggleFilter={toggleFilterOf}
           selectedTeamId={teamId}
           onSelectTeam={toggleTeam}
           moveTo={moveTarget}
-          moveDisabled={moveDisabled || overflowIds.has(competition.id)}
-          moveReason={overflowIds.has(competition.id) ? t.mainColumns(topColumns) : undefined}
+          moveDisabled={moveDisabled}
           {...reorderWithin(fullColumns, competition)}
           onMove={() =>
             moveTarget === undefined ? undefined : moveCompetition(competition.id, moveTarget)
@@ -505,8 +511,7 @@ function Dashboard() {
               selectedTeamId={teamId}
               onSelectTeam={toggleTeam}
               moveTo={moveTarget}
-              moveDisabled={moveDisabled || overflowIds.has(competition.id)}
-              moveReason={overflowIds.has(competition.id) ? t.mainColumns(topColumns) : undefined}
+              moveDisabled={moveDisabled}
               {...reorderWithin(split.minis, competition)}
               onMove={() =>
                 moveTarget === undefined ? undefined : moveCompetition(competition.id, moveTarget)
@@ -609,14 +614,33 @@ function Dashboard() {
         ? t.staleWarning(formatUpdated(warning.dataUtc, lang))
         : t.lateWarning(formatUpdated(warning.dataUtc, lang));
 
+  // Dragged: the tables and calendar rows share the height by these fractions (fr cannot come
+  // from a CSS variable, so it is set here); .sized lets the cards fill their row and the rails
+  // leave theirs (the bottom rail follows the calendar, see --rail-bottom-at).
+  // The fractions are scaled by 1000 so no fr is under 1 (a lone fr under 1 would hand the
+  // rest of the height to the header and footer rows).
+  const dashClass = ["app", "dash"];
+  if (isPhone) dashClass.push("phone");
+  if (isPhone && compact) dashClass.push("phone-compact");
+  if (tablesShare !== null) dashClass.push("sized");
+  const tablesFr = tablesShare === null ? 1000 : Math.round(tablesShare * 10000) / 10;
+  const dashStyle =
+    tablesShare === null
+      ? undefined
+      : ({
+          gridTemplateRows: `auto minmax(0, ${tablesFr}fr) auto minmax(0, ${1000 - tablesFr}fr) auto`,
+          "--rail-bottom-at": `${tablesSize.railBottomAt}px`,
+        } as CSSProperties);
+
   return (
-    <div
-      className={
-        isPhone ? (compact ? "app dash phone phone-compact" : "app dash phone") : "app dash"
-      }
-    >
+    <div className={dashClass.join(" ")} style={dashStyle}>
       <Header warning={warningText} />
-      <ViewRail value={view} onChange={chooseView} />
+      <ViewRail
+        value={view}
+        onChange={chooseView}
+        detailed={detailed}
+        onToggleDetailed={isDesktop ? toggleDetailed : undefined}
+      />
       {isPhone ? (
         <main className="phone-leagues">
           {view === "feeds" ? (
@@ -647,22 +671,12 @@ function Dashboard() {
           {ageGroupLineColumns.map(lineStack)}
         </main>
       )}
-      <button type="button" className="split" onClick={toggleCompact}>
-        <span className="split-label">
-          <svg
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="2.5"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            aria-hidden="true"
-          >
-            <path d={compact ? "M6 9l6 6 6-6" : "M6 15l6-6 6 6"} />
-          </svg>
-          {compact ? t.fullTables : t.moreRoomForMatches}
-        </span>
-      </button>
+      <SplitHandle
+        share={tablesShare}
+        current={tablesSize.share}
+        onChange={setTablesShare}
+        onCommit={commitShare}
+      />
       {teamId === null ? null : (
         <button
           type="button"
