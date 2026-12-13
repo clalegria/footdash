@@ -4534,6 +4534,48 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401882769": {
+      "kickoffUtc": "2026-12-13T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-231388",
+          "scorerName": "Kylian Mbappé",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-199833",
+          "scorerName": "Bernardo Silva",
+          "assistId": "espn-310452",
+          "assistName": "Arda Güler",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-310452",
+          "scorerName": "Arda Güler",
+          "assistId": "espn-291281",
+          "assistName": "Jude Bellingham",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-252107",
+          "scorerName": "Vinícius Júnior",
+          "assistId": "espn-291281",
+          "assistName": "Jude Bellingham",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-380286",
+          "scorerName": "Carlos Espí",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

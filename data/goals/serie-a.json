@@ -4221,6 +4221,26 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401875028": {
+      "kickoffUtc": "2026-12-13T19:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-225607",
+          "scorerName": "Christian Pulisic",
+          "teamId": "ac-milan",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-255850",
+          "scorerName": "Scott McTominay",
+          "assistId": "espn-134947",
+          "assistName": "Kevin De Bruyne",
+          "teamId": "napoli",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

@@ -3431,6 +3431,32 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401876368": {
+      "kickoffUtc": "2026-12-13T19:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-259743",
+          "scorerName": "Amine Gouiri",
+          "assistId": "espn-159543",
+          "assistName": "Pierre-Emile Højbjerg",
+          "teamId": "marseille",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-370758",
+          "scorerName": "Zachary Athekame",
+          "teamId": "lyon",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259743",
+          "scorerName": "Amine Gouiri",
+          "teamId": "marseille",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
