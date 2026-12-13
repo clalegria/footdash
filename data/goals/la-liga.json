@@ -4494,6 +4494,26 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401882774": {
+      "kickoffUtc": "2026-12-13T15:15:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-414299",
+          "scorerName": "Bil Nsongo",
+          "assistId": "espn-259915",
+          "assistName": "Miguel Loureiro",
+          "teamId": "deportivo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-331742",
+          "scorerName": "Diego Villares",
+          "teamId": "athletic-club",
+          "ownGoal": true
+        }
+      ]
     }
   }
 }

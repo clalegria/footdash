@@ -3608,6 +3608,50 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401884706": {
+      "kickoffUtc": "2026-12-13T14:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-300961",
+          "scorerName": "Ransford-Yeboah Königsdörffer",
+          "assistId": "espn-238906",
+          "assistName": "Stefan Posch",
+          "teamId": "mainz",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-310883",
+          "scorerName": "Igor Matanovic",
+          "assistId": "espn-231190",
+          "assistName": "Niklas Beste",
+          "teamId": "sc-freiburg",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-310883",
+          "scorerName": "Igor Matanovic",
+          "assistId": "espn-171701",
+          "assistName": "Lukas Kübler",
+          "teamId": "sc-freiburg",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231190",
+          "scorerName": "Niklas Beste",
+          "teamId": "sc-freiburg",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-303031",
+          "scorerName": "Yuito Suzuki",
+          "assistId": "espn-179571",
+          "assistName": "Vincenzo Grifo",
+          "teamId": "sc-freiburg",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

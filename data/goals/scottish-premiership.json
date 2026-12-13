@@ -2565,6 +2565,30 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401878311": {
+      "kickoffUtc": "2026-12-13T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-407780",
+          "scorerName": "Sabah Kerjota",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-279791",
+          "scorerName": "Malachi Walcott",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-407780",
+          "scorerName": "Sabah Kerjota",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

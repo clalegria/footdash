@@ -2058,6 +2058,30 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401896712": {
+      "kickoffUtc": "2026-12-13T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-293915",
+          "scorerName": "Juan Perea",
+          "teamId": "atromitos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-160020",
+          "scorerName": "Kostas Fortounis",
+          "teamId": "olympiacos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-365715",
+          "scorerName": "Dimitris Tsakmakis",
+          "teamId": "olympiacos",
+          "ownGoal": true
+        }
+      ]
     }
   }
 }

@@ -3050,6 +3050,30 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401878918": {
+      "kickoffUtc": "2026-12-13T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-193849",
+          "scorerName": "Hans Vanaken",
+          "teamId": "club-brugge",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-78836",
+          "scorerName": "Carlos Forbs",
+          "teamId": "club-brugge",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-325949",
+          "scorerName": "Norman Bassette",
+          "teamId": "kvc-westerlo",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
