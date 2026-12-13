@@ -3862,6 +3862,54 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401879208": {
+      "kickoffUtc": "2026-12-13T16:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-308524",
+          "scorerName": "Nicolas Jackson",
+          "assistId": "espn-162843",
+          "assistName": "John McGinn",
+          "teamId": "aston-villa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-386992",
+          "scorerName": "Johan Manzambi",
+          "teamId": "aston-villa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-308524",
+          "scorerName": "Nicolas Jackson",
+          "assistId": "espn-386992",
+          "assistName": "Johan Manzambi",
+          "teamId": "aston-villa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-382839",
+          "scorerName": "Alysson",
+          "teamId": "aston-villa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-382839",
+          "scorerName": "Alysson",
+          "teamId": "aston-villa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-308524",
+          "scorerName": "Nicolas Jackson",
+          "assistId": "espn-214375",
+          "assistName": "Emiliano Buendía",
+          "teamId": "aston-villa",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

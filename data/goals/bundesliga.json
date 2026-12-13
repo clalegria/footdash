@@ -3652,6 +3652,42 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401884707": {
+      "kickoffUtc": "2026-12-13T16:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-292169",
+          "scorerName": "Adam Hlozek",
+          "teamId": "tsg-hoffenheim",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-120829",
+          "scorerName": "Nathaniel Brown",
+          "assistId": "espn-402841",
+          "assistName": "Lennart Karl",
+          "teamId": "bayern-munich",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-292169",
+          "scorerName": "Adam Hlozek",
+          "assistId": "espn-274860",
+          "assistName": "Wouter Burger",
+          "teamId": "tsg-hoffenheim",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-331057",
+          "scorerName": "Fisnik Asllani",
+          "assistId": "espn-303792",
+          "assistName": "Tim Lemperle",
+          "teamId": "tsg-hoffenheim",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

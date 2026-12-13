@@ -4207,6 +4207,20 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401874761": {
+      "kickoffUtc": "2026-12-13T17:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-361749",
+          "scorerName": "Nesta Elphege",
+          "assistId": "espn-261274",
+          "assistName": "Emanuele Valeri",
+          "teamId": "parma",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

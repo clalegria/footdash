@@ -2082,6 +2082,36 @@
           "ownGoal": true
         }
       ]
+    },
+    "espn-401896713": {
+      "kickoffUtc": "2026-12-13T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-364626",
+          "scorerName": "Milán Vitális",
+          "teamId": "aek-athens",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297754",
+          "scorerName": "Zini",
+          "teamId": "aek-athens",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-285427",
+          "scorerName": "Stavros Pilios",
+          "teamId": "aek-athens",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-192943",
+          "scorerName": "Mijat Gacinovic",
+          "teamId": "aek-athens",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
