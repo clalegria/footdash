@@ -3144,6 +3144,30 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401888222": {
+      "kickoffUtc": "2026-12-13T10:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-269467",
+          "scorerName": "Makana Baku",
+          "teamId": "kocaelispor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297219",
+          "scorerName": "Franco Tongya",
+          "teamId": "genclerbirligi",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-223325",
+          "scorerName": "Florian Ayé",
+          "teamId": "kocaelispor",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

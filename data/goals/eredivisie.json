@@ -4590,6 +4590,46 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401875514": {
+      "kickoffUtc": "2026-12-13T11:15:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-240965",
+          "scorerName": "Guus Til",
+          "teamId": "psv-eindhoven",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-289120",
+          "scorerName": "Ricardo Pepi",
+          "assistId": "espn-174496",
+          "assistName": "Filip Kostic",
+          "teamId": "psv-eindhoven",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-289120",
+          "scorerName": "Ricardo Pepi",
+          "assistId": "espn-301279",
+          "assistName": "Kiliann Sildillia",
+          "teamId": "psv-eindhoven",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-324448",
+          "scorerName": "Rui Mendes",
+          "teamId": "telstar",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-289120",
+          "scorerName": "Ricardo Pepi",
+          "teamId": "psv-eindhoven",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
