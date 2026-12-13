@@ -3173,6 +3173,50 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401885369": {
+      "kickoffUtc": "2026-12-13T20:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-364988",
+          "scorerName": "Kevin Höög Jansson",
+          "assistId": "espn-399173",
+          "assistName": "Alisson Souza",
+          "teamId": "estrela",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-373520",
+          "scorerName": "Victor Froholdt",
+          "teamId": "fc-porto",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-373520",
+          "scorerName": "Victor Froholdt",
+          "assistId": "espn-256909",
+          "assistName": "Pepê",
+          "teamId": "fc-porto",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-267578",
+          "scorerName": "Ianis Stoica",
+          "assistId": "espn-364988",
+          "assistName": "Kevin Höög Jansson",
+          "teamId": "estrela",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-364815",
+          "scorerName": "Samu Aghehowa",
+          "assistId": "espn-292268",
+          "assistName": "Borja Sainz",
+          "teamId": "fc-porto",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
