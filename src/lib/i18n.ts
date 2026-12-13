@@ -425,7 +425,7 @@ export const DICTIONARY: Record<Lang, Dictionary> = {
     dragToResize: "Arrastar para redimensionar",
     interestGroup: "Filtrar jogos por interesse",
     interestMain: "Principais",
-    interestMainSecondary: "Principais + secundárias",
+    interestMainSecondary: "Principais + secundários",
     interestOverridden: "em pausa: filtro de competição ou equipa ativo",
     interestChipMain: "Jogos principais",
     interestChipMainSecondary: "Jogos principais e secundários",
