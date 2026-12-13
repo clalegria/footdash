@@ -2,91 +2,127 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-13T13:17:57.701Z",
+      "lastSuccessUtc": "2026-12-13T14:17:52.857Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-13T13:17:57.701Z",
+      "lastSuccessUtc": "2026-12-13T14:17:52.857Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-13T13:17:57.701Z",
+      "lastSuccessUtc": "2026-12-13T14:17:52.857Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-13T13:17:57.701Z",
+      "lastSuccessUtc": "2026-12-13T14:17:52.857Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-13T13:17:57.701Z",
+      "lastSuccessUtc": "2026-12-13T14:17:52.857Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-13T13:17:57.701Z",
+      "lastSuccessUtc": "2026-12-13T14:17:52.857Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-13T13:17:57.701Z",
+      "lastSuccessUtc": "2026-12-13T14:17:52.857Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-13T13:17:57.701Z",
+      "lastSuccessUtc": "2026-12-13T14:17:52.857Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-13T13:17:57.701Z",
+      "lastSuccessUtc": "2026-12-13T14:17:52.857Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-13T13:17:57.701Z",
+      "lastSuccessUtc": "2026-12-13T14:17:52.857Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-13T13:17:57.701Z",
+      "lastSuccessUtc": "2026-12-13T14:17:52.857Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-13T13:17:57.701Z",
+      "lastSuccessUtc": "2026-12-13T14:17:52.857Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-13T13:17:57.701Z",
+      "lastSuccessUtc": "2026-12-13T14:17:52.857Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-13T13:17:57.701Z",
+      "lastSuccessUtc": "2026-12-13T14:17:52.857Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-13T13:17:57.701Z",
+      "lastSuccessUtc": "2026-12-13T14:17:52.857Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-13T13:17:57.701Z",
+      "lastSuccessUtc": "2026-12-13T14:17:52.857Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-13T13:17:57.701Z",
+      "lastSuccessUtc": "2026-12-13T14:17:52.857Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "jmof1XFZohQ",
+      "title": "Golo de Havertz | Arsenal 1- Bournemouth | Premier League 26/27",
+      "publishedUtc": "2026-12-13T14:17:09Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "ebQq0RCaPwk",
+      "title": "Golo de Danjuma | Atl Madrid 2-2 Valência | LALIGA 26/27",
+      "publishedUtc": "2026-12-13T14:03:30Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "eEnY55EJATo",
+      "title": "Golo de Grimaldo | Atl Madrid 2-1 Valência | LALIGA 26/27",
+      "publishedUtc": "2026-12-13T13:45:32Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "WNsm48x4dhM",
+      "title": "Golo de Sadiq | Atl Madrid 1-1 Valência | LALIGA 26/27",
+      "publishedUtc": "2026-12-13T13:44:07Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "pcLB57RFSWw",
+      "title": "Autogolo de Copete | Atl Madrid 1-0 Valência | LALIGA 26/27",
+      "publishedUtc": "2026-12-13T13:30:13Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "UGjjQOoTQ20",
+      "title": "Resumo: Farense 0-2 Amarante - Liga Portugal Meu Super | sport tv",
+      "publishedUtc": "2026-12-13T13:27:23Z",
+      "channel": "Sport TV"
+    },
     {
       "id": "gEknTEe8XyM",
       "title": "ÖZET | Türk Telekom - Trabzonspor | Türkiye Sigorta Basketbol Süper Ligi",
@@ -6518,24 +6554,6 @@
       "title": "Resumo | Everton 1-1 Liverpool | Premier League 26/27",
       "publishedUtc": "2026-11-29T14:25:38Z",
       "channel": "DAZN Portugal"
-    },
-    {
-      "id": "kxt_u696--Y",
-      "title": "Pendikspor - Iğdır FK | 16. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
-      "publishedUtc": "2026-11-29T14:09:42Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "TUs4tmgXgRQ",
-      "title": "Lovric Sends Udinese Back to Winning Ways | UDINESE-FIORENTINA | HIGHLIGHTS | Serie A 2026/27",
-      "publishedUtc": "2026-11-29T14:01:58Z",
-      "channel": "Serie A"
-    },
-    {
-      "id": "J6mx-eT9hqY",
-      "title": "Çorum FK - Kocaelispor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
-      "publishedUtc": "2026-11-29T13:49:00Z",
-      "channel": "beIN SPORTS Türkiye"
     }
   ]
 }

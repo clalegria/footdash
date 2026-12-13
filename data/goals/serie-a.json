@@ -4127,6 +4127,34 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401875007": {
+      "kickoffUtc": "2026-12-13T11:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-323113",
+          "scorerName": "Tijjani Noslin",
+          "assistId": "espn-291550",
+          "assistName": "Gustav Isaksen",
+          "teamId": "lazio",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259481",
+          "scorerName": "Donyell Malen",
+          "assistId": "espn-169213",
+          "assistName": "Bryan Cristante",
+          "teamId": "as-roma",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-204669",
+          "scorerName": "Mattia Zaccagni",
+          "teamId": "lazio",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
