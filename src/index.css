@@ -1126,7 +1126,7 @@ button {
 }
 .leagues.simple .sc > div + div,
 .leagues.simple .tbl th:last-child,
-.leagues.simple .tbl tr:not(.grp) td:last-child,
+.leagues.simple .tbl td:last-child,
 .leagues.simple .tbl .c-form {
   display: none;
 }
@@ -3100,7 +3100,7 @@ button {
 /* A phone has no room for form; the card already shows it. */
 @media (max-width: 767px) {
   .tbl-full th:last-child,
-  .tbl-full tr:not(.grp) td:last-child {
+  .tbl-full td:last-child {
     display: none;
   }
   .tbl-full th.num,

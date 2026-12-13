@@ -242,7 +242,9 @@ export function PhaseBrowser({
                   <Fragment key={row.teamId}>
                     {newGroup && row.group !== undefined ? (
                       <tr className="grp">
-                        <td colSpan={full ? 11 : 5}>{t.groupLabel(row.group)}</td>
+                        <td colSpan={full ? 10 : 4}>{t.groupLabel(row.group)}</td>
+                        {/* Its own cell under the form column, so the label never spans a hidden column. */}
+                        <td />
                       </tr>
                     ) : null}
                     <tr
