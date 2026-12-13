@@ -3145,6 +3145,34 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401885367": {
+      "kickoffUtc": "2026-12-13T18:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-345751",
+          "scorerName": "Gonçalo Nogueira",
+          "teamId": "vitoria-de-guimaraes",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-206714",
+          "scorerName": "Samu",
+          "assistId": "espn-345751",
+          "assistName": "Gonçalo Nogueira",
+          "teamId": "vitoria-de-guimaraes",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-329667",
+          "scorerName": "Dawda Camara",
+          "assistId": "espn-321359",
+          "assistName": "Chiquinho",
+          "teamId": "alverca",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

@@ -3074,6 +3074,66 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401878916": {
+      "kickoffUtc": "2026-12-13T17:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-334024",
+          "scorerName": "Besfort Zeneli",
+          "teamId": "union-st-gilloise",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-344857",
+          "scorerName": "Raul Florucz",
+          "teamId": "union-st-gilloise",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-281316",
+          "scorerName": "Kevin Rodríguez",
+          "teamId": "union-st-gilloise",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-347386",
+          "scorerName": "Ondrej Kricfalusi",
+          "teamId": "union-st-gilloise",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878917": {
+      "kickoffUtc": "2026-12-13T18:15:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-313240",
+          "scorerName": "Mathias Delorge-Knieper",
+          "teamId": "sint-truidense",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-356927",
+          "scorerName": "Aime Omgba",
+          "teamId": "kaa-gent",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-356927",
+          "scorerName": "Aime Omgba",
+          "teamId": "kaa-gent",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-322244",
+          "scorerName": "Samed Bazdar",
+          "teamId": "sint-truidense",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

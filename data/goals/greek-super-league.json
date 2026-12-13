@@ -2112,6 +2112,30 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401896709": {
+      "kickoffUtc": "2026-12-13T17:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-224632",
+          "scorerName": "Levi García",
+          "teamId": "panathinaikos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231161",
+          "scorerName": "Simon Banza",
+          "teamId": "paok",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-324043",
+          "scorerName": "Vicente Taborda",
+          "teamId": "panathinaikos",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

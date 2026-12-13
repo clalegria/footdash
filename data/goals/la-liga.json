@@ -4514,6 +4514,26 @@
           "ownGoal": true
         }
       ]
+    },
+    "espn-401882768": {
+      "kickoffUtc": "2026-12-13T17:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-235072",
+          "scorerName": "Carlos Soler",
+          "assistId": "espn-341367",
+          "assistName": "Orri Óskarsson",
+          "teamId": "real-sociedad",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-229018",
+          "scorerName": "Mikel Oyarzabal",
+          "teamId": "real-sociedad",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
