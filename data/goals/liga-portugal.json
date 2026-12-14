@@ -3217,6 +3217,50 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401885368": {
+      "kickoffUtc": "2026-12-14T20:15:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-313415",
+          "scorerName": "Andreas Schjelderup",
+          "assistId": "espn-265944",
+          "assistName": "Alexander Bah",
+          "teamId": "sl-benfica",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-303808",
+          "scorerName": "Pau Víctor",
+          "assistId": "espn-184423",
+          "assistName": "Ricardo Horta",
+          "teamId": "braga",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-361355",
+          "scorerName": "Claudio Echeverri",
+          "assistId": "espn-193917",
+          "assistName": "Clément Lenglet",
+          "teamId": "sl-benfica",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-184423",
+          "scorerName": "Ricardo Horta",
+          "assistId": "espn-326029",
+          "assistName": "Gorby",
+          "teamId": "braga",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-224144",
+          "scorerName": "João Palhinha",
+          "teamId": "sl-benfica",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

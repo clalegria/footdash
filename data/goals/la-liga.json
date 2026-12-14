@@ -4576,6 +4576,28 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401882772": {
+      "kickoffUtc": "2026-12-14T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-367946",
+          "scorerName": "Javi Hernandez",
+          "assistId": "espn-318773",
+          "assistName": "Roberto Fernández",
+          "teamId": "espanyol",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297829",
+          "scorerName": "Ilaix Moriba",
+          "assistId": "espn-322652",
+          "assistName": "Williot Swedberg",
+          "teamId": "celta-vigo",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

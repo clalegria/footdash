@@ -4267,6 +4267,34 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401874783": {
+      "kickoffUtc": "2026-12-14T19:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-298349",
+          "scorerName": "Nick Woltemade",
+          "assistId": "espn-256715",
+          "assistName": "Weston McKennie",
+          "teamId": "juventus",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-234951",
+          "scorerName": "Idrissa Touré",
+          "assistId": "espn-301278",
+          "assistName": "Andrea Carboni",
+          "teamId": "monza",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-323147",
+          "scorerName": "Federico Gatti",
+          "teamId": "monza",
+          "ownGoal": true
+        }
+      ]
     }
   }
 }

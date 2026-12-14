@@ -3940,6 +3940,24 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401879205": {
+      "kickoffUtc": "2026-12-14T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-324393",
+          "scorerName": "Antonín Kinsky",
+          "teamId": "hull-city",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-193010",
+          "scorerName": "Oliver McBurnie",
+          "teamId": "hull-city",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
