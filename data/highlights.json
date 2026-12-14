@@ -2,94 +2,100 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-14T03:17:50.476Z",
+      "lastSuccessUtc": "2026-12-14T04:17:48.020Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-14T03:17:50.476Z",
+      "lastSuccessUtc": "2026-12-14T04:17:48.020Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-14T03:17:50.476Z",
+      "lastSuccessUtc": "2026-12-14T04:17:48.020Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-14T03:17:50.476Z",
+      "lastSuccessUtc": "2026-12-14T04:17:48.020Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-14T03:17:50.476Z",
+      "lastSuccessUtc": "2026-12-14T04:17:48.020Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-14T03:17:50.476Z",
+      "lastSuccessUtc": "2026-12-14T04:17:48.020Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-14T03:17:50.476Z",
+      "lastSuccessUtc": "2026-12-14T04:17:48.020Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-14T03:17:50.476Z",
+      "lastSuccessUtc": "2026-12-14T04:17:48.020Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-14T03:17:50.476Z",
+      "lastSuccessUtc": "2026-12-14T04:17:48.020Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-14T03:17:50.476Z",
+      "lastSuccessUtc": "2026-12-14T04:17:48.020Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-14T03:17:50.476Z",
+      "lastSuccessUtc": "2026-12-14T04:17:48.020Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-14T03:17:50.476Z",
+      "lastSuccessUtc": "2026-12-14T04:17:48.020Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-14T03:17:50.476Z",
+      "lastSuccessUtc": "2026-12-14T04:17:48.020Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-14T03:17:50.476Z",
+      "lastSuccessUtc": "2026-12-14T04:17:48.020Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-14T03:17:50.476Z",
+      "lastSuccessUtc": "2026-12-14T04:17:48.020Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-14T03:17:50.476Z",
+      "lastSuccessUtc": "2026-12-14T04:17:48.020Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-14T03:17:50.476Z",
+      "lastSuccessUtc": "2026-12-14T04:17:48.020Z",
       "stale": false
     }
   ],
   "videos": [
     {
+      "id": "eWRP9vZKM9g",
+      "title": "Fenerbahçe'de Problem Çözen Oyuncu Greenwood, Hücumun Her Yerinde Salah! | beIN Teknik",
+      "publishedUtc": "2026-12-14T04:00:06Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
       "id": "llw2X42iwc0",
-      "title": "RECAP do Fim de Semana - 12 & 13 dezembro | DAZN Portugal",
+      "title": "RECAP do FIM DE SEMANA - 12 & 13 dezembro | DAZN Portugal",
       "publishedUtc": "2026-12-14T03:14:13Z",
       "channel": "DAZN Portugal"
     },
@@ -472,12 +478,6 @@
       "channel": "beIN SPORTS Türkiye"
     },
     {
-      "id": "eWRP9vZKM9g",
-      "title": "Fenerbahçe'de Problem Çözen Oyuncu Greenwood, Hücumun Her Yerinde Salah! | beIN Teknik",
-      "publishedUtc": "2026-12-13T21:19:23Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
       "id": "rx4RGhRlJX8",
       "title": "Resumo | Crystal Palace 2-1 Man United | Premier League 26/27",
       "publishedUtc": "2026-12-13T21:12:23Z",
@@ -485,7 +485,7 @@
     },
     {
       "id": "gZ6mKaFvqDU",
-      "title": "Resumo | Bremen 0-3 Leverkusen | Bundesliga 26/27",
+      "title": "Resumo | Werder Bremen 0-3 Leverkusen | Bundesliga 26/27",
       "publishedUtc": "2026-12-13T20:53:12Z",
       "channel": "DAZN Portugal"
     },
@@ -3569,7 +3569,7 @@
     },
     {
       "id": "tJv7mRHNjjU",
-      "title": "Resumo | Atletico Madrid 5-6 Real Betis | LALIGA 26/27",
+      "title": "Resumo | Atl Madrid 5-6 Betis | LALIGA 26/27",
       "publishedUtc": "2026-12-06T22:24:01Z",
       "channel": "DAZN Portugal"
     },
