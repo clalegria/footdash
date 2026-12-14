@@ -4241,6 +4241,32 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401875032": {
+      "kickoffUtc": "2026-12-14T17:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-237435",
+          "scorerName": "Eljif Elmas",
+          "teamId": "atalanta",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-258158",
+          "scorerName": "Nikola Krstovic",
+          "teamId": "atalanta",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-233140",
+          "scorerName": "Gianluca Scamacca",
+          "assistId": "espn-118279",
+          "assistName": "Jon Rowe",
+          "teamId": "atalanta",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
