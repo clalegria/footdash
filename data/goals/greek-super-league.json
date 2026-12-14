@@ -2136,6 +2136,36 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401896711": {
+      "kickoffUtc": "2026-12-14T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-324512",
+          "scorerName": "Tiago Manso",
+          "teamId": "kifisia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-356489",
+          "scorerName": "Apóstolos Christópoulos",
+          "teamId": "kifisia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-312967",
+          "scorerName": "Nicolaos Athanasiou",
+          "teamId": "ofi-crete",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-183154",
+          "scorerName": "Taxiarchis Fountas",
+          "teamId": "ofi-crete",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

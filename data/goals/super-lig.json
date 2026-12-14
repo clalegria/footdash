@@ -3246,6 +3246,36 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401888228": {
+      "kickoffUtc": "2026-12-14T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-302434",
+          "scorerName": "Oh Hyeon-Gyu",
+          "teamId": "besiktas",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-302434",
+          "scorerName": "Oh Hyeon-Gyu",
+          "teamId": "besiktas",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297299",
+          "scorerName": "Sontje Hansen",
+          "teamId": "gaziantep-fk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-235677",
+          "scorerName": "Dusan Vlahovic",
+          "teamId": "besiktas",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
