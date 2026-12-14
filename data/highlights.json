@@ -2,91 +2,97 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-14T02:17:47.339Z",
+      "lastSuccessUtc": "2026-12-14T03:17:50.476Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-14T02:17:47.339Z",
+      "lastSuccessUtc": "2026-12-14T03:17:50.476Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-14T02:17:47.339Z",
+      "lastSuccessUtc": "2026-12-14T03:17:50.476Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-14T02:17:47.339Z",
+      "lastSuccessUtc": "2026-12-14T03:17:50.476Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-14T02:17:47.339Z",
+      "lastSuccessUtc": "2026-12-14T03:17:50.476Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-14T02:17:47.339Z",
+      "lastSuccessUtc": "2026-12-14T03:17:50.476Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-14T02:17:47.339Z",
+      "lastSuccessUtc": "2026-12-14T03:17:50.476Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-14T02:17:47.339Z",
+      "lastSuccessUtc": "2026-12-14T03:17:50.476Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-14T02:17:47.339Z",
+      "lastSuccessUtc": "2026-12-14T03:17:50.476Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-14T02:17:47.339Z",
+      "lastSuccessUtc": "2026-12-14T03:17:50.476Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-14T02:17:47.339Z",
+      "lastSuccessUtc": "2026-12-14T03:17:50.476Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-14T02:17:47.339Z",
+      "lastSuccessUtc": "2026-12-14T03:17:50.476Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-14T02:17:47.339Z",
+      "lastSuccessUtc": "2026-12-14T03:17:50.476Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-14T02:17:47.339Z",
+      "lastSuccessUtc": "2026-12-14T03:17:50.476Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-14T02:17:47.339Z",
+      "lastSuccessUtc": "2026-12-14T03:17:50.476Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-14T02:17:47.339Z",
+      "lastSuccessUtc": "2026-12-14T03:17:50.476Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-14T02:17:47.339Z",
+      "lastSuccessUtc": "2026-12-14T03:17:50.476Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "llw2X42iwc0",
+      "title": "RECAP do Fim de Semana - 12 & 13 dezembro | DAZN Portugal",
+      "publishedUtc": "2026-12-14T03:14:13Z",
+      "channel": "DAZN Portugal"
+    },
     {
       "id": "Ge9oaKK6Ur0",
       "title": "McTominay Risponde a Pulisic! | NAPOLI-MILAN | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
@@ -6601,12 +6607,6 @@
       "id": "Rdm_xCQZYIU",
       "title": "Switzerland v Colombia | Round of 16 | 2026 World Cup EXTENDED HIGHLIGHTS",
       "publishedUtc": "2026-11-30T06:30:24Z",
-      "channel": "FIFA"
-    },
-    {
-      "id": "gYgisl-JGXk",
-      "title": "GOALS & HIGHLIGHTS | IR Iran 2 - 2 New Zealand | 2026 World Cup",
-      "publishedUtc": "2026-11-30T02:30:09Z",
       "channel": "FIFA"
     }
   ]
