@@ -8,8 +8,6 @@ export type DashView = TablesView | "feeds";
 const VIEW_KEY = "footdash.tablesView";
 /** Club competitions the owner moved between main and secondary. */
 const MOVED_KEY = "footdash.competitionViews";
-/** The old "hide a league" list; its ids start as moved to secondary. */
-const LEGACY_HIDDEN_KEY = "footdash.hiddenCompetitions";
 
 /** Where the owner put a club competition, over its default: id to "main" or "secondary". */
 export type ViewOverrides = Record<string, "main" | "secondary">;
@@ -49,27 +47,6 @@ export function parseOverrides(raw: string | null): ViewOverrides {
   return overrides;
 }
 
-/** Turns the old list of hidden ids into "secondary" overrides. */
-export function parseLegacyHidden(raw: string | null): ViewOverrides {
-  const overrides: ViewOverrides = {};
-  if (raw === null) {
-    return overrides;
-  }
-  try {
-    const value: unknown = JSON.parse(raw);
-    if (Array.isArray(value)) {
-      for (const item of value) {
-        if (typeof item === "string") {
-          overrides[item] = "secondary";
-        }
-      }
-    }
-  } catch {
-    // A broken value means nothing was hidden.
-  }
-  return overrides;
-}
-
 /** The view to start with; storage can throw (private mode), so it is wrapped. */
 export function readView(): DashView {
   if (typeof localStorage === "undefined") {
@@ -94,17 +71,13 @@ export function saveView(view: DashView): void {
   }
 }
 
-/** The overrides to start with. Without the new key, the old hidden list is read instead. */
+/** The overrides to start with. */
 export function readOverrides(): ViewOverrides {
   if (typeof localStorage === "undefined") {
     return {};
   }
   try {
-    const stored = localStorage.getItem(MOVED_KEY);
-    if (stored !== null) {
-      return parseOverrides(stored);
-    }
-    return parseLegacyHidden(localStorage.getItem(LEGACY_HIDDEN_KEY));
+    return parseOverrides(localStorage.getItem(MOVED_KEY));
   } catch {
     return {};
   }

@@ -176,7 +176,6 @@ export type Match = {
   id: string;
   competitionId: string;
   round?: string;
-  stage?: string;
   /** 1 or 2, only on a two-legged tie of a cup or tournament. */
   leg?: number;
   /** Canonical id of the side that went through, once the tie's series is completed. */

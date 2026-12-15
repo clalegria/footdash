@@ -1,14 +1,11 @@
 # Clean-up and refactor
-Tidy-ups left from a code audit on 2026-12-15 (items 1–4, the TV leftovers and unused
-packages, are built). Each step changes no behaviour the reader sees; a step is deleted
+Tidy-ups left from a code audit on 2026-12-15 (items 1–6, the TV leftovers, unused packages
+and old conversions, are built). Each step changes no behaviour the reader sees; a step is deleted
 from here once it is built.
 
 ## Conversions that have done their job
-5. PROPOSED: drop the `stage` → `round` conversion in `scripts/ingest/snapshotSchema.ts`
-   and `Match.stage` in `src/model.ts`; every snapshot since 2026-11-29 has `round`.
-6. OPEN: drop `parseLegacyHidden` in `src/lib/tablesView.ts` (old key of 2026-11-23),
-   unless a browser hasn't opened the dashboard since. Keep the round-tiers conversion in
-   `src/lib/roundTiers.ts` (2026-12-11) until about 2026-12-29.
+- Drop the round-tiers conversion in `src/lib/roundTiers.ts` (2026-12-11) after about
+  2026-12-29.
 
 ## Tidying
 7. PROPOSED: one `src/lib/storage.ts` with plain `readStored`/`writeStored` for the 13

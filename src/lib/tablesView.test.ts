@@ -8,7 +8,6 @@ import {
   mainCount,
   miniColumnCount,
   orderCompetitions,
-  parseLegacyHidden,
   parseOrder,
   parseOverrides,
   parseView,
@@ -64,21 +63,6 @@ describe("parseOverrides", () => {
 
   it("drops entries that are not a known view", () => {
     expect(parseOverrides('{"a":"main","b":"national","c":3}')).toEqual({ a: "main" });
-  });
-});
-
-describe("parseLegacyHidden", () => {
-  it("turns hidden ids into secondary overrides", () => {
-    expect(parseLegacyHidden('["la-liga",3,"serie-a"]')).toEqual({
-      "la-liga": "secondary",
-      "serie-a": "secondary",
-    });
-  });
-
-  it("gives {} for nothing or broken values", () => {
-    expect(parseLegacyHidden(null)).toEqual({});
-    expect(parseLegacyHidden("{")).toEqual({});
-    expect(parseLegacyHidden('{"a":1}')).toEqual({});
   });
 });
 
