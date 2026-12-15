@@ -2,91 +2,97 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-15T07:17:45.888Z",
+      "lastSuccessUtc": "2026-12-15T09:17:46.632Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-15T07:17:45.888Z",
+      "lastSuccessUtc": "2026-12-15T09:17:46.632Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-15T07:17:45.888Z",
+      "lastSuccessUtc": "2026-12-15T09:17:46.632Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-15T07:17:45.888Z",
+      "lastSuccessUtc": "2026-12-15T09:17:46.632Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-15T07:17:45.888Z",
+      "lastSuccessUtc": "2026-12-15T09:17:46.632Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-15T07:17:45.888Z",
+      "lastSuccessUtc": "2026-12-15T09:17:46.632Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-15T07:17:45.888Z",
+      "lastSuccessUtc": "2026-12-15T09:17:46.632Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-15T07:17:45.888Z",
+      "lastSuccessUtc": "2026-12-15T09:17:46.632Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-15T07:17:45.888Z",
+      "lastSuccessUtc": "2026-12-15T09:17:46.632Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-15T07:17:45.888Z",
+      "lastSuccessUtc": "2026-12-15T09:17:46.632Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-15T07:17:45.888Z",
+      "lastSuccessUtc": "2026-12-15T09:17:46.632Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-15T07:17:45.888Z",
+      "lastSuccessUtc": "2026-12-15T09:17:46.632Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-15T07:17:45.888Z",
+      "lastSuccessUtc": "2026-12-15T09:17:46.632Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-15T07:17:45.888Z",
+      "lastSuccessUtc": "2026-12-15T09:17:46.632Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-15T07:17:45.888Z",
+      "lastSuccessUtc": "2026-12-15T09:17:46.632Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-15T07:17:45.888Z",
+      "lastSuccessUtc": "2026-12-15T09:17:46.632Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-15T07:17:45.888Z",
+      "lastSuccessUtc": "2026-12-15T09:17:46.632Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "BwFHC95wBxA",
+      "title": "📺 LE ZAPPING LIGUE 1+ : LE MEILLEUR DU WEEK-END !",
+      "publishedUtc": "2026-12-15T09:00:27Z",
+      "channel": "Ligue 1"
+    },
     {
       "id": "czdAGmfCgIw",
       "title": "Gaziantep FK - Beşiktaş Maçının Tartışmalı Pozisyonları | Trio",
@@ -6458,18 +6464,6 @@
       "title": "COMO-JUVENTUS 3-0 | EXTENDED HIGHLIGHTS | SERIE A 2026/27",
       "publishedUtc": "2026-12-01T10:00:15Z",
       "channel": "Serie A"
-    },
-    {
-      "id": "itulf8KKKe0",
-      "title": "Abdallah Sima dans la LÉGENDE | Top Skills 12e journée - Ligue1 McDonald's 26/27",
-      "publishedUtc": "2026-12-01T09:00:32Z",
-      "channel": "Ligue 1"
-    },
-    {
-      "id": "iEiOH3S38jQ",
-      "title": "VAR Tartışması, ManU'ya Bozgun, Merseyside Derbisi, Keith Andrews | Premier Express 2026/27 #12",
-      "publishedUtc": "2026-12-01T09:00:19Z",
-      "channel": "beIN SPORTS Türkiye"
     }
   ]
 }
