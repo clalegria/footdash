@@ -85,17 +85,15 @@ function storeLiveCheck(check: LiveCheck): void {
 
 /** The JSON of a URL, or null on any failure (network, HTTP error, bad JSON, over 10 s). */
 async function fetchJson(url: string): Promise<unknown> {
-  // AbortSignal.timeout is too new for Chrome 87 (the TV), so the timer is by hand.
-  const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), REQUEST_TIMEOUT_MS);
   try {
-    const response = await fetch(url, { cache: "no-store", signal: controller.signal });
+    const response = await fetch(url, {
+      cache: "no-store",
+      signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
+    });
     if (!response.ok) return null;
     return await response.json();
   } catch {
     return null;
-  } finally {
-    clearTimeout(timer);
   }
 }
 

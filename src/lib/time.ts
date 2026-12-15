@@ -8,8 +8,7 @@ import { enGB, pt } from "date-fns/locale";
 /** The owner's zone. Always the same offset as Lisbon (UTC+0 winter, UTC+1 summer). */
 export const DISPLAY_TIME_ZONE = "Atlantic/Madeira";
 
-// Reads an instant's Madeira wall clock. Plain Intl, because @date-fns/tz needs
-// `timeZoneName: "longOffset"`, which Chrome before 95 (an LG webOS 22 TV) lacks.
+// Reads an instant's Madeira wall clock. Plain Intl keeps the zone conversion dependency-free.
 const madeiraParts = new Intl.DateTimeFormat("en-GB", {
   timeZone: DISPLAY_TIME_ZONE,
   year: "numeric",

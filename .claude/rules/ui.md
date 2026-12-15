@@ -38,6 +38,5 @@ The Vite React app that reads `public/data/*.json`. Page design: `docs/design/pr
 - A user-visible change adds a plain line to `src/lib/whatsNew.json` (newest day first, one entry per day; each item has `en` and `pt`); the About page shows it.
 - Routes are TanStack Router file routes in `src/routes/`; `routeTree.gen.ts` is generated,
   never edited.
-- **Target current browsers only.** The LG TV (Chrome 87) is no longer a target (owner,
-  2026-12-11); modern CSS and `Intl` are fine. The legacy bundle in `vite.config.ts` and the
-  error overlay in `index.html` are leftovers from it.
+- **Target current browsers only** (the owner dropped the LG TV); modern CSS and `Intl`
+  are fine, no fallbacks for old browsers.

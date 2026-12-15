@@ -163,7 +163,7 @@ body,
 }
 
 /*
- * Tailwind's preflight hides [hidden] through :where(), which Chrome before 88 drops.
+ * Tailwind's preflight hides [hidden] through :where(), which any display class beats.
  * Radix Tabs hides inactive panels with the hidden attribute, so say it plainly.
  */
 [hidden]:not([hidden="until-found"]) {
@@ -804,8 +804,7 @@ button {
 /*
  * A mini card showing a cup keeps about its own size: its cup box scrolls inside (the
  * scorers strip is hidden in cup mode).
- * The phone has its own rule (stacked minis). Without :has() (the TV)
- * the cap still holds; only the card's min-height is left to the rule above.
+ * The phone has its own rule (stacked minis).
  */
 .app .leagues:not(.compact) .lg-stack > .lg:has(> .cup-bar) {
   min-height: 0;
@@ -1111,7 +1110,7 @@ button {
 .sc h3 .long {
   display: none;
 }
-/* Chrome before 105 has no container queries: the short label then always shows. */
+/* The short label shows when the card is narrow. */
 @container (min-width: 84px) {
   .sc h3 .short {
     display: none;
@@ -1168,14 +1167,6 @@ button {
 .sc .row.club-row {
   background: color-mix(in srgb, var(--c) 18%, var(--color-card));
   box-shadow: inset 3px 0 0 var(--c);
-}
-/* Chrome before 111 (the TV) has no color-mix: the build's fallback is a solid band of the
-   colour, so there the text takes the on-colour. */
-@supports not (color: color-mix(in lab, red, red)) {
-  .sc .row.club-row,
-  .sc .row.club-row .tla {
-    color: var(--on-c);
-  }
 }
 :root[data-tone="light"] .sc .row.club-row.faint-light,
 :root:not([data-tone="light"]) .sc .row.club-row.faint-dark {
@@ -1686,9 +1677,6 @@ button {
 @media (max-width: 559px) {
   .app.dash {
     /* The zoom scales this length too, so divide it out: the page fills exactly the screen. */
-    /* 100vh first: Chrome before 108 has no dvh. */
-    height: calc(100vh / var(--zoom, 1));
-    /* biome-ignore lint/suspicious/noDuplicateProperties: 100vh is the fallback for Chrome before 108 */
     height: calc(100dvh / var(--zoom, 1));
     min-height: 0;
     overflow: hidden;
@@ -1766,7 +1754,7 @@ button {
    * A league page is a column the height of the page: the header fixed, the table rows
    * scrolling (sticky header), the leaders pinned at the bottom.
    */
-  /* :has() needs Chrome 105+; the rules below only affect phones, never a TV. */
+  /* The rules below only affect phones. */
   .app.phone .pager-page:has(> .lg) {
     overflow-y: hidden;
   }
