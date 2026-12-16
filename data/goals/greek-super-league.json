@@ -2166,6 +2166,30 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401896749": {
+      "kickoffUtc": "2026-12-16T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-364626",
+          "scorerName": "Milán Vitális",
+          "teamId": "aek-athens",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-237549",
+          "scorerName": "Lovro Majer",
+          "teamId": "aek-athens",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-221332",
+          "scorerName": "Luka Jovic",
+          "teamId": "aek-athens",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
