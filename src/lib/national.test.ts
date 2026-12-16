@@ -73,6 +73,25 @@ describe("nationalStatus", () => {
     expect(nationalStatus(euro, [], [other], now)).toEqual({ kind: "season", year: "2024" });
   });
 
+  it("gives a club cup's last final winner too", () => {
+    const cwc: Competition = {
+      ...euro,
+      id: "cwc",
+      type: "cup",
+      tier: "C",
+      season: "2025",
+      occasional: true,
+    };
+    const final = match("f", { competitionId: "cwc", score: { home: 0, away: 3 } });
+    const cwcPhase: Phase = { ...phase("final", [final]), competitionId: "cwc" };
+    expect(nationalStatus(cwc, [cwcPhase], [], now)).toEqual({
+      kind: "winner",
+      teamIds: ["england"],
+      year: "2025",
+    });
+    expect(nationalStatus(cwc, [], [], now)).toEqual({ kind: "season", year: "2025" });
+  });
+
   it("gives the winner of the final by the higher score", () => {
     const final = match("f", { score: { home: 2, away: 1 } });
     expect(nationalStatus(euro, [phase("final", [final])], [], now)).toEqual({

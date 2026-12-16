@@ -83,6 +83,14 @@ describe("parseSnapshot", () => {
     expect(parsed?.competitions[0]).toMatchObject({ flagMark: "2" });
   });
 
+  it("reads a competition's occasional flag back", () => {
+    const [first, ...rest] = snapshot.competitions;
+    if (first === undefined) throw new Error("no competition");
+    const marked = { ...snapshot, competitions: [{ ...first, occasional: true }, ...rest] };
+    const parsed = parseSnapshot(JSON.stringify(marked));
+    expect(parsed?.competitions[0]).toMatchObject({ occasional: true });
+  });
+
   it("reads a competition's qualifier flag back", () => {
     const [first, ...rest] = snapshot.competitions;
     if (first === undefined) throw new Error("no competition");

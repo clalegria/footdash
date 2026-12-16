@@ -16,6 +16,8 @@ export interface TablesSize {
   heightPx: number;
   /** The height below which the tables are in matches mode (--compact-below), in screen pixels. */
   compactBelowPx: number;
+  /** One mini card's height as drawn (header and body), in screen pixels. */
+  miniPx: number;
   /** The tables' share of the tables and calendar rows together, 0 to 1. */
   share: number;
   /** Where the bottom rail starts below the area's top, in CSS px (--rail-bottom-at). */
@@ -25,7 +27,13 @@ export interface TablesSize {
 /** The space kept between the two rails (CSS px). */
 const RAIL_GAP = 8;
 
-const UNKNOWN_SIZE: TablesSize = { heightPx: 0, compactBelowPx: 0, share: 1, railBottomAt: 0 };
+const UNKNOWN_SIZE: TablesSize = {
+  heightPx: 0,
+  compactBelowPx: 0,
+  miniPx: 0,
+  share: 1,
+  railBottomAt: 0,
+};
 
 /**
  * Keeps the tables row's real size up to date (a ResizeObserver on it and on the calendar).
@@ -53,6 +61,9 @@ export function useTablesSize(ready: boolean, view: string, isPhone: boolean): T
         "position:fixed;top:0;left:0;width:0;visibility:hidden;pointer-events:none;height:var(--compact-below)";
       app.appendChild(probe);
       const compactBelowPx = Math.round(probe.getBoundingClientRect().height);
+      // A mini card: 2px border, 27px header, then its body (the same pieces as .leagues' height).
+      probe.style.height = "calc(2px + 27px + var(--mini-body-h))";
+      const miniPx = Math.round(probe.getBoundingClientRect().height);
       probe.remove();
       const share = Math.round(shareOfRows(heightPx, calendarPx) * 1000) / 1000;
       // The rails leave their rows when sized: the bottom one is placed beside the calendar,
@@ -72,10 +83,11 @@ export function useTablesSize(ready: boolean, view: string, isPhone: boolean): T
       setSize((old) =>
         old.heightPx === heightPx &&
         old.compactBelowPx === compactBelowPx &&
+        old.miniPx === miniPx &&
         old.share === share &&
         old.railBottomAt === railBottomAt
           ? old
-          : { heightPx, compactBelowPx, share, railBottomAt },
+          : { heightPx, compactBelowPx, miniPx, share, railBottomAt },
       );
     }
     measure();

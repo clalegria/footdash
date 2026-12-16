@@ -17,7 +17,7 @@ type Props = {
 };
 
 /**
- * An inactive national competition as two lines: flag and name, then its status (next
+ * An inactive national competition (or occasional club one, e.g. the Club World Cup) as two lines: flag and name, then its status (next
  * match's month, last winner or season). It opens the same popup as a card's expand button.
  */
 export function NationalLine({ competition, rows, phases, teams, expand }: Props) {

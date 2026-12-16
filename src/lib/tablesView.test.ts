@@ -5,13 +5,16 @@ import {
   LINES_PER_COLUMN,
   LINES_PER_COLUMN_COMPACT,
   lineColumnCount,
+  MAX_STACK,
   mainCount,
   miniColumnCount,
   orderCompetitions,
   parseOrder,
   parseOverrides,
   parseView,
+  SCROLL_STACK,
   splitForView,
+  stackFit,
   stackMinis,
   swapInOrder,
   viewOf,
@@ -110,6 +113,47 @@ describe("splitForView", () => {
       ageGroupFull: [],
       ageGroupLines: [],
     });
+  });
+
+  it("puts active occasional competitions first and inactive ones in lines, in the secondary view", () => {
+    const cwc: Competition = {
+      ...competition("cwc", "C", "secondary"),
+      type: "cup",
+      occasional: true,
+    };
+    const icc: Competition = {
+      ...competition("icc", "C", "secondary"),
+      type: "cup",
+      occasional: true,
+    };
+    const idle: Competition = { ...cwc, active: false };
+    const split = splitForView([uel, eredivisie, cwc, icc], {}, "secondary");
+    expect(split.full).toEqual([cwc, icc, uel]);
+    expect(split.minis).toEqual([eredivisie]);
+    expect(split.lines).toEqual([]);
+    const resting = splitForView(
+      [uel, idle, eredivisie, { ...icc, active: false }],
+      {},
+      "secondary",
+    );
+    expect(resting.full).toEqual([uel]);
+    expect(resting.lines.map((c) => c.id)).toEqual(["cwc", "icc"]);
+    // inProgress is Tier N only: it does not make an occasional competition a column.
+    expect(splitForView([{ ...idle, inProgress: true }], {}, "secondary").lines).toEqual([
+      { ...idle, inProgress: true },
+    ]);
+  });
+
+  it("treats an occasional competition moved to main as an ordinary column", () => {
+    const idle: Competition = {
+      ...competition("cwc", "C", "secondary"),
+      type: "cup",
+      occasional: true,
+      active: false,
+    };
+    const split = splitForView([premier, idle], { cwc: "main" }, "main");
+    expect(split.full).toEqual([premier, idle]);
+    expect(split.lines).toEqual([]);
   });
 
   it("makes everything in the main view a full column", () => {
@@ -235,26 +279,54 @@ describe("lineColumnCount", () => {
 
 describe("miniColumnCount", () => {
   it("is 0 without minis", () => {
-    expect(miniColumnCount(2, 0, 7)).toBe(0);
+    expect(miniColumnCount(2, 0, 7, MAX_STACK)).toBe(0);
   });
 
   it("takes the columns the full tables leave", () => {
-    expect(miniColumnCount(2, 9, 7)).toBe(5);
-    expect(miniColumnCount(2, 9, 6)).toBe(4);
+    expect(miniColumnCount(2, 9, 7, MAX_STACK)).toBe(5);
+    expect(miniColumnCount(2, 9, 6, MAX_STACK)).toBe(4);
   });
 
-  it("stacks 2 high in extra columns when stacks of 3 don't fit (the view scrolls)", () => {
-    expect(miniColumnCount(2, 9, 4)).toBe(5);
-    expect(miniColumnCount(4, 9, 5)).toBe(5);
+  it("stacks 2 high in extra columns when stacks of 3 do not fit (the view scrolls)", () => {
+    expect(miniColumnCount(2, 9, 4, MAX_STACK)).toBe(5);
+    expect(miniColumnCount(4, 9, 5, MAX_STACK)).toBe(5);
+  });
+
+  it("needs more columns when only 2 fit a column, and scrolls with stacks of 2", () => {
+    expect(miniColumnCount(2, 9, 7, 2)).toBe(5);
+    expect(miniColumnCount(2, 9, 6, 2)).toBe(5);
+  });
+
+  it("stacks 1 high when only 1 fits a column", () => {
+    expect(miniColumnCount(2, 4, 8, 1)).toBe(4);
+    expect(miniColumnCount(2, 4, 4, 1)).toBe(4);
   });
 
   it("is never more than the number of minis", () => {
-    expect(miniColumnCount(2, 3, 7)).toBe(3);
+    expect(miniColumnCount(2, 3, 7, MAX_STACK)).toBe(3);
   });
 
   it("is at least 1 even when the full tables fill the columns", () => {
-    expect(miniColumnCount(7, 2, 7)).toBe(1);
-    expect(miniColumnCount(5, 2, 3)).toBe(1);
+    expect(miniColumnCount(7, 2, 7, MAX_STACK)).toBe(1);
+    expect(miniColumnCount(5, 2, 3, MAX_STACK)).toBe(1);
+  });
+});
+
+describe("stackFit", () => {
+  it("counts the minis that fit with their gaps", () => {
+    expect(stackFit(380, 183, 8)).toBe(2);
+    expect(stackFit(390, 183, 8)).toBe(2);
+    expect(stackFit(574, 183, 8)).toBe(3);
+  });
+
+  it("is at most MAX_STACK and at least 1", () => {
+    expect(stackFit(2000, 183, 8)).toBe(MAX_STACK);
+    expect(stackFit(100, 183, 8)).toBe(1);
+  });
+
+  it("gives SCROLL_STACK while the size is unknown", () => {
+    expect(stackFit(0, 183, 8)).toBe(SCROLL_STACK);
+    expect(stackFit(500, 0, 8)).toBe(SCROLL_STACK);
   });
 });
 

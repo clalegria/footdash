@@ -79,7 +79,7 @@ derbies:
   - [fc-porto, sporting-cp]
 week_window_days: { past: 7, future: 7 }
 
-# Country of each club, for its flag in the continental (UEFA or CONMEBOL) tables (a flag code from
+# Country of each club, for its flag in the continental (UEFA, CONMEBOL) and FIFA club tables (a flag code from
 # competitions.yaml: pt, gb-eng, es, ...). Clubs in a domestic league we ingest
 # get it from that league; list here only the others, or to correct one.
 # The ingest logs continental clubs that still have no country.
@@ -166,6 +166,15 @@ countries:
   universidad-catolica: cl
   universidad-catolica-quito: ec
   universitario: pe
+  # FIFA club competitions (Intercontinental Cup, Club World Cup)
+  al-ahli: sa # Al Ahli of Jeddah
+  al-hilal: sa
+  america: mx
+  inter-miami-cf: us
+  lafc: us
+  mamelodi-sundowns: za
+  monterrey: mx
+  toluca: mx
   # UEFA qualifying clubs, 2026-27, from the Wikipedia qualifying pages
   ac-virtus: sm
   aek-larnaca: cy

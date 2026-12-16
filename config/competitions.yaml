@@ -58,6 +58,9 @@ movement_days: 3
 #              view shows it after the senior ones
 #   qualifier: true on a competition that only qualifies for another (WC or
 #              Euro qualifiers): the national view never names a winner
+#   occasional: true on a club competition held only now and then (Club World
+#              Cup): while active it comes first in its view, otherwise it is a
+#              one-line row at the far right of the secondary view
 # The dashboard shows Tier A left to right in the order listed here, and the
 # national view Tier N in this order (senior, then age group).
 competitions:
@@ -424,6 +427,31 @@ competitions:
     rounds: { main_from: final }
     round_sizes: { final: 1 } # verify each season
     providers: { thesportsdb: 5924 } # verify
+
+  # FIFA club competitions: occasional, so first in the secondary view while
+  # active and a one-line row at its far right otherwise.
+  - id: intercontinental-cup
+    name: FIFA Intercontinental Cup
+    name_pt: Taça Intercontinental
+    code: ICC
+    flag: world
+    tier: C
+    type: cup
+    view: secondary
+    occasional: true
+    rounds: { secondary_from: second-round, main_from: final } # verify
+    providers: { espn: fifa.intercontinental_cup } # checked 2026-12-16: 2026 edition
+  - id: club-world-cup
+    name: FIFA Club World Cup
+    name_pt: Mundial de Clubes
+    code: CWC
+    flag: world
+    tier: C
+    type: cup
+    view: secondary
+    occasional: true
+    rounds: { secondary_from: round-of-16, main_from: quarter-final } # verify
+    providers: { espn: fifa.cwc } # checked 2026-12-16: last edition 2025
 
   # ── Tier N: national teams; a full column while active, one line otherwise ──
   - id: world-cup

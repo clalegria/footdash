@@ -76,6 +76,11 @@ export function qualifierField(config: CompetitionConfig): { qualifier?: boolean
   return config.qualifier === true ? { qualifier: true } : {};
 }
 
+/** Config's `occasional` as a field for Competition: `{ occasional: true }` when set, or nothing. */
+export function occasionalField(config: CompetitionConfig): { occasional?: boolean } {
+  return config.occasional === true ? { occasional: true } : {};
+}
+
 /** Config's `name_pt` as a field for Competition: `{ namePt }` when set, or nothing. */
 export function namePtField(config: CompetitionConfig): { namePt?: string } {
   return config.name_pt === undefined ? {} : { namePt: config.name_pt };
@@ -343,6 +348,7 @@ export function buildCompetitionData(
       ...flagMarkField(config),
       ...ageGroupField(config),
       ...qualifierField(config),
+      ...occasionalField(config),
       cutLines: config.cut_lines,
       ...tiebreakField(config),
       defaultView: defaultViewOf(config, host),

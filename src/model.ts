@@ -33,12 +33,14 @@ export type Competition = {
   inProgress?: boolean;
   /** Short label for calendar lines, e.g. "LP"; from config. */
   code: string;
-  /** Country code ("pt", "gb-eng"), "eu" / "eu-ucl" / "eu-uel" / "eu-uecl" or "conmebol"; absent = show `code` instead. */
+  /** Country code ("pt", "gb-eng"), "eu" / "eu-ucl" / "eu-uel" / "eu-uecl", "conmebol" or another confederation / "world"; absent = show `code` instead. */
   flag?: string;
   /** One or two characters drawn on the flag's corner (e.g. "2" for a second tier sharing the country's flag); from config, absent = none. */
   flagMark?: string;
   /** An age-group national competition (U21, Olympics...); from config, absent = senior. */
   ageGroup?: boolean;
+  /** A club competition held only now and then (Club World Cup): while active it comes first in its view, otherwise a one-line row at the far right of the secondary view; from config, absent = no. */
+  occasional?: boolean;
   /** A competition that only qualifies for another (WC or Euro qualifiers): the national view never names a winner; from config, absent = no. */
   qualifier?: boolean;
   /** A hairline is drawn under each of these table positions; from config (# verify). */

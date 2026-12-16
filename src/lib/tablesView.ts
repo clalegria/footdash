@@ -224,15 +224,16 @@ export function calendarMatches(
 /**
  * What one view shows. The view decides, not the tier: main and national show every
  * competition as a full column; secondary shows leagues as mini cards and cups (UEL, UECL)
- * as full columns. In the national
+ * as full columns, with the active occasional ones (config `occasional`) first and the inactive
+ * ones as one-line rows (`lines`). In the national
  * view a competition that is neither active nor in progress is a one-line row (`lines`) instead of a full column,
  * and the age-group ones (config `age_group`) are split off into `ageGroupFull` and `ageGroupLines`.
  */
 export type ViewSplit = {
-  /** Full columns; in the national view only the senior competitions. */
+  /** Full columns; in the national view only the senior competitions; in the secondary view the active occasional ones lead. */
   full: Competition[];
   minis: Competition[];
-  /** One-line rows of the national view: its senior competitions neither active nor in progress; empty in the other views. */
+  /** One-line rows: the national view's senior competitions neither active nor in progress, and the secondary view's occasional ones that are not active; empty in the main view. */
   lines: Competition[];
   /** The national view's age-group competitions that are active or in progress; empty in the other views. */
   ageGroupFull: Competition[];
@@ -274,11 +275,14 @@ export function splitForView(
   if (view !== "secondary") {
     return { full: inView, minis: [], lines: [], ageGroupFull: [], ageGroupLines: [] };
   }
-  // Leagues as minis, cups as full columns.
+  // Active occasional competitions first, then cups as full columns; leagues as minis; an
+  // occasional one that is not active is a line (only `active`: `inProgress` is Tier N).
+  const occasional = inView.filter((c) => c.occasional === true);
+  const ordinary = inView.filter((c) => c.occasional !== true);
   return {
-    full: inView.filter((c) => c.type !== "league"),
-    minis: inView.filter((c) => c.type === "league"),
-    lines: [],
+    full: [...occasional.filter((c) => c.active), ...ordinary.filter((c) => c.type !== "league")],
+    minis: ordinary.filter((c) => c.type === "league"),
+    lines: occasional.filter((c) => !c.active),
     ageGroupFull: [],
     ageGroupLines: [],
   };
@@ -290,20 +294,43 @@ export const MAX_STACK = 3;
 /** When the view scrolls sideways anyway, stacks this short, so they are no taller than a full table. */
 export const SCROLL_STACK = 2;
 
+/** The space between two mini cards of a stack (CSS px, `.lg-stack` gap). */
+export const STACK_GAP = 8;
+
 /**
- * Columns for mini cards, at most one per mini. When stacks of MAX_STACK fit in what the full
- * tables leave of `columns`, minis share those columns; otherwise the view scrolls sideways
- * and minis take as many columns as stacks of SCROLL_STACK need.
+ * How many mini cards fit one above the other in the tables area: `heightPx` is the area's
+ * height and `miniPx` one mini card's, both in screen pixels (so `gapPx` is the stack gap
+ * times the page zoom). At least 1, at most MAX_STACK. Unknown sizes (0, before the first
+ * measurement) give SCROLL_STACK.
  */
-export function miniColumnCount(fullCount: number, miniCount: number, columns: number): number {
+export function stackFit(heightPx: number, miniPx: number, gapPx: number): number {
+  if (heightPx <= 0 || miniPx <= 0) {
+    return SCROLL_STACK;
+  }
+  const fit = Math.floor((heightPx + gapPx) / (miniPx + gapPx));
+  return Math.max(1, Math.min(MAX_STACK, fit));
+}
+
+/**
+ * Columns for mini cards, at most one per mini. `maxStack` is how many minis a column can
+ * hold (`stackFit`). When stacks of that size fit in what the full tables leave of `columns`,
+ * minis share those columns; otherwise the view scrolls sideways and minis take as many
+ * columns as stacks of min(maxStack, SCROLL_STACK) need.
+ */
+export function miniColumnCount(
+  fullCount: number,
+  miniCount: number,
+  columns: number,
+  maxStack: number,
+): number {
   if (miniCount === 0) {
     return 0;
   }
   const left = columns - fullCount;
-  if (left >= Math.ceil(miniCount / MAX_STACK)) {
+  if (left >= Math.ceil(miniCount / maxStack)) {
     return Math.min(miniCount, left);
   }
-  return Math.min(miniCount, Math.ceil(miniCount / SCROLL_STACK));
+  return Math.min(miniCount, Math.ceil(miniCount / Math.min(maxStack, SCROLL_STACK)));
 }
 
 /**

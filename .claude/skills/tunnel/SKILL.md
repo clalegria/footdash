@@ -37,6 +37,11 @@ Update this list whenever a launch trips on something new, and drop a mishap onc
 - **"failed to request quick Tunnel ... EOF"**: a passing trycloudflare glitch; retry. The
   failed launch leaves its `vite preview` running (seen 2026-12-10), so the retry moves to the
   next port: stop the orphan by its exact pid (Get-NetTCPConnection on the port).
+- **An address that never resolves** (NXDOMAIN even from 1.1.1.1 minutes later): the script
+  prints the address before cloudflared connects, and trycloudflare can be rate-limiting
+  after several launches in a row (`429 Tunnelstore request failed`, seen 2026-12-16; it
+  shows only when cloudflared.exe is run by hand). Run `pnpm tunnel:stop`, wait a couple of
+  minutes, launch once.
 - **The local port isn't printed**: it is one above the last "Port N is in use" line, or 4173
   when there is none.
 - **Stale data shows nothing new**: the page reads `public/data/dashboard.json`. If the change

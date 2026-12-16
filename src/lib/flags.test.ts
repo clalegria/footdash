@@ -24,6 +24,12 @@ describe("isContinentalFlag", () => {
     expect(isContinentalFlag("conmebol")).toBe(true);
   });
 
+  it("accepts the other confederations and world", () => {
+    for (const code of ["world", "caf", "afc", "concacaf", "ofc"]) {
+      expect(isContinentalFlag(code)).toBe(true);
+    }
+  });
+
   it("rejects country codes and undefined", () => {
     expect(isContinentalFlag("br")).toBe(false);
     expect(isContinentalFlag("ar")).toBe(false);
@@ -37,6 +43,7 @@ describe("showsTeamFlags", () => {
     expect(showsTeamFlags({ tier: "N" })).toBe(true);
     expect(showsTeamFlags({ tier: "A", flag: "eu-ucl" })).toBe(true);
     expect(showsTeamFlags({ tier: "A", flag: "conmebol" })).toBe(true);
+    expect(showsTeamFlags({ tier: "C", flag: "world" })).toBe(true);
   });
 
   it("is false for a domestic competition", () => {

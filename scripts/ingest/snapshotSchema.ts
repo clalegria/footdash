@@ -117,6 +117,7 @@ export const snapshotSchema = z.object({
       flagMark: z.string().optional(),
       ageGroup: z.boolean().optional(),
       qualifier: z.boolean().optional(),
+      occasional: z.boolean().optional(),
       cutLines: z.array(z.number()),
       tiebreak: z.enum(["head-to-head", "wins"]).optional(),
       defaultView: z.enum(["main", "secondary", "national"]),

@@ -39,6 +39,16 @@ describe("config files", () => {
     expect(friendlies?.card).toBe(false);
   });
 
+  it("the FIFA club competitions are occasional secondary cups", () => {
+    const all = loadCompetitions().competitions;
+    for (const id of ["intercontinental-cup", "club-world-cup"]) {
+      const config = all.find((c) => c.id === id);
+      expect(config?.occasional).toBe(true);
+      expect(config?.view).toBe("secondary");
+    }
+    expect(all.find((c) => c.id === "premier-league")?.occasional).toBeUndefined();
+  });
+
   it("highlight-channels.yaml is valid and names only known competitions", () => {
     const known = new Set(loadCompetitions().competitions.map((c) => c.id));
     for (const channel of loadHighlightChannels().channels) {

@@ -44,6 +44,7 @@ import {
   LINES_PER_COLUMN_COMPACT,
   lineColumnCount,
   MAX_MAIN,
+  MAX_STACK,
   MIN_MAIN,
   mainCount,
   miniColumnCount,
@@ -51,10 +52,12 @@ import {
   readOrder,
   readOverrides,
   readView,
+  STACK_GAP,
   saveOrder,
   saveOverrides,
   saveView,
   splitForView,
+  stackFit,
   stackMinis,
   swapInOrder,
 } from "../lib/tablesView.js";
@@ -63,6 +66,7 @@ import { effectiveTiers, readTeamTiers } from "../lib/teamTiers.js";
 import { formatUpdated } from "../lib/time.js";
 import { useFitLayout, useIsDesktop } from "../lib/useFitLayout.js";
 import { useIsPhone } from "../lib/useIsPhone.js";
+import { readZoom } from "../lib/zoom.js";
 import {
   applyLiveCheck,
   type LiveCheck,
@@ -317,9 +321,24 @@ function Dashboard() {
   );
   const inMain = mainCount(snapshot.competitions, overrides);
   const fullColumns = split.full;
+  // Inactive competitions as lines (the national view's, and the secondary view's occasional
+  // ones), dealt into as few columns as fit them, the senior ones and the age-group ones each
+  // in their own columns. Computed before the minis, which leave room for them.
+  const perColumn = compact ? LINES_PER_COLUMN_COMPACT : LINES_PER_COLUMN;
+  const lineColumns = stackMinis(split.lines, lineColumnCount(split.lines.length, perColumn));
+  // How many minis a column holds: as many as the tables area is tall enough for. Matches
+  // mode keeps the most, its stacked minis squeeze down to their leader row.
+  const maxStack = compact
+    ? MAX_STACK
+    : stackFit(tablesSize.heightPx, tablesSize.miniPx, STACK_GAP * readZoom());
   const miniColumns = stackMinis(
     split.minis,
-    miniColumnCount(fullColumns.length, split.minis.length, topColumns),
+    miniColumnCount(
+      fullColumns.length + lineColumns.length,
+      split.minis.length,
+      topColumns,
+      maxStack,
+    ),
   );
   // On a phone the minis stack two to a page, whatever the columns setting says; in
   // matches mode one, since two would not fit even their leader rows.
@@ -327,10 +346,6 @@ function Dashboard() {
     split.minis,
     compact ? split.minis.length : Math.ceil(split.minis.length / 2),
   );
-  // The national view's inactive competitions: lines, dealt into as few columns as fit them,
-  // the senior ones and the age-group ones each in their own columns.
-  const perColumn = compact ? LINES_PER_COLUMN_COMPACT : LINES_PER_COLUMN;
-  const lineColumns = stackMinis(split.lines, lineColumnCount(split.lines.length, perColumn));
   const ageGroupColumns = split.ageGroupFull;
   const ageGroupLineColumns = stackMinis(
     split.ageGroupLines,

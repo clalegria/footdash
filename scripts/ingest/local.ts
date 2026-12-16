@@ -17,6 +17,7 @@ import {
   hostIdField,
   hostOf,
   namePtField,
+  occasionalField,
   qualifierField,
   roundThresholdsField,
   tiebreakField,
@@ -84,6 +85,7 @@ function withConfig(
     ...flagMarkField(config),
     ...ageGroupField(config),
     ...qualifierField(config),
+    ...occasionalField(config),
     cutLines: config.cut_lines,
     ...tiebreakField(config),
     defaultView: defaultViewOf(config, host),
@@ -99,7 +101,7 @@ function withConfig(
 /**
  * Each team with its country: the override if there is one, else the flag of the first
  * competition (in `competitions` order) where it has a standing row and that has a flag
- * other than a continental one ("eu", "eu-*", "conmebol"), else the flag of the first such
+ * other than a continental one ("eu", "eu-*", "conmebol", "world", "caf"...), else the flag of the first such
  * club competition where it plays a match (a lower-league side in a domestic cup), else none.
  * Teams are rebuilt, so a stale value goes.
  */
@@ -244,7 +246,7 @@ function unionInOrder(first: string[], second: string[]): string[] {
   return [...new Set([...first, ...second])];
 }
 
-/** Ids of the teams in a continental (UEFA or CONMEBOL) competition's table or phases that have no country. */
+/** Ids of the teams in a continental or world club competition's table or phases that have no country (national teams' competitions are skipped). */
 function continentalTeamsWithoutCountry(
   teams: Team[],
   competitions: Competition[],
@@ -252,7 +254,7 @@ function continentalTeamsWithoutCountry(
   phases: Phase[],
 ): string[] {
   const continentalIds = new Set(
-    competitions.filter((c) => isContinentalFlag(c.flag)).map((c) => c.id),
+    competitions.filter((c) => isContinentalFlag(c.flag) && c.tier !== "N").map((c) => c.id),
   );
   const inContinental = new Set(
     standings.filter((row) => continentalIds.has(row.competitionId)).map((row) => row.teamId),

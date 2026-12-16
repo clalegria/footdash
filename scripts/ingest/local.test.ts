@@ -152,6 +152,17 @@ describe("applyConfig", () => {
     expect(other !== undefined && "qualifier" in other).toBe(false);
   });
 
+  it("carries occasional from config, and leaves it out when unset", () => {
+    const marked: CompetitionConfig = { ...configOf("liga-portugal"), occasional: true };
+    const { snapshot } = applyConfig(
+      snapshotOf(),
+      options({ competitions: [marked, configOf("champions-league")] }),
+    );
+    expect(snapshot.competitions[0]?.occasional).toBe(true);
+    const other = snapshot.competitions[1];
+    expect(other !== undefined && "occasional" in other).toBe(false);
+  });
+
   it("carries name_pt from config as namePt, and inProgress from the snapshot", () => {
     const named: CompetitionConfig = { ...configOf("liga-portugal"), name_pt: "Liga Portugal PT" };
     const before = snapshotOf();
@@ -433,6 +444,14 @@ describe("resolveCountries", () => {
       cupMatch("fa", "a", "b"),
     ]);
     expect(result[0]?.country).toBe("pt");
+  });
+
+  it("never gives a club the country of a world club cup", () => {
+    const clubWorldCup = { ...competitionOf("cwc", "world"), tier: "C" as const };
+    const result = resolveCountries([teamOf("a")], [clubWorldCup], [rowOf("cwc", "a")], {}, [
+      cupMatch("cwc", "a", "b"),
+    ]);
+    expect(result[0]?.country).toBeUndefined();
   });
 
   it("never takes a country from a national competition's match", () => {

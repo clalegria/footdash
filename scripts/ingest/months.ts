@@ -30,7 +30,9 @@ export function monthsToFetch(seasonStartUtc: string, now: Date, futureDays: num
 /**
  * The months a Tier C cup fetches (no form to compute): the window's months, or, while the
  * snapshot has no phases for it yet (`fullHistory`), every month from the season's start
- * so its earlier rounds are found. Once it has phases the carried-over matches cover those.
+ * so its earlier rounds are found, never past the end of ESPN's calendar (null = none): an
+ * occasional cup (Club World Cup) reports an old season, which the 12-month cap would miss.
+ * Once it has phases the carried-over matches cover those.
  */
 export function cupMonths(
   seasonStartUtc: string,
@@ -38,8 +40,14 @@ export function cupMonths(
   pastDays: number,
   futureDays: number,
   fullHistory: boolean,
+  calendarEndUtc: string | null,
 ): string[] {
-  if (fullHistory) return monthsToFetch(seasonStartUtc, now, futureDays);
+  if (fullHistory) {
+    const windowEnd = now.getTime() + futureDays * DAY_MS;
+    const calendarEnd = calendarEndUtc === null ? Number.NaN : Date.parse(calendarEndUtc);
+    const end = Number.isNaN(calendarEnd) ? windowEnd : Math.min(windowEnd, calendarEnd);
+    return monthsToFetch(seasonStartUtc, new Date(end), 0);
+  }
   return monthsCovering(windowAround(now, pastDays, futureDays));
 }
 

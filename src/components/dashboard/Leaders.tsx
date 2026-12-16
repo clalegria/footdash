@@ -65,12 +65,16 @@ export function Leaders({
   limit?: number;
 }) {
   const { t } = useLang();
+  const goals = leaders?.goals ?? [];
+  const assists = leaders?.assists ?? [];
+  // Nothing to list yet (a new season): no strip rather than two empty headings.
+  if (goals.length === 0 && assists.length === 0) return null;
   return (
     <div className="sc">
       <LeaderList
         title={t.goals}
         countLabel={t.goalsCount}
-        leaders={leaders?.goals ?? []}
+        leaders={goals}
         teams={teams}
         limit={limit}
       />
@@ -78,7 +82,7 @@ export function Leaders({
         title={t.assists}
         longTitle={t.assistsLong}
         countLabel={t.assistsCount}
-        leaders={leaders?.assists ?? []}
+        leaders={assists}
         teams={teams}
         limit={limit}
       />

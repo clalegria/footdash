@@ -129,7 +129,14 @@ export async function fetchEspnCompetition(
   if (isCup) {
     // Friendlies never have phases, so they would always look like they need their whole season.
     const wholeSeason = fullHistory && !noCard;
-    months = cupMonths(firstBoard.data.seasonStartUtc, now, pastDays, futureDays, wholeSeason);
+    months = cupMonths(
+      firstBoard.data.seasonStartUtc,
+      now,
+      pastDays,
+      futureDays,
+      wholeSeason,
+      firstBoard.data.calendarEndUtc,
+    );
   } else if (config.tier === "N") {
     months = nationalMonths(
       firstBoard.data.seasonStartUtc,

@@ -72,12 +72,36 @@ describe("cupMonths", () => {
   const now = new Date("2026-11-22T12:00:00Z");
 
   it("is only the window's months once the cup has phases", () => {
-    expect(cupMonths(seasonStart, now, 14, 14, false)).toEqual(["202611", "202612"]);
+    expect(cupMonths(seasonStart, now, 14, 14, false, null)).toEqual(["202611", "202612"]);
   });
 
   it("is every month from the season start while the cup has no phases", () => {
-    expect(cupMonths(seasonStart, now, 14, 14, true)).toEqual(monthsToFetch(seasonStart, now, 14));
-    expect(cupMonths(seasonStart, now, 14, 14, true)[0]).toBe("202607");
+    expect(cupMonths(seasonStart, now, 14, 14, true, null)).toEqual(
+      monthsToFetch(seasonStart, now, 14),
+    );
+    expect(cupMonths(seasonStart, now, 14, 14, true, null)[0]).toBe("202607");
+  });
+
+  it("stops at the end of the calendar for a whole-season fetch", () => {
+    // An occasional cup: last edition Jan-Jul 2025, long before now.
+    const cwcNow = new Date("2026-12-16T12:00:00Z");
+    expect(cupMonths("2025-01-01T00:00Z", cwcNow, 14, 14, true, "2025-08-01T00:00Z")).toEqual([
+      "202501",
+      "202502",
+      "202503",
+      "202504",
+      "202505",
+      "202506",
+      "202507",
+      "202508",
+    ]);
+  });
+
+  it("ignores the calendar end when only the window is fetched", () => {
+    expect(cupMonths(seasonStart, now, 14, 14, false, "2026-08-01T00:00Z")).toEqual([
+      "202611",
+      "202612",
+    ]);
   });
 });
 
