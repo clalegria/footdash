@@ -2,91 +2,235 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-16T05:42:01.161Z",
+      "lastSuccessUtc": "2026-12-16T16:17:49.449Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-16T05:42:01.161Z",
+      "lastSuccessUtc": "2026-12-16T16:17:49.449Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-16T05:42:01.161Z",
+      "lastSuccessUtc": "2026-12-16T16:17:49.449Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-16T05:42:01.161Z",
+      "lastSuccessUtc": "2026-12-16T16:17:49.449Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-16T05:42:01.161Z",
+      "lastSuccessUtc": "2026-12-16T16:17:49.449Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-16T05:42:01.161Z",
+      "lastSuccessUtc": "2026-12-16T16:17:49.449Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-16T05:42:01.161Z",
+      "lastSuccessUtc": "2026-12-16T16:17:49.449Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-16T05:42:01.161Z",
+      "lastSuccessUtc": "2026-12-16T16:17:49.449Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-16T05:42:01.161Z",
+      "lastSuccessUtc": "2026-12-16T16:17:49.449Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-16T05:42:01.161Z",
+      "lastSuccessUtc": "2026-12-16T16:17:49.449Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-16T05:42:01.161Z",
+      "lastSuccessUtc": "2026-12-16T16:17:49.449Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-16T05:42:01.161Z",
+      "lastSuccessUtc": "2026-12-16T16:17:49.449Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-16T05:42:01.161Z",
+      "lastSuccessUtc": "2026-12-16T16:17:49.449Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-16T05:42:01.161Z",
+      "lastSuccessUtc": "2026-12-16T16:17:49.449Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-16T05:42:01.161Z",
+      "lastSuccessUtc": "2026-12-16T16:17:49.449Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-16T05:42:01.161Z",
+      "lastSuccessUtc": "2026-12-16T16:17:49.449Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-16T05:42:01.161Z",
+      "lastSuccessUtc": "2026-12-16T16:17:49.449Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "VsLiy0gaK_0",
+      "title": "Estoril - Santa Clara | 14. Hafta Maç ÖZETİ | Portekiz Ligi - 2026/27",
+      "publishedUtc": "2026-12-16T16:17:19Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "QT_cRilTD78",
+      "title": "Maritimo - Rio Ave | 14. Hafta Maç ÖZETİ | Portekiz Ligi - 2026/27",
+      "publishedUtc": "2026-12-16T16:15:04Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "ULH1FCKseJ8",
+      "title": "Casa Pia - Nacional | 14. Hafta Maç ÖZETİ | Portekiz Ligi - 2026/27",
+      "publishedUtc": "2026-12-16T16:13:00Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "eTX-i9zehWM",
+      "title": "Guimaraes - Alverca | 14. Hafta Maç ÖZETİ | Portekiz Ligi - 2026/27",
+      "publishedUtc": "2026-12-16T16:10:55Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "nAsgn17DTrU",
+      "title": "INTENSITÉ, EXIGENCE, TRAVAIL : DANS LA MÉTHODE VALÉRIEN ISMAËL | INSIDE EXCLUSIF",
+      "publishedUtc": "2026-12-16T16:00:39Z",
+      "channel": "Ligue 1"
+    },
+    {
+      "id": "s3XtTu0SwPQ",
+      "title": "Göztepe - Konyaspor | 15. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "publishedUtc": "2026-12-16T16:00:28Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "gB3U9A7Zcig",
+      "title": "CHÉ ADAMS' SCREAMER Against Inter! 🤯 | Every Angle | Serie A ENILIVE 2026/27",
+      "publishedUtc": "2026-12-16T16:00:08Z",
+      "channel": "Serie A"
+    },
+    {
+      "id": "cYkEreyt-Pw",
+      "title": "İngiltere Premier League'de 15. Haftanın Bütün Golleri | 2026/27",
+      "publishedUtc": "2026-12-16T15:27:09Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "nDyM6FWtFWM",
+      "title": "The Premier Pub | Antevisão Arsenal x Man. United: inesperado primeiro contra último",
+      "publishedUtc": "2026-12-16T15:26:29Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "4WauYVU-XQQ",
+      "title": "Scottish Football Round-Up | 14th Dec 2026 | William Hill SPFL",
+      "publishedUtc": "2026-12-16T15:05:48Z",
+      "channel": "SPFL"
+    },
+    {
+      "id": "7_NMC0ayOBw",
+      "title": "Skoruspki Saves FOUR PENALTIES | Full Uncut Shootout | Coppa Italia Frecciarossa 2026/27",
+      "publishedUtc": "2026-12-16T15:00:14Z",
+      "channel": "Serie A"
+    },
+    {
+      "id": "xX5kBwaFVWw",
+      "title": "Çaykur Rizespor - Başakşehir | 15. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "publishedUtc": "2026-12-16T15:00:04Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "L8P70aqycj4",
+      "title": "Portimonense SC - Vamos à Bola TP4 | sport tv",
+      "publishedUtc": "2026-12-16T14:50:47Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "YEN8oHe5ggQ",
+      "title": "🤯 MONZA’S EPIC COMEBACK | The 10 Minutes of the Comeback UNCUT | Serie A ENILIVE 2026/27",
+      "publishedUtc": "2026-12-16T14:00:21Z",
+      "channel": "Serie A"
+    },
+    {
+      "id": "0GpJUjxA6EI",
+      "title": "France Flip The Script On Senegal | 2026 World Cup Highlights",
+      "publishedUtc": "2026-12-16T12:30:27Z",
+      "channel": "FIFA"
+    },
+    {
+      "id": "JDKWfwZPijM",
+      "title": "Especial Ferrari - Vasseur sai da Scuderia",
+      "publishedUtc": "2026-12-16T12:00:08Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "Iv1N1W5IZ0A",
+      "title": "Kocaelispor - Gençlerbirliği | 15. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "publishedUtc": "2026-12-16T11:30:22Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "jiHi9H3rRZ0",
+      "title": "TOP GOALS ⚽️ From Serie A Round 15 | 2026/27",
+      "publishedUtc": "2026-12-16T11:00:25Z",
+      "channel": "Serie A"
+    },
+    {
+      "id": "vqIV75vENHA",
+      "title": "Liverpool Win The Title In Style! | Liverpool v Tottenham Hotspur 2024/25",
+      "publishedUtc": "2026-12-16T11:00:17Z",
+      "channel": "Premier League"
+    },
+    {
+      "id": "ew4aSNF9tKE",
+      "title": "¡CUANDO UN EQUIPO MARCA 6 GOLES! 🔥 | Los PARTIDOS MÁS ÉPICOS de LALIGA",
+      "publishedUtc": "2026-12-16T11:00:07Z",
+      "channel": "LaLiga"
+    },
+    {
+      "id": "5YRARiHIy_w",
+      "title": "DAZN F1 - Equipas do topo",
+      "publishedUtc": "2026-12-16T10:22:27Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "JIP5eSOqUSU",
+      "title": "HIGHLIGHTS | West Brom U21 v Albion U21 | PL2",
+      "publishedUtc": "2026-12-16T10:03:10Z",
+      "channel": "Brighton & Hove Albion"
+    },
+    {
+      "id": "clb5yaStoEY",
+      "title": "Erling Haaland, ManU Düşer Mi, Kaptan Odegaard, Doğum Saati | Premier Express #14",
+      "publishedUtc": "2026-12-16T08:26:20Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "K__w-Wzb8nc",
+      "title": "LAZIO WIN THE DERBY DELLA CAPITALE 🤩 | LAZIO-ROMA CINEMATIC HIGHLIGHTS | Serie A 2026/27",
+      "publishedUtc": "2026-12-16T07:00:19Z",
+      "channel": "Serie A"
+    },
     {
       "id": "sOxzQ8r67Ys",
       "title": "Atlético y Valencia firman un partidazo, Fermín brilla y una jornada de hat-tricks | Jornada de 3",
@@ -2897,7 +3041,7 @@
     },
     {
       "id": "Dz0Gpcs8dho",
-      "title": "GD Chaves Vamos à Bola TP4 | sport tv",
+      "title": "GD Chaves - Vamos à Bola TP4 | sport tv",
       "publishedUtc": "2026-12-10T09:28:47Z",
       "channel": "Sport TV"
     },
@@ -6239,7 +6383,7 @@
     },
     {
       "id": "PaT2XVOpm9Y",
-      "title": "Resumo | Real Sociedad 0-4 Barcelona | LALIGA 26/27",
+      "title": "Resumo | Real Sociedad 0-4 Real Madrid | LALIGA 26/27",
       "publishedUtc": "2026-12-02T20:13:47Z",
       "channel": "DAZN Portugal"
     },
@@ -6301,138 +6445,6 @@
       "id": "2J0HBvTKPY0",
       "title": "Portugal v Croatia| Round Of 32 | 2026 World Cup EXTENDED HIGHLIGHTS",
       "publishedUtc": "2026-12-02T16:30:13Z",
-      "channel": "FIFA"
-    },
-    {
-      "id": "H26erG7g81o",
-      "title": "LASSINE SINAYOKO : LES SECRETS DE SON DÉBUT DE SAISON CANON ! | INTERVIEW (ft Guillaume Hoarau)",
-      "publishedUtc": "2026-12-02T16:00:23Z",
-      "channel": "Ligue 1"
-    },
-    {
-      "id": "dnIZuy8DKLc",
-      "title": "Eberechi Eze Haunts Spurs Again! | Tottenham Hotspur v Arsenal 2025/26",
-      "publishedUtc": "2026-12-02T15:00:27Z",
-      "channel": "Premier League"
-    },
-    {
-      "id": "sFv2dt-0-to",
-      "title": "Eyüpspor - Başakşehir | 13. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
-      "publishedUtc": "2026-12-02T15:00:19Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "qoYPFgBet98",
-      "title": "Resumo | Coventry 2-0 Ipswich | Premier League 26/27",
-      "publishedUtc": "2026-12-02T14:58:23Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "ZcgNyM_BwSQ",
-      "title": "¿Quién es ÁNGEL PÉREZ? EXHIBICIÓN en el BERNABÉU con el ALAVÉS",
-      "publishedUtc": "2026-12-02T14:21:42Z",
-      "channel": "LaLiga"
-    },
-    {
-      "id": "oW4mnVRjTFo",
-      "title": "Top Defesas da Jornada (Liga 26/27 #12)",
-      "publishedUtc": "2026-12-02T13:40:32Z",
-      "channel": "VSPORTS - Liga Portugal"
-    },
-    {
-      "id": "1sQRDtnH1_E",
-      "title": "Çorum FK - Kocaelispor | 13. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
-      "publishedUtc": "2026-12-02T12:30:10Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "3wL2EV15gvg",
-      "title": "Top Golos da jornada (Liga 26/27 #12)",
-      "publishedUtc": "2026-12-02T12:16:59Z",
-      "channel": "VSPORTS - Liga Portugal"
-    },
-    {
-      "id": "6mAp5-YXIHE",
-      "title": "FC ALverca - Vamos à Bola T4 | sport tv",
-      "publishedUtc": "2026-12-02T12:08:43Z",
-      "channel": "Sport TV"
-    },
-    {
-      "id": "VSCeV0fMu14",
-      "title": "🦅 LULIĆ and the DERBY That Changed Everything | “IMMUNITY in ROME” | Storie di Serie A",
-      "publishedUtc": "2026-12-02T12:00:35Z",
-      "channel": "Serie A"
-    },
-    {
-      "id": "HczF-RON4Sw",
-      "title": "Newcastle v Sunderland: A Rivalry Beyond Football",
-      "publishedUtc": "2026-12-02T11:00:46Z",
-      "channel": "Premier League"
-    },
-    {
-      "id": "N2gHQtiNtsU",
-      "title": "Los ÚLTIMOS 18 MINUTOS del gol de SØRLOTH en el 96 ante el FC BARCELONA",
-      "publishedUtc": "2026-12-02T11:00:35Z",
-      "channel": "LaLiga"
-    },
-    {
-      "id": "JxbNQESbs5w",
-      "title": "Todos os Golos da jornada (Liga 26/27 #12)",
-      "publishedUtc": "2026-12-02T10:40:11Z",
-      "channel": "VSPORTS - Liga Portugal"
-    },
-    {
-      "id": "qhQbyvzwecw",
-      "title": "McGinn Opens Scotland's World Cup Campaign With A Win v Haiti | 2026 World Cup Highlights",
-      "publishedUtc": "2026-12-02T10:30:07Z",
-      "channel": "FIFA"
-    },
-    {
-      "id": "9elwaAW2jCA",
-      "title": "TOP GOALS ⚽️ From Serie A Round 13 | 2026/27",
-      "publishedUtc": "2026-12-02T09:00:08Z",
-      "channel": "Serie A"
-    },
-    {
-      "id": "I1AbYUxrzHU",
-      "title": "¡El Alavés sorprende al Real Madrid! Raphinha, Audero y lo mejor de la jornada | Jornada de 3",
-      "publishedUtc": "2026-12-02T08:59:57Z",
-      "channel": "LaLiga"
-    },
-    {
-      "id": "gSrR83Ux5oU",
-      "title": "Coventry - Ipswich Town | 13. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
-      "publishedUtc": "2026-12-02T08:32:46Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "RDbSs1l4qos",
-      "title": "Trendyol 1. Lig'de 16. Haftanın Bütün Golleri | 2026/27",
-      "publishedUtc": "2026-12-02T07:40:49Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "Aw81Ca56hXA",
-      "title": "Portekiz Süper Lig'inde 12. Haftanın Bütün Golleri | 2026/27",
-      "publishedUtc": "2026-12-02T07:17:54Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "3KGUGdutWs8",
-      "title": "Ligue 1 McDonald's 12. Haftanın Bütün Golleri | 2026/27",
-      "publishedUtc": "2026-12-02T07:09:14Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "VOkTcKW0qJ4",
-      "title": "Bradley Locko se prend pour un pizzaïolo 🍕! | Ma Super Ligue 1 - Saison 2, épisode 11",
-      "publishedUtc": "2026-12-02T07:00:10Z",
-      "channel": "Ligue 1"
-    },
-    {
-      "id": "a6Nv7ySgS9M",
-      "title": "60 Seconds Of Dutch Dominance | Netherlands v Sweden | 2026 World Cup",
-      "publishedUtc": "2026-12-02T06:30:14Z",
       "channel": "FIFA"
     }
   ]
