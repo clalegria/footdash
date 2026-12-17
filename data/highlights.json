@@ -2,87 +2,87 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-17T08:17:43.395Z",
+      "lastSuccessUtc": "2026-12-17T09:17:49.665Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-17T08:17:43.395Z",
+      "lastSuccessUtc": "2026-12-17T09:17:49.665Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-17T08:17:43.395Z",
+      "lastSuccessUtc": "2026-12-17T09:17:49.665Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-17T08:17:43.395Z",
+      "lastSuccessUtc": "2026-12-17T09:17:49.665Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-17T08:17:43.395Z",
+      "lastSuccessUtc": "2026-12-17T09:17:49.665Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-17T08:17:43.395Z",
+      "lastSuccessUtc": "2026-12-17T09:17:49.665Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-17T08:17:43.395Z",
+      "lastSuccessUtc": "2026-12-17T09:17:49.665Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-17T08:17:43.395Z",
+      "lastSuccessUtc": "2026-12-17T09:17:49.665Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-17T08:17:43.395Z",
+      "lastSuccessUtc": "2026-12-17T09:17:49.665Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-17T08:17:43.395Z",
+      "lastSuccessUtc": "2026-12-17T09:17:49.665Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-17T08:17:43.395Z",
+      "lastSuccessUtc": "2026-12-17T09:17:49.665Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-17T08:17:43.395Z",
+      "lastSuccessUtc": "2026-12-17T09:17:49.665Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-17T08:17:43.395Z",
+      "lastSuccessUtc": "2026-12-17T09:17:49.665Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-17T08:17:43.395Z",
+      "lastSuccessUtc": "2026-12-17T09:17:49.665Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-17T08:17:43.395Z",
+      "lastSuccessUtc": "2026-12-17T09:17:49.665Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-17T08:17:43.395Z",
+      "lastSuccessUtc": "2026-12-17T09:17:49.665Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-17T08:17:43.395Z",
+      "lastSuccessUtc": "2026-12-17T09:17:49.665Z",
       "stale": false
     }
   ],
@@ -152,6 +152,12 @@
       "title": "PALMEIRAS E MONTEVIDÉU, A OBSESSÃO PELA GLÓRIA ETERNA",
       "publishedUtc": "2026-12-16T22:00:10Z",
       "channel": "CONMEBOL Libertadores"
+    },
+    {
+      "id": "Gno3QwX5Z4o",
+      "title": "DAZN F1 - Especial Natal",
+      "publishedUtc": "2026-12-16T21:49:26Z",
+      "channel": "DAZN Portugal"
     },
     {
       "id": "azH5iOfp_qE",
@@ -6188,18 +6194,6 @@
       "title": "WORLD CUP CLASSIC! | Belgium v Senegal | 2026 World Cup EXTENEDED HIGHLIGHTS",
       "publishedUtc": "2026-12-03T09:30:30Z",
       "channel": "FIFA"
-    },
-    {
-      "id": "tAHtDKKurvo",
-      "title": "JUVENTUS-UDINESE 3-1 | CLASSIC HIGHLIGHTS SERIE A 2025/26",
-      "publishedUtc": "2026-12-03T09:00:29Z",
-      "channel": "Serie A"
-    },
-    {
-      "id": "DgDKjAECYV4",
-      "title": "ALL ROUND 12 HIGHLIGHTS ⚽ | PRIMAVERA 1 2026/27",
-      "publishedUtc": "2026-12-03T09:00:05Z",
-      "channel": "Serie A"
     }
   ]
 }
