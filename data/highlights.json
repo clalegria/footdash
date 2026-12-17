@@ -2,91 +2,115 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-17T23:17:48.287Z",
+      "lastSuccessUtc": "2026-12-17T23:36:35.060Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-17T23:17:48.287Z",
+      "lastSuccessUtc": "2026-12-17T23:36:35.060Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-17T23:17:48.287Z",
+      "lastSuccessUtc": "2026-12-17T23:36:35.060Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-17T23:17:48.287Z",
+      "lastSuccessUtc": "2026-12-17T23:36:35.060Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-17T23:17:48.287Z",
+      "lastSuccessUtc": "2026-12-17T23:36:35.060Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-17T23:17:48.287Z",
+      "lastSuccessUtc": "2026-12-17T23:36:35.060Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-17T23:17:48.287Z",
+      "lastSuccessUtc": "2026-12-17T23:36:35.060Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-17T23:17:48.287Z",
+      "lastSuccessUtc": "2026-12-17T23:36:35.060Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-17T23:17:48.287Z",
+      "lastSuccessUtc": "2026-12-17T23:36:35.060Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-17T23:17:48.287Z",
+      "lastSuccessUtc": "2026-12-17T23:36:35.060Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-17T23:17:48.287Z",
+      "lastSuccessUtc": "2026-12-17T23:36:35.060Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-17T23:17:48.287Z",
+      "lastSuccessUtc": "2026-12-17T23:36:35.060Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-17T23:17:48.287Z",
+      "lastSuccessUtc": "2026-12-17T23:36:35.060Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-17T23:17:48.287Z",
+      "lastSuccessUtc": "2026-12-17T23:36:35.060Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-17T23:17:48.287Z",
+      "lastSuccessUtc": "2026-12-17T23:36:35.060Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-17T23:17:48.287Z",
+      "lastSuccessUtc": "2026-12-17T23:36:35.060Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-17T23:17:48.287Z",
+      "lastSuccessUtc": "2026-12-17T23:36:35.060Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "OYWZzPsmsfE",
+      "title": "Taça de Portugal (Oitavos de Final) | Benfica 3-1 Tondela: Flash Interview Ricardo Costa",
+      "publishedUtc": "2026-12-17T23:26:20Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "CxCFGN1AsAE",
+      "title": "Taça de Portugal (Oitavos de Final) | Benfica 3-1 Tondela: Flash Interview Marco Silva",
+      "publishedUtc": "2026-12-17T23:26:08Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "6gfWKabxNEU",
+      "title": "Taça de Portugal (Oitavos de Final) | Benfica 3-1 Tondela: Flash Interview Tomané",
+      "publishedUtc": "2026-12-17T23:25:52Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "v3eIsWNEFdY",
+      "title": "Taça de Portugal (Oitavos de Final) | Benfica 3-1 Tondela: Flash Interview Prestianni",
+      "publishedUtc": "2026-12-17T23:25:41Z",
+      "channel": "Sport TV"
+    },
     {
       "id": "UR1CB-gEY_0",
       "title": "Resumo: Benfica 3-1 Tondela - Taça de Portugal | sport tv",
@@ -6242,12 +6266,6 @@
       "title": "EXTENDED HIGHLIGHTS | AFC Bournemouth v Brighton | Premier League",
       "publishedUtc": "2026-12-04T00:15:03Z",
       "channel": "Brighton & Hove Albion"
-    },
-    {
-      "id": "IgdR84Bqsk4",
-      "title": "Tottenham - Fulham | 13. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
-      "publishedUtc": "2026-12-03T23:20:13Z",
-      "channel": "beIN SPORTS Türkiye"
     }
   ]
 }
