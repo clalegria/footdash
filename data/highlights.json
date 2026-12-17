@@ -2,91 +2,115 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-17T22:17:59.572Z",
+      "lastSuccessUtc": "2026-12-17T23:17:48.287Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-17T22:17:59.572Z",
+      "lastSuccessUtc": "2026-12-17T23:17:48.287Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-17T22:17:59.572Z",
+      "lastSuccessUtc": "2026-12-17T23:17:48.287Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-17T22:17:59.572Z",
+      "lastSuccessUtc": "2026-12-17T23:17:48.287Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-17T22:17:59.572Z",
+      "lastSuccessUtc": "2026-12-17T23:17:48.287Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-17T22:17:59.572Z",
+      "lastSuccessUtc": "2026-12-17T23:17:48.287Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-17T22:17:59.572Z",
+      "lastSuccessUtc": "2026-12-17T23:17:48.287Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-17T22:17:59.572Z",
+      "lastSuccessUtc": "2026-12-17T23:17:48.287Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-17T22:17:59.572Z",
+      "lastSuccessUtc": "2026-12-17T23:17:48.287Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-17T22:17:59.572Z",
+      "lastSuccessUtc": "2026-12-17T23:17:48.287Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-17T22:17:59.572Z",
+      "lastSuccessUtc": "2026-12-17T23:17:48.287Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-17T22:17:59.572Z",
+      "lastSuccessUtc": "2026-12-17T23:17:48.287Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-17T22:17:59.572Z",
+      "lastSuccessUtc": "2026-12-17T23:17:48.287Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-17T22:17:59.572Z",
+      "lastSuccessUtc": "2026-12-17T23:17:48.287Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-17T22:17:59.572Z",
+      "lastSuccessUtc": "2026-12-17T23:17:48.287Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-17T22:17:59.572Z",
+      "lastSuccessUtc": "2026-12-17T23:17:48.287Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-17T22:17:59.572Z",
+      "lastSuccessUtc": "2026-12-17T23:17:48.287Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "UR1CB-gEY_0",
+      "title": "Resumo: Benfica 3-1 Tondela - Taça de Portugal | sport tv",
+      "publishedUtc": "2026-12-17T23:07:12Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "I4jXk8oQrFs",
+      "title": "Highlights Ajax - Getafe | UEFA Conference League",
+      "publishedUtc": "2026-12-17T23:00:03Z",
+      "channel": "AFC Ajax"
+    },
+    {
+      "id": "Q20IsdZUgcQ",
+      "title": "Todos os Golos da Jornada 6 | Conference League 26/27",
+      "publishedUtc": "2026-12-17T22:54:34Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "0VfNt5sLyZU",
+      "title": "POST-MATCH | Hurzeler, Gross & Ayari | Panathinaikos v Brighton | UEFA Conference League",
+      "publishedUtc": "2026-12-17T22:36:46Z",
+      "channel": "Brighton & Hove Albion"
+    },
     {
       "id": "s-_6FKXRLXM",
       "title": "Liga Conferência (Liga - Jornada 6) | Braga 4-2 Egnatia Rrogozhinë: Flash Interview Gabriel Silva",
@@ -95,7 +119,7 @@
     },
     {
       "id": "W8YLfAbefy0",
-      "title": "Resumo | SC Braga 4-2 KF Egnatia | Europa League 25/26",
+      "title": "Resumo | SC Braga 4-2 KF Egnatia | Conference League 26/27",
       "publishedUtc": "2026-12-17T22:03:48Z",
       "channel": "DAZN Portugal"
     },
@@ -6224,24 +6248,6 @@
       "title": "Tottenham - Fulham | 13. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
       "publishedUtc": "2026-12-03T23:20:13Z",
       "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "1vg8OjcaXtM",
-      "title": "5 Goals and through to the next round 🔒 | Highlights Ajax - FC Den Bosch | KNVB Beker",
-      "publishedUtc": "2026-12-03T22:59:06Z",
-      "channel": "AFC Ajax"
-    },
-    {
-      "id": "t5W6xRNRFHg",
-      "title": "Kolo Muani Sends Juve Through | JUVENTUS-SASSUOLO | HIGHLIGHTS | Coppa Italia Frecciarossa 2026/27",
-      "publishedUtc": "2026-12-03T22:43:25Z",
-      "channel": "Serie A"
-    },
-    {
-      "id": "EbtB9AxO3a8",
-      "title": "Resumo | Tottenham 1-1 Fulham | Premier League 26/27",
-      "publishedUtc": "2026-12-03T22:39:10Z",
-      "channel": "DAZN Portugal"
     }
   ]
 }
