@@ -2,91 +2,97 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-18T08:18:08.943Z",
+      "lastSuccessUtc": "2026-12-18T09:17:45.728Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-18T08:18:08.943Z",
+      "lastSuccessUtc": "2026-12-18T09:17:45.728Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-18T08:18:08.943Z",
+      "lastSuccessUtc": "2026-12-18T09:17:45.728Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-18T08:18:08.943Z",
+      "lastSuccessUtc": "2026-12-18T09:17:45.728Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-18T08:18:08.943Z",
+      "lastSuccessUtc": "2026-12-18T09:17:45.728Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-18T08:18:08.943Z",
+      "lastSuccessUtc": "2026-12-18T09:17:45.728Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-18T08:18:08.943Z",
+      "lastSuccessUtc": "2026-12-18T09:17:45.728Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-18T08:18:08.943Z",
+      "lastSuccessUtc": "2026-12-18T09:17:45.728Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-18T08:18:08.943Z",
+      "lastSuccessUtc": "2026-12-18T09:17:45.728Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-18T08:18:08.943Z",
+      "lastSuccessUtc": "2026-12-18T09:17:45.728Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-18T08:18:08.943Z",
+      "lastSuccessUtc": "2026-12-18T09:17:45.728Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-18T08:18:08.943Z",
+      "lastSuccessUtc": "2026-12-18T09:17:45.728Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-18T08:18:08.943Z",
+      "lastSuccessUtc": "2026-12-18T09:17:45.728Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-18T08:18:08.943Z",
+      "lastSuccessUtc": "2026-12-18T09:17:45.728Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-18T08:18:08.943Z",
+      "lastSuccessUtc": "2026-12-18T09:17:45.728Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-18T08:18:08.943Z",
+      "lastSuccessUtc": "2026-12-18T09:17:45.728Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-18T08:18:08.943Z",
+      "lastSuccessUtc": "2026-12-18T09:17:45.728Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "aIbbHq3eXfM",
+      "title": "Geçmişten Günümüze Galatasaray - Alanyaspor Maçlarının Golleri | Trendyol Süper Lig",
+      "publishedUtc": "2026-12-18T09:00:18Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
     {
       "id": "eZ1etjTQJQ0",
       "title": "FIORENTINA-BOLOGNA 2-2 | CLASSIC HIGHLIGHTS SERIE A 2025/26",
@@ -263,7 +269,7 @@
     },
     {
       "id": "M4OcGjkYQTY",
-      "title": "FICA OU VENDE: Plantel do Sporting CP 🦁 c/ Zorlak, Darkley e Francisco Reis | Bancada Livre",
+      "title": "FICA OU VENDE: Plantel do Sporting CP 🦁 c/ Zorlak, Darkley e Chico Reis | Bancada Livre",
       "publishedUtc": "2026-12-17T18:00:36Z",
       "channel": "Sport TV"
     },
@@ -6266,12 +6272,6 @@
       "title": "Vozinha Steals The Show | Spain v Cabo Verde | 2026 World Cup",
       "publishedUtc": "2026-12-04T09:30:01Z",
       "channel": "FIFA"
-    },
-    {
-      "id": "W2dH1LuYGz8",
-      "title": "Dentro del ELCHE CF con MARTIM NETO y GERMÁN VALERA | The Backgrounds FC27",
-      "publishedUtc": "2026-12-04T09:00:33Z",
-      "channel": "LaLiga"
     }
   ]
 }
