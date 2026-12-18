@@ -2,91 +2,97 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-18T00:17:50.166Z",
+      "lastSuccessUtc": "2026-12-18T02:18:10.657Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-18T00:17:50.166Z",
+      "lastSuccessUtc": "2026-12-18T02:18:10.657Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-18T00:17:50.166Z",
+      "lastSuccessUtc": "2026-12-18T02:18:10.657Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-18T00:17:50.166Z",
+      "lastSuccessUtc": "2026-12-18T02:18:10.657Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-18T00:17:50.166Z",
+      "lastSuccessUtc": "2026-12-18T02:18:10.657Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-18T00:17:50.166Z",
+      "lastSuccessUtc": "2026-12-18T02:18:10.657Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-18T00:17:50.166Z",
+      "lastSuccessUtc": "2026-12-18T02:18:10.657Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-18T00:17:50.166Z",
+      "lastSuccessUtc": "2026-12-18T02:18:10.657Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-18T00:17:50.166Z",
+      "lastSuccessUtc": "2026-12-18T02:18:10.657Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-18T00:17:50.166Z",
+      "lastSuccessUtc": "2026-12-18T02:18:10.657Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-18T00:17:50.166Z",
+      "lastSuccessUtc": "2026-12-18T02:18:10.657Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-18T00:17:50.166Z",
+      "lastSuccessUtc": "2026-12-18T02:18:10.657Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-18T00:17:50.166Z",
+      "lastSuccessUtc": "2026-12-18T02:18:10.657Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-18T00:17:50.166Z",
+      "lastSuccessUtc": "2026-12-18T02:18:10.657Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-18T00:17:50.166Z",
+      "lastSuccessUtc": "2026-12-18T02:18:10.657Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-18T00:17:50.166Z",
+      "lastSuccessUtc": "2026-12-18T02:18:10.657Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-18T00:17:50.166Z",
+      "lastSuccessUtc": "2026-12-18T02:18:10.657Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "9X1OslxKhEk",
+      "title": "Barcelona vs. Real Sociedad, el cierre de año en LALIGA y lo que viene en 2027 | JORNADA DIGITAL",
+      "publishedUtc": "2026-12-18T02:00:07Z",
+      "channel": "LaLiga"
+    },
     {
       "id": "6LdF09c57Rw",
       "title": "Taça de Portugal (Oitavos de Final) | U. Leiria 0-2 FC Porto: Flash Interview Francesco Farioli",
@@ -6272,18 +6278,6 @@
       "title": "Japan v Sweden In Just 60 Seconds! | 2026 FIFA World Cup HIGHLIGHTS",
       "publishedUtc": "2026-12-04T02:30:24Z",
       "channel": "FIFA"
-    },
-    {
-      "id": "P_-uUCR5dt8",
-      "title": "¡ATLÉTICO VS. BETIS, EL PARTIDAZO DE LA JORNADA! | JORNADA DIGITAL",
-      "publishedUtc": "2026-12-04T02:00:12Z",
-      "channel": "LaLiga"
-    },
-    {
-      "id": "6UlmheXfEAc",
-      "title": "Ci Pensa Kolo Muani! | JUVENTUS-SASSUOLO | HIGHLIGHTS | COPPA ITALIA FRECCIAROSSA 2026/27",
-      "publishedUtc": "2026-12-04T01:44:08Z",
-      "channel": "Serie A"
     }
   ]
 }
