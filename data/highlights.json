@@ -2,91 +2,103 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-18T16:18:13.205Z",
+      "lastSuccessUtc": "2026-12-18T16:46:55.190Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-18T16:18:13.205Z",
+      "lastSuccessUtc": "2026-12-18T16:46:55.190Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-18T16:18:13.205Z",
+      "lastSuccessUtc": "2026-12-18T16:46:55.190Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-18T16:18:13.205Z",
+      "lastSuccessUtc": "2026-12-18T16:46:55.190Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-18T16:18:13.205Z",
+      "lastSuccessUtc": "2026-12-18T16:46:55.190Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-18T16:18:13.205Z",
+      "lastSuccessUtc": "2026-12-18T16:46:55.190Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-18T16:18:13.205Z",
+      "lastSuccessUtc": "2026-12-18T16:46:55.190Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-18T16:18:13.205Z",
+      "lastSuccessUtc": "2026-12-18T16:46:55.190Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-18T16:18:13.205Z",
+      "lastSuccessUtc": "2026-12-18T16:46:55.190Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-18T16:18:13.205Z",
+      "lastSuccessUtc": "2026-12-18T16:46:55.190Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-18T16:18:13.205Z",
+      "lastSuccessUtc": "2026-12-18T16:46:55.190Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-18T16:18:13.205Z",
+      "lastSuccessUtc": "2026-12-18T16:46:55.190Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-18T16:18:13.205Z",
+      "lastSuccessUtc": "2026-12-18T16:46:55.190Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-18T16:18:13.205Z",
+      "lastSuccessUtc": "2026-12-18T16:46:55.190Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-18T16:18:13.205Z",
+      "lastSuccessUtc": "2026-12-18T16:46:55.190Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-18T16:18:13.205Z",
+      "lastSuccessUtc": "2026-12-18T16:46:55.190Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-18T16:18:13.205Z",
+      "lastSuccessUtc": "2026-12-18T16:46:55.190Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "dvar5YDc14M",
+      "title": "Quando é a valer eles perdem! 😵 - NBA na sport tv - T5 | EP11",
+      "publishedUtc": "2026-12-18T16:35:31Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "N0y4lnD4bB8",
+      "title": "Ronaldo And Ramos To The Rescue | Portugal v Croatia | 2026 World Cup Highlights",
+      "publishedUtc": "2026-12-18T16:30:27Z",
+      "channel": "FIFA"
+    },
     {
       "id": "df8djUaO9As",
       "title": "BEST Goals Conference League Goals Scored In Matchday 6 | Highlights",
@@ -6272,18 +6284,6 @@
       "title": "ON SAIT ENFIN CE QU'IL Y A DANS LE SAC D'UN JOUEUR DE LIGUE 1 !",
       "publishedUtc": "2026-12-04T17:00:35Z",
       "channel": "Ligue 1"
-    },
-    {
-      "id": "cXVIsEBpOgI",
-      "title": "REFCAM Real Sociedad vs Real Madrid",
-      "publishedUtc": "2026-12-04T16:30:29Z",
-      "channel": "LaLiga"
-    },
-    {
-      "id": "wacnKu8wiHM",
-      "title": "Greece v Senegal | HIGHLIGHTS | FIFA U-17 World Cup 2026",
-      "publishedUtc": "2026-12-04T16:30:17Z",
-      "channel": "FIFA"
     }
   ]
 }
