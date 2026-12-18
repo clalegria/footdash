@@ -4295,6 +4295,70 @@
           "ownGoal": true
         }
       ]
+    },
+    "espn-401875016": {
+      "kickoffUtc": "2026-12-18T17:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-295515",
+          "scorerName": "Fisayo Dele-Bashiru",
+          "assistId": "espn-291550",
+          "assistName": "Gustav Isaksen",
+          "teamId": "lazio",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291550",
+          "scorerName": "Gustav Isaksen",
+          "assistId": "espn-295515",
+          "assistName": "Fisayo Dele-Bashiru",
+          "teamId": "lazio",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-285969",
+          "scorerName": "Nicolò Rovella",
+          "teamId": "lazio",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-285969",
+          "scorerName": "Nicolò Rovella",
+          "assistId": "espn-288901",
+          "assistName": "Nuno Tavares",
+          "teamId": "lazio",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-204669",
+          "scorerName": "Mattia Zaccagni",
+          "assistId": "espn-250850",
+          "assistName": "Davide Frattesi",
+          "teamId": "lazio",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-250850",
+          "scorerName": "Davide Frattesi",
+          "teamId": "lazio",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-319265",
+          "scorerName": "Antonio Raimondo",
+          "teamId": "frosinone",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-238296",
+          "scorerName": "Romano Schmid",
+          "assistId": "espn-252447",
+          "assistName": "Alessio Zerbin",
+          "teamId": "frosinone",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

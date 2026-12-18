@@ -2,91 +2,115 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-18T19:17:57.213Z",
+      "lastSuccessUtc": "2026-12-18T20:17:59.449Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-18T19:17:57.213Z",
+      "lastSuccessUtc": "2026-12-18T20:17:59.449Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-18T19:17:57.213Z",
+      "lastSuccessUtc": "2026-12-18T20:17:59.449Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-18T19:17:57.213Z",
+      "lastSuccessUtc": "2026-12-18T20:17:59.449Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-18T19:17:57.213Z",
+      "lastSuccessUtc": "2026-12-18T20:17:59.449Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-18T19:17:57.213Z",
+      "lastSuccessUtc": "2026-12-18T20:17:59.449Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-18T19:17:57.213Z",
+      "lastSuccessUtc": "2026-12-18T20:17:59.449Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-18T19:17:57.213Z",
+      "lastSuccessUtc": "2026-12-18T20:17:59.449Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-18T19:17:57.213Z",
+      "lastSuccessUtc": "2026-12-18T20:17:59.449Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-18T19:17:57.213Z",
+      "lastSuccessUtc": "2026-12-18T20:17:59.449Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-18T19:17:57.213Z",
+      "lastSuccessUtc": "2026-12-18T20:17:59.449Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-18T19:17:57.213Z",
+      "lastSuccessUtc": "2026-12-18T20:17:59.449Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-18T19:17:57.213Z",
+      "lastSuccessUtc": "2026-12-18T20:17:59.449Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-18T19:17:57.213Z",
+      "lastSuccessUtc": "2026-12-18T20:17:59.449Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-18T19:17:57.213Z",
+      "lastSuccessUtc": "2026-12-18T20:17:59.449Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-18T19:17:57.213Z",
+      "lastSuccessUtc": "2026-12-18T20:17:59.449Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-18T19:17:57.213Z",
+      "lastSuccessUtc": "2026-12-18T20:17:59.449Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "QcMTXxvnN9M",
+      "title": "Kasımpaşa - Fenerbahçe Maç Sonu Teknik Direktör Emre Belözoğlu'nun Açıklamaları",
+      "publishedUtc": "2026-12-18T20:16:56Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "MsLs3GBdkhg",
+      "title": "Bursaspor - Ümraniyespor | 19. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
+      "publishedUtc": "2026-12-18T20:12:31Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "U2YBtH6NlOM",
+      "title": "Amed SF - Göztepe - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+      "publishedUtc": "2026-12-18T20:09:57Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "kE0dlXBwRls",
+      "title": "Kasımpaşa - Fenerbahçe - Highlights/Özet | Trendyol Süper Lig - 2026/27",
+      "publishedUtc": "2026-12-18T20:08:12Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
     {
       "id": "IBnIGIx-2NQ",
       "title": "ÖZET | Trabzonspor - Galatasaray MCT Technic | Türkiye Sigorta Basketbol Süper Ligi",
@@ -6242,24 +6266,6 @@
       "title": "Golo Luis Guilherme: Sporting (1)-0 Marítimo (Liga 26/27 #13)",
       "publishedUtc": "2026-12-04T21:02:01Z",
       "channel": "VSPORTS - Liga Portugal"
-    },
-    {
-      "id": "3xpT9ij5zxY",
-      "title": "Resumo: Leixões 0-1 Feirense - Liga Portugal Meu Super | sport tv",
-      "publishedUtc": "2026-12-04T20:16:15Z",
-      "channel": "Sport TV"
-    },
-    {
-      "id": "6gJ_oIbXx4g",
-      "title": "Galatasaray - Çaykur Rizespor Maç Sonu Teknik Direktör Recep Uçar'ın Açıklamaları",
-      "publishedUtc": "2026-12-04T19:50:44Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "iksQjJ1EKB4",
-      "title": "Galatasaray - Çaykur Rizespor Maç Sonu Teknik Direktör Okan Buruk'un Açıklamaları",
-      "publishedUtc": "2026-12-04T19:48:56Z",
-      "channel": "beIN SPORTS Türkiye"
     }
   ]
 }
