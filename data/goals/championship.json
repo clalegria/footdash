@@ -6721,6 +6721,28 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401880078": {
+      "kickoffUtc": "2026-12-18T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-375954",
+          "scorerName": "Harry Whitwell",
+          "assistId": "espn-347415",
+          "assistName": "Jimmy Morgan",
+          "teamId": "west-bromwich-albion",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-365932",
+          "scorerName": "Rabby Nzingoula",
+          "assistId": "espn-251618",
+          "assistName": "Felix Horn Myhre",
+          "teamId": "west-bromwich-albion",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

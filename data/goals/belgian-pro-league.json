@@ -3134,6 +3134,18 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401878914": {
+      "kickoffUtc": "2026-12-18T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-3098702",
+          "scorerName": "Luis Narh",
+          "teamId": "antwerp",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

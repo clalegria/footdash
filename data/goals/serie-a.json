@@ -4359,6 +4359,60 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401874996": {
+      "kickoffUtc": "2026-12-18T19:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-362674",
+          "scorerName": "Pio Esposito",
+          "assistId": "espn-219713",
+          "assistName": "Lautaro Martínez",
+          "teamId": "internazionale",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-204441",
+          "scorerName": "Nicolò Barella",
+          "assistId": "espn-194748",
+          "assistName": "Federico Dimarco",
+          "teamId": "internazionale",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-204441",
+          "scorerName": "Nicolò Barella",
+          "assistId": "espn-219713",
+          "assistName": "Lautaro Martínez",
+          "teamId": "internazionale",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259744",
+          "scorerName": "Willem Geubbels",
+          "assistId": "espn-286582",
+          "assistName": "Konan N’Dri",
+          "teamId": "lecce",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-217331",
+          "scorerName": "Marcus Thuram",
+          "assistId": "espn-362674",
+          "assistName": "Pio Esposito",
+          "teamId": "internazionale",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-309185",
+          "scorerName": "Ange-Yoan Bonny",
+          "assistId": "espn-194748",
+          "assistName": "Federico Dimarco",
+          "teamId": "internazionale",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

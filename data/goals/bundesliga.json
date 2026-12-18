@@ -3718,6 +3718,28 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401884700": {
+      "kickoffUtc": "2026-12-18T19:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-257390",
+          "scorerName": "Luis Díaz",
+          "assistId": "espn-236721",
+          "assistName": "Alphonso Davies",
+          "teamId": "bayern-munich",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-222793",
+          "scorerName": "Dayot Upamecano",
+          "assistId": "espn-324660",
+          "assistName": "Tom Bischof",
+          "teamId": "bayern-munich",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
