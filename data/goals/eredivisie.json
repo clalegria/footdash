@@ -4761,6 +4761,28 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401875503": {
+      "kickoffUtc": "2026-12-18T19:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-324448",
+          "scorerName": "Rui Mendes",
+          "assistId": "espn-306445",
+          "assistName": "Patrick Brouwer",
+          "teamId": "telstar",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-179181",
+          "scorerName": "Marvin Peersman",
+          "assistId": "espn-306445",
+          "assistName": "Patrick Brouwer",
+          "teamId": "telstar",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

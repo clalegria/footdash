@@ -2,91 +2,115 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-18T20:17:59.449Z",
+      "lastSuccessUtc": "2026-12-18T21:07:35.032Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-18T20:17:59.449Z",
+      "lastSuccessUtc": "2026-12-18T21:07:35.032Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-18T20:17:59.449Z",
+      "lastSuccessUtc": "2026-12-18T21:07:35.032Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-18T20:17:59.449Z",
+      "lastSuccessUtc": "2026-12-18T21:07:35.032Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-18T20:17:59.449Z",
+      "lastSuccessUtc": "2026-12-18T21:07:35.032Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-18T20:17:59.449Z",
+      "lastSuccessUtc": "2026-12-18T21:07:35.032Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-18T20:17:59.449Z",
+      "lastSuccessUtc": "2026-12-18T21:07:35.032Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-18T20:17:59.449Z",
+      "lastSuccessUtc": "2026-12-18T21:07:35.032Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-18T20:17:59.449Z",
+      "lastSuccessUtc": "2026-12-18T21:07:35.032Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-18T20:17:59.449Z",
+      "lastSuccessUtc": "2026-12-18T21:07:35.032Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-18T20:17:59.449Z",
+      "lastSuccessUtc": "2026-12-18T21:07:35.032Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-18T20:17:59.449Z",
+      "lastSuccessUtc": "2026-12-18T21:07:35.032Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-18T20:17:59.449Z",
+      "lastSuccessUtc": "2026-12-18T21:07:35.032Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-18T20:17:59.449Z",
+      "lastSuccessUtc": "2026-12-18T21:07:35.032Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-18T20:17:59.449Z",
+      "lastSuccessUtc": "2026-12-18T21:07:35.032Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-18T20:17:59.449Z",
+      "lastSuccessUtc": "2026-12-18T21:07:35.032Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-18T20:17:59.449Z",
+      "lastSuccessUtc": "2026-12-18T21:07:35.032Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "q84l-AEDCBU",
+      "title": "REFCAM Atlético de Madrid vs Valencia CF",
+      "publishedUtc": "2026-12-18T21:00:10Z",
+      "channel": "LaLiga"
+    },
+    {
+      "id": "rjvbgT0TY0Q",
+      "title": "Goleada Biancoceleste allo Stirpe | FROSINONE-LAZIO | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
+      "publishedUtc": "2026-12-18T20:19:57Z",
+      "channel": "Serie A"
+    },
+    {
+      "id": "ZFhFniGKsMY",
+      "title": "Game, Set and Match Lazio | FROSINONE-LAZIO | HIGHLIGHTS | Serie A 2026/27",
+      "publishedUtc": "2026-12-18T20:19:26Z",
+      "channel": "Serie A"
+    },
+    {
+      "id": "jByXlWyK4qw",
+      "title": "Kasımpaşa - Fenerbahçe Maç Sonu Teknik Direktör Alfred Schreuder'in Açıklamaları",
+      "publishedUtc": "2026-12-18T20:18:53Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
     {
       "id": "QcMTXxvnN9M",
       "title": "Kasımpaşa - Fenerbahçe Maç Sonu Teknik Direktör Emre Belözoğlu'nun Açıklamaları",
@@ -6259,12 +6283,6 @@
       "id": "SefI58gwo8Y",
       "title": "Golo Fresneda (p.b.): Sporting 1-(1) Marítimo (Liga 26/27 #13)",
       "publishedUtc": "2026-12-04T21:30:41Z",
-      "channel": "VSPORTS - Liga Portugal"
-    },
-    {
-      "id": "yEcO49n1vwo",
-      "title": "Golo Luis Guilherme: Sporting (1)-0 Marítimo (Liga 26/27 #13)",
-      "publishedUtc": "2026-12-04T21:02:01Z",
       "channel": "VSPORTS - Liga Portugal"
     }
   ]
