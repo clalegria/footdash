@@ -2,91 +2,97 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-18T05:13:12.772Z",
+      "lastSuccessUtc": "2026-12-18T08:18:08.943Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-18T05:13:12.772Z",
+      "lastSuccessUtc": "2026-12-18T08:18:08.943Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-18T05:13:12.772Z",
+      "lastSuccessUtc": "2026-12-18T08:18:08.943Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-18T05:13:12.772Z",
+      "lastSuccessUtc": "2026-12-18T08:18:08.943Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-18T05:13:12.772Z",
+      "lastSuccessUtc": "2026-12-18T08:18:08.943Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-18T05:13:12.772Z",
+      "lastSuccessUtc": "2026-12-18T08:18:08.943Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-18T05:13:12.772Z",
+      "lastSuccessUtc": "2026-12-18T08:18:08.943Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-18T05:13:12.772Z",
+      "lastSuccessUtc": "2026-12-18T08:18:08.943Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-18T05:13:12.772Z",
+      "lastSuccessUtc": "2026-12-18T08:18:08.943Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-18T05:13:12.772Z",
+      "lastSuccessUtc": "2026-12-18T08:18:08.943Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-18T05:13:12.772Z",
+      "lastSuccessUtc": "2026-12-18T08:18:08.943Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-18T05:13:12.772Z",
+      "lastSuccessUtc": "2026-12-18T08:18:08.943Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-18T05:13:12.772Z",
+      "lastSuccessUtc": "2026-12-18T08:18:08.943Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-18T05:13:12.772Z",
+      "lastSuccessUtc": "2026-12-18T08:18:08.943Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-18T05:13:12.772Z",
+      "lastSuccessUtc": "2026-12-18T08:18:08.943Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-18T05:13:12.772Z",
+      "lastSuccessUtc": "2026-12-18T08:18:08.943Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-18T05:13:12.772Z",
+      "lastSuccessUtc": "2026-12-18T08:18:08.943Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "eZ1etjTQJQ0",
+      "title": "FIORENTINA-BOLOGNA 2-2 | CLASSIC HIGHLIGHTS SERIE A 2025/26",
+      "publishedUtc": "2026-12-18T08:00:07Z",
+      "channel": "Serie A"
+    },
     {
       "id": "8tgchfCf0UU",
       "title": "Group H Know How To Score Great Goals | Spain, Cabo Verde, Uruguay, Saudi Arabia | 2026 World Cup",
@@ -6266,12 +6272,6 @@
       "title": "Dentro del ELCHE CF con MARTIM NETO y GERMÁN VALERA | The Backgrounds FC27",
       "publishedUtc": "2026-12-04T09:00:33Z",
       "channel": "LaLiga"
-    },
-    {
-      "id": "_ySYnsbuXtE",
-      "title": "EVERY Goal from Matchweek 13 | 2026/27 Premier League Highlights",
-      "publishedUtc": "2026-12-04T08:00:04Z",
-      "channel": "Premier League"
     }
   ]
 }
