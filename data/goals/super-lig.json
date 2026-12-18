@@ -3276,6 +3276,35 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401888219": {
+      "kickoffUtc": "2026-12-18T17:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401888363": {
+      "kickoffUtc": "2026-12-18T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-356402",
+          "scorerName": "Gift Orban",
+          "teamId": "amed-sfk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-168385",
+          "scorerName": "Dia Saba",
+          "teamId": "amed-sfk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-356402",
+          "scorerName": "Gift Orban",
+          "teamId": "amed-sfk",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
