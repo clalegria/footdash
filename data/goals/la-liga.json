@@ -4688,6 +4688,34 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401882762": {
+      "kickoffUtc": "2026-12-19T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-231050",
+          "scorerName": "Raphinha",
+          "assistId": "espn-231828",
+          "assistName": "Rodri",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231050",
+          "scorerName": "Raphinha",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-176399",
+          "scorerName": "João Cancelo",
+          "assistId": "espn-231050",
+          "assistName": "Raphinha",
+          "teamId": "fc-barcelona",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

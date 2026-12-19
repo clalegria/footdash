@@ -3206,6 +3206,84 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401878911": {
+      "kickoffUtc": "2026-12-19T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-386841",
+          "scorerName": "Don-Angelo Konadu",
+          "teamId": "lommel-sk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-322289",
+          "scorerName": "Zsombor Gruber",
+          "teamId": "raal-la-louviere",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-240975",
+          "scorerName": "Lucas Schoofs",
+          "teamId": "lommel-sk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-338815",
+          "scorerName": "Elias Filet",
+          "teamId": "raal-la-louviere",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-338815",
+          "scorerName": "Elias Filet",
+          "teamId": "raal-la-louviere",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-129801",
+          "scorerName": "Ralf Seuntjens",
+          "teamId": "lommel-sk",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878912": {
+      "kickoffUtc": "2026-12-19T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-361158",
+          "scorerName": "Kevin Amaro",
+          "teamId": "racing-genk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-359500",
+          "scorerName": "Jakob Romsaas",
+          "teamId": "royal-charleroi-sc",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-223337",
+          "scorerName": "Bryan Heynen",
+          "teamId": "racing-genk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-364138",
+          "scorerName": "Aaron Bibout",
+          "teamId": "racing-genk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-362290",
+          "scorerName": "Adama Bojang",
+          "teamId": "royal-charleroi-sc",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

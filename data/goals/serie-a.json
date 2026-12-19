@@ -4475,6 +4475,32 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401874813": {
+      "kickoffUtc": "2026-12-19T19:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-252971",
+          "scorerName": "Randal Kolo Muani",
+          "assistId": "espn-227697",
+          "assistName": "Jhon Lucumí",
+          "teamId": "juventus",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-298349",
+          "scorerName": "Nick Woltemade",
+          "teamId": "juventus",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-312659",
+          "scorerName": "Francisco Conceição",
+          "teamId": "juventus",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
