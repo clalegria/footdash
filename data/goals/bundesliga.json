@@ -3740,6 +3740,148 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401884692": {
+      "kickoffUtc": "2026-12-19T14:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-297750",
+          "scorerName": "Albert Grønbaek",
+          "assistId": "espn-325024",
+          "assistName": "Zakaria El Ouahdi",
+          "teamId": "hamburg-sv",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-379180",
+          "scorerName": "Francis-Ikechukwu Onyeka",
+          "teamId": "sv-elversberg",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401884695": {
+      "kickoffUtc": "2026-12-19T14:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-234376",
+          "scorerName": "Phillip Tietz",
+          "assistId": "espn-239574",
+          "assistName": "Phillipp Mwene",
+          "teamId": "mainz",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-238906",
+          "scorerName": "Stefan Posch",
+          "assistId": "espn-290398",
+          "assistName": "Eric Martel",
+          "teamId": "mainz",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-380795",
+          "scorerName": "Said El Mala",
+          "assistId": "espn-357337",
+          "assistName": "Jahmai Simpson-Pusey",
+          "teamId": "fc-cologne",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-302981",
+          "scorerName": "Sebastian Sebulonsen",
+          "assistId": "espn-231173",
+          "assistName": "Linton Maina",
+          "teamId": "fc-cologne",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401884696": {
+      "kickoffUtc": "2026-12-19T14:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-231764",
+          "scorerName": "Steffen Tigges",
+          "teamId": "sc-paderborn-07",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-146804",
+          "scorerName": "Michael Gregoritsch",
+          "assistId": "espn-228503",
+          "assistName": "Alexis Claude-Maurice",
+          "teamId": "fc-augsburg",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-366370",
+          "scorerName": "Jano Ter Horst",
+          "teamId": "fc-augsburg",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-228503",
+          "scorerName": "Alexis Claude-Maurice",
+          "teamId": "fc-augsburg",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-312389",
+          "scorerName": "Marvin Pieringer",
+          "assistId": "espn-291849",
+          "assistName": "Rayan Philippe",
+          "teamId": "sc-paderborn-07",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401884698": {
+      "kickoffUtc": "2026-12-19T14:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-361258",
+          "scorerName": "Afonso Moreira",
+          "assistId": "espn-270670",
+          "assistName": "Moussa Diaby",
+          "teamId": "bayer-leverkusen",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-212330",
+          "scorerName": "Patrik Schick",
+          "teamId": "bayer-leverkusen",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-361258",
+          "scorerName": "Afonso Moreira",
+          "assistId": "espn-301416",
+          "assistName": "Malik Tillman",
+          "teamId": "bayer-leverkusen",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-418030",
+          "scorerName": "Malik Pimpong",
+          "assistId": "espn-355369",
+          "assistName": "Can Uzun",
+          "teamId": "eintracht-frankfurt",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-263134",
+          "scorerName": "Nathan Tella",
+          "assistId": "espn-361212",
+          "assistName": "Ibrahim Maza",
+          "teamId": "bayer-leverkusen",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
