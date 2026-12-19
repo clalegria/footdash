@@ -3958,6 +3958,52 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401879203": {
+      "kickoffUtc": "2026-12-19T12:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-315530",
+          "scorerName": "Dango Ouattara",
+          "assistId": "espn-301894",
+          "assistName": "Igor Thiago",
+          "teamId": "brentford",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-243386",
+          "scorerName": "Harvey Barnes",
+          "assistId": "espn-106139",
+          "assistName": "Lewis Hall",
+          "teamId": "newcastle-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-202232",
+          "scorerName": "Joelinton",
+          "assistId": "espn-243386",
+          "assistName": "Harvey Barnes",
+          "teamId": "newcastle-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-243386",
+          "scorerName": "Harvey Barnes",
+          "assistId": "espn-286090",
+          "assistName": "Jacob Ramsey",
+          "teamId": "newcastle-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-359651",
+          "scorerName": "Matias Fernandez-Pardo",
+          "assistId": "espn-172836",
+          "assistName": "Jacob Murphy",
+          "teamId": "newcastle-united",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

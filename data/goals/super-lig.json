@@ -3317,6 +3317,24 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401888218": {
+      "kickoffUtc": "2026-12-19T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-214311",
+          "scorerName": "Miguel Cardoso",
+          "teamId": "erzurum-bb",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-266576",
+          "scorerName": "Umut Günes",
+          "teamId": "istanbul-basaksehir",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

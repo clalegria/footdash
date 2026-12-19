@@ -6743,6 +6743,154 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401880079": {
+      "kickoffUtc": "2026-12-19T12:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-259143",
+          "scorerName": "Myron Boadu",
+          "teamId": "watford",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-330242",
+          "scorerName": "Iker Bravo",
+          "assistId": "espn-296530",
+          "assistName": "Kwadwo Baah",
+          "teamId": "watford",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-330242",
+          "scorerName": "Iker Bravo",
+          "assistId": "espn-268986",
+          "assistName": "Edo Kayembe",
+          "teamId": "watford",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-12669",
+          "scorerName": "Ruben Rodrigues",
+          "assistId": "espn-248860",
+          "assistName": "Gaizka Larrazabal",
+          "teamId": "bolton-wanderers",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-326228",
+          "scorerName": "Luca Stephenson",
+          "assistId": "espn-12669",
+          "assistName": "Ruben Rodrigues",
+          "teamId": "bolton-wanderers",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401880080": {
+      "kickoffUtc": "2026-12-19T12:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-297791",
+          "scorerName": "Eom Ji-Sung",
+          "assistId": "espn-266555",
+          "assistName": "Elijah Just",
+          "teamId": "swansea-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-306013",
+          "scorerName": "Alfie Devine",
+          "assistId": "espn-307126",
+          "assistName": "Andy Moran",
+          "teamId": "preston-north-end",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401880083": {
+      "kickoffUtc": "2026-12-19T12:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-237985",
+          "scorerName": "Matthew Godden",
+          "teamId": "charlton-athletic",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-190963",
+          "scorerName": "Jake Cooper",
+          "assistId": "espn-308572",
+          "assistName": "Caleb Taylor",
+          "teamId": "millwall",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401880087": {
+      "kickoffUtc": "2026-12-19T12:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-313225",
+          "scorerName": "Rubin Colwill",
+          "teamId": "cardiff-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-328040",
+          "scorerName": "Dominic Ballard",
+          "assistId": "espn-289798",
+          "assistName": "Tomi Horvat",
+          "teamId": "bristol-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-378638",
+          "scorerName": "Jack Moylan",
+          "assistId": "espn-367502",
+          "assistName": "Cian Ashford",
+          "teamId": "cardiff-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-223360",
+          "scorerName": "David Turnbull",
+          "assistId": "espn-222154",
+          "assistName": "Chris Willock",
+          "teamId": "cardiff-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-320915",
+          "scorerName": "Yousef Salech",
+          "teamId": "cardiff-city",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401880088": {
+      "kickoffUtc": "2026-12-19T12:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-242705",
+          "scorerName": "Konstantinos Mavropanos",
+          "assistId": "espn-358577",
+          "assistName": "Divine Mukasa",
+          "teamId": "west-ham-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-379137",
+          "scorerName": "Joshua Ajala",
+          "teamId": "west-ham-united",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

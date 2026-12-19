@@ -4598,6 +4598,42 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401882758": {
+      "kickoffUtc": "2026-12-19T13:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-322993",
+          "scorerName": "Robbie Ure",
+          "teamId": "sevilla",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259513",
+          "scorerName": "Rubén Vargas",
+          "assistId": "espn-254320",
+          "assistName": "Jon Guridi",
+          "teamId": "sevilla",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-258923",
+          "scorerName": "Giorgi Kochorashvili",
+          "assistId": "espn-254270",
+          "assistName": "Chidera Ejuke",
+          "teamId": "sevilla",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-5334099",
+          "scorerName": "Marc Scuri Martí",
+          "assistId": "espn-258923",
+          "assistName": "Giorgi Kochorashvili",
+          "teamId": "sevilla",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
