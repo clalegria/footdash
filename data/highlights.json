@@ -2,91 +2,127 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-19T20:17:48.067Z",
+      "lastSuccessUtc": "2026-12-19T21:17:48.653Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-19T20:17:48.067Z",
+      "lastSuccessUtc": "2026-12-19T21:17:48.653Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-19T20:17:48.067Z",
+      "lastSuccessUtc": "2026-12-19T21:17:48.653Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-19T20:17:48.067Z",
+      "lastSuccessUtc": "2026-12-19T21:17:48.653Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-19T20:17:48.067Z",
+      "lastSuccessUtc": "2026-12-19T21:17:48.653Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-19T20:17:48.067Z",
+      "lastSuccessUtc": "2026-12-19T21:17:48.653Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-19T20:17:48.067Z",
+      "lastSuccessUtc": "2026-12-19T21:17:48.653Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-19T20:17:48.067Z",
+      "lastSuccessUtc": "2026-12-19T21:17:48.653Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-19T20:17:48.067Z",
+      "lastSuccessUtc": "2026-12-19T21:17:48.653Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-19T20:17:48.067Z",
+      "lastSuccessUtc": "2026-12-19T21:17:48.653Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-19T20:17:48.067Z",
+      "lastSuccessUtc": "2026-12-19T21:17:48.653Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-19T20:17:48.067Z",
+      "lastSuccessUtc": "2026-12-19T21:17:48.653Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-19T20:17:48.067Z",
+      "lastSuccessUtc": "2026-12-19T21:17:48.653Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-19T20:17:48.067Z",
+      "lastSuccessUtc": "2026-12-19T21:17:48.653Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-19T20:17:48.067Z",
+      "lastSuccessUtc": "2026-12-19T21:17:48.653Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-19T20:17:48.067Z",
+      "lastSuccessUtc": "2026-12-19T21:17:48.653Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-19T20:17:48.067Z",
+      "lastSuccessUtc": "2026-12-19T21:17:48.653Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "Y-hK2ssczkM",
+      "title": "Golo Livolant: Arouca 0-(1) Casa Pia  (Liga 26/27 #15)",
+      "publishedUtc": "2026-12-19T21:08:26Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "S-RJ-DZYO_s",
+      "title": "Resumo: Alverca 0-1 Gil Vicente - Liga Portugal Betclic | sport tv",
+      "publishedUtc": "2026-12-19T20:49:55Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "JeyFBoK7UNA",
+      "title": "Golo de Raphinha | Barcelona 2-0 Real Sociedad | LALIGA 26/27",
+      "publishedUtc": "2026-12-19T20:35:50Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "FsejU-I-QZQ",
+      "title": "Golo de Raphinha | Barcelona 1-0 Real Sociedad | LALIGA 26/27",
+      "publishedUtc": "2026-12-19T20:34:38Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "bDykQUyYzFY",
+      "title": "Liverpool - Tottenham | 16. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "publishedUtc": "2026-12-19T20:26:00Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "xWudj4I5HO0",
+      "title": "Resumo: Alverca 0-1 Gil Vicente (Liga 26/27 #15)",
+      "publishedUtc": "2026-12-19T20:22:09Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
     {
       "id": "LK_i3RFIaUM",
       "title": "Golo A. Lausen: Alverca 0-(1) Gil Vicente (Liga 26/27 #15)",
@@ -5978,102 +6014,6 @@
       "title": "Chinese Taipei vs Ecuador Highlights | FIFA Women's World Cup Brazil 2027™ Play-Off Tournament",
       "publishedUtc": "2026-12-05T21:31:26Z",
       "channel": "FIFA"
-    },
-    {
-      "id": "CtkbukoqWis",
-      "title": "Golo de Gavi | Barcelona 1-0 Celta de Vigo | LALIGA 26/27",
-      "publishedUtc": "2026-12-05T21:13:43Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "Vd0EvgE0yYA",
-      "title": "POST-MATCH | Hurzeler & Vuskovic | Nottingham Forest v Brighton | Premier League",
-      "publishedUtc": "2026-12-05T21:03:35Z",
-      "channel": "Brighton & Hove Albion"
-    },
-    {
-      "id": "d8Tgj5u9j3E",
-      "title": "Golo de Haaland | Brentford 0-1 Man City | Premier League 26/27",
-      "publishedUtc": "2026-12-05T21:02:35Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "0mOqNC0TcZI",
-      "title": "I Liga (#13) | Santa Clara 2-2 FC Porto: Flash Interview Francesco Farioli",
-      "publishedUtc": "2026-12-05T20:50:11Z",
-      "channel": "VSPORTS - Liga Portugal"
-    },
-    {
-      "id": "OEzjegRq0sc",
-      "title": "I Liga (#13) | Santa Clara 2-2 FC Porto: Flash Interview Petit",
-      "publishedUtc": "2026-12-05T20:49:07Z",
-      "channel": "VSPORTS - Liga Portugal"
-    },
-    {
-      "id": "4n4I7401OIo",
-      "title": "I Liga (#13) | Santa Clara 2-2 FC Porto: Flash Interview P. Rosario",
-      "publishedUtc": "2026-12-05T20:48:34Z",
-      "channel": "VSPORTS - Liga Portugal"
-    },
-    {
-      "id": "NqvB-20pJtc",
-      "title": "I Liga (#13) | Santa Clara 2-2 FC Porto: Flash Interview José Tavares",
-      "publishedUtc": "2026-12-05T20:48:02Z",
-      "channel": "VSPORTS - Liga Portugal"
-    },
-    {
-      "id": "l2BTW3u7phM",
-      "title": "I Liga (#13) | Santa Clara 2-2 FC Porto: Flash Interview Francesco Farioli",
-      "publishedUtc": "2026-12-05T20:47:13Z",
-      "channel": "Sport TV"
-    },
-    {
-      "id": "l6HREPToG0E",
-      "title": "I Liga (#13) | Santa Clara 2-2 FC Porto: Flash Interview Petit",
-      "publishedUtc": "2026-12-05T20:47:01Z",
-      "channel": "Sport TV"
-    },
-    {
-      "id": "yarEFyUrKtI",
-      "title": "I Liga (#13) | Santa Clara 2-2 FC Porto: Flash Interview P. Rosario",
-      "publishedUtc": "2026-12-05T20:46:34Z",
-      "channel": "Sport TV"
-    },
-    {
-      "id": "eZ_178V5DNQ",
-      "title": "I Liga (#13) | Santa Clara 2-2 FC Porto: Flash Interview José Tavares",
-      "publishedUtc": "2026-12-05T20:46:16Z",
-      "channel": "Sport TV"
-    },
-    {
-      "id": "63JycjFI94w",
-      "title": "Resumo: Santa Clara 2-2 FC Porto - Liga Portugal Betclic | sport tv",
-      "publishedUtc": "2026-12-05T20:45:34Z",
-      "channel": "Sport TV"
-    },
-    {
-      "id": "sTnEfBFXsAo",
-      "title": "Santa Clara - Porto | 13. Hafta Maç ÖZETİ | Portekiz Ligi - 2026/27",
-      "publishedUtc": "2026-12-05T20:43:18Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "iULEJAAPzrI",
-      "title": "Resumo: Santa Clara 2-2 FC Porto (Liga 26/27 #13)",
-      "publishedUtc": "2026-12-05T20:35:29Z",
-      "channel": "VSPORTS - Liga Portugal"
-    },
-    {
-      "id": "Q7oWWhs7uxM",
-      "title": "Magnificent Munoz Steals The Win For Colombia | Colombia v Congo DR | 2026 World Cup Highlights",
-      "publishedUtc": "2026-12-05T20:30:15Z",
-      "channel": "FIFA"
-    },
-    {
-      "id": "70x-2SeYH5I",
-      "title": "ÖZET | TOFAŞ - Galatasaray MCT Technic | Türkiye Sigorta Basketbol Süper Ligi",
-      "publishedUtc": "2026-12-05T20:25:22Z",
-      "channel": "beIN SPORTS Türkiye"
     }
   ]
 }
