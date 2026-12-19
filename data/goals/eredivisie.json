@@ -4819,6 +4819,34 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401875508": {
+      "kickoffUtc": "2026-12-19T17:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-297295",
+          "scorerName": "Syb van Ottele",
+          "assistId": "espn-190986",
+          "assistName": "Daley Sinkgraven",
+          "teamId": "fortuna-sittard",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-324585",
+          "scorerName": "Milan Zonneveld",
+          "teamId": "sparta-rotterdam",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297252",
+          "scorerName": "Shunsuke Mito",
+          "assistId": "espn-310292",
+          "assistName": "Joel Ideho",
+          "teamId": "sparta-rotterdam",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

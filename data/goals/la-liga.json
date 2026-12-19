@@ -4654,6 +4654,40 @@
           "ownGoal": true
         }
       ]
+    },
+    "espn-401882760": {
+      "kickoffUtc": "2026-12-19T17:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-288760",
+          "scorerName": "Aimar Oroz",
+          "teamId": "osasuna",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-271904",
+          "scorerName": "Carlos Romero",
+          "teamId": "villarreal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-300002",
+          "scorerName": "Georges Mikautadze",
+          "assistId": "espn-210397",
+          "assistName": "Nicolas Pépé",
+          "teamId": "villarreal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-300002",
+          "scorerName": "Georges Mikautadze",
+          "assistId": "espn-289072",
+          "assistName": "Sergi Cardona",
+          "teamId": "villarreal",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

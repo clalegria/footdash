@@ -4082,6 +4082,36 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401879200": {
+      "kickoffUtc": "2026-12-19T17:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-249524",
+          "scorerName": "Cody Gakpo",
+          "assistId": "espn-303748",
+          "assistName": "Florian Wirtz",
+          "teamId": "liverpool",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-194450",
+          "scorerName": "James Maddison",
+          "assistId": "espn-266599",
+          "assistName": "Mohammed Kudus",
+          "teamId": "tottenham-hotspur",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-249524",
+          "scorerName": "Cody Gakpo",
+          "assistId": "espn-328238",
+          "assistName": "Bradley Barcola",
+          "teamId": "liverpool",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

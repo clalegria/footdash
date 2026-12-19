@@ -3261,6 +3261,20 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401885366": {
+      "kickoffUtc": "2026-12-19T18:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-3100746",
+          "scorerName": "Andreas Lausen",
+          "assistId": "espn-172285",
+          "assistName": "Murilo",
+          "teamId": "gil-vicente",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

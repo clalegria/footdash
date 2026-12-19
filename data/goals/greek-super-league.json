@@ -2220,6 +2220,54 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401896708": {
+      "kickoffUtc": "2026-12-19T17:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-192403",
+          "scorerName": "Baptiste Santamaria",
+          "teamId": "paok",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-193282",
+          "scorerName": "Andrija Zivkovic",
+          "teamId": "paok",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-243529",
+          "scorerName": "Benjamin Mgunga-Kimpioka",
+          "teamId": "asteras-tripoli",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401896705": {
+      "kickoffUtc": "2026-12-19T18:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-291442",
+          "scorerName": "Kelvin Ofori",
+          "teamId": "atromitos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-170491",
+          "scorerName": "Ángelo Sagal",
+          "teamId": "kifisia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-170491",
+          "scorerName": "Ángelo Sagal",
+          "teamId": "kifisia",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

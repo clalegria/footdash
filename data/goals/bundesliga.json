@@ -3882,6 +3882,28 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401884699": {
+      "kickoffUtc": "2026-12-19T17:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-222176",
+          "scorerName": "Christopher Nkunku",
+          "assistId": "espn-319368",
+          "assistName": "Antonio Nusa",
+          "teamId": "rb-leipzig",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-222176",
+          "scorerName": "Christopher Nkunku",
+          "assistId": "espn-274897",
+          "assistName": "Christoph Baumgartner",
+          "teamId": "rb-leipzig",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
