@@ -4413,6 +4413,48 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401874973": {
+      "kickoffUtc": "2026-12-19T14:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-261274",
+          "scorerName": "Emanuele Valeri",
+          "assistId": "espn-272694",
+          "assistName": "Enrico Del Prato",
+          "teamId": "parma",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-286929",
+          "scorerName": "Sebastiano Esposito",
+          "teamId": "sassuolo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-284212",
+          "scorerName": "Kristian Thorstvedt",
+          "assistId": "espn-272873",
+          "assistName": "Jay Idzes",
+          "teamId": "sassuolo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-261274",
+          "scorerName": "Emanuele Valeri",
+          "teamId": "sassuolo",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-331231",
+          "scorerName": "Benjamín Domínguez",
+          "assistId": "espn-283375",
+          "assistName": "Kieron Bowie",
+          "teamId": "sassuolo",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
