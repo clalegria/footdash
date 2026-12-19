@@ -3305,6 +3305,18 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401888217": {
+      "kickoffUtc": "2026-12-19T10:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-296563",
+          "scorerName": "Melih Ibrahimoglu",
+          "teamId": "konyaspor",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
