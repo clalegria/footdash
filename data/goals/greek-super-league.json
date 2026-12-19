@@ -2190,6 +2190,36 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401896706": {
+      "kickoffUtc": "2026-12-19T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-358191",
+          "scorerName": "Moses Cobnan",
+          "teamId": "levadiakos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-358191",
+          "scorerName": "Moses Cobnan",
+          "teamId": "levadiakos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-252023",
+          "scorerName": "Jan Hurtado",
+          "teamId": "volos-nfc",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-117809",
+          "scorerName": "Matías González",
+          "teamId": "volos-nfc",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

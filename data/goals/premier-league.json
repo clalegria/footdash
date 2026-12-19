@@ -4004,6 +4004,84 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401878740": {
+      "kickoffUtc": "2026-12-19T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-346588",
+          "scorerName": "António Silva",
+          "assistId": "espn-279155",
+          "assistName": "James Hill",
+          "teamId": "afc-bournemouth",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-302002",
+          "scorerName": "Tatsuhiro Sakamoto",
+          "assistId": "espn-236912",
+          "assistName": "Gustavo Hamer",
+          "teamId": "coventry-city",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879199": {
+      "kickoffUtc": "2026-12-19T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-253989",
+          "scorerName": "Erling Haaland",
+          "assistId": "espn-299910",
+          "assistName": "Josko Gvardiol",
+          "teamId": "manchester-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-253989",
+          "scorerName": "Erling Haaland",
+          "assistId": "espn-285450",
+          "assistName": "Enzo Fernández",
+          "teamId": "manchester-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-366363",
+          "scorerName": "Ilyas Ansah",
+          "teamId": "hull-city",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879201": {
+      "kickoffUtc": "2026-12-19T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-197717",
+          "scorerName": "Dominic Calvert-Lewin",
+          "teamId": "leeds-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-203072",
+          "scorerName": "Daniel James",
+          "assistId": "espn-194801",
+          "assistName": "Harry Wilson",
+          "teamId": "leeds-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-197717",
+          "scorerName": "Dominic Calvert-Lewin",
+          "assistId": "espn-203072",
+          "assistName": "Daniel James",
+          "teamId": "leeds-united",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

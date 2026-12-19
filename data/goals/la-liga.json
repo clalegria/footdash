@@ -4634,6 +4634,26 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401882757": {
+      "kickoffUtc": "2026-12-19T15:15:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-318773",
+          "scorerName": "Roberto Fernández",
+          "assistId": "espn-311571",
+          "assistName": "Bryan Zaragoza",
+          "teamId": "espanyol",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-300927",
+          "scorerName": "Copete",
+          "teamId": "espanyol",
+          "ownGoal": true
+        }
+      ]
     }
   }
 }

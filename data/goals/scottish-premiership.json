@@ -2589,6 +2589,96 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401878303": {
+      "kickoffUtc": "2026-12-19T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-324844",
+          "scorerName": "Fraser Taylor",
+          "teamId": "st-mirren",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-388604",
+          "scorerName": "Henry Fieldson",
+          "teamId": "st-mirren",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-239331",
+          "scorerName": "Ross Maciver",
+          "teamId": "falkirk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-317785",
+          "scorerName": "Ethan Laidlaw",
+          "teamId": "falkirk",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878305": {
+      "kickoffUtc": "2026-12-19T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-330618",
+          "scorerName": "Owen Goodman",
+          "teamId": "motherwell",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-291487",
+          "scorerName": "Alexander Lowry",
+          "teamId": "motherwell",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878306": {
+      "kickoffUtc": "2026-12-19T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-418350",
+          "scorerName": "Owen Elding",
+          "teamId": "hibernian",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-418350",
+          "scorerName": "Owen Elding",
+          "teamId": "hibernian",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-146577",
+          "scorerName": "Grant Hanley",
+          "teamId": "st-johnstone",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-74694",
+          "scorerName": "Cheick Diabaté",
+          "teamId": "st-johnstone",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878307": {
+      "kickoffUtc": "2026-12-19T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-297060",
+          "scorerName": "Zachary Sapsford",
+          "teamId": "dundee-united",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

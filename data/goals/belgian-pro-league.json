@@ -3146,6 +3146,24 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401878915": {
+      "kickoffUtc": "2026-12-19T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-323034",
+          "scorerName": "Simion Michez",
+          "teamId": "kv-mechelen",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-301441",
+          "scorerName": "Jearl Margaritha",
+          "teamId": "waasland-beveren",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
