@@ -2,91 +2,97 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-18T23:17:49.559Z",
+      "lastSuccessUtc": "2026-12-19T00:17:45.420Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-18T23:17:49.559Z",
+      "lastSuccessUtc": "2026-12-19T00:17:45.420Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-18T23:17:49.559Z",
+      "lastSuccessUtc": "2026-12-19T00:17:45.420Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-18T23:17:49.559Z",
+      "lastSuccessUtc": "2026-12-19T00:17:45.420Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-18T23:17:49.559Z",
+      "lastSuccessUtc": "2026-12-19T00:17:45.420Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-18T23:17:49.559Z",
+      "lastSuccessUtc": "2026-12-19T00:17:45.420Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-18T23:17:49.559Z",
+      "lastSuccessUtc": "2026-12-19T00:17:45.420Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-18T23:17:49.559Z",
+      "lastSuccessUtc": "2026-12-19T00:17:45.420Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-18T23:17:49.559Z",
+      "lastSuccessUtc": "2026-12-19T00:17:45.420Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-18T23:17:49.559Z",
+      "lastSuccessUtc": "2026-12-19T00:17:45.420Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-18T23:17:49.559Z",
+      "lastSuccessUtc": "2026-12-19T00:17:45.420Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-18T23:17:49.559Z",
+      "lastSuccessUtc": "2026-12-19T00:17:45.420Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-18T23:17:49.559Z",
+      "lastSuccessUtc": "2026-12-19T00:17:45.420Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-18T23:17:49.559Z",
+      "lastSuccessUtc": "2026-12-19T00:17:45.420Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-18T23:17:49.559Z",
+      "lastSuccessUtc": "2026-12-19T00:17:45.420Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-18T23:17:49.559Z",
+      "lastSuccessUtc": "2026-12-19T00:17:45.420Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-18T23:17:49.559Z",
+      "lastSuccessUtc": "2026-12-19T00:17:45.420Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "rjvbgT0TY0Q",
+      "title": "Goleada Biancoceleste allo Stirpe | FROSINONE-LAZIO | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
+      "publishedUtc": "2026-12-18T23:29:07Z",
+      "channel": "Serie A"
+    },
     {
       "id": "ByA-vpWEbos",
       "title": "Geração NFL | Buffalo sobrevive, Cincinnati ameaça e Houston desespera",
@@ -146,12 +152,6 @@
       "title": "REFCAM Atlético de Madrid vs Valencia CF",
       "publishedUtc": "2026-12-18T21:00:10Z",
       "channel": "LaLiga"
-    },
-    {
-      "id": "rjvbgT0TY0Q",
-      "title": "Goleada Biancoceleste allo Stirpe | FROSINONE-LAZIO | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
-      "publishedUtc": "2026-12-18T20:19:57Z",
-      "channel": "Serie A"
     },
     {
       "id": "ZFhFniGKsMY",
@@ -6218,12 +6218,6 @@
       "title": "1-Min Highlights | Cabo Verde Stun Uruguay | 2026 FIFA World Cup",
       "publishedUtc": "2026-12-05T00:30:08Z",
       "channel": "FIFA"
-    },
-    {
-      "id": "ZdYZkRAYGZs",
-      "title": "I Liga (#13) | Sporting 3-2 Marítimo: Flash Interview Paulo Fonseca",
-      "publishedUtc": "2026-12-04T23:18:02Z",
-      "channel": "Sport TV"
     }
   ]
 }
