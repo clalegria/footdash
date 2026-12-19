@@ -4783,6 +4783,42 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401875511": {
+      "kickoffUtc": "2026-12-19T15:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-343207",
+          "scorerName": "Irakli Yegoian",
+          "assistId": "espn-388327",
+          "assistName": "Aymen Sliti",
+          "teamId": "excelsior",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-408528",
+          "scorerName": "Bendegúz Kovács",
+          "teamId": "az-alkmaar",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-261596",
+          "scorerName": "Mees De Wit",
+          "assistId": "espn-248677",
+          "assistName": "Calvin Stengs",
+          "teamId": "az-alkmaar",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-332465",
+          "scorerName": "Mexx Meerdink",
+          "assistId": "espn-338959",
+          "assistName": "Weslley Patati",
+          "teamId": "az-alkmaar",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

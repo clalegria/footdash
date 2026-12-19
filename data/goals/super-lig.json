@@ -3335,6 +3335,24 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401888216": {
+      "kickoffUtc": "2026-12-19T16:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-212973",
+          "scorerName": "Lucas Torreira",
+          "teamId": "galatasaray",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-362717",
+          "scorerName": "Iván Cédric",
+          "teamId": "alanyaspor",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
