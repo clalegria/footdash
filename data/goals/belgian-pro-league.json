@@ -3164,6 +3164,48 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401878913": {
+      "kickoffUtc": "2026-12-19T17:15:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-185286",
+          "scorerName": "Abdoul Ouattara",
+          "teamId": "cercle-brugge-ksv",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291677",
+          "scorerName": "Marley Aké",
+          "teamId": "zulte-waregem",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-362144",
+          "scorerName": "Babatunde Akinsola",
+          "teamId": "cercle-brugge-ksv",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-386239",
+          "scorerName": "Tobias Hedl",
+          "teamId": "zulte-waregem",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-386239",
+          "scorerName": "Tobias Hedl",
+          "teamId": "zulte-waregem",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-384108",
+          "scorerName": "Emmanuel Kakou",
+          "teamId": "cercle-brugge-ksv",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

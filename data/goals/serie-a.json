@@ -4455,6 +4455,26 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401875044": {
+      "kickoffUtc": "2026-12-19T17:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-225607",
+          "scorerName": "Christian Pulisic",
+          "assistId": "espn-236210",
+          "assistName": "Fikayo Tomori",
+          "teamId": "ac-milan",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-337970",
+          "scorerName": "Nico Paz",
+          "teamId": "como",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
