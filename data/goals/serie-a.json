@@ -4577,6 +4577,28 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401875045": {
+      "kickoffUtc": "2026-12-20T17:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-306579",
+          "scorerName": "Oier Zarraga",
+          "assistId": "espn-270817",
+          "assistName": "Jurgen Ekkelenkamp",
+          "teamId": "udinese",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-377170",
+          "scorerName": "Idrissa Gueye",
+          "assistId": "espn-193919",
+          "assistName": "Hassane Kamara",
+          "teamId": "udinese",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

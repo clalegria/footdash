@@ -3934,6 +3934,54 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401884694": {
+      "kickoffUtc": "2026-12-20T16:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-338854",
+          "scorerName": "Adam Daghim",
+          "teamId": "tsg-hoffenheim",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-292169",
+          "scorerName": "Adam Hlozek",
+          "teamId": "tsg-hoffenheim",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-338854",
+          "scorerName": "Adam Daghim",
+          "assistId": "espn-331057",
+          "assistName": "Fisnik Asllani",
+          "teamId": "tsg-hoffenheim",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-191209",
+          "scorerName": "Vladimír Coufal",
+          "teamId": "tsg-hoffenheim",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-330455",
+          "scorerName": "Leopold Querfeld",
+          "assistId": "espn-366823",
+          "assistName": "Livan Burcu",
+          "teamId": "1-fc-union-berlin",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-418789",
+          "scorerName": "Valentin Lässig",
+          "assistId": "espn-139520",
+          "assistName": "Andrej Kramaric",
+          "teamId": "tsg-hoffenheim",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

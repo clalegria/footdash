@@ -4216,6 +4216,50 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401879204": {
+      "kickoffUtc": "2026-12-20T16:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-303793",
+          "scorerName": "Christos Tzolis",
+          "assistId": "espn-236322",
+          "assistName": "Gabriel Magalhães",
+          "teamId": "arsenal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-292062",
+          "scorerName": "Piero Hincapié",
+          "assistId": "espn-241077",
+          "assistName": "Ben White",
+          "teamId": "arsenal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-124091",
+          "scorerName": "Bruno Fernandes",
+          "teamId": "manchester-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231182",
+          "scorerName": "Kai Havertz",
+          "assistId": "espn-241077",
+          "assistName": "Ben White",
+          "teamId": "arsenal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-124091",
+          "scorerName": "Bruno Fernandes",
+          "assistId": "espn-230945",
+          "assistName": "Marcus Rashford",
+          "teamId": "manchester-united",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
