@@ -3293,6 +3293,26 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401885361": {
+      "kickoffUtc": "2026-12-20T15:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-366820",
+          "scorerName": "Leonardo Vonic",
+          "assistId": "espn-393761",
+          "assistName": "Álvaro Martínez",
+          "teamId": "moreirense",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-347042",
+          "scorerName": "Allen Obando",
+          "teamId": "c-d-nacional",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

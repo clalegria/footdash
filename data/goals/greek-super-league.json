@@ -2298,6 +2298,36 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401896801": {
+      "kickoffUtc": "2026-12-20T15:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-212250",
+          "scorerName": "Cyriel Dessers",
+          "teamId": "panathinaikos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-365703",
+          "scorerName": "Andrews Tetteh",
+          "teamId": "panathinaikos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-324043",
+          "scorerName": "Vicente Taborda",
+          "teamId": "panathinaikos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-283932",
+          "scorerName": "Pedro Marques",
+          "teamId": "iraklis",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
