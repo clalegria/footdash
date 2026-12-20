@@ -3333,6 +3333,26 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401885359": {
+      "kickoffUtc": "2026-12-20T20:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-351586",
+          "scorerName": "Gustavo da Silva",
+          "assistId": "espn-238907",
+          "assistName": "Arnel Jakupovic",
+          "teamId": "vitoria-de-guimaraes",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-374766",
+          "scorerName": "Fernando",
+          "teamId": "santa-clara",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
