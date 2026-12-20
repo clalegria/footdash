@@ -4716,6 +4716,46 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401882759": {
+      "kickoffUtc": "2026-12-20T13:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-373542",
+          "scorerName": "Adrián Niño",
+          "assistId": "espn-180444",
+          "assistName": "Joaquín Muñoz",
+          "teamId": "malaga",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-240624",
+          "scorerName": "Alfonso Herrero",
+          "teamId": "rayo-vallecano",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-277292",
+          "scorerName": "Adrià Pedrosa",
+          "teamId": "rayo-vallecano",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-260740",
+          "scorerName": "Jorge de Frutos",
+          "assistId": "espn-264197",
+          "assistName": "Isi Palazón",
+          "teamId": "rayo-vallecano",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-373542",
+          "scorerName": "Adrián Niño",
+          "teamId": "malaga",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

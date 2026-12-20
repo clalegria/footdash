@@ -2,91 +2,97 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-20T14:28:46.809Z",
+      "lastSuccessUtc": "2026-12-20T15:18:04.250Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-20T14:28:46.809Z",
+      "lastSuccessUtc": "2026-12-20T15:18:04.250Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-20T14:28:46.809Z",
+      "lastSuccessUtc": "2026-12-20T15:18:04.250Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-20T14:28:46.809Z",
+      "lastSuccessUtc": "2026-12-20T15:18:04.250Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-20T14:28:46.809Z",
+      "lastSuccessUtc": "2026-12-20T15:18:04.250Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-20T14:28:46.809Z",
+      "lastSuccessUtc": "2026-12-20T15:18:04.250Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-20T14:28:46.809Z",
+      "lastSuccessUtc": "2026-12-20T15:18:04.250Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-20T14:28:46.809Z",
+      "lastSuccessUtc": "2026-12-20T15:18:04.250Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-20T14:28:46.809Z",
+      "lastSuccessUtc": "2026-12-20T15:18:04.250Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-20T14:28:46.809Z",
+      "lastSuccessUtc": "2026-12-20T15:18:04.250Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-20T14:28:46.809Z",
+      "lastSuccessUtc": "2026-12-20T15:18:04.250Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-20T14:28:46.809Z",
+      "lastSuccessUtc": "2026-12-20T15:18:04.250Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-20T14:28:46.809Z",
+      "lastSuccessUtc": "2026-12-20T15:18:04.250Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-20T14:28:46.809Z",
+      "lastSuccessUtc": "2026-12-20T15:18:04.250Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-20T14:28:46.809Z",
+      "lastSuccessUtc": "2026-12-20T15:18:04.250Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-20T14:28:46.809Z",
+      "lastSuccessUtc": "2026-12-20T15:18:04.250Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-20T14:28:46.809Z",
+      "lastSuccessUtc": "2026-12-20T15:18:04.250Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "L1D_s0Cr0Pw",
+      "title": "RAYO VALLECANO 3 - 2 MÁLAGA CF | RESUMEN LALIGA EA SPORTS",
+      "publishedUtc": "2026-12-20T15:13:09Z",
+      "channel": "LaLiga"
+    },
     {
       "id": "ByMO4JfC9Gg",
       "title": "İstanbulspor - Sivasspor | 19. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
@@ -5870,18 +5876,6 @@
       "title": "Resumo | Osasuna 2-0 Elche | LALIGA 26/27",
       "publishedUtc": "2026-12-06T15:23:27Z",
       "channel": "DAZN Portugal"
-    },
-    {
-      "id": "tcI4UI7dmR8",
-      "title": "CA OSASUNA 2 - 0 ELCHE CF | RESUMEN LALIGA EA SPORTS",
-      "publishedUtc": "2026-12-06T15:04:35Z",
-      "channel": "LaLiga"
-    },
-    {
-      "id": "zTLB98vdA44",
-      "title": "Fabio Miretti'den Hat-Trick! | Beşiktaş - Samsunspor | Trendyol Süper Lig",
-      "publishedUtc": "2026-12-06T15:00:59Z",
-      "channel": "beIN SPORTS Türkiye"
     }
   ]
 }

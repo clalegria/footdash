@@ -3284,6 +3284,24 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401878910": {
+      "kickoffUtc": "2026-12-20T12:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-319271",
+          "scorerName": "Marten Winkler",
+          "teamId": "anderlecht",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-307477",
+          "scorerName": "Thelo Aasgaard",
+          "teamId": "anderlecht",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

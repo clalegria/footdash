@@ -3377,6 +3377,24 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401888214": {
+      "kickoffUtc": "2026-12-20T13:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-307519",
+          "scorerName": "Afonso Sousa",
+          "teamId": "samsunspor",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-200981",
+          "scorerName": "Myenty Abena",
+          "teamId": "gaziantep-fk",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
