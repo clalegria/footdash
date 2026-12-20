@@ -3302,6 +3302,48 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401878909": {
+      "kickoffUtc": "2026-12-20T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-322244",
+          "scorerName": "Samed Bazdar",
+          "teamId": "sint-truidense",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-330042",
+          "scorerName": "Ilias Sebaoui",
+          "teamId": "sint-truidense",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-386389",
+          "scorerName": "Axel Drouhin",
+          "teamId": "sint-truidense",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-291750",
+          "scorerName": "Nathanaël Mbuku",
+          "teamId": "sint-truidense",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-387363",
+          "scorerName": "Lenn De Smet",
+          "teamId": "kv-kortrijk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-257897",
+          "scorerName": "Arbnor Muja",
+          "teamId": "sint-truidense",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

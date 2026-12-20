@@ -3904,6 +3904,36 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401884697": {
+      "kickoffUtc": "2026-12-20T14:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-303031",
+          "scorerName": "Yuito Suzuki",
+          "assistId": "espn-171701",
+          "assistName": "Lukas Kübler",
+          "teamId": "sc-freiburg",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-216225",
+          "scorerName": "Maximilian Mittelstädt",
+          "assistId": "espn-268951",
+          "assistName": "Chris Führich",
+          "teamId": "vfb-stuttgart",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-346208",
+          "scorerName": "Keisuke Goto",
+          "assistId": "espn-337079",
+          "assistName": "Yannick Engelhardt",
+          "teamId": "sc-freiburg",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

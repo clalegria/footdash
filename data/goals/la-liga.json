@@ -4756,6 +4756,28 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401882764": {
+      "kickoffUtc": "2026-12-20T15:15:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-206474",
+          "scorerName": "Marcos Llorente",
+          "assistId": "espn-96970",
+          "assistName": "Cristian Romero",
+          "teamId": "atletico-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-257786",
+          "scorerName": "Dávid Hancko",
+          "assistId": "espn-273499",
+          "assistName": "Jonathan David",
+          "teamId": "atletico-madrid",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

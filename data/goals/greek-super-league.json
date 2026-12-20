@@ -2268,6 +2268,36 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401896704": {
+      "kickoffUtc": "2026-12-20T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-376110",
+          "scorerName": "Armando González",
+          "teamId": "olympiacos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-376110",
+          "scorerName": "Armando González",
+          "teamId": "olympiacos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-160020",
+          "scorerName": "Kostas Fortounis",
+          "teamId": "olympiacos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-276831",
+          "scorerName": "Marius Mouandilmadji",
+          "teamId": "olympiacos",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

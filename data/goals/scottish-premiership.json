@@ -2703,6 +2703,42 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401878304": {
+      "kickoffUtc": "2026-12-20T14:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-279791",
+          "scorerName": "Malachi Walcott",
+          "teamId": "rangers",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-260027",
+          "scorerName": "Nicolas Raskin",
+          "teamId": "rangers",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-388617",
+          "scorerName": "Kim Min-Su",
+          "teamId": "rangers",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-392280",
+          "scorerName": "Ryan Naderi",
+          "teamId": "rangers",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-279791",
+          "scorerName": "Malachi Walcott",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
