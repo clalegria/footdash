@@ -4778,6 +4778,40 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401882761": {
+      "kickoffUtc": "2026-12-20T17:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-218122",
+          "scorerName": "Enes Ünal",
+          "teamId": "getafe",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401882766": {
+      "kickoffUtc": "2026-12-20T17:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-181757",
+          "scorerName": "Toni Martínez",
+          "assistId": "espn-345991",
+          "assistName": "Abde Rebbach",
+          "teamId": "alaves",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-207236",
+          "scorerName": "Lucas Boyé",
+          "assistId": "espn-374621",
+          "assistName": "Ángel Pérez",
+          "teamId": "alaves",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

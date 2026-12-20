@@ -3344,6 +3344,72 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401878908": {
+      "kickoffUtc": "2026-12-20T17:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-385284",
+          "scorerName": "Kamiel Van De Perre",
+          "teamId": "union-st-gilloise",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-389282",
+          "scorerName": "Massiré Sylla",
+          "teamId": "club-brugge",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-281316",
+          "scorerName": "Kevin Rodríguez",
+          "teamId": "union-st-gilloise",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-335201",
+          "scorerName": "Nicolo Tresoldi",
+          "teamId": "club-brugge",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878907": {
+      "kickoffUtc": "2026-12-20T18:15:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-320563",
+          "scorerName": "Issai Sakamoto",
+          "teamId": "kvc-westerlo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-325949",
+          "scorerName": "Norman Bassette",
+          "teamId": "kvc-westerlo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-411026",
+          "scorerName": "Shunsuke Saito",
+          "teamId": "kvc-westerlo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3098895",
+          "scorerName": "Josué Yamir Vergara Ortega",
+          "teamId": "kaa-gent",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3098895",
+          "scorerName": "Josué Yamir Vergara Ortega",
+          "teamId": "kaa-gent",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

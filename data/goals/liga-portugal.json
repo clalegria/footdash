@@ -3313,6 +3313,26 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401885365": {
+      "kickoffUtc": "2026-12-20T18:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-331788",
+          "scorerName": "Simo",
+          "assistId": "espn-305116",
+          "assistName": "Vladan Danilovic",
+          "teamId": "cs-maritimo",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-332252",
+          "scorerName": "Leandro Antonetti",
+          "teamId": "estrela",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
