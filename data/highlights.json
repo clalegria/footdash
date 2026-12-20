@@ -2,91 +2,103 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-20T10:17:59.257Z",
+      "lastSuccessUtc": "2026-12-20T11:07:59.577Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-20T10:17:59.257Z",
+      "lastSuccessUtc": "2026-12-20T11:07:59.577Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-20T10:17:59.257Z",
+      "lastSuccessUtc": "2026-12-20T11:07:59.577Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-20T10:17:59.257Z",
+      "lastSuccessUtc": "2026-12-20T11:07:59.577Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-20T10:17:59.257Z",
+      "lastSuccessUtc": "2026-12-20T11:07:59.577Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-20T10:17:59.257Z",
+      "lastSuccessUtc": "2026-12-20T11:07:59.577Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-20T10:17:59.257Z",
+      "lastSuccessUtc": "2026-12-20T11:07:59.577Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-20T10:17:59.257Z",
+      "lastSuccessUtc": "2026-12-20T11:07:59.577Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-20T10:17:59.257Z",
+      "lastSuccessUtc": "2026-12-20T11:07:59.577Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-20T10:17:59.257Z",
+      "lastSuccessUtc": "2026-12-20T11:07:59.577Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-20T10:17:59.257Z",
+      "lastSuccessUtc": "2026-12-20T11:07:59.577Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-20T10:17:59.257Z",
+      "lastSuccessUtc": "2026-12-20T11:07:59.577Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-20T10:17:59.257Z",
+      "lastSuccessUtc": "2026-12-20T11:07:59.577Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-20T10:17:59.257Z",
+      "lastSuccessUtc": "2026-12-20T11:07:59.577Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-20T10:17:59.257Z",
+      "lastSuccessUtc": "2026-12-20T11:07:59.577Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-20T10:17:59.257Z",
+      "lastSuccessUtc": "2026-12-20T11:07:59.577Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-20T10:17:59.257Z",
+      "lastSuccessUtc": "2026-12-20T11:07:59.577Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "JcJjRYMujPk",
+      "title": "ON A SUIVI PHILIPPE MEXÈS POUR SON RETOUR À AUXERRE !",
+      "publishedUtc": "2026-12-20T11:00:19Z",
+      "channel": "Ligue 1"
+    },
+    {
+      "id": "Xb-8L94w-_A",
+      "title": "QUEM É O PRO? com André Franco e Joãozinho | sport tv",
+      "publishedUtc": "2026-12-20T11:00:17Z",
+      "channel": "Sport TV"
+    },
     {
       "id": "3KJrN1qdGzY",
       "title": "I Bianconeri Dominano All’Olimpico | ROMA-JUVENTUS | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
@@ -5852,18 +5864,6 @@
       "title": "Inter's WILD Comeback | The Last 7 Minutes IN FULL | Serie A 2026/27",
       "publishedUtc": "2026-12-06T12:00:34Z",
       "channel": "Serie A"
-    },
-    {
-      "id": "cifuzUdJmFE",
-      "title": "QUEM É O PRO? com Joelson e Tidjany | sport tv",
-      "publishedUtc": "2026-12-06T11:00:38Z",
-      "channel": "Sport TV"
-    },
-    {
-      "id": "a29li7JL50Q",
-      "title": "Spain Seal Top Spot in Group H v Uruguay | 2026 World Cup",
-      "publishedUtc": "2026-12-06T11:00:36Z",
-      "channel": "FIFA"
     }
   ]
 }
