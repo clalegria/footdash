@@ -3353,6 +3353,30 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401888362": {
+      "kickoffUtc": "2026-12-20T10:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-228556",
+          "scorerName": "Sekou Koita",
+          "teamId": "genclerbirligi",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-298350",
+          "scorerName": "Alexandros Kyziridis",
+          "teamId": "corum-fk",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-183152",
+          "scorerName": "Salih Ucan",
+          "teamId": "genclerbirligi",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

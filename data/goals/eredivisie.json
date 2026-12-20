@@ -4852,6 +4852,32 @@
       "kickoffUtc": "2026-12-19T20:00:00Z",
       "detail": "full",
       "goals": []
+    },
+    "espn-401875506": {
+      "kickoffUtc": "2026-12-20T11:15:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-122575",
+          "scorerName": "Dusan Tadic",
+          "assistId": "espn-340685",
+          "assistName": "Noé Lebreton",
+          "teamId": "nec-nijmegen",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-227441",
+          "scorerName": "Jamiro Monteiro",
+          "teamId": "nec-nijmegen",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-122954",
+          "scorerName": "Bryan Linssen",
+          "teamId": "nec-nijmegen",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
