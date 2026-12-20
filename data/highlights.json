@@ -2,91 +2,145 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-20T20:18:04.182Z",
+      "lastSuccessUtc": "2026-12-20T21:18:04.750Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-20T20:18:04.182Z",
+      "lastSuccessUtc": "2026-12-20T21:18:04.750Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-20T20:18:04.182Z",
+      "lastSuccessUtc": "2026-12-20T21:18:04.750Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-20T20:18:04.182Z",
+      "lastSuccessUtc": "2026-12-20T21:18:04.750Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-20T20:18:04.182Z",
+      "lastSuccessUtc": "2026-12-20T21:18:04.750Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-20T20:18:04.182Z",
+      "lastSuccessUtc": "2026-12-20T21:18:04.750Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-20T20:18:04.182Z",
+      "lastSuccessUtc": "2026-12-20T21:18:04.750Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-20T20:18:04.182Z",
+      "lastSuccessUtc": "2026-12-20T21:18:04.750Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-20T20:18:04.182Z",
+      "lastSuccessUtc": "2026-12-20T21:18:04.750Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-20T20:18:04.182Z",
+      "lastSuccessUtc": "2026-12-20T21:18:04.750Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-20T20:18:04.182Z",
+      "lastSuccessUtc": "2026-12-20T21:18:04.750Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-20T20:18:04.182Z",
+      "lastSuccessUtc": "2026-12-20T21:18:04.750Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-20T20:18:04.182Z",
+      "lastSuccessUtc": "2026-12-20T21:18:04.750Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-20T20:18:04.182Z",
+      "lastSuccessUtc": "2026-12-20T21:18:04.750Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-20T20:18:04.182Z",
+      "lastSuccessUtc": "2026-12-20T21:18:04.750Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-20T20:18:04.182Z",
+      "lastSuccessUtc": "2026-12-20T21:18:04.750Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-20T20:18:04.182Z",
+      "lastSuccessUtc": "2026-12-20T21:18:04.750Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "hU8TST_FB6g",
+      "title": "Resumo: Estrela Amadora 1-1 Marítimo - Liga Portugal Betclic | sport tv",
+      "publishedUtc": "2026-12-20T20:50:20Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "bZ4EsnZnruk",
+      "title": "Resumo: Torreense 1-1 Feirense - Liga Portugal Meu Super | sport tv",
+      "publishedUtc": "2026-12-20T20:44:30Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "8KUiQCximRs",
+      "title": "AYHAN HEADS DRAMATIC LATE WINNER! | SCHALKE 04 - M'GLADBACH | Highlights | MD 14 – Bundesliga",
+      "publishedUtc": "2026-12-20T20:32:36Z",
+      "channel": "Bundesliga"
+    },
+    {
+      "id": "eiX6J4onaOU",
+      "title": "Golo de Mbappé | Deportivo 0-1 Real Madrid | LALIGA 26/27",
+      "publishedUtc": "2026-12-20T20:30:14Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "hOWZsbzgysA",
+      "title": "Resumo | Getafe 1-0 Levante | LALIGA 26/27",
+      "publishedUtc": "2026-12-20T20:28:35Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "I8kRW9b_eMA",
+      "title": "ÖZET | Esenler Erokspor - Beşiktaş Fuzul | Türkiye Sigorta Basketbol Süper Ligi",
+      "publishedUtc": "2026-12-20T20:28:28Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "Uw3pFoQxKcQ",
+      "title": "Resumo | Alavés 2-0 Elche | LALIGA 26/27",
+      "publishedUtc": "2026-12-20T20:24:40Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "4Mc6F8i5GD0",
+      "title": "Resumo: Estrela Amadora 1-1 Marítimo (Liga 26/27 #15)",
+      "publishedUtc": "2026-12-20T20:22:15Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "QsJkS8KfqCc",
+      "title": "Riviera - Monaco | MAÇ ÖZETİ | Fransa Kupası Son 64 Turu - 2026/2027",
+      "publishedUtc": "2026-12-20T20:20:56Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
     {
       "id": "PwmVecpQEpg",
       "title": "Il Toro Torna A Vincere! | TORINO-CAGLIARI | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
@@ -5888,18 +5942,6 @@
       "title": "EVERY Goal from Matchweek 14 | 2026/27 Premier League Highlights",
       "publishedUtc": "2026-12-06T22:00:49Z",
       "channel": "Premier League"
-    },
-    {
-      "id": "Cl7lh3BFu0M",
-      "title": "Resumo: Torreense 3-2 Sporting CP B - Liga Portugal Meu Super | sport tv",
-      "publishedUtc": "2026-12-06T20:36:24Z",
-      "channel": "Sport TV"
-    },
-    {
-      "id": "fUGu3esdKvc",
-      "title": "Resumo: Estoril 0-0 Vitória SC (Liga 26/27 #13)",
-      "publishedUtc": "2026-12-06T20:23:59Z",
-      "channel": "VSPORTS - Liga Portugal"
     }
   ]
 }

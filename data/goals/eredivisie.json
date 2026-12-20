@@ -4955,6 +4955,20 @@
       "kickoffUtc": "2026-12-20T15:45:00Z",
       "detail": "full",
       "goals": []
+    },
+    "espn-401875505": {
+      "kickoffUtc": "2026-12-20T19:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-289120",
+          "scorerName": "Ricardo Pepi",
+          "assistId": "espn-245918",
+          "assistName": "Armando Obispo",
+          "teamId": "psv-eindhoven",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

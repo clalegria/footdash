@@ -3982,6 +3982,34 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401884693": {
+      "kickoffUtc": "2026-12-20T18:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-237224",
+          "scorerName": "Hwang Hee-Chan",
+          "teamId": "schalke-04",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-185906",
+          "scorerName": "Tim Kleindienst",
+          "assistId": "espn-258876",
+          "assistName": "Robin Hack",
+          "teamId": "borussia-monchengladbach",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-403400",
+          "scorerName": "Mert Can Ayhan",
+          "assistId": "espn-290166",
+          "assistName": "Adil Aouchiche",
+          "teamId": "schalke-04",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
