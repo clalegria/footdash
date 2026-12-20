@@ -4501,6 +4501,42 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401874836": {
+      "kickoffUtc": "2026-12-20T11:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-312757",
+          "scorerName": "Mateo Pellegrino",
+          "assistId": "espn-367861",
+          "assistName": "Álex Jiménez",
+          "teamId": "fiorentina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-91873",
+          "scorerName": "Matteo Darmian",
+          "assistId": "espn-285438",
+          "assistName": "Roberto Piccoli",
+          "teamId": "bologna",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-285438",
+          "scorerName": "Roberto Piccoli",
+          "teamId": "bologna",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-238407",
+          "scorerName": "Jens Odgaard",
+          "assistId": "espn-355997",
+          "assistName": "Samuel Mbangula",
+          "teamId": "bologna",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

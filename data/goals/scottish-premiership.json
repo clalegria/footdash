@@ -2679,6 +2679,30 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401878308": {
+      "kickoffUtc": "2026-12-20T12:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-367591",
+          "scorerName": "Camilo Durán",
+          "teamId": "celtic",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-384374",
+          "scorerName": "Joel Van Den Berg",
+          "teamId": "celtic",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259208",
+          "scorerName": "Luke McCowan",
+          "teamId": "celtic",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
