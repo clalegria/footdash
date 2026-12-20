@@ -4599,6 +4599,42 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401874777": {
+      "kickoffUtc": "2026-12-20T19:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-309273",
+          "scorerName": "Rasmus Højlund",
+          "assistId": "espn-188306",
+          "assistName": "Matteo Politano",
+          "teamId": "napoli",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-194711",
+          "scorerName": "Franck Kessié",
+          "teamId": "atalanta",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-255850",
+          "scorerName": "Scott McTominay",
+          "assistId": "espn-155904",
+          "assistName": "Giovanni Di Lorenzo",
+          "teamId": "napoli",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-258158",
+          "scorerName": "Nikola Krstovic",
+          "assistId": "espn-288488",
+          "assistName": "Nicola Zalewski",
+          "teamId": "atalanta",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

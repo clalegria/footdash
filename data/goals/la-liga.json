@@ -4812,6 +4812,34 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401882763": {
+      "kickoffUtc": "2026-12-20T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-231388",
+          "scorerName": "Kylian Mbappé",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231388",
+          "scorerName": "Kylian Mbappé",
+          "assistId": "espn-310452",
+          "assistName": "Arda Güler",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291281",
+          "scorerName": "Jude Bellingham",
+          "assistId": "espn-231388",
+          "assistName": "Kylian Mbappé",
+          "teamId": "real-madrid",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
