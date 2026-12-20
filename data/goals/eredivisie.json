@@ -4878,6 +4878,78 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401875504": {
+      "kickoffUtc": "2026-12-20T13:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-381613",
+          "scorerName": "Sami Bouhoudane",
+          "assistId": "espn-337056",
+          "assistName": "Rafik El Arguioui",
+          "teamId": "sc-cambuur",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-319297",
+          "scorerName": "Tika De Jonge",
+          "assistId": "espn-351290",
+          "assistName": "Thom Van Bergen",
+          "teamId": "fc-groningen",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-351290",
+          "scorerName": "Thom Van Bergen",
+          "assistId": "espn-319297",
+          "assistName": "Tika De Jonge",
+          "teamId": "fc-groningen",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401875509": {
+      "kickoffUtc": "2026-12-20T13:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-365021",
+          "scorerName": "Gjivai Zechiël",
+          "teamId": "feyenoord-rotterdam",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-345579",
+          "scorerName": "Daouda Weidmann",
+          "assistId": "espn-379956",
+          "assistName": "Sondre Ørjasaeter",
+          "teamId": "fc-twente",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-345579",
+          "scorerName": "Daouda Weidmann",
+          "assistId": "espn-379956",
+          "assistName": "Sondre Ørjasaeter",
+          "teamId": "fc-twente",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-324583",
+          "scorerName": "Younes Taha",
+          "teamId": "fc-twente",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-311168",
+          "scorerName": "Kristian Hlynsson",
+          "assistId": "espn-324583",
+          "assistName": "Younes Taha",
+          "teamId": "fc-twente",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

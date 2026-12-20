@@ -4537,6 +4537,46 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401874785": {
+      "kickoffUtc": "2026-12-20T14:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-210392",
+          "scorerName": "Rolando Mandragora",
+          "teamId": "torino",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401875118": {
+      "kickoffUtc": "2026-12-20T14:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-288472",
+          "scorerName": "Akor Adams",
+          "assistId": "espn-263705",
+          "assistName": "Gianluca Busio",
+          "teamId": "venezia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-362776",
+          "scorerName": "Ebenezer Akinsanmiro",
+          "assistId": "espn-224455",
+          "assistName": "Matteo Pessina",
+          "teamId": "monza",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-384482",
+          "scorerName": "Gustavo Varela",
+          "teamId": "monza",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

@@ -4112,6 +4112,110 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401878738": {
+      "kickoffUtc": "2026-12-20T14:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-315668",
+          "scorerName": "Darío Osorio",
+          "assistId": "espn-297370",
+          "assistName": "Yéremy Pino",
+          "teamId": "crystal-palace",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-315668",
+          "scorerName": "Darío Osorio",
+          "assistId": "espn-197399",
+          "assistName": "Jefferson Lerma",
+          "teamId": "crystal-palace",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-214188",
+          "scorerName": "Nordi Mukiele",
+          "assistId": "espn-290207",
+          "assistName": "Trai Hume",
+          "teamId": "sunderland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-250543",
+          "scorerName": "Kevin Danso",
+          "assistId": "espn-290207",
+          "assistName": "Trai Hume",
+          "teamId": "sunderland",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878739": {
+      "kickoffUtc": "2026-12-20T14:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-192278",
+          "scorerName": "Diego Gómez",
+          "teamId": "brighton-hove-albion",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-192278",
+          "scorerName": "Diego Gómez",
+          "assistId": "espn-387489",
+          "assistName": "Chema Andrés",
+          "teamId": "brighton-hove-albion",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-132659",
+          "scorerName": "Pascal Gross",
+          "assistId": "espn-301327",
+          "assistName": "Maxim De Cuyper",
+          "teamId": "brighton-hove-albion",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-348787",
+          "scorerName": "Yankuba Minteh",
+          "assistId": "espn-301327",
+          "assistName": "Maxim De Cuyper",
+          "teamId": "brighton-hove-albion",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879198": {
+      "kickoffUtc": "2026-12-20T14:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-275842",
+          "scorerName": "Dan Ndoye",
+          "assistId": "espn-238990",
+          "assistName": "Nikola Milenkovic",
+          "teamId": "nottingham-forest",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-307114",
+          "scorerName": "Liam Delap",
+          "assistId": "espn-213718",
+          "assistName": "Ibrahim Sangaré",
+          "teamId": "nottingham-forest",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-378458",
+          "scorerName": "Harrison Armstrong",
+          "assistId": "espn-276220",
+          "assistName": "James Garner",
+          "teamId": "everton",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
