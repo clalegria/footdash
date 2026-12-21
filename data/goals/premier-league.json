@@ -4260,6 +4260,28 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401879202": {
+      "kickoffUtc": "2026-12-21T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-382839",
+          "scorerName": "Alysson",
+          "assistId": "espn-386992",
+          "assistName": "Johan Manzambi",
+          "teamId": "aston-villa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-382839",
+          "scorerName": "Alysson",
+          "assistId": "espn-386992",
+          "assistName": "Johan Manzambi",
+          "teamId": "aston-villa",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

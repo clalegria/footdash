@@ -4840,6 +4840,34 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401882765": {
+      "kickoffUtc": "2026-12-21T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-322908",
+          "scorerName": "Nelson Deossa",
+          "assistId": "espn-268601",
+          "assistName": "Aitor Ruibal",
+          "teamId": "real-betis",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-276996",
+          "scorerName": "Robert Navarro",
+          "assistId": "espn-291616",
+          "assistName": "Oihan Sancet",
+          "teamId": "athletic-club",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-312146",
+          "scorerName": "Nico Williams",
+          "teamId": "athletic-club",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
