@@ -2,91 +2,103 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-21T15:18:06.779Z",
+      "lastSuccessUtc": "2026-12-21T16:17:47.103Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-21T15:18:06.779Z",
+      "lastSuccessUtc": "2026-12-21T16:17:47.103Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-21T15:18:06.779Z",
+      "lastSuccessUtc": "2026-12-21T16:17:47.103Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-21T15:18:06.779Z",
+      "lastSuccessUtc": "2026-12-21T16:17:47.103Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-21T15:18:06.779Z",
+      "lastSuccessUtc": "2026-12-21T16:17:47.103Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-21T15:18:06.779Z",
+      "lastSuccessUtc": "2026-12-21T16:17:47.103Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-21T15:18:06.779Z",
+      "lastSuccessUtc": "2026-12-21T16:17:47.103Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-21T15:18:06.779Z",
+      "lastSuccessUtc": "2026-12-21T16:17:47.103Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-21T15:18:06.779Z",
+      "lastSuccessUtc": "2026-12-21T16:17:47.103Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-21T15:18:06.779Z",
+      "lastSuccessUtc": "2026-12-21T16:17:47.103Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-21T15:18:06.779Z",
+      "lastSuccessUtc": "2026-12-21T16:17:47.103Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-21T15:18:06.779Z",
+      "lastSuccessUtc": "2026-12-21T16:17:47.103Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-21T15:18:06.779Z",
+      "lastSuccessUtc": "2026-12-21T16:17:47.103Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-21T15:18:06.779Z",
+      "lastSuccessUtc": "2026-12-21T16:17:47.103Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-21T15:18:06.779Z",
+      "lastSuccessUtc": "2026-12-21T16:17:47.103Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-21T15:18:06.779Z",
+      "lastSuccessUtc": "2026-12-21T16:17:47.103Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-21T15:18:06.779Z",
+      "lastSuccessUtc": "2026-12-21T16:17:47.103Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "v_hyJUOou6k",
+      "title": "Amed SF - Göztepe | 16. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "publishedUtc": "2026-12-21T16:01:11Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "jWPU5BmIiD0",
+      "title": "Kasımpaşa - Fenerbahçe | 16. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "publishedUtc": "2026-12-21T16:01:08Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
     {
       "id": "EWAlLLVD0gc",
       "title": "EVERY GOAL Scored By Donyell Malen So Far This Season | Serie A 2026/27",
@@ -5822,18 +5834,6 @@
       "title": "Ayla Aksu Kahraman Konuğumuz! İpek Öz, Ekvador'da Şampiyon, Svitolina'nın Açıklamaları | beIN Tenis",
       "publishedUtc": "2026-12-07T16:29:38Z",
       "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "VbjoJLc93JA",
-      "title": "ELYE WAHI : CE QU'IL RESSENT VRAIMENT SUR UN TERRAIN DE FOOT",
-      "publishedUtc": "2026-12-07T16:00:20Z",
-      "channel": "Ligue 1"
-    },
-    {
-      "id": "Ve_il6XJfd4",
-      "title": "Japan v France | HIGHLIGHTS | FIFA U-17 World Cup 2026",
-      "publishedUtc": "2026-12-07T15:31:02Z",
-      "channel": "FIFA"
     }
   ]
 }
