@@ -3419,6 +3419,18 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401888220": {
+      "kickoffUtc": "2026-12-21T17:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-295863",
+          "scorerName": "Tobias Gulliksen",
+          "teamId": "kocaelispor",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
