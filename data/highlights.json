@@ -2,91 +2,109 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-21T09:17:51.272Z",
+      "lastSuccessUtc": "2026-12-21T10:17:48.438Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-21T09:17:51.272Z",
+      "lastSuccessUtc": "2026-12-21T10:17:48.438Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-21T09:17:51.272Z",
+      "lastSuccessUtc": "2026-12-21T10:17:48.438Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-21T09:17:51.272Z",
+      "lastSuccessUtc": "2026-12-21T10:17:48.438Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-21T09:17:51.272Z",
+      "lastSuccessUtc": "2026-12-21T10:17:48.438Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-21T09:17:51.272Z",
+      "lastSuccessUtc": "2026-12-21T10:17:48.438Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-21T09:17:51.272Z",
+      "lastSuccessUtc": "2026-12-21T10:17:48.438Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-21T09:17:51.272Z",
+      "lastSuccessUtc": "2026-12-21T10:17:48.438Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-21T09:17:51.272Z",
+      "lastSuccessUtc": "2026-12-21T10:17:48.438Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-21T09:17:51.272Z",
+      "lastSuccessUtc": "2026-12-21T10:17:48.438Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-21T09:17:51.272Z",
+      "lastSuccessUtc": "2026-12-21T10:17:48.438Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-21T09:17:51.272Z",
+      "lastSuccessUtc": "2026-12-21T10:17:48.438Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-21T09:17:51.272Z",
+      "lastSuccessUtc": "2026-12-21T10:17:48.438Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-21T09:17:51.272Z",
+      "lastSuccessUtc": "2026-12-21T10:17:48.438Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-21T09:17:51.272Z",
+      "lastSuccessUtc": "2026-12-21T10:17:48.438Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-21T09:17:51.272Z",
+      "lastSuccessUtc": "2026-12-21T10:17:48.438Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-21T09:17:51.272Z",
+      "lastSuccessUtc": "2026-12-21T10:17:48.438Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "jp7hkWwL1wU",
+      "title": "Highlights RKC Waalwijk - Jong Ajax | Keuken Kampioen Divisie",
+      "publishedUtc": "2026-12-21T10:00:19Z",
+      "channel": "AFC Ajax"
+    },
+    {
+      "id": "7G3VV-tTnaY",
+      "title": "⚡ GOAL SERIE A | Woltemade STRIKES AGAIN! | Goal Collection | Round 16 | Serie A 2026/27",
+      "publishedUtc": "2026-12-21T10:00:05Z",
+      "channel": "Serie A"
+    },
+    {
+      "id": "D_fIZsNEAqs",
+      "title": "Beşiktaş - Çaykur Rizespor | Samsunspor - Gaziantep FK | Maçlarının Tartışmalı Pozisyonlar | Trio",
+      "publishedUtc": "2026-12-21T09:28:32Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
     {
       "id": "PEaTsZeiQ_s",
       "title": "JUVE MEAN BUSINESS 😮‍💨 | ROMA-JUVENTUS CINEMATIC HIGHLIGHTS | Serie A 2026/27",
@@ -5804,12 +5822,6 @@
       "title": "Jashari’s BICYCLE KICK MASTERPIECE! 🚲🤯 | Every Angle | Serie A Enilive 2026/27",
       "publishedUtc": "2026-12-07T10:41:49Z",
       "channel": "Serie A"
-    },
-    {
-      "id": "qCoJrobDrjk",
-      "title": "Portugal Fail To Capitalise As Colombia Clinch Top Spot In Group K | 2026 World Cup Highlights",
-      "publishedUtc": "2026-12-07T09:30:31Z",
-      "channel": "FIFA"
     }
   ]
 }
