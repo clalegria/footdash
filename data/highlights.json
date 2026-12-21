@@ -2,91 +2,103 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-21T22:18:03.646Z",
+      "lastSuccessUtc": "2026-12-21T22:35:47.124Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-21T22:18:03.646Z",
+      "lastSuccessUtc": "2026-12-21T22:35:47.124Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-21T22:18:03.646Z",
+      "lastSuccessUtc": "2026-12-21T22:35:47.124Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-21T22:18:03.646Z",
+      "lastSuccessUtc": "2026-12-21T22:35:47.124Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-21T22:18:03.646Z",
+      "lastSuccessUtc": "2026-12-21T22:35:47.124Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-21T22:18:03.646Z",
+      "lastSuccessUtc": "2026-12-21T22:35:47.124Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-21T22:18:03.646Z",
+      "lastSuccessUtc": "2026-12-21T22:35:47.124Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-21T22:18:03.646Z",
+      "lastSuccessUtc": "2026-12-21T22:35:47.124Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-21T22:18:03.646Z",
+      "lastSuccessUtc": "2026-12-21T22:35:47.124Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-21T22:18:03.646Z",
+      "lastSuccessUtc": "2026-12-21T22:35:47.124Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-21T22:18:03.646Z",
+      "lastSuccessUtc": "2026-12-21T22:35:47.124Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-21T22:18:03.646Z",
+      "lastSuccessUtc": "2026-12-21T22:35:47.124Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-21T22:18:03.646Z",
+      "lastSuccessUtc": "2026-12-21T22:35:47.124Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-21T22:18:03.646Z",
+      "lastSuccessUtc": "2026-12-21T22:35:47.124Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-21T22:18:03.646Z",
+      "lastSuccessUtc": "2026-12-21T22:35:47.124Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-21T22:18:03.646Z",
+      "lastSuccessUtc": "2026-12-21T22:35:47.124Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-21T22:18:03.646Z",
+      "lastSuccessUtc": "2026-12-21T22:35:47.124Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "Sz3FqZiCB7g",
+      "title": "Golo Óscar Aranda: Famalicão (3)-3 FC Porto (Liga 26/27 #15)",
+      "publishedUtc": "2026-12-21T22:33:07Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
+    {
+      "id": "TmizFnNWgYs",
+      "title": "Golo Óscar Aranda: Famalicão (2)-3 FC Porto (Liga 26/27 #15)",
+      "publishedUtc": "2026-12-21T22:31:15Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
     {
       "id": "6XMKOY_clE0",
       "title": "Resumo | Athletic Club 2-1 Real Betis | LALIGA 26/27",
@@ -5828,18 +5840,6 @@
       "title": "Resumo: Alverca 4-2 Moreirense (Liga 26/27 #13)",
       "publishedUtc": "2026-12-07T22:39:43Z",
       "channel": "VSPORTS - Liga Portugal"
-    },
-    {
-      "id": "v40Llh_RziQ",
-      "title": "La Viola End Winless Run | FIORENTINA-CAGLIARI | HIGHLIGHTS | Serie A 2026/27",
-      "publishedUtc": "2026-12-07T22:32:11Z",
-      "channel": "Serie A"
-    },
-    {
-      "id": "qtPtBTELbMw",
-      "title": "Todos os Golos da Jornada 15 | LALIGA 26/27",
-      "publishedUtc": "2026-12-07T22:29:21Z",
-      "channel": "DAZN Portugal"
     }
   ]
 }
