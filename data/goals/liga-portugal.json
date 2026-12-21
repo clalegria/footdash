@@ -3405,6 +3405,64 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401885362": {
+      "kickoffUtc": "2026-12-21T20:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-364815",
+          "scorerName": "Samu Aghehowa",
+          "assistId": "espn-307381",
+          "assistName": "Gabri Veiga",
+          "teamId": "fc-porto",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297368",
+          "scorerName": "Óscar Aranda",
+          "assistId": "espn-368008",
+          "assistName": "Mathias De Amorim",
+          "teamId": "fc-famalicao",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-364815",
+          "scorerName": "Samu Aghehowa",
+          "assistId": "espn-346111",
+          "assistName": "Alberto Costa",
+          "teamId": "fc-porto",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-292268",
+          "scorerName": "Borja Sainz",
+          "teamId": "fc-porto",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297368",
+          "scorerName": "Óscar Aranda",
+          "teamId": "fc-famalicao",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297368",
+          "scorerName": "Óscar Aranda",
+          "assistId": "espn-366785",
+          "assistName": "Rodrigo Pinheiro",
+          "teamId": "fc-famalicao",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-223776",
+          "scorerName": "Pablo Rosario",
+          "assistId": "espn-256909",
+          "assistName": "Pepê",
+          "teamId": "fc-porto",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
