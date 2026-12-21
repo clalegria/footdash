@@ -2,91 +2,97 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-21T17:18:00.914Z",
+      "lastSuccessUtc": "2026-12-21T18:17:55.770Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-21T17:18:00.914Z",
+      "lastSuccessUtc": "2026-12-21T18:17:55.770Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-21T17:18:00.914Z",
+      "lastSuccessUtc": "2026-12-21T18:17:55.770Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-21T17:18:00.914Z",
+      "lastSuccessUtc": "2026-12-21T18:17:55.770Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-21T17:18:00.914Z",
+      "lastSuccessUtc": "2026-12-21T18:17:55.770Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-21T17:18:00.914Z",
+      "lastSuccessUtc": "2026-12-21T18:17:55.770Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-21T17:18:00.914Z",
+      "lastSuccessUtc": "2026-12-21T18:17:55.770Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-21T17:18:00.914Z",
+      "lastSuccessUtc": "2026-12-21T18:17:55.770Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-21T17:18:00.914Z",
+      "lastSuccessUtc": "2026-12-21T18:17:55.770Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-21T17:18:00.914Z",
+      "lastSuccessUtc": "2026-12-21T18:17:55.770Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-21T17:18:00.914Z",
+      "lastSuccessUtc": "2026-12-21T18:17:55.770Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-21T17:18:00.914Z",
+      "lastSuccessUtc": "2026-12-21T18:17:55.770Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-21T17:18:00.914Z",
+      "lastSuccessUtc": "2026-12-21T18:17:55.770Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-21T17:18:00.914Z",
+      "lastSuccessUtc": "2026-12-21T18:17:55.770Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-21T17:18:00.914Z",
+      "lastSuccessUtc": "2026-12-21T18:17:55.770Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-21T17:18:00.914Z",
+      "lastSuccessUtc": "2026-12-21T18:17:55.770Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-21T17:18:00.914Z",
+      "lastSuccessUtc": "2026-12-21T18:17:55.770Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "wUHi1RFmuuQ",
+      "title": "La evolución de PAU CUBARSÍ",
+      "publishedUtc": "2026-12-21T18:01:57Z",
+      "channel": "LaLiga"
+    },
     {
       "id": "dKR5VScjpOU",
       "title": "Mardin 1969 Spor - Pendikspor | 19. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
@@ -5804,18 +5810,6 @@
       "title": "Iğdır FK - Sivasspor | 17. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
       "publishedUtc": "2026-12-07T18:23:34Z",
       "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "WXr3Tz3ki1o",
-      "title": "Galatasaray - Çaykur Rizespor | 14. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
-      "publishedUtc": "2026-12-07T18:00:22Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "mv5f9Cgh7fE",
-      "title": "Mali v Senegal | HIGHLIGHTS | FIFA U-17 World Cup 2026",
-      "publishedUtc": "2026-12-07T17:43:16Z",
-      "channel": "FIFA"
     }
   ]
 }
