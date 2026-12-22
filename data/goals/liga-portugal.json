@@ -3463,6 +3463,48 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401885363": {
+      "kickoffUtc": "2026-12-22T18:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-297080",
+          "scorerName": "Gabriel Silva",
+          "assistId": "espn-50959",
+          "assistName": "João Moutinho",
+          "teamId": "braga",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297367",
+          "scorerName": "Nils Mortimer",
+          "assistId": "espn-233987",
+          "assistName": "Cihan Kahraman",
+          "teamId": "academico-de-viseu",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-303808",
+          "scorerName": "Pau Víctor",
+          "teamId": "braga",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-270648",
+          "scorerName": "André Clóvis",
+          "assistId": "espn-282669",
+          "assistName": "Valery Fernández",
+          "teamId": "academico-de-viseu",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-184423",
+          "scorerName": "Ricardo Horta",
+          "teamId": "braga",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
