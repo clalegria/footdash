@@ -2,91 +2,97 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-22T06:17:51.787Z",
+      "lastSuccessUtc": "2026-12-22T07:17:45.758Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-22T06:17:51.787Z",
+      "lastSuccessUtc": "2026-12-22T07:17:45.758Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-22T06:17:51.787Z",
+      "lastSuccessUtc": "2026-12-22T07:17:45.758Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-22T06:17:51.787Z",
+      "lastSuccessUtc": "2026-12-22T07:17:45.758Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-22T06:17:51.787Z",
+      "lastSuccessUtc": "2026-12-22T07:17:45.758Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-22T06:17:51.787Z",
+      "lastSuccessUtc": "2026-12-22T07:17:45.758Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-22T06:17:51.787Z",
+      "lastSuccessUtc": "2026-12-22T07:17:45.758Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-22T06:17:51.787Z",
+      "lastSuccessUtc": "2026-12-22T07:17:45.758Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-22T06:17:51.787Z",
+      "lastSuccessUtc": "2026-12-22T07:17:45.758Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-22T06:17:51.787Z",
+      "lastSuccessUtc": "2026-12-22T07:17:45.758Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-22T06:17:51.787Z",
+      "lastSuccessUtc": "2026-12-22T07:17:45.758Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-22T06:17:51.787Z",
+      "lastSuccessUtc": "2026-12-22T07:17:45.758Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-22T06:17:51.787Z",
+      "lastSuccessUtc": "2026-12-22T07:17:45.758Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-22T06:17:51.787Z",
+      "lastSuccessUtc": "2026-12-22T07:17:45.758Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-22T06:17:51.787Z",
+      "lastSuccessUtc": "2026-12-22T07:17:45.758Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-22T06:17:51.787Z",
+      "lastSuccessUtc": "2026-12-22T07:17:45.758Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-22T06:17:51.787Z",
+      "lastSuccessUtc": "2026-12-22T07:17:45.758Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "KSg7ZREu5Rk",
+      "title": "Anadolu Efes'ten Kritik Galibiyet, Fenerbahçe Tarfin Zirve Takibini Sürdürdü | Taktik Tahtası #12",
+      "publishedUtc": "2026-12-22T07:00:08Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
     {
       "id": "cjD7unQ1ueg",
       "title": "Beşiktaş'ta Italiano Farkı, Batrakov Etkisi, Fenerbahçe'de 3-5-2 Tercihi, Trabzonspor'un Aldığı Risk",
@@ -5942,18 +5948,6 @@
       "title": "🚲 GOAL SERIE A | Jashari’s BICYCLE KICK MAGIC! | Goal Collection | Round 14 | Serie A 2026/27",
       "publishedUtc": "2026-12-08T10:30:26Z",
       "channel": "Serie A"
-    },
-    {
-      "id": "19E0ZEJEi4w",
-      "title": "Le GESTE DINGUE de Mika Godts 😱 | Top Skills 13e journée - Ligue1 McDonald's 26/27",
-      "publishedUtc": "2026-12-08T07:00:33Z",
-      "channel": "Ligue 1"
-    },
-    {
-      "id": "m0bAkpY6KSU",
-      "title": "The 0 - 0 Draw That Had It All | Belgium v IR Iran | 2026 World Cup",
-      "publishedUtc": "2026-12-08T07:00:33Z",
-      "channel": "FIFA"
     }
   ]
 }
