@@ -3505,6 +3505,44 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401885358": {
+      "kickoffUtc": "2026-12-22T20:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-272488",
+          "scorerName": "Yanis Begraoui",
+          "assistId": "espn-185343",
+          "assistName": "João Carvalho",
+          "teamId": "estoril",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-287494",
+          "scorerName": "Rodrigo Zalazar",
+          "assistId": "espn-361429",
+          "assistName": "Luis Guilherme",
+          "teamId": "sporting-cp",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-361429",
+          "scorerName": "Luis Guilherme",
+          "assistId": "espn-272722",
+          "assistName": "Luis Suárez",
+          "teamId": "sporting-cp",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-266318",
+          "scorerName": "Fotis Ioannidis",
+          "assistId": "espn-287494",
+          "assistName": "Rodrigo Zalazar",
+          "teamId": "sporting-cp",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
