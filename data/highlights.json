@@ -2,91 +2,103 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-22T10:18:02.125Z",
+      "lastSuccessUtc": "2026-12-22T11:17:50.945Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-22T10:18:02.125Z",
+      "lastSuccessUtc": "2026-12-22T11:17:50.945Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-22T10:18:02.125Z",
+      "lastSuccessUtc": "2026-12-22T11:17:50.945Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-22T10:18:02.125Z",
+      "lastSuccessUtc": "2026-12-22T11:17:50.945Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-22T10:18:02.125Z",
+      "lastSuccessUtc": "2026-12-22T11:17:50.945Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-22T10:18:02.125Z",
+      "lastSuccessUtc": "2026-12-22T11:17:50.945Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-22T10:18:02.125Z",
+      "lastSuccessUtc": "2026-12-22T11:17:50.945Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-22T10:18:02.125Z",
+      "lastSuccessUtc": "2026-12-22T11:17:50.945Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-22T10:18:02.125Z",
+      "lastSuccessUtc": "2026-12-22T11:17:50.945Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-22T10:18:02.125Z",
+      "lastSuccessUtc": "2026-12-22T11:17:50.945Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-22T10:18:02.125Z",
+      "lastSuccessUtc": "2026-12-22T11:17:50.945Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-22T10:18:02.125Z",
+      "lastSuccessUtc": "2026-12-22T11:17:50.945Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-22T10:18:02.125Z",
+      "lastSuccessUtc": "2026-12-22T11:17:50.945Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-22T10:18:02.125Z",
+      "lastSuccessUtc": "2026-12-22T11:17:50.945Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-22T10:18:02.125Z",
+      "lastSuccessUtc": "2026-12-22T11:17:50.945Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-22T10:18:02.125Z",
+      "lastSuccessUtc": "2026-12-22T11:17:50.945Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-22T10:18:02.125Z",
+      "lastSuccessUtc": "2026-12-22T11:17:50.945Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "wlUWVkHApts",
+      "title": "TODOS LOS GOLES de la JORNADA 17 | LALIGA EA SPORTS 2026/27",
+      "publishedUtc": "2026-12-22T11:00:31Z",
+      "channel": "LaLiga"
+    },
+    {
+      "id": "dxslTeVpms8",
+      "title": "Haaland and Norway Kick Off Their Campaign In Style | Iraq v Norway | 2026 World Cup Highlights",
+      "publishedUtc": "2026-12-22T10:30:34Z",
+      "channel": "FIFA"
+    },
     {
       "id": "a4Hu0_PoUBk",
       "title": "ATALANTA-NAPOLI 2-2 | EXTENDED HIGHLIGHTS | SERIE A 2026/27",
@@ -5942,30 +5954,6 @@
       "title": "Spain's Knockout Statement | Spain v Austria | 2026 World Cup EXTENDED HIGHLIGHTS",
       "publishedUtc": "2026-12-08T11:30:34Z",
       "channel": "FIFA"
-    },
-    {
-      "id": "CvN8W7aAj-Q",
-      "title": "The Albion Way | Ep. 1: The Goalkeepers' Union",
-      "publishedUtc": "2026-12-08T11:11:38Z",
-      "channel": "Brighton & Hove Albion"
-    },
-    {
-      "id": "_9EpnZfxrdw",
-      "title": "Why Nobody Could Stop Cesc Fabregas",
-      "publishedUtc": "2026-12-08T11:00:43Z",
-      "channel": "Premier League"
-    },
-    {
-      "id": "WXh1UcG1vsY",
-      "title": "TODOS LOS GOLES de la JORNADA 15 | LALIGA EA SPORTS 2026/27",
-      "publishedUtc": "2026-12-08T11:00:38Z",
-      "channel": "LaLiga"
-    },
-    {
-      "id": "3Evj4AqZd2o",
-      "title": "🚲 GOAL SERIE A | Jashari’s BICYCLE KICK MAGIC! | Goal Collection | Round 14 | Serie A 2026/27",
-      "publishedUtc": "2026-12-08T10:30:26Z",
-      "channel": "Serie A"
     }
   ]
 }
