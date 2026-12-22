@@ -2,91 +2,127 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-22T14:17:53.800Z",
+      "lastSuccessUtc": "2026-12-22T15:17:47.921Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-22T14:17:53.800Z",
+      "lastSuccessUtc": "2026-12-22T15:17:47.921Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-22T14:17:53.800Z",
+      "lastSuccessUtc": "2026-12-22T15:17:47.921Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-22T14:17:53.800Z",
+      "lastSuccessUtc": "2026-12-22T15:17:47.921Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-22T14:17:53.800Z",
+      "lastSuccessUtc": "2026-12-22T15:17:47.921Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-22T14:17:53.800Z",
+      "lastSuccessUtc": "2026-12-22T15:17:47.921Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-22T14:17:53.800Z",
+      "lastSuccessUtc": "2026-12-22T15:17:47.921Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-22T14:17:53.800Z",
+      "lastSuccessUtc": "2026-12-22T15:17:47.921Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-22T14:17:53.800Z",
+      "lastSuccessUtc": "2026-12-22T15:17:47.921Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-22T14:17:53.800Z",
+      "lastSuccessUtc": "2026-12-22T15:17:47.921Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-22T14:17:53.800Z",
+      "lastSuccessUtc": "2026-12-22T15:17:47.921Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-22T14:17:53.800Z",
+      "lastSuccessUtc": "2026-12-22T15:17:47.921Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-22T14:17:53.800Z",
+      "lastSuccessUtc": "2026-12-22T15:17:47.921Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-22T14:17:53.800Z",
+      "lastSuccessUtc": "2026-12-22T15:17:47.921Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-22T14:17:53.800Z",
+      "lastSuccessUtc": "2026-12-22T15:17:47.921Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-22T14:17:53.800Z",
+      "lastSuccessUtc": "2026-12-22T15:17:47.921Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-22T14:17:53.800Z",
+      "lastSuccessUtc": "2026-12-22T15:17:47.921Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "Vh0gj7PZ5iY",
+      "title": "1 Hour of Champions League Goals",
+      "publishedUtc": "2026-12-22T15:00:18Z",
+      "channel": "UEFA"
+    },
+    {
+      "id": "_NuSvkHZY5Y",
+      "title": "Galatasaray - Alanyaspor | 16. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "publishedUtc": "2026-12-22T14:44:12Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "Pj6tho4Mgl4",
+      "title": "Başakşehir - Erzurumspor FK  | 16. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "publishedUtc": "2026-12-22T14:44:09Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "7oXm7ErApV4",
+      "title": "Konyaspor - Eyüpspor | 16. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
+      "publishedUtc": "2026-12-22T14:44:04Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "7iDH4_JEC_E",
+      "title": "\"Está em grande forma, é uma mais-valia\" - Titulares | sport tv",
+      "publishedUtc": "2026-12-22T14:38:11Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "8eGqKXTaynY",
+      "title": "Arsenal'in Zaferi, Manzambi & Alysson, Cody Gakpo, Donnarumma'dan Hata | Premier Express #15",
+      "publishedUtc": "2026-12-22T14:32:17Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
     {
       "id": "ctSR9X36jUo",
       "title": "HIGHLIGHTS | Spurs U21 v Albion U21 | PL2",
@@ -5930,24 +5966,6 @@
       "title": "HIGHLIGHTS | Sheffield United U21 v Albion U21 | Premier League Cup",
       "publishedUtc": "2026-12-08T15:28:20Z",
       "channel": "Brighton & Hove Albion"
-    },
-    {
-      "id": "_XezVR9NkdU",
-      "title": "Braga - Arouca | 13. Hafta Maç ÖZETİ | Portekiz Ligi - 2026/27",
-      "publishedUtc": "2026-12-08T15:10:31Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "cqOlagh_anM",
-      "title": "Famalicao - Academico Viseu | 13. Hafta Maç ÖZETİ | Portekiz Ligi - 2026/27",
-      "publishedUtc": "2026-12-08T15:04:01Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "a6bx7MDFgxA",
-      "title": "Fenerbahçe’den Farklı Galibiyet, Bahçeşehir Liderliğini Sürdürdü | Taktik Tahtası #10",
-      "publishedUtc": "2026-12-08T15:00:07Z",
-      "channel": "beIN SPORTS Türkiye"
     }
   ]
 }
