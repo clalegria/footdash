@@ -2345,6 +2345,24 @@
       "kickoffUtc": "2026-12-20T17:30:00Z",
       "detail": "full",
       "goals": []
+    },
+    "espn-401896717": {
+      "kickoffUtc": "2026-12-23T18:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-333232",
+          "scorerName": "Joel Roca",
+          "teamId": "olympiacos",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-302487",
+          "scorerName": "Lazaros Rota",
+          "teamId": "aek-athens",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
