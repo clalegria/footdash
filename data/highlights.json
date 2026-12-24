@@ -2,91 +2,115 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-23T20:17:58.103Z",
+      "lastSuccessUtc": "2026-12-24T05:42:00.587Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-23T20:17:58.103Z",
+      "lastSuccessUtc": "2026-12-24T05:42:00.587Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-23T20:17:58.103Z",
+      "lastSuccessUtc": "2026-12-24T05:42:00.587Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-23T20:17:58.103Z",
+      "lastSuccessUtc": "2026-12-24T05:42:00.587Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-23T20:17:58.103Z",
+      "lastSuccessUtc": "2026-12-24T05:42:00.587Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-23T20:17:58.103Z",
+      "lastSuccessUtc": "2026-12-24T05:42:00.587Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-23T20:17:58.103Z",
+      "lastSuccessUtc": "2026-12-24T05:42:00.587Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-23T20:17:58.103Z",
+      "lastSuccessUtc": "2026-12-24T05:42:00.587Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-23T20:17:58.103Z",
+      "lastSuccessUtc": "2026-12-24T05:42:00.587Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-23T20:17:58.103Z",
+      "lastSuccessUtc": "2026-12-24T05:42:00.587Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-23T20:17:58.103Z",
+      "lastSuccessUtc": "2026-12-24T05:42:00.587Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-23T20:17:58.103Z",
+      "lastSuccessUtc": "2026-12-24T05:42:00.587Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-23T20:17:58.103Z",
+      "lastSuccessUtc": "2026-12-24T05:42:00.587Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-23T20:17:58.103Z",
+      "lastSuccessUtc": "2026-12-24T05:42:00.587Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-23T20:17:58.103Z",
+      "lastSuccessUtc": "2026-12-24T05:42:00.587Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-23T20:17:58.103Z",
+      "lastSuccessUtc": "2026-12-24T05:42:00.587Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-23T20:17:58.103Z",
+      "lastSuccessUtc": "2026-12-24T05:42:00.587Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "GjGZzUr_ueE",
+      "title": "Resumo: Tondela 2-2 Benfica B - Liga Portugal Meu Super | sport tv",
+      "publishedUtc": "2026-12-23T22:39:36Z",
+      "channel": "Sport TV"
+    },
+    {
+      "id": "6zGgxj2NVmg",
+      "title": "Martinelli In The Last Minute! | Brazil v Japan | 2026 World Cup Highlights",
+      "publishedUtc": "2026-12-23T21:30:19Z",
+      "channel": "FIFA"
+    },
+    {
+      "id": "fhjzyShndGo",
+      "title": "REFCAM RC Deportivo vs Real Madrid",
+      "publishedUtc": "2026-12-23T21:00:23Z",
+      "channel": "LaLiga"
+    },
+    {
+      "id": "6MlFNhP_IR8",
+      "title": "DAZN MotoGP - Quem sai melhor dos testes?",
+      "publishedUtc": "2026-12-23T21:00:09Z",
+      "channel": "DAZN Portugal"
+    },
     {
       "id": "YWzfaCi5ioQ",
       "title": "Resumo: Portimonense 1-0 Lourosa FC - Liga Portugal Meu Super | sport tv",
@@ -2318,12 +2342,6 @@
       "title": "HIGHLIGHTS | Panathinaikos v Brighton | UEFA Conference League",
       "publishedUtc": "2026-12-18T18:00:09Z",
       "channel": "Brighton & Hove Albion"
-    },
-    {
-      "id": "6MlFNhP_IR8",
-      "title": "DAZN MotoGP - Quem sai melhor dos testes?",
-      "publishedUtc": "2026-12-18T16:48:30Z",
-      "channel": "DAZN Portugal"
     },
     {
       "id": "dvar5YDc14M",
@@ -5804,192 +5822,6 @@
       "title": "INTER NEVER GIVE UP 🤯 | FROSINONE-INTER CINEMATIC HIGHLIGHTS | Serie A 2026/27",
       "publishedUtc": "2026-12-10T08:00:24Z",
       "channel": "Serie A"
-    },
-    {
-      "id": "YuHD8BrMYxI",
-      "title": "Mo Salah Lights The Spark For Egypt's Comeback v New Zealand | 2026 World Cup Highlights",
-      "publishedUtc": "2026-12-10T04:30:12Z",
-      "channel": "FIFA"
-    },
-    {
-      "id": "k2L9aIhrOLY",
-      "title": "¡ATLÉTICO VS. BETIS, UN PARTIDO PARA LA HISTORIA! 🔥 | JORNADA DE TRES",
-      "publishedUtc": "2026-12-10T02:00:26Z",
-      "channel": "LaLiga"
-    },
-    {
-      "id": "PR-fjtiGI_k",
-      "title": "Resumo | Rayo Vallecano 0-5 Athletic Bilbao | LALIGA 26/27",
-      "publishedUtc": "2026-12-09T23:31:42Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "u1SnCaX8vnE",
-      "title": "Golos da Noite | quarta-feira, Matchday 6 | Champions League 26/27",
-      "publishedUtc": "2026-12-09T23:02:51Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "_vRuJsf49Zo",
-      "title": "Highlights | Palmeiras v Toluca FC | FIFA Derby of the Americas 2026",
-      "publishedUtc": "2026-12-09T22:34:54Z",
-      "channel": "FIFA"
-    },
-    {
-      "id": "FGA532_WmbU",
-      "title": "Ghana Leave It Late vs Panama | 2026 World Cup Highlights",
-      "publishedUtc": "2026-12-09T22:30:05Z",
-      "channel": "FIFA"
-    },
-    {
-      "id": "BK7OCgj0KQo",
-      "title": "Resumo | PSV 1-1 Atl Madrid | Champions League 26/27",
-      "publishedUtc": "2026-12-09T22:19:18Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "sCt4sOqj03g",
-      "title": "Liga Campeões (Liga - Jornada 6) | Liverpool 1-2 FC Porto: Flash Interview Pepê",
-      "publishedUtc": "2026-12-09T22:18:51Z",
-      "channel": "Sport TV"
-    },
-    {
-      "id": "Nr88QY81XCA",
-      "title": "RAYO VALLECANO 0 - 5 ATHLETIC CLUB | RESUMEN LALIGA EA SPORTS",
-      "publishedUtc": "2026-12-09T22:18:07Z",
-      "channel": "LaLiga"
-    },
-    {
-      "id": "A9wsRUsF0Nw",
-      "title": "Resumo | Arsenal 2-4 Real Madrid | Champions League 26/27",
-      "publishedUtc": "2026-12-09T22:17:19Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "rNXI4SlrvrM",
-      "title": "Resumo: Liverpool 1-2 FC Porto - UEFA Champions League 2026/27 | sport tv",
-      "publishedUtc": "2026-12-09T22:17:09Z",
-      "channel": "Sport TV"
-    },
-    {
-      "id": "2LsoqJaBZ44",
-      "title": "Resumo | Dortmund 2-1 Inter | Champions League 26/27",
-      "publishedUtc": "2026-12-09T22:16:11Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "aaXXz-dFn9Y",
-      "title": "Resumo | LASK 2-2 Fenerbahçe | Champions League 26/27",
-      "publishedUtc": "2026-12-09T22:15:10Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "TE3bEjdixDY",
-      "title": "Golo de Beier | Dortmund 2-1 Inter | Champions League 26/27",
-      "publishedUtc": "2026-12-09T22:10:10Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "ZweUHI16gBc",
-      "title": "Resumo | Lens 4-0 Bodo/Glimt | Champions League 26/27",
-      "publishedUtc": "2026-12-09T22:08:06Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "aAvkfRMFIck",
-      "title": "Resumo | Stuttgart 0-1 Lille | Champions League 26/27",
-      "publishedUtc": "2026-12-09T22:06:23Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "GmizJE7UEdk",
-      "title": "Resumo | Liverpool 1-2 FC Porto | Champions League 26/27",
-      "publishedUtc": "2026-12-09T22:04:58Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "yoajx_5sSlE",
-      "title": "Golo de Borja Sainz | Liverpool 1-2 FC Porto | Champions League 26/27",
-      "publishedUtc": "2026-12-09T22:02:38Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "oot5Zcfaol8",
-      "title": "Golo de Pepe | Liverpool 1-1 FC Porto | Champions League 26/27",
-      "publishedUtc": "2026-12-09T22:01:30Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "v6WEGsLDUJQ",
-      "title": "Golo de Wirtz | Liverpool 1-0 FC Porto | Champions League 26/27",
-      "publishedUtc": "2026-12-09T22:00:22Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "K9zcgyoGhuc",
-      "title": "Golo Borja Sainz: Liverpool 1-(2) FC Porto - UEFA Champions League 2026/27 | sport tv",
-      "publishedUtc": "2026-12-09T21:56:55Z",
-      "channel": "Sport TV"
-    },
-    {
-      "id": "a_MEk7VqIho",
-      "title": "Golo de Pepi | PSV 1-1 Atl Madrid | Champions League 26/27",
-      "publishedUtc": "2026-12-09T21:55:18Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "miFJAC20WWw",
-      "title": "Golo Pepê: Liverpool 1-(1) FC Porto - UEFA Champions League 2026/27 | sport tv",
-      "publishedUtc": "2026-12-09T21:46:38Z",
-      "channel": "Sport TV"
-    },
-    {
-      "id": "GfaXnkPuNTg",
-      "title": "Golo de Guirrassy | Dortmund 1-1 Inter | Champions League 26/27",
-      "publishedUtc": "2026-12-09T21:31:47Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "AqorDNQ14CA",
-      "title": "Golo F. Wirtz: Liverpool (1)-0 FC Porto - UEFA Champions League 2026/27 | sport tv",
-      "publishedUtc": "2026-12-09T21:30:42Z",
-      "channel": "Sport TV"
-    },
-    {
-      "id": "xccKroBZt-I",
-      "title": "Golo de Bellingham | Arsenal 2-4 Real Madrid | Champions League 26/27",
-      "publishedUtc": "2026-12-09T20:58:26Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "3rGZt89PRtk",
-      "title": "Golo de Dimarco | Dortmund 0-1 Inter | Champions League 26/27",
-      "publishedUtc": "2026-12-09T20:57:03Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "SqLsWvdJ_RA",
-      "title": "Golo de Grimaldo | PSV 0-1 Atl Madrid | Champions League 26/27",
-      "publishedUtc": "2026-12-09T20:35:28Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "7vKf5Z4TBmU",
-      "title": "Golo de Mbappé | Arsenal 1-3 Real Madrid | Champions League 26/27",
-      "publishedUtc": "2026-12-09T20:31:38Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "aydoS6mYkn8",
-      "title": "Relive The Best Goals From Group D | USA, Australia, Paraguay, Turkiye | 2026 World Cup",
-      "publishedUtc": "2026-12-09T20:30:36Z",
-      "channel": "FIFA"
-    },
-    {
-      "id": "oE64BOG91ro",
-      "title": "Golo de Odegaard | Arsenal 1-2 Real Madrid | Champions League 26/27",
-      "publishedUtc": "2026-12-09T20:22:04Z",
-      "channel": "DAZN Portugal"
     }
   ]
 }
