@@ -13,6 +13,9 @@ export const MAX_ITEMS_PER_COLUMN = 10;
 /** One source fills at most this many of a column, so a busy outlet cannot crowd out the rest. */
 export const MAX_ITEMS_PER_SOURCE = 3;
 
+/** A missed hourly run or two is not worth a warning under a column. */
+export const STALE_NOTE_AFTER_HOURS = 6;
+
 /** The columns, in display order. */
 export const FEED_COLUMNS: FeedColumnId[] = ["pt-news", "en-news", "podcasts", "youtube"];
 
@@ -84,7 +87,13 @@ export function pickColumn(sources: FeedSource[], column: FeedColumnId): PickedI
   return picked.slice(0, MAX_ITEMS_PER_COLUMN);
 }
 
-/** The names of the column's sources whose latest run failed. */
-export function staleSourceNames(sources: FeedSource[], column: FeedColumnId): string[] {
-  return sources.filter((s) => s.column === column && s.stale).map((s) => s.name);
+/**
+ * The names of the column's sources whose latest run failed and that have not been read for
+ * STALE_NOTE_AFTER_HOURS or more.
+ */
+export function staleSourceNames(sources: FeedSource[], column: FeedColumnId, now: Date): string[] {
+  const cutoff = now.getTime() - STALE_NOTE_AFTER_HOURS * 60 * 60 * 1000;
+  return sources
+    .filter((s) => s.column === column && s.stale && Date.parse(s.lastSuccessUtc) <= cutoff)
+    .map((s) => s.name);
 }

@@ -155,6 +155,14 @@ describe("mergeSource", () => {
     expect(entry?.items.map((i) => i.title)).toEqual(["Item 5"]);
   });
 
+  it("adds a note to the log line, not to the entry", () => {
+    const outcome: SourceOutcome = { ok: true, items: [rawItem(5)], note: "via RSS (API: x)" };
+    const { entry, line } = mergeSource(bbc, outcome, undefined, NOW);
+    expect(line).toBe(`${bbc.name}: 1 items, via RSS (API: x)`);
+    expect(entry).not.toHaveProperty("note");
+    expect(JSON.stringify(entry)).not.toContain("via RSS");
+  });
+
   it("a failure keeps the previous items, stale, with the old lastSuccessUtc", () => {
     const before = previousSource("bbc");
     const { entry, line } = mergeSource(bbc, { ok: false, error: "HTTP 500" }, before, NOW);

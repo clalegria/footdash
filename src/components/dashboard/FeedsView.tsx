@@ -125,7 +125,7 @@ function FeedCard({
   const { t } = useLang();
   const isPhone = useIsPhone();
   const items = pickColumn(feeds.sources, column);
-  const stale = staleSourceNames(feeds.sources, column);
+  const stale = staleSourceNames(feeds.sources, column, now);
   return (
     <section className="lg feed-card" aria-label={t.feedColumnTitle(column)}>
       <div className="lg-head">

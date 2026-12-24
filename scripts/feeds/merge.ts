@@ -57,8 +57,13 @@ export function selectItems(
     });
 }
 
-/** What reading one source came to; a failure is a value, never a throw. */
-export type SourceOutcome = { ok: true; items: RawItem[] } | { ok: false; error: string };
+/**
+ * What reading one source came to; a failure is a value, never a throw. `note` says how a
+ * success was reached, for the log line only.
+ */
+export type SourceOutcome =
+  | { ok: true; items: RawItem[]; note?: string }
+  | { ok: false; error: string };
 
 /** The source's entry for the new file, and the log line for it. null = left out of the file. */
 export function mergeSource(
@@ -79,7 +84,8 @@ export function mergeSource(
       stale: false,
     };
     if (source.spotify_show !== undefined) entry.spotifyShowId = source.spotify_show;
-    return { entry, line: `${source.name}: ${items.length} items` };
+    const note = outcome.note === undefined ? "" : `, ${outcome.note}`;
+    return { entry, line: `${source.name}: ${items.length} items${note}` };
   }
   if (previous !== undefined) {
     const entry: FeedSource = {

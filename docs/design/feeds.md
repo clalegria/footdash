@@ -7,13 +7,16 @@ news, podcasts, YouTube). Nothing is played or read inside footdash.
   PT news A Bola, Record, Zerozero, Maisfutebol (no O Jogo: no feed); EN news BBC Sport,
   Guardian, Sky Sports, The Independent, FourFourTwo, Football365 (UK only, by choice); podcasts Tifo Football Podcast, The Totally Football Show, The Athletic FC
   Tactics Podcast, On The Continent (all Acast RSS); YouTube Football Meta, Alfie Potts
-  Harmer, Tifo Football, Adam Clery (ACFC), The Athletic FC, The Purist (`UULF` feeds).
+  Harmer, Tifo Football, Adam Clery (ACFC), The Athletic FC, The Purist (`UULF` uploads).
+- **YouTube comes from the Data API** (`playlistItems.list`, 50 videos), RSS as the fallback
+  and without a key: YouTube's RSS answers 503 for hours most nights.
 - **No r/soccer**: Reddit 403s scripts and sends the live site no CORS header (tested in
   the owner's browser, 2026-12-08).
 - **`pnpm feeds`** (`scripts/feeds/`) reads every source into `public/data/feeds.json`
   (`FeedsSnapshot` in `src/model.ts`), on every hourly run, after the dashboard upload and
   allowed to fail: news never blocks football. `pull-data` also pulls it, a missing one
-  is no error; `pnpm push-feeds` uploads it. A failed source keeps its items, `stale`.
+  is no error; `pnpm push-feeds` uploads it. A failed connection is tried 3 times. A failed
+  source keeps its items, `stale`; the column says "Not updating" after 6 hours without it.
 - **Football only**: config `not_football` words drop a news title in any source (A Bola has
   no sections); per-source `exclude_categories`/`exclude_title`/`exclude_url` drop sections,
   promos and Football365's betting previews.

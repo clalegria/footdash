@@ -6,6 +6,7 @@ import {
   MAX_ITEMS_PER_SOURCE,
   parseFeeds,
   pickColumn,
+  STALE_NOTE_AFTER_HOURS,
   staleSourceNames,
 } from "./feeds.js";
 
@@ -65,14 +66,30 @@ describe("pickColumn", () => {
 });
 
 describe("staleSourceNames", () => {
+  // source() stamps lastSuccessUtc 2026-12-08T10:00:00Z.
+  const threshold = Date.parse("2026-12-08T10:00:00Z") + STALE_NOTE_AFTER_HOURS * 60 * 60 * 1000;
+  const later = new Date("2026-12-10T10:00:00Z");
+
   it("names the stale sources of the column only", () => {
     const sources = [
       source("record", "pt-news", [], true),
       source("abola", "pt-news", []),
       source("bbc", "en-news", [], true),
     ];
-    expect(staleSourceNames(sources, "pt-news")).toEqual(["RECORD"]);
-    expect(staleSourceNames(sources, "podcasts")).toEqual([]);
+    expect(staleSourceNames(sources, "pt-news", later)).toEqual(["RECORD"]);
+    expect(staleSourceNames(sources, "podcasts", later)).toEqual([]);
+  });
+
+  it("says nothing until the last success is that old", () => {
+    const sources = [source("record", "pt-news", [], true)];
+    expect(staleSourceNames(sources, "pt-news", new Date(threshold - 1))).toEqual([]);
+    expect(staleSourceNames(sources, "pt-news", new Date(threshold))).toEqual(["RECORD"]);
+    expect(staleSourceNames(sources, "pt-news", new Date(threshold + 1))).toEqual(["RECORD"]);
+  });
+
+  it("never names a source that is not stale, however old", () => {
+    const sources = [source("abola", "pt-news", [])];
+    expect(staleSourceNames(sources, "pt-news", later)).toEqual([]);
   });
 });
 
