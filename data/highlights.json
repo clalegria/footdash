@@ -2,91 +2,121 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-26T17:18:10.263Z",
+      "lastSuccessUtc": "2026-12-26T18:02:12.825Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-26T17:18:10.263Z",
+      "lastSuccessUtc": "2026-12-26T18:02:12.825Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-26T17:18:10.263Z",
+      "lastSuccessUtc": "2026-12-26T18:02:12.825Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-26T17:18:10.263Z",
+      "lastSuccessUtc": "2026-12-26T18:02:12.825Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-26T17:18:10.263Z",
+      "lastSuccessUtc": "2026-12-26T18:02:12.825Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-26T17:18:10.263Z",
+      "lastSuccessUtc": "2026-12-26T18:02:12.825Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-26T17:18:10.263Z",
+      "lastSuccessUtc": "2026-12-26T18:02:12.825Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-26T17:18:10.263Z",
+      "lastSuccessUtc": "2026-12-26T18:02:12.825Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-26T17:18:10.263Z",
+      "lastSuccessUtc": "2026-12-26T18:02:12.825Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-26T17:18:10.263Z",
+      "lastSuccessUtc": "2026-12-26T18:02:12.825Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-26T17:18:10.263Z",
+      "lastSuccessUtc": "2026-12-26T18:02:12.825Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-26T17:18:10.263Z",
+      "lastSuccessUtc": "2026-12-26T18:02:12.825Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-26T17:18:10.263Z",
+      "lastSuccessUtc": "2026-12-26T18:02:12.825Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-26T17:18:10.263Z",
+      "lastSuccessUtc": "2026-12-26T18:02:12.825Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-26T17:18:10.263Z",
+      "lastSuccessUtc": "2026-12-26T18:02:12.825Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-26T17:18:10.263Z",
+      "lastSuccessUtc": "2026-12-26T18:02:12.825Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-26T17:18:10.263Z",
+      "lastSuccessUtc": "2026-12-26T18:02:12.825Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "zq9fSmsOtoU",
+      "title": "POST-MATCH | Hurzeler & Hinshelwood | Fulham v Brighton | Premier League",
+      "publishedUtc": "2026-12-26T17:45:47Z",
+      "channel": "Brighton & Hove Albion"
+    },
+    {
+      "id": "kLdksEc6tlI",
+      "title": "Tottenham - Bournemouth | 17. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "publishedUtc": "2026-12-26T17:35:08Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "gBLfsHLIyo4",
+      "title": "Fulham - Brighton | 17. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "publishedUtc": "2026-12-26T17:31:21Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "pfqQsbYukZI",
+      "title": "Resumo | Tottenham 1-0 Bournemouth | Premier League 26/27",
+      "publishedUtc": "2026-12-26T17:20:31Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "jl4FvgDcTv0",
+      "title": "Resumo | Ipswich 0-0 Brentford | Premier League 26/27",
+      "publishedUtc": "2026-12-26T17:18:09Z",
+      "channel": "DAZN Portugal"
+    },
     {
       "id": "wOMOyJVdbOY",
       "title": "Resumo | Everton 0-2 Sunderland | Premier League 26/27",
@@ -5156,96 +5186,6 @@
       "title": "Resumo: Estoril 2-0 Santa Clara (Liga 26/27 #14)",
       "publishedUtc": "2026-12-12T18:07:01Z",
       "channel": "VSPORTS - Liga Portugal"
-    },
-    {
-      "id": "t2E0rS8ab9M",
-      "title": "Golo de Colwill | Man City 0-1 Chelsea | Premier League 26/27",
-      "publishedUtc": "2026-12-12T18:01:12Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "jDJTWt-XFXc",
-      "title": "Golo de Fermín | Málaga 0-1 Barcelona | LALIGA 26/27",
-      "publishedUtc": "2026-12-12T18:00:11Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "MdWv8VrkT6Y",
-      "title": "Golo J. Holsgrove: Estoril (2)-0 Santa Clara (Liga 26/27 #14)",
-      "publishedUtc": "2026-12-12T17:52:55Z",
-      "channel": "VSPORTS - Liga Portugal"
-    },
-    {
-      "id": "qeKNymJmkNM",
-      "title": "Resumo | Villarreal 2-0 Rayo Vallecano | LALIGA 26/27",
-      "publishedUtc": "2026-12-12T17:51:49Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "iIaNh7QrvXY",
-      "title": "Batrakov'un Ortasında Eren Elmalı'dan Kafa Golü! | Eyüpspor - Galatasaray | Trendyol Süper Lig",
-      "publishedUtc": "2026-12-12T17:51:26Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "Ac9mTPWfWws",
-      "title": "Alanyaspor - Samsunspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
-      "publishedUtc": "2026-12-12T17:49:24Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "GQteyyBt_HY",
-      "title": "Resumo | Stuttgart 2-1 Union Berlin| Bundesliga 26/27",
-      "publishedUtc": "2026-12-12T17:49:22Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "SJYffuNrC68",
-      "title": "Deniz Gül'ün İptal Edilen Golü! | Eyüpspor - Galatasaray | Trendyol Süper Lig",
-      "publishedUtc": "2026-12-12T17:48:25Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "NcUz2wisxRE",
-      "title": "Fulham - Brentford | 15. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
-      "publishedUtc": "2026-12-12T17:44:48Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "fP2SqUecM6s",
-      "title": "Resumo | Fulham 0-2 Brentford | Premier League 26/27",
-      "publishedUtc": "2026-12-12T17:37:56Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "RCuxDxW4iho",
-      "title": "Resumo | Ipswich 0-3 Newcastle | Premier League 26/27",
-      "publishedUtc": "2026-12-12T17:34:47Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "WoTnEBEPvZY",
-      "title": "Liverpool - Leeds United | 15. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
-      "publishedUtc": "2026-12-12T17:33:02Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "Mgb-AvZntf8",
-      "title": "Santa Clara, Golo Anulado, Leo Jacó, 70m | Estoril - Santa Clara (Liga 26/27 #14)",
-      "publishedUtc": "2026-12-12T17:31:48Z",
-      "channel": "VSPORTS - Liga Portugal"
-    },
-    {
-      "id": "UatQixaqtTo",
-      "title": "Resumo | Liverpool 0-0 Leeds | Premier League 26/27",
-      "publishedUtc": "2026-12-12T17:26:42Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "2uSy7GLnBSg",
-      "title": "VILLARREAL CF 2 - 0 RAYO VALLECANO | RESUMEN LALIGA EA SPORTS",
-      "publishedUtc": "2026-12-12T17:22:04Z",
-      "channel": "LaLiga"
     }
   ]
 }
