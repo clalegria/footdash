@@ -2,91 +2,97 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-26T21:17:45.841Z",
+      "lastSuccessUtc": "2026-12-26T21:44:09.558Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-26T21:17:45.841Z",
+      "lastSuccessUtc": "2026-12-26T21:44:09.558Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-26T21:17:45.841Z",
+      "lastSuccessUtc": "2026-12-26T21:44:09.558Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-26T21:17:45.841Z",
+      "lastSuccessUtc": "2026-12-26T21:44:09.558Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-26T21:17:45.841Z",
+      "lastSuccessUtc": "2026-12-26T21:44:09.558Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-26T21:17:45.841Z",
+      "lastSuccessUtc": "2026-12-26T21:44:09.558Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-26T21:17:45.841Z",
+      "lastSuccessUtc": "2026-12-26T21:44:09.558Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-26T21:17:45.841Z",
+      "lastSuccessUtc": "2026-12-26T21:44:09.558Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-26T21:17:45.841Z",
+      "lastSuccessUtc": "2026-12-26T21:44:09.558Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-26T21:17:45.841Z",
+      "lastSuccessUtc": "2026-12-26T21:44:09.558Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-26T21:17:45.841Z",
+      "lastSuccessUtc": "2026-12-26T21:44:09.558Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-26T21:17:45.841Z",
+      "lastSuccessUtc": "2026-12-26T21:44:09.558Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-26T21:17:45.841Z",
+      "lastSuccessUtc": "2026-12-26T21:44:09.558Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-26T21:17:45.841Z",
+      "lastSuccessUtc": "2026-12-26T21:44:09.558Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-26T21:17:45.841Z",
+      "lastSuccessUtc": "2026-12-26T21:44:09.558Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-26T21:17:45.841Z",
+      "lastSuccessUtc": "2026-12-26T21:44:09.558Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-26T21:17:45.841Z",
+      "lastSuccessUtc": "2026-12-26T21:44:09.558Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "mPahX24inaQ",
+      "title": "Historic 150th Goal! | Paraguay v France | 2026 World Cup Highlights",
+      "publishedUtc": "2026-12-26T21:30:03Z",
+      "channel": "FIFA"
+    },
     {
       "id": "SSqzSCfOhHM",
       "title": "Golo de Doku | Newcastle 1-2 Man City | Premier League 26/27",
@@ -5030,12 +5036,6 @@
       "title": "REAL BETIS 1 - 1 R. RACING CLUB | RESUMEN LALIGA EA SPORTS",
       "publishedUtc": "2026-12-12T22:07:31Z",
       "channel": "LaLiga"
-    },
-    {
-      "id": "g_2IBAMqB3M",
-      "title": "Resumo: Lourosa FC 4-0 Tondela - Liga Portugal Meu Super | sport tv",
-      "publishedUtc": "2026-12-12T21:33:15Z",
-      "channel": "Sport TV"
     }
   ]
 }
