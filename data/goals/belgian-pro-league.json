@@ -3440,6 +3440,18 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401878903": {
+      "kickoffUtc": "2026-12-26T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-362144",
+          "scorerName": "Babatunde Akinsola",
+          "teamId": "cercle-brugge-ksv",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

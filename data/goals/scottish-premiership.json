@@ -2739,6 +2739,108 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401878297": {
+      "kickoffUtc": "2026-12-26T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-223369",
+          "scorerName": "Kevin Nisbet",
+          "teamId": "aberdeen",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-284741",
+          "scorerName": "Mats Knoester",
+          "teamId": "st-johnstone",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-74694",
+          "scorerName": "Cheick Diabaté",
+          "teamId": "st-johnstone",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-387787",
+          "scorerName": "Tony Yogane",
+          "teamId": "aberdeen",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-250856",
+          "scorerName": "Hicham Mahou",
+          "teamId": "aberdeen",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878300": {
+      "kickoffUtc": "2026-12-26T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-342893",
+          "scorerName": "Bert Esselink",
+          "teamId": "dundee-united",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878301": {
+      "kickoffUtc": "2026-12-26T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-398284",
+          "scorerName": "Ashley Hay",
+          "teamId": "st-mirren",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-379622",
+          "scorerName": "Joe Westley",
+          "teamId": "dundee",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-398284",
+          "scorerName": "Ashley Hay",
+          "teamId": "dundee",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-271166",
+          "scorerName": "Ethan Hamilton",
+          "teamId": "dundee",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-349119",
+          "scorerName": "Paul Nsio",
+          "teamId": "st-mirren",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878302": {
+      "kickoffUtc": "2026-12-26T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-288838",
+          "scorerName": "Dylan Levitt",
+          "teamId": "motherwell",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-387200",
+          "scorerName": "Colby Donovan",
+          "teamId": "celtic",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

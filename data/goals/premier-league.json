@@ -4302,6 +4302,79 @@
           "ownGoal": true
         }
       ]
+    },
+    "espn-401878731": {
+      "kickoffUtc": "2026-12-26T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-194450",
+          "scorerName": "James Maddison",
+          "teamId": "tottenham-hotspur",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878734": {
+      "kickoffUtc": "2026-12-26T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-328011",
+          "scorerName": "Jack Hinshelwood",
+          "teamId": "brighton-hove-albion",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-328011",
+          "scorerName": "Jack Hinshelwood",
+          "assistId": "espn-301327",
+          "assistName": "Maxim De Cuyper",
+          "teamId": "brighton-hove-albion",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-387655",
+          "scorerName": "Charalambos Kostoulas",
+          "assistId": "espn-216017",
+          "assistName": "Olivier Boscagli",
+          "teamId": "brighton-hove-albion",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-304242",
+          "scorerName": "Yasin Ayari",
+          "teamId": "brighton-hove-albion",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879196": {
+      "kickoffUtc": "2026-12-26T15:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401879197": {
+      "kickoffUtc": "2026-12-26T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-318090",
+          "scorerName": "Nilson Angulo",
+          "assistId": "espn-191574",
+          "assistName": "Luke O'Nien",
+          "teamId": "sunderland",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-340240",
+          "scorerName": "Noah Sadiki",
+          "assistId": "espn-387460",
+          "assistName": "Tymur Tutierov",
+          "teamId": "sunderland",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

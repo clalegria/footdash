@@ -2,91 +2,121 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-26T15:18:20.089Z",
+      "lastSuccessUtc": "2026-12-26T17:18:10.263Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-26T15:18:20.089Z",
+      "lastSuccessUtc": "2026-12-26T17:18:10.263Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-26T15:18:20.089Z",
+      "lastSuccessUtc": "2026-12-26T17:18:10.263Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-26T15:18:20.089Z",
+      "lastSuccessUtc": "2026-12-26T17:18:10.263Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-26T15:18:20.089Z",
+      "lastSuccessUtc": "2026-12-26T17:18:10.263Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-26T15:18:20.089Z",
+      "lastSuccessUtc": "2026-12-26T17:18:10.263Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-26T15:18:20.089Z",
+      "lastSuccessUtc": "2026-12-26T17:18:10.263Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-26T15:18:20.089Z",
+      "lastSuccessUtc": "2026-12-26T17:18:10.263Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-26T15:18:20.089Z",
+      "lastSuccessUtc": "2026-12-26T17:18:10.263Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-26T15:18:20.089Z",
+      "lastSuccessUtc": "2026-12-26T17:18:10.263Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-26T15:18:20.089Z",
+      "lastSuccessUtc": "2026-12-26T17:18:10.263Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-26T15:18:20.089Z",
+      "lastSuccessUtc": "2026-12-26T17:18:10.263Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-26T15:18:20.089Z",
+      "lastSuccessUtc": "2026-12-26T17:18:10.263Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-26T15:18:20.089Z",
+      "lastSuccessUtc": "2026-12-26T17:18:10.263Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-26T15:18:20.089Z",
+      "lastSuccessUtc": "2026-12-26T17:18:10.263Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-26T15:18:20.089Z",
+      "lastSuccessUtc": "2026-12-26T17:18:10.263Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-26T15:18:20.089Z",
+      "lastSuccessUtc": "2026-12-26T17:18:10.263Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "wOMOyJVdbOY",
+      "title": "Resumo | Everton 0-2 Sunderland | Premier League 26/27",
+      "publishedUtc": "2026-12-26T17:16:48Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "3jbHaaelz6M",
+      "title": "Resumo | Fulham 0-4 Brighton | Premier League 26/27",
+      "publishedUtc": "2026-12-26T17:06:12Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "7AA8MATzJ9w",
+      "title": "¡LAS 20 MEJORES ASISTENCIAS de 2026 en LALIGA!",
+      "publishedUtc": "2026-12-26T17:00:29Z",
+      "channel": "LaLiga"
+    },
+    {
+      "id": "82ky5AaZyHE",
+      "title": "ÖZET | Galatasaray MCT Technic - Türk Telekom | Türkiye Sigorta Basketbol Süper Ligi",
+      "publishedUtc": "2026-12-26T15:55:25Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "mf-ej5EwPsc",
+      "title": "Hull City Başkanı Acun Ilıcalı Özel Röportajı",
+      "publishedUtc": "2026-12-26T15:30:58Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
     {
       "id": "ZQvalA27sKs",
       "title": "Aston Villa - Leeds United | 17. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
@@ -5216,96 +5246,6 @@
       "title": "VILLARREAL CF 2 - 0 RAYO VALLECANO | RESUMEN LALIGA EA SPORTS",
       "publishedUtc": "2026-12-12T17:22:04Z",
       "channel": "LaLiga"
-    },
-    {
-      "id": "bx4Xgs3y0M0",
-      "title": "Resumo | Paderborn 1-4 Elversberg | Bundesliga 26/27",
-      "publishedUtc": "2026-12-12T17:16:55Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "e8FROuNm4IM",
-      "title": "Resumo | Koln 4-1 Leipzig | Bundesliga 26/27",
-      "publishedUtc": "2026-12-12T17:08:11Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "sTBPD0f27Ko",
-      "title": "Golo T. Brito: Estoril (1)-0 Santa Clara (Liga 26/27 #14)",
-      "publishedUtc": "2026-12-12T17:01:49Z",
-      "channel": "VSPORTS - Liga Portugal"
-    },
-    {
-      "id": "gTgBs5LNOIE",
-      "title": "Resumo | Dortmund 4-2 Augsburg | Bundesliga 26/27",
-      "publishedUtc": "2026-12-12T17:00:12Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "IO8AQt8GMF0",
-      "title": "INSANE First Half! | BORUSSIA DORTMUND - FC AUGSBURG | Highlights | Matchday 13 – Bundesliga",
-      "publishedUtc": "2026-12-12T16:38:13Z",
-      "channel": "Bundesliga"
-    },
-    {
-      "id": "8hACbcmmyuQ",
-      "title": "Mbappe Leads France To Victory Against Iraq | 2026 World Cup Highlights",
-      "publishedUtc": "2026-12-12T16:30:21Z",
-      "channel": "FIFA"
-    },
-    {
-      "id": "3-T5MZHQrdg",
-      "title": "Superb Stankovic Performance! | CAGLIARI-VENEZIA | HIGHLIGHTS | Serie A 2026/27",
-      "publishedUtc": "2026-12-12T16:27:17Z",
-      "channel": "Serie A"
-    },
-    {
-      "id": "UcCyCCzLwwc",
-      "title": "Resumo | Levante 3-3 Alavés | LALIGA 26/27",
-      "publishedUtc": "2026-12-12T16:26:31Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "D7QyQlFp_So",
-      "title": "Resumo: Penafiel 1-1 Leixões - Liga Portugal Meu Super | sport tv",
-      "publishedUtc": "2026-12-12T16:23:20Z",
-      "channel": "Sport TV"
-    },
-    {
-      "id": "BoXOsLliWNU",
-      "title": "Resumo | Elche 0-0 Sevilla | LALIGA 26/27",
-      "publishedUtc": "2026-12-12T16:17:41Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "zoZROfFm3rA",
-      "title": "Resumo | Hamburgo 1-3 Schalke | Bundesliga 26/27",
-      "publishedUtc": "2026-12-12T16:04:55Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "0Fc_z0pbtoA",
-      "title": "Resumo | Levante 3-3 Alavés | LALIGA 26/27",
-      "publishedUtc": "2026-12-12T15:48:34Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "ct-gJm9Sxs4",
-      "title": "ÖZET | Bahçeşehir Koleji - TOFAŞ | Türkiye Sigorta Basketbol Süper Ligi",
-      "publishedUtc": "2026-12-12T15:27:22Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "9KgD1qUmIrs",
-      "title": "LEVANTE UD 3 - 3 DEPORTIVO ALAVÉS | RESUMEN LALIGA EA SPORTS",
-      "publishedUtc": "2026-12-12T15:25:04Z",
-      "channel": "LaLiga"
-    },
-    {
-      "id": "K9htCvVNFI8",
-      "title": "Alanyaspor - Samsunspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
-      "publishedUtc": "2026-12-12T15:20:27Z",
-      "channel": "beIN SPORTS Türkiye"
     }
   ]
 }

@@ -7121,6 +7121,271 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401879678": {
+      "kickoffUtc": "2026-12-26T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-194116",
+          "scorerName": "Adam Armstrong",
+          "teamId": "wolverhampton-wanderers",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-251936",
+          "scorerName": "Ross Stewart",
+          "assistId": "espn-297791",
+          "assistName": "Eom Ji-Sung",
+          "teamId": "swansea-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-380196",
+          "scorerName": "Mateus Mané",
+          "assistId": "espn-284641",
+          "assistName": "Tommy Doyle",
+          "teamId": "wolverhampton-wanderers",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-406203",
+          "scorerName": "Joseph Opoku",
+          "assistId": "espn-322158",
+          "assistName": "Zan Vipotnik",
+          "teamId": "swansea-city",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879679": {
+      "kickoffUtc": "2026-12-26T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-252933",
+          "scorerName": "Valentín Castellanos",
+          "assistId": "espn-313229",
+          "assistName": "Pablo",
+          "teamId": "west-ham-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-286947",
+          "scorerName": "Anthony Musaba",
+          "assistId": "espn-292004",
+          "assistName": "Benjamin Chrisene",
+          "teamId": "norwich-city",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879680": {
+      "kickoffUtc": "2026-12-26T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-243334",
+          "scorerName": "Nathan Broadhead",
+          "assistId": "espn-333218",
+          "assistName": "Jacques Ekomie",
+          "teamId": "wrexham",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-333218",
+          "scorerName": "Jacques Ekomie",
+          "assistId": "espn-234449",
+          "assistName": "George Dobson",
+          "teamId": "wrexham",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-305628",
+          "scorerName": "Million Manhoef",
+          "assistId": "espn-381072",
+          "assistName": "Luca Bombino",
+          "teamId": "stoke-city",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401880069": {
+      "kickoffUtc": "2026-12-26T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-350206",
+          "scorerName": "Isak Alemayehu",
+          "assistId": "espn-175064",
+          "assistName": "Glen Kamara",
+          "teamId": "queens-park-rangers",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-296614",
+          "scorerName": "Sam Greenwood",
+          "teamId": "bristol-city",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401880070": {
+      "kickoffUtc": "2026-12-26T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-320881",
+          "scorerName": "Oscar Fraulo",
+          "teamId": "derby-county",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-306013",
+          "scorerName": "Alfie Devine",
+          "assistId": "espn-241314",
+          "assistName": "Jordan Storey",
+          "teamId": "preston-north-end",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401880071": {
+      "kickoffUtc": "2026-12-26T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-272343",
+          "scorerName": "Odin Bailey",
+          "teamId": "portsmouth",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-293335",
+          "scorerName": "Zak Swanson",
+          "assistId": "espn-338292",
+          "assistName": "Terry Devlin",
+          "teamId": "portsmouth",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-255481",
+          "scorerName": "Tyrese Shade",
+          "assistId": "espn-307595",
+          "assistName": "Rocco Robert Shein",
+          "teamId": "portsmouth",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-330242",
+          "scorerName": "Iker Bravo",
+          "assistId": "espn-313891",
+          "assistName": "Kévin Keben",
+          "teamId": "watford",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-259143",
+          "scorerName": "Myron Boadu",
+          "assistId": "espn-324213",
+          "assistName": "Rocco Vata",
+          "teamId": "watford",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-275674",
+          "scorerName": "Abu Kamara",
+          "assistId": "espn-365355",
+          "assistName": "Franco Umeh-Chibueze",
+          "teamId": "portsmouth",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-369506",
+          "scorerName": "Madiodio Dia",
+          "teamId": "watford",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-330242",
+          "scorerName": "Iker Bravo",
+          "assistId": "espn-380187",
+          "assistName": "Amin Nabizada",
+          "teamId": "watford",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401880072": {
+      "kickoffUtc": "2026-12-26T15:00:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401880073": {
+      "kickoffUtc": "2026-12-26T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-237985",
+          "scorerName": "Matthew Godden",
+          "assistId": "espn-243354",
+          "assistName": "Joe Rankin-Costello",
+          "teamId": "charlton-athletic",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-251631",
+          "scorerName": "Finn Azaz",
+          "assistId": "espn-205024",
+          "assistName": "Cyle Larin",
+          "teamId": "southampton",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-237985",
+          "scorerName": "Matthew Godden",
+          "assistId": "espn-243354",
+          "assistName": "Joe Rankin-Costello",
+          "teamId": "charlton-athletic",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401880074": {
+      "kickoffUtc": "2026-12-26T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-314178",
+          "scorerName": "Mathis Servais",
+          "assistId": "espn-315189",
+          "assistName": "Taïryk Arconte",
+          "teamId": "millwall",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401880076": {
+      "kickoffUtc": "2026-12-26T15:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-172019",
+          "scorerName": "Carlos Vicente",
+          "assistId": "espn-301248",
+          "assistName": "Jay Stansfield",
+          "teamId": "birmingham-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-194403",
+          "scorerName": "Demarai Gray",
+          "assistId": "espn-285032",
+          "assistName": "Luis Vázquez",
+          "teamId": "birmingham-city",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
