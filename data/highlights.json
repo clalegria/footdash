@@ -2,91 +2,103 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-26T21:44:09.558Z",
+      "lastSuccessUtc": "2026-12-26T22:18:06.131Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-26T21:44:09.558Z",
+      "lastSuccessUtc": "2026-12-26T22:18:06.131Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-26T21:44:09.558Z",
+      "lastSuccessUtc": "2026-12-26T22:18:06.131Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-26T21:44:09.558Z",
+      "lastSuccessUtc": "2026-12-26T22:18:06.131Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-26T21:44:09.558Z",
+      "lastSuccessUtc": "2026-12-26T22:18:06.131Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-26T21:44:09.558Z",
+      "lastSuccessUtc": "2026-12-26T22:18:06.131Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-26T21:44:09.558Z",
+      "lastSuccessUtc": "2026-12-26T22:18:06.131Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-26T21:44:09.558Z",
+      "lastSuccessUtc": "2026-12-26T22:18:06.131Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-26T21:44:09.558Z",
+      "lastSuccessUtc": "2026-12-26T22:18:06.131Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-26T21:44:09.558Z",
+      "lastSuccessUtc": "2026-12-26T22:18:06.131Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-26T21:44:09.558Z",
+      "lastSuccessUtc": "2026-12-26T22:18:06.131Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-26T21:44:09.558Z",
+      "lastSuccessUtc": "2026-12-26T22:18:06.131Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-26T21:44:09.558Z",
+      "lastSuccessUtc": "2026-12-26T22:18:06.131Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-26T21:44:09.558Z",
+      "lastSuccessUtc": "2026-12-26T22:18:06.131Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-26T21:44:09.558Z",
+      "lastSuccessUtc": "2026-12-26T22:18:06.131Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-26T21:44:09.558Z",
+      "lastSuccessUtc": "2026-12-26T22:18:06.131Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-26T21:44:09.558Z",
+      "lastSuccessUtc": "2026-12-26T22:18:06.131Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "wsmEdYrUEdU",
+      "title": "Resumo | Newcastle 1-2 Man City | Premier League 26/27",
+      "publishedUtc": "2026-12-26T22:12:15Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "ij3EqiGN-q4",
+      "title": "HIGHLIGHTS | Fulham v Brighton | Premier League",
+      "publishedUtc": "2026-12-26T22:00:26Z",
+      "channel": "Brighton & Hove Albion"
+    },
     {
       "id": "mPahX24inaQ",
       "title": "Historic 150th Goal! | Paraguay v France | 2026 World Cup Highlights",
@@ -5024,18 +5036,6 @@
       "title": "Golo Zalazar: Gil Vicente 0-(1) Sporting (Liga 26/27 #14)",
       "publishedUtc": "2026-12-12T22:26:40Z",
       "channel": "VSPORTS - Liga Portugal"
-    },
-    {
-      "id": "n10tAy9dYR0",
-      "title": "Como Defenders Turn It Around | COMO-BOLOGNA | HIGHLIGHTS | Serie A 2026/27",
-      "publishedUtc": "2026-12-12T22:13:44Z",
-      "channel": "Serie A"
-    },
-    {
-      "id": "SoC323BTYkA",
-      "title": "REAL BETIS 1 - 1 R. RACING CLUB | RESUMEN LALIGA EA SPORTS",
-      "publishedUtc": "2026-12-12T22:07:31Z",
-      "channel": "LaLiga"
     }
   ]
 }

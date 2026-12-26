@@ -4397,6 +4397,34 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401878732": {
+      "kickoffUtc": "2026-12-26T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-253989",
+          "scorerName": "Erling Haaland",
+          "assistId": "espn-299910",
+          "assistName": "Josko Gvardiol",
+          "teamId": "manchester-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-172836",
+          "scorerName": "Jacob Murphy",
+          "teamId": "newcastle-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-283672",
+          "scorerName": "Jérémy Doku",
+          "assistId": "espn-253989",
+          "assistName": "Erling Haaland",
+          "teamId": "manchester-city",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

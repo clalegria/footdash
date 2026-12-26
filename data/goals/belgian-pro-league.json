@@ -3457,6 +3457,42 @@
       "kickoffUtc": "2026-12-26T17:15:00Z",
       "detail": "full",
       "goals": []
+    },
+    "espn-401878898": {
+      "kickoffUtc": "2026-12-26T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-389282",
+          "scorerName": "Massiré Sylla",
+          "teamId": "union-st-gilloise",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3098602",
+          "scorerName": "Ilan Henri Hurtevent",
+          "teamId": "union-st-gilloise",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-363516",
+          "scorerName": "Dylan Aquino",
+          "teamId": "union-st-gilloise",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878899": {
+      "kickoffUtc": "2026-12-26T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-301441",
+          "scorerName": "Jearl Margaritha",
+          "teamId": "waasland-beveren",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
