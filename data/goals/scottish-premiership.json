@@ -2841,6 +2841,42 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401878298": {
+      "kickoffUtc": "2026-12-26T17:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-322732",
+          "scorerName": "Emmanuel Fernandez",
+          "teamId": "rangers",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-392280",
+          "scorerName": "Ryan Naderi",
+          "teamId": "rangers",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-406350",
+          "scorerName": "Cathal McCarthy",
+          "teamId": "rangers",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-388617",
+          "scorerName": "Kim Min-Su",
+          "teamId": "rangers",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-198162",
+          "scorerName": "Greg Kiltie",
+          "teamId": "kilmarnock",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

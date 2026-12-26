@@ -4375,6 +4375,28 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401878733": {
+      "kickoffUtc": "2026-12-26T17:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-249299",
+          "scorerName": "Alexis Mac Allister",
+          "assistId": "espn-257206",
+          "assistName": "Dominik Szoboszlai",
+          "teamId": "liverpool",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-168424",
+          "scorerName": "John Egan",
+          "assistId": "espn-250478",
+          "assistName": "Sorba Thomas",
+          "teamId": "hull-city",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
