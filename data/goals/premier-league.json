@@ -4282,6 +4282,26 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401878737": {
+      "kickoffUtc": "2026-12-26T12:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-308524",
+          "scorerName": "Nicolas Jackson",
+          "assistId": "espn-386992",
+          "assistName": "Johan Manzambi",
+          "teamId": "aston-villa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-30116",
+          "scorerName": "Ilia Gruev",
+          "teamId": "aston-villa",
+          "ownGoal": true
+        }
+      ]
     }
   }
 }

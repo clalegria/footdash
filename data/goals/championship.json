@@ -7081,6 +7081,46 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401879681": {
+      "kickoffUtc": "2026-12-26T12:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-251701",
+          "scorerName": "Ben Brereton Díaz",
+          "assistId": "espn-123518",
+          "assistName": "Jordan Ayew",
+          "teamId": "sheffield-united",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401880075": {
+      "kickoffUtc": "2026-12-26T12:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-341273",
+          "scorerName": "Samuel Iling-Junior",
+          "teamId": "bolton-wanderers",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-333619",
+          "scorerName": "Jaydon Banel",
+          "assistId": "espn-402242",
+          "assistName": "Dastan Satpaev",
+          "teamId": "burnley",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-190576",
+          "scorerName": "Ryan Hardie",
+          "teamId": "bolton-wanderers",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

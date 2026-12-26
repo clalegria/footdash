@@ -3410,6 +3410,36 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401878906": {
+      "kickoffUtc": "2026-12-26T12:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-335201",
+          "scorerName": "Nicolo Tresoldi",
+          "teamId": "club-brugge",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-363068",
+          "scorerName": "Joaquin Seys",
+          "teamId": "club-brugge",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-269252",
+          "scorerName": "Aurelien Scheidler",
+          "teamId": "royal-charleroi-sc",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-356916",
+          "scorerName": "Freddy Mbemba",
+          "teamId": "royal-charleroi-sc",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
