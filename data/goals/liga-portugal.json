@@ -3543,6 +3543,42 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401885351": {
+      "kickoffUtc": "2026-12-27T15:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-306663",
+          "scorerName": "Pedro Ferreira",
+          "assistId": "espn-374766",
+          "assistName": "Fernando",
+          "teamId": "santa-clara",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-374766",
+          "scorerName": "Fernando",
+          "assistId": "espn-5336519",
+          "assistName": "Edgar Antunes",
+          "teamId": "santa-clara",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-141692",
+          "scorerName": "Pedro Pacheco",
+          "assistId": "espn-338644",
+          "assistName": "Brenner",
+          "teamId": "santa-clara",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297764",
+          "scorerName": "Luan Patrick",
+          "teamId": "santa-clara",
+          "ownGoal": true
+        }
+      ]
     }
   }
 }
