@@ -2,91 +2,97 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-27T14:18:02.417Z",
+      "lastSuccessUtc": "2026-12-27T15:17:51.512Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-27T14:18:02.417Z",
+      "lastSuccessUtc": "2026-12-27T15:17:51.512Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-27T14:18:02.417Z",
+      "lastSuccessUtc": "2026-12-27T15:17:51.512Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-27T14:18:02.417Z",
+      "lastSuccessUtc": "2026-12-27T15:17:51.512Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-27T14:18:02.417Z",
+      "lastSuccessUtc": "2026-12-27T15:17:51.512Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-27T14:18:02.417Z",
+      "lastSuccessUtc": "2026-12-27T15:17:51.512Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-27T14:18:02.417Z",
+      "lastSuccessUtc": "2026-12-27T15:17:51.512Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-27T14:18:02.417Z",
+      "lastSuccessUtc": "2026-12-27T15:17:51.512Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-27T14:18:02.417Z",
+      "lastSuccessUtc": "2026-12-27T15:17:51.512Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-27T14:18:02.417Z",
+      "lastSuccessUtc": "2026-12-27T15:17:51.512Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-27T14:18:02.417Z",
+      "lastSuccessUtc": "2026-12-27T15:17:51.512Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-27T14:18:02.417Z",
+      "lastSuccessUtc": "2026-12-27T15:17:51.512Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-27T14:18:02.417Z",
+      "lastSuccessUtc": "2026-12-27T15:17:51.512Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-27T14:18:02.417Z",
+      "lastSuccessUtc": "2026-12-27T15:17:51.512Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-27T14:18:02.417Z",
+      "lastSuccessUtc": "2026-12-27T15:17:51.512Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-27T14:18:02.417Z",
+      "lastSuccessUtc": "2026-12-27T15:17:51.512Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-27T14:18:02.417Z",
+      "lastSuccessUtc": "2026-12-27T15:17:51.512Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "pjoBRHz7s28",
+      "title": "Golo de João Pedro | Coventry 0-1 Chelsea | Premier League 26/27",
+      "publishedUtc": "2026-12-27T14:28:13Z",
+      "channel": "DAZN Portugal"
+    },
     {
       "id": "vDR4GxfGd4A",
       "title": "EVERY GOAL Scored By LAZIO So Far This Season | Serie A 2026/27",
@@ -4814,36 +4820,6 @@
       "title": "Golo de Odegaard | Arsenal 2-1 Bournemouth | Premier League 26/27",
       "publishedUtc": "2026-12-13T15:20:36Z",
       "channel": "DAZN Portugal"
-    },
-    {
-      "id": "FTW4I3THnV8",
-      "title": "Golo de Hill | Arsenal 1-1 Bournemouth | Premier League 26/27",
-      "publishedUtc": "2026-12-13T15:15:38Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "CIzvK6voi0M",
-      "title": "Resumo | Atl Madrid 2-2 Valência | LALIGA 26/27",
-      "publishedUtc": "2026-12-13T15:13:12Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "_M0kCeGlO1w",
-      "title": "ATLÉTICO DE MADRID 2 - 2 VALENCIA CF | RESUMEN LALIGA EA SPORTS",
-      "publishedUtc": "2026-12-13T15:08:28Z",
-      "channel": "LaLiga"
-    },
-    {
-      "id": "7Ue4rrHAxp4",
-      "title": "INCREDIBLE Saves Made In The Europa League & Conference League MD6",
-      "publishedUtc": "2026-12-13T15:00:09Z",
-      "channel": "UEFA"
-    },
-    {
-      "id": "XDyV5243jlY",
-      "title": "Zaccagni Derby Hero from the Spot | LAZIO-ROMA | HIGHLIGHTS | Serie A 2026/27",
-      "publishedUtc": "2026-12-13T14:24:10Z",
-      "channel": "Serie A"
     }
   ]
 }

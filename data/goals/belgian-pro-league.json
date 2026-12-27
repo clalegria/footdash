@@ -3493,6 +3493,36 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401878901": {
+      "kickoffUtc": "2026-12-27T12:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-369978",
+          "scorerName": "Mihajlo Cvetkovic",
+          "teamId": "anderlecht",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-152749",
+          "scorerName": "Colin Coosemans",
+          "teamId": "sint-truidense",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-277376",
+          "scorerName": "Adriano Bertaccini",
+          "teamId": "anderlecht",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-222063",
+          "scorerName": "Visar Musliu",
+          "teamId": "sint-truidense",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
