@@ -2,91 +2,121 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-26T23:18:06.398Z",
+      "lastSuccessUtc": "2026-12-27T00:17:51.995Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-26T23:18:06.398Z",
+      "lastSuccessUtc": "2026-12-27T00:17:51.995Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-26T23:18:06.398Z",
+      "lastSuccessUtc": "2026-12-27T00:17:51.995Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-26T23:18:06.398Z",
+      "lastSuccessUtc": "2026-12-27T00:17:51.995Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-26T23:18:06.398Z",
+      "lastSuccessUtc": "2026-12-27T00:17:51.995Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-26T23:18:06.398Z",
+      "lastSuccessUtc": "2026-12-27T00:17:51.995Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-26T23:18:06.398Z",
+      "lastSuccessUtc": "2026-12-27T00:17:51.995Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-26T23:18:06.398Z",
+      "lastSuccessUtc": "2026-12-27T00:17:51.995Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-26T23:18:06.398Z",
+      "lastSuccessUtc": "2026-12-27T00:17:51.995Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-26T23:18:06.398Z",
+      "lastSuccessUtc": "2026-12-27T00:17:51.995Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-26T23:18:06.398Z",
+      "lastSuccessUtc": "2026-12-27T00:17:51.995Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-26T23:18:06.398Z",
+      "lastSuccessUtc": "2026-12-27T00:17:51.995Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-26T23:18:06.398Z",
+      "lastSuccessUtc": "2026-12-27T00:17:51.995Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-26T23:18:06.398Z",
+      "lastSuccessUtc": "2026-12-27T00:17:51.995Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-26T23:18:06.398Z",
+      "lastSuccessUtc": "2026-12-27T00:17:51.995Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-26T23:18:06.398Z",
+      "lastSuccessUtc": "2026-12-27T00:17:51.995Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-26T23:18:06.398Z",
+      "lastSuccessUtc": "2026-12-27T00:17:51.995Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "lsUDTIFVU_0",
+      "title": "St. Johnstone 2-3 Aberdeen | HIGHLIGHTS | William Hill Premiership",
+      "publishedUtc": "2026-12-27T00:00:37Z",
+      "channel": "SPFL"
+    },
+    {
+      "id": "hGF7fBW7mrc",
+      "title": "Falkirk 0-1 Dundee United | HIGHLIGHTS | William Hill Premiership",
+      "publishedUtc": "2026-12-27T00:00:33Z",
+      "channel": "SPFL"
+    },
+    {
+      "id": "njgNMBLf-x0",
+      "title": "Dundee 3-2 St. Mirren | HIGHLIGHTS | William Hill Premiership",
+      "publishedUtc": "2026-12-27T00:00:25Z",
+      "channel": "SPFL"
+    },
+    {
+      "id": "wXlG0xxO1PQ",
+      "title": "Celtic 1-1 Motherwell | HIGHLIGHTS | William Hill Premiership",
+      "publishedUtc": "2026-12-27T00:00:14Z",
+      "channel": "SPFL"
+    },
+    {
+      "id": "61aKCNQQq3c",
+      "title": "Kilmarnock 1-4 Rangers | HIGHLIGHTS | William Hill Premiership",
+      "publishedUtc": "2026-12-27T00:00:00Z",
+      "channel": "SPFL"
+    },
     {
       "id": "Mr4RnVpBJ_c",
       "title": "Newcastle United - Manchester City | 17. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
@@ -4922,42 +4952,6 @@
       "title": "Highlights | Palmeiras v Mamelodi Sundowns | FIFA Challenger Cup 2026",
       "publishedUtc": "2026-12-13T00:19:28Z",
       "channel": "FIFA"
-    },
-    {
-      "id": "-_7gzuvoz6A",
-      "title": "Dundee United 0-2 St. Mirren | HIGHLIGHTS | William Hill Premiership",
-      "publishedUtc": "2026-12-13T00:00:14Z",
-      "channel": "SPFL"
-    },
-    {
-      "id": "GNM_Tyu9NlA",
-      "title": "Kilmarnock 3-1 Dundee | HIGHLIGHTS | William Hill Premiership",
-      "publishedUtc": "2026-12-13T00:00:08Z",
-      "channel": "SPFL"
-    },
-    {
-      "id": "Qm-HCnM0yz0",
-      "title": "Falkirk 0-0 Aberdeen | HIGHLIGHTS | William Hill Premiership",
-      "publishedUtc": "2026-12-13T00:00:01Z",
-      "channel": "SPFL"
-    },
-    {
-      "id": "As55U-5uUk0",
-      "title": "Resumo | Betis 1-1 Racing | LALIGA 26/27",
-      "publishedUtc": "2026-12-12T23:46:40Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "pog-D0XPo0w",
-      "title": "I Liga (#14) | Gil Vicente 0-4 Sporting: Flash Interview Paulo Fonseca",
-      "publishedUtc": "2026-12-12T23:19:13Z",
-      "channel": "Sport TV"
-    },
-    {
-      "id": "Vm3r9Hs3eoI",
-      "title": "I Liga (#14) | Gil Vicente 0-4 Sporting: Flash Interview Andre Monteiro",
-      "publishedUtc": "2026-12-12T23:18:33Z",
-      "channel": "Sport TV"
     }
   ]
 }
