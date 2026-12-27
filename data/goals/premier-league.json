@@ -4425,6 +4425,44 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401878736": {
+      "kickoffUtc": "2026-12-27T14:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-284960",
+          "scorerName": "João Pedro",
+          "assistId": "espn-308947",
+          "assistName": "Malo Gusto",
+          "teamId": "chelsea",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-284960",
+          "scorerName": "João Pedro",
+          "assistId": "espn-296395",
+          "assistName": "Cole Palmer",
+          "teamId": "chelsea",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-284960",
+          "scorerName": "João Pedro",
+          "assistId": "espn-265653",
+          "assistName": "Morgan Rogers",
+          "teamId": "chelsea",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-246954",
+          "scorerName": "Ephron Mason-Clark",
+          "assistId": "espn-240495",
+          "assistName": "Brandon Thomas-Asante",
+          "teamId": "coventry-city",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
