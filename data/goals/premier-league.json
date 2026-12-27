@@ -4463,6 +4463,26 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401879195": {
+      "kickoffUtc": "2026-12-27T16:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-193297",
+          "scorerName": "Youri Tielemans",
+          "teamId": "manchester-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-230945",
+          "scorerName": "Marcus Rashford",
+          "assistId": "espn-124091",
+          "assistName": "Bruno Fernandes",
+          "teamId": "manchester-united",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
