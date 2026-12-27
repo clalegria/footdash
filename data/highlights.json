@@ -2,91 +2,97 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-27T20:17:53.624Z",
+      "lastSuccessUtc": "2026-12-27T20:38:14.172Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-27T20:17:53.624Z",
+      "lastSuccessUtc": "2026-12-27T20:38:14.172Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-27T20:17:53.624Z",
+      "lastSuccessUtc": "2026-12-27T20:38:14.172Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-27T20:17:53.624Z",
+      "lastSuccessUtc": "2026-12-27T20:38:14.172Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-27T20:17:53.624Z",
+      "lastSuccessUtc": "2026-12-27T20:38:14.172Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-27T20:17:53.624Z",
+      "lastSuccessUtc": "2026-12-27T20:38:14.172Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-27T20:17:53.624Z",
+      "lastSuccessUtc": "2026-12-27T20:38:14.172Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-27T20:17:53.624Z",
+      "lastSuccessUtc": "2026-12-27T20:38:14.172Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-27T20:17:53.624Z",
+      "lastSuccessUtc": "2026-12-27T20:38:14.172Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-27T20:17:53.624Z",
+      "lastSuccessUtc": "2026-12-27T20:38:14.172Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-27T20:17:53.624Z",
+      "lastSuccessUtc": "2026-12-27T20:38:14.172Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-27T20:17:53.624Z",
+      "lastSuccessUtc": "2026-12-27T20:38:14.172Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-27T20:17:53.624Z",
+      "lastSuccessUtc": "2026-12-27T20:38:14.172Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-27T20:17:53.624Z",
+      "lastSuccessUtc": "2026-12-27T20:38:14.172Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-27T20:17:53.624Z",
+      "lastSuccessUtc": "2026-12-27T20:38:14.172Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-27T20:17:53.624Z",
+      "lastSuccessUtc": "2026-12-27T20:38:14.172Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-27T20:17:53.624Z",
+      "lastSuccessUtc": "2026-12-27T20:38:14.172Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "4E4zk3tgNXA",
+      "title": "Resumo: Felgueiras 1932 2-1 A. Académica - Liga Portugal Meu Super | sport tv",
+      "publishedUtc": "2026-12-27T20:22:15Z",
+      "channel": "Sport TV"
+    },
     {
       "id": "WGWJkCJ6ONs",
       "title": "Manchester United - Nottingham Forest | 17. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
@@ -4586,36 +4592,6 @@
       "title": "Golo de Mbappé | Real Madrid 1-0 Osasuna | LALIGA 26/27",
       "publishedUtc": "2026-12-13T20:38:45Z",
       "channel": "DAZN Portugal"
-    },
-    {
-      "id": "Aw18JRIHk30",
-      "title": "Kofane Sends Bayer Second! | WERDER BREMEN - BAYER LEVERKUSEN | Highlights | MD 13 – Bundesliga",
-      "publishedUtc": "2026-12-13T20:38:09Z",
-      "channel": "Bundesliga"
-    },
-    {
-      "id": "vZiSOqY1QjQ",
-      "title": "Paraguay Cause Huge Upset v Germany | 2026 World Cup Highlights",
-      "publishedUtc": "2026-12-13T20:30:15Z",
-      "channel": "FIFA"
-    },
-    {
-      "id": "Jeq_WxcItr4",
-      "title": "Resumo: Vitória SC 2-1 Alverca - Liga Portugal Betclic | sport tv",
-      "publishedUtc": "2026-12-13T20:29:14Z",
-      "channel": "Sport TV"
-    },
-    {
-      "id": "TBbaZq4pfNw",
-      "title": "Golo de Mateta | Crystal Palace 2-0 Man United | Premier League 26/27",
-      "publishedUtc": "2026-12-13T20:24:27Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "SIquIhkB8JU",
-      "title": "Resumo: Vitória SC 2-1 Alverca (Liga 26/27 #14)",
-      "publishedUtc": "2026-12-13T20:23:48Z",
-      "channel": "VSPORTS - Liga Portugal"
     }
   ]
 }
