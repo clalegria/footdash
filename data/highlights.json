@@ -2,91 +2,115 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-27T20:38:14.172Z",
+      "lastSuccessUtc": "2026-12-27T21:17:52.545Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-27T20:38:14.172Z",
+      "lastSuccessUtc": "2026-12-27T21:17:52.545Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-27T20:38:14.172Z",
+      "lastSuccessUtc": "2026-12-27T21:17:52.545Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-27T20:38:14.172Z",
+      "lastSuccessUtc": "2026-12-27T21:17:52.545Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-27T20:38:14.172Z",
+      "lastSuccessUtc": "2026-12-27T21:17:52.545Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-27T20:38:14.172Z",
+      "lastSuccessUtc": "2026-12-27T21:17:52.545Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-27T20:38:14.172Z",
+      "lastSuccessUtc": "2026-12-27T21:17:52.545Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-27T20:38:14.172Z",
+      "lastSuccessUtc": "2026-12-27T21:17:52.545Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-27T20:38:14.172Z",
+      "lastSuccessUtc": "2026-12-27T21:17:52.545Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-27T20:38:14.172Z",
+      "lastSuccessUtc": "2026-12-27T21:17:52.545Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-27T20:38:14.172Z",
+      "lastSuccessUtc": "2026-12-27T21:17:52.545Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-27T20:38:14.172Z",
+      "lastSuccessUtc": "2026-12-27T21:17:52.545Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-27T20:38:14.172Z",
+      "lastSuccessUtc": "2026-12-27T21:17:52.545Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-27T20:38:14.172Z",
+      "lastSuccessUtc": "2026-12-27T21:17:52.545Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-27T20:38:14.172Z",
+      "lastSuccessUtc": "2026-12-27T21:17:52.545Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-27T20:38:14.172Z",
+      "lastSuccessUtc": "2026-12-27T21:17:52.545Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-27T20:38:14.172Z",
+      "lastSuccessUtc": "2026-12-27T21:17:52.545Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "8NZijYHFWHo",
+      "title": "Resumo | Crystal Palace 1-1 Arsenal | Premier League 26/27",
+      "publishedUtc": "2026-12-27T21:12:57Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "MQaIxG5zWWo",
+      "title": "Lo MEJOR de LEE KANG-IN en 2026 en LALIGA",
+      "publishedUtc": "2026-12-27T21:00:31Z",
+      "channel": "LaLiga"
+    },
+    {
+      "id": "GsuyGNGkVVk",
+      "title": "Golo de Disasi | Crystal Palace 0-1 Arsenal | Premier League 26/27",
+      "publishedUtc": "2026-12-27T20:46:36Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "hbfps4R7Xl8",
+      "title": "Golo de Havertz | Crystal Palace 0-1 Arsenal | Premier League 26/27",
+      "publishedUtc": "2026-12-27T20:40:35Z",
+      "channel": "DAZN Portugal"
+    },
     {
       "id": "4E4zk3tgNXA",
       "title": "Resumo: Felgueiras 1932 2-1 A. Académica - Liga Portugal Meu Super | sport tv",
@@ -4562,36 +4586,6 @@
       "title": "Crystal Palace - Manchester United | 15. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
       "publishedUtc": "2026-12-13T21:25:08Z",
       "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "rx4RGhRlJX8",
-      "title": "Resumo | Crystal Palace 2-1 Man United | Premier League 26/27",
-      "publishedUtc": "2026-12-13T21:12:23Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "gZ6mKaFvqDU",
-      "title": "Resumo | Werder Bremen 0-3 Leverkusen | Bundesliga 26/27",
-      "publishedUtc": "2026-12-13T20:53:12Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "WCwvr69u720",
-      "title": "Estrela Amadora, Caso, Luan Patrick, 3m | FC Porto - Estrela da Amadora (Liga 26/27 #14)",
-      "publishedUtc": "2026-12-13T20:51:20Z",
-      "channel": "VSPORTS - Liga Portugal"
-    },
-    {
-      "id": "LOVQYHvFC0c",
-      "title": "Golo de Mbeumo | Crystal Palace 2-1 Man United | Premier League 26/27",
-      "publishedUtc": "2026-12-13T20:47:22Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "9DnyNPcxdU0",
-      "title": "Golo de Mbappé | Real Madrid 1-0 Osasuna | LALIGA 26/27",
-      "publishedUtc": "2026-12-13T20:38:45Z",
-      "channel": "DAZN Portugal"
     }
   ]
 }

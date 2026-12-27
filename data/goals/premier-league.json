@@ -4483,6 +4483,28 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401878735": {
+      "kickoffUtc": "2026-12-27T19:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-231182",
+          "scorerName": "Kai Havertz",
+          "assistId": "espn-203669",
+          "assistName": "Martin Ødegaard",
+          "teamId": "arsenal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231718",
+          "scorerName": "Axel Disasi",
+          "assistId": "espn-219362",
+          "assistName": "Daichi Kamada",
+          "teamId": "crystal-palace",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
