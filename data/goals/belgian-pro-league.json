@@ -3523,6 +3523,18 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401878905": {
+      "kickoffUtc": "2026-12-27T15:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-386841",
+          "scorerName": "Don-Angelo Konadu",
+          "teamId": "lommel-sk",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
