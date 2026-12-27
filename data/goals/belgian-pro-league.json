@@ -3535,6 +3535,54 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401878904": {
+      "kickoffUtc": "2026-12-27T17:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-3098895",
+          "scorerName": "Josué Yamir Vergara Ortega",
+          "teamId": "kaa-gent",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-310801",
+          "scorerName": "Tiago Araújo",
+          "teamId": "kaa-gent",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-414540",
+          "scorerName": "Matties Volckaert",
+          "teamId": "kaa-gent",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878900": {
+      "kickoffUtc": "2026-12-27T18:15:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-323034",
+          "scorerName": "Simion Michez",
+          "teamId": "kv-mechelen",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-3123305",
+          "scorerName": "Malcolm Bendele Lohunanu-Mbasi",
+          "teamId": "kv-mechelen",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-367716",
+          "scorerName": "Akpa Chukwu Hemsley",
+          "teamId": "zulte-waregem",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
