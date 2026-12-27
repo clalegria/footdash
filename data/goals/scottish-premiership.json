@@ -2877,6 +2877,18 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401878299": {
+      "kickoffUtc": "2026-12-27T12:00:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-367663",
+          "scorerName": "Jordi Altena",
+          "teamId": "heart-of-midlothian",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
