@@ -3619,6 +3619,40 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401885352": {
+      "kickoffUtc": "2026-12-28T20:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-364815",
+          "scorerName": "Samu Aghehowa",
+          "assistId": "espn-307381",
+          "assistName": "Gabri Veiga",
+          "teamId": "fc-porto",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-405951",
+          "scorerName": "Njoya Kader",
+          "teamId": "c-d-nacional",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-292268",
+          "scorerName": "Borja Sainz",
+          "teamId": "fc-porto",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-221788",
+          "scorerName": "Jan Bednarek",
+          "assistId": "espn-307381",
+          "assistName": "Gabri Veiga",
+          "teamId": "fc-porto",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
