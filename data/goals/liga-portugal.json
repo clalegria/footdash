@@ -3579,6 +3579,26 @@
           "ownGoal": true
         }
       ]
+    },
+    "espn-401885354": {
+      "kickoffUtc": "2026-12-28T18:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-297080",
+          "scorerName": "Gabriel Silva",
+          "teamId": "braga",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297080",
+          "scorerName": "Gabriel Silva",
+          "assistId": "espn-347459",
+          "assistName": "Mario Dorgeles",
+          "teamId": "braga",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
