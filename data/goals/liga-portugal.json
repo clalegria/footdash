@@ -3687,6 +3687,40 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401885350": {
+      "kickoffUtc": "2026-12-29T20:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-287494",
+          "scorerName": "Rodrigo Zalazar",
+          "teamId": "sporting-cp",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-220819",
+          "scorerName": "Vangelis Pavlidis",
+          "assistId": "espn-265944",
+          "assistName": "Alexander Bah",
+          "teamId": "sl-benfica",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-339191",
+          "scorerName": "Gianluca Prestianni",
+          "assistId": "espn-361355",
+          "assistName": "Claudio Echeverri",
+          "teamId": "sl-benfica",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-304106",
+          "scorerName": "Gonçalo Inácio",
+          "teamId": "sl-benfica",
+          "ownGoal": true
+        }
+      ]
     }
   }
 }
