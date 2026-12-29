@@ -3653,6 +3653,40 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401885357": {
+      "kickoffUtc": "2026-12-29T18:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-297368",
+          "scorerName": "Óscar Aranda",
+          "assistId": "espn-304317",
+          "assistName": "Georgios Koutsias",
+          "teamId": "fc-famalicao",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-345624",
+          "scorerName": "Mohamed Salah El Boukammiri",
+          "teamId": "casa-pia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-304317",
+          "scorerName": "Georgios Koutsias",
+          "teamId": "fc-famalicao",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-385189",
+          "scorerName": "Benjamin Pauwels",
+          "assistId": "espn-231196",
+          "assistName": "Jeremy Livolant",
+          "teamId": "casa-pia",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
