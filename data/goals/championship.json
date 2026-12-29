@@ -7386,6 +7386,20 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401879666": {
+      "kickoffUtc": "2026-12-29T18:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-326075",
+          "scorerName": "Andri Gudjohnsen",
+          "assistId": "espn-388566",
+          "assistName": "Gady Beyuku",
+          "teamId": "blackburn-rovers",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
