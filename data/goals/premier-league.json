@@ -4505,6 +4505,75 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401879186": {
+      "kickoffUtc": "2026-12-29T19:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-303745",
+          "scorerName": "Omar Marmoush",
+          "assistId": "espn-325042",
+          "assistName": "Mathys Tel",
+          "teamId": "tottenham-hotspur",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-387655",
+          "scorerName": "Charalambos Kostoulas",
+          "assistId": "espn-132659",
+          "assistName": "Pascal Gross",
+          "teamId": "brighton-hove-albion",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879190": {
+      "kickoffUtc": "2026-12-29T19:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-197717",
+          "scorerName": "Dominic Calvert-Lewin",
+          "teamId": "leeds-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231863",
+          "scorerName": "James Justin",
+          "teamId": "leeds-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-212237",
+          "scorerName": "Nico Elvedi",
+          "assistId": "espn-251658",
+          "assistName": "Sean Longstaff",
+          "teamId": "leeds-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-304802",
+          "scorerName": "Anton Stach",
+          "assistId": "espn-251658",
+          "assistName": "Sean Longstaff",
+          "teamId": "leeds-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-304802",
+          "scorerName": "Anton Stach",
+          "assistId": "espn-194801",
+          "assistName": "Harry Wilson",
+          "teamId": "leeds-united",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879192": {
+      "kickoffUtc": "2026-12-29T20:15:00Z",
+      "detail": "full",
+      "goals": []
     }
   }
 }

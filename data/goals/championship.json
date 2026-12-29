@@ -7400,6 +7400,361 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401879667": {
+      "kickoffUtc": "2026-12-29T19:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-184165",
+          "scorerName": "Greg Docherty",
+          "assistId": "espn-313009",
+          "assistName": "Thierry Small",
+          "teamId": "preston-north-end",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-261431",
+          "scorerName": "Lewis Gibson",
+          "assistId": "espn-306013",
+          "assistName": "Alfie Devine",
+          "teamId": "preston-north-end",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-306013",
+          "scorerName": "Alfie Devine",
+          "assistId": "espn-307126",
+          "assistName": "Andy Moran",
+          "teamId": "preston-north-end",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-313009",
+          "scorerName": "Thierry Small",
+          "assistId": "espn-307126",
+          "assistName": "Andy Moran",
+          "teamId": "preston-north-end",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-268606",
+          "scorerName": "Delano Burgzorg",
+          "assistId": "espn-306013",
+          "assistName": "Alfie Devine",
+          "teamId": "preston-north-end",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-315675",
+          "scorerName": "Jusef Erabi",
+          "assistId": "espn-307126",
+          "assistName": "Andy Moran",
+          "teamId": "preston-north-end",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879668": {
+      "kickoffUtc": "2026-12-29T19:45:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401879669": {
+      "kickoffUtc": "2026-12-29T19:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-330240",
+          "scorerName": "Melker Widell",
+          "teamId": "queens-park-rangers",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-406203",
+          "scorerName": "Joseph Opoku",
+          "assistId": "espn-297791",
+          "assistName": "Eom Ji-Sung",
+          "teamId": "swansea-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297791",
+          "scorerName": "Eom Ji-Sung",
+          "assistId": "espn-251936",
+          "assistName": "Ross Stewart",
+          "teamId": "swansea-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-306532",
+          "scorerName": "Harvey Vale",
+          "assistId": "espn-300966",
+          "assistName": "Ronnie Edwards",
+          "teamId": "queens-park-rangers",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879671": {
+      "kickoffUtc": "2026-12-29T19:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-286947",
+          "scorerName": "Anthony Musaba",
+          "teamId": "norwich-city",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879672": {
+      "kickoffUtc": "2026-12-29T19:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-255481",
+          "scorerName": "Tyrese Shade",
+          "teamId": "portsmouth",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-190963",
+          "scorerName": "Jake Cooper",
+          "assistId": "espn-310173",
+          "assistName": "Camiel Neghli",
+          "teamId": "millwall",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-363973",
+          "scorerName": "Eoin Kenny",
+          "teamId": "portsmouth",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-190963",
+          "scorerName": "Jake Cooper",
+          "assistId": "espn-374682",
+          "assistName": "Kyrell Lisbie",
+          "teamId": "millwall",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-315189",
+          "scorerName": "Taïryk Arconte",
+          "teamId": "millwall",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-315189",
+          "scorerName": "Taïryk Arconte",
+          "assistId": "espn-207538",
+          "assistName": "Lyndon Dykes",
+          "teamId": "millwall",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879673": {
+      "kickoffUtc": "2026-12-29T19:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-314791",
+          "scorerName": "Tommy Conway",
+          "assistId": "espn-272281",
+          "assistName": "Neto Borges",
+          "teamId": "middlesbrough",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-326207",
+          "scorerName": "Christian Forino Joseph",
+          "assistId": "espn-187177",
+          "assistName": "Josh Sheehan",
+          "teamId": "bolton-wanderers",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-327170",
+          "scorerName": "Amario Cozier-Duberry",
+          "teamId": "middlesbrough",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-295771",
+          "scorerName": "Sebastian Berhalter",
+          "assistId": "espn-327170",
+          "assistName": "Amario Cozier-Duberry",
+          "teamId": "middlesbrough",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-326207",
+          "scorerName": "Christian Forino Joseph",
+          "assistId": "espn-255625",
+          "assistName": "Thelonius Bair",
+          "teamId": "bolton-wanderers",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879674": {
+      "kickoffUtc": "2026-12-29T19:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-194823",
+          "scorerName": "Carlton Morris",
+          "teamId": "derby-county",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-209626",
+          "scorerName": "Lars Jorgen Salvesen",
+          "assistId": "espn-223547",
+          "assistName": "Sammie Szmodics",
+          "teamId": "derby-county",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-123518",
+          "scorerName": "Jordan Ayew",
+          "assistId": "espn-354729",
+          "assistName": "Sydie Peck",
+          "teamId": "sheffield-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-251701",
+          "scorerName": "Ben Brereton Díaz",
+          "assistId": "espn-227777",
+          "assistName": "Tyrese Campbell",
+          "teamId": "sheffield-united",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879675": {
+      "kickoffUtc": "2026-12-29T19:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-347046",
+          "scorerName": "Max Alleyne",
+          "teamId": "burnley",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879676": {
+      "kickoffUtc": "2026-12-29T19:45:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-362208",
+          "scorerName": "Bae Jun-Ho",
+          "teamId": "stoke-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-323201",
+          "scorerName": "Bosun Lawal",
+          "assistId": "espn-163274",
+          "assistName": "Ethan Galbraith",
+          "teamId": "stoke-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291468",
+          "scorerName": "Justin Devenny",
+          "assistId": "espn-9426",
+          "assistName": "Ben Johnson",
+          "teamId": "stoke-city",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879677": {
+      "kickoffUtc": "2026-12-29T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-378638",
+          "scorerName": "Jack Moylan",
+          "assistId": "espn-320915",
+          "assistName": "Yousef Salech",
+          "teamId": "cardiff-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-286056",
+          "scorerName": "Tomoki Iwata",
+          "teamId": "birmingham-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-378638",
+          "scorerName": "Jack Moylan",
+          "assistId": "espn-293212",
+          "assistName": "Ollie Tanner",
+          "teamId": "cardiff-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-271879",
+          "scorerName": "Liam Millar",
+          "assistId": "espn-172019",
+          "assistName": "Carlos Vicente",
+          "teamId": "birmingham-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-293212",
+          "scorerName": "Ollie Tanner",
+          "teamId": "cardiff-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-378638",
+          "scorerName": "Jack Moylan",
+          "teamId": "cardiff-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-329170",
+          "scorerName": "James Beadle",
+          "teamId": "birmingham-city",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879670": {
+      "kickoffUtc": "2026-12-29T20:15:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-230666",
+          "scorerName": "Tomás Soucek",
+          "teamId": "west-ham-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-252933",
+          "scorerName": "Valentín Castellanos",
+          "teamId": "west-ham-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-230666",
+          "scorerName": "Tomás Soucek",
+          "assistId": "espn-350502",
+          "assistName": "Oliver Scarles",
+          "teamId": "west-ham-united",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
