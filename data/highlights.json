@@ -2,91 +2,97 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-30T18:17:55.812Z",
+      "lastSuccessUtc": "2026-12-30T19:18:02.796Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-30T18:17:55.812Z",
+      "lastSuccessUtc": "2026-12-30T19:18:02.796Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-30T18:17:55.812Z",
+      "lastSuccessUtc": "2026-12-30T19:18:02.796Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-30T18:17:55.812Z",
+      "lastSuccessUtc": "2026-12-30T19:18:02.796Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-30T18:17:55.812Z",
+      "lastSuccessUtc": "2026-12-30T19:18:02.796Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-30T18:17:55.812Z",
+      "lastSuccessUtc": "2026-12-30T19:18:02.796Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-30T18:17:55.812Z",
+      "lastSuccessUtc": "2026-12-30T19:18:02.796Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-30T18:17:55.812Z",
+      "lastSuccessUtc": "2026-12-30T19:18:02.796Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-30T18:17:55.812Z",
+      "lastSuccessUtc": "2026-12-30T19:18:02.796Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-30T18:17:55.812Z",
+      "lastSuccessUtc": "2026-12-30T19:18:02.796Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-30T18:17:55.812Z",
+      "lastSuccessUtc": "2026-12-30T19:18:02.796Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-30T18:17:55.812Z",
+      "lastSuccessUtc": "2026-12-30T19:18:02.796Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-30T18:17:55.812Z",
+      "lastSuccessUtc": "2026-12-30T19:18:02.796Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-30T18:17:55.812Z",
+      "lastSuccessUtc": "2026-12-30T19:18:02.796Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-30T18:17:55.812Z",
+      "lastSuccessUtc": "2026-12-30T19:18:02.796Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-30T18:17:55.812Z",
+      "lastSuccessUtc": "2026-12-30T19:18:02.796Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-30T18:17:55.812Z",
+      "lastSuccessUtc": "2026-12-30T19:18:02.796Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "1-znaYWdI5I",
+      "title": "Makasından Sohbetine, Her Yerde Sarı Kırmızı | Taraftar Almanya'da #22",
+      "publishedUtc": "2026-12-30T18:37:17Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
     {
       "id": "D4jaFOb9_ZM",
       "title": "L'HABIT FAIT-IL LE COACH ? ON A ANALYSÉ LE STYLE DES ENTRAÎNEURS DE LIGUE 1 !",
@@ -4106,24 +4112,6 @@
       "title": "Ounahi's Double Helps Morocco Ease Past Canada | 2026 World Cup Highlights",
       "publishedUtc": "2026-12-16T21:30:23Z",
       "channel": "FIFA"
-    },
-    {
-      "id": "shKPW_sjy9g",
-      "title": "Resumo | PSG 2-0 Mamelodi Sundowns | FIFA International Cup",
-      "publishedUtc": "2026-12-16T19:17:31Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "9xfmMke-uyo",
-      "title": "Taraftar Bu Hafta Fenerbahçe - Trabzonspor Maçında | Taraftar 2026/2027 #20",
-      "publishedUtc": "2026-12-16T19:05:07Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "FJNHDTpzjW8",
-      "title": "Paris Saint-Germain - Mamelodi Sundowns | MAÇ ÖZETİ | FIFA Intercontinental Cup",
-      "publishedUtc": "2026-12-16T18:57:46Z",
-      "channel": "beIN SPORTS Türkiye"
     }
   ]
 }
