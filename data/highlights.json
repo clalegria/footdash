@@ -2,91 +2,103 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-30T09:17:58.333Z",
+      "lastSuccessUtc": "2026-12-30T10:17:49.198Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-30T09:17:58.333Z",
+      "lastSuccessUtc": "2026-12-30T10:17:49.198Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-30T09:17:58.333Z",
+      "lastSuccessUtc": "2026-12-30T10:17:49.198Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-30T09:17:58.333Z",
+      "lastSuccessUtc": "2026-12-30T10:17:49.198Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-30T09:17:58.333Z",
+      "lastSuccessUtc": "2026-12-30T10:17:49.198Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-30T09:17:58.333Z",
+      "lastSuccessUtc": "2026-12-30T10:17:49.198Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-30T09:17:58.333Z",
+      "lastSuccessUtc": "2026-12-30T10:17:49.198Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-30T09:17:58.333Z",
+      "lastSuccessUtc": "2026-12-30T10:17:49.198Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-30T09:17:58.333Z",
+      "lastSuccessUtc": "2026-12-30T10:17:49.198Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-30T09:17:58.333Z",
+      "lastSuccessUtc": "2026-12-30T10:17:49.198Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-30T09:17:58.333Z",
+      "lastSuccessUtc": "2026-12-30T10:17:49.198Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-30T09:17:58.333Z",
+      "lastSuccessUtc": "2026-12-30T10:17:49.198Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-30T09:17:58.333Z",
+      "lastSuccessUtc": "2026-12-30T10:17:49.198Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-30T09:17:58.333Z",
+      "lastSuccessUtc": "2026-12-30T10:17:49.198Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-30T09:17:58.333Z",
+      "lastSuccessUtc": "2026-12-30T10:17:49.198Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-30T09:17:58.333Z",
+      "lastSuccessUtc": "2026-12-30T10:17:49.198Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-30T09:17:58.333Z",
+      "lastSuccessUtc": "2026-12-30T10:17:49.198Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "Cn6_1MJ4SGc",
+      "title": "JULIAN BRANDT about LIFE & FOOTBALL | 'Ajax is pure football’ ❤️",
+      "publishedUtc": "2026-12-30T10:00:38Z",
+      "channel": "AFC Ajax"
+    },
+    {
+      "id": "80GBZbjTrDY",
+      "title": "Benfica - Sporting | 16. Hafta Maç ÖZETİ | Portekiz Ligi - 2026/27",
+      "publishedUtc": "2026-12-30T09:23:25Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
     {
       "id": "LYWbaIXhdfY",
       "title": "Dentro de un HISTÓRICO que vuelve a LALIGA EA SPORTS | The Backgrounds FC27",
@@ -4190,12 +4202,6 @@
       "title": "DAZN F1 - Equipas do topo",
       "publishedUtc": "2026-12-16T10:22:27Z",
       "channel": "DAZN Portugal"
-    },
-    {
-      "id": "JIP5eSOqUSU",
-      "title": "HIGHLIGHTS | West Brom U21 v Albion U21 | PL2",
-      "publishedUtc": "2026-12-16T10:03:10Z",
-      "channel": "Brighton & Hove Albion"
     }
   ]
 }
