@@ -2,91 +2,97 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-30T17:17:51.248Z",
+      "lastSuccessUtc": "2026-12-30T18:17:55.812Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-30T17:17:51.248Z",
+      "lastSuccessUtc": "2026-12-30T18:17:55.812Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-30T17:17:51.248Z",
+      "lastSuccessUtc": "2026-12-30T18:17:55.812Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-30T17:17:51.248Z",
+      "lastSuccessUtc": "2026-12-30T18:17:55.812Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-30T17:17:51.248Z",
+      "lastSuccessUtc": "2026-12-30T18:17:55.812Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-30T17:17:51.248Z",
+      "lastSuccessUtc": "2026-12-30T18:17:55.812Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-30T17:17:51.248Z",
+      "lastSuccessUtc": "2026-12-30T18:17:55.812Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-30T17:17:51.248Z",
+      "lastSuccessUtc": "2026-12-30T18:17:55.812Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-30T17:17:51.248Z",
+      "lastSuccessUtc": "2026-12-30T18:17:55.812Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-30T17:17:51.248Z",
+      "lastSuccessUtc": "2026-12-30T18:17:55.812Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-30T17:17:51.248Z",
+      "lastSuccessUtc": "2026-12-30T18:17:55.812Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-30T17:17:51.248Z",
+      "lastSuccessUtc": "2026-12-30T18:17:55.812Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-30T17:17:51.248Z",
+      "lastSuccessUtc": "2026-12-30T18:17:55.812Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-30T17:17:51.248Z",
+      "lastSuccessUtc": "2026-12-30T18:17:55.812Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-30T17:17:51.248Z",
+      "lastSuccessUtc": "2026-12-30T18:17:55.812Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-30T17:17:51.248Z",
+      "lastSuccessUtc": "2026-12-30T18:17:55.812Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-30T17:17:51.248Z",
+      "lastSuccessUtc": "2026-12-30T18:17:55.812Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "D4jaFOb9_ZM",
+      "title": "L'HABIT FAIT-IL LE COACH ? ON A ANALYSÉ LE STYLE DES ENTRAÎNEURS DE LIGUE 1 !",
+      "publishedUtc": "2026-12-30T18:00:10Z",
+      "channel": "Ligue 1"
+    },
     {
       "id": "dwINWgLoBnc",
       "title": "Lo MEJOR de ARDA GÜLER en 2026 en LALIGA",
@@ -368,6 +374,12 @@
       "title": "DAZN F1 - Análise à temporada de 2026",
       "publishedUtc": "2026-12-29T14:00:10Z",
       "channel": "DAZN Portugal"
+    },
+    {
+      "id": "I9OlvWlY7P8",
+      "title": "EVERY GOAL Scored By MILAN So Far This Season | Serie A 2026/27",
+      "publishedUtc": "2026-12-29T13:00:35Z",
+      "channel": "Serie A"
     },
     {
       "id": "GFIMka1CwnY",
@@ -4112,12 +4124,6 @@
       "title": "Paris Saint-Germain - Mamelodi Sundowns | MAÇ ÖZETİ | FIFA Intercontinental Cup",
       "publishedUtc": "2026-12-16T18:57:46Z",
       "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "nzVahz9VC6U",
-      "title": "TOP SAVES 🧤 From the Serie A Round 15 | 2026/27",
-      "publishedUtc": "2026-12-16T18:00:14Z",
-      "channel": "Serie A"
     }
   ]
 }
