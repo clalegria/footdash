@@ -2,91 +2,109 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-30T20:17:46.440Z",
+      "lastSuccessUtc": "2026-12-30T21:17:51.783Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-30T20:17:46.440Z",
+      "lastSuccessUtc": "2026-12-30T21:17:51.783Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-30T20:17:46.440Z",
+      "lastSuccessUtc": "2026-12-30T21:17:51.783Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-30T20:17:46.440Z",
+      "lastSuccessUtc": "2026-12-30T21:17:51.783Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-30T20:17:46.440Z",
+      "lastSuccessUtc": "2026-12-30T21:17:51.783Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-30T20:17:46.440Z",
+      "lastSuccessUtc": "2026-12-30T21:17:51.783Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-30T20:17:46.440Z",
+      "lastSuccessUtc": "2026-12-30T21:17:51.783Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-30T20:17:46.440Z",
+      "lastSuccessUtc": "2026-12-30T21:17:51.783Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-30T20:17:46.440Z",
+      "lastSuccessUtc": "2026-12-30T21:17:51.783Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-30T20:17:46.440Z",
+      "lastSuccessUtc": "2026-12-30T21:17:51.783Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-30T20:17:46.440Z",
+      "lastSuccessUtc": "2026-12-30T21:17:51.783Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-30T20:17:46.440Z",
+      "lastSuccessUtc": "2026-12-30T21:17:51.783Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-30T20:17:46.440Z",
+      "lastSuccessUtc": "2026-12-30T21:17:51.783Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-30T20:17:46.440Z",
+      "lastSuccessUtc": "2026-12-30T21:17:51.783Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-30T20:17:46.440Z",
+      "lastSuccessUtc": "2026-12-30T21:17:51.783Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-30T20:17:46.440Z",
+      "lastSuccessUtc": "2026-12-30T21:17:51.783Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-30T20:17:46.440Z",
+      "lastSuccessUtc": "2026-12-30T21:17:51.783Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "yNDIYrQ-mrY",
+      "title": "DAZN MotoGP - As duplas para a temporada de 2027",
+      "publishedUtc": "2026-12-30T21:00:08Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "sUriuWwK_gI",
+      "title": "Golo de Tzolis | Fulham 1-2 Arsenal | Premier League 26/27",
+      "publishedUtc": "2026-12-30T20:33:28Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "SwLxWA3K1Xc",
+      "title": "Golo Begraoui: Estoril (1)-0 Alverca (Liga 26/27 #16)",
+      "publishedUtc": "2026-12-30T20:32:43Z",
+      "channel": "VSPORTS - Liga Portugal"
+    },
     {
       "id": "Y_prZ-1O9r0",
       "title": "Resumo: Feirense 2-3 Tondela - Liga Portugal Meu Super | sport tv",
@@ -176,12 +194,6 @@
       "title": "TODOS los GOLES del REAL MADRID en 2026 en LALIGA",
       "publishedUtc": "2026-12-30T11:00:04Z",
       "channel": "LaLiga"
-    },
-    {
-      "id": "yNDIYrQ-mrY",
-      "title": "DAZN MotoGP - As duplas para a temporada de 2027",
-      "publishedUtc": "2026-12-30T10:19:21Z",
-      "channel": "DAZN Portugal"
     },
     {
       "id": "Cn6_1MJ4SGc",
