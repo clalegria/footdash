@@ -4574,6 +4574,140 @@
       "kickoffUtc": "2026-12-29T20:15:00Z",
       "detail": "full",
       "goals": []
+    },
+    "espn-401878730": {
+      "kickoffUtc": "2026-12-30T19:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-307657",
+          "scorerName": "Jaidon Anthony",
+          "assistId": "espn-301894",
+          "assistName": "Igor Thiago",
+          "teamId": "brentford",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-286967",
+          "scorerName": "Jack Rudoni",
+          "assistId": "espn-281139",
+          "assistName": "Milan van Ewijk",
+          "teamId": "coventry-city",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-301894",
+          "scorerName": "Igor Thiago",
+          "teamId": "brentford",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-231049",
+          "scorerName": "Fábio Carvalho",
+          "teamId": "brentford",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879187": {
+      "kickoffUtc": "2026-12-30T19:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-243386",
+          "scorerName": "Harvey Barnes",
+          "teamId": "newcastle-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-243386",
+          "scorerName": "Harvey Barnes",
+          "assistId": "espn-303444",
+          "assistName": "Malick Thiaw",
+          "teamId": "newcastle-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-307114",
+          "scorerName": "Liam Delap",
+          "teamId": "nottingham-forest",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-243396",
+          "scorerName": "Morgan Gibbs-White",
+          "teamId": "nottingham-forest",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879188": {
+      "kickoffUtc": "2026-12-30T19:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-230945",
+          "scorerName": "Marcus Rashford",
+          "assistId": "espn-271170",
+          "assistName": "Bryan Mbeumo",
+          "teamId": "manchester-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-124091",
+          "scorerName": "Bruno Fernandes",
+          "assistId": "espn-230945",
+          "assistName": "Marcus Rashford",
+          "teamId": "manchester-united",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879191": {
+      "kickoffUtc": "2026-12-30T19:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-263110",
+          "scorerName": "Calvin Bassey",
+          "teamId": "fulham",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-292062",
+          "scorerName": "Piero Hincapié",
+          "assistId": "espn-293236",
+          "assistName": "Noni Madueke",
+          "teamId": "arsenal",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-303793",
+          "scorerName": "Christos Tzolis",
+          "assistId": "espn-231182",
+          "assistName": "Kai Havertz",
+          "teamId": "arsenal",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879193": {
+      "kickoffUtc": "2026-12-30T19:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-72487",
+          "scorerName": "David Brooks",
+          "teamId": "afc-bournemouth",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-245916",
+          "scorerName": "Justin Kluivert",
+          "teamId": "afc-bournemouth",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

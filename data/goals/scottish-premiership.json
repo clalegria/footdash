@@ -2889,6 +2889,113 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401878291": {
+      "kickoffUtc": "2026-12-30T19:45:00Z",
+      "detail": "full",
+      "goals": []
+    },
+    "espn-401878292": {
+      "kickoffUtc": "2026-12-30T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-388617",
+          "scorerName": "Kim Min-Su",
+          "teamId": "rangers",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-388617",
+          "scorerName": "Kim Min-Su",
+          "teamId": "rangers",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-232289",
+          "scorerName": "James Penrice",
+          "teamId": "rangers",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878293": {
+      "kickoffUtc": "2026-12-30T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-308225",
+          "scorerName": "Joe Hugill",
+          "teamId": "kilmarnock",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-308225",
+          "scorerName": "Joe Hugill",
+          "teamId": "kilmarnock",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-350651",
+          "scorerName": "Ben Parkinson",
+          "teamId": "falkirk",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878294": {
+      "kickoffUtc": "2026-12-30T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-272137",
+          "scorerName": "Thibault Klidje",
+          "teamId": "hibernian",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878295": {
+      "kickoffUtc": "2026-12-30T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-367591",
+          "scorerName": "Camilo Durán",
+          "teamId": "celtic",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-342893",
+          "scorerName": "Bert Esselink",
+          "teamId": "dundee-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-367591",
+          "scorerName": "Camilo Durán",
+          "teamId": "celtic",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401878296": {
+      "kickoffUtc": "2026-12-30T19:45:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-274022",
+          "scorerName": "Lukas Fadinger",
+          "teamId": "motherwell",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-223369",
+          "scorerName": "Kevin Nisbet",
+          "teamId": "aberdeen",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
