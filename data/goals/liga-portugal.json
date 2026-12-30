@@ -3721,6 +3721,28 @@
           "ownGoal": true
         }
       ]
+    },
+    "espn-401885356": {
+      "kickoffUtc": "2026-12-30T20:15:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-272488",
+          "scorerName": "Yanis Begraoui",
+          "assistId": "espn-325330",
+          "assistName": "Axel Camblan",
+          "teamId": "estoril",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-364697",
+          "scorerName": "Steven Baseya",
+          "assistId": "espn-321359",
+          "assistName": "Chiquinho",
+          "teamId": "alverca",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

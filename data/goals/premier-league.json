@@ -4708,6 +4708,98 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401879189": {
+      "kickoffUtc": "2026-12-30T20:15:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-289877",
+          "scorerName": "Moisés Caicedo",
+          "assistId": "espn-308947",
+          "assistName": "Malo Gusto",
+          "teamId": "chelsea",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-289877",
+          "scorerName": "Moisés Caicedo",
+          "assistId": "espn-265653",
+          "assistName": "Morgan Rogers",
+          "teamId": "chelsea",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-265653",
+          "scorerName": "Morgan Rogers",
+          "assistId": "espn-308217",
+          "assistName": "Romeo Lavia",
+          "teamId": "chelsea",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-284960",
+          "scorerName": "João Pedro",
+          "teamId": "chelsea",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401879194": {
+      "kickoffUtc": "2026-12-30T20:15:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-251100",
+          "scorerName": "Pau Torres",
+          "teamId": "aston-villa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-162843",
+          "scorerName": "John McGinn",
+          "teamId": "aston-villa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-356075",
+          "scorerName": "Trey Nyoni",
+          "assistId": "espn-303748",
+          "assistName": "Florian Wirtz",
+          "teamId": "liverpool",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-249299",
+          "scorerName": "Alexis Mac Allister",
+          "assistId": "espn-257206",
+          "assistName": "Dominik Szoboszlai",
+          "teamId": "liverpool",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-234306",
+          "scorerName": "Federico Chiesa",
+          "teamId": "liverpool",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-350661",
+          "scorerName": "Lewis Koumas",
+          "assistId": "espn-303748",
+          "assistName": "Florian Wirtz",
+          "teamId": "liverpool",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-303748",
+          "scorerName": "Florian Wirtz",
+          "assistId": "espn-257206",
+          "assistName": "Dominik Szoboszlai",
+          "teamId": "liverpool",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
