@@ -2,91 +2,103 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-30T11:18:11.654Z",
+      "lastSuccessUtc": "2026-12-30T12:17:49.397Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-30T11:18:11.654Z",
+      "lastSuccessUtc": "2026-12-30T12:17:49.397Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-30T11:18:11.654Z",
+      "lastSuccessUtc": "2026-12-30T12:17:49.397Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-30T11:18:11.654Z",
+      "lastSuccessUtc": "2026-12-30T12:17:49.397Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-30T11:18:11.654Z",
+      "lastSuccessUtc": "2026-12-30T12:17:49.397Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-30T11:18:11.654Z",
+      "lastSuccessUtc": "2026-12-30T12:17:49.397Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-30T11:18:11.654Z",
+      "lastSuccessUtc": "2026-12-30T12:17:49.397Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-30T11:18:11.654Z",
+      "lastSuccessUtc": "2026-12-30T12:17:49.397Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-30T11:18:11.654Z",
+      "lastSuccessUtc": "2026-12-30T12:17:49.397Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-30T11:18:11.654Z",
+      "lastSuccessUtc": "2026-12-30T12:17:49.397Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-30T11:18:11.654Z",
+      "lastSuccessUtc": "2026-12-30T12:17:49.397Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-30T11:18:11.654Z",
+      "lastSuccessUtc": "2026-12-30T12:17:49.397Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-30T11:18:11.654Z",
+      "lastSuccessUtc": "2026-12-30T12:17:49.397Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-30T11:18:11.654Z",
+      "lastSuccessUtc": "2026-12-30T12:17:49.397Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-30T11:18:11.654Z",
+      "lastSuccessUtc": "2026-12-30T12:17:49.397Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-30T11:18:11.654Z",
+      "lastSuccessUtc": "2026-12-30T12:17:49.397Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-30T11:18:11.654Z",
+      "lastSuccessUtc": "2026-12-30T12:17:49.397Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "-azp8rqHJ9A",
+      "title": "A Calcio Journey | Backstage at the EA Sports FC Supercup 26/27",
+      "publishedUtc": "2026-12-30T12:00:20Z",
+      "channel": "Serie A"
+    },
+    {
+      "id": "f8cRXlP4mjw",
+      "title": "Here's how a wheelchair user experiences a game day at the Allianz Arena 🦽🏟️",
+      "publishedUtc": "2026-12-30T11:33:17Z",
+      "channel": "FC Bayern München"
+    },
     {
       "id": "xiMAfzXrS5k",
       "title": "TODOS los GOLES del REAL MADRID en 2026 en LALIGA",
@@ -4178,18 +4190,6 @@
       "title": "France Flip The Script On Senegal | 2026 World Cup Highlights",
       "publishedUtc": "2026-12-16T12:30:27Z",
       "channel": "FIFA"
-    },
-    {
-      "id": "JDKWfwZPijM",
-      "title": "Especial Ferrari - Vasseur sai da Scuderia",
-      "publishedUtc": "2026-12-16T12:00:08Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "Iv1N1W5IZ0A",
-      "title": "Kocaelispor - Gençlerbirliği | 15. HAFTA MAÇ ÖZETİ | Trendyol Süper Lig - 2026/27",
-      "publishedUtc": "2026-12-16T11:30:22Z",
-      "channel": "beIN SPORTS Türkiye"
     }
   ]
 }
