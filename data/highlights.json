@@ -2,91 +2,97 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-31T13:28:47.995Z",
+      "lastSuccessUtc": "2026-12-31T14:18:07.049Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-31T13:28:47.995Z",
+      "lastSuccessUtc": "2026-12-31T14:18:07.049Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-31T13:28:47.995Z",
+      "lastSuccessUtc": "2026-12-31T14:18:07.049Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-31T13:28:47.995Z",
+      "lastSuccessUtc": "2026-12-31T14:18:07.049Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-31T13:28:47.995Z",
+      "lastSuccessUtc": "2026-12-31T14:18:07.049Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-31T13:28:47.995Z",
+      "lastSuccessUtc": "2026-12-31T14:18:07.049Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-31T13:28:47.995Z",
+      "lastSuccessUtc": "2026-12-31T14:18:07.049Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-31T13:28:47.995Z",
+      "lastSuccessUtc": "2026-12-31T14:18:07.049Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-31T13:28:47.995Z",
+      "lastSuccessUtc": "2026-12-31T14:18:07.049Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-31T13:28:47.995Z",
+      "lastSuccessUtc": "2026-12-31T14:18:07.049Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-31T13:28:47.995Z",
+      "lastSuccessUtc": "2026-12-31T14:18:07.049Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-31T13:28:47.995Z",
+      "lastSuccessUtc": "2026-12-31T14:18:07.049Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-31T13:28:47.995Z",
+      "lastSuccessUtc": "2026-12-31T14:18:07.049Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-31T13:28:47.995Z",
+      "lastSuccessUtc": "2026-12-31T14:18:07.049Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-31T13:28:47.995Z",
+      "lastSuccessUtc": "2026-12-31T14:18:07.049Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-31T13:28:47.995Z",
+      "lastSuccessUtc": "2026-12-31T14:18:07.049Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-31T13:28:47.995Z",
+      "lastSuccessUtc": "2026-12-31T14:18:07.049Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "WZ3wlp1z_ok",
+      "title": "EVERY GOAL Scored By COMO So Far This Season | Serie A 2026/27",
+      "publishedUtc": "2026-12-31T14:00:35Z",
+      "channel": "Serie A"
+    },
     {
       "id": "x4XayVc2GiE",
       "title": "Batman Petrolspor Teknik Direktörü Selçuk Şahin Özel Röportajı",
@@ -4346,18 +4352,6 @@
       "title": "FC BAYERN GIVE DORTMUND A HOLIDAY GIFT? Bundesliga Haus Christmas Special! | S.2 Ep.6",
       "publishedUtc": "2026-12-17T15:00:26Z",
       "channel": "Bundesliga"
-    },
-    {
-      "id": "8pfseRCzcMY",
-      "title": "Issa Diop Picks His Premier League XI",
-      "publishedUtc": "2026-12-17T14:01:34Z",
-      "channel": "Premier League"
-    },
-    {
-      "id": "hZzde4JYtrI",
-      "title": "ROMA-JUVENTUS 3-3 | CLASSIC HIGHLIGHTS SERIE A 2025/26",
-      "publishedUtc": "2026-12-17T14:00:07Z",
-      "channel": "Serie A"
     }
   ]
 }
