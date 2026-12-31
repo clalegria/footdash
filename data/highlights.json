@@ -2,91 +2,121 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2026-12-30T23:17:45.458Z",
+      "lastSuccessUtc": "2026-12-31T00:17:49.165Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2026-12-30T23:17:45.458Z",
+      "lastSuccessUtc": "2026-12-31T00:17:49.165Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2026-12-30T23:17:45.458Z",
+      "lastSuccessUtc": "2026-12-31T00:17:49.165Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2026-12-30T23:17:45.458Z",
+      "lastSuccessUtc": "2026-12-31T00:17:49.165Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2026-12-30T23:17:45.458Z",
+      "lastSuccessUtc": "2026-12-31T00:17:49.165Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2026-12-30T23:17:45.458Z",
+      "lastSuccessUtc": "2026-12-31T00:17:49.165Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2026-12-30T23:17:45.458Z",
+      "lastSuccessUtc": "2026-12-31T00:17:49.165Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2026-12-30T23:17:45.458Z",
+      "lastSuccessUtc": "2026-12-31T00:17:49.165Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2026-12-30T23:17:45.458Z",
+      "lastSuccessUtc": "2026-12-31T00:17:49.165Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2026-12-30T23:17:45.458Z",
+      "lastSuccessUtc": "2026-12-31T00:17:49.165Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2026-12-30T23:17:45.458Z",
+      "lastSuccessUtc": "2026-12-31T00:17:49.165Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2026-12-30T23:17:45.458Z",
+      "lastSuccessUtc": "2026-12-31T00:17:49.165Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2026-12-30T23:17:45.458Z",
+      "lastSuccessUtc": "2026-12-31T00:17:49.165Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2026-12-30T23:17:45.458Z",
+      "lastSuccessUtc": "2026-12-31T00:17:49.165Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2026-12-30T23:17:45.458Z",
+      "lastSuccessUtc": "2026-12-31T00:17:49.165Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2026-12-30T23:17:45.458Z",
+      "lastSuccessUtc": "2026-12-31T00:17:49.165Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2026-12-30T23:17:45.458Z",
+      "lastSuccessUtc": "2026-12-31T00:17:49.165Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "kvVb1o5PVrs",
+      "title": "Aberdeen 1-1 Motherwell | HIGHLIGHTS | William Hill Premiership",
+      "publishedUtc": "2026-12-31T00:09:22Z",
+      "channel": "SPFL"
+    },
+    {
+      "id": "0z6-hQpTQYs",
+      "title": "EXTENDED HIGHLIGHTS | Tottenham v Brighton | Premier League",
+      "publishedUtc": "2026-12-31T00:00:27Z",
+      "channel": "Brighton & Hove Albion"
+    },
+    {
+      "id": "2872IL8lCfE",
+      "title": "St. Johnstone 0-0 Heart of Midlothian | HIGHLIGHTS | William Hill Premiership",
+      "publishedUtc": "2026-12-31T00:00:18Z",
+      "channel": "SPFL"
+    },
+    {
+      "id": "KoQ_QhhOuXw",
+      "title": "Dundee United 1-2 Celtic | HIGHLIGHTS | William Hill Premiership",
+      "publishedUtc": "2026-12-31T00:00:01Z",
+      "channel": "SPFL"
+    },
+    {
+      "id": "fbWTiiMBtWQ",
+      "title": "Hibernian 1-0 St. Mirren | HIGHLIGHTS | William Hill Premiership",
+      "publishedUtc": "2026-12-31T00:00:01Z",
+      "channel": "SPFL"
+    },
     {
       "id": "KFJHGWy0oU0",
       "title": "Todos os Golos da Jornada 18 | Premier League 26/27",
@@ -4304,36 +4334,6 @@
       "title": "La Viola Passa al Maradona | NAPOLI-FIORENTINA | HIGHLIGHTS | COPPA ITALIA FRECCIAROSSA 2026/27",
       "publishedUtc": "2026-12-17T01:59:07Z",
       "channel": "Serie A"
-    },
-    {
-      "id": "rsO6h5CYL0s",
-      "title": "Taça de Portugal (Oitavos de Final) | Sporting 7-1 Atlético CP: Flash Interview Paulo Fonseca",
-      "publishedUtc": "2026-12-16T23:48:45Z",
-      "channel": "Sport TV"
-    },
-    {
-      "id": "LwMTvxP6a5Q",
-      "title": "Taça de Portugal (Oitavos de Final) | Sporting 7-1 Atlético CP: Flash Interview Diego Calai",
-      "publishedUtc": "2026-12-16T23:47:54Z",
-      "channel": "Sport TV"
-    },
-    {
-      "id": "-FFT8Oz09jo",
-      "title": "Taça de Portugal (Oitavos de Final) | Sporting 7-1 Atlético CP: Flash Interview Rodrigo Ramos",
-      "publishedUtc": "2026-12-16T23:47:01Z",
-      "channel": "Sport TV"
-    },
-    {
-      "id": "_JDNIjigTxU",
-      "title": "Taça de Portugal (Oitavos de Final) | Sporting 7-1 Atlético CP: Flash Interview Pedro D’Oliveira",
-      "publishedUtc": "2026-12-16T23:46:12Z",
-      "channel": "Sport TV"
-    },
-    {
-      "id": "3bl0GMwKg1U",
-      "title": "Resumo: Sporting 7-1 Atlético CP - Taça de Portugal | sport tv",
-      "publishedUtc": "2026-12-16T23:28:28Z",
-      "channel": "Sport TV"
     }
   ]
 }
