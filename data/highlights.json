@@ -2,91 +2,97 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2027-01-01T14:17:47.488Z",
+      "lastSuccessUtc": "2027-01-01T15:18:16.954Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2027-01-01T14:17:47.488Z",
+      "lastSuccessUtc": "2027-01-01T15:18:16.954Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2027-01-01T14:17:47.488Z",
+      "lastSuccessUtc": "2027-01-01T15:18:16.954Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2027-01-01T14:17:47.488Z",
+      "lastSuccessUtc": "2027-01-01T15:18:16.954Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2027-01-01T14:17:47.488Z",
+      "lastSuccessUtc": "2027-01-01T15:18:16.954Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2027-01-01T14:17:47.488Z",
+      "lastSuccessUtc": "2027-01-01T15:18:16.954Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2027-01-01T14:17:47.488Z",
+      "lastSuccessUtc": "2027-01-01T15:18:16.954Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2027-01-01T14:17:47.488Z",
+      "lastSuccessUtc": "2027-01-01T15:18:16.954Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2027-01-01T14:17:47.488Z",
+      "lastSuccessUtc": "2027-01-01T15:18:16.954Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2027-01-01T14:17:47.488Z",
+      "lastSuccessUtc": "2027-01-01T15:18:16.954Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2027-01-01T14:17:47.488Z",
+      "lastSuccessUtc": "2027-01-01T15:18:16.954Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2027-01-01T14:17:47.488Z",
+      "lastSuccessUtc": "2027-01-01T15:18:16.954Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2027-01-01T14:17:47.488Z",
+      "lastSuccessUtc": "2027-01-01T15:18:16.954Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2027-01-01T14:17:47.488Z",
+      "lastSuccessUtc": "2027-01-01T15:18:16.954Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2027-01-01T14:17:47.488Z",
+      "lastSuccessUtc": "2027-01-01T15:18:16.954Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2027-01-01T14:17:47.488Z",
+      "lastSuccessUtc": "2027-01-01T15:18:16.954Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2027-01-01T14:17:47.488Z",
+      "lastSuccessUtc": "2027-01-01T15:18:16.954Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "Y57jWk3WLTA",
+      "title": "BEST Champions League Goals From 2026",
+      "publishedUtc": "2027-01-01T15:00:03Z",
+      "channel": "UEFA"
+    },
     {
       "id": "-BMTjK1KAtM",
       "title": "EVERY GOAL & ASSIST By Nico Paz This Season | Serie A 2026/27",
@@ -4112,12 +4118,6 @@
       "title": "Mbappe and France Breeze Past Sweden In Style | World Cup 2026 Highlights",
       "publishedUtc": "2026-12-18T15:30:28Z",
       "channel": "FIFA"
-    },
-    {
-      "id": "94n9PEPNk90",
-      "title": "DAZN F1 - Equipas de 2.º pelotão",
-      "publishedUtc": "2026-12-18T15:05:17Z",
-      "channel": "DAZN Portugal"
     }
   ]
 }

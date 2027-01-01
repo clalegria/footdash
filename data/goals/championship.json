@@ -7755,6 +7755,26 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401879660": {
+      "kickoffUtc": "2027-01-01T12:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-314178",
+          "scorerName": "Mathis Servais",
+          "assistId": "espn-207538",
+          "assistName": "Lyndon Dykes",
+          "teamId": "millwall",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-314178",
+          "scorerName": "Mathis Servais",
+          "teamId": "millwall",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
