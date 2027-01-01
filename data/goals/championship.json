@@ -8057,6 +8057,56 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401879663": {
+      "kickoffUtc": "2027-01-01T17:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-123518",
+          "scorerName": "Jordan Ayew",
+          "teamId": "sheffield-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-357477",
+          "scorerName": "Romelle Donovan",
+          "assistId": "espn-269341",
+          "assistName": "Liam Kitching",
+          "teamId": "sheffield-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-333319",
+          "scorerName": "Ugo Raghouber",
+          "assistId": "espn-291435",
+          "assistName": "Largie Ramazani",
+          "teamId": "burnley",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-333619",
+          "scorerName": "Jaydon Banel",
+          "assistId": "espn-332046",
+          "assistName": "Aaron Ramsey",
+          "teamId": "burnley",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-190936",
+          "scorerName": "Josh Laurent",
+          "teamId": "burnley",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-291435",
+          "scorerName": "Largie Ramazani",
+          "assistId": "espn-320757",
+          "assistName": "Zeki Amdouni",
+          "teamId": "burnley",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
