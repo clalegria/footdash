@@ -4800,6 +4800,40 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401879182": {
+      "kickoffUtc": "2027-01-01T20:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-270641",
+          "scorerName": "Noah Okafor",
+          "assistId": "espn-197717",
+          "assistName": "Dominic Calvert-Lewin",
+          "teamId": "leeds-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-251658",
+          "scorerName": "Sean Longstaff",
+          "assistId": "espn-253173",
+          "assistName": "Ao Tanaka",
+          "teamId": "leeds-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-197717",
+          "scorerName": "Dominic Calvert-Lewin",
+          "teamId": "leeds-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-302162",
+          "scorerName": "Charly Alcaraz",
+          "teamId": "everton",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
