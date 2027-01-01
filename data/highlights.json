@@ -2,91 +2,103 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2027-01-01T09:17:43.410Z",
+      "lastSuccessUtc": "2027-01-01T10:17:44.618Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2027-01-01T09:17:43.410Z",
+      "lastSuccessUtc": "2027-01-01T10:17:44.618Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2027-01-01T09:17:43.410Z",
+      "lastSuccessUtc": "2027-01-01T10:17:44.618Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2027-01-01T09:17:43.410Z",
+      "lastSuccessUtc": "2027-01-01T10:17:44.618Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2027-01-01T09:17:43.410Z",
+      "lastSuccessUtc": "2027-01-01T10:17:44.618Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2027-01-01T09:17:43.410Z",
+      "lastSuccessUtc": "2027-01-01T10:17:44.618Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2027-01-01T09:17:43.410Z",
+      "lastSuccessUtc": "2027-01-01T10:17:44.618Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2027-01-01T09:17:43.410Z",
+      "lastSuccessUtc": "2027-01-01T10:17:44.618Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2027-01-01T09:17:43.410Z",
+      "lastSuccessUtc": "2027-01-01T10:17:44.618Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2027-01-01T09:17:43.410Z",
+      "lastSuccessUtc": "2027-01-01T10:17:44.618Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2027-01-01T09:17:43.410Z",
+      "lastSuccessUtc": "2027-01-01T10:17:44.618Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2027-01-01T09:17:43.410Z",
+      "lastSuccessUtc": "2027-01-01T10:17:44.618Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2027-01-01T09:17:43.410Z",
+      "lastSuccessUtc": "2027-01-01T10:17:44.618Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2027-01-01T09:17:43.410Z",
+      "lastSuccessUtc": "2027-01-01T10:17:44.618Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2027-01-01T09:17:43.410Z",
+      "lastSuccessUtc": "2027-01-01T10:17:44.618Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2027-01-01T09:17:43.410Z",
+      "lastSuccessUtc": "2027-01-01T10:17:44.618Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2027-01-01T09:17:43.410Z",
+      "lastSuccessUtc": "2027-01-01T10:17:44.618Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "mMafIoA2-tQ",
+      "title": "HUGO GALDEANO, la NUEVA PROMESA del BARÇA que deslumbra con 12 AÑOS",
+      "publishedUtc": "2027-01-01T10:00:10Z",
+      "channel": "LaLiga"
+    },
+    {
+      "id": "b0eT4fyZ_e0",
+      "title": "36 minutes packed with bangers, skills and legendary moments! 🔥 | Best of FC Bayern Training 2026",
+      "publishedUtc": "2027-01-01T09:52:20Z",
+      "channel": "FC Bayern München"
+    },
     {
       "id": "NQmEnFdcyeI",
       "title": "Un día con un FUTBOLISTA PROFESIONAL: EMIL AUDERO",
@@ -4136,24 +4148,6 @@
       "title": "HIGHLIGHTS | Brighton U21 v FC Porto U21 | PL International Cup",
       "publishedUtc": "2026-12-18T10:47:32Z",
       "channel": "Brighton & Hove Albion"
-    },
-    {
-      "id": "3oTlqzsIC-c",
-      "title": "Geçmişten Günümüze Trabzonspor - Kocaelispor Maçlarının Golleri | Trendyol Süper Lig",
-      "publishedUtc": "2026-12-18T10:00:38Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "dgjwXmGS7Rs",
-      "title": "Taylor, El Shaarawy, Couto & MORE | The Best Assists of November | Serie A 2026/27",
-      "publishedUtc": "2026-12-18T10:00:27Z",
-      "channel": "Serie A"
-    },
-    {
-      "id": "83ps3Ryemm0",
-      "title": "Geçmişten Günümüze Beşiktaş - Çaykur Rizespor Maçlarının Golleri | Trendyol Süper Lig",
-      "publishedUtc": "2026-12-18T09:30:34Z",
-      "channel": "beIN SPORTS Türkiye"
     }
   ]
 }
