@@ -2,91 +2,139 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2027-01-02T15:18:00.025Z",
+      "lastSuccessUtc": "2027-01-02T16:17:51.602Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2027-01-02T15:18:00.025Z",
+      "lastSuccessUtc": "2027-01-02T16:17:51.602Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2027-01-02T15:18:00.025Z",
+      "lastSuccessUtc": "2027-01-02T16:17:51.602Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2027-01-02T15:18:00.025Z",
+      "lastSuccessUtc": "2027-01-02T16:17:51.602Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2027-01-02T15:18:00.025Z",
+      "lastSuccessUtc": "2027-01-02T16:17:51.602Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2027-01-02T15:18:00.025Z",
+      "lastSuccessUtc": "2027-01-02T16:17:51.602Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2027-01-02T15:18:00.025Z",
+      "lastSuccessUtc": "2027-01-02T16:17:51.602Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2027-01-02T15:18:00.025Z",
+      "lastSuccessUtc": "2027-01-02T16:17:51.602Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2027-01-02T15:18:00.025Z",
+      "lastSuccessUtc": "2027-01-02T16:17:51.602Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2027-01-02T15:18:00.025Z",
+      "lastSuccessUtc": "2027-01-02T16:17:51.602Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2027-01-02T15:18:00.025Z",
+      "lastSuccessUtc": "2027-01-02T16:17:51.602Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2027-01-02T15:18:00.025Z",
+      "lastSuccessUtc": "2027-01-02T16:17:51.602Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2027-01-02T15:18:00.025Z",
+      "lastSuccessUtc": "2027-01-02T16:17:51.602Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2027-01-02T15:18:00.025Z",
+      "lastSuccessUtc": "2027-01-02T16:17:51.602Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2027-01-02T15:18:00.025Z",
+      "lastSuccessUtc": "2027-01-02T16:17:51.602Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2027-01-02T15:18:00.025Z",
+      "lastSuccessUtc": "2027-01-02T16:17:51.602Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2027-01-02T15:18:00.025Z",
+      "lastSuccessUtc": "2027-01-02T16:17:51.602Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "_JSNJ83YRQA",
+      "title": "Golo de Torp | Liverpool 0-1 Coventry | Premier League 26/27",
+      "publishedUtc": "2027-01-02T16:07:02Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "qlpH6KCjH8s",
+      "title": "Resumo | Brighton 4-2 Man United | Premier League 26/27",
+      "publishedUtc": "2027-01-02T15:46:03Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "J2D8ULKivX8",
+      "title": "Resumo| Rayo Vallecano 1-2 Atl Madrid | LALIGA 26/27",
+      "publishedUtc": "2027-01-02T15:43:17Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "n7DkxBt7L8k",
+      "title": "POST-MATCH | Hurzeler & Hinshelwood | Brighton v Manchester United | Premier League",
+      "publishedUtc": "2027-01-02T15:41:24Z",
+      "channel": "Brighton & Hove Albion"
+    },
+    {
+      "id": "ySujWZkBbro",
+      "title": "Golo de Simeone | Rayo Vallecano 1-2 Atl Madrid | LALIGA 26/27",
+      "publishedUtc": "2027-01-02T15:40:33Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "cxvMMSmTDCg",
+      "title": "Golo de Garcia | Rayo Vallecano 1-1 Atl Madrid | LALIGA 26/27",
+      "publishedUtc": "2027-01-02T15:39:29Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "fGdEMmf-1sk",
+      "title": "ÖZET | Fenerbahçe Tarfin - Galatasaray MCT Technic | Türkiye Sigorta Basketbol Süper Ligi",
+      "publishedUtc": "2027-01-02T15:38:48Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "ml4mlg7O3v8",
+      "title": "Golo de Álvarez | Rayo Vallecano 0-1 Atl Madrid | LALIGA 26/27",
+      "publishedUtc": "2027-01-02T15:38:05Z",
+      "channel": "DAZN Portugal"
+    },
     {
       "id": "ShkDJshylGk",
       "title": "RAYO VALLECANO 1 - 2 ATLÉTICO DE MADRID | RESUMEN LALIGA EA SPORTS",
@@ -3974,54 +4022,6 @@
       "title": "Resumo: Amarante 0-2 Chaves - Liga Portugal Meu Super | sport tv",
       "publishedUtc": "2026-12-19T16:39:13Z",
       "channel": "Sport TV"
-    },
-    {
-      "id": "vG0hnHfbezk",
-      "title": "FC Bayern Players Pick Up Their New Cars | Audi Handover VLOG",
-      "publishedUtc": "2026-12-19T16:01:22Z",
-      "channel": "FC Bayern München"
-    },
-    {
-      "id": "Nr_i2_VFBu0",
-      "title": "Golo de Erling Haaland | Man City 1-0 Hull City | Premier League 26/27",
-      "publishedUtc": "2026-12-19T15:55:52Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "5blk7KDnkTg",
-      "title": "Kayserispor - Boluspor | 19. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
-      "publishedUtc": "2026-12-19T15:53:39Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "-iy7E7uqR58",
-      "title": "ÖZET | Aliağa Petkimspor - Karşıyaka | Türkiye Sigorta Basketbol Süper Ligi",
-      "publishedUtc": "2026-12-19T15:53:37Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "WbJIVTeRXdU",
-      "title": "Başakşehir - Erzurumspor - Highlights/Özet | Trendyol Süper Lig - 2026/27",
-      "publishedUtc": "2026-12-19T15:50:30Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "vmpTjiAi6pU",
-      "title": "Esenler Erokspor - Bandırmaspor | 19. Hafta Maç ÖZETİ | Trendyol 1. Lig - 2026/27",
-      "publishedUtc": "2026-12-19T15:50:20Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "iPImQDrKHKY",
-      "title": "Resumo | Sevilla 4-0 Racing Santander| LALIGA 26/27",
-      "publishedUtc": "2026-12-19T15:40:37Z",
-      "channel": "DAZN Portugal"
-    },
-    {
-      "id": "Av9gpIairnU",
-      "title": "Resumo | Brentford 1-4 Newcastle | Premier League 26/27",
-      "publishedUtc": "2026-12-19T15:30:06Z",
-      "channel": "DAZN Portugal"
     }
   ]
 }

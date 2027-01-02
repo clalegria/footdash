@@ -4665,6 +4665,92 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401875014": {
+      "kickoffUtc": "2027-01-02T14:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-312757",
+          "scorerName": "Mateo Pellegrino",
+          "assistId": "espn-367743",
+          "assistName": "Alieu Njie",
+          "teamId": "fiorentina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-297784",
+          "scorerName": "Wilfried Gnonto",
+          "teamId": "fiorentina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-250850",
+          "scorerName": "Davide Frattesi",
+          "assistId": "espn-288901",
+          "assistName": "Nuno Tavares",
+          "teamId": "lazio",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-312757",
+          "scorerName": "Mateo Pellegrino",
+          "teamId": "fiorentina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-312757",
+          "scorerName": "Mateo Pellegrino",
+          "assistId": "espn-297784",
+          "assistName": "Wilfried Gnonto",
+          "teamId": "fiorentina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-360061",
+          "scorerName": "Cher Ndour",
+          "assistId": "espn-367861",
+          "assistName": "Álex Jiménez",
+          "teamId": "fiorentina",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-282228",
+          "scorerName": "Kenneth Taylor",
+          "teamId": "lazio",
+          "ownGoal": false
+        }
+      ]
+    },
+    "espn-401875042": {
+      "kickoffUtc": "2027-01-02T14:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-336394",
+          "scorerName": "Cesare Casadei",
+          "assistId": "espn-338266",
+          "assistName": "Gvidas Gineitis",
+          "teamId": "torino",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-276636",
+          "scorerName": "Enrique Perez",
+          "assistId": "espn-265926",
+          "assistName": "John Yeboah",
+          "teamId": "venezia",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-213725",
+          "scorerName": "Ché Adams",
+          "assistId": "espn-384300",
+          "assistName": "Niccolò Fortini",
+          "teamId": "torino",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
