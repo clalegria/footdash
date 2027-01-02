@@ -4834,6 +4834,58 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401878728": {
+      "kickoffUtc": "2027-01-02T12:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-301327",
+          "scorerName": "Maxim De Cuyper",
+          "assistId": "espn-387489",
+          "assistName": "Chema Andrés",
+          "teamId": "brighton-hove-albion",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-246771",
+          "scorerName": "Pascal Struijk",
+          "teamId": "manchester-united",
+          "ownGoal": true
+        },
+        {
+          "scorerId": "espn-328011",
+          "scorerName": "Jack Hinshelwood",
+          "assistId": "espn-238318",
+          "assistName": "Ferdi Kadioglu",
+          "teamId": "brighton-hove-albion",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-271170",
+          "scorerName": "Bryan Mbeumo",
+          "assistId": "espn-366781",
+          "assistName": "Patrick Dorgu",
+          "teamId": "manchester-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-192278",
+          "scorerName": "Diego Gómez",
+          "assistId": "espn-278061",
+          "assistName": "Georginio Rutter",
+          "teamId": "brighton-hove-albion",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-132659",
+          "scorerName": "Pascal Gross",
+          "assistId": "espn-301327",
+          "assistName": "Maxim De Cuyper",
+          "teamId": "brighton-hove-albion",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

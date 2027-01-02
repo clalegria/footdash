@@ -2996,6 +2996,36 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401878290": {
+      "kickoffUtc": "2027-01-02T12:30:00Z",
+      "detail": "scorers",
+      "goals": [
+        {
+          "scorerId": "espn-379622",
+          "scorerName": "Joe Westley",
+          "teamId": "dundee",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-358656",
+          "scorerName": "Daniel Bennie",
+          "teamId": "dundee-united",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-340465",
+          "scorerName": "Bradley Fink",
+          "teamId": "dundee",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-377338",
+          "scorerName": "Emmanuel Agyei",
+          "teamId": "dundee-united",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }

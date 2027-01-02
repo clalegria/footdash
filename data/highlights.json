@@ -2,91 +2,121 @@
   "channels": [
     {
       "name": "AFC Ajax",
-      "lastSuccessUtc": "2027-01-02T14:17:55.900Z",
+      "lastSuccessUtc": "2027-01-02T15:18:00.025Z",
       "stale": false
     },
     {
       "name": "beIN SPORTS Türkiye",
-      "lastSuccessUtc": "2027-01-02T14:17:55.900Z",
+      "lastSuccessUtc": "2027-01-02T15:18:00.025Z",
       "stale": false
     },
     {
       "name": "Brighton & Hove Albion",
-      "lastSuccessUtc": "2027-01-02T14:17:55.900Z",
+      "lastSuccessUtc": "2027-01-02T15:18:00.025Z",
       "stale": false
     },
     {
       "name": "Bundesliga",
-      "lastSuccessUtc": "2027-01-02T14:17:55.900Z",
+      "lastSuccessUtc": "2027-01-02T15:18:00.025Z",
       "stale": false
     },
     {
       "name": "CONMEBOL Libertadores",
-      "lastSuccessUtc": "2027-01-02T14:17:55.900Z",
+      "lastSuccessUtc": "2027-01-02T15:18:00.025Z",
       "stale": false
     },
     {
       "name": "DAZN Portugal",
-      "lastSuccessUtc": "2027-01-02T14:17:55.900Z",
+      "lastSuccessUtc": "2027-01-02T15:18:00.025Z",
       "stale": false
     },
     {
       "name": "FC Bayern München",
-      "lastSuccessUtc": "2027-01-02T14:17:55.900Z",
+      "lastSuccessUtc": "2027-01-02T15:18:00.025Z",
       "stale": false
     },
     {
       "name": "FIFA",
-      "lastSuccessUtc": "2027-01-02T14:17:55.900Z",
+      "lastSuccessUtc": "2027-01-02T15:18:00.025Z",
       "stale": false
     },
     {
       "name": "German Football",
-      "lastSuccessUtc": "2027-01-02T14:17:55.900Z",
+      "lastSuccessUtc": "2027-01-02T15:18:00.025Z",
       "stale": false
     },
     {
       "name": "LaLiga",
-      "lastSuccessUtc": "2027-01-02T14:17:55.900Z",
+      "lastSuccessUtc": "2027-01-02T15:18:00.025Z",
       "stale": false
     },
     {
       "name": "Ligue 1",
-      "lastSuccessUtc": "2027-01-02T14:17:55.900Z",
+      "lastSuccessUtc": "2027-01-02T15:18:00.025Z",
       "stale": false
     },
     {
       "name": "Premier League",
-      "lastSuccessUtc": "2027-01-02T14:17:55.900Z",
+      "lastSuccessUtc": "2027-01-02T15:18:00.025Z",
       "stale": false
     },
     {
       "name": "Serie A",
-      "lastSuccessUtc": "2027-01-02T14:17:55.900Z",
+      "lastSuccessUtc": "2027-01-02T15:18:00.025Z",
       "stale": false
     },
     {
       "name": "SPFL",
-      "lastSuccessUtc": "2027-01-02T14:17:55.900Z",
+      "lastSuccessUtc": "2027-01-02T15:18:00.025Z",
       "stale": false
     },
     {
       "name": "Sport TV",
-      "lastSuccessUtc": "2027-01-02T14:17:55.900Z",
+      "lastSuccessUtc": "2027-01-02T15:18:00.025Z",
       "stale": false
     },
     {
       "name": "UEFA",
-      "lastSuccessUtc": "2027-01-02T14:17:55.900Z",
+      "lastSuccessUtc": "2027-01-02T15:18:00.025Z",
       "stale": false
     },
     {
       "name": "VSPORTS - Liga Portugal",
-      "lastSuccessUtc": "2027-01-02T14:17:55.900Z",
+      "lastSuccessUtc": "2027-01-02T15:18:00.025Z",
       "stale": false
     }
   ],
   "videos": [
+    {
+      "id": "ShkDJshylGk",
+      "title": "RAYO VALLECANO 1 - 2 ATLÉTICO DE MADRID | RESUMEN LALIGA EA SPORTS",
+      "publishedUtc": "2027-01-02T15:08:44Z",
+      "channel": "LaLiga"
+    },
+    {
+      "id": "r2PWB3FP8VA",
+      "title": "Golo de Pascal Gross | Brighton 4-2 Man United | Premier League 26/27",
+      "publishedUtc": "2027-01-02T14:50:05Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "RDizC1nGDck",
+      "title": "Golo de Diego Gomez | Brighton 3-2 Man United | Premier League 26/27",
+      "publishedUtc": "2027-01-02T14:48:19Z",
+      "channel": "DAZN Portugal"
+    },
+    {
+      "id": "OtG_zmLcfR4",
+      "title": "Brighton - Manchester United | 19. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
+      "publishedUtc": "2027-01-02T14:39:43Z",
+      "channel": "beIN SPORTS Türkiye"
+    },
+    {
+      "id": "xYyK_HAqFxE",
+      "title": "Doppietta di Sugamele all’Esordio! | CAGLIARI-GENOA | HIGHLIGHTS | SERIE A ENILIVE 2026/27",
+      "publishedUtc": "2027-01-02T14:14:29Z",
+      "channel": "Serie A"
+    },
     {
       "id": "ogPdMbowzxU",
       "title": "Trabzonspor'un Yeni Transferi Richarlison'un İmza Töreni",
@@ -3992,24 +4022,6 @@
       "title": "Resumo | Brentford 1-4 Newcastle | Premier League 26/27",
       "publishedUtc": "2026-12-19T15:30:06Z",
       "channel": "DAZN Portugal"
-    },
-    {
-      "id": "swAOzeCnSRI",
-      "title": "Brentford - Newcastle | 16. Hafta MAÇ ÖZETİ | Premier League - 2026/27",
-      "publishedUtc": "2026-12-19T15:09:42Z",
-      "channel": "beIN SPORTS Türkiye"
-    },
-    {
-      "id": "gyEHoBaiuxs",
-      "title": "SEVILLA FC 4 - 0 R. RACING CLUB | RESUMEN LALIGA EA SPORTS",
-      "publishedUtc": "2026-12-19T15:09:36Z",
-      "channel": "LaLiga"
-    },
-    {
-      "id": "gQMa97Xaugo",
-      "title": "ÖZET | Biotekno Körfez Basket - Bursaspor | Türkiye Sigorta Basketbol Süper Ligi",
-      "publishedUtc": "2026-12-19T14:19:01Z",
-      "channel": "beIN SPORTS Türkiye"
     }
   ]
 }

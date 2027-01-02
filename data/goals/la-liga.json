@@ -4868,6 +4868,32 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401882750": {
+      "kickoffUtc": "2027-01-02T13:00:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-277206",
+          "scorerName": "Julián Álvarez",
+          "teamId": "atletico-madrid",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-125200",
+          "scorerName": "Álvaro García",
+          "assistId": "espn-277292",
+          "assistName": "Adrià Pedrosa",
+          "teamId": "rayo-vallecano",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-323838",
+          "scorerName": "Giuliano Simeone",
+          "teamId": "atletico-madrid",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
