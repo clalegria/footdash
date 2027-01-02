@@ -4635,6 +4635,36 @@
           "ownGoal": false
         }
       ]
+    },
+    "espn-401875057": {
+      "kickoffUtc": "2027-01-02T11:30:00Z",
+      "detail": "full",
+      "goals": [
+        {
+          "scorerId": "espn-222446",
+          "scorerName": "Djibril Sow",
+          "assistId": "espn-257058",
+          "assistName": "Hamed Traoré",
+          "teamId": "genoa",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-387844",
+          "scorerName": "Alessandro Sugamele",
+          "assistId": "espn-272745",
+          "assistName": "Michel Adopo",
+          "teamId": "cagliari",
+          "ownGoal": false
+        },
+        {
+          "scorerId": "espn-387844",
+          "scorerName": "Alessandro Sugamele",
+          "assistId": "espn-6729",
+          "assistName": "Alessandro Romano",
+          "teamId": "cagliari",
+          "ownGoal": false
+        }
+      ]
     }
   }
 }
